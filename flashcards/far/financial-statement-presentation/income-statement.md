@@ -26,25 +26,6 @@ Revenue vs. gain
 
 Expenses and losses divide the same way.
 
-## equipment-sale-entry
-title: Equipment sale entry
-section: elements-of-the-income-statement
-
-Equipment sold for \$32,000: cost \$80,000, accumulated depreciation \$55,000.
-
-Entry?
-
-???
-
-The carrying amount is \$80,000 - \$55,000 = \$25,000, so the gain is \$7,000.
-
-```journal
-Dr. Cash[a] 32,000
-Dr. Accumulated depreciation[ca] 55,000
-Cr. Equipment[a] 80,000
-Cr. Gain on sale of equipment[g] 7,000
-```
-
 ## multiple-step-subtotals
 title: Multiple-step subtotals
 section: single-step-and-multiple-step-formats
@@ -82,6 +63,20 @@ Equipment sale gain: above or below operating income?
 **Above: it is included in operating income.** So are a loss on the sale of property, plant, and equipment and an impairment loss on an asset held for use.
 
 The usual items below the line are interest, dividends, and gains and losses on investments.
+
+## operating-income-computation
+title: Computing operating income
+section: single-step-and-multiple-step-formats
+
+Net sales \$1,000,000, COGS \$600,000, selling and administrative \$200,000, gain on equipment \$10,000, interest expense \$20,000.
+
+Operating income?
+
+???
+
+**\$210,000**: \$1,000,000 - \$600,000 - \$200,000 + \$10,000.
+
+The gain on equipment is **in** operating income. Interest comes after it, so income before tax is \$190,000.
 
 ## unusual-or-infrequent-items
 title: Unusual or infrequent items
@@ -149,26 +144,6 @@ When it represents a **strategic shift** that has, or will have, a **major effec
 
 The component must also have been disposed of or be classified as held for sale.
 
-## strategic-shift-examples
-title: Three disposals compared
-section: what-qualifies
-
-**Not** a strategic shift: exiting a major line, major region, or one store?
-
-???
-
-**Closing one store in a large chain.** The other two are examples of strategic shifts, and so is selling a major equity method investment.
-
-## criteria-met-after-year-end
-title: Held-for-sale criteria met after year-end
-section: criteria-met-after-year-end
-
-Held-for-sale criteria met after year-end: year-end treatment
-
-???
-
-As **held and used**. Its results stay in income from continuing operations, its assets keep being depreciated and are not remeasured to fair value less costs to sell, and the notes describe the planned disposal.
-
 ## prior-years-reclassified
 title: Prior years in a discontinued operation
 section: criteria-met-after-year-end
@@ -192,16 +167,6 @@ Discontinued operation's results: two parts
 
 Each is reported net of tax, below income from continuing operations.
 
-## held-for-sale-measurement
-title: Held-for-sale measurement
-section: measuring-and-presenting-the-results
-
-Component held for sale: measurement
-
-???
-
-At the **lower of its carrying amount or fair value less costs to sell**. For a component that qualifies as a discontinued operation, the write-down is an impairment loss in discontinued operations, net of tax.
-
 ## discontinued-operations-net-of-tax
 title: Discontinued operations computation
 section: measuring-and-presenting-the-results
@@ -217,18 +182,6 @@ Amount reported?
 1. Impairment loss: \$500,000 - \$420,000 = \$80,000
 2. Pretax loss: \$40,000 + \$80,000 = \$120,000
 3. Net of tax: \$120,000 × 75% = \$90,000
-
-## recovery-limit
-title: Recovery of a held-for-sale component
-section: measuring-and-presenting-the-results
-
-Held-for-sale component written down from \$300,000 to \$260,000. Fair value less costs to sell is now \$310,000.
-
-Gain?
-
-???
-
-**\$40,000.** A recovery is a gain only up to the losses previously recognized, so the component goes back to \$300,000 and never above its carrying amount before the impairment.
 
 ## depreciation-stops
 title: Depreciation of held-for-sale assets
@@ -266,22 +219,6 @@ General corporate overhead of a discontinued division: where?
 
 In **continuing operations**. General corporate overhead is never allocated to discontinued operations, because selling the division will not make those costs go away.
 
-## expense-disaggregation-categories
-title: Expense disaggregation categories
-section: expense-disaggregation-disclosures-asu-2024-03
-
-ASU 2024-03: five amounts per relevant expense caption
-
-???
-
-1. Purchases of inventory
-2. Employee compensation
-3. Depreciation
-4. Intangible asset amortization
-5. Depreciation, depletion, and amortization from oil- and gas-producing activities (or other depletion expense)
-
-The entity also discloses its total selling expenses.
-
 ## expense-disaggregation-scope
 title: Expense disaggregation scope
 section: expense-disaggregation-disclosures-asu-2024-03
@@ -291,32 +228,6 @@ ASU 2024-03 expense disaggregation: who discloses?
 ???
 
 **Public business entities only**, in a **tabular note**. The face of the income statement does not change. Private companies and not-for-profit entities are exempt.
-
-## remeasuring-monetary-items
-title: Foreign currency balances at year-end
-section: foreign-currency-transactions
-
-Foreign currency items remeasured at year-end
-
-???
-
-**Monetary items**, such as receivables and payables, at the **current spot rate**. The change is a transaction gain or loss in net income.
-
-Nonmonetary items, such as the inventory bought, stay at the historical rate.
-
-## weaker-dollar-direction
-title: Effect of a weaker dollar
-section: foreign-currency-transactions
-
-Weaker dollar: euro payable vs. euro receivable
-
-???
-
-**Payable: a loss**, because each euro owed costs more dollars.
-
-**Receivable: a gain**, because each euro collected is worth more dollars.
-
-A strengthening dollar reverses both.
 
 ## payable-across-year-end
 title: Foreign payable across year-end
@@ -333,42 +244,3 @@ Gain or loss each year?
 **Year 2: \$1,000 gain** = €50,000 × (\$1.16 - \$1.14).
 
 The change is measured from the last balance sheet date, not from the purchase date.
-
-## receivable-year-end-entry
-title: Foreign receivable at year-end
-section: foreign-currency-transactions
-
-Kodiak Corp. makes a €200,000 credit sale at \$1.05. Still unpaid at year-end, rate \$1.08.
-
-Year-end entry?
-
-???
-
-€200,000 × (\$1.08 - \$1.05) = \$6,000. Kodiak is owed euros, and each is worth more dollars.
-
-```journal
-Dr. Accounts receivable[a] 6,000
-Cr. Foreign currency transaction gain[g] 6,000
-```
-
-## denominated-in-dollars
-title: Foreign payable in U.S. dollars
-section: which-transactions-produce-gains-and-losses
-
-Functional currency is the dollar. \$80,000 owed to a French supplier in U.S. dollars; the euro strengthens.
-
-Gain or loss?
-
-???
-
-**None.** A transaction gain or loss arises only on a receivable or payable **denominated** in a currency other than the entity's functional currency. The supplier bears the exchange risk.
-
-## fx-loss-not-in-sales
-title: Where an FX loss goes
-section: which-transactions-produce-gains-and-losses
-
-Does an FX loss on a receivable reduce sales revenue?
-
-???
-
-**No.** The sale is measured once, at the spot rate on the transaction date. The transaction loss is reported separately in net income, within income from continuing operations.

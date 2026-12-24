@@ -38,16 +38,6 @@ Issuer receivables, no confirmation or direct access
 
 Perform **other substantive procedures**, including tests of details that obtain external evidence **indirectly**, such as examining subsequent cash receipts and comparing them with remittance advices and shipping documents.
 
-## issuer-audit-committee-communication
-title: Significant risk without confirmation
-section: issuers-pcaob-as-2310
-
-Issuer, unconfirmed significant receivables risk: tell whom?
-
-???
-
-**The audit committee.** The auditor must communicate how it responded to the risk. The same rule covers a significant risk involving cash.
-
 ## positive-vs-negative
 title: Positive vs. negative confirmations
 section: forms-of-confirmation-requests
@@ -56,10 +46,10 @@ Positive vs. negative confirmations
 
 ???
 
-- **Positive:** in every case, whether or not it agrees.
-- **Negative:** only if it disagrees.
+- **Positive:** asks for a reply **in every case**, whether or not the recipient agrees.
+- **Negative:** asks for a reply **only if the recipient disagrees**.
 
-The **negative** form is weaker. The auditor cannot tell whether a silent recipient agreed or never opened the request.
+The negative form is weaker: a silent recipient may have agreed or may never have opened the request.
 
 ## blank-vs-formatted
 title: Blank vs. formatted requests
@@ -72,18 +62,6 @@ Blank vs. formatted confirmations
 **Blank:** more reliable, because the respondent must fill in the balance, but fewer responses.
 
 **Formatted:** more responses, because it shows the balance and asks for agreement, but a busy respondent may sign without checking.
-
-## invoices-instead-of-balances
-title: Customers that pay by voucher
-section: confirming-invoices-instead-of-balances
-
-City payables with no supplier totals: confirm what?
-
-???
-
-Ask the city to confirm the **individual invoices** that make up the balance: their numbers, dates, and amounts, and whether each was unpaid at year-end.
-
-The city's records can answer that, so replies are more likely and more reliable.
 
 ## negative-only-conditions
 title: Negative confirmations as sole evidence
@@ -108,40 +86,15 @@ Issuer: are negative confirmations alone enough?
 
 **No.** Under PCAOB standards, negative confirmations are never enough on their own. They may be used only together with other substantive procedures.
 
-## mixed-request-design
-title: Matching the form to the balance
-section: what-auditors-commonly-confirm
-
-Nonissuer, low risk, effective controls: 15 large balances and 600 similar ones under \$2,000.
-
-Confirmation form for each?
-
-???
-
-- **Positive** for the 15 large balances.
-- **Negative** for the 600 small ones, if few exceptions are expected and nothing suggests that customers would ignore the requests.
-
-## confirming-accounts-payable
-title: Confirming accounts payable
-section: what-auditors-commonly-confirm
-
-Confirming payables: main assertion
-
-???
-
-**Completeness.** Requests go especially to **major suppliers, even if the recorded balance is small or zero**, since the risk is an amount left out.
-
-Blank forms are common, so that the vendor states what it is owed.
-
 ## side-agreement-confirmation
 title: Confirming side agreements
 section: confirming-terms-and-side-agreements
 
-Suspected side agreements: what to confirm
+Suspected side agreements: what to confirm, and with whom
 
 ???
 
-It should ask about the **terms** of the sale, including that **no side agreements exist**. It should go to someone knowledgeable about those terms, such as the person who negotiated or approved them, not an accounts payable clerk.
+Confirm the **terms** of the sale, including that **no side agreements exist**, with someone who knows them, such as the person who negotiated or approved the sale, not an accounts payable clerk.
 
 A balance can be confirmed in full while a side agreement makes the revenue premature.
 
@@ -215,6 +168,18 @@ Undermines a bank reply: (a) no liability, (b) may omit accounts?
 
 Wording like (a) only limits the bank's legal exposure and does not ordinarily make a response unreliable.
 
+## suspicious-response
+title: Reply from an unexpected source
+section: is-the-response-reliable
+
+Confirmation reply from an unexpected email address: next step
+
+???
+
+**Contact the confirming party directly** to verify the reply before relying on it.
+
+A reply that was routed through the client, or that shows signs of alteration, calls for the same kind of follow-up.
+
 ## payment-in-transit-exception
 title: Payment in transit at year-end
 section: exceptions
@@ -243,6 +208,16 @@ A **\$15,000 reduction of receivables**. The dispute turned out to be a misstate
 
 If the receiving records had not supported the claim, the auditor would keep investigating whether the recorded balance is correct.
 
+## incomplete-response
+title: Incomplete response
+section: incomplete-responses
+
+Customer confirms only some of the listed invoices: next steps
+
+???
+
+**Follow up with the customer**, and perform **alternative procedures** on the unconfirmed portion, such as examining cash received after year-end.
+
 ## nonresponse-procedures
 title: No reply to a positive request
 section: nonresponses
@@ -255,23 +230,11 @@ Send a **second request**, and perhaps contact the customer. If there is still n
 
 The strongest is examining **subsequent cash receipts**. Others are examining shipping documents, invoices, and orders, and reviewing correspondence.
 
-## response-necessary
-title: Response the auditor considers necessary
-section: nonresponses
-
-Necessary confirmation unanswered: alternatives enough?
-
-???
-
-**No.** They will not provide the evidence needed, so the auditor must consider the effect on the audit and the opinion.
-
-An example is a request to confirm the terms of a large, unusual sale.
-
 ## undelivered-requests
 title: Request returned undelivered
 section: requests-returned-undelivered
 
-Confirmation returned "addressee unknown"
+Confirmation returned "addressee unknown": how to treat it
 
 ???
 

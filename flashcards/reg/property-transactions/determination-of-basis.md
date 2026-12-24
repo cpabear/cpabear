@@ -28,6 +28,31 @@ Building's basis?
 
 The split matters because the building can be depreciated and the land cannot.
 
+## adjusted-basis
+title: Adjusted basis formula
+section: adjusted-basis
+
+Adjusted basis: formula
+
+???
+
+**Cost + capital improvements - depreciation and other recoveries**
+
+Section 179 expensing, amortization, and casualty losses reduce it too.
+
+## digital-asset-as-income
+title: Digital asset received as pay
+section: digital-assets
+
+Crypto received for services or as a staking reward: income and basis
+
+???
+
+- **Income:** its fair market value when received, as ordinary income
+- **Basis:** the same amount
+
+A digital asset bought with dollars has a basis equal to its cost plus fees.
+
 ## digital-asset-units-sold
 title: Which digital asset units are sold
 section: digital-assets
@@ -52,19 +77,7 @@ Basis per share?
 
 **\$20.** The original basis is spread over all the shares: \$10,000 ÷ 500. The dividend is not income and brings no new basis.
 
-The new shares' holding period includes the time the shareholder held the old ones.
-
-## stock-dividend-different-class
-title: Preferred stock dividend on common
-section: stock-dividends-and-stock-splits
-
-Nontaxable preferred stock dividend on common: basis
-
-???
-
-The old basis of the common is **allocated between the two classes in proportion to their fair market values** on the date of the distribution.
-
-Dividing the total basis by the number of shares works only when the new shares are the same class as the old.
+The holding period of the old shares tacks on. If the new shares were **preferred**, the basis would instead be split by relative fair market values.
 
 ## capitalize-or-expense-calls
 title: Building costs, capitalize or expense
@@ -77,17 +90,6 @@ Capitalize: new HVAC, repainting, patching, new roof?
 **The HVAC system and the new roof.** Improvements that better, restore, or adapt property to a new use are capitalized.
 
 Painting and patching only keep the property in its ordinary operating condition, so they are expensed as routine repairs.
-
-## materials-and-supplies
-title: Materials and supplies rule
-section: capitalize-or-expense
-
-Deducting materials and supplies: two tests
-
-???
-
-- It costs **\$200 or less**, or
-- It has a useful life of **12 months or less**.
 
 ## de-minimis-safe-harbor
 title: De minimis safe harbor
@@ -102,6 +104,17 @@ Deductible?
 **\$0.** Without an applicable financial statement, the limit is **\$2,500** per item or invoice. It is a ceiling, not an allowance, so the first \$2,500 of each tablet is not deductible either.
 
 With one, such as audited statements, the limit is **\$5,000**, so \$3,000 tablets could qualify in full.
+
+## gift-vs-inheritance
+title: Gift vs. inheritance
+section: income-in-respect-of-a-decedent
+
+Basis and holding period: gift vs. inheritance
+
+???
+
+- **Gift:** the donor's adjusted basis **carries over**, and the donor's holding period tacks on (a special rule applies if FMV is below that basis)
+- **Inheritance:** **FMV at death**, up or down, and always **long-term**
 
 ## gift-tax-basis-increase
 title: Gift tax added to basis
@@ -227,16 +240,6 @@ Loss recognized, and new basis?
 - **Basis:** \$3,500 + \$2,000 = **\$5,500**.
 
 The holding period of the old shares tacks on to the new ones.
-
-## wash-sale-in-an-ira
-title: Replacement shares bought in an IRA
-section: replacement-shares-bought-in-an-ira
-
-Loss on stock the seller's IRA rebuys 10 days later
-
-???
-
-It is disallowed and **lost for good**. A purchase by a traditional or Roth IRA triggers the wash sale rule, but the loss is not added to the basis of the IRA's shares or to the individual's basis in the IRA.
 
 ## converted-property-depreciation-basis
 title: Depreciating a converted home

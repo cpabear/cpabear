@@ -12,18 +12,6 @@ Required supplementary information (RSI)
 
 A designated **accounting standard setter**, such as the GASB or the FASB, requires it to accompany the basic financial statements. It is **not part of** the financial statements, but the standard setter considers it essential for placing them in context.
 
-## rsi-government-examples
-title: RSI in a government's report
-section: required-supplementary-information
-
-Government RSI: three usual kinds
-
-???
-
-1. Management's discussion and analysis (MD&A)
-2. Budgetary comparison schedules
-3. Pension and other postemployment benefit (OPEB) schedules
-
 ## rsi-limited-procedures
 title: Procedures on RSI
 section: limited-procedures
@@ -86,18 +74,6 @@ When the report mentions RSI: nonissuer vs. issuer
 - **Nonissuer:** always.
 - **Issuer:** only when there is an exception, such as RSI that is omitted or departs materially from the guidelines.
 
-## rsi-procedures-blocked
-title: Management will not discuss RSI
-section: when-the-limited-procedures-cannot-be-completed
-
-Management blocks RSI procedures: whom to inform
-
-???
-
-The auditor informs **those charged with governance**, because this is a significant difficulty in dealing with management.
-
-The opinion **does not change**. The RSI paragraph says the procedures could not be completed, gives the reasons, and disclaims any assurance.
-
 ## in-relation-to-opinion
 title: Opinion on supplementary information
 section: supplementary-information-in-relation-to-the-financial-statements-as-a-whole
@@ -124,16 +100,6 @@ section: supplementary-information-in-relation-to-the-financial-statements-as-a-
 4. The opinion on them was **not adverse or a disclaimer**.
 5. It accompanies the audited statements, or they are **readily available**.
 
-## supplementary-materiality
-title: Materiality for supplementary information
-section: procedures
-
-"In relation to" opinion: materiality to use
-
-???
-
-The **same materiality as in the audit** of the financial statements. The procedures also need not be as extensive as an opinion on the information standing alone would require.
-
 ## where-supplementary-is-reported
 title: Where the opinion appears
 section: reporting
@@ -153,63 +119,7 @@ Uncorrected misstated supplementary schedule: response
 
 ???
 
-It **modifies the "in relation to" opinion** and describes the misstatement. If a separate report on the schedule was planned, it **withholds** that report.
-
-## readily-available
-title: Readily available statements
-section: reporting-separately-from-the-financial-statements
-
-Audited statements sent on request: "readily available"?
-
-???
-
-**No.** Users must be able to obtain them **without any further action by the entity**. Audited statements posted on the company's website would qualify.
-
-## separate-report-content
-title: Separate report's link to the audit
-section: reporting-separately-from-the-financial-statements
-
-Separate supplementary report: what it says about the audit
-
-???
-
-It states that the auditor audited the statements and refers to the auditor's report on them, giving its **date**, the **nature of the opinion**, and **any modification** of the opinion.
-
-## separate-report-date
-title: Date of a separate report
-section: reporting-separately-from-the-financial-statements
-
-Audit report dated March 10, supplementary schedule work done May 6.
-
-Separate report's earliest date?
-
-???
-
-**May 6.** It is dated no earlier than the date the auditor completed its procedures on the supplementary information.
-
-## adverse-opinion-carryover
-title: Schedule after an adverse opinion
-section: issuers-and-brokers-and-dealers
-
-Supplementary information after an adverse opinion: AICPA vs. PCAOB
-
-???
-
-- **AICPA:** it may **not express any opinion** on the information.
-- **PCAOB:** it expresses an **adverse opinion or a disclaimer** on the information.
-
-## sorting-questions
-title: Two questions for sorting information
-section: comparing-the-three-categories
-
-Information with audited statements: two sorting questions
-
-???
-
-1. Is it **required** by the accounting standard setter? If yes, it is **RSI**.
-2. If not, is the auditor **engaged to report** on it? If yes, it is **supplementary information**.
-
-If neither, and it is in the annual report, it is **other information**.
+**Modify the "in relation to" opinion** and describe the misstatement. If a separate report on the schedule was planned, **withhold** that report.
 
 ## three-categories-compared
 title: Work and assurance by category
@@ -224,13 +134,3 @@ RSI vs. supplementary vs. other information
 | RSI | Limited procedures | None |
 | Supplementary | Reconcile to records, evaluate | "In relation to" opinion |
 | Other | Read and consider | None |
-
-## combining-statements
-title: Combining fund statements
-section: sorting-a-governments-annual-comprehensive-financial-report
-
-Combining fund statements: category and usual report
-
-???
-
-**Supplementary information**, usually with an **"in relation to" opinion**. They appear in the financial section but are neither part of the basic financial statements nor RSI.

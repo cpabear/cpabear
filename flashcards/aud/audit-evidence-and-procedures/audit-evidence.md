@@ -2,29 +2,6 @@
 chapter: aud-audit-evidence
 ---
 
-## evidence-beyond-risk-assessment
-title: Evidence beyond risk assessment
-section: evidence-and-the-flow-of-the-audit
-
-Further audit procedures: two kinds
-
-???
-
-- **Tests of controls:** did controls operate effectively?
-- **Substantive procedures:** are amounts and disclosures misstated? These are tests of details and substantive analytical procedures.
-
-## prior-year-substantive-evidence
-title: Substantive evidence from a prior audit
-section: evidence-from-earlier-audits
-
-Last year's substantive evidence: value this year
-
-???
-
-**Little or none**, because balances and transactions turn over every year.
-
-The exception is a matter that has not changed, such as a legal opinion on an arrangement whose terms are the same today. Even then, the auditor first evaluates whether the evidence remains relevant and reliable.
-
 ## entity-produced-information
 title: Information produced by the entity
 section: sources-of-audit-evidence
@@ -35,18 +12,6 @@ Entity-produced report: two things to evaluate
 
 1. Whether it is **accurate and complete**, for example by testing the report's logic or agreeing its total to the general ledger.
 2. Whether it is **precise and detailed enough** for the auditor's purpose.
-
-## audit-team-ai-tool
-title: Evidence from the audit team's own tool
-section: information-generated-using-technology-and-ai
-
-Auditor's own AI tool: three duties
-
-???
-
-**Understand the tool, supervise its use, and review its output** like any other work. The auditor remains fully responsible for the evidence.
-
-The trap is assuming that information is reliable because software produced it.
 
 ## sufficiency-vs-appropriateness
 title: Sufficiency vs. appropriateness
@@ -72,18 +37,6 @@ Quantity of evidence needed: two things that raise it
 2. **Lower** quality of the evidence.
 
 There is a limit, though: a larger quantity cannot make up for evidence that is unreliable or irrelevant.
-
-## cost-of-evidence
-title: Cost of obtaining evidence
-section: persuasive-evidence-and-the-cost-of-obtaining-it
-
-Only suitable procedure is costly: may it be skipped?
-
-???
-
-**No.** Difficulty, time, or cost is not in itself a valid reason to omit a procedure for which there is no alternative.
-
-Cost may decide between two procedures only when both would give evidence of similar quality.
 
 ## relevance-vs-reliability
 title: Relevance vs. reliability
@@ -143,11 +96,13 @@ But if conditions suggest that a document may not be authentic, or that its term
 title: Evidence about a different assertion
 section: evidence-about-one-assertion-cannot-replace-another
 
-Clean inventory count: assertion? Less valuation evidence?
+Clean inventory count: may valuation testing be reduced?
 
 ???
 
-It supports **existence**, and **no**. Strong evidence about one assertion is never a substitute for evidence about another. A clean count does not show what the goods are worth or whether some belong to someone else.
+**No.** A count supports **existence**, and strong evidence about one assertion is never a substitute for evidence about another.
+
+A clean count does not show what the goods are worth or whether some belong to someone else.
 
 ## inconsistent-evidence
 title: Inconsistent evidence
@@ -205,6 +160,19 @@ Controller says all sales are final: enough evidence?
 
 Asking people outside accounting, such as sales staff, often brings out what the controller did not say.
 
+## interview-follow-up
+title: Following up an interview answer
+section: inquiry-and-interviews
+
+Sales manager says big customers can return unsold goods: next steps
+
+???
+
+1. **Ask follow-up questions:** which customers, how often goods come back, and who approved the terms.
+2. **Corroborate:** inspect the customer contracts and returns after year-end.
+
+The answers bear on whether revenue was recognized **too early**.
+
 ## means-of-selecting-items
 title: Three means of selecting items
 section: selecting-items-for-testing
@@ -219,48 +187,13 @@ Three means of selecting items for testing
 
 The auditor may use more than one in the same test.
 
-## untested-remainder
-title: Balances below a selection cutoff
-section: selecting-items-for-testing
-
-Receivables \$2,000,000. Balances over \$50,000 all confirmed (\$1,500,000), no errors.
-
-What it shows about the other \$500,000?
-
-???
-
-**Nothing.** Choosing all items over an amount is selecting specific items, not sampling, so the results cannot be projected.
-
-If the \$500,000 could hold a material misstatement, the auditor obtains evidence about it separately, by sampling or substantive analytical procedures.
-
-## vouching-direction
-title: Direction of vouching
+## vouching-vs-tracing
+title: Vouching vs. tracing
 section: direction-of-testing-vouching-and-tracing
 
-Vouching: start, end, and assertion tested
+Vouching vs. tracing: direction and assertion
 
 ???
 
-It starts with **recorded entries** and goes back to **supporting documents**. It tests **existence or occurrence**: is this recorded item real?
-
-## tracing-direction
-title: Direction of tracing
-section: direction-of-testing-vouching-and-tracing
-
-Tracing: start, end, and assertion tested
-
-???
-
-It starts with **source documents** and goes forward to **recorded entries**. It tests **completeness**: was this real event recorded?
-
-## population-for-unrecorded-purchases
-title: Population for unrecorded purchases
-section: direction-of-testing-vouching-and-tracing
-
-Unrecorded purchases: sample journal or receiving reports?
-
-???
-
-**The receiving reports.** The auditor traces them forward to the journal.
-
-An item selected from the journal is already recorded, so a sample from it can never reveal what is missing.
+- **Vouching:** from **recorded entries** back to supporting documents. It tests **existence or occurrence**: is this recorded item real?
+- **Tracing:** from **source documents** forward to the records. It tests **completeness**: was this real event recorded?

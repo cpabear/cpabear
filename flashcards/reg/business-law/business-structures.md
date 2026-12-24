@@ -2,6 +2,18 @@
 chapter: reg-business-structures
 ---
 
+## entities-without-filing
+title: Entities formed without a filing
+section: comparison-of-business-structures
+
+Which business forms need no state filing to exist?
+
+???
+
+**A sole proprietorship and a general partnership.** Their owners also have **unlimited personal liability**.
+
+A limited partnership, LLP, LLC, and corporation each exist only after a filing with the state.
+
 ## sole-proprietorship
 title: Sole proprietorship
 section: sole-proprietorship
@@ -33,6 +45,8 @@ How is it shared?
 ???
 
 **Equally: \$30,000 each.** RUPA's default ignores the amount of capital each partner contributed.
+
+In a **limited** partnership, RULPA's default is the opposite: profits follow the contributions received and not returned.
 
 ## partnership-loss-default
 title: Sharing partnership losses
@@ -93,6 +107,17 @@ New partner's exposure to old partnership debts
 
 For debts after joining, all partners are jointly and severally liable without limit, though a creditor generally must pursue the partnership's assets first.
 
+## dissociation-vs-dissolution
+title: Dissociation vs. dissolution
+section: dissociation-and-dissolution
+
+Partner dissociation vs. partnership dissolution
+
+???
+
+- **Dissociation:** a partner withdraws, dies, is expelled, or goes bankrupt. The partnership often buys out the interest and **continues**.
+- **Dissolution:** the partnership itself begins **winding up**, as when all partners agree, its term ends, or a partner at will gives notice of withdrawal.
+
 ## winding-up-distribution
 title: Final payments to partners
 section: dissociation-and-dissolution
@@ -129,17 +154,16 @@ Can an existing creditor collect from a bought-out partner?
 
 If the creditor collects, the partnership must repay the departed partner.
 
-## dissociated-partner-new-debts
-title: Dissociated partner and later debts
-section: liability-of-a-dissociated-partner
+## general-vs-limited-partner
+title: General vs. limited partner
+section: limited-partnership
 
-RUPA: how long a departed partner is liable on new debts
+General vs. limited partner in a limited partnership
 
 ???
 
-**Two years** after dissociation, to a party who reasonably believes the departed partner is still a partner and has no notice of the dissociation.
-
-Filing a **statement of dissociation** cuts it short: outsiders are treated as having notice **90 days** after it is filed.
+- **General partner** (at least one): manages, can bind the partnership, **unlimited** liability
+- **Limited partner** (at least one): does not manage and cannot bind it; liability **limited to the capital contribution**
 
 ## limited-partner-control-rule
 title: Limited partner's liability
@@ -153,45 +177,31 @@ When the limited partner **participates in control** of the business. The liabil
 
 Newer statutes based on the 2001 uniform act drop the control rule entirely.
 
-## limited-partner-safe-activities
-title: Safe activities for a limited partner
-section: limited-partnership
+## llc-documents
+title: LLC formation documents
+section: llc
 
-RULPA limited partner: four safe activities
-
-???
-
-1. Working for the partnership as an employee or contractor.
-2. Consulting with and advising a general partner.
-3. Guaranteeing the partnership's debts.
-4. Voting on fundamental matters, such as dissolution, a sale of substantially all the assets, or admitting or removing a general partner.
-
-## lp-profit-allocation
-title: Profit sharing in a limited partnership
-section: profits-losses-and-distributions
-
-RULPA, silent agreement. Received: general partner \$40,000, A \$100,000, B \$60,000 of \$100,000 promised.
-
-Split of a \$50,000 profit?
+LLC: articles of organization vs. operating agreement
 
 ???
 
-**\$10,000, \$25,000, and \$15,000.** The default follows contributions **received and not returned**: 20%, 50%, and 30% of \$200,000. B's unpaid \$40,000 does not count.
-
-The equal split is the default for a general partnership, not a limited one.
+- **Articles of organization:** filed with the state to form the LLC
+- **Operating agreement:** governs its internal affairs, such as who manages and how profits are shared
 
 ## llc-management
 title: Who can bind an LLC
 section: llc
 
-Member- vs. manager-managed LLC: who binds it and owes fiduciary duties
+Member-managed vs. manager-managed LLC
 
 ???
 
-- **Member-managed** (the usual default): every member, for both.
-- **Manager-managed:** only the designated managers, for both.
+Who can **bind the LLC** and who owes it **fiduciary duties**:
 
-In either case, members are not personally liable for the LLC's debts.
+- **Member-managed** (the usual default): every member
+- **Manager-managed:** only the designated managers
+
+Either way, members are not personally liable for the LLC's debts.
 
 ## llp-shield
 title: LLP partner's liability
@@ -236,10 +246,10 @@ Shareholder vs. board powers
 
 ???
 
-- **Shareholders** elect (and can remove) the directors.
-- **The board of directors** appoints the officers and declares dividends.
+- **Shareholders:** elect and remove directors; vote on fundamental changes, such as a merger or dissolution
+- **Board of directors:** sets policy, appoints officers, and declares dividends
 
-Shareholders do not manage the business, and they have no right to a dividend until the board declares one.
+Shareholders do not manage the business and have no right to a dividend until one is declared.
 
 ## distribution-limits
 title: Limits on corporate dividends
@@ -258,21 +268,20 @@ Directors who carelessly vote for an unlawful distribution are personally liable
 title: Derivative vs. direct suit
 section: derivative-suits
 
-Derivative or direct suit?
-
-(a) Officer stole corporate funds
-
-(b) Declared dividend unpaid
+Derivative or direct suit: officer stole corporate funds? Declared dividend not paid?
 
 ???
 
-**(a) is derivative; (b) is direct.** The test is **who was injured**. The theft harmed the corporation, and shareholders lost only through their share value. The unpaid dividend is a wrong to the shareholder personally.
+- **Stolen funds: derivative.** The **corporation** was harmed; shareholders lost only through their share value.
+- **Unpaid dividend: direct.** The wrong was to the **shareholder** personally.
+
+The test is who was injured.
 
 ## derivative-suit-procedure
 title: Derivative suit steps and recovery
 section: derivative-suits
 
-RMBCA derivative suit: what to do before filing
+RMBCA derivative suit: demand required, and who gets the recovery
 
 ???
 
@@ -299,14 +308,27 @@ The shareholders are then personally liable.
 title: Ways a corporation is dissolved
 section: dissolution
 
-Administrative vs. judicial dissolution
+Corporate dissolution: voluntary vs. administrative vs. judicial
 
 ???
 
-- **Administrative:** the state dissolves the corporation that fails to file reports, pay fees, or keep a registered agent.
-- **Judicial:** a court dissolves the deadlocked one, or one whose controllers act illegally or waste its assets.
+- **Voluntary:** the board recommends it, and the shareholders approve.
+- **Administrative:** the state acts because the corporation failed to file reports, pay fees, or keep a registered agent.
+- **Judicial:** a court orders it, as for a deadlock, fraud by those in control, or waste of assets.
 
-A voluntary dissolution takes a board recommendation and shareholder approval.
+## managers-fiduciary-duties
+title: Fiduciary duties of managers
+section: fiduciary-duties-of-managers
+
+Directors and officers: three fiduciary duties
+
+???
+
+1. **Care:** act as an ordinarily prudent person would, on an informed basis
+2. **Loyalty:** no self-dealing, conflicts of interest, or taking the entity's business opportunities
+3. **Good faith:** act honestly
+
+General partners and LLC managers owe them too.
 
 ## business-judgment-rule
 title: Business judgment rule
@@ -316,13 +338,13 @@ Business judgment rule: three conditions
 
 ???
 
-It was made:
+The decision was made:
 
-1. In **good faith**,
-2. On an **informed** basis, and
-3. In the **honest belief** that it was in the corporation's best interest.
+1. In **good faith**
+2. On an **informed** basis
+3. In the **honest belief** that it was in the corporation's best interest
 
-The rule does not protect decisions tainted by a conflict of interest or made in bad faith.
+A bad outcome alone is then no ground for liability. A conflict of interest takes the protection away.
 
 ## conflicting-interest-safe-harbors
 title: Safe harbors for a conflict of interest

@@ -77,30 +77,6 @@ Preparation that omits disclosures: two conditions
 
 Any other known departure from the framework must be disclosed in the statements.
 
-## consulting-by-product-statements
-title: Statements from a consulting engagement
-section: statements-prepared-during-a-consulting-engagement-ssars-27
-
-Does AR-C 70 cover statements made in consulting?
-
-???
-
-**No.** Preparing the statements is **not the primary objective** of the engagement, so it is a consulting service under the AICPA's consulting standards.
-
-If preparing the statements were the primary objective, AR-C 70 would apply, whatever the engagement was called.
-
-## prospective-assumptions-required
-title: Disclosure in a prepared forecast
-section: preparing-prospective-financial-information
-
-Prepared forecast: required disclosure
-
-???
-
-The **summary of significant assumptions**. Historical statements may omit substantially all disclosures, but no reader can make sense of a forecast without knowing what it assumes.
-
-The other preparation rules carry over: no report, no assurance, and no need to be independent.
-
 ## compilation-procedures
 title: Work required in a compilation
 section: compilation-engagements-ar-c-80
@@ -126,16 +102,6 @@ Compilation report: five elements
 3. That the compilation followed **SSARSs**.
 4. What the accountant did **not** do, and that it gives no assurance.
 5. The **signature**, city and state, and date.
-
-## compilation-report-limits
-title: Limits stated in a compilation report
-section: the-compilation-report
-
-Compilation report: three limits it states
-
-???
-
-The accountant **did not audit or review** the statements, **was not required to verify** management's information, and gives **no opinion, conclusion, or assurance**.
 
 ## independence-reasons-disclosed
 title: Reasons for lacking independence
@@ -181,16 +147,6 @@ Is materiality determined in a SSARS review?
 
 **Yes.** The accountant determines materiality for the financial statements as a whole and uses it to design the procedures and evaluate the results, even though a review gives only limited assurance.
 
-## review-unexpected-difference
-title: Unexpected differences in a review
-section: review-procedures
-
-SSARS review: following up an unexpected difference
-
-???
-
-Usually with **further inquiry** of management. The accountant develops the expectation first (from the prior year, the budget, or the industry, for example) and then investigates differences from it.
-
 ## review-representation-letter
 title: Representation letter in a review
 section: written-representations
@@ -214,28 +170,6 @@ Review report: going concern doubt remains, disclosed
 The conclusion stays **unmodified**, and the report adds a **separate section** headed "Substantial Doubt About the Entity's Ability to Continue as a Going Concern."
 
 If management's plans alleviate the doubt and disclosure is adequate, an emphasis-of-matter paragraph is only optional.
-
-## review-going-concern-disclosure
-title: Poor going concern disclosure
-section: going-concern-in-a-review
-
-Review conclusion: inadequate going concern disclosure
-
-???
-
-A **qualified or adverse conclusion**, with the reason in the basis for conclusion section. This holds **whether or not** substantial doubt remains, because the problem is the disclosure.
-
-## supplementary-info-review
-title: Supplementary information in a review
-section: supplementary-information
-
-Review assurance on supplementary schedules: when?
-
-???
-
-Only when the **review procedures were actually applied** to it. The accountant then says it is not aware of any material modifications that should be made to the schedule, and that it gives no opinion on it.
-
-If they were not applied, the accountant gives no opinion, conclusion, or assurance on it.
 
 ## uncorrected-departure
 title: Uncorrected material departure
@@ -269,13 +203,3 @@ Fact discovered after a review report: first step
 ???
 
 **Discuss the matter with management** (and, if appropriate, those charged with governance), then determine whether the statements need revision. The duty applies to **both** reviews and compilations, even though the engagement is over.
-
-## subsequent-discovery-no-action
-title: Management will not inform users
-section: subsequent-discovery-of-facts
-
-SSARS: management won't tell users of needed revisions
-
-???
-
-**Notify management and those charged with governance** that the accountant will seek to **prevent further use of the report**, and consider whether to obtain legal advice.

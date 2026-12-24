@@ -35,18 +35,6 @@ Attribute vs. variables sampling
 - **Attribute sampling:** tests of controls. It measures the **rate of deviation** from a control.
 - **Variables sampling:** tests of details. It measures the **dollar amount of misstatement**.
 
-## dual-purpose-test
-title: Dual-purpose test
-section: matching-the-method-to-the-procedure
-
-Dual-purpose test
-
-???
-
-A single sample that serves as both a test of controls and a test of details, such as checking an invoice for approval and for the correct amount.
-
-The auditor evaluates the deviation rate and the dollar misstatements **separately**.
-
 ## population-for-completeness
 title: Population for completeness
 section: choosing-the-population
@@ -91,16 +79,6 @@ Control test: voided check vs. lost documents
 
 - **Voided check:** the procedure does not apply, so test a **replacement** item.
 - **Lost documents:** count the item as a **deviation**. In a test of details, it would be a misstatement.
-
-## unanswered-confirmation
-title: Unanswered confirmation in a sample
-section: what-counts-as-a-misstatement-or-deviation
-
-Unanswered confirmation: when is it a misstatement?
-
-???
-
-**Only when no suitable alternative procedure works.** The auditor first turns to alternatives, such as examining cash received after year-end and the documents behind the balance.
 
 ## statistical-vs-nonstatistical-evidence
 title: Statistical vs. nonstatistical evidence
@@ -149,16 +127,6 @@ Statistical sample: two required features
 2. **A statistical technique to evaluate the results**, including a measurement of sampling risk
 
 A sample that lacks either one is nonstatistical.
-
-## random-but-nonstatistical
-title: Random selection, judgmental evaluation
-section: what-makes-a-sample-statistical
-
-Random selection, sampling risk unmeasured: statistical?
-
-???
-
-**No, it is nonstatistical.** The selection was random, but the evaluation did not measure sampling risk. Both are required.
 
 ## sampling-vs-nonsampling-risk
 title: Sampling risk vs. nonsampling risk
@@ -217,6 +185,16 @@ Audit efficiency only: two sampling risks
 - Test of details: **incorrect rejection**
 
 They cost extra work, which usually reveals that the population was fine.
+
+## name-the-control-sampling-risk
+title: Naming a control sampling risk
+section: the-four-sampling-risks
+
+Sample supports a control whose true deviation rate is too high: which risk?
+
+???
+
+**Assessing control risk too low** (overreliance). It threatens **effectiveness**: the auditor relies on a control that does not work, so the audit can end in the wrong opinion.
 
 ## name-the-sampling-risk
 title: Naming the sampling risk

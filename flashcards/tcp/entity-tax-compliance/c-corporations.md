@@ -16,6 +16,21 @@ NOL?
 
 Charitable contributions and a net capital loss, by contrast, add nothing to an NOL.
 
+## nol-computation
+title: What goes into an NOL
+section: computing-the-nol
+
+C corp: gross income \$500,000, operating expenses \$580,000, charitable gifts \$10,000, net capital loss \$15,000.
+
+NOL?
+
+???
+
+**\$80,000**, or \$500,000 - \$580,000.
+
+- **Charitable gifts:** no deduction in a loss year. They carry forward 5 years.
+- **Net capital loss:** never adds to an NOL. It carries back 3 years and forward 5.
+
 ## nol-carryover-rules
 title: Post-2017 NOL carryovers
 section: carryforward-and-the-80-limit
@@ -29,6 +44,20 @@ C corp's post-2017 NOL: carryback, carryforward, limit
 - **Annual limit:** 80% of taxable income before the NOL deduction.
 
 NOLs from tax years beginning before 2018 have no 80% limit but expire after 20 years.
+
+## nol-eighty-percent-computation
+title: Applying the 80% limit
+section: carryforward-and-the-80-limit
+
+C corp: \$500,000 NOL from last year, taxable income \$300,000 before the NOL deduction.
+
+NOL deduction, tax, and carryforward?
+
+???
+
+- **Deduction: \$240,000** (80% × \$300,000)
+- **Tax: \$12,600** (21% × \$60,000)
+- **Carried forward: \$260,000**, with no expiration
 
 ## nol-old-and-new-losses
 title: Deducting old and new NOLs together
@@ -95,6 +124,35 @@ Nothing against ordinary income: capital losses offset **capital gains only**. T
 
 In every carryover year it is **short-term**, whatever its original character, and a carryback cannot create or increase an NOL.
 
+## capital-loss-carryback-refund
+title: Refund from a capital loss
+section: capital-losses
+
+2026: C corp has a \$60,000 net capital loss. Net capital gains: 2023 \$25,000, 2024 and 2025 none.
+
+Refund, and what is left?
+
+???
+
+**\$5,250 refund**, or 21% × \$25,000, from carrying the loss back to 2023 first.
+
+The other **\$35,000** carries forward 5 years, through 2031, as a short-term loss.
+
+## corporate-vs-individual-capital-loss
+title: Capital losses by taxpayer
+section: capital-losses
+
+Net capital loss: C corporation vs. individual
+
+???
+
+| | C corporation | Individual |
+|---|---|---|
+| Ordinary income offset | None | \$3,000 a year |
+| Carryback | 3 years | None |
+| Carryforward | 5 years | Indefinite |
+| Character carried over | Short-term | Unchanged |
+
 ## section-351-control
 title: Section 351 requirements
 section: contributions-of-property-351
@@ -105,6 +163,20 @@ Section 351: two requirements
 
 1. The property is transferred **solely for the corporation's stock** (boot makes gain taxable, up to the boot).
 2. The transferors, as a group, are in **control immediately afterward**: at least **80% of the total voting power** and at least **80% of the shares of each other class** of stock.
+
+## section-351-basis-formulas
+title: Basis formulas in a formation
+section: contributions-of-property-351
+
+Section 351: shareholder's stock basis and corporation's property basis
+
+???
+
+**Stock:** basis of the property given - boot received - liabilities assumed + gain recognized.
+
+**Property:** the shareholder's basis + gain the shareholder recognized.
+
+If total property basis would exceed total FMV, the corporation's basis is generally limited to FMV.
 
 ## section-351-boot-and-basis
 title: Section 351 gain and basis with boot
@@ -133,6 +205,20 @@ Section 351 assumed debt: two cases of gain or boot
 
 Either way, the liabilities reduce the shareholder's stock basis.
 
+## liability-above-basis-computation
+title: Debt larger than basis
+section: contributions-of-property-351
+
+Sole owner gives land (FMV \$250,000, basis \$100,000, mortgage \$130,000) for stock.
+
+Gain, stock basis, and corporation's basis?
+
+???
+
+- **Gain: \$30,000**, the mortgage above basis
+- **Stock basis: \$0** = \$100,000 - \$130,000 + \$30,000
+- **Corporation's basis: \$130,000** = \$100,000 + \$30,000
+
 ## stock-for-services
 title: Stock issued for services
 section: contributions-of-property-351
@@ -158,16 +244,6 @@ Does Section 351 apply?
 **No.** Dana owns 95 of 125 shares, or 76%, short of the 80% needed for control, so the realized gain is recognized.
 
 Control counts only the stock of persons who transfer property in the exchange, their old shares and new ones.
-
-## accommodation-transfer
-title: Help from a second shareholder
-section: transfers-to-an-existing-corporation
-
-80% control test for a property-for-stock transfer: when do another shareholder's shares count?
-
-???
-
-When the other shareholder **also transfers property for stock in the same transaction**. A **token transfer**, made only to qualify the first shareholder's exchange, does not count.
 
 ## boot-with-several-assets
 title: Boot spread over several assets
@@ -242,6 +318,20 @@ Dividend limit: (a) only accumulated E&P in deficit, (b) only current E&P
 
 If both are deficits, there is no dividend.
 
+## accumulated-ep-roll-forward
+title: Accumulated E&P after a distribution
+section: rolling-accumulated-ep-forward
+
+Accumulated E&P \$40,000, current E&P \$25,000. Cash distribution \$90,000.
+
+Dividend, and ending accumulated E&P?
+
+???
+
+**Dividend \$65,000; ending balance \$0.**
+
+A distribution reduces E&P only by its dividend part, so it never creates a deficit. The other \$25,000 is a return of capital, then capital gain.
+
 ## property-distribution
 title: Distribution of appreciated property
 section: nonliquidating-distributions
@@ -279,6 +369,34 @@ Constructive dividend? Deduction?
 The constructive dividend is **\$75,000**: \$60,000 of excess salary plus \$15,000 of personal expenses. Grizzly deducts only the **\$140,000** of reasonable pay, whatever it recorded as an expense.
 
 Excess rent, personal use of corporate property, and sales to a shareholder below FMV are treated the same way.
+
+## liquidating-vs-nonliquidating
+title: Two kinds of distribution
+section: liquidating-distributions
+
+C corp property distribution: nonliquidating vs. liquidating
+
+???
+
+| | Nonliquidating | Liquidating |
+|---|---|---|
+| Corporation | Gain only | Gain and loss |
+| Shareholder | Dividend, basis, then gain | Capital gain or loss on the stock |
+| Basis of property | FMV | FMV |
+
+## corporate-liquidation-computation
+title: Two levels of tax in a liquidation
+section: liquidating-distributions
+
+C corp liquidates: land (FMV \$200,000, basis \$150,000), old truck (\$30,000, \$45,000). Sole owner's stock basis \$90,000.
+
+Gain or loss to each?
+
+???
+
+**Corporation:** \$50,000 gain on the land and \$15,000 loss on the truck.
+
+**Shareholder: \$140,000 capital gain**, or \$230,000 - \$90,000, with FMV basis in each asset. Taxes and debts paid first would reduce the amount received.
 
 ## related-shareholder-liquidation-losses
 title: Liquidation losses and related shareholders
@@ -319,16 +437,6 @@ Gain to each?
 
 The shareholder's basis in the building is its full \$300,000 FMV.
 
-## liquidation-mortgage-above-fmv
-title: Mortgage above FMV in a liquidation
-section: liabilities-in-a-liquidation
-
-Liquidating distribution, mortgage above FMV: how is gain measured?
-
-???
-
-**By the mortgage.** FMV is treated as no less than the liability, so the gain is the mortgage less the building's basis.
-
 ## below-market-loan
 title: Interest-free loan to a shareholder
 section: loans-between-a-corporation-and-its-shareholders
@@ -352,6 +460,22 @@ Interest-free shareholder loan: when is no interest imputed?
 No interest is imputed when the loans total **\$10,000 or less**, unless tax avoidance is a principal purpose.
 
 For a shareholder-employee, the deemed payment is **compensation** rather than a dividend.
+
+## debt-vs-equity-features
+title: Is it a loan or a contribution
+section: loans-between-a-corporation-and-its-shareholders
+
+Shareholder's loan to a corporation: features that support real debt
+
+???
+
+- Written note with a **fixed maturity date**
+- **Reasonable** stated interest
+- Repayment schedule that is **followed**
+- Terms an outside lender would accept
+- Debt-to-equity ratio that is **not excessive**
+
+If it is really equity, interest becomes a nondeductible dividend.
 
 ## worthless-shareholder-loan
 title: Worthless shareholder loan
@@ -405,6 +529,37 @@ Foreign corporation's ECI vs. FDAP income
 
 A treaty may reduce the 30% rates.
 
+## permanent-establishment
+title: When a treaty lets the U.S. tax profits
+section: a-foreign-corporation-with-us-operations
+
+Permanent establishment under a tax treaty: what counts, and what does not
+
+???
+
+**Counts:** a fixed place of business (office, branch, factory), a long construction project, or a dependent agent who habitually concludes contracts.
+
+**Does not:** preparatory or auxiliary work, such as storing, displaying, or purchasing goods.
+
+Without one, U.S. **business profits** are not taxed here.
+
+## branch-profits-tax
+title: Tax on a U.S. branch's earnings
+section: a-foreign-corporation-with-us-operations
+
+Foreign corp's U.S. branch: \$1,000,000 of effectively connected earnings, none reinvested, no treaty.
+
+Total U.S. tax?
+
+???
+
+**\$447,000.**
+
+1. Regular tax: 21% × \$1,000,000 = \$210,000.
+2. Branch profits tax: 30% × \$790,000 = \$237,000.
+
+Earnings reinvested in U.S. branch assets escape the second tax for now.
+
 ## firpta-withholding
 title: Foreign seller of U.S. real estate
 section: what-the-30-tax-does-not-reach
@@ -419,6 +574,18 @@ The buyer withholds **\$150,000**: 15% of the **amount realized**, not of the ga
 
 The gain is taxed as ECI even without a U.S. business, so the seller owes 21% × \$300,000 = **\$63,000** and recovers the other \$87,000 as a refund.
 
+## foreign-branch-vs-subsidiary
+title: Two ways for a U.S. company to go abroad
+section: a-us-corporation-with-foreign-operations-branch-or-subsidiary
+
+U.S. corporation abroad: foreign branch vs. foreign subsidiary
+
+???
+
+**Branch:** income **and losses** go on the U.S. return as they arise, with a direct foreign tax credit.
+
+**Subsidiary:** taxed as earned only on Subpart F income and net CFC tested income. **Losses stay** in the subsidiary, and dividends generally get a 100% DRD.
+
 ## foreign-dividend-drd
 title: The 100% DRD for foreign dividends
 section: a-us-corporation-with-foreign-operations-branch-or-subsidiary
@@ -430,15 +597,7 @@ section: a-us-corporation-with-foreign-operations-branch-or-subsidiary
 - **At least 10%** of the foreign corporation's vote or value.
 - **More than 365 days** of holding the stock, during the 731-day period that begins 365 days before the ex-dividend date.
 
-## foreign-dividend-drd-scope
-title: What the foreign DRD covers
-section: a-us-corporation-with-foreign-operations-branch-or-subsidiary
-
-100% DRD on a foreign dividend: part covered, and treatment of foreign tax withheld
-
-???
-
-It covers only the **foreign-source portion** of the dividend. The foreign tax paid on that dividend gives **no credit and no deduction**.
+It covers only the foreign-source part of the dividend. Foreign tax on that part gives no credit and no deduction.
 
 ## cfc-definition
 title: Controlled foreign corporation
@@ -451,6 +610,18 @@ Controlled foreign corporation (CFC)
 It is a CFC when **U.S. shareholders** together own **more than 50%** of its vote or value. A U.S. shareholder is a U.S. person owning **at least 10%** of the vote or value, so smaller U.S. owners do not count.
 
 U.S. shareholders include its Subpart F income and net CFC tested income currently, whether or not it pays a dividend.
+
+## subpart-f-vs-tested-income
+title: Two kinds of current CFC income
+section: controlled-foreign-corporations
+
+Subpart F income vs. net CFC tested income
+
+???
+
+**Subpart F:** mainly passive, easily moved income, such as dividends, interest, rents, and royalties, plus certain sales and services income from related-party deals.
+
+**Net CFC tested income:** most of the CFC's **remaining** income, with a 40% deduction for a C corporation.
 
 ## net-cfc-tested-income
 title: Tax on net CFC tested income
@@ -479,6 +650,20 @@ Credit this year?
 **\$63,000.** The limitation is U.S. tax before credit × foreign-source ÷ worldwide taxable income: \$210,000 × 30%.
 
 The excess \$17,000 carries **back 1 year and forward 10**. Credits in the net CFC tested income basket cannot be carried at all.
+
+## foreign-source-taxable-income
+title: Sharing expenses with foreign income
+section: the-foreign-tax-credit-limitation
+
+Foreign gross income \$1,000,000 of \$4,000,000 total; related expenses \$400,000. Overhead \$600,000, shared by gross income.
+
+Foreign-source taxable income?
+
+???
+
+**\$450,000** = \$1,000,000 - \$400,000 of directly related expenses - \$150,000 of overhead (25% × \$600,000).
+
+This goes in the numerator of the foreign tax credit limitation, so more expense allocated abroad means **less credit**.
 
 ## creditable-foreign-taxes
 title: Crediting vs. deducting foreign taxes

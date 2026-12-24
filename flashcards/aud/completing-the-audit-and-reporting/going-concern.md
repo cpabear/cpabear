@@ -24,39 +24,17 @@ Going concern evaluation: management vs. auditor
 
 **The auditor** evaluates whether substantial doubt exists and whether the disclosures are adequate. The auditor judges the evidence available up to the report date and does not predict the future.
 
-## issuer-going-concern-procedures
-title: Designing procedures for an issuer
-section: managements-evaluation-and-the-auditors
-
-Issuer: audit procedures solely for going concern required?
-
-???
-
-**No.** Under PCAOB standards, the evaluation is based on the procedures performed for other audit objectives.
-
-## disclosures-in-both-cases
-title: Notes when substantial doubt is raised
-section: what-management-must-disclose
-
-U.S. GAAP substantial doubt: three disclosures, alleviated or not
-
-???
-
-1. The **principal conditions or events** that raised substantial doubt, before considering management's plans
-2. **Management's evaluation** of how significant they are to the entity's ability to meet its obligations
-3. **Management's plans**
-
 ## substantial-doubt-statement
-title: Statement that substantial doubt exists
+title: Notes on substantial doubt
 section: what-management-must-disclose
 
-When notes must state that substantial doubt exists
+U.S. GAAP: when notes must state that substantial doubt exists
 
 ???
 
 Only when management's plans **do not alleviate** it.
 
-If the plans do alleviate the doubt, the notes still describe the conditions, management's evaluation, and the plans, but they do not say that substantial doubt exists.
+If the plans do alleviate the doubt, the notes still describe the **conditions**, **management's evaluation** of them, and the **plans**, but do not say that substantial doubt exists.
 
 ## look-ahead-nonissuer
 title: Look-ahead period, nonissuer
@@ -104,18 +82,6 @@ Auditor's going concern look-ahead ends: nonissuer vs. issuer?
 
 **Issuer:** June 30, Year 2, one year after the balance sheet date.
 
-## short-management-evaluation
-title: Evaluation that stops too soon
-section: when-managements-evaluation-falls-short
-
-Nonissuer's going concern evaluation too short: auditor's response
-
-???
-
-**Requests that management extend its evaluation** to the full required period.
-
-The evaluation stays management's. The auditor evaluates it but does not prepare it.
-
 ## unwilling-management-evaluation
 title: Management will not evaluate
 section: when-managements-evaluation-falls-short
@@ -158,11 +124,11 @@ Conditions raising substantial doubt: four groups
 title: Effect of a single warning condition
 section: conditions-and-events-that-may-raise-substantial-doubt
 
-Loan default alone: does substantial doubt exist?
+Does a loan default automatically mean substantial doubt?
 
 ???
 
-**No.** No single condition automatically means substantial doubt exists. The auditor considers conditions and events **in the aggregate**, and then management's plans to deal with them.
+**No.** No single condition does. The auditor considers conditions and events **in the aggregate**, and then management's plans to deal with them.
 
 ## plans-alleviate-test
 title: When plans alleviate doubt
@@ -174,6 +140,18 @@ Plans that alleviate substantial doubt: two-part test
 
 1. It is **probable** that the plans will be **effectively implemented**, and
 2. It is **probable** that, once implemented, they will **mitigate the conditions** within the look-ahead period.
+
+## asset-sale-plan
+title: Plan to sell assets
+section: evaluating-managements-plans
+
+Going concern plan to sell assets: three things to examine
+
+???
+
+1. Are the assets **marketable**?
+2. Are there **restrictions** on selling them?
+3. Will the **proceeds** be enough?
 
 ## uncommitted-refinancing-plan
 title: Refinancing plan without a lender
@@ -197,16 +175,6 @@ Parent support in a going concern plan: two things to prove
 - **Ability:** the supporter's own financial position, including its cash, other liquid resources, and the other demands on them
 
 Management's written representations add to this evidence but cannot replace it.
-
-## parent-in-difficulty
-title: Support letter from a weak parent
-section: support-from-an-owner-or-parent
-
-Support letter from a parent in default: what it proves
-
-???
-
-**Intent, but not ability.** The support mitigates the conditions only with evidence of both, so the letter alone is not enough.
 
 ## required-wording
 title: Required wording in the report
@@ -275,23 +243,3 @@ Going concern basis used but inappropriate: opinion
 An **adverse opinion**.
 
 Compare inadequate disclosure of substantial doubt, which leads to a qualified or an adverse opinion.
-
-## several-uncertainties
-title: Several significant uncertainties
-section: other-outcomes
-
-Several significant uncertainties at once: rare option
-
-???
-
-**Disclaim an opinion.** Both the AICPA and the PCAOB standards allow it.
-
-## prior-year-doubt-removed
-title: Prior-year doubt since removed
-section: other-outcomes
-
-Going concern doubt removed: repeat last year's section?
-
-???
-
-**No.** Once the substantial doubt has been removed, the section is not repeated.

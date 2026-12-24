@@ -14,18 +14,6 @@ Three types of misstatements
 2. **Judgmental:** management's estimate is unreasonable, or its accounting policy inappropriate, in the auditor's view.
 3. **Projected:** the best estimate of the misstatement in a population, projected from a sample.
 
-## classifying-a-misstatement
-title: Error implied by a sample
-section: types-of-misstatements
-
-\$9,000 error in 60 sampled invoices implies \$150,000 in all invoices.
-
-Type of misstatement, and could the true amount differ?
-
-???
-
-It is a **projected** misstatement. It carries sampling risk, so the true amount could be larger.
-
 ## disputed-accounting-policy
 title: Disputed depreciation policy
 section: types-of-misstatements
@@ -36,20 +24,6 @@ Inappropriate depreciation policy: type of misstatement
 
 **Judgmental.** That type covers inappropriate accounting policies as well as unreasonable estimates.
 
-## estimate-outside-range
-title: Misstatement in an estimate
-section: types-of-misstatements
-
-Recorded warranty liability \$90,000. Auditor's reasonable range \$130,000 to \$170,000.
-
-Judgmental misstatement?
-
-???
-
-**\$40,000** (\$130,000 - \$90,000). Measure to the **nearest end** of the range, since any amount within the range would be reasonable.
-
-An estimate inside the range is not treated as misstated, though the auditor still watches for a pattern of bias.
-
 ## accumulate-and-request-correction
 title: What to accumulate and correct
 section: accumulating-misstatements
@@ -58,9 +32,8 @@ Misstatements to accumulate vs. to have corrected
 
 ???
 
-It accumulates every misstatement except those that are **clearly trivial**, and asks management to correct **all** of the accumulated ones, not only the material ones.
-
-Clearly trivial is a much lower bar than "not material."
+- **Accumulate** every misstatement except those that are **clearly trivial**, a much lower bar than "not material."
+- **Ask management to correct all** of the accumulated ones, not only the material ones.
 
 ## why-track-corrected-misstatements
 title: Why corrected misstatements still matter
@@ -104,7 +77,7 @@ Management declines corrections: what to find out
 
 ???
 
-It obtains an understanding of management's **reasons** for not making the corrections and takes them into account in the overall evaluation.
+Management's **reasons**, which the auditor takes into account in the overall evaluation.
 
 Recording every correction that raises income while declining every one that lowers it is an indicator of possible **management bias**.
 
@@ -116,7 +89,7 @@ Materiality step before evaluating misstatements
 
 ???
 
-**Reassesses it in light of the entity's actual results**, and revises it if necessary. Materiality was set at the planning stage, often from estimated or interim results.
+**Reassess materiality in light of the entity's actual results**, and revise it if necessary. It was set at the planning stage, often from estimated or interim results.
 
 ## aggregate-includes-prior-periods
 title: What goes into the aggregate
@@ -189,18 +162,6 @@ Material error?
 
 **Yes.** The reported ratio is about 2.05. With the debt classified correctly, it is \$900,000 ÷ \$500,000 = 1.8, a **covenant violation**.
 
-## reporting-many-small-misstatements
-title: Reporting many small misstatements
-section: communicating-uncorrected-misstatements
-
-One material, 50 small misstatements: how to tell governance
-
-???
-
-The **material** one must be identified **individually**. For the 50 small ones, the auditor may give their **number and overall monetary effect**.
-
-The auditor asks that all of them be corrected, even though management has already declined.
-
 ## material-weakness-vs-significant-deficiency
 title: Conditions for a material weakness
 section: evaluating-severity
@@ -226,26 +187,16 @@ A **material weakness**. A material misstatement or theft could easily go undete
 
 Severity depends on what **could** happen, not on whether a misstatement occurred.
 
-## deficiencies-in-combination
-title: Deficiencies in combination
-section: evaluating-deficiencies-in-combination
+## unreviewed-controller-entries
+title: Responding to unreviewed entries
+section: effect-on-the-audit
 
-When minor control deficiencies combine into a severe one
-
-???
-
-When they affect the **same account balance or disclosure**, the **same relevant assertion**, or the **same component of internal control**, because that increases the likelihood of misstatement in the area.
-
-The combination is judged like a single deficiency: how likely, and how large.
-
-## no-material-weakness-letter
-title: Letter requested by a regulator
-section: communicating-deficiencies
-
-Nonissuer letter saying no material weaknesses: allowed?
+No one reviews the controller's journal entries: change in journal entry testing
 
 ???
 
-**Yes.** A communication that no **material weaknesses** were identified is permitted.
+- Test **more** entries.
+- Select them from **throughout the year**, not only at year-end.
+- Focus on **nonstandard entries** the controller posted.
 
-A written statement that no **significant deficiencies** were identified is not, because readers could mistake it for assurance on internal control.
+The weakness raises the risk of management override.

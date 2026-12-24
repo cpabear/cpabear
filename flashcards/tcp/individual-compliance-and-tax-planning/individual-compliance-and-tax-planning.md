@@ -2,6 +2,18 @@
 chapter: tcp-individual-compliance-and-tax-planning
 ---
 
+## iso-vs-nqso
+title: Two kinds of stock options
+section: equity-compensation-awards
+
+Exercising an ISO vs. a nonqualified option: regular tax
+
+???
+
+**ISO:** no income to the employee and no deduction for the employer. The bargain element counts only for the AMT.
+
+**Nonqualified:** the bargain element is **wages**, subject to withholding and FICA, and the employer deducts it.
+
 ## iso-exercise
 title: Exercising an ISO
 section: incentive-stock-options-isos
@@ -51,6 +63,20 @@ Qualifying sale of ISO shares: AMT vs. regular gain
 The AMT gain is **smaller**, because AMT basis includes the bargain element already counted at exercise. The difference is a **negative adjustment** in the year of sale.
 
 So check an ISO's AMT effect twice: at exercise and at sale.
+
+## iso-amt-adjustments
+title: AMT adjustments over an ISO's life
+section: incentive-stock-options-isos
+
+ISO on 500 shares: exercised at \$10 (FMV \$30), qualifying sale two years later at \$45.
+
+AMT adjustment at exercise? At sale?
+
+???
+
+**At exercise: +\$10,000** (500 × \$20).
+
+**At sale: -\$10,000.** The regular gain is \$17,500 (500 × \$35), but the AMT gain is only \$7,500 (500 × \$15).
 
 ## iso-employment-requirement
 title: ISO employment requirement
@@ -116,6 +142,35 @@ It moves the ordinary income on restricted stock from vesting to **grant**, at t
 
 File it within **30 days** after the stock is transferred. **RSUs** cannot use it.
 
+## section-83b-comparison
+title: Results with and without an election
+section: restricted-stock-and-restricted-stock-units-rsus
+
+1,000 free restricted shares: \$3 at grant, \$25 at vesting, sold two years later at \$40.
+
+Ordinary income and capital gain: no election vs. 83(b) election?
+
+???
+
+| | Ordinary | Long-term gain |
+|---|---:|---:|
+| No election | \$25,000 | \$15,000 |
+| 83(b) election | \$3,000 | \$37,000 |
+
+Total income is \$40,000 either way.
+
+## restricted-stock-basis
+title: Basis in vested shares
+section: restricted-stock-and-restricted-stock-units-rsus
+
+Restricted stock: basis, and start of the holding period
+
+???
+
+**Basis:** the amount paid plus the ordinary income reported.
+
+**Holding period:** starts when the income is recognized, at **vesting**, or at **grant** with an 83(b) election.
+
 ## section-83b-forfeiture
 title: Forfeiting stock after an 83(b) election
 section: restricted-stock-and-restricted-stock-units-rsus
@@ -154,6 +209,33 @@ It is the **full discount at purchase**: the value at purchase minus the price p
 
 The employer deducts the ordinary income. It gets no deduction on a qualifying sale.
 
+## amt-formula
+title: Steps to the AMT
+section: the-computation
+
+AMT formula, starting from regular taxable income
+
+???
+
+1. Plus or minus **adjustments**, plus **preferences** = AMTI
+2. Less the **exemption**
+3. Times 26% and 28% = **tentative minimum tax**
+4. Less **regular tax** = AMT, if positive
+
+## amt-owed
+title: Computing the AMT
+section: the-computation
+
+Single: AMTI \$300,000, all ordinary income, exemption \$90,000, AMT rate 26%, regular tax \$45,000.
+
+AMT owed?
+
+???
+
+**\$9,600.** Tentative minimum tax is 26% × \$210,000 = \$54,600, less regular tax of \$45,000.
+
+The total tax is \$54,600: the regular tax plus the AMT.
+
 ## amt-exemption-phase-out
 title: AMT exemption phase-out
 section: the-computation
@@ -183,6 +265,18 @@ Four common AMT add-backs besides depreciation
 
 Depreciation can go either way: its adjustment turns negative in later years.
 
+## amti-computation
+title: From taxable income to AMTI
+section: common-adjustments-and-preferences
+
+Taxable income \$200,000 after itemizing \$30,000 of state taxes. ISO bargain element \$40,000, private activity bond interest \$5,000.
+
+AMTI?
+
+???
+
+**\$275,000**, or \$200,000 + \$30,000 + \$40,000 + \$5,000.
+
 ## deferral-vs-exclusion-items
 title: AMT deferral vs. exclusion items
 section: the-minimum-tax-credit
@@ -194,6 +288,18 @@ AMT items that create a minimum tax credit
 **Deferral items** create the credit, because they change only when income is taxed: the ISO bargain element and depreciation.
 
 **Exclusion items** never do, because they never reverse: the standard deduction, state and local taxes, and private activity bond interest.
+
+## minimum-tax-credit-amount
+title: Size of the minimum tax credit
+section: the-minimum-tax-credit
+
+AMT paid \$12,000. Counting only the exclusion items, it would have been \$3,000.
+
+Minimum tax credit?
+
+???
+
+**\$9,000.** The credit is the actual AMT less the AMT that exclusion items alone would have caused. The \$3,000 is never recovered.
 
 ## minimum-tax-credit-limit
 title: Using the minimum tax credit
@@ -251,35 +357,19 @@ Child's income on a parent's return: kinds allowed
 
 The cost is a higher **parent's AGI**, which can shrink AGI-based deductions and credits and add to the net investment income tax.
 
-## below-market-loan-transfer
-title: Deemed transfer on a below-market loan
-section: imputed-interest-on-below-market-loans
+## avoiding-the-kiddie-tax
+title: Investments that suit a child
+section: tax-on-a-childs-unearned-income-kiddie-tax
 
-Below-market loans: deemed transfer by type of loan
-
-???
-
-| Loan | Deemed transfer |
-|---|---|
-| Parent to child | Gift |
-| Employer to employee | Compensation |
-| Corporation to shareholder | Dividend, to the extent of E&P |
-
-The borrower is then treated as paying it back as interest, so the lender always has interest income.
-
-## shareholder-loan-imputed-interest
-title: Interest-free loan to a shareholder
-section: imputed-interest-on-below-market-loans
-
-Grizzly Inc. (C corp, ample E&P) lends a shareholder \$200,000 interest-free, on demand. Applicable federal rate 5%.
-
-Grizzly reports what?
+Investments for a child that avoid the kiddie tax
 
 ???
 
-**\$10,000 of interest income and no deduction**, because the deemed transfer to the shareholder is a dividend.
+- **Growth stock** that will not be sold until the child is older
+- **Tax-exempt bonds**
+- Accounts that defer income, such as a **529 plan**
 
-Had the borrower been an employee who is not a shareholder, Grizzly would deduct \$10,000 of compensation, which offsets the interest income.
+The tax reaches only current unearned income.
 
 ## feie-tests
 title: Qualifying for the foreign income exclusion
@@ -294,6 +384,18 @@ A **tax home** in a foreign country, and either:
 - **Bona fide residence:** for an uninterrupted period that includes an entire tax year, or
 - **Physical presence:** at least **330 full days** in a foreign country during any 12 consecutive months.
 
+## foreign-exclusion-vs-credit
+title: Two ways to avoid double tax abroad
+section: income-earned-outside-the-us
+
+U.S. citizen working abroad: earned income exclusion vs. foreign tax credit
+
+???
+
+Income from anywhere is taxable, but the citizen can **exclude** earned income up to a maximum or take a **credit** for foreign tax on it. No credit is allowed on excluded income.
+
+When the foreign tax rate is **higher** than the U.S. rate, the credit alone often eliminates the U.S. tax.
+
 ## feie-covered-income
 title: What the foreign income exclusion covers
 section: income-earned-outside-the-us
@@ -305,6 +407,20 @@ Foreign earned income exclusion: income covered
 **Earned income only**: wages, salaries, and self-employment income, not interest, dividends, or pensions.
 
 It is an income tax rule only, so **self-employment tax** is still due on excluded self-employment income, unless a totalization agreement gives relief.
+
+## feie-computation
+title: Income left after the exclusion
+section: income-earned-outside-the-us
+
+Abroad all year: \$150,000 salary, \$10,000 of interest. Maximum exclusion \$130,000, no housing amount.
+
+Income included on the U.S. return?
+
+???
+
+**\$30,000:** the \$20,000 of salary above the maximum, plus all \$10,000 of interest.
+
+It is taxed at the rates that apply above \$130,000, not at the lowest rates.
 
 ## feie-stacking-rule
 title: Stacking rule
@@ -330,14 +446,4 @@ Housing exclusion?
 
 **\$18,200.** Expenses count only up to \$39,000 (30%), less the \$20,800 base amount (16%).
 
-The limit applies **before** the base comes off.
-
-## foreign-housing-deduction
-title: Housing costs of the self-employed
-section: the-foreign-housing-exclusion
-
-Foreign housing amount: employee vs. self-employed
-
-???
-
-The **employee excludes** it from income. The **self-employed** taxpayer **deducts** it.
+The limit applies **before** the base comes off. A self-employed taxpayer deducts this amount instead of excluding it.

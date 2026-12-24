@@ -14,6 +14,31 @@ All of its modules read from and write to **one shared database**, so one entry 
 
 A weakness travels the same way: an unapproved price override in the sales module flows into revenue, receivables, and margin reports.
 
+## erp-vs-ais
+title: ERP system vs. AIS
+section: accounting-information-systems-ais
+
+ERP system vs. accounting information system (AIS)
+
+???
+
+- **ERP system:** an integrated platform that runs the organization's **core processes** (finance, purchasing, sales, HR, production) from one shared database.
+- **AIS:** the part that collects, records, stores, and processes **financial data**.
+
+An AIS may be a set of ERP modules or a standalone application.
+
+## master-data
+title: Master data
+section: master-data-controls
+
+Master data vs. transactions
+
+???
+
+**Master data** is the relatively **permanent** records about customers, vendors, employees, products, prices, and the chart of accounts. **Transactions** come and go, but each one draws on the master records.
+
+One changed master record can therefore affect every later transaction.
+
 ## master-data-segregation
 title: Vendor master data and fraud
 section: master-data-controls
@@ -156,6 +181,17 @@ Blockchain: why changing an old record is obvious
 
 Each block carries a **cryptographic hash of the block before it**, so changing an old record breaks the chain. The ledger is also shared across the participants (nodes) rather than held by one party.
 
+## public-vs-permissioned-blockchain
+title: Public vs. permissioned blockchain
+section: blockchain
+
+Public vs. permissioned blockchain
+
+???
+
+- **Public:** **anyone** can participate.
+- **Private or permissioned:** only **approved members** can.
+
 ## consensus-vs-smart-contract
 title: Consensus mechanism vs. smart contract
 section: blockchain
@@ -177,30 +213,6 @@ Does a shared blockchain replace Kodiak's own ledger?
 
 **No.** Kodiak still records its transactions in its general ledger. The blockchain is one more system that exchanges data with the ERP system through an interface, so ask whether its data is complete and accurate, whether it reconciles to the ledger, and who controls the private keys.
 
-## suite-vs-best-of-breed
-title: Integrated suite vs. best-of-breed
-section: integrated-suites-and-best-of-breed-systems
-
-ERP suite to best-of-breed: gain, and two control needs
-
-???
-
-It gains stronger features in each area. It then needs:
-
-1. **More interface controls**, because every connection between applications is another interface.
-2. A decision on **which system holds the authoritative copy** of each master record, so the copies do not drift apart.
-
-## duplicate-edi-orders
-title: EDI orders processed twice
-section: electronic-data-interchange-edi
-
-EDI orders processed twice: two controls to catch it
-
-???
-
-1. A **duplicate check** that rejects a second order with the same customer purchase order number.
-2. Comparing the **daily count** of orders received with the count the customer reports sending.
-
 ## processing-integrity-definition
 title: Processing integrity
 section: controls-over-processing-integrity
@@ -210,6 +222,26 @@ Processing integrity: five qualities
 ???
 
 Processing is **complete, valid, accurate, timely, and authorized** to meet the entity's objectives.
+
+## input-processing-output-controls
+title: Input, processing, output controls
+section: controls-over-processing-integrity
+
+Input, process, or output?
+
+(a) Run-to-run total
+
+(b) Distribution list
+
+(c) Validity check
+
+???
+
+(a) **Processing:** data is processed correctly and completely.
+
+(b) **Output:** results are complete and accurate and reach only authorized recipients.
+
+(c) **Input:** data entered is complete, accurate, and authorized.
 
 ## which-input-check
 title: Matching input checks to errors
@@ -228,6 +260,20 @@ Input check for each error?
 - 400 hours: **range (limit) check**.
 - Blank field: **completeness check**.
 - Mistyped number: **check digit**, which applies a formula to the number.
+
+## batch-control-totals
+title: Three batch control totals
+section: controls-over-processing-integrity
+
+Record count vs. dollar total vs. hash total
+
+???
+
+Batch totals compared before and after processing:
+
+- **Record count:** the number of transactions.
+- **Dollar total:** the sum of the amounts.
+- **Hash total:** the sum of a field with **no meaning as a total**, such as vendor numbers.
 
 ## hash-total
 title: Hash total
@@ -258,6 +304,22 @@ Processing integrity criteria PI1.1 to PI1.5: five areas
 5. **Storage** of inputs, items in processing, and outputs.
 
 They apply on top of the common criteria.
+
+## processing-integrity-findings
+title: Processing integrity findings
+section: processing-integrity-in-a-soc-2-engagement
+
+Deficiency or deviation?
+
+(a) Feed has no reconciliation
+
+(b) Batch skipped its review
+
+???
+
+(a) **Design deficiency:** no control exists over the feed, so the criterion could not be met.
+
+(b) **Operating deviation:** the review is suitably designed but was not performed as designed.
 
 ## run-to-run-total
 title: Mismatch between two payroll runs
@@ -293,28 +355,6 @@ Payroll register on a shared printer: which control is weak?
 
 An **output control**: output must reach only authorized recipients. Deliver the register through an access-controlled folder or portal, with a distribution list and a log of who received it.
 
-## order-for-a-discontinued-product
-title: Order for a discontinued product
-section: controls-over-processing-integrity
-
-Order accepted for a removed product: missing input control
-
-???
-
-A **validity check**. The system would confirm that the product code exists in the current product master file and reject the order if it does not.
-
-## skipped-second-approval
-title: Second approval skipped
-section: reconciling-actual-processes-to-documented-procedures
-
-Required second approval over \$10,000 is routinely skipped for long-standing vendors.
-
-Design deficiency or operating deviation?
-
-???
-
-An **operating deviation**. The documented control is suitably designed, but it is not being performed consistently.
-
 ## rpa-suitable-tasks
 title: Tasks suited to RPA
 section: improving-the-performance-of-an-ais
@@ -339,21 +379,6 @@ RPA bot: three controls of its own
 2. **Monitoring** of its output.
 3. **Least-privilege access** for its credentials: a bot that matches invoices should not be able to approve payments.
 
-## rpa-hours-saved
-title: Hours saved by a bot
-section: improving-the-performance-of-an-ais
-
-Clerks match 3,000 invoices a month, 4 minutes each. A bot would match 85% of them.
-
-Clerk hours saved a month?
-
-???
-
-**170 hours.**
-
-- Now: 3,000 × 4 = 12,000 minutes, or 200 hours.
-- After: 3,000 × 15% = 450 invoices × 4 = 1,800 minutes, or 30 hours.
-
 ## outsourcing-responsibility
 title: Outsourcing a process
 section: improving-the-performance-of-an-ais
@@ -366,14 +391,3 @@ Bear outsources payroll: who is responsible, and two duties?
 
 1. Get the provider's **SOC report** to understand the provider's controls.
 2. Perform the **complementary user entity controls** the report assumes.
-
-## bot-after-a-format-change
-title: Bank reconciliation bot that fails
-section: improving-the-performance-of-an-ais
-
-Bank format change, bot errors missed all quarter: two failed controls
-
-???
-
-1. **Change management:** a change to a system the bot depends on should trigger review and testing of the bot.
-2. **Monitoring:** someone should check the bot's output, so errors are caught quickly.

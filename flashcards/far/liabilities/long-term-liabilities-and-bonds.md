@@ -20,18 +20,6 @@ Cr. Notes payable[l] 121,000
 
 Year 1 interest expense is \$100,000 × 10% = **\$10,000**, credited to the discount.
 
-## note-issued-for-property
-title: Note issued for property
-section: noninterest-bearing-notes
-
-Noninterest-bearing note issued for a machine: amount recorded
-
-???
-
-At the **fair value of the machine** or the **market value of the note**, whichever is more clearly determinable. A cash price for the asset is usually the clearer measure.
-
-Only when neither can be determined does the buyer impute an interest rate and use the note's present value.
-
 ## installment-note-current-portion
 title: Installment note current portion
 section: installment-notes
@@ -86,6 +74,41 @@ Interest payment, periods, and discount rate for pricing?
 
 Price = present value of the \$1,000,000 face + present value of the \$30,000 payments. Both are discounted at the **market** rate, never the coupon rate.
 
+## bond-price-computation
+title: Computing a bond's issue price
+section: bond-pricing
+
+\$100,000 of five-year, 6% bonds, annual interest, 8% market rate. Factors: single sum 0.6806, annuity 3.9927.
+
+Issue price?
+
+???
+
+**\$92,016:**
+
+- Face: \$100,000 × 0.6806 = \$68,060
+- Interest: \$6,000 × 3.9927 = \$23,956
+
+The cash interest uses the **stated** rate; the factors use the **market** rate.
+
+## bonds-issued-at-103
+title: Entry for bonds issued at 103
+section: bond-pricing
+
+\$500,000 of bonds issued at 103.
+
+Entry?
+
+???
+
+```journal
+Dr. Cash[a] 515,000
+Cr. Bonds payable[l] 500,000
+Cr. Premium on bonds payable[l] 15,000
+```
+
+A price quote is a percentage of face value. The premium is **added** to face in the carrying amount.
+
 ## debt-issue-costs
 title: Debt issue costs
 section: carrying-value-and-issue-costs
@@ -116,6 +139,22 @@ Year 1 interest expense and ending carrying amount?
 2. Cash interest: \$500,000 × 6% = \$30,000.
 3. Discount amortized: \$6,800, added to the carrying amount.
 
+## premium-bond-first-year
+title: Effective interest on a premium bond
+section: amortizing-a-discount-or-premium
+
+\$500,000 of 8% bonds, carrying amount \$520,000 at a 7% market rate, annual interest.
+
+Year 1 interest expense and ending carrying amount?
+
+???
+
+**\$36,400 and \$516,400.**
+
+1. Interest expense: \$520,000 × 7% = \$36,400.
+2. Cash interest: \$500,000 × 8% = \$40,000.
+3. Premium amortized: \$3,600, **subtracted** from the carrying amount.
+
 ## interest-expense-direction
 title: Direction of interest expense
 section: amortizing-a-discount-or-premium
@@ -139,6 +178,56 @@ Straight-line bond amortization: when allowed?
 
 Only when the results are **not materially different** from the effective interest method, which GAAP otherwise requires.
 
+## discount-bond-interest-entry
+title: Semiannual interest on discount bonds
+section: amortizing-a-discount-or-premium
+
+\$400,000 of 6% bonds issued for \$380,000 to yield 7%, semiannual interest.
+
+First interest entry?
+
+???
+
+Expense is \$380,000 × 3.5%, and cash is \$400,000 × 3%:
+
+```journal
+Dr. Interest expense[x] 13,300
+Cr. Discount on bonds payable[cl] 1,300
+Cr. Cash[a] 12,000
+```
+
+Halve both rates for semiannual interest.
+
+## second-period-interest
+title: Interest expense in the second period
+section: amortizing-a-discount-or-premium
+
+\$200,000 of 8% bonds issued for \$190,000 to yield 10%, semiannual interest.
+
+Interest expense, second six months?
+
+???
+
+**\$9,575**, on the updated carrying amount:
+
+1. First six months: \$190,000 × 5% = \$9,500, less \$8,000 cash = \$1,500 amortized.
+2. New carrying amount: \$191,500.
+3. Second six months: \$191,500 × 5%.
+
+## straight-line-interest-expense
+title: Interest expense under straight-line
+section: amortizing-a-discount-or-premium
+
+\$100,000 of 10-year, 6% bonds issued at 96. Straight-line amortization.
+
+Annual interest expense?
+
+???
+
+**\$6,400**: \$6,000 of cash interest + \$400 of discount (\$4,000 ÷ 10).
+
+A discount adds to interest expense. A premium reduces it.
+
 ## detachable-warrants
 title: Detachable warrants
 section: bonds-issued-with-detachable-warrants
@@ -157,16 +246,6 @@ Dr. Discount on bonds payable[cl] 31,000
 Cr. Bonds payable[l] 1,000,000
 Cr. Additional paid-in capital, warrants[e] 51,000
 ```
-
-## nondetachable-warrants
-title: Nondetachable warrants
-section: bonds-issued-with-detachable-warrants
-
-Bonds with **nondetachable** warrants: recording proceeds
-
-???
-
-**All as debt**, with nothing allocated to equity. The holder must surrender the bonds to exercise the warrants, so the two cannot be held apart, and the bonds are treated like convertible bonds.
 
 ## bonds-between-interest-dates
 title: Bonds between interest dates
@@ -187,6 +266,25 @@ Cr. Interest payable[l] 6,000
 ```
 
 On July 1, the issuer pays the full \$12,000, but only \$6,000 is interest expense.
+
+## bond-interest-year-end-accrual
+title: Accruing bond interest at year-end
+section: year-end-accrual
+
+\$600,000 of 6% bonds issued at par. Interest paid March 1 and September 1.
+
+December 31 entry?
+
+???
+
+Four months, September through December: \$600,000 × 6% × 4/12.
+
+```journal
+Dr. Interest expense[x] 12,000
+Cr. Interest payable[l] 12,000
+```
+
+With a discount or premium, also record four months of amortization.
 
 ## covenant-compliance
 title: Covenant compliance
@@ -212,6 +310,34 @@ Covenant violation makes debt current: two exceptions
 
 1. **Waiver:** before the statements are issued (or available to be issued), the lender waives or loses its right to demand repayment for **more than one year** from the balance sheet date.
 2. **Grace period:** the agreement gives the borrower time to cure the violation, and it is **probable** that it will do so within that period.
+
+## two-covenants
+title: Testing two covenants
+section: debt-covenants
+
+Current assets \$600,000, current liabilities \$500,000, total debt \$1,500,000, equity \$1,000,000.
+
+Current ratio 1.5 or more, debt-to-equity 2.0 or less?
+
+???
+
+- **Current ratio: violated.** \$600,000 ÷ \$500,000 = 1.2.
+- **Debt-to-equity: met.** \$1,500,000 ÷ \$1,000,000 = 1.5.
+
+One violation is enough for a technical default.
+
+## changed-debt-terms-order
+title: Two questions when debt terms change
+section: changing-the-terms-of-debt
+
+Debt terms change: two questions, in order
+
+???
+
+1. Is it a **troubled debt restructuring**: a debtor in financial difficulty, and a concession?
+2. If not, do the present values of the cash flows differ by **at least 10%**?
+   - Yes: **extinguishment**, with a gain or loss now
+   - No: **modification**, with no gain or loss
 
 ## tdr-two-elements
 title: Two elements of a TDR
@@ -272,18 +398,6 @@ Debtor's gain?
 
 The payments are not discounted. The note goes on the books at \$286,000, and later payments only reduce it.
 
-## tdr-combination
-title: TDR combination
-section: combination-of-types
-
-TDR with land and new terms: land cuts debt by how much, with a TDR gain?
-
-???
-
-By the land's **fair value**, and **no**. That step produces only the ordinary gain or loss on disposing of the land.
-
-Then compare the remaining carrying amount with the total undiscounted future payments. A gain on restructuring arises only if the carrying amount is greater.
-
 ## ten-percent-test
 title: Extinguishment or modification of debt
 section: modification-or-extinguishment
@@ -307,6 +421,20 @@ Lender and third-party costs: extinguishment vs. modification
 | **Lender fees** | Included in the gain or loss | Amortized to interest expense |
 | **Third-party costs** | Issue costs of the new debt | Expensed as incurred |
 
+## ten-percent-computation
+title: Applying the 10% test
+section: modification-or-extinguishment
+
+New note terms, not a TDR. Present value at the original rate: old cash flows \$1,000,000, new \$930,000.
+
+Accounting?
+
+???
+
+**A modification**, because 7% is under 10%.
+
+Keep the carrying amount, recognize **no gain**, and apply a new effective rate from now on.
+
 ## early-extinguishment-loss
 title: Retiring bonds early
 section: extinguishment-of-debt
@@ -328,6 +456,20 @@ Cr. Cash[a] 404,000
 ```
 
 The loss is part of income from continuing operations.
+
+## extinguishment-gain
+title: Buying back premium bonds
+section: extinguishment-of-debt
+
+\$100,000 of bonds, unamortized premium \$5,000, bought back at 98.
+
+Gain or loss?
+
+???
+
+**\$7,000 gain.** The carrying amount is \$105,000, and the price is \$98,000.
+
+Paying **less** than the carrying amount is a gain; paying more is a loss.
 
 ## retirement-accrued-interest
 title: Accrued interest at retirement
@@ -355,17 +497,6 @@ Gain or loss?
 
 Only the retired part's share of the discount comes off. The other \$30,000 continues to be amortized.
 
-## liability-derecognition
-title: Liability derecognition
-section: in-substance-defeasance
-
-Liability extinguished: two ways
-
-???
-
-1. The debtor **pays the creditor** and is relieved of the obligation. Buying back its own bonds counts, even if it holds them as treasury bonds.
-2. The debtor is **legally released** from being the primary obligor, by the creditor or by a court.
-
 ## in-substance-defeasance
 title: In-substance defeasance
 section: in-substance-defeasance
@@ -375,6 +506,18 @@ In-substance defeasance of Polar's bonds: balance sheet effect
 ???
 
 **Both stay on Polar's balance sheet**, and no gain or loss is recognized. The bondholders have neither been paid nor released Polar, so an in-substance defeasance does not extinguish the debt.
+
+## equity-share-of-bond-proceeds
+title: Bond proceeds recorded in equity
+section: convertible-bonds-and-induced-conversions
+
+Detachable warrants vs. convertible bonds: are proceeds split between debt and equity?
+
+???
+
+**Detachable warrants: yes**, by relative fair value, because the warrants can be traded on their own.
+
+**Convertible bonds: no.** Generally all of the proceeds are a liability. **Nondetachable** warrants are treated the same way.
 
 ## bond-conversion
 title: Bond conversion
@@ -408,15 +551,3 @@ Induced conversion expense?
 **\$60,000**, the fair value of the extra shares only: 500 × 3 × \$40.
 
 Fair value is measured on the date the holder **accepts** the offer.
-
-## induced-conversion-qualification
-title: Induced conversion qualification
-section: convertible-bonds-and-induced-conversions
-
-Induced conversion: what must the offer give?
-
-???
-
-At least the consideration, in **form and amount**, issuable under the **existing conversion privileges**, tested on the date the holder accepts.
-
-A settlement that fails the test is accounted for as a debt extinguishment.

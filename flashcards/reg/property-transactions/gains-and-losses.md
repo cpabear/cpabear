@@ -28,11 +28,23 @@ Capital asset: inventory, work van, artist's own painting, personal car?
 
 Inventory, depreciable business property, and creative works held by their creator are all excluded.
 
+## section-1231-property
+title: Section 1231 property
+section: assets-that-are-not-capital
+
+Section 1231 property
+
+???
+
+**Depreciable property and real property** used in a trade or business and held **more than one year**, such as equipment or a warehouse.
+
+It is **not** a capital asset. Inventory is neither one: it is ordinary income property.
+
 ## section-1231-character
 title: Net Section 1231 gain or loss
 section: assets-that-are-not-capital
 
-Net Section 1231 gain vs. net loss
+Net Section 1231 gain vs. net Section 1231 loss: character
 
 ???
 
@@ -47,21 +59,9 @@ Worthless loan to a friend: character of loss
 
 ???
 
-A **short-term capital loss**, however long the loan was outstanding, deducted in the year the debt becomes completely worthless.
+A **short-term capital loss**, however long the loan was outstanding, in the year the debt becomes **completely** worthless.
 
-A nonbusiness debt that is only partly worthless gives no deduction. A business bad debt is an ordinary loss and can be deducted even when partly worthless.
-
-## bad-debt-needs-basis
-title: Bad debt for unpaid fees
-section: nonbusiness-bad-debts
-
-Cash-method consultant bills \$8,000 and is never paid.
-
-Bad debt deduction?
-
-???
-
-**\$0.** The lender must have **basis** in the debt. A cash-method taxpayer never included the unpaid fee in income, so there is nothing to deduct.
+A business bad debt is an ordinary loss, even when partly worthless. Either way, the lender must have basis, so fees a cash-method taxpayer was never paid do not count.
 
 ## one-year-holding-period
 title: Counting the holding period
@@ -72,6 +72,18 @@ Bought June 10, Year 1; sold June 10, Year 2: short- or long-term?
 ???
 
 **Short-term.** The holding period begins the day after acquisition and includes the day of sale, so the stock was held for exactly one year. Long-term means **more than** one year.
+
+## taxable-digital-asset-events
+title: Taxable uses of a digital asset
+section: digital-assets
+
+Digital asset: buy, hold, swap for another, spend, move to own wallet: which are taxable?
+
+???
+
+**Swapping it and spending it**, along with selling it for cash. Each is a disposition that triggers gain or loss.
+
+Buying with dollars, holding, and moving between one's own wallets are not taxable. No like-kind treatment applies.
 
 ## spending-a-digital-asset
 title: Paying with cryptocurrency
@@ -86,19 +98,6 @@ What is reported?
 **A \$1,200 long-term capital gain.** Using a digital asset to pay for goods is a taxable disposition, just like selling it or exchanging it for another asset. For tax, it is property, not currency, and a capital asset when held as an investment.
 
 The amount realized is the value of the laptop.
-
-## digital-asset-reporting
-title: Reporting a digital asset sale
-section: digital-assets
-
-Digital asset sale forms: broker vs. investor
-
-???
-
-- **Broker:** Form 1099-DA.
-- **Investor:** Form 8949, with totals carried to Schedule D, whether or not a Form 1099-DA was received.
-
-Form 1040 also asks every filer whether they received or disposed of any digital asset during the year.
 
 ## bitcoin-wash-sale
 title: Selling and rebuying bitcoin
@@ -121,34 +120,6 @@ Long-term gains taxed at a maximum of 25% vs. 28%
 - **25%:** unrecaptured §1250 gain, the part of a gain on depreciable real estate that reflects straight-line depreciation.
 - **28%:** gains on collectibles (art, antiques, coins, stamps, collectible NFTs) and the taxable part of gain on qualified small business stock.
 
-## qsbs-exclusion
-title: Qualified small business stock exclusion
-section: rates
-
-QSBS acquired after July 4, 2025: exclusion at 3, 4, 5 years
-
-???
-
-**50% after 3 years, 75% after 4, and 100% after 5.** The exclusion is capped per issuing corporation, and the taxable part of a partial exclusion is taxed at up to 28%.
-
-Older stock, acquired after September 27, 2010 and before July 5, 2025, must be held more than 5 years to qualify.
-
-## short-term-loss-netting-order
-title: Order for a net short-term loss
-section: netting-gains-and-losses
-
-Net short-term capital loss: netting order
-
-???
-
-The most heavily taxed gains first:
-
-1. The **28%** group
-2. The **25%** group
-3. The **0/15/20%** group
-
-The \$3,000 deduction against ordinary income comes only after all netting is finished.
-
 ## netting-computation
 title: Netting computation
 section: netting-gains-and-losses
@@ -159,35 +130,11 @@ Gain left, and its rate?
 
 ???
 
-**An \$8,000 net long-term gain at 0%, 15%, or 20%.** The loss first absorbs the whole \$18,000 collectibles gain, which would be taxed at up to 28%. The other \$12,000 reduces the stock gain.
+**An \$8,000 net long-term gain at 0%, 15%, or 20%.** A net short-term loss offsets the most heavily taxed gains first:
 
-## capital-loss-limit
-title: Individual capital loss limit
-section: the-3000-loss-limit-and-carryforwards
-
-Single: \$4,000 short-term capital gain, \$15,000 long-term capital loss.
-
-Deducted, and carried forward?
-
-???
-
-**\$3,000 is deducted, and an \$8,000 long-term loss carries forward.** The net loss is \$11,000.
-
-The limit is \$1,500 for married filing separately. The carryforward never expires and keeps its character.
-
-## both-groups-loss-carryforward
-title: Carryforward when both groups have losses
-section: which-losses-carry-forward
-
-Net capital losses: \$1,000 short-term, \$10,000 long-term. Individual deducts \$3,000.
-
-Carryforward?
-
-???
-
-**An \$8,000 long-term loss and no short-term loss.** The deduction uses the short-term loss first (\$1,000), then \$2,000 of the long-term loss.
-
-Next year, a long-term carryforward is netted in the 28% group first.
+1. **28% group** (collectibles): \$18,000 absorbed
+2. **25% group** (unrecaptured §1250 gain): none here
+3. **0/15/20% group:** the other \$12,000
 
 ## worthless-securities
 title: Worthless stock
@@ -256,20 +203,6 @@ Gain equal to the **depreciation claimed cannot be excluded**. It is taxed as un
 
 The rest of the gain is not split between the office and the home, so it can still be excluded.
 
-## nonqualified-use
-title: Vacation home turned main home
-section: depreciation-and-nonqualified-use
-
-Single: vacation home 3 years, then main home 7, all after 2008. Gain \$200,000, no depreciation.
-
-Taxed gain?
-
-???
-
-**\$60,000.** Gain is allocated by time to nonqualified use before the move-in: \$200,000 × 3 ÷ 10. The other \$140,000 is excluded.
-
-Renting out a former home within the 5 years before the sale does not count as nonqualified use.
-
 ## wash-sale-window
 title: Wash sale window
 section: wash-sales
@@ -286,13 +219,13 @@ The loss is disallowed but generally not gone: it is added to the basis of the r
 title: Family members under the loss rule
 section: related-party-losses-267
 
-Related party loss: brother, cousin, mother-in-law, grandchild?
+Loss on a sale to a brother, cousin, mother-in-law, grandchild: which are disallowed?
 
 ???
 
-**The sales to the brother and the grandchild.** Related family members are a spouse, brothers and sisters, ancestors, and lineal descendants.
+**The sales to the brother and the grandchild.** Related parties are a spouse, siblings, ancestors, and lineal descendants, plus a **corporation more than 50% owned** by the seller.
 
-In-laws, aunts, uncles, nieces, nephews, and cousins are not on the list.
+In-laws, aunts, uncles, nieces, nephews, and cousins are not.
 
 ## related-party-later-sale
 title: Resale after a related party loss

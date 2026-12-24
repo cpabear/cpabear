@@ -2,6 +2,21 @@
 chapter: reg-ethics-and-responsibilities-in-tax-practice
 ---
 
+## practice-before-irs
+title: Practice before the IRS
+section: who-may-practice
+
+Practice before the IRS
+
+???
+
+Every matter connected with a **presentation to the IRS**:
+
+- Preparing and filing documents
+- Corresponding with the IRS
+- Giving written advice that could affect a filing
+- Representing a client at conferences, hearings, and meetings
+
 ## unlimited-representation
 title: Unlimited practice before the IRS
 section: who-may-practice
@@ -30,13 +45,23 @@ A paid preparer without the program may not represent clients at all.
 title: Employee who represents a corporation
 section: limited-practice-without-enrollment
 
-Unlicensed full-time controller at Appeals: corporation? Shareholders?
+Full-time controller, not a CPA: represent the corporation at Appeals? Its shareholders?
 
 ???
 
 **The corporation, yes; its shareholders, no.** An officer or a regular full-time employee may represent the corporation, and is not limited to an examination.
 
 An outside bookkeeper paid by the hour would not qualify.
+
+## irs-information-request
+title: IRS request for client information
+section: duties-of-every-practitioner
+
+IRS lawfully requests client records: practitioner's duty
+
+???
+
+**Provide them promptly**, unless the practitioner believes in good faith that the information is **privileged**.
 
 ## client-error-discovered
 title: Error on a client's prior return
@@ -62,6 +87,29 @@ Client's list of deductions: must the CPA verify it?
 
 The CPA must inquire when the information looks **incorrect, inconsistent, or incomplete**, such as a family vacation listed as a business expense.
 
+## competence-in-new-area
+title: Competence in an unfamiliar area
+section: duties-of-every-practitioner
+
+Circular 230: accepting work in an unfamiliar tax area
+
+???
+
+Allowed if the practitioner **becomes competent**, through study or by consulting someone who already is.
+
+Competence means the knowledge, skill, thoroughness, and preparation the matter requires.
+
+## when-conflict-exists
+title: Two kinds of conflict of interest
+section: conflicts-of-interest
+
+Circular 230: when a conflict of interest exists
+
+???
+
+1. Representing one client is **directly adverse** to another client, or
+2. There is a **significant risk** that the representation will be **materially limited** by the practitioner's own interests or duties to someone else.
+
 ## conflict-of-interest-conditions
 title: Going ahead despite a conflict
 section: conflicts-of-interest
@@ -83,6 +131,41 @@ Oral conflict consent: deadline for the writing
 ???
 
 Within a reasonable time, and **no later than 30 days** after the consent. The practitioner keeps it for at least **36 months after the engagement ends**.
+
+## advising-on-penalties
+title: Duty to warn about penalties
+section: return-positions-and-written-advice
+
+Risky return position: what Circular 230 requires telling the client
+
+???
+
+1. Any **penalties** reasonably likely to apply
+2. How **disclosure** could avoid them
+
+If the position lacks even a **reasonable basis**, the practitioner may not sign the return or recommend it.
+
+## written-advice-audit-odds
+title: Audit risk in written advice
+section: return-positions-and-written-advice
+
+May written tax advice weigh the chance of an audit?
+
+???
+
+**No.** The practitioner may not consider the chance that a return will not be audited or an issue not raised.
+
+The advice must rest on **reasonable assumptions** and consider **all relevant facts** the practitioner knows or should know.
+
+## contingent-fee-original-return
+title: Percentage fee on an original return
+section: fees-records-and-advertising
+
+Fee of 20% of the refund on an original Form 1040: allowed?
+
+???
+
+**No.** A fee that depends on the outcome of a matter before the IRS is a **contingent fee**, generally barred by Circular 230. Preparing an original return is not one of the exceptions.
 
 ## contingent-fee-exceptions
 title: When contingent fees are allowed
@@ -107,15 +190,20 @@ Circular 230, unpaid fee: records to return vs. withhold
 - **Return:** the client's own records needed to comply with federal tax obligations.
 - **Withhold:** the practitioner's own work product, such as a return it prepared but has not delivered.
 
-## records-kept-under-state-law
-title: Keeping records under state law
+If state law lets the CPA keep client records, only those that must be attached to the return go back, with access to the rest.
+
+## enrolled-agent-advertising
+title: How an enrolled agent may advertise
 section: fees-records-and-advertising
 
-State law lets CPA keep client's records: Circular 230 duty
+Enrolled agent's advertising: two things it may not say
 
 ???
 
-Return the records the client must **attach to its return**, and give the client **reasonable access** to review and copy the rest.
+1. That the agent is **"certified"**
+2. Anything implying **employment by the IRS**
+
+"Enrolled to represent taxpayers before the Internal Revenue Service" is allowed.
 
 ## published-fee-commitment
 title: Honoring a published fee
@@ -133,13 +221,27 @@ Must the firm honor it?
 title: Best practices vs. compliance procedures
 section: procedures-to-ensure-compliance
 
-Circular 230 discipline: ignoring best practices or lacking procedures?
+Best practices vs. compliance procedures: which failure brings discipline?
 
 ???
 
 **The failure to adopt procedures**, when people in the firm engage in a **pattern or practice** of noncompliance. The leader can be disciplined for violations others committed.
 
 Best practices are aspirations, so failing to follow them does not, by itself, lead to discipline.
+
+## disreputable-conduct
+title: Disreputable conduct
+section: sanctions
+
+Disreputable conduct under Circular 230: five examples
+
+???
+
+1. **Conviction** of a federal tax crime or a crime of dishonesty
+2. Giving **false information** to the IRS
+3. **Misappropriating** a client's tax money
+4. Willfully **not filing one's own return**
+5. **Suspension or disbarment** as a CPA or attorney
 
 ## opr-sanctions
 title: Circular 230 sanctions
@@ -240,6 +342,19 @@ Preparer penalty?
 
 It does not apply if the preparer shows reasonable cause and good faith.
 
+## two-understatement-penalties
+title: Two penalties for an understatement
+section: willful-or-reckless-conduct-6694b
+
+Preparer penalty: unreasonable position vs. willful or reckless
+
+???
+
+- **Unreasonable position:** the greater of **\$1,000** or **50%** of the income from the return
+- **Willful or reckless conduct:** the greater of **\$5,000** or **75%** of that income
+
+They do not stack: the second is reduced by the first.
+
 ## willful-reckless-penalty
 title: Penalty for willful or reckless conduct
 section: willful-or-reckless-conduct-6694b
@@ -251,6 +366,21 @@ Added willful penalty?
 ???
 
 **\$2,000.** The willful or reckless conduct penalty is the greater of \$5,000 or 75% of the income from the return: 75% × \$8,000 = \$6,000. It is reduced by the \$4,000 already paid for the same position.
+
+## penalties-without-understatement
+title: Penalties with no understatement
+section: compliance-failures-6695
+
+Preparer penalties even if the tax is right: six failures
+
+???
+
+1. No copy of the return to the taxpayer
+2. No signature
+3. No PTIN
+4. No copy or list of returns kept for **3 years**
+5. Endorsing a client's refund check
+6. No due diligence for the covered credits or head of household
 
 ## refund-check
 title: Client's refund check
@@ -276,6 +406,19 @@ Paid preparer due diligence: four triggers
 4. **Head of household** status
 
 The child and dependent care credit is not on the list.
+
+## due-diligence-requirements
+title: Steps in preparer due diligence
+section: due-diligence-for-credits-and-head-of-household-status
+
+Paid preparer due diligence: four requirements
+
+???
+
+1. **Form 8867**, submitted with the return
+2. **Computation** worksheet for each credit
+3. **Knowledge:** reasonable inquiries when facts look wrong, documented at the time
+4. **Records** kept for 3 years
 
 ## due-diligence-penalty-count
 title: Counting due diligence penalties
@@ -310,18 +453,6 @@ Unauthorized disclosure by a preparer: penalties
 
 - **Civil:** \$250 per disclosure, up to \$10,000 a year.
 - **Criminal:** a knowing or reckless disclosure is a **misdemeanor**, with a fine of up to \$1,000, up to 1 year in prison, or both.
-
-## preparer-injunction
-title: Injunction against a preparer
-section: injunctions-and-criminal-prosecution
-
-When a court can bar a preparer entirely
-
-???
-
-When the preparer has engaged in the improper conduct **continually or repeatedly**, and an order aimed at that conduct alone would **not be enough**.
-
-Covered conduct includes preparer penalty violations and guaranteeing a refund.
 
 ## aiding-false-return-felony
 title: Helping prepare a false return

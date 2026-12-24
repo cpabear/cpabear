@@ -26,6 +26,19 @@ When a transfer is a completed gift
 
 When the donor **gives up dominion and control** over the property. A transfer the donor can still revoke is not yet a gift.
 
+## transfers-that-are-not-gifts
+title: Transfers outside the gift tax
+section: tuition-and-medical-payments
+
+Four transfers that are not taxable gifts, whatever the amount
+
+???
+
+1. **Tuition** paid directly to the school
+2. **Medical bills** paid directly to the provider
+3. Contributions to a **political organization**
+4. Transfers under a written **divorce agreement**, if the couple divorces within the 3-year window
+
 ## form-709-filing
 title: Who must file Form 709
 section: what-is-a-gift
@@ -85,16 +98,6 @@ Qualified disclaimer: when do the 9 months start?
 
 It starts with the **transfer that created the interest**, such as the donor's gift or the decedent's death. If the person was under 21 then, the 9 months run from the day the person **turns 21**.
 
-## disclaimer-by-a-spouse
-title: Disclaimer by a surviving spouse
-section: disclaimers-and-divorce-settlements
-
-Surviving spouse disclaims but gets trust income: qualified?
-
-???
-
-**Yes.** A surviving spouse is the exception: the spouse may still benefit from the disclaimed property, as long as the spouse does not direct where it goes. Anyone else who disclaims cannot benefit from it.
-
 ## divorce-transfers
 title: Transfers under a divorce settlement
 section: disclaimers-and-divorce-settlements
@@ -129,6 +132,32 @@ Crummey power
 
 A beneficiary's **temporary right to withdraw each contribution** to the trust. It makes the contribution a present interest, so it qualifies for the annual exclusion.
 
+## five-year-529-gift
+title: Large 529 contributions
+section: the-annual-exclusion
+
+Large 529 contribution: gift tax election
+
+???
+
+The donor can spread it over **5 years**, using 5 years of annual exclusions at once.
+
+With a \$20,000 exclusion, one donor can put \$100,000 into one child's account with no taxable gift.
+
+## gifts-to-minors-methods
+title: Annual exclusion for a minor
+section: gifts-to-minors
+
+Gift to a minor: three ways to get the annual exclusion
+
+???
+
+1. A **custodian** under the Uniform Transfers to Minors Act
+2. A trust that must pass to the child **at 21**
+3. A trust with a **withdrawal right** (Crummey power)
+
+A trust that pays out after 21, with no withdrawal right, is a future interest and gets no exclusion.
+
 ## minors-trust-requirements
 title: Trust for a minor
 section: gifts-to-minors
@@ -140,16 +169,6 @@ Trust for a minor: three terms for the annual exclusion
 1. The trustee may spend the property and its income for the child **before age 21**.
 2. Anything left passes to the child **at 21**.
 3. If the child dies before then, the property goes to the **child's estate** or as the child appoints.
-
-## trust-paying-out-after-21
-title: Trust that pays out at 30
-section: gifts-to-minors
-
-Trust pays all to child at 30, no withdrawal right: annual exclusion?
-
-???
-
-**No.** It is a **future interest**. A trust for a minor must pass to the child at 21, and there is no withdrawal right to make the gift a present interest.
 
 ## gift-splitting-rules
 title: Electing gift splitting
@@ -213,6 +232,30 @@ Life estate to a U.S. citizen spouse: marital deduction?
 
 It qualifies if the donor elects to treat it as **qualified terminable interest property (QTIP)**, so that it will be taxed in the donee spouse's estate.
 
+## charitable-gift-deduction
+title: Charitable gifts under two taxes
+section: charitable-deduction
+
+Charitable gift: gift tax deduction vs. income tax deduction
+
+???
+
+**Gift tax:** the full amount, with no percentage limit.
+
+**Income tax:** limited to a percentage of adjusted gross income.
+
+## unified-credit
+title: Credit and exclusion compared
+section: one-rate-schedule-one-credit
+
+Unified credit vs. basic exclusion amount
+
+???
+
+**Basic exclusion amount:** the taxable gifts and bequests, combined, that can pass free of tax.
+
+**Unified credit:** the **tax on that amount**. It is subtracted from gift tax first, and what is left from estate tax.
+
 ## cumulative-transfer-tax
 title: How gift and estate tax connect
 section: one-rate-schedule-one-credit
@@ -224,6 +267,18 @@ Lifetime taxable gifts: effect on estate tax
 They are **added to the taxable estate** as adjusted taxable gifts, credit is allowed for gift tax already paid, and the unified credit used against them is not available again.
 
 Gift and estate tax share one rate schedule, with a top rate of 40%, and one credit, equal to the tax on the basic exclusion amount.
+
+## estate-tax-with-lifetime-gifts
+title: Estate tax after lifetime gifts
+section: one-rate-schedule-one-credit
+
+Taxable estate \$13,000,000, adjusted taxable gifts \$4,500,000. Basic exclusion \$15,000,000, top rate 40%.
+
+Estate tax?
+
+???
+
+**\$1,000,000.** The tax base is \$13,000,000 + \$4,500,000 = \$17,500,000, which exceeds the exclusion by \$2,500,000, taxed at 40%.
 
 ## dsue-amount
 title: Portability of the unused exclusion
@@ -247,6 +302,20 @@ Portability election: how made?
 
 It is elected on a **timely estate tax return** for the deceased spouse. Only the **most recently deceased** spouse's unused amount counts, and the survivor uses it before the survivor's own exclusion.
 
+## taxable-gifts-formula
+title: Steps to taxable gifts
+section: taxable-gifts
+
+Taxable gifts formula
+
+???
+
+Total gifts at FMV, after any gift splitting
+
+- less **annual exclusions** (per donee, present interests only)
+- less the **marital deduction**
+- less the **charitable deduction**
+
 ## taxable-gifts-computation
 title: Computing taxable gifts
 section: taxable-gifts
@@ -260,6 +329,18 @@ Taxable gifts?
 **\$50,000**, all from the gift to the child (\$70,000 - \$20,000).
 
 The marital and charitable deductions, neither limited in amount, cover what the annual exclusion does not on the other two gifts. The tuition is not a gift, so it is left out from the start.
+
+## taxable-gifts-under-the-exclusion
+title: Taxable gifts below the exclusion
+section: gift-tax-owed
+
+First-ever taxable gifts: \$80,000. Basic exclusion \$15,000,000.
+
+Gift tax due? Return required?
+
+???
+
+**No tax, but Form 709 is required.** The gifts use up part of the donor's unified credit, which leaves less of it for later gifts and for the estate.
 
 ## gift-tax-owed
 title: Gift tax after prior gifts
@@ -290,6 +371,34 @@ $$
 $$
 
 Net appreciation is FMV less the donor's basis. The amount of the gift is FMV less the annual exclusion and any marital or charitable deduction.
+
+## gift-tax-added-to-basis
+title: Basis after gift tax is paid
+section: giving-appreciated-property
+
+Gift of stock: donor's basis \$400,000, FMV \$1,020,000. Annual exclusion \$20,000, gift tax paid \$400,000.
+
+Donee's basis?
+
+???
+
+**\$648,000.** The part of the gift tax due to appreciation is \$400,000 × \$620,000 ÷ \$1,000,000 = \$248,000, added to the \$400,000 carryover basis.
+
+The denominator is FMV less the annual exclusion.
+
+## gift-vs-inheritance-gain
+title: Sale after a gift or an inheritance
+section: giving-appreciated-property
+
+Stock: owner's basis \$50,000, FMV \$200,000 when transferred. Recipient sells for \$210,000, no transfer tax paid.
+
+Gain: by gift vs. by inheritance?
+
+???
+
+**Gift: \$160,000**, using the donor's \$50,000 basis.
+
+**Inheritance: \$10,000**, using the \$200,000 FMV at death. The built-in gain is never taxed.
 
 ## gift-vs-hold-until-death
 title: Giving now vs. holding until death
@@ -330,6 +439,20 @@ Estate over the exclusion, assets of equal value: which to give?
 The one with the **highest expected appreciation**. Each gift uses the same exclusion, because it is valued now, but all later growth stays out of the estate.
 
 Compare the estate tax saved with the income tax the donee will owe on built-in gain that a step-up at death would have erased.
+
+## estate-tax-saved-by-a-gift
+title: Estate tax saved by an early gift
+section: choosing-property-to-reduce-a-future-estate
+
+Estate well over the exclusion. \$400,000 asset given now would be worth \$1,400,000 at death.
+
+Estate tax saved, at 40%?
+
+???
+
+**\$400,000**, which is 40% of the \$1,000,000 of growth that leaves the estate.
+
+The gift still counts as an adjusted taxable gift, but only at its \$400,000 value on the gift date.
 
 ## minority-interest-discount
 title: Minority interest in a family business

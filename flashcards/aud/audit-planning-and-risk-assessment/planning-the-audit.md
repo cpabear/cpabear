@@ -27,6 +27,21 @@ Overall audit strategy vs. audit plan
 
 Both are documented, and both are updated as the audit progresses.
 
+## strategy-considerations
+title: What the audit strategy considers
+section: overall-audit-strategy
+
+Overall audit strategy: six things to consider
+
+???
+
+1. **Scope:** framework, industry rules, locations
+2. **Reporting objectives:** deadlines and key dates
+3. **Significant factors:** materiality, higher-risk areas, changes
+4. **Preliminary activities** and prior knowledge
+5. **Resources:** people, specialists, time
+6. **Work of others:** internal audit, specialists, other firms
+
 ## audit-plan-contents
 title: Contents of the audit plan
 section: audit-plan
@@ -141,15 +156,19 @@ Issuer audit: basis for attention to a location
 
 Locations that, alone or combined with others, present no reasonable possibility of material misstatement may be eliminated from further consideration.
 
-## small-location-large-transaction
-title: Unusual sale at a small branch
+## location-factors
+title: Factors in choosing locations
 section: locations-and-business-units-in-an-issuer-audit
 
-Small branch, unusual year-end sale: consider it?
+Issuer audit: five factors in choosing locations
 
 ???
 
-**Yes.** Significant transactions that are unusual in timing, size, or nature are a risk factor, so the auditor performs procedures on that sale despite the branch's size.
+1. Nature and amount of its assets, liabilities, and transactions, including **unusual ones**
+2. Its **materiality** and specific risks
+3. Risks it **shares** with other locations
+4. How **centralized** its records and processing are
+5. Its **control environment**, and how often the company monitors it
 
 ## current-vs-permanent-file
 title: Current file vs. permanent file
@@ -177,6 +196,19 @@ Nonissuer: transaction-only vs. balance-only assertions
 
 Completeness, accuracy, classification, and presentation apply to both. For balances, accuracy becomes accuracy, valuation, and allocation.
 
+## occurrence-vs-existence
+title: Occurrence vs. existence
+section: financial-statement-assertions
+
+Occurrence vs. existence
+
+???
+
+- **Occurrence** (transactions): recorded transactions and events actually **happened** and pertain to the entity.
+- **Existence** (balances): recorded assets, liabilities, and equity interests **exist**.
+
+Both guard against **overstatement**. Completeness guards against omission.
+
 ## pcaob-assertions
 title: PCAOB assertions
 section: financial-statement-assertions
@@ -202,6 +234,18 @@ Assertion: wrong year's sale, sold receivables, fake customer
 - Sale recorded in the wrong year: **cutoff**
 - Receivables the entity no longer owns: **rights and obligations**
 - Fictitious sale: **occurrence** (and existence, for the receivable)
+
+## match-balance-errors
+title: Matching more errors to assertions
+section: financial-statement-assertions
+
+Assertion: low credit loss allowance, unrecorded invoice, repair in equipment
+
+???
+
+- Allowance for credit losses too low: **accuracy, valuation, and allocation**
+- Supplier invoice never recorded: **completeness**
+- Repair expense recorded as equipment: **classification**
 
 ## disclosure-assertions
 title: Assertions about disclosures

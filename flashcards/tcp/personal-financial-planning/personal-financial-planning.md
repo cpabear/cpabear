@@ -2,6 +2,49 @@
 chapter: tcp-personal-financial-planning
 ---
 
+## traditional-vs-roth-ira
+title: Two kinds of IRA
+section: roth-ira
+
+Traditional IRA vs. Roth IRA
+
+???
+
+| | Traditional | Roth |
+|---|---|---|
+| Contribution | May be deductible | Never deductible |
+| Income limit to contribute | None | Yes |
+| Withdrawals | Ordinary income | Tax-free if qualified |
+| Lifetime RMDs | Yes | None |
+
+One combined limit covers both.
+
+## ira-deduction-phase-out
+title: Losing the IRA deduction
+section: traditional-ira
+
+Traditional IRA contribution: when not deductible
+
+???
+
+When the taxpayer **or the spouse** is covered by an **employer plan** and MAGI is above the phase-out range.
+
+The contribution is still allowed. It creates **basis**, which comes out tax-free later.
+
+## early-ira-withdrawal-exceptions
+title: Escaping the additional tax
+section: traditional-ira
+
+IRA withdrawal before 59½: three common exceptions to the 10% tax
+
+???
+
+1. **Disability**
+2. **Qualified higher education expenses** of the owner, spouse, child, or grandchild
+3. Up to **\$10,000 for a first home**
+
+They waive only the 10% additional tax. The withdrawal is still ordinary income.
+
 ## early-ira-withdrawal-exception
 title: Early IRA withdrawal for education
 section: traditional-ira
@@ -63,6 +106,20 @@ Accounts with no lifetime RMDs
 
 An employee who is **not a 5% owner** can generally wait until retiring from that employer, but only for **that employer's plan**. IRAs and former employers' plans get no such delay.
 
+## plan-loan-limit
+title: Borrowing from a 401(k)
+section: 401k-plans
+
+401(k) vested balance \$70,000, no other loans.
+
+Largest loan the plan may allow? From an IRA instead?
+
+???
+
+**\$35,000.** The limit is the lesser of \$50,000 or half the vested balance (or \$10,000, if half is less than that).
+
+**IRAs** cannot make loans.
+
 ## indirect-rollover-withholding
 title: Plan distribution paid to the employee
 section: rollovers-and-mandatory-withholding
@@ -123,6 +180,18 @@ SEP: who contributes, and yearly requirement
 
 **The employer alone.** Contributions are discretionary each year, but when made they must be the **same percentage of pay** for every eligible employee.
 
+## self-employed-sep-limit
+title: SEP contribution for an owner
+section: sep-and-simple-iras
+
+Sole proprietor: \$100,000 of net earnings after deducting half of self-employment tax.
+
+Largest SEP contribution?
+
+???
+
+**\$20,000.** The 25% limit for employees works out to **20%** for a self-employed owner, because the contribution itself reduces the owner's compensation.
+
 ## simple-ira-contributions
 title: Funding a SIMPLE IRA
 section: sep-and-simple-iras
@@ -162,6 +231,31 @@ Interest rate risk vs. reinvestment risk
 
 **Reinvestment risk:** cash flows must be reinvested at **lower** rates.
 
+## four-investment-risks
+title: Risks beyond interest rates
+section: types-of-investment-risk
+
+Market, credit, inflation, and liquidity risk
+
+???
+
+- **Market:** value falls with the overall market.
+- **Credit:** the issuer fails to pay interest or principal.
+- **Inflation:** returns do not keep pace with prices.
+- **Liquidity:** the investment cannot be sold quickly at a fair price.
+
+## stocks-vs-corporate-bonds
+title: Risk and tax by investment
+section: comparing-investments
+
+Stocks vs. corporate bonds: main risks, and tax on returns
+
+???
+
+**Stocks:** higher market risk. Qualified dividends and long-term gains are taxed at 0%, 15%, or 20%, and appreciation is not taxed until sale.
+
+**Corporate bonds:** interest rate and credit risk. Interest is ordinary income.
+
 ## state-tax-on-bonds
 title: Taxes on bond interest
 section: comparing-investments
@@ -193,6 +287,34 @@ Tax-equivalent yield, and better bond after tax?
 
 The 3.8% net investment income tax does not apply to tax-exempt interest, so it widens the gap for investors who owe it.
 
+## after-tax-return-with-niit
+title: After-tax return of a high earner
+section: return-on-investment-net-of-tax
+
+Corporate bond yielding 5%. 35% bracket, and the 3.8% net investment income tax applies in full. No state tax.
+
+After-tax return?
+
+???
+
+**3.06%**, or 5% × (1 - 0.388).
+
+A municipal bond yielding more than that is the better buy, because neither tax reaches its interest.
+
+## 529-qualified-expenses
+title: Tax-free uses of a 529 plan
+section: qualified-tuition-programs-529-plans
+
+529 plan: qualified expenses
+
+???
+
+**College:** tuition, fees, books, supplies, equipment, and computers, plus **room and board** if the student is enrolled at least half-time.
+
+**K-12:** up to \$20,000 a year from 2026.
+
+Contributions are not deductible on the federal return.
+
 ## nonqualified-529-distribution
 title: Nonqualified 529 distribution
 section: qualified-tuition-programs-529-plans
@@ -207,6 +329,18 @@ Tax result?
 
 The additional tax is waived to the extent of tax-free scholarships, and on the beneficiary's death or disability.
 
+## leftover-529-money
+title: Using up a 529 plan
+section: qualified-tuition-programs-529-plans
+
+529 money not needed for college: three uses without tax
+
+???
+
+1. Change the **beneficiary** to another family member.
+2. Roll it to an **ABLE account** for a beneficiary with a disability.
+3. Roll up to **\$35,000** in all to the beneficiary's **Roth IRA**, once the account is 15 years old and within the annual Roth limit.
+
 ## trump-account-vs-529
 title: Trump account vs. 529 plan
 section: trump-accounts
@@ -215,17 +349,9 @@ Saving for college: 529 plan vs. Trump account
 
 ???
 
-Qualified 529 withdrawals are **entirely tax-free**. Trump account withdrawals are **taxable except for basis**, which comes only from after-tax contributions, such as a parent's.
+**529 plan:** qualified withdrawals are entirely tax-free.
 
-## trump-account-withdrawals
-title: Money in a Trump account
-section: trump-accounts
-
-Trump account
-
-???
-
-It is a **traditional IRA for a child**, with no distributions before the **year the child turns 18**. It works more like early retirement savings than a college fund.
+**Trump account:** a traditional IRA for a child, with nothing out before the **year the child turns 18**. Withdrawals are then **taxable except for basis**, which comes only from after-tax contributions, such as a parent's.
 
 ## coordinate-529-aotc
 title: 529 plan with an education credit
@@ -241,19 +367,84 @@ Tax-free 529 amount?
 
 The same expenses cannot support both benefits.
 
-## savings-bond-exclusion
-title: Savings bond interest for education
-section: us-savings-bonds-for-education
+## aotc-vs-llc
+title: Two education credits
+section: coordinating-529-plans-with-education-credits
 
-Series EE bonds redeemed for \$10,000, \$4,000 of it interest. Dependent's tuition \$7,500, no phase-out.
-
-Interest excluded?
+American opportunity credit vs. lifetime learning credit
 
 ???
 
-**\$3,000**, or \$4,000 × \$7,500 ÷ \$10,000. The other \$1,000 is taxable.
+| | AOTC | LLC |
+|---|---|---|
+| Maximum | \$2,500 per student | \$2,000 per return |
+| Years | First 4 of college | Any |
+| Enrollment | At least half-time | Any course |
+| Refundable | 40% | No |
 
-Only **tuition and required fees** count, not room and board or books. The owner must have been at least 24 when the bonds were issued, so bonds bought in a child's name do not qualify.
+Both phase out over the same MAGI range.
+
+## student-loan-interest
+title: Deducting student loan interest
+section: student-loans
+
+Student loan interest deduction: limit, and who cannot claim it
+
+???
+
+Up to **\$2,500** a year, **above the line**, phased out at higher MAGI.
+
+Not available to a married taxpayer **filing separately** or to anyone who can be claimed as a **dependent**.
+
+## student-loan-help
+title: Loans paid or forgiven by others
+section: student-loans
+
+Student loan paid by an employer vs. forgiven by the lender: taxable?
+
+???
+
+**Employer:** tax-free up to an annual limit, under an educational assistance program.
+
+**Forgiven:** generally **taxable**. Exceptions include death, total and permanent disability, insolvency, and public service loan forgiveness.
+
+## scholarship-taxable-part
+title: Taxing a scholarship
+section: grants-and-scholarships
+
+Degree student: \$30,000 grant (\$22,000 for tuition and books, \$8,000 for room and board), plus \$5,000 for required teaching.
+
+Taxable amount?
+
+???
+
+**\$13,000.** Only amounts for tuition, required fees, books, supplies, and equipment are tax-free.
+
+Room, board, and travel are taxable, and so is pay for teaching or research the student must perform.
+
+## term-vs-whole-life
+title: Two kinds of life insurance
+section: life-insurance
+
+Term life vs. whole life
+
+???
+
+**Term:** coverage for a set period, lower premiums, no cash value.
+
+**Whole life:** lifetime coverage, higher premiums, and **cash value** that grows tax-deferred.
+
+## life-insurance-income-tax
+title: Income tax on a life policy
+section: life-insurance
+
+Life insurance: income tax on the death benefit, withdrawals, and policy loans
+
+???
+
+- **Death benefit:** generally tax-free.
+- **Withdrawals:** tax-free up to basis (premiums paid).
+- **Policy loans:** not taxable, unless the policy lapses with a loan outstanding.
 
 ## life-insurance-in-estate
 title: Life insurance and the gross estate
@@ -265,7 +456,7 @@ Life insurance: when in the insured's gross estate?
 
 When the insured held any **incidents of ownership**, such as the right to change the beneficiary or borrow against the policy, or when the **estate is the beneficiary**.
 
-Transferring the policy to the trust keeps the proceeds out if the insured **survives the transfer by three years**.
+Transferring the policy to an irrevocable trust keeps the proceeds out if the insured **survives the transfer by three years**.
 
 ## cash-withdrawal-ordering
 title: Withdrawals from insurance contracts
@@ -308,25 +499,17 @@ Transfer-for-value rule: four exempt buyers
 3. A partnership in which the insured is a partner
 4. A corporation in which the insured is a shareholder or officer
 
-## policy-sold-to-a-co-shareholder
-title: Policy sold to a co-shareholder
-section: selling-a-policy-the-transfer-for-value-rule
+## umbrella-vs-long-term-care
+title: What two policies cover
+section: umbrella-liability-policies
 
-Policy sold to a co-shareholder, not a partner: death benefit tax-free?
-
-???
-
-**No, not fully.** A **co-shareholder** of the insured is not an exempt buyer. The buyer excludes only the price paid plus later premiums, and the rest is ordinary income.
-
-## gift-of-a-life-insurance-policy
-title: Life insurance policy received by gift
-section: selling-a-policy-the-transfer-for-value-rule
-
-Gifted life policy: does the transfer-for-value rule apply?
+Umbrella policy vs. long-term care policy: risk covered
 
 ???
 
-**No.** A transfer in which the new owner takes the old owner's basis, such as a **gift**, is exempt from the rule.
+**Umbrella:** large liability claims, such as a lawsuit after an accident, **above the limits** of home and auto policies.
+
+**Long-term care:** nursing home, assisted living, and home care that health insurance and **Medicare do not** cover.
 
 ## deductible-insurance-premiums
 title: Personal insurance premiums
@@ -339,6 +522,18 @@ Medical expense: long-term care, disability, or umbrella premiums?
 **Only long-term care**, up to indexed age-based limits and subject to the 7.5% of AGI floor. Self-employed individuals can deduct it above the line.
 
 Disability premiums pay for lost earnings, not medical care, and umbrella premiums are personal expenses, so neither is deductible.
+
+## own-vs-any-occupation
+title: Two definitions of disability
+section: disability-insurance
+
+Disability policy: own-occupation vs. any-occupation
+
+???
+
+**Own-occupation:** pays if the insured cannot do **their own job**. It costs more.
+
+**Any-occupation:** pays only if the insured cannot do **any job** suited to their education and experience.
 
 ## disability-benefits-taxed
 title: Taxing disability benefits
@@ -427,16 +622,6 @@ Five IRA beneficiaries exempt from the 10-year payout
 3. A disabled beneficiary
 4. A chronically ill beneficiary
 5. One not more than 10 years younger than the owner
-
-## grandchild-inherits-ira
-title: IRA left to a grandchild
-section: inherited-iras
-
-Healthy minor grandchild inherits an IRA: life expectancy payout?
-
-???
-
-**No.** The minor child exception covers only the **owner's own child** under 21. The grandchild must empty the account by the end of the tenth year after the year of death.
 
 ## spouse-inherited-ira-choice
 title: Surviving spouse's IRA choice

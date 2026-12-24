@@ -2,6 +2,18 @@
 chapter: reg-general-partnership
 ---
 
+## contribution-of-appreciated-property
+title: Contributing appreciated property
+section: contributions-to-the-partnership
+
+Partner contributes land (basis \$40,000, FMV \$70,000) to a partnership. No debt.
+
+Gain, and basis in the interest?
+
+???
+
+**No gain, and a \$40,000 basis.** Neither the partner nor the partnership recognizes gain on a contribution of property, and outside basis starts with the property's **adjusted basis**, not its fair market value.
+
 ## interest-for-services
 title: Partnership interest received for services
 section: contributions-to-the-partnership
@@ -31,26 +43,27 @@ Initial outside basis?
 The \$15,000 net decrease in debt is a deemed cash distribution. It would cause gain only if it exceeded basis.
 
 ## inside-basis
-title: Inside basis of contributed property
+title: Inside vs. outside basis
 section: inside-basis
 
-Partnership's basis in contributed property
+Partnership: inside vs. outside basis
 
 ???
 
-**The partner's own.** The partnership's inside basis is the partner's adjusted basis carried over, not fair market value, and the partner's holding period carries over too.
+- **Inside:** the partnership's basis in its assets. For contributed property, it is the partner's adjusted basis, carried over with the holding period.
+- **Outside:** a partner's basis in the partnership interest. It limits deductible losses and decides when a distribution is taxed.
 
 ## form-1065-due-date
-title: Form 1065 due date
+title: Form 1065 and 1120-S due date
 section: how-form-1065-works
 
-Form 1065: due date and extension
+Form 1065 and Form 1120-S: due date and extension
 
 ???
 
-The **15th day of the 3rd month** after its tax year ends (March 15 for a calendar year), with a **six-month** extension available.
+The **15th day of the 3rd month** after the tax year ends (March 15 for a calendar year), with a **six-month** extension available.
 
-That is a month before individual returns, so partners have their K-1s in time.
+That is a month before individual returns, so owners have their K-1s in time.
 
 ## separately-stated-test
 title: Test for separately stated items
@@ -89,6 +102,19 @@ Partnership's ordinary income?
 **\$180,000** = \$500,000 - \$200,000 - \$80,000 - \$40,000.
 
 The guaranteed payment is deducted. The §179 expense is not, because it is **separately stated**.
+
+## form-1065-page-1
+title: Deductions on Form 1065 page 1
+section: ordinary-business-income-vs-separately-stated-items
+
+Deducted on Form 1065 page 1: capital loss, guaranteed payment, partner's draw?
+
+???
+
+**Only the guaranteed payment.** It is also reported on the receiving partner's K-1.
+
+- A **capital loss** is separately stated.
+- A **draw** is a distribution, which is never deducted.
 
 ## nondeductible-expenses
 title: Government fine paid by a partnership
@@ -211,6 +237,20 @@ Ending basis?
 
 Tax-exempt income increases basis even though it is not taxed.
 
+## guaranteed-payment-and-basis
+title: Guaranteed payment and outside basis
+section: guaranteed-payments-and-outside-basis
+
+Partner: basis \$40,000, guaranteed payment \$30,000, share of income after it \$50,000, distribution \$20,000.
+
+Ending outside basis?
+
+???
+
+**\$70,000** = \$40,000 + \$50,000 - \$20,000. A guaranteed payment is neither added to nor subtracted from basis.
+
+The partner reports \$80,000 of ordinary income: the \$50,000 share plus the \$30,000 payment.
+
 ## liability-decrease
 title: Drop in a partner's debt share
 section: the-base-mnemonic
@@ -222,6 +262,20 @@ Result?
 ???
 
 **A \$3,000 gain, and basis of zero.** A decrease in a partner's share of liabilities is a deemed **cash distribution**, and cash above outside basis is taxed.
+
+## loss-with-debt-in-basis
+title: Loss backed by partnership debt
+section: limits-on-deducting-partnership-losses
+
+Partner: \$10,000 cash contributed, \$25,000 share of the partnership's bank loan, \$30,000 share of loss.
+
+Loss within basis?
+
+???
+
+**All \$30,000.** Outside basis is \$35,000, because it includes the partner's share of partnership debt.
+
+An S corporation shareholder with the same facts would have only \$10,000 of basis.
 
 ## distribution-before-loss
 title: Distribution in a loss year
@@ -294,27 +348,3 @@ Gain on a current partnership distribution
 Generally only when **cash exceeds outside basis**. Cash includes the deemed distribution from a decrease in the partner's share of liabilities.
 
 Property alone generally causes no gain: its basis comes out of the partner's outside basis instead.
-
-## property-distribution-basis
-title: Basis of distributed property
-section: nonliquidating-current-distributions
-
-Outside basis \$30,000. Current distribution: \$10,000 cash, land (basis \$25,000, FMV \$40,000).
-
-Gain, and land's basis?
-
-???
-
-**No gain, and a \$20,000 basis in the land.** Cash reduces outside basis first, to \$20,000. The land takes the partnership's \$25,000 basis, but limited to the \$20,000 of outside basis left, which falls to zero.
-
-## liquidating-distribution-loss
-title: Loss on a liquidating distribution
-section: liquidating-distributions
-
-Loss on a liquidating partnership distribution: when?
-
-???
-
-Only when the partner receives **nothing but cash, unrealized receivables, and inventory**, and their total is less than outside basis.
-
-If the partner receives any other property, the remaining outside basis goes to the assets received and no loss is recognized.

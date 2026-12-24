@@ -27,20 +27,6 @@ Net pledge today?
 
 The \$100,000 is the 80% of each \$125,000 payment that it expects to collect.
 
-## pledge-allowance-and-discount
-title: Pledge allowance and discount
-section: 1-discount-and-allowance-on-the-multi-year-pledge
-
-NFP pledged \$250,000 over two years. Expects to collect 80%, with a present value of \$185,941.
-
-Allowance and discount?
-
-???
-
-**Allowance: \$50,000**, the 20% it does not expect to collect.
-
-**Discount: \$14,059**, which takes the \$200,000 it does expect down to \$185,941.
-
 ## pledge-within-one-year
 title: Pledge within one year
 section: pledges-due-within-one-year
@@ -116,16 +102,6 @@ Year 1 reporting?
 - **Membership dues revenue:** 50 × \$120 × 3/12 = \$1,500.
 - **Liability at year-end:** the other \$4,500 of benefits, not yet earned.
 
-## endowment-cash
-title: Endowment cash
-section: 6-perpetual-endowment
-
-NFP: where is uninvested endowment cash shown?
-
-???
-
-**Apart from cash and cash equivalents available for current use**, on a line such as cash restricted for endowment. The gift is a contribution with donor restrictions in the year received, however the cash is later invested.
-
 ## endowment-return
 title: Endowment return
 section: 6-perpetual-endowment
@@ -193,19 +169,6 @@ Class and total net assets overstated by?
 
 The advance is a liability, so it overstates both. The endowment gift belongs in net assets, but in the other class.
 
-## liquidity-note-subtractions
-title: Liquidity note subtractions
-section: liquidity-and-availability-note
-
-NFP liquidity note: two subtractions from financial assets
-
-???
-
-1. Amounts that **donors or the board** have put out of reach.
-2. Amounts that will **not turn into cash within the next year**, such as a later pledge installment.
-
-What is left is available for general expenditures within one year.
-
 ## board-reserve-in-liquidity-note
 title: Board reserve in the liquidity note
 section: liquidity-and-availability-note
@@ -229,16 +192,6 @@ Available within one year?
 **\$500,000**: \$200,000 + \$500,000 - \$120,000 - \$80,000.
 
 Prepaid expenses are left out from the start, because they are not a financial asset.
-
-## unused-line-of-credit
-title: Unused line of credit
-section: lines-of-credit
-
-NFP liquidity note: unused line of credit
-
-???
-
-In the **qualitative** part only. An undrawn line is the bank's commitment to lend, not an asset, so it never adds to the financial assets available within one year.
 
 ## discount-accretion
 title: Discount accretion

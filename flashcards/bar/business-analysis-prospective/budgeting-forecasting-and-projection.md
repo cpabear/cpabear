@@ -2,6 +2,18 @@
 chapter: bar-budgeting-forecasting-and-projection
 ---
 
+## structured-vs-unstructured-data
+title: Structured vs. unstructured data
+section: data-transformation-for-budgeting
+
+Structured vs. unstructured data
+
+???
+
+**Structured:** already in rows and columns, such as general ledger balances, ERP tables, and sales databases.
+
+**Unstructured:** free-form, such as emails, contracts, and customer feedback.
+
 ## cleaning-vs-scrubbing
 title: Cleaning vs. scrubbing data
 section: data-transformation-for-budgeting
@@ -13,6 +25,18 @@ Budget data: cleaning vs. scrubbing
 **Cleaning** removes duplicates, corrects errors, and standardizes formats, such as eliminating duplicate invoice records.
 
 **Scrubbing** validates the data against business rules and resolves anomalies, such as flagging negative unit quantities for review.
+
+## operating-financial-capital-budgets
+title: Three types of budget
+section: budgeting-overview
+
+Operating vs. financial vs. capital budget
+
+???
+
+- **Operating:** revenue, production, and operating expenses for the coming period
+- **Financial:** cash budget, budgeted balance sheet, and statement of cash flows
+- **Capital:** long-term investments in plant and equipment
 
 ## master-budget-sequence
 title: Order of the master budget
@@ -53,6 +77,20 @@ Pounds to buy?
 **13,500 pounds.** Production needs + desired ending materials - beginning materials = 15,000 + 2,500 - 4,000.
 
 Start from the units to be **produced**, not the units to be sold.
+
+## direct-labor-budget
+title: Direct labor budget
+section: the-master-budget
+
+Sales 4,800 units, production 5,000 units. Half an hour a unit at \$24 an hour.
+
+Direct labor budget?
+
+???
+
+**\$60,000:** 5,000 × 0.5 hour × \$24.
+
+Labor follows units **produced**, not units sold.
 
 ## budgeted-collections
 title: Budgeted cash collections
@@ -104,18 +142,6 @@ October loan, repaid with interest in December: interest in which cash budget?
 
 **December**, the month of repayment. When interest is paid together with the principal, it is a disbursement when paid, not in the months it accrues.
 
-## static-vs-flexible-budget
-title: Static vs. flexible budget
-section: budget-approaches
-
-Static vs. flexible budget for variance analysis
-
-???
-
-**Static:** the volume originally planned. **Flexible:** the volume actually achieved.
-
-Use the **flexible budget** for variance analysis. Comparing actual costs with a static budget mixes the effect of volume with the effect of efficiency.
-
 ## rolling-budget
 title: Rolling budget
 section: budget-approaches
@@ -165,6 +191,20 @@ Next forecast?
 **\$54,000.** (0.4 × \$60,000) + (0.6 × \$50,000) = \$24,000 + \$30,000. The constant goes on the **actual** result, and 1 minus the constant on the prior forecast.
 
 A constant closer to 1 reacts faster to recent changes.
+
+## regression-cost-equation
+title: Cost equation from a regression
+section: forecasting-techniques
+
+Regression of monthly cost on machine hours: intercept \$15,000, slope \$6.
+
+Cost at 4,000 hours, and meaning of each number?
+
+???
+
+**\$39,000:** \$15,000 + \$6 × 4,000.
+
+The intercept estimates the **fixed** cost, and the slope the **variable** cost per machine hour.
 
 ## r-vs-r-squared
 title: Correlation vs. determination
@@ -259,6 +299,16 @@ A **forecast** estimates future outcomes from historical data and statistical me
 
 A **projection** models results under one or more **hypothetical** ("what-if") assumptions. Pro forma statements show the financial statements if those assumptions hold.
 
+## supportable-assumptions
+title: Support for an assumption
+section: projection-techniques-pro-forma-financial-statements
+
+Budget assumption: three acceptable kinds of support
+
+???
+
+**Historical data, a contract, or a documented management decision.** "Revenue will double", with none of them behind it, is not a budget assumption.
+
 ## external-financing-needed
 title: External financing needed
 section: projection-techniques-pro-forma-financial-statements
@@ -277,6 +327,19 @@ External financing needed?
 
 The first two use the **increase** in sales; retained earnings uses **total** projected sales.
 
+## external-financing-drivers
+title: Lowering external financing needed
+section: projection-techniques-pro-forma-financial-statements
+
+External financing needed: four things that lower it
+
+???
+
+- **Slower sales growth**, so assets grow less
+- **Higher net profit margin**
+- **Lower dividend payout**
+- **Spare capacity**, so fixed assets needn't grow
+
 ## projected-inventory-driver
 title: Projecting the inventory balance
 section: projecting-working-capital-with-turnover-ratios
@@ -291,15 +354,51 @@ Projected inventory?
 
 Inventory is carried at cost, so it is projected from **cost of goods sold**, not sales.
 
+## projected-receivables
+title: Projecting receivables from days
+section: projecting-working-capital-with-turnover-ratios
+
+Projected credit sales \$3,650,000. Collection slows from 40 to 50 days (365-day year).
+
+Added receivables to finance?
+
+???
+
+**\$100,000:** 10 more days × \$10,000 of credit sales a day.
+
+## judging-projected-ratios
+title: Judging projected ratios
+section: analyzing-forecasts-and-projections
+
+Ratios on projected statements: three things to compare them with
+
+???
+
+1. The company's **own past ratios**: is the trend consistent?
+2. **Industry benchmarks**: is the projection out of line?
+3. **Debt covenant limits**: will it stay in compliance?
+
+## index-for-each-assumption
+title: Matching indices to assumptions
+section: analyzing-forecasts-and-projections
+
+Index to test each: projected sales growth, cost increases, interest cost
+
+???
+
+- Sales growth: **GDP growth and industry revenue growth**
+- Cost increases: **Consumer Price Index**
+- Interest cost: **prime rate or SOFR**
+
 ## growth-vs-industry
 title: Growth above the industry rate
 section: analyzing-forecasts-and-projections
 
-Kodiak projects growth far above its industry: implies what?
+Projected growth far above the industry's: what it assumes
 
 ???
 
-It assumes Kodiak will **gain market share**. The analyst should look for a supportable reason, such as a new product launch or an acquisition, or else revise the growth rate downward.
+That the company will **gain market share**. The analyst should look for a supportable reason, such as a new product launch or an acquisition, or else revise the growth rate downward.
 
 ## mad-vs-bias
 title: MAD vs. bias

@@ -38,18 +38,6 @@ Direct-effect laws: income tax, safety, ERISA, or FCPA?
 
 Workplace safety and anti-corruption rules govern how the business operates. They reach the statements only when they are broken, through fines, penalties, or lawsuits.
 
-## responsibility-for-compliance
-title: Who is responsible for compliance
-section: noncompliance-and-the-limits-of-an-audit
-
-Compliance with laws: whose responsibility?
-
-???
-
-**Management, with the oversight of those charged with governance.**
-
-The auditor's responsibilities support the opinion on the financial statements. They are not a duty to police the entity's compliance.
-
 ## noncompliance-definition
 title: What counts as noncompliance
 section: noncompliance-and-the-limits-of-an-audit
@@ -62,17 +50,17 @@ Acts of omission or commission, **intentional or unintentional**, that are contr
 
 It leaves out **personal misconduct unrelated to the entity's business**.
 
-## noncompliance-scenario
-title: Which act is noncompliance
+## why-audits-miss-noncompliance
+title: Why audits miss noncompliance
 section: noncompliance-and-the-limits-of-an-audit
 
-Polar's noncompliance: contract bribe or traffic offense?
+Why a good audit may miss material noncompliance: three reasons
 
 ???
 
-**Only the bribe.** The manager acted on Polar's behalf, so it could bring penalties against Polar.
-
-The controller's offense is personal misconduct unrelated to Polar's business.
+1. Many laws relate to **operations** and leave no trace in the accounting system.
+2. It may be **concealed** by collusion, forgery, unrecorded transactions, override, or misrepresentation.
+3. Whether an act is noncompliance is a **legal determination**.
 
 ## detection-limits
 title: Likelihood of recognizing noncompliance
@@ -83,8 +71,6 @@ Illegal act far from the statements: chance of detection
 ???
 
 **The further away the act is, the lower the chance.** The auditor is less likely to become aware of an act far removed from the events and transactions reflected in the statements, or to recognize it as noncompliance.
-
-Whether an act is noncompliance is ultimately a legal determination.
 
 ## specified-procedures
 title: Specified procedures for other laws
@@ -110,6 +96,21 @@ Testing compliance with a grant's allowable cost rules
 **Like any other assertion,** as part of the procedures on the affected amounts: select costs charged to the grant and test whether each is allowable under the grant's terms.
 
 Inquiry and inspection of correspondence alone are the approach for laws without a direct effect.
+
+## payments-that-signal-noncompliance
+title: Payments that signal noncompliance
+section: indicators-of-possible-noncompliance
+
+Four kinds of payments that may indicate noncompliance
+
+???
+
+1. Payments for **unspecified services**
+2. **Excessive** commissions or agent's fees
+3. Purchases at prices **well above or below market**
+4. **Unusual cash** payments, or transfers to numbered bank accounts
+
+They are a reason to follow up, not proof.
 
 ## indicators-of-noncompliance
 title: Unusual commission to an agent
@@ -240,6 +241,16 @@ Can't tell if noncompliance occurred: which opinion?
 
 **Qualified opinion or disclaimer.** This is a scope limitation, not a known misstatement, so an adverse opinion does not fit.
 
+## license-loss-and-report
+title: Noncompliance that threatens survival
+section: effect-on-the-auditors-report
+
+Noncompliance may cost the entity its operating license: effect on the report
+
+???
+
+If it raises **substantial doubt about going concern**, the report gets a **separate going concern section** (an explanatory paragraph under PCAOB standards).
+
 ## accruing-a-fine
 title: Accruing a fine from a range
 section: evaluating-the-accounting-for-fines-and-penalties
@@ -255,13 +266,13 @@ Misstatement, and disclosure?
 It also discloses the reasonably possible loss above the accrual, up to \$500,000 more (\$700,000 - \$200,000).
 
 ## reasonably-possible-fine
-title: Fine that is reasonably possible
+title: Accounting for a possible fine
 section: evaluating-the-accounting-for-fines-and-penalties
 
-Reasonably possible fine: accrue or disclose?
+Possible fine: accrue, disclose, or neither?
 
 ???
 
-**Disclose, but do not accrue.** The disclosure gives an estimate of the possible loss or range, or states that no estimate can be made.
-
-A material disclosure left out is a misstatement, just as a missing accrual is.
+- **Probable and estimable: accrue.** Disclose any reasonably possible loss above the accrual.
+- **Probable but not estimable, or reasonably possible: disclose only**, with an estimate or a statement that none can be made.
+- **Remote: neither.**

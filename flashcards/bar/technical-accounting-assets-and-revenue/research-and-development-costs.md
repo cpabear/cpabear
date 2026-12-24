@@ -2,6 +2,19 @@
 chapter: bar-research-and-development-costs
 ---
 
+## research-vs-development
+title: Research and development defined
+section: the-general-rule
+
+Research vs. development, and how each is accounted for
+
+???
+
+- **Research:** planned search aimed at **discovering new knowledge**.
+- **Development:** turning knowledge into a **plan or design** for a new or significantly improved product or process.
+
+Both are **expensed as incurred**.
+
 ## rd-on-balance-sheet
 title: R&D items that become assets
 section: the-general-rule
@@ -64,39 +77,41 @@ Year 1 R&D expense?
 - No alternative future use: the full **\$120,000**. Its 4-year life does not matter.
 - Usable on later projects: depreciation of **\$40,000** (\$200,000 ÷ 5)
 
-## rd-indirect-costs
-title: Indirect costs in R&D
+## rd-included-costs
+title: Costs included in R&D expense
 section: personnel-contract-services-and-indirect-costs
 
-Indirect costs included in R&D expense
+R&D expense: which labor, outside, and indirect costs
 
 ???
 
-A **reasonable allocation of indirect costs clearly related to R&D**. General and administrative costs that are not clearly related to R&D are left out.
+- **Salaries and benefits** of employees engaged in R&D
+- **Contract services:** work outside labs or universities do for the company's own R&D
+- A **reasonable allocation of indirect costs** clearly related to R&D
 
-## contract-services-for-own-rd
-title: Research done by an outside lab
-section: personnel-contract-services-and-indirect-costs
-
-University paid for the company's own research: cost classified as?
-
-???
-
-**R&D expense.** Work that outside parties perform for the company's own R&D counts, just like the salaries of its own researchers.
+General and administrative costs that are not clearly related are left out.
 
 ## nonrefundable-advance
 title: Nonrefundable advance for R&D
 section: nonrefundable-advance-payments
 
-Koala pays a nonrefundable \$90,000 for lab tests on a new product, \$25,000 performed by year-end.
+Nonrefundable \$90,000 paid to a lab for product tests, \$25,000 performed by year-end.
 
-What is reported?
+Two entries?
 
 ???
 
-**R&D expense of \$25,000 and a prepaid asset of \$65,000.** A nonrefundable advance is an asset until the goods are delivered or the services performed.
+```journal
+Dr. Prepaid research and development[a] 90,000
+Cr. Cash[a] 90,000
+```
 
-If Koala stops expecting the services, it expenses the remaining balance at once.
+```journal
+Dr. Research and development expense[x] 25,000
+Cr. Prepaid research and development[a] 25,000
+```
+
+If the company stops expecting the services, it expenses the balance at once.
 
 ## rd-classification-scenario
 title: Classifying product costs
@@ -112,17 +127,19 @@ R&D?
 
 Quality control and engineering follow-through support commercial production, and market testing is a selling and marketing activity.
 
-## adapting-for-customer
-title: Adapting a product for a customer
+## costs-that-are-not-rd
+title: Costs that look like R&D
 section: costs-that-are-not-rd
 
-Existing product modified for one customer: R&D?
+R&D look-alikes that are not R&D
 
 ???
 
-**No.** Adapting an existing capability to a particular customer is customization within a continuing commercial activity.
-
-Seasonal design changes and routine refinement of an existing product are not R&D either.
+- Quality control and engineering follow-through during **commercial production**
+- Routine or seasonal design changes, and adapting a product for one customer
+- **Market research** and market testing
+- Starting up a production facility
+- Legal work on patents
 
 ## patent-legal-work
 title: Legal work on a patent
@@ -181,16 +198,6 @@ R&D funding: four conditions that presume repayment
 2. It would suffer a **severe economic penalty** if it did not.
 3. It has a **significant related party relationship** with the funders.
 4. It had **essentially completed the project** beforehand.
-
-## overcoming-repayment-presumption
-title: Overcoming the presumption of repayment
-section: when-repayment-is-presumed
-
-Presumed R&D repayment: what overcomes it
-
-???
-
-Only **substantial evidence to the contrary**. Otherwise the funds are a **borrowing**: the company records a liability and expenses its R&D costs as incurred.
 
 ## related-party-funding
 title: R&D funded by a related party

@@ -100,9 +100,9 @@ Refinancing risk: aggressive vs. matching strategy
 
 ???
 
-It uses short-term debt for **permanent** assets that will not turn into cash, so the loan must be renewed. If the bank declines, the company must find long-term funds in a hurry or shrink the business.
+**Aggressive:** short-term debt finances **permanent** assets that will not turn into cash, so the loan must be renewed. If the bank declines, the company must find long-term funds in a hurry or shrink the business.
 
-Under matching, the loan falls to **zero** each year, because the seasonal inventory sells and pays it off.
+**Matching:** the loan falls to **zero** each year, because the seasonal inventory sells and pays it off.
 
 ## short-term-rate-increase
 title: Effect of a rise in short-term rates
@@ -128,27 +128,6 @@ Aggressive working capital: what its cost advantage depends on
 
 It depends on **short-term rates being below long-term rates**, which is normal. When the yield curve is inverted, short-term debt costs more, and the aggressive plan adds risk **without the saving**.
 
-## threats-to-aggressive-financing
-title: Threats to an aggressive strategy
-section: reading-the-trade-off
-
-Permanent current assets on 90-day notes: two credit market threats
-
-???
-
-1. **Higher short-term rates**, which raise its interest cost at the next rollover.
-2. **Tighter lending.** The assets will not turn into cash to repay the notes, and there is no cash cushion.
-
-## moving-to-matching
-title: Moving toward the matching strategy
-section: reading-the-trade-off
-
-How to end refinancing risk on permanent current assets
-
-???
-
-Refinance those assets with **long-term debt or equity**, a move toward matching. The cost is higher interest when long-term rates exceed short-term rates.
-
 ## operating-vs-cash-conversion-cycle
 title: Operating cycle vs. cash conversion cycle
 section: the-cash-conversion-cycle
@@ -160,6 +139,18 @@ Operating cycle vs. cash conversion cycle
 **Operating cycle:** from receiving inventory to collecting cash from the customer (days inventory + days sales outstanding).
 
 **Cash conversion cycle:** the operating cycle **less days payables outstanding**. It is the time the company's own cash is tied up, from paying the supplier to being paid by the customer.
+
+## what-shortens-the-cycle
+title: Changes in the cash conversion cycle
+section: the-cash-conversion-cycle
+
+Cash conversion cycle: effect of faster collection, slower inventory, later payment
+
+???
+
+- Collecting faster: **shorter**
+- Inventory moving slower: **longer**
+- Paying suppliers later: **shorter**
 
 ## cash-conversion-cycle-computation
 title: Computing the cash conversion cycle
@@ -219,22 +210,6 @@ Cash conversion cycle?
 
 **-22 days** (15 + 3 - 40). It collects from customers before it pays suppliers, so suppliers finance its operations, and growth **releases** cash instead of using it.
 
-## cycle-from-annual-figures
-title: Cash conversion cycle from annual figures
-section: the-cash-conversion-cycle
-
-Annual sales \$7,300,000, COGS \$5,110,000. Receivables \$800,000, inventory \$1,120,000, payables \$420,000.
-
-Cash conversion cycle?
-
-???
-
-**90 days** = 80 + 40 - 30. A day is \$20,000 of sales and \$14,000 of cost of goods sold (÷ 365).
-
-- Inventory: \$1,120,000 ÷ \$14,000 = 80
-- Receivables: \$800,000 ÷ \$20,000 = 40
-- Payables: \$420,000 ÷ \$14,000 = 30
-
 ## collection-vs-disbursement-float
 title: Collection vs. disbursement float
 section: float-and-lockbox-systems
@@ -275,18 +250,6 @@ Net float, and higher balance: book or available bank?
 
 Net float = disbursement float - collection float = \$250,000 - \$120,000.
 
-## check-kiting
-title: Check kiting
-section: disbursement-float-and-net-float
-
-Check kiting vs. using net float
-
-???
-
-Moving checks between accounts at **two banks** to create balances that **do not exist**. It is a form of bank fraud.
-
-Using net float is ordinary: the company keeps a smaller book balance because its checks take longer to clear than its deposits take to become available.
-
 ## concentration-banking-vs-zba
 title: Concentration banking vs. zero-balance accounts
 section: concentration-banking-and-zero-balance-accounts
@@ -323,18 +286,6 @@ Better after tax?
 The **municipal fund**. Its taxable-equivalent yield is 3.6% ÷ (1 - 25%) = **4.8%**, above 4.6%.
 
 The other way gives the same answer: the commercial paper yields 4.6% × 75% = 3.45% after tax, below 3.6%.
-
-## lockbox-break-even
-title: Break-even float for a lockbox
-section: float-and-lockbox-systems
-
-Receipts \$50,000 a day, freed cash earns 5%, lockbox costs \$6,000 a year.
-
-Days of float to save to break even?
-
-???
-
-**2.4 days.** Earning \$6,000 at 5% takes \$120,000 of freed cash, and \$120,000 ÷ \$50,000 a day = 2.4.
 
 ## naming-cash-techniques
 title: Naming cash management techniques

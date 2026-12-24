@@ -72,6 +72,32 @@ The risk that the auditor expresses an **inappropriate opinion when the financia
 
 In practice, it is the risk of giving a clean opinion on materially misstated statements.
 
+## rmm-definition
+title: Risk of material misstatement
+section: the-audit-risk-model
+
+Risk of material misstatement (RMM)
+
+???
+
+The risk that the statements are materially misstated **before the audit**. It is the entity's risk, not the auditor's:
+
+$$
+\text{RMM} = \text{Inherent risk} \times \text{Control risk}
+$$
+
+## detection-risk-definition
+title: Detection risk
+section: the-audit-risk-model
+
+Detection risk
+
+???
+
+The risk that the **auditor's procedures will fail to detect** a misstatement that exists and could be material.
+
+It is never zero, because of sampling, the choice of procedures, and human error.
+
 ## audit-risk-model
 title: Audit risk model
 section: the-audit-risk-model
@@ -102,6 +128,18 @@ The auditor **sets detection risk**, by choosing the nature, timing, and extent 
 
 Inherent risk and control risk belong to the entity. The auditor only **assesses** them.
 
+## sort-risk-components
+title: Sorting audit risk components
+section: the-audit-risk-model
+
+Inherent, control, or detection risk: complex derivative, no review, small sample
+
+???
+
+- Derivative that is hard to value: **inherent risk**
+- No one reviews journal entries: **control risk**
+- Auditor's sample is too small: **detection risk**
+
 ## inherent-risk-definition
 title: Inherent risk
 section: inherent-risk-and-the-inherent-risk-factors
@@ -125,6 +163,18 @@ Nonissuer: five inherent risk factors
 3. Change
 4. Uncertainty
 5. Susceptibility to misstatement due to **management bias or other fraud risk factors**
+
+## complexity-subjectivity-uncertainty
+title: Three easily confused risk factors
+section: inherent-risk-and-the-inherent-risk-factors
+
+Inherent risk factors: complexity vs. subjectivity vs. uncertainty
+
+???
+
+- **Complexity:** hard to prepare or calculate, such as a complex consolidation
+- **Subjectivity:** depends on judgment, such as an impairment test
+- **Uncertainty:** cannot be measured precisely, such as the outcome of a lawsuit
 
 ## match-inherent-risk-factors
 title: Matching facts to inherent risk factors
@@ -160,6 +210,18 @@ The risk that a material misstatement will **not be prevented, or detected and c
 
 It can never be zero, because all controls have inherent limitations.
 
+## separate-assessments
+title: Assessing inherent and control risk
+section: control-risk
+
+Nonissuer: assess inherent and control risk separately or combined?
+
+???
+
+**Separately.** SAS 145 requires it.
+
+If the auditor does not plan to test controls, control risk is at the **maximum**, so the risk of material misstatement **equals inherent risk**.
+
 ## two-levels-of-risk
 title: Statement level vs. assertion level
 section: financial-statement-level-and-assertion-level
@@ -170,6 +232,20 @@ Risk responses: statement level vs. assertion level
 
 - **Financial statement level** (pervasive): **overall responses**, such as more experienced staff, closer supervision, and unpredictability
 - **Assertion level:** **further audit procedures** aimed at those assertions
+
+## sort-risk-levels
+title: Sorting risks by level
+section: financial-statement-level-and-assertion-level
+
+Statement or assertion level: doubtful integrity, slow inventory, going concern
+
+???
+
+- Doubts about management's integrity: **financial statement level**
+- Slow-moving inventory: **assertion level** (valuation)
+- Going concern problems: **financial statement level**
+
+Statement-level risks are **pervasive**: they affect many assertions at once.
 
 ## weak-control-environment
 title: Weak control environment
@@ -218,6 +294,28 @@ Nonissuer: two routes to a significant risk
 1. Its assessed **inherent risk is close to the upper end of the spectrum**.
 2. **Another standard** says it must be treated as significant, as with fraud risks and significant related party transactions outside the normal course of business.
 
+## pcaob-significant-risk
+title: Significant risk for issuers
+section: significant-risks
+
+PCAOB: definition of a significant risk
+
+???
+
+A risk of material misstatement that requires **special audit consideration**. Every **fraud risk** is one.
+
+## significant-risk-requirements
+title: Extra work for significant risks
+section: significant-risks
+
+Significant risk: three extra requirements
+
+???
+
+1. Evaluate the **design and implementation** of the controls that address it.
+2. Perform **substantive procedures that respond specifically** to it.
+3. If relying on those controls, test them in the **current period**.
+
 ## tests-of-details-significant-risk
 title: Tests of details for a significant risk
 section: significant-risks
@@ -265,6 +363,19 @@ Acceptable detection risk goes **down**, so the evidence must be more persuasive
 - **Timing:** at or near the balance sheet date
 - **Extent:** larger samples
 
+## compute-audit-risk
+title: Computing audit risk
+section: detection-risk-and-the-auditors-response
+
+Inherent risk 80%, control risk 50%, detection risk 10%.
+
+RMM and audit risk?
+
+???
+
+- **RMM:** 80% × 50% = **40%**
+- **Audit risk:** 40% × 10% = **4%**
+
 ## compute-detection-risk
 title: Computing detection risk
 section: detection-risk-and-the-auditors-response
@@ -278,6 +389,17 @@ Planned detection risk?
 **10%.** RMM is 100% × 50% = 50%, and 5% ÷ 50% = 10%.
 
 Detection risk can be low, but never zero.
+
+## when-to-revise-risk
+title: Revising the risk assessment
+section: revising-the-risk-assessment
+
+Risk assessment: two findings that most often force a revision
+
+???
+
+1. **A control fails its tests.** Control risk goes up, often to the maximum.
+2. **Misstatements are larger or more frequent than expected.** Inherent or control risk was probably assessed too low, and a control may be deficient.
 
 ## revised-detection-risk
 title: Control fails its test

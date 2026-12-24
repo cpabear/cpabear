@@ -62,29 +62,6 @@ December 31 reporting?
 
 **A \$275,000 liability**, so the accrual rises by \$75,000. The lawsuit was a condition that existed at year-end, so the settlement is a **recognized** subsequent event.
 
-## verdict-under-appeal
-title: Favorable verdict on appeal
-section: settlements-and-rulings-after-year-end
-
-Client wins January verdict, on appeal: record year-end gain?
-
-???
-
-**No.** It is still a **gain contingency**, which is not recognized before the gain is realized. The client discloses it without misleading implications about collecting.
-
-With gains, the auditor's concern is that management records them too early.
-
-## legal-expense-review
-title: Reviewing legal expense
-section: procedures-to-detect-litigation
-
-Litigation search: two things lawyers' invoices reveal
-
-???
-
-1. **A lawyer the auditor did not know about**, who should receive an inquiry letter.
-2. **The matters themselves**, which the invoice descriptions often name.
-
 ## litigation-search-procedures
 title: Procedures to find legal matters
 section: procedures-to-detect-litigation
@@ -176,26 +153,6 @@ Lawyer's response: two acceptable limits
 1. Covering only matters to which the lawyer has given **substantive attention**.
 2. Covering only matters above a **materiality threshold agreed with the auditor**.
 
-## in-house-counsel
-title: In-house vs. outside counsel
-section: limits-on-the-lawyers-response
-
-Can in-house counsel's reply replace outside counsel's?
-
-???
-
-**No.** In-house counsel's evidence helps, but it does not replace **direct communication with outside counsel**.
-
-## lawyer-resignation
-title: Lawyer who resigned
-section: limits-on-the-lawyers-response
-
-Client's lawyer resigned: why ask the reason
-
-???
-
-A lawyer **may be required to resign** when the client disregards the lawyer's advice on accounting for or disclosing a legal matter.
-
 ## wording-that-supports-remote
 title: Wording that supports remote
 section: reading-the-lawyers-evaluation
@@ -207,28 +164,6 @@ Supports a remote loss: "without merit" or "meritorious defenses"?
 **"Without merit."** It says clearly that the claim has no merit.
 
 "Meritorious defenses" means only that the defenses will not be dismissed out of hand. "A substantial chance of prevailing" also falls short, because it admits real uncertainty.
-
-## unclear-evaluation
-title: Unclear evaluation by the lawyer
-section: reading-the-lawyers-evaluation
-
-Lawyer's evaluation unclear: first step
-
-???
-
-**Ask the lawyer to clarify it**, in a follow-up letter or a meeting that includes management.
-
-If it stays unclear, the matter is an **inherent uncertainty**. The auditor evaluates whether it is adequately disclosed, rather than treating it as remote.
-
-## representations-supplement
-title: Management's word vs. the lawyer's
-section: managements-written-representations
-
-Can management's representation replace the lawyer's response?
-
-???
-
-**No.** The representations **supplement** the lawyer's response. The auditor needs both management's word and the lawyer's independent corroboration.
 
 ## management-refuses-inquiry
 title: Management refuses the inquiry
@@ -259,27 +194,3 @@ Lawyer can't predict the outcome: scope limitation?
 ???
 
 **No.** It is an **inherent uncertainty**. The auditor evaluates whether the financial statements disclose it adequately. If they do, the opinion is unmodified, and an emphasis-of-matter paragraph is optional.
-
-## issuer-legal-controls
-title: Legal matters in an integrated audit
-section: issuers
-
-Issuer's integrated audit: added work on litigation
-
-???
-
-**Tests of the company's controls** over identifying, evaluating, accruing, and disclosing legal matters, and an evaluation of whether any deficiency is a significant deficiency or material weakness.
-
-A large, judgmental litigation reserve is also a common critical audit matter.
-
-## suit-that-threatens-survival
-title: Lawsuit that threatens survival
-section: litigation-that-threatens-going-concern
-
-Nonissuer, substantial doubt adequately disclosed: report
-
-???
-
-An **unmodified opinion** with a **separate going concern section**.
-
-If the disclosure were inadequate, the opinion would be qualified or adverse.

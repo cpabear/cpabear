@@ -12,17 +12,6 @@ Venture capital fund: usual entity type
 
 A **limited partnership**, or an **LLC taxed as a partnership**. Fund income is taxed once, to the investors, managers are cleanly split from passive investors, and profits can be allocated flexibly among the partners.
 
-## fund-roles
-title: General vs. limited partners in a fund
-section: roles-inside-the-fund
-
-Venture fund: general partner vs. limited partners
-
-???
-
-- **General partner:** manages the fund and makes the investment decisions.
-- **Limited partners:** supply most of the capital and do not manage day-to-day operations. **Their** losses are generally passive.
-
 ## undistributed-fund-gain
 title: Fund gain that is not distributed
 section: how-fund-income-reaches-the-partners
@@ -37,18 +26,6 @@ A **\$100,000 long-term capital gain**. Partners report their shares whether or 
 
 The holding period is the **fund's**.
 
-## management-fee-deduction
-title: Management fee paid by a fund
-section: how-fund-income-reaches-the-partners
-
-Investment-only fund's management fee: deductible by an individual partner?
-
-???
-
-**Not deductible.** The fund is investing, not running a business, so the fee is an expense of producing investment income. For an individual, that would be a miscellaneous itemized deduction, which has been permanently eliminated.
-
-The fee does not reduce the partner's share of the fund's gains.
-
 ## portfolio-company-entity
 title: Entity type of a venture-backed startup
 section: portfolio-company-structure
@@ -61,47 +38,31 @@ A **C corporation**, very often a Delaware one. It can issue **preferred stock**
 
 It can also admit many investors of any type and offer stock options easily.
 
-## tax-exempt-investors-and-c-corporations
-title: Tax-exempt and foreign investors
+## qsbs-exclusion
+title: Exclusion for small business stock
 section: portfolio-company-structure
 
-Why tax-exempt investors prefer a C corp startup to a partnership
+QSBS acquired after July 4, 2025: gain excluded at 3, 4, and 5 years
 
 ???
 
-A partnership that runs an operating business **passes its business income through** to its investors. A C corporation does not.
+**50% after 3 years, 75% after 4, and 100% after 5.** The gain that qualifies is capped for each issuing corporation, and the taxable part of a partial exclusion is taxed at up to 28%.
 
-## qsbs-original-issuance
-title: How qualifying stock is acquired
+QSBS is qualified small business stock (§1202).
+
+## qsbs-requirements
+title: Stock that qualifies for the exclusion
 section: qualifying-for-the-qsbs-exclusion
 
-Can shares bought from a founder be QSBS?
+Qualified small business stock: five tests
 
 ???
 
-**No.** The holder must acquire the stock at **original issuance**, from the corporation itself, for money, property, or services. Shares bought from another shareholder do not qualify.
-
-## qsbs-issued-by-s-corporation
-title: Stock issued by an S corporation
-section: qualifying-for-the-qsbs-exclusion
-
-Stock issued by an S corp, later a C corp: can it be QSBS?
-
-???
-
-**No.** Stock issued while the company is an S corporation **never** qualifies, even after it becomes a C corporation.
-
-## qsbs-gross-assets-test
-title: Timing of the gross assets test
-section: qualifying-for-the-qsbs-exclusion
-
-QSBS limit \$75 million. Gross assets \$30 million at issuance, \$200 million at sale.
-
-Is the stock disqualified?
-
-???
-
-**No.** The gross assets test applies **when the stock is issued**, not when it is sold, and \$30 million was under the limit.
+1. The issuer is a **C corporation** when it issues the stock.
+2. The holder got it at **original issuance**, not from another shareholder.
+3. The issuer's gross assets are within the limit **at issuance**.
+4. At least 80% of its assets are used in a qualified business.
+5. The holder is **not a corporation**.
 
 ## qsbs-qualified-business
 title: Qualified business for QSBS
@@ -114,30 +75,6 @@ Which can issue QSBS: law firm, robotics maker, bank, or restaurant?
 **The robotics manufacturer.** At least **80%** of the corporation's assets must be used in a qualified business.
 
 Professional services, banking, investing, farming, hotels, and restaurants do not qualify.
-
-## qsbs-through-a-fund
-title: QSBS sold by a venture fund
-section: qualifying-for-the-qsbs-exclusion
-
-QSBS sold by a venture partnership: which partners may exclude gain?
-
-???
-
-**Noncorporate** partners who **held their fund interests when the fund bought the stock**, and only to the extent of those interests.
-
-Corporate partners get no exclusion.
-
-## qsbs-gain-cap
-title: Cap on eligible QSBS gain
-section: qualifying-for-the-qsbs-exclusion
-
-QSBS: \$1,500,000 basis, \$20,000,000 gain, 100% exclusion, \$10,000,000 dollar cap, no earlier gain.
-
-Amount excluded?
-
-???
-
-**\$15,000,000.** The cap is the **greater** of the dollar cap or **10 times the basis** of the shares sold: 10 × \$1,500,000. The other \$5,000,000 is included in gross income.
 
 ## s-corporation-and-venture-investors
 title: S corporation taking venture money

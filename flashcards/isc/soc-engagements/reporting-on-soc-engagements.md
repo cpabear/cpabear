@@ -38,15 +38,18 @@ It says they are **excluded and were not evaluated**, and the opinion is **condi
 
 Users need separate assurance, usually the subservice organization's **own SOC report**.
 
-## carved-out-cloud-provider
-title: Cloud provider that is carved out
-section: reporting-under-the-carve-out-and-inclusive-methods
+## four-soc-opinions
+title: Four SOC opinions
+section: types-of-opinions-and-report-modifications
 
-SOC 2® carve-out of a cloud provider: mentioned? Controls tested?
+SOC opinions: unmodified, qualified, adverse, disclaimer
 
 ???
 
-**It mentions the provider but does not test its controls.** The description identifies the provider and lists the controls assumed to operate there (CSOCs), and the opinion is conditioned on them.
+- **Unmodified:** the criteria are met in all material respects.
+- **Qualified:** a material problem is **confined** to part of the report, such as one criterion.
+- **Adverse:** the problems are material **and pervasive**.
+- **Disclaimer:** **evidence is missing**, and the possible effects are pervasive.
 
 ## adverse-vs-disclaimer
 title: Adverse opinion vs. disclaimer
@@ -59,6 +62,22 @@ Pervasive control failures, ample evidence: adverse or disclaimer?
 **Adverse.** The evidence was obtained, and it shows failures that are material and pervasive.
 
 A **disclaimer** is for when the service auditor cannot obtain sufficient appropriate evidence and the possible effects are pervasive.
+
+## cause-and-soc-opinion
+title: Causes of a modified opinion
+section: types-of-opinions-and-report-modifications
+
+Which SOC opinions can result?
+
+(a) Controls did not work
+
+(b) Evidence cannot be obtained
+
+???
+
+(a) **Qualified or adverse**, depending on pervasiveness. The same goes for a misstated description or unsuitable design.
+
+(b) **Qualified or disclaimer**, depending on pervasiveness. This is a scope limitation.
 
 ## exceptions-and-the-opinion
 title: Exceptions and the opinion
@@ -82,18 +101,6 @@ Assertion admits a material failure: modified opinion addresses what?
 
 A paragraph before the opinion describes all the reasons for the modification.
 
-## disclaimer-content
-title: Contents of a disclaimer
-section: types-of-opinions-and-report-modifications
-
-Service auditor's disclaimer: what it omits
-
-???
-
-It does not describe the **procedures performed**, because doing so might overshadow the disclaimer.
-
-It still identifies any **deficiencies the service auditor found**.
-
 ## emphasis-for-an-omission
 title: Emphasis paragraph for an omission
 section: emphasis-of-matter-paragraphs
@@ -113,31 +120,9 @@ Attestation: emphasis-of-matter vs. other-matter paragraph
 ???
 
 - **Emphasis-of-matter:** something **already presented or disclosed** in the description or assertion that is fundamental to users' understanding.
-- **Other-matter:** something **not** in the description or assertion that helps users understand the engagement, the report, or the service auditor's responsibilities.
+- **Other-matter:** something **not** in the description or assertion that helps users understand the engagement or the report.
 
-## emphasis-on-a-disclosed-change
-title: Emphasis on a disclosed change
-section: emphasis-of-matter-paragraphs
-
-Does an emphasis-of-matter paragraph modify the opinion?
-
-???
-
-**No.** An emphasis-of-matter paragraph draws attention to something already properly presented or disclosed. The opinion stays unmodified.
-
-## late-removals-and-the-opinion
-title: Twelve late access removals
-section: types-of-opinions-and-report-modifications
-
-12 of 40 sampled access removals were late.
-
-Service auditor evaluates what?
-
-???
-
-Whether the **30% deviation rate** means the related **criterion was not met**.
-
-If so, the opinion is **qualified** if the problem is confined, or **adverse** if it is pervasive.
+Neither one modifies the opinion.
 
 ## process-fixed-afterward
 title: Process fixed afterward

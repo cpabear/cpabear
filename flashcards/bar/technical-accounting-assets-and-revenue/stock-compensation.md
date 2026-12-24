@@ -16,6 +16,18 @@ Share-based award measurement date: equity vs. liability
 
 Either way, the cost is recognized over the requisite service period, usually the vesting period.
 
+## three-vesting-conditions
+title: Three kinds of vesting condition
+section: vesting-conditions
+
+Service vs. performance vs. market condition
+
+???
+
+- **Service** (stay three years): cost is recognized over the period.
+- **Performance** (a revenue goal, an IPO): cost is recognized only while meeting it is **probable**.
+- **Market** (a share price target): built into the **grant-date fair value**, so cost is recognized even if the target is never met.
+
 ## market-vs-performance-condition
 title: Market vs. performance condition
 section: vesting-conditions
@@ -144,6 +156,24 @@ Total compensation cost?
 
 **\$60,000** (2,000 × \$30), or \$20,000 a year. A unit's grant-date fair value is generally the **share price on the grant date**, because there is no exercise price to pay.
 
+## rsu-vesting-entry
+title: Entry when stock units vest
+section: example-bear-co-restricted-stock-units
+
+2,000 restricted stock units vest. Share price \$30 at grant, \$45 now, \$1 par stock.
+
+Entry to issue the shares?
+
+???
+
+```journal
+Dr. Additional paid-in capital (RSUs)[e] 60,000
+Cr. Common stock[e] 2,000
+Cr. Additional paid-in capital[e] 58,000
+```
+
+The \$45 price does not enter the entry.
+
 ## graded-vesting
 title: Graded vesting computation
 section: graded-vesting
@@ -171,6 +201,23 @@ Deferred tax asset: nonqualified or incentive stock options?
 
 Incentive stock options ordinarily give the employer no deduction, so no deferred tax asset is recognized.
 
+## option-deferred-tax-entry
+title: Deferred tax entry for stock options
+section: income-tax-effects
+
+Nonqualified stock options: cost recognized this year \$40,000, tax rate 25%.
+
+Employer's deferred tax entry?
+
+???
+
+```journal
+Dr. Deferred tax asset[a] 10,000
+Cr. Income tax benefit[cx] 10,000
+```
+
+The tax deduction comes later, when employees exercise.
+
 ## excess-tax-benefit
 title: Tax deduction larger than cost
 section: income-tax-effects
@@ -185,6 +232,17 @@ Excess tax benefit, and where reported?
 
 A deduction smaller than the cost creates a tax deficiency, which increases income tax expense.
 
+## equity-or-liability-award
+title: What makes an award a liability
+section: liability-classified-awards
+
+Share-based award: equity or liability classification?
+
+???
+
+- **Equity:** settled in the entity's **own shares**. Examples are stock options and restricted stock units.
+- **Liability:** the entity must, or can be required to, settle in **cash** or other assets. Examples are cash-settled stock appreciation rights and phantom stock.
+
 ## puttable-shares
 title: Shares an employee can sell back
 section: liability-classified-awards
@@ -194,6 +252,37 @@ Award shares puttable for cash within six months: classification
 ???
 
 As a **liability**. The employees never bear the **risks and rewards of ownership** for a reasonable period.
+
+## liability-award-cumulative-cost
+title: Formula for a liability award
+section: liability-classified-awards
+
+Liability-classified award: cumulative cost at a reporting date
+
+???
+
+$$
+\text{Fair value now} \times \text{Awards} \times \frac{\text{Service completed}}{\text{Total service}}
+$$
+
+The period's expense is the **change** in this amount, which is also the liability balance.
+
+## sar-first-year-entry
+title: Cash-settled SARs in Year 1
+section: example-polar-inc-cash-settled-sars
+
+2,000 cash-settled SARs, 4-year cliff vesting. Fair value \$8 at grant, \$10 after Year 1.
+
+Year 1 entry?
+
+???
+
+Use the **current** fair value: 2,000 × \$10 × 1/4.
+
+```journal
+Dr. Compensation expense[x] 5,000
+Cr. SAR liability[l] 5,000
+```
 
 ## sar-second-year
 title: Cash-settled SARs in Year 2
@@ -229,6 +318,23 @@ Cr. Compensation expense[x] 6,000
 ```
 
 Remeasurement continues **after vesting, until settlement**, and every change goes to compensation expense, including decreases.
+
+## sar-settlement-entry
+title: Settling SARs in cash
+section: example-polar-inc-cash-settled-sars
+
+2,000 vested cash-settled SARs, base price \$30, exercised when the share price is \$42.
+
+Settlement entry?
+
+???
+
+Each pays the excess of the share price over the base price, \$12:
+
+```journal
+Dr. SAR liability[l] 24,000
+Cr. Cash[a] 24,000
+```
 
 ## who-chooses-settlement
 title: Choice of cash or shares
@@ -288,50 +394,10 @@ Nonpublic share-based awards: four practical expedients
 
 ???
 
-1. **Expected volatility**, if it cannot reasonably estimate its own
-2. **Current share price**, for equity awards
-3. **Expected term**, for simple at-the-money options with a service condition
-4. **Liability awards**, at intrinsic value
-
-## calculated-value
-title: Volatility of a private company
-section: practical-expedients-for-nonpublic-entities
-
-Nonpublic entity cannot estimate its volatility: use what?
-
-???
-
-The **historical volatility of an appropriate industry sector index**. The result is called the calculated value.
-
-## private-share-price
-title: Share price of a private company
-section: practical-expedients-for-nonpublic-entities
-
-Nonpublic expedient: current share price
-
-???
-
-A valuation by methods that the **tax rules for deferred compensation** (Section 409A) presume reasonable, such as an independent appraisal.
-
-## expected-term-midpoint
-title: Expected term expedient
-section: practical-expedients-for-nonpublic-entities
-
-Nonpublic expedient: expected term of a simple option
-
-???
-
-As the **midpoint** between the vesting date and the end of the contractual term.
-
-## intrinsic-value-election
-title: Intrinsic value for private companies
-section: practical-expedients-for-nonpublic-entities
-
-Nonpublic intrinsic value election: scope and remeasurement
-
-???
-
-The election covers **all** of its liability-classified awards, and they are still **remeasured at each reporting date**.
+1. **Volatility:** the historical volatility of an industry sector index
+2. **Share price:** an appraisal the Section 409A tax rules presume reasonable
+3. **Expected term:** midpoint of the vesting date and the end of the contractual term
+4. **Liability awards:** intrinsic value, still remeasured each reporting date
 
 ## forfeiture-policy
 title: Forfeiture policy choices
@@ -376,19 +442,28 @@ Annual expense now?
 
 If the options were already **vested**, the \$20,000 would be expensed at once.
 
-## profits-interest-scope
-title: Scope for profits interests
-section: profits-interests
+## modification-cost
+title: Cost of changing an award
+section: modifications
 
-Phantom units: one pays equity value on a sale, one pays 1% of net income.
-
-Which is a share-based payment?
+Modified stock award: incremental cost, and when expensed
 
 ???
 
-**Only the first.** Its cash payout is based on the **price of the entity's equity**, so it is a liability-classified share-based award.
+The modified award's fair value less the original's **immediately before** the change.
 
-The second is based on an operating metric and can never be settled in equity, so it is a bonus or profit-sharing arrangement.
+- **Vested award:** expensed at once.
+- **Unvested award:** added to the grant-date cost not yet recognized and spread over the remaining service period.
+
+## canceled-options
+title: Options canceled without replacement
+section: example-bear-co-reprices-its-options
+
+Unvested options canceled, nothing granted in return: unrecognized cost
+
+???
+
+It is **recognized immediately**. Canceling an award does not avoid its remaining grant-date cost.
 
 ## vesting-on-sale
 title: Award that vests on a sale

@@ -84,18 +84,6 @@ Partners' shares: silent agreement vs. profit ratio only
 
 **Profit ratio only:** losses follow the **profit ratio**.
 
-## allocation-steps
-title: Allocation steps
-section: dividing-profits-and-losses
-
-Dividing partnership net income: three common steps
-
-???
-
-1. **Salary allowances** for services
-2. **Interest on capital balances**
-3. The **remainder**, positive or negative, in the residual ratio
-
 ## allowances-not-expenses
 title: Salary and interest allowances
 section: dividing-profits-and-losses
@@ -123,16 +111,6 @@ Each partner's share?
 - Bear: \$50,000 - \$6,000
 - Polar: \$30,000 - \$4,000
 
-## partner-drawings
-title: Partner drawings
-section: drawings
-
-Do a partner's drawings affect net income?
-
-???
-
-**No effect on net income** or on how it is divided. Drawings are distributions to owners, not expenses. They go to a temporary drawing account that is **closed to the partner's capital** at year-end.
-
 ## weighted-average-capital
 title: Weighted average capital
 section: bonuses-and-interest-on-average-capital
@@ -146,24 +124,6 @@ Interest allowance?
 **\$12,000.** Weighted-average capital is (\$100,000 × 6/12) + (\$140,000 × 6/12) = \$120,000.
 
 Weight each **balance** by the fraction of the year it was outstanding.
-
-## bonus-after-bonus
-title: Bonus measured after the bonus
-section: bonuses-and-interest-on-average-capital
-
-Bonus: 10% of net income **after** the bonus. Net income before it: \$110,000.
-
-Bonus?
-
-???
-
-**\$10,000**, which is 10% of the \$100,000 left after it.
-
-$$
-\text{Bonus} = \text{Net income} \times \frac{0.10}{1.10}
-$$
-
-A bonus measured before the bonus would be \$11,000. Either way, it is a step in dividing net income, not an expense.
 
 ## buying-partners-interest
 title: Buying an existing partner's interest
@@ -195,18 +155,6 @@ New partner: bonus vs. goodwill method
 **Bonus method:** total capital is prior capital plus the contribution. Capital is only reallocated among the partners.
 
 **Goodwill method:** total capital also includes recorded goodwill, so it reflects the implied value of the business.
-
-## who-gets-the-bonus
-title: Who receives the bonus
-section: admitting-a-new-partner
-
-New partner pays more vs. less than book: who benefits?
-
-???
-
-**Pays more:** the **existing partners** benefit, in their profit-and-loss ratio.
-
-**Pays less:** the **new partner** benefits. Under the bonus method, the amount comes from the existing partners' capital, in their profit-and-loss ratio.
 
 ## bonus-method-computation
 title: Bonus method computation
@@ -245,32 +193,6 @@ Goodwill, and who is credited?
 - Recorded capital after the contribution: \$400,000
 - Goodwill: \$500,000 - \$400,000
 
-## goodwill-to-new-partner
-title: Goodwill to the new partner
-section: goodwill-method
-
-Existing capital \$240,000. Sloth contributes \$60,000 for 25% and brings goodwill.
-
-Goodwill, and Sloth's capital?
-
-???
-
-**Goodwill \$20,000; Sloth's capital \$80,000.** The existing \$240,000 represents the other 75%, so implied total capital is \$240,000 ÷ 75% = \$320,000. Sloth's 25% is \$80,000.
-
-When the new partner brings the goodwill, value the business from the **existing partners' capital**.
-
-## revaluation-before-admission
-title: Revaluation before admission
-section: revaluing-assets-before-admission
-
-Revaluation before a new partner joins: who gets the gain?
-
-???
-
-The **existing partners**, in their **profit-and-loss ratio**, because the change in value arose while they owned the business.
-
-The admission is then recorded, by the bonus or goodwill method, using the revised capital balances.
-
 ## withdrawal-bonus-method
 title: Withdrawal bonus method
 section: withdrawal-of-a-partner
@@ -289,20 +211,6 @@ Dr. Bear, Capital[e] 8,000
 Dr. Polar, Capital[e] 4,000
 Cr. Cash[a] 72,000
 ```
-
-## withdrawal-goodwill-method
-title: Withdrawal goodwill method
-section: withdrawal-of-a-partner
-
-25% partner withdraws, paid \$10,000 above capital. Goodwill method.
-
-Goodwill recorded, and in whose accounts?
-
-???
-
-**\$40,000** (\$10,000 ÷ 25%), credited to **all** the partners, including the one leaving, in the profit-and-loss ratio.
-
-The premium is only the withdrawing partner's share of the implied goodwill, so gross it up.
 
 ## liquidation-steps
 title: Liquidation steps
@@ -349,28 +257,3 @@ Who absorbs it?
 **Bear \$5,000; Polar \$3,000.** The other partners absorb it in their **relative** profit-and-loss ratio, 50:30, or 5:3.
 
 If Panda could pay, Panda would contribute the \$8,000, and the others would receive their full capital balances.
-
-## safe-payment-assumptions
-title: Safe payment assumptions
-section: installment-liquidations
-
-Partners' safe payments: two pessimistic assumptions
-
-???
-
-1. The remaining noncash assets will bring **nothing**, and any cash held back for liquidation costs will be lost too.
-2. Any partner left with a negative balance **cannot pay**, so the other partners absorb the deficiency.
-
-Whatever capital remains after those hypothetical losses can be paid now.
-
-## safe-payment-computation
-title: Safe payment computation
-section: installment-liquidations
-
-Creditors paid. Cash \$30,000, unsold assets \$60,000. Capital: Bear \$50,000, Polar \$40,000, sharing equally.
-
-Safe payments?
-
-???
-
-**Bear \$20,000; Polar \$10,000.** Assume the unsold assets bring nothing, a \$60,000 loss, or \$30,000 each. The balances left are \$20,000 and \$10,000, which total the \$30,000 of cash.

@@ -2,6 +2,20 @@
 chapter: reg-sole-proprietorship
 ---
 
+## schedule-c-net-profit
+title: Schedule C net profit
+section: schedule-c-reporting
+
+Sole proprietor: fees \$120,000, rent \$24,000, wages \$30,000, owner's SEP \$10,000, city fine \$1,000.
+
+Schedule C net profit?
+
+???
+
+**\$66,000** = \$120,000 - \$24,000 - \$30,000.
+
+The owner's own SEP contribution is an adjustment to income, not a Schedule C deduction, and a government fine is never deductible.
+
 ## barter-without-a-form
 title: Barter income with no Form 1099
 section: income
@@ -66,18 +80,6 @@ Deductible?
 
 A client meal counts only if it has a clear business purpose, is not lavish, and the owner or an employee is present.
 
-## on-premises-meals
-title: On-premises meals for employees
-section: business-meals-and-entertainment
-
-Employer's deduction: on-premises meals after 2025
-
-???
-
-**Nothing**, even though employees may still exclude the meals from income.
-
-Meals sold to customers are an exception.
-
 ## business-gifts
 title: Client gift limit
 section: business-gifts-and-recordkeeping
@@ -89,18 +91,6 @@ Deductible?
 ???
 
 **\$330** = 10 × (\$25 + \$8). The limit is \$25 per recipient per year. Incidental costs, such as engraving, packaging, and shipping, do not count toward it.
-
-## receipt-threshold
-title: When a receipt is required
-section: business-gifts-and-recordkeeping
-
-Travel and gift expenses: which need a receipt
-
-???
-
-**Every lodging expense, and any other expense of \$75 or more.**
-
-The log must show the amount, the time and place, and the business purpose, and be kept at or near the time. An expense supported only by a later estimate is not deductible at all.
 
 ## bad-debt-cash-vs-accrual
 title: Uncollectible client bills
@@ -123,18 +113,6 @@ Worthless loan: key supplier vs. friend
 
 - **Supplier:** an ordinary business bad debt, under either accounting method, because the cash lent is the basis.
 - **Friend:** a nonbusiness bad debt, deductible only when **wholly worthless** and only as a **short-term capital loss** on Schedule D.
-
-## interest-limit-exemption
-title: Exemption from the business interest limit
-section: business-interest-expense-limitation
-
-Business interest limit: exempt businesses
-
-???
-
-Those whose **average annual gross receipts for the prior three years** do not exceed a threshold indexed for inflation. Most sole proprietorships are exempt.
-
-When the limit does apply to a sole proprietorship, it applies at the owner level.
 
 ## never-deductible
 title: Costs a sole proprietor cannot deduct
@@ -171,33 +149,6 @@ Subject to employment tax?
 - **Sole proprietorship:** all \$90,000 of net profit, multiplied by 92.35%, bears self-employment tax.
 - **S corporation:** only the \$50,000 of wages bears payroll taxes.
 
-## qbi-from-schedule-c
-title: QBI from Schedule C
-section: figuring-qbi-from-schedule-c
-
-Net profit \$50,000, half of SE tax \$3,532, self-employed health insurance \$2,468.
-
-QBI?
-
-???
-
-**\$44,000.** QBI is net profit less the deductions for the business that are taken **elsewhere on the return**. Contributions to the owner's SEP would reduce it too.
-
-## qbi-deduction-below-threshold
-title: QBI deduction, two 20% limits
-section: figuring-qbi-from-schedule-c
-
-Below the threshold: QBI \$44,000, taxable income before the deduction \$60,000, no capital gains.
-
-QBI deduction?
-
-???
-
-**\$8,800**, the **lesser** of:
-
-- 20% of QBI: \$8,800
-- 20% of taxable income before the deduction, minus net capital gain: \$12,000
-
 ## qbi-what-it-reduces
 title: What the QBI deduction reduces
 section: figuring-qbi-from-schedule-c
@@ -207,18 +158,6 @@ QBI deduction reduces: taxable income, AGI, or SE tax?
 ???
 
 **Taxable income only.** It is taken after AGI, and it does not reduce net profit for self-employment tax.
-
-## hobby-expenses
-title: Income and expenses of a hobby
-section: losses-and-hobby-activities
-
-Hobby: \$5,000 of income, \$3,000 of expenses.
-
-Included, and deducted?
-
-???
-
-**\$5,000 included, nothing deducted.** Hobby income is fully taxable, and hobby expenses are not deductible at all.
 
 ## sale-of-the-business
 title: Selling a sole proprietorship

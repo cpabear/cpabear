@@ -24,6 +24,18 @@ section: organizational-and-operational-tests
 
 No more than an **insubstantial** part of its activities. The rule says it must be operated "exclusively" for exempt purposes, but in practice an insubstantial amount of anything else is allowed.
 
+## exempt-purposes
+title: Purposes that qualify
+section: exempt-purposes
+
+501(c)(3) exempt purposes
+
+???
+
+Religious, charitable, scientific, literary, educational, testing for **public safety**, fostering national or international **amateur sports**, and preventing **cruelty to children or animals**.
+
+"Charitable" is broad: it includes relieving the poor and lessening the burdens of government.
+
 ## retroactive-recognition
 title: Timing of Form 1023
 section: applying-for-recognition
@@ -71,18 +83,6 @@ One-third test passed?
 
 The founder's full gift and the investment income still count in total support.
 
-## two-percent-gift-limit
-title: Limit on one donor's gifts
-section: the-public-support-test
-
-Public support test: support limited to 2% of the total vs. counted in full
-
-???
-
-**Gifts from any one donor** count only up to 2% of total support.
-
-**Grants from governmental units** and from other publicly supported charities are not limited.
-
 ## private-inurement-vs-private-benefit
 title: Private inurement vs. private benefit
 section: what-can-cost-an-organization-its-exemption
@@ -94,6 +94,20 @@ Private inurement vs. private benefit
 **Private inurement** is about **insiders**: net earnings go to a founder, officer, or director through excessive pay, bargain sales or rentals, or personal use of assets.
 
 **Private benefit** is broader: the organization serves private rather than public interests, even those of **outsiders**.
+
+## events-that-cost-exemption
+title: Ways to lose exempt status
+section: what-can-cost-an-organization-its-exemption
+
+What can cost a 501(c)(3) organization its exemption
+
+???
+
+1. **Private inurement** or private benefit
+2. **Substantial lobbying**
+3. **Any** political campaign activity
+4. **Substantial nonexempt activity**, such as an unrelated business that becomes a primary activity
+5. No annual return for **3 consecutive years**
 
 ## lobbying-vs-campaigning
 title: Lobbying vs. campaign activity
@@ -117,32 +131,6 @@ Exempt organization stops filing annual returns: result
 
 After **3 consecutive years**, its exemption is **automatically revoked**. It must apply again to be recognized.
 
-## lobbying-election
-title: Tax on excess lobbying
-section: the-501h-lobbying-election
-
-Section 501(h) election: nontaxable amount \$145,000, lobbying spent \$165,000, none grassroots.
-
-Tax owed? Exemption lost?
-
-???
-
-**\$5,000**, or 25% of the \$20,000 excess.
-
-It **keeps its exemption** unless its lobbying normally exceeds **150%** of the limit, tested over the current year and the three before it.
-
-## lobbying-nontaxable-amount
-title: Computing the lobbying limit
-section: the-501h-lobbying-election
-
-Section 501(h) limit: 20% of the first \$500,000, 15% of the next \$500,000. Charity spends \$800,000.
-
-Lobbying limit?
-
-???
-
-**\$145,000**: 20% × \$500,000 = \$100,000, plus 15% × \$300,000 = \$45,000.
-
 ## annual-return-forms
 title: Which annual return to file
 section: annual-filing-requirements
@@ -154,16 +142,6 @@ Form 990-N vs. 990-EZ vs. 990: size
 - **990-N:** gross receipts normally \$50,000 or less.
 - **990-EZ:** receipts under \$200,000 **and** assets under \$500,000.
 - **990:** receipts of \$200,000 or more **or** assets of \$500,000 or more.
-
-## private-foundation-return
-title: Annual return of a private foundation
-section: annual-filing-requirements
-
-Private foundation with only \$30,000 of gross receipts: which annual return?
-
-???
-
-**Form 990-PF.** Every private foundation files it, whatever its size. The short Form 990-N is not available to it.
 
 ## form-990-t-threshold
 title: When Form 990-T is due
@@ -189,62 +167,6 @@ Excess benefit tax: who owes it, and how much?
 
 A manager who knowingly approved it owes 10% of the excess benefit, up to \$20,000 per transaction.
 
-## excess-compensation-tax
-title: Excess compensation excise tax
-section: other-excise-taxes
-
-Tax year after 2025: exempt organization pays an employee \$1,300,000.
-
-Excise tax, and who pays it?
-
-???
-
-**The organization** pays 21% of the pay over \$1,000,000: 21% × \$300,000 = **\$63,000**.
-
-A covered employee is now **any** current employee, not only one of the five highest-paid.
-
-## college-endowment-tax
-title: Private college endowment tax
-section: other-excise-taxes
-
-Private college endowment tax after 2025: who owes it?
-
-???
-
-Those with at least **3,000 tuition-paying students**, more than half of them in the United States, and an endowment of at least **\$500,000 per student**. The rate rises with the endowment per student:
-
-| Per student | Rate |
-|---|---:|
-| \$500,000 to \$750,000 | 1.4% |
-| \$750,000 to \$2,000,000 | 4% |
-| Above \$2,000,000 | 8% |
-
-## foundation-investment-income-tax
-title: Private foundation investment income tax
-section: private-foundation-excise-taxes
-
-Private foundation: contributions \$400,000, dividends and interest \$190,000, stock gain \$30,000, investment fees \$20,000.
-
-Base for the 1.39% tax?
-
-???
-
-**\$200,000** of net investment income: \$190,000 + \$30,000 - \$20,000. The tax is \$2,780.
-
-Contributions are not investment income. Capital losses would offset capital gains but not other income.
-
-## self-dealing
-title: Sale of land to a private foundation
-section: private-foundation-excise-taxes
-
-Substantial contributor sells a private foundation land at FMV: self-dealing?
-
-???
-
-**Yes.** Self-dealing does not depend on the price, unlike an excess benefit transaction with a public charity. The disqualified person owes an initial tax of 10% of the amount involved.
-
-The main exception is reasonable pay for services the foundation needs.
-
 ## unrelated-business-elements
 title: Elements of unrelated business income
 section: what-makes-income-unrelated
@@ -258,6 +180,18 @@ Unrelated business income: three elements
 3. The activity is **not substantially related** to the exempt purpose.
 
 Using the profits for exempt purposes does not make an activity related.
+
+## unrelated-business-tax-computation
+title: Tax on an unrelated business
+section: computing-ubti
+
+Exempt corporation's unrelated business: \$80,000 gross income, \$49,000 of directly connected expenses.
+
+Tax?
+
+???
+
+**\$6,300.** Taxable income is \$80,000 - \$49,000 - the **\$1,000 specific deduction** = \$30,000, taxed at the 21% corporate rate.
 
 ## mixed-leases
 title: Leases of real and personal property
@@ -274,20 +208,6 @@ Furnished building rent: UBI by personal property share
 | More than 50% | All of the rent |
 
 All of the rent is also taxed if it depends on the tenant's income or profits.
-
-## social-club-income
-title: Taxable income of a social club
-section: social-clubs-and-investment-income
-
-Exempt social club: dues \$400,000, nonmember fees \$50,000, nonmember costs \$30,000, interest \$11,000.
-
-Unrelated business taxable income?
-
-???
-
-**\$30,000**: \$50,000 - \$30,000 + \$11,000 - the \$1,000 specific deduction.
-
-A social club is taxed on everything except **exempt function income** from members, so its interest is taxed. A Section 501(c)(3) organization would exclude the same interest.
 
 ## passive-income-exclusions
 title: Passive income of a charity
@@ -326,16 +246,6 @@ Sponsorship wording: acknowledgment vs. advertising
 **Acknowledgment (excluded):** name, logo, location, phone number, web address, or a value-neutral list of products.
 
 **Advertising:** qualitative or comparative claims, prices or discounts, or an endorsement or invitation to buy.
-
-## acknowledgment-in-a-periodical
-title: Acknowledgment in a monthly magazine
-section: sponsorship-or-advertising
-
-Sponsor's logo in a charity's monthly magazine: qualified sponsorship?
-
-???
-
-**No.** A payment for an acknowledgment in a **regularly published periodical** never qualifies, however neutral the wording.
 
 ## debt-financed-income
 title: Rent from debt-financed property

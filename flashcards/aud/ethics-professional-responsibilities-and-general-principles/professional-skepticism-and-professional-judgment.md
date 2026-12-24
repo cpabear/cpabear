@@ -34,16 +34,6 @@ Skeptical auditor's question about ERP or AI output
 
 **Is it complete and accurate, and how do I know?** Output that looks precise can still be incomplete, built on the wrong data, or simply wrong. The auditor considers its relevance, reliability, and authenticity, as with any evidence.
 
-## skepticism-issuer-standard
-title: Skepticism in issuer audits
-section: professional-skepticism
-
-PCAOB: skepticism is part of what broader duty?
-
-???
-
-**Due professional care.** For nonissuers, GAAS instead state directly that the auditor must plan and perform the audit with professional skepticism and exercise professional judgment.
-
 ## unbiased-risk-assessment
 title: Risk assessment without bias
 section: risk-assessment-procedures-designed-without-bias
@@ -178,26 +168,6 @@ How does a used-up budget change the evidence required?
 ???
 
 **Not at all.** The standards require sufficient appropriate evidence regardless of budget. Fee pressure, deadline pressure, and the wish to keep a profitable client are impediments to skepticism, never excuses for less evidence.
-
-## firm-incentives
-title: Incentives the firm creates
-section: how-the-firm-addresses-incentives
-
-How pay and promotion should support audit quality
-
-???
-
-It holds personnel **accountable, or recognizes them, for their commitment to quality**. Paying partners only for billings and client retention rewards behavior that erodes skepticism.
-
-## budgets-and-quality
-title: Audit budgets and firm priorities
-section: how-the-firm-addresses-incentives
-
-Audit budgets at last year's hours less a discount: flaw?
-
-???
-
-The firm's **financial and operational priorities** must reflect the importance of quality. Here they drive the work instead. Budgets should reflect each client's assessed risks.
 
 ## judgment-shortcuts
 title: Judgment-making shortcuts

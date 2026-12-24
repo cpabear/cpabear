@@ -10,8 +10,8 @@ Surety vs. guarantor of collection
 
 ???
 
-- **Surety:** at once. A surety is **primarily liable**, so the creditor need not try the debtor first or even give notice of the default.
-- **Guarantor of collection:** only after the creditor has **tried and failed to collect** from the debtor.
+- **Surety:** **primarily liable**. The creditor may demand payment as soon as the debtor defaults, without trying the debtor first or giving notice.
+- **Guarantor of collection:** liable only after the creditor has **tried and failed to collect** from the debtor.
 
 A guarantor of **payment** is treated like a surety.
 
@@ -44,7 +44,7 @@ Nor can the surety complain that the creditor failed to notify it of the default
 title: Modifying the debt without the surety
 section: the-suretys-defenses
 
-Material change without consent: unpaid vs. paid surety
+Creditor changes the debt without consent: effect on unpaid vs. paid surety
 
 ???
 
@@ -64,18 +64,6 @@ A's recovery from B and from C?
 **\$30,000 from B and \$15,000 from C.**
 
 Shares follow the maximum each guaranteed: total \$180,000, so A bears 1/2, B 1/3, and C 1/6 of \$90,000. A's own share is \$45,000.
-
-## release-of-co-surety
-title: Releasing one co-surety
-section: release-of-a-co-surety
-
-\$100,000 loan in default. Co-sureties: A to \$100,000, B to \$25,000. B released without A's consent.
-
-A owes?
-
-???
-
-**\$80,000.** B's share is \$25,000 ÷ \$125,000 = 20%, or \$20,000. A is released to the extent of that share, because A can no longer collect it from B in contribution.
 
 ## classifying-collateral
 title: Classifying goods as collateral
@@ -105,12 +93,12 @@ Security interest attachment: three requirements
 title: Attachment vs. perfection
 section: perfection
 
-Attachment vs. perfection
+Security interest effective against whom: attachment vs. perfection
 
 ???
 
-- **Attachment:** the **debtor**.
-- **Perfection:** **third parties**, such as other creditors and a bankruptcy trustee.
+- **Attachment:** enforceable against the **debtor**
+- **Perfection:** effective against **third parties**, such as other creditors and a bankruptcy trustee
 
 ## security-interest-in-proceeds
 title: Security interest in proceeds
@@ -137,17 +125,17 @@ Perfected when?
 If a creditor files after attachment, its interest is perfected on the filing date.
 
 ## money-and-deposit-accounts
-title: Perfecting in money and deposit accounts
+title: Ways to perfect a security interest
 section: perfection
 
-Perfection: money vs. deposit account
+Four ways to perfect a security interest
 
 ???
 
-- **Money:** possession.
-- **Deposit account:** control.
-
-Filing, the most common method, works for most other collateral, including inventory, equipment, and accounts receivable.
+1. **Filing** a financing statement: the most common; inventory, equipment, accounts receivable
+2. **Possession:** tangible collateral; the only way for **money**
+3. **Control:** the only way for a **deposit account**
+4. **Automatic:** a PMSI in **consumer goods**
 
 ## pmsi-automatic-perfection
 title: Automatic perfection of a PMSI
@@ -197,17 +185,18 @@ Lien on a dealer's inventory: does it bind customers?
 
 The lender's interest continues in the proceeds.
 
-## consumer-to-consumer-sale
-title: Consumer buying from a consumer
-section: priority
+## default-repossession-limits
+title: Limits on a secured party after default
+section: default
 
-Consumer-to-consumer sale: when free of the store's PMSI?
+Debtor defaults: secured party's limits on repossession and sale
 
 ???
 
-When the neighbor buys **without knowing** of the security interest and the store **has not filed** a financing statement.
+- **Repossession:** without a court only if there is **no breach of the peace**
+- **Sale:** **commercially reasonable**, after reasonable notice to the debtor
 
-Filing is the only way the store can protect itself against this buyer.
+Until the sale, the debtor may **redeem** the collateral by paying the whole debt plus expenses.
 
 ## repossession-sale-proceeds
 title: Applying repossession sale proceeds
@@ -215,7 +204,7 @@ section: default
 
 Panda defaults on a \$40,000 secured loan. Collateral sold for \$46,000, costs \$3,000.
 
-Who gets or owes what?
+What does Panda get or owe?
 
 ???
 
@@ -223,30 +212,18 @@ Who gets or owes what?
 
 Had the proceeds fallen short, Panda would have owed the **deficiency**.
 
-## strict-foreclosure
-title: Strict foreclosure
-section: default
-
-Strict foreclosure
-
-???
-
-The secured party **keeps the collateral** in full or partial satisfaction of the debt instead of selling it. Keeping it in full satisfaction goes ahead unless the debtor objects within 20 days.
-
-The creditor must sell consumer goods within 90 days after taking possession if it has been paid **60%** of the price or loan.
-
 ## involuntary-petition-creditors
 title: Creditors needed for an involuntary petition
 section: starting-a-case
 
-Involuntary bankruptcy: how many creditors must join?
+Involuntary bankruptcy petition: how many creditors must join?
 
 ???
 
-- **12 or more:** at least **3**.
-- **Fewer than 12:** at least **1**.
+- **12 or more creditors:** at least **3** must join.
+- **Fewer than 12 creditors:** **1** is enough.
 
-Either way, their unsecured claims must total at least the minimum amount. An involuntary case is available only under Chapters 7 and 11, and not against a farmer or a nonprofit corporation.
+Their unsecured claims must total at least the minimum amount. An involuntary case is available only under Chapters 7 and 11, and not against a farmer or a nonprofit corporation.
 
 ## automatic-stay-exceptions
 title: What the automatic stay does not stop
@@ -273,6 +250,18 @@ Bankruptcy Chapters 7, 11, and 13
 - **Chapter 11:** reorganization, mainly for businesses. The debtor usually stays in control as **debtor in possession**.
 - **Chapter 13:** a **3- to 5-year plan** paid from future income, only for individuals with regular income.
 
+## means-test
+title: Chapter 7 means test
+section: the-three-main-chapters
+
+Chapter 7 means test: who must pass it?
+
+???
+
+An **individual** with primarily **consumer debts** whose income is **above the state median**.
+
+A debtor who can afford to repay a meaningful part of the debts is presumed to abuse Chapter 7 and is generally steered to **Chapter 13**.
+
 ## property-acquired-after-filing
 title: Property acquired after filing
 section: the-bankruptcy-estate
@@ -287,11 +276,24 @@ Which enter the estate?
 
 Under Chapter 13, later earnings and property come in too.
 
-## priority-of-unsecured-claims
-title: Top priority among unsecured claims
+## undersecured-creditor
+title: Collateral worth less than the debt
 section: distribution-of-the-debtors-property
 
-Bankruptcy rank: taxes, support, general, administrative, wages
+Bankruptcy: bank is owed \$50,000, secured by equipment worth \$35,000.
+
+How is the claim paid?
+
+???
+
+- **\$35,000** from the collateral, ahead of all others
+- **\$15,000** as an **unsecured claim**, shared with the other general creditors after the priority claims
+
+## priority-of-unsecured-claims
+title: Order of unsecured claims
+section: distribution-of-the-debtors-property
+
+Unsecured claims in bankruptcy, in order: taxes, support, general, administrative, wages
 
 ???
 
@@ -307,16 +309,29 @@ Each class is paid in full before the next receives anything. Any wages above th
 title: Debts that survive discharge
 section: discharge
 
-Nondischargeable debts: six kinds
+Nondischargeable debts: seven kinds
 
 ???
 
 1. Domestic support obligations
-2. Most student loans, unless repaying them would be an undue hardship
+2. Most student loans, absent undue hardship
 3. Certain income taxes
 4. Debts obtained by fraud
 5. Debts for willful and malicious injury
 6. Government fines and penalties
+7. Debts not listed in the schedules
+
+## discharge-denied
+title: Denial of a Chapter 7 discharge
+section: discharge
+
+Chapter 7: who gets no discharge at all?
+
+???
+
+- A **corporation or partnership**; only individuals can receive one
+- A debtor who **concealed or destroyed property**, made fraudulent transfers, or cannot explain a loss of assets
+- A debtor who received a Chapter 7 discharge within the prior **8 years**
 
 ## taxes-that-survive-discharge
 title: Income taxes in bankruptcy
@@ -328,30 +343,6 @@ Nondischargeable income taxes: two kinds
 
 - **Recent** taxes, generally those whose return was due within **3 years** before filing.
 - Taxes for which the debtor filed **no return** or a **fraudulent** one.
-
-## unlisted-debt
-title: Debt left off the schedules
-section: discharge
-
-Debt left off the bankruptcy schedules: discharged?
-
-???
-
-**No.** A debt that the debtor failed to list is not dischargeable, so the debtor still owes it after the case.
-
-## reaffirmation-rescission
-title: Rescinding a reaffirmation agreement
-section: reaffirmation-agreements
-
-Reaffirmation agreement filed June 1; discharge August 15.
-
-Last day to rescind?
-
-???
-
-**August 15.** The debtor may rescind before the discharge or within 60 days after the filing with the court, **whichever is later**. Sixty days after June 1 is July 31, so the discharge date controls.
-
-The agreement itself must have been made before the discharge.
 
 ## preference-elements
 title: Elements of a preference
@@ -374,7 +365,7 @@ Insolvency is presumed during the 90 days.
 title: Payments that are not preferences
 section: preferences-and-fraudulent-transfers
 
-Preference: fully secured bank, COD, or old supplier bill?
+Insolvent debtor pays a fully secured bank, COD, an old supplier bill: any preference?
 
 ???
 

@@ -31,12 +31,12 @@ For those applications, the auditor identifies the risks arising from the use of
 title: Packaged vs. custom software
 section: the-it-environment
 
-IT control focus: Koala's packaged vs. Panda's custom software
+Packaged vs. custom software: which IT controls the auditor focuses on
 
 ???
 
-- **Koala (packaged):** access, and how the entity configures the software. The risk of unauthorized program changes is low.
-- **Panda (custom):** program change controls need more attention, because its own programmers can change the code.
+- **Packaged** (source code cannot be changed): access, and how the entity configures the software. The risk of unauthorized program changes is low.
+- **Custom:** program change controls need more attention, because the entity's own programmers can change the code.
 
 ## cloud-models
 title: Three cloud service models
@@ -90,6 +90,18 @@ Program change controls fail: rely on an automated control?
 
 An automated control can be trusted only if nobody could have changed the program that runs it or bypassed it through unauthorized access.
 
+## sort-itgc-processes
+title: Sorting general IT controls
+section: general-it-controls
+
+ITGC process: leaver's login disabled, change tested, nightly backup
+
+???
+
+- Disabling the login: **managing access**
+- Testing the change: **managing program and other changes**
+- Running the backup: **managing IT operations**
+
 ## access-principles
 title: Principles of access management
 section: managing-access
@@ -104,6 +116,17 @@ Access management: five principles
 4. Prompt **removal** when employees leave or change jobs
 5. **Periodic reviews** in which managers confirm that access is still appropriate
 
+## incompatible-access
+title: Incompatible system access
+section: managing-access
+
+Incompatible system access: vendor files, program changes
+
+???
+
+- Whoever can **create vendors** should not be able to **approve payments**.
+- Whoever **writes a program change** should not **move it into production**.
+
 ## privileged-access-risk
 title: Privileged access
 section: privileged-access
@@ -115,6 +138,19 @@ Danger of privileged access
 A privileged user can **go around application controls entirely**: change a vendor's bank account with no approval workflow, edit a posted transaction, or, if logging is weak, erase the trail.
 
 It cannot simply be taken away, so controls limit it and watch it.
+
+## privileged-access-controls
+title: Controls over privileged access
+section: privileged-access
+
+Privileged access: four controls
+
+???
+
+1. **Few accounts**, each assigned to a named person rather than shared
+2. Ordinary accounts for **ordinary work**
+3. Elevated access **approved, then removed** after the task
+4. Activity **logged**, with the log reviewed by someone independent
 
 ## privileged-activity-review
 title: Reviewing administrator activity
@@ -150,17 +186,9 @@ Emergency program fix, untested: what must follow
 
 ???
 
-The programmer's temporary production access is disabled as soon as the fix is in place. Then the change promptly goes **back through the normal controls**: it is tested, and the IT manager and the business owner review and approve it after the fact.
+Temporary production access is **disabled** once the fix is in place. Then the change promptly goes **back through the normal controls**: testing, and approval by IT and the business owner after the fact.
 
-## emergency-change-count
-title: Rising number of emergency changes
-section: emergency-changes
-
-Rise in emergency program changes: suggests what?
-
-???
-
-People may be using the emergency path **to avoid the normal change process**.
+A rising count of emergency changes suggests people are avoiding the normal process.
 
 ## parallel-run
 title: Parallel run
@@ -237,6 +265,38 @@ Input, processing, or output? Report access, run-to-run totals, batch totals
 
 Sequence checks that flag missing or duplicate document numbers are processing controls too.
 
+## batch-totals
+title: Batch totals
+section: application-controls
+
+Batch totals: what is compared, and when
+
+???
+
+**Record counts, dollar totals, or hash totals** of a batch, **before and after entry**. A difference shows that items were lost, added, or keyed wrong.
+
+## sequence-check
+title: Sequence check
+section: application-controls
+
+Sequence check: errors it flags
+
+???
+
+**Missing or duplicate document numbers**, such as an invoice that was never processed or was processed twice.
+
+## output-controls
+title: Output controls
+section: application-controls
+
+Output controls: three examples
+
+???
+
+1. **Reconciling** output totals to input totals
+2. **Restricting distribution** of sensitive reports
+3. Management's review of **exception reports**
+
 ## automated-vs-manual
 title: Automated vs. manual controls
 section: automated-and-manual-controls
@@ -312,6 +372,19 @@ Ransomware locks billing system: assertion most at risk
 
 The auditor also asks how transactions were recorded during the outage and how data was restored, and evaluates the accounting for and disclosure of costs, customer claims, and insurance recoveries.
 
+## cybersecurity-considerations
+title: Considering cybersecurity in an audit
+section: cybersecurity
+
+Cybersecurity: four things the auditor considers
+
+???
+
+1. Has the entity **assessed** its cyber risks?
+2. How do **access and network controls** protect financial systems?
+3. Did any significant **incidents** occur during the period?
+4. How were they **reflected in the statements**?
+
 ## pervasive-itgc-weakness
 title: Reach of a general IT control weakness
 section: how-it-controls-affect-the-audit
@@ -323,6 +396,17 @@ Weak ERP change controls: which automated controls in doubt?
 **All of them.** A weakness in a general IT control is **pervasive** within the applications it covers.
 
 The auditor generally moves toward a substantive approach for the affected applications.
+
+## itgc-effect-on-approach
+title: IT controls and the audit approach
+section: how-it-controls-affect-the-audit
+
+Audit approach: effective vs. ineffective general IT controls
+
+???
+
+- **Effective:** a **combined approach** is possible. Test and rely on automated controls, and reduce substantive work.
+- **Ineffective:** a more **substantive approach**, or testing the data itself. The auditor cannot simply rely on automated controls or system reports.
 
 ## substantive-not-enough
 title: Limit of a substantive approach

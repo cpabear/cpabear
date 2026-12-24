@@ -40,6 +40,18 @@ Record it at its **fair value of \$360,000**, based on how market participants w
 
 Not using the name does not make it worth zero. Its life is the period over which its fair value diminishes, so a defensive intangible is rarely indefinite-lived.
 
+## goodwill-definition
+title: What goodwill is
+section: goodwill-and-its-initial-measurement
+
+Goodwill: what it is and when it is recorded
+
+???
+
+The part of the price paid for a **business** that cannot be assigned to identifiable net assets, such as expected synergies and an assembled workforce.
+
+It is recorded only in a **business combination**. Internally generated goodwill is never recognized.
+
 ## goodwill-formula
 title: Goodwill in a staged acquisition
 section: goodwill-and-its-initial-measurement
@@ -151,6 +163,21 @@ The **reporting unit**: an operating segment, or one level below it (a component
 
 Other indefinite-lived intangibles are tested as individual assets.
 
+## goodwill-qualitative-step
+title: Optional first step for goodwill
+section: impairment-of-goodwill
+
+Goodwill qualitative assessment (Step 0): question asked
+
+???
+
+Is it **more likely than not** (over 50%) that the reporting unit's **fair value is below its carrying amount**?
+
+- **No:** stop testing.
+- **Yes:** do the quantitative test.
+
+The company may skip this step for any unit in any period.
+
 ## goodwill-partial-impairment
 title: Goodwill impairment computation
 section: impairment-of-goodwill
@@ -204,17 +231,6 @@ Market cap below carrying amount: must goodwill be impaired?
 
 **Not necessarily.** A share price is the price of a noncontrolling interest. The unit's fair value may include the **control premium** a buyer of the whole unit would pay, and it may exceed the carrying amount.
 
-## explaining-a-control-premium
-title: Large gap from market capitalization
-section: market-capitalization-and-the-control-premium
-
-Reporting unit value far above a long-low market cap: two cautions
-
-???
-
-1. A large gap needs a **reasonable explanation**. Claiming a control premium is not enough.
-2. A **sustained drop in share price** is itself an indicator of impairment.
-
 ## private-goodwill-amortization
 title: Private company goodwill amortization
 section: the-private-company-alternative-for-goodwill
@@ -238,6 +254,23 @@ Private company goodwill alternative: when to test
 **Only when a triggering event occurs**, not annually. It may elect to evaluate triggering events only at the end of each reporting period.
 
 It tests at the **entity level or the reporting unit level**, by policy election. The loss is still carrying amount less fair value, capped at goodwill.
+
+## private-goodwill-impairment-computation
+title: Private company goodwill at a trigger
+section: the-private-company-alternative-for-goodwill
+
+Private company goodwill \$500,000, 10-year life. Trigger after 3 years: entity carried at \$2,000,000, fair value \$1,900,000.
+
+Goodwill after the test?
+
+???
+
+**\$250,000:**
+
+- After amortization: \$500,000 - (3 × \$50,000) = \$350,000
+- Impairment loss: \$2,000,000 - \$1,900,000 = \$100,000
+
+The rest is amortized over the remaining 7 years.
 
 ## intangibles-election-link
 title: Private company intangibles election
@@ -264,18 +297,6 @@ New annual amortization?
 **\$120,000.** The carrying amount is \$600,000 - (4 × \$60,000) = \$360,000, spread over 3 years.
 
 The revision is a change in estimate, so it is prospective, and past amortization is not restated.
-
-## goodwill-life-limit
-title: Extending the life of goodwill
-section: revising-the-amortization-period
-
-Private company goodwill, 7-year life, 4 years amortized: longest remaining life?
-
-???
-
-**6 years.** The cumulative amortization period for the goodwill from any one business combination can never exceed **10 years**, and 4 are used.
-
-Goodwill from each combination is tracked separately.
 
 ## indefinite-to-finite
 title: Indefinite life becomes finite

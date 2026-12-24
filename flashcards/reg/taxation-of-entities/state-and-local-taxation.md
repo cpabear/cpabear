@@ -10,7 +10,9 @@ Nexus
 
 ???
 
-The **minimum connection** between a taxpayer and a state that allows the state to impose its tax. Without it, the state cannot require the business to file a return or pay income tax.
+The **minimum connection** between a taxpayer and a state that allows the state to impose its tax.
+
+The rationale is fairness: a business that benefits from a state's markets, roads, and workforce should help pay for them, and one with no real connection should not.
 
 ## economic-nexus-income-tax
 title: Remote employee and out-of-state sales
@@ -31,27 +33,22 @@ Public Law 86-272: when a seller is protected
 
 ???
 
-Its **only** activity there is **soliciting orders for tangible personal property**, and the orders are approved and filled from **outside the state**.
+When its **only** activity in the state is **soliciting orders for tangible personal property**, and the orders are approved and filled from **outside the state**.
+
+The state then cannot impose its net income tax.
 
 ## pl-86-272-limits
 title: Limits of Public Law 86-272
 section: nexus
 
-Public Law 86-272 applies: gross receipts tax allowed?
+Public Law 86-272: what it does not protect
 
 ???
 
-**Yes.** The law limits only **net income taxes**, not sales taxes or taxes measured by gross receipts.
+- Sales of **services, intangibles, or real property**
+- **Sales taxes** and taxes measured by **gross receipts**, because the law limits only net income taxes
 
-## pl-86-272-added-services
-title: Adding services in a protected state
-section: nexus
-
-Bear adds in-state consulting: Public Law 86-272 protection?
-
-???
-
-**Bear loses it**, and the state may tax its net income. The law protects only the solicitation of orders for **tangible personal property**, not sales of services, intangibles, or real property.
+A seller that adds in-state services, such as consulting, can be taxed on its net income.
 
 ## remote-seller-sales-tax
 title: Remote sellers and sales tax
@@ -101,17 +98,6 @@ Illinois domicile: nonbusiness Florida rent and dividends go where?
 - **Rent: Florida**, where the real property is located.
 - **Interest and dividends: Illinois**, the commercial domicile, meaning the principal place from which the business is directed or managed.
 
-## business-income-tests
-title: Two tests for business income
-section: gains-on-business-property
-
-UDITPA: transactional vs. functional test
-
-???
-
-- **Transactional:** income from transactions in the regular course of the business, such as sales to customers.
-- **Functional:** income from property whose acquisition, management, and disposition are integral parts of the business.
-
 ## gain-on-factory-sale
 title: Gain on selling a factory
 section: gains-on-business-property
@@ -159,21 +145,10 @@ Throwback rule: sales added to the numerator
 
 Sales **shipped from the state** to:
 
-- a customer in a state where the **seller is not taxable**, or
+- a customer in a state where the **seller is not taxable**, because it has no nexus there or Public Law 86-272 protects it, or
 - the **U.S. government**.
 
 Not every state has the rule.
-
-## not-taxable-in-destination-state
-title: Not taxable where goods arrive
-section: throwback-sales
-
-Throwback: two reasons destination state cannot tax
-
-???
-
-1. It has **no nexus** there.
-2. **Public Law 86-272** protects it, because it only solicits orders for goods there.
 
 ## throwback-computation
 title: Sales factor with throwback
@@ -253,16 +228,6 @@ State A taxable income?
 2. Apportion the business income: \$800,000 × 25% = \$200,000.
 3. Add the nonbusiness income allocated to State A, its commercial domicile: \$100,000.
 
-## unitary-business
-title: Unitary business
-section: combined-reporting
-
-Unitary business of related corporations: test
-
-???
-
-Their operations are **integrated, interdependent, or contribute to one another**.
-
 ## combined-vs-separate-reporting
 title: Combined vs. separate reporting
 section: combined-reporting
@@ -271,9 +236,9 @@ Combined reporting for a unitary group
 
 ???
 
-It **combines the members' income**, eliminates intercompany transactions, and then apportions the total with factors that include every member.
+Related corporations whose operations are **integrated or interdependent** combine their income, eliminate intercompany transactions, and apportion the total with factors that include every member.
 
-That keeps the group from **shifting income to an affiliate in a low-tax or no-tax state**. Under separate entity reporting, each corporation files on its own.
+That keeps the group from **shifting income to an affiliate in a low-tax or no-tax state**.
 
 ## pass-through-entity-tax
 title: Pass-through entity tax

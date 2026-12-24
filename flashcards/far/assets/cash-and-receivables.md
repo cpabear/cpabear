@@ -121,6 +121,23 @@ Bank reconciliation: bank-side vs. book-side items
 
 Ask who does not yet know about the item, and adjust that side.
 
+## adjusted-cash-balance
+title: Adjusted cash balance
+section: bank-reconciliations
+
+Bank \$48,000, books \$44,300. Deposit in transit \$6,000, outstanding checks \$7,500, collected note \$2,300, fee \$100.
+
+Cash on the balance sheet?
+
+???
+
+**\$46,500.**
+
+- **Bank side:** \$48,000 + \$6,000 - \$7,500
+- **Book side:** \$44,300 + \$2,300 - \$100
+
+Both sides reach the same adjusted balance, which is the amount reported.
+
 ## bank-reconciliation-entries
 title: Bank reconciliation entries
 section: bank-reconciliations
@@ -163,6 +180,18 @@ Ending deposits in transit?
 **\$8,000.** Take the note out first, since it is not a deposit: the bank credited \$77,000 of deposits. Then \$5,000 + \$80,000 - \$77,000 = \$8,000.
 
 Outstanding checks work the same way: beginning + checks per books - checks paid by the bank.
+
+## sales-return-estimate
+title: Expected returns vs. credit losses
+section: trade-receivables
+
+Expected sales returns vs. expected credit losses: where each goes
+
+???
+
+**Returns** reduce **revenue** and create a **refund liability**, not part of the allowance.
+
+**Credit losses** are an **expense** and increase the **allowance** that reduces receivables.
 
 ## customer-credit-balances
 title: Customer credit balances
@@ -218,39 +247,33 @@ Aging schedule: what does it compute?
 
 The **required ending balance of the allowance**. Credit loss expense is whatever adjustment brings the allowance to that balance, so the balance already in the account always matters.
 
-## individually-evaluated-receivable
-title: Receivable from a bankrupt customer
+## aging-computation
+title: Aging schedule computation
 section: estimating-the-allowance
 
-Bankrupt customer's balance: how is its allowance measured?
+Aging: \$100,000 current at 1%, \$20,000 past due at 10%. Allowance now has a \$500 credit balance.
+
+Credit loss expense?
 
 ???
 
-**On its own, outside the pool.** The allowance is the part of that balance the company does not expect to collect. Leaving it in the pool as well would count the loss twice.
+**\$2,500.** The allowance must end at \$1,000 + \$2,000 = \$3,000, and it already holds \$500.
+
+```journal
+Dr. Credit loss expense[x] 2,500
+Cr. Allowance for credit losses[ca] 2,500
+```
 
 ## current-receivables-expedient
-title: Current receivables expedient
+title: Current receivables expedients
 section: estimating-the-allowance
 
-ASU 2025-05 expedient, current receivables: what to assume?
+Current receivables, ASU 2025-05: two elections that simplify the allowance
 
 ???
 
-It may assume that **conditions at the balance sheet date do not change** over the asset's remaining life, so it needs no forecast.
-
-It must still adjust historical loss rates for **current conditions**.
-
-## cash-collected-after-year-end
-title: Cash collected after year-end
-section: estimating-the-allowance
-
-ASU 2025-05: who may consider cash collected after year-end?
-
-???
-
-Entities **other than public business entities** that elect the practical expedient for current receivables.
-
-Balances collected before the statements are available to be issued then need no allowance.
+1. **Any entity:** assume conditions at the balance sheet date **do not change**, so no forecast is needed. Loss rates are still adjusted for current conditions.
+2. **An entity other than a public business entity** that elects the first: consider **cash collected after year-end**, before the statements are available to be issued.
 
 ## credit-loss-expense
 title: Credit loss expense
@@ -265,6 +288,23 @@ Credit loss expense?
 **\$9,000.** Before the adjustment, the allowance is \$6,000 - \$7,500 + \$500 = a \$1,000 **debit** balance. Reaching an \$8,000 credit balance takes \$9,000.
 
 A debit balance adds to the expense; a credit balance reduces it.
+
+## write-off-entry
+title: Entry to write off an account
+section: recording-the-allowance-write-offs-and-recoveries
+
+Customer's \$2,000 balance judged uncollectible, allowance method.
+
+Entry?
+
+???
+
+```journal
+Dr. Allowance for credit losses[ca] 2,000
+Cr. Accounts receivable[a] 2,000
+```
+
+No expense: it was recognized when the allowance was set up. Net receivables do not change either.
 
 ## write-off-effect
 title: Write-off effect
@@ -325,6 +365,20 @@ Long-term note receivable, no or low interest: measurement
 At the **present value** of its future cash receipts, discounted at the market rate. The difference from face value is a **discount**, amortized to interest income by the effective interest method.
 
 Recording the full face amount would overstate sales and understate interest income.
+
+## discount-note-interest
+title: Interest on a discounted note
+section: notes-receivable
+
+\$50,000 non-interest-bearing note due in two years, recorded at \$42,867 (8%).
+
+First-year interest income and carrying amount?
+
+???
+
+**Interest \$3,429; carrying amount \$46,296.** Interest is \$42,867 × 8%, on the carrying amount, not the \$50,000 face.
+
+The discount amortized is added to the carrying amount, which reaches \$50,000 at maturity.
 
 ## discounted-note-proceeds
 title: Discounted note proceeds
@@ -401,6 +455,24 @@ Both are borrowings with the receivables as collateral.
 
 **Assignment:** specific receivables back the loan. Record the loan, reclassify them to Accounts receivable assigned, and disclose the arrangement.
 
+## assignment-entry
+title: Entry for an assignment
+section: transfers-of-receivables
+
+\$50,000 of receivables assigned for a \$40,000 loan; bank keeps a 1% fee from the cash.
+
+Loan entry?
+
+???
+
+```journal
+Dr. Cash[a] 39,600
+Dr. Discount on notes payable[cl] 400
+Cr. Notes payable[l] 40,000
+```
+
+It is a borrowing, so there is no loss on sale. The fee is amortized to interest expense, and the \$50,000 moves to Accounts receivable assigned.
+
 ## factoring-without-recourse
 title: Factoring without recourse
 section: transfers-of-receivables
@@ -429,3 +501,20 @@ Can factoring with recourse be a sale?
 ???
 
 **Yes**, if the control conditions are met. The seller then records its recourse obligation as a **liability at fair value**, which **increases the loss** on the sale.
+
+## factoring-with-recourse-entry
+title: Entry for factoring with recourse
+section: transfers-of-receivables
+
+\$120,000 factored with recourse as a sale: 2% fee, 5% holdback, recourse obligation's fair value \$1,500.
+
+Cash received and loss?
+
+???
+
+**Cash \$111,600; loss \$3,900.**
+
+- Cash: \$120,000 - \$2,400 fee - \$6,000 holdback
+- Loss: \$2,400 fee + \$1,500 recourse liability
+
+The holdback is a receivable from the factor, not a loss.

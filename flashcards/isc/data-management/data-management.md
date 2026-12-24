@@ -2,6 +2,19 @@
 chapter: isc-data-management
 ---
 
+## extraction-methods
+title: Data extraction methods
+section: data-extraction-methods-and-techniques
+
+Data extraction: manual export, query, API, ETL
+
+???
+
+- **Manual export:** a user runs the application's export feature.
+- **Query:** SQL retrieves specific records from a database.
+- **API:** a program requests data from an application, such as a SaaS product.
+- **ETL:** an automated process extracts, transforms, and loads data into a target.
+
 ## etl-steps
 title: Three steps of ETL
 section: data-extraction-methods-and-techniques
@@ -65,37 +78,6 @@ ELT: added control risk
 2. Restricted access to the raw data.
 3. A rule that reports draw only on the validated tables.
 
-## duplicate-customer-in-etl
-title: One customer under two names
-section: data-extraction-methods-and-techniques
-
-Duplicate "Bear Co." and "Bear Company": which ETL step fixes it?
-
-???
-
-**Transform**, the step where data is cleaned, standardized, and deduplicated. That includes matching records for the same customer under different spellings.
-
-## corrections-missed-by-timestamp
-title: Corrections made by a script
-section: data-extraction-methods-and-techniques
-
-Incremental extract, corrections not timestamped: shows what?
-
-???
-
-The **uncorrected entries**. An incremental extraction recognizes changed records only by their timestamp, so it misses the corrections.
-
-## detecting-missed-changes
-title: Finding changes an extraction missed
-section: data-extraction-methods-and-techniques
-
-Changes missed by incremental extraction: two checks
-
-???
-
-1. A periodic **full extraction**.
-2. A comparison of **record counts and control totals**, such as debits and credits by period, between the source and the extracted data.
-
 ## warehouse-vs-lake
 title: Data warehouse vs. data lake
 section: data-storage-types
@@ -153,16 +135,6 @@ Why not analyze the operational database: three reasons
 2. The operational system may keep only recent detail.
 3. Its data is not combined with data from the company's other systems.
 
-## storage-for-reporting
-title: Storage for monthly reporting
-section: data-storage-types
-
-Consistent monthly reports: data warehouse or data lake?
-
-???
-
-A **data warehouse**. Its data is structured, cleaned, and integrated **before** loading, which suits reliable reporting. A lake holds raw data that gets its structure only when someone reads it.
-
 ## fact-vs-dimension-table
 title: Fact table vs. dimension table
 section: database-schemas
@@ -178,21 +150,12 @@ Fact table vs. dimension table
 title: Star vs. snowflake schema
 section: database-schemas
 
-Star schema vs. snowflake schema: structure
+Star schema vs. snowflake schema
 
 ???
 
-In a **star** schema, each dimension is a single denormalized table joined directly to the fact table. In a **snowflake** schema, the dimension tables are themselves normalized into sub-tables, such as a separate category table linked to the product table.
-
-## star-snowflake-tradeoff
-title: Star and snowflake trade-offs
-section: database-schemas
-
-Star vs. snowflake schema
-
-???
-
-**Star is faster**, because it needs fewer joins. **Snowflake stores data more efficiently**, because normalized dimensions repeat less data, at the cost of more tables and joins.
+- **Star:** each dimension is **one denormalized table** joined directly to the fact table. Queries are faster, with fewer joins.
+- **Snowflake:** dimension tables are **normalized into sub-tables**. Less data is repeated, but queries need more joins.
 
 ## fact-table-grain
 title: Grain of a fact table
@@ -229,6 +192,19 @@ Data life cycle: five stages in order
 5. Disposition
 
 Each stage needs its own controls: input validation at creation, for example, and secure, documented destruction at disposition.
+
+## life-cycle-controls
+title: Controls by life cycle stage
+section: the-data-life-cycle
+
+Data life cycle: key control at creation, storage, archival, disposition
+
+???
+
+- **Creation:** input validation
+- **Storage:** access controls, encryption, and backups
+- **Archival:** a retention policy, and a way to retrieve the data
+- **Disposition:** secure, documented destruction on the retention schedule
 
 ## deleting-a-file
 title: Deleting a file at disposition

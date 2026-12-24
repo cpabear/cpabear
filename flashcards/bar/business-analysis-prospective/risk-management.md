@@ -2,6 +2,16 @@
 chapter: bar-risk-management
 ---
 
+## coso-definition-of-risk
+title: COSO's definition of risk
+section: basic-risk-concepts
+
+COSO: definition of risk
+
+???
+
+The possibility that **events will occur and affect the achievement of strategy and business objectives**. The effect can be negative or positive, so risk includes opportunity.
+
 ## inherent-vs-residual-risk
 title: Inherent vs. residual risk
 section: basic-risk-concepts
@@ -39,6 +49,16 @@ Risk appetite or tolerance, and who sets each?
 A **tolerance**: a specific, measurable limit for one objective.
 
 The **board** sets risk appetite as a broad statement about the entity as a whole. **Management** translates it into tolerances.
+
+## erm-definition
+title: Enterprise risk management defined
+section: the-coso-erm-framework-2017
+
+COSO: definition of enterprise risk management
+
+???
+
+The **culture, capabilities, and practices**, integrated with strategy-setting and performance, that organizations rely on to manage risk in **creating, preserving, and realizing value**.
 
 ## erm-vs-internal-control
 title: COSO's ERM and internal control frameworks
@@ -80,6 +100,18 @@ COSO ERM component: risk appetite vs. board risk oversight
 
 **Board risk oversight:** Governance and Culture. The trap is to put risk appetite there because the board sets it.
 
+## components-by-activity
+title: Matching activities to ERM components
+section: five-components-and-twenty-principles
+
+ERM component: assess substantial change, define desired culture, report on risk
+
+???
+
+- Assess substantial change: **Review and Revision**
+- Define desired culture: **Governance and Culture**
+- Report on risk: **Information, Communication, and Reporting**
+
 ## performance-component-principles
 title: Principles of the Performance component
 section: five-components-and-twenty-principles
@@ -93,6 +125,16 @@ COSO ERM Performance component: five activities
 3. Prioritizing risks
 4. Implementing risk responses
 5. Developing a portfolio view
+
+## risk-severity
+title: Assessing a risk's severity
+section: identifying-and-assessing-risks
+
+Severity of a risk: two dimensions, and the tool that plots them
+
+???
+
+**Likelihood** (how probable the event is) and **impact** (how much it would matter), plotted on a **heat map**. A risk high on both comes first.
 
 ## portfolio-view-of-risk
 title: Portfolio view of risk
@@ -143,6 +185,19 @@ COSO ERM: five risk responses
 - **Pursue:** take on more risk to achieve better performance.
 - **Reduce:** lower its likelihood or impact.
 - **Share:** transfer part of it to another party.
+
+## naming-risk-responses
+title: Naming the risk response
+section: risk-responses
+
+Response: leaves a market, adds controls, buys insurance, does nothing
+
+???
+
+- Leaves the market: **avoid**
+- Adds controls: **reduce**
+- Buys insurance: **share**
+- Does nothing, because the risk is within appetite: **accept**
 
 ## insurance-as-a-response
 title: Insurance, hedging, and outsourcing
@@ -196,6 +251,16 @@ E, S, or G: data privacy, water scarcity, executive pay, labor practices, anti-c
 
 COSO's guidance puts these risks in the **same** enterprise risk management process as every other risk, not in a separate one.
 
+## esg-in-erm
+title: Process for ESG risks
+section: esg-risk-management
+
+COSO: do ESG risks need their own risk process?
+
+???
+
+**No.** They go through the same five ERM components, assessed for severity and prioritized alongside every other risk, not in a separate silo.
+
 ## futures-price-hedge
 title: Futures hedge on a purchase price
 section: market-price-risk
@@ -207,6 +272,18 @@ Effective price paid?
 ???
 
 **\$60**, which is \$8 more than the market price. The hedge locks in the cost either way, so it gives up the benefit of lower prices in exchange for protection against higher ones.
+
+## fixed-or-variable-borrowing
+title: Fixed or variable borrowing
+section: interest-rate-risk
+
+Rates expected to rise: how to borrow, and how to fix existing variable debt?
+
+???
+
+Borrow at a **fixed rate**, which locks in the cost. For existing variable-rate debt, enter a **pay-fixed, receive-variable swap** instead of refinancing.
+
+If rates are expected to fall, do the reverse.
 
 ## pay-fixed-swap-cost
 title: Net cost with an interest rate swap
@@ -221,6 +298,20 @@ Net borrowing cost, and kind of debt created?
 **5.5%**, whatever SOFR does: (SOFR + 1.5%) - SOFR + 4%. The swap turns variable-rate debt into **synthetic fixed-rate debt**, which suits a borrower worried about rising rates.
 
 The reverse swap (receive fixed, pay variable) suits one that expects rates to fall.
+
+## swap-net-settlement
+title: Net settlement of a swap
+section: interest-rate-risk
+
+Swap on a notional \$10,000,000: pay 4% fixed, receive SOFR. SOFR is 5% for the year.
+
+Net settlement?
+
+???
+
+**Receives \$100,000:** (5% - 4%) × \$10,000,000.
+
+Only the difference is paid. The notional amount never changes hands.
 
 ## interest-rate-cap-cost
 title: Borrowing cost with a rate cap
@@ -271,6 +362,19 @@ Natural hedge against currency risk
 ???
 
 **Matching** revenues and expenses, or assets and liabilities, in the **same foreign currency** so that they offset.
+
+## liquidity-risk-defenses
+title: Defenses against liquidity risk
+section: liquidity-risk
+
+Liquidity risk: four defenses
+
+???
+
+- Cash reserve
+- **Revolving credit facility** (borrowing capacity arranged in advance)
+- Cash flow forecasting
+- Assets that can be sold quickly without much loss
 
 ## swot-internal-external
 title: Internal and external SWOT factors

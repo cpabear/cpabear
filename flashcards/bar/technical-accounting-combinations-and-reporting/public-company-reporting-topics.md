@@ -61,17 +61,19 @@ Form 10-Q periods: income statement vs. cash flows
 
 Each is shown with the same period of the preceding year.
 
-## regulation-s-k-cybersecurity
-title: Cybersecurity disclosures
+## s-x-or-s-k
+title: Sorting SEC topics
 section: regulation-s-k-everything-around-the-financial-statements
 
-SEC cybersecurity reporting: annual vs. material incident
+Risk factors, auditor independence, legal proceedings: Regulation S-X or S-K?
 
 ???
 
-**Annually, on Form 10-K:** its processes for assessing and managing cybersecurity risks, the board's oversight, and management's role.
+- **Risk factors: S-K**
+- **Auditor independence: S-X**, which covers accountants' reports as well as the statements
+- **Legal proceedings: S-K**
 
-**A material incident:** on **Form 8-K**.
+Cybersecurity, market risk, and executive compensation are S-K topics too.
 
 ## mda-content
 title: Main topics of MD&A
@@ -99,6 +101,18 @@ Critical accounting estimate in MD&A: two features
 2. It has had, or is reasonably likely to have, a **material effect**.
 
 MD&A explains why the estimate is uncertain and how sensitive it is.
+
+## xbrl-purpose
+title: Purpose of XBRL
+section: xbrl
+
+XBRL: what it is and its purpose
+
+???
+
+An open, XML-based standard for **tagging** business and financial data so that **software can read it**.
+
+It makes data easier to find, **compare across companies**, and analyze, with less rekeying by hand.
 
 ## inline-xbrl
 title: Inline XBRL
@@ -134,20 +148,6 @@ Does the auditor's opinion cover XBRL tagging?
 
 **No.** The opinion covers the financial statements themselves, not the tags.
 
-## xbrl-context
-title: XBRL fact and context
-section: facts-contexts-and-period-types
-
-XBRL fact's context: three things it gives
-
-???
-
-1. The reporting **entity**
-2. The **period**
-3. Any **dimension members**, such as a segment
-
-A numeric fact also has a unit, such as U.S. dollars or shares.
-
 ## xbrl-period-type
 title: Instant vs. duration
 section: facts-contexts-and-period-types
@@ -161,6 +161,18 @@ XBRL period type: total assets, net income, ending cash balance
 - **Ending cash balance:** instant
 
 The period type follows what the amount measures (a point in time or a span of time), not which statement shows it.
+
+## codm
+title: Chief operating decision maker
+section: the-management-approach
+
+Chief operating decision maker (CODM)
+
+???
+
+The person or group that **allocates resources and assesses performance**, often the CEO or an executive committee.
+
+It is a function, not a title. The company discloses the CODM's title and position, and how the CODM uses the segment profit measures.
 
 ## operating-segment-characteristics
 title: Operating segment characteristics
@@ -212,6 +224,20 @@ Three 10% segment tests: what each is compared with
 2. **Profit or loss** (absolute amount): the **greater** of total profits of the profitable segments or total losses of the loss segments.
 3. **Assets:** combined assets of all operating segments.
 
+## segment-revenue-test-computation
+title: Segment revenue test computation
+section: the-quantitative-tests
+
+Consolidated revenue \$900,000, intersegment sales \$100,000. A segment sells \$70,000 outside and \$35,000 to other segments.
+
+Revenue test met?
+
+???
+
+**Yes.** Its revenue is \$105,000, and the threshold is 10% × \$1,000,000 = \$100,000.
+
+**Intersegment sales count on both sides:** in the segment's revenue and in the combined revenue of all operating segments.
+
 ## segment-profit-test-computation
 title: Segment profit or loss threshold
 section: the-quantitative-tests
@@ -237,6 +263,18 @@ section: the-quantitative-tests
 The **external** revenue of the **reportable** segments must total at least 75% of **consolidated revenue**. If it does not, the company adds operating segments, even ones that fail every 10% test, until it does.
 
 Intersegment sales count in the 10% revenue test but not here.
+
+## seventy-five-percent-computation
+title: 75% segment test computation
+section: the-quantitative-tests
+
+Consolidated revenue \$800,000. Reportable segments: external sales \$580,000, intersegment \$60,000.
+
+75% test met?
+
+???
+
+**No.** Only external revenue counts: \$580,000 ÷ \$800,000 = 72.5%. The threshold is \$600,000, so the company must report at least one more segment.
 
 ## combining-small-segments
 title: Combining segments below the thresholds
@@ -280,6 +318,20 @@ Reportable segment: expenses to disclose
 
 **Other segment items** are the difference between segment revenue, less those significant expenses, and segment profit or loss, with a description of what they include.
 
+## other-segment-items-computation
+title: Other segment items computation
+section: updated-requirements-asu-2023-07
+
+Segment revenue \$700,000, profit \$180,000. CODM regularly sees wages \$300,000 and freight \$140,000.
+
+Other segment items?
+
+???
+
+**\$80,000:** \$700,000 - \$300,000 - \$140,000 - \$180,000.
+
+It is whatever lies between revenue less the significant segment expenses and segment profit. The company also describes what it includes.
+
 ## single-segment-entity
 title: Entity with one reportable segment
 section: updated-requirements-asu-2023-07
@@ -289,6 +341,18 @@ Only one reportable segment: which segment disclosures?
 ???
 
 **All of them**, including significant segment expenses and other segment items. Having a single segment is no exemption.
+
+## entity-wide-disclosures
+title: Entity-wide disclosures
+section: the-full-set-of-disclosures
+
+Segment note: three entity-wide disclosures
+
+???
+
+1. Revenue by **product or service**
+2. Revenue and long-lived assets by **geographic area**
+3. **Major customers**
 
 ## major-customer
 title: Major customer disclosure
@@ -311,3 +375,18 @@ CODM sees FIFO, consolidation uses LIFO: segment note reports which?
 ???
 
 **FIFO.** Each segment amount is the measure reported to the CODM, even when it differs from the consolidated statements. The reconciliation to consolidated totals explains the difference.
+
+## segment-reconciliations
+title: Segment reconciliations
+section: measuring-and-reconciling-segment-amounts
+
+Segment totals: reconciled to which consolidated amounts?
+
+???
+
+1. Revenue
+2. Income **before income taxes**
+3. Assets
+4. Every other significant item disclosed
+
+Significant reconciling items, such as unallocated corporate expenses, are identified and described.

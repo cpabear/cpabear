@@ -29,20 +29,6 @@ Three-way match: three documents
 
 All three must agree on items, quantities, and prices.
 
-## match-difference
-title: Billed for more than arrived
-section: controls-in-the-expenditure-cycle
-
-Ordered 200 units at \$25. Receiving report shows 190, vendor bills for 200.
-
-Amount to approve?
-
-???
-
-**\$4,750** = 190 × \$25.
-
-Pay for the units actually received, after resolving the 10-unit difference with the vendor.
-
 ## canceling-documents
 title: Canceling supporting documents
 section: controls-in-the-expenditure-cycle
@@ -75,33 +61,6 @@ Search for unrecorded liabilities: four steps
 2. Review **unmatched receiving reports** from before year-end.
 3. Examine unpaid invoices and vendor statements received after year-end.
 4. **Inquire** of management and purchasing.
-
-## why-start-outside-the-ledger
-title: Where the search for liabilities starts
-section: the-search-for-unrecorded-liabilities
-
-Unrecorded liabilities: why not sample the payables ledger
-
-???
-
-**It is not in the ledger.** The auditor starts with evidence outside the payables records, such as payments made after year-end, and works back to see whether the liability was recorded at year-end.
-
-## search-finding-entry
-title: Entry for an unrecorded liability
-section: the-search-for-unrecorded-liabilities
-
-\$40,000 legal bill for December services, paid in February, never accrued.
-
-December 31 adjusting entry?
-
-???
-
-```journal
-Dr. Legal Expense[x] 40,000
-Cr. Accounts Payable[l] 40,000
-```
-
-The service was received before year-end, so both the expense and the liability were understated.
 
 ## confirming-payables-required
 title: Whether payables must be confirmed
@@ -175,16 +134,6 @@ Vouching recorded payables: which assertion?
 
 **Existence**, not completeness. Vouching will never find an unrecorded liability, and completeness (understatement) is the primary concern for payables.
 
-## expense-classification-test
-title: Reviewing the repairs account
-section: other-procedures-for-payables-and-expenses
-
-Capital items in repairs expense: which assertion?
-
-???
-
-**Classification:** whether items charged to the expense account belong elsewhere.
-
 ## duplicate-payment-analytic
 title: Data analytic for duplicate payments
 section: testing-expenses
@@ -206,46 +155,3 @@ Vendor debit balances in payables: how reported
 As a **current asset**, such as other receivables or prepaid expenses. A debit balance is a claim against that vendor and cannot be offset against amounts owed to other vendors.
 
 Common causes are a duplicate payment, a payment in advance, or goods returned after payment.
-
-## debit-balance-reclassification
-title: Reclassifying vendor debit balances
-section: debit-balances-in-accounts-payable
-
-Accounts payable \$290,000, net of \$15,000 of vendor debit balances.
-
-Correct amounts to report?
-
-???
-
-**Accounts payable of \$305,000 and \$15,000 of current assets.** Credit balances are \$290,000 + \$15,000 = \$305,000.
-
-Netting understates both the liability and the asset.
-
-## finding-purchase-commitments
-title: Finding purchase commitments
-section: purchase-commitments
-
-Finding purchase commitments: four places to look
-
-???
-
-1. Significant contracts.
-2. Board minutes.
-3. Inquiries of purchasing personnel.
-4. Open purchase orders that are unusually large or long-term.
-
-The auditor may also confirm the terms of significant contracts with the vendors.
-
-## auditing-a-commitment-loss
-title: Auditing a purchase commitment at year-end
-section: purchase-commitments
-
-Firm, noncancelable, unhedged commitment: 5,000 units at \$12. Year-end market price \$10.
-
-Expected reporting? If the price had risen?
-
-???
-
-**A \$10,000 loss** (5,000 × \$2) in earnings and a matching liability, plus disclosure if the commitment is significant.
-
-A rise in price is **not recognized**.

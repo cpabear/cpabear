@@ -14,16 +14,6 @@ Current vs. noncurrent: the dividing period
 
 A company with a long cycle, such as a winery aging its product, uses the longer cycle.
 
-## operating-cycle
-title: Operating cycle
-section: classified-and-unclassified-balance-sheets
-
-Operating cycle
-
-???
-
-The time it takes to turn **cash into inventory, inventory into receivables, and receivables back into cash**.
-
 ## unclassified-balance-sheet
 title: Unclassified balance sheet
 section: classified-and-unclassified-balance-sheets
@@ -44,6 +34,20 @@ Sinking fund for bonds due in five years: classification
 
 As a **noncurrent investment**, even though it holds cash. Cash restricted for a long-term purpose is not a current asset.
 
+## total-current-assets
+title: Total current assets
+section: current-assets
+
+Cash \$50,000, net receivables \$80,000, inventory \$120,000, prepaids \$10,000, bond sinking fund \$40,000, deferred tax asset \$15,000.
+
+Current assets?
+
+???
+
+**\$260,000**: \$50,000 + \$80,000 + \$120,000 + \$10,000.
+
+The sinking fund pays long-term debt, and deferred taxes are always noncurrent, so both are left out.
+
 ## installment-receivables
 title: Installment receivables
 section: installment-receivables-and-long-term-prepayments
@@ -53,16 +57,6 @@ Normal 30-month installment receivables: how much is current?
 ???
 
 **All of it**, including payments due more than a year away. The receivables are part of its ordinary business, because the terms match its normal trade practice.
-
-## unusual-receivables
-title: Unusual receivables
-section: installment-receivables-and-long-term-prepayments
-
-Receivable from an officer: current or noncurrent?
-
-???
-
-It is current **only for the part expected to be collected within 12 months**. The rest is noncurrent.
 
 ## multiyear-prepayment
 title: Multiyear prepayment
@@ -76,38 +70,6 @@ Classification at that date?
 
 **\$10,000 current and \$30,000 noncurrent.** Only the part that will be used up in the coming year (or operating cycle) is a current asset.
 
-## afs-current-or-noncurrent
-title: AFS securities: current or noncurrent
-section: noncurrent-assets
-
-AFS debt: what decides current or noncurrent?
-
-???
-
-**When management expects to turn it into cash**, by selling it or collecting it at maturity. Its original term does not matter: a 10-year bond that management plans to sell next quarter is current.
-
-## intangibles-amortize-or-test
-title: Intangibles: amortize or test
-section: noncurrent-assets
-
-Public entity's intangibles: amortized vs. not
-
-???
-
-**Amortized:** finite-lived intangibles, such as patents, copyrights, and customer lists.
-
-**Not amortized:** goodwill, and indefinite-lived intangibles, such as a trademark it expects to keep renewing. Indefinite-lived intangibles are tested for impairment at least annually.
-
-## electing-to-amortize-goodwill
-title: Electing to amortize goodwill
-section: noncurrent-assets
-
-Who may elect to amortize goodwill?
-
-???
-
-**Private companies and not-for-profit entities**, over **10 years or less**.
-
 ## deferred-taxes-classification
 title: Deferred taxes classification
 section: noncurrent-assets
@@ -117,55 +79,6 @@ Deferred taxes reversing next year: classification
 ???
 
 As **noncurrent**. Deferred tax assets and liabilities are always noncurrent, whatever the timing of the reversal.
-
-## dividends-declared-unpaid
-title: Dividends declared but unpaid
-section: current-liabilities
-
-Declared cash vs. stock dividend: which is a liability?
-
-???
-
-**Only the cash dividend**, a current liability, because the declaration creates the obligation. A declared stock dividend stays in equity.
-
-## refinancing-exception
-title: Refinancing exception
-section: current-liabilities
-
-Short-term debt reported as noncurrent: two conditions
-
-???
-
-1. The entity **intends** to refinance it on a long-term basis.
-2. It demonstrates the **ability** to do so before the financial statements are issued (or available to be issued).
-
-Without both, the debt is current.
-
-## ability-to-refinance
-title: Ability to refinance
-section: current-liabilities
-
-Showing ability to refinance short-term debt: two ways
-
-???
-
-1. **Actually refinancing** it on a long-term basis after the balance sheet date.
-2. Entering into a **qualifying financing agreement** that clearly permits long-term refinancing.
-
-Either must happen before the statements are issued (or available to be issued).
-
-## covenant-violation
-title: Covenant violation
-section: current-liabilities
-
-Covenant violated: two cases where debt stays noncurrent
-
-???
-
-1. The lender **waives** the right to demand repayment for more than one year from the balance sheet date.
-2. The agreement gives a **grace period**, and it is probable that the violation will be cured within it.
-
-Otherwise the debt becomes current.
 
 ## due-on-demand
 title: Debt due on demand
@@ -273,28 +186,6 @@ Working capital and current ratio after?
 ???
 
 **\$200,000 and 1.5.** Current liabilities become \$400,000, so working capital falls from \$300,000 and the current ratio from 2.0. Moving a liability from noncurrent to current lowers both.
-
-## bank-overdraft
-title: Bank overdraft
-section: format-and-disclosures
-
-Bank overdraft: how reported?
-
-???
-
-As a **current liability**, not as negative cash, unless it can be offset against another account **at the same bank**.
-
-## account-vs-report-format
-title: Account vs. report format
-section: format-and-disclosures
-
-Balance sheet: account vs. report format
-
-???
-
-**Account format:** assets on the left, liabilities and equity on the right.
-
-**Report format**, the most common in practice: assets, then liabilities, then equity, from top to bottom.
 
 ## right-of-setoff
 title: Right of setoff

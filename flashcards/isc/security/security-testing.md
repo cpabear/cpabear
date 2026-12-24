@@ -2,6 +2,18 @@
 chapter: isc-security-testing
 ---
 
+## awareness-program-elements
+title: Effective awareness program
+section: what-an-effective-program-includes
+
+Security awareness program: timing, tailoring, and measurement
+
+???
+
+- **Timing:** training at onboarding, then refreshers at least annually
+- **Tailoring:** extra content for higher-risk roles, such as staff who can send wire transfers
+- **Measurement:** completion records, test scores, and phishing simulations
+
 ## awareness-program-procedures
 title: Evaluating an awareness program
 section: procedures-to-understand-and-evaluate-the-program
@@ -27,6 +39,20 @@ Phishing simulation trends that show training works
 **A falling click rate and a rising reporting rate.**
 
 A flat click rate, even with high course completion, suggests the training is not changing behavior.
+
+## awareness-program-deficiencies
+title: Weak awareness programs
+section: common-deficiencies
+
+Security awareness program: five common deficiencies
+
+???
+
+1. Not everyone completes the training.
+2. The content is not updated for new tactics.
+3. Everyone gets the same content, whatever the role.
+4. Repeated simulation failures get no follow-up.
+5. Completion and results are not tracked.
 
 ## awareness-design-vs-operation
 title: Flaws in an awareness program
@@ -83,19 +109,6 @@ Phishing click rate flat at 22% despite extra training: four questions to ask
 3. Do repeat clickers get **escalating follow-up**?
 4. Do **high-risk roles** get targeted training?
 
-## improving-phishing-training
-title: Improving a phishing program
-section: what-an-effective-program-includes
-
-Phishing click rate not falling: four training fixes
-
-???
-
-- Role-based content, with real examples from the entity's industry
-- Escalating follow-up for repeat clickers
-- Simulations of varied difficulty
-- Measuring the **reporting rate** as well as the click rate
-
 ## finding-five-elements
 title: Elements of a finding
 section: security-assessment-reports
@@ -109,6 +122,20 @@ Security finding: five elements
 3. **Cause:** why did it happen?
 4. **Effect:** what is the risk?
 5. **Recommendation:** what should be done?
+
+## assessment-report-sections
+title: Security assessment report
+section: security-assessment-reports
+
+Security assessment report: five sections
+
+???
+
+1. **Executive summary**
+2. **Scope and objectives**
+3. **Findings**, each linked to a control or criterion
+4. **Risk rating** of each finding, from impact and likelihood
+5. **Recommendations**
 
 ## finding-element-matching
 title: Labeling parts of a finding
@@ -224,6 +251,19 @@ IT risk management walkthrough: where to start
 **A recent significant change**, such as a new system or an acquisition. Trace whether it was assessed, rated, given an owner and a response, approved at the right level, and recorded in the risk register.
 
 An annual assessment done on time can still miss a system that went live since then.
+
+## hr-walkthrough
+title: Walking through HR procedures
+section: walkthroughs-of-it-security-procedures
+
+Human resources walkthrough for IT security: what to check
+
+???
+
+- **Hiring:** background checks completed **before** access is granted
+- **Leaving:** access removed **on time**
+
+Trace one new hire from offer to first system access, and compare each step with the policy.
 
 ## trace-departures-forward
 title: Testing removal of access
@@ -380,17 +420,21 @@ SOC 2® classification?
 
 The **2 with no evidence** are more serious, because there is no sign the control operated at all.
 
-## evaluating-access-review-deviations
-title: Following up on access review deviations
-section: matching-findings-to-the-cc6-criteria
+## security-finding-classification
+title: Classifying security findings
+section: design-deficiencies-and-operating-deviations
 
-SOC 2® Type 2: 8 of 25 access reviews (32%) deviated. Service auditor's next steps?
+Design deficiency or operating deviation?
+
+(a) 4-character passwords allowed
+
+(b) Monitoring tool offline 3 weeks
 
 ???
 
-1. **Documents** the exceptions.
-2. **Investigates** their cause.
-3. **Evaluates** whether they mean the related criteria were not met, such as CC6.2 and CC6.3 on granting, changing, and removing access.
+(a) **Design deficiency:** the control would not meet the criterion even if performed perfectly.
+
+(b) **Operating deviation:** a suitably designed control did not operate as designed for part of the period.
 
 ## termination-notice-by-email
 title: Termination notices by email

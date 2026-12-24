@@ -15,29 +15,41 @@ Common law vs. UCC Article 2
 
 Settle this first, because Article 2 changes several common law rules.
 
+## bilateral-vs-unilateral
+title: Bilateral vs. unilateral contract
+section: types-of-contracts
+
+Bilateral vs. unilateral contract
+
+???
+
+- **Bilateral:** a promise for a **promise**, formed when the promises are exchanged
+- **Unilateral:** a promise for an **act**, formed only when the act is performed, such as a reward offer
+
+Once the offeree starts the act, the offeror must allow a reasonable time to finish.
+
 ## void-voidable-unenforceable
 title: Void, voidable, and unenforceable
 section: types-of-contracts
 
-Void, voidable, or unenforceable: minor's, criminal, and unwritten contracts?
+Void vs. voidable vs. unenforceable contract
 
 ???
 
-- **Voidable:** the minor's contract. It is valid, but one party may cancel it.
-- **Void:** the agreement to commit a crime. It has no legal effect at all.
-- **Unenforceable:** the oral contract. It is valid but cannot be enforced in court.
+- **Void:** no legal effect at all, such as an agreement to commit a crime
+- **Voidable:** valid, but one party may cancel it, such as a minor's contract
+- **Unenforceable:** valid, but a court will not enforce it, such as an oral sale of land
 
 ## quasi-contract
 title: Quasi-contract
 section: types-of-contracts
 
-Quasi-contract vs. contract implied in fact
+Contract implied in fact vs. quasi-contract
 
 ???
 
-A quasi-contract is **not a true contract**. A court imposes a duty to pay for a benefit received, to prevent unjust enrichment.
-
-A contract implied in fact is a real contract whose terms are inferred from the parties' conduct.
+- **Implied in fact:** a real contract whose terms are inferred from the parties' **conduct**
+- **Quasi-contract (implied in law):** **not a true contract**. A court imposes a duty to pay for a benefit received, to prevent **unjust enrichment**.
 
 ## valid-contract-elements
 title: What makes a contract valid
@@ -51,6 +63,20 @@ Valid contract: four elements
 2. **Consideration.**
 3. **Capacity.**
 4. **Legality.**
+
+## offer-requirements
+title: What makes an offer valid
+section: offer
+
+Valid offer: three requirements
+
+???
+
+1. **Intent** to be bound, judged objectively
+2. **Definite** terms
+3. **Communicated** to the offeree
+
+Advertisements, price lists, and catalogs are generally only invitations to negotiate.
 
 ## ways-an-offer-ends
 title: End of an offer
@@ -174,15 +200,7 @@ Covenant not to compete: two requirements
 1. It is **ancillary** to a legitimate transaction, such as the sale of a business or an employment contract.
 2. It is **reasonable** in duration and geographic area to protect legitimate interests.
 
-## noncompete-business-sale-vs-job
-title: Noncompetes, business sale vs. employment
-section: licensing-statutes-and-noncompete-agreements
-
-More enforceable noncompete: business sale or employment?
-
-???
-
-**The one in the sale of a business.** State law varies for employees, and some states refuse to enforce most employee noncompetes.
+Courts are more generous to one in the sale of a business than in employment.
 
 ## fraud-inducement-vs-execution
 title: Fraud in the inducement vs. execution
@@ -194,6 +212,20 @@ Fraud in the inducement vs. fraud in the execution
 
 - **Inducement:** a knowing lie about a material fact, meant to induce reliance, that the other party justifiably relied on. The contract is **voidable**.
 - **Execution:** a party is tricked about the nature of the document and does not know it is a contract. The contract is **void**.
+
+## duress-undue-influence
+title: Duress and undue influence
+section: defenses-based-on-defective-assent
+
+Duress vs. undue influence vs. innocent misrepresentation
+
+???
+
+All three make a contract **voidable**:
+
+- **Duress:** an improper threat (**void** if physical force is used)
+- **Undue influence:** unfair persuasion by someone in a position of trust
+- **Innocent misrepresentation:** a material misstatement with no knowledge it was false; rescission, but no damages
 
 ## mutual-vs-unilateral-mistake
 title: Mutual vs. unilateral mistake
@@ -291,6 +323,32 @@ Parol evidence rule: four exceptions
 3. A **condition precedent** that had to occur before the contract took effect.
 4. That the writing was **not** intended as the complete agreement.
 
+## intended-vs-incidental-beneficiary
+title: Third-party beneficiaries
+section: third-party-beneficiaries
+
+Intended vs. incidental beneficiary: who can enforce the contract?
+
+???
+
+**Only the intended beneficiary**, a person the parties meant to benefit, once the beneficiary's rights **vest**.
+
+An incidental beneficiary gains only indirectly and has no rights in the contract.
+
+## rights-not-assignable
+title: Contract rights that cannot be assigned
+section: assignment-and-delegation
+
+Contract rights are generally assignable: three exceptions
+
+???
+
+1. The **contract prohibits** assignment.
+2. It would **materially change** the other party's duties or risk.
+3. The rights are **personal** in nature.
+
+The assignee takes the rights subject to the other party's contract defenses.
+
 ## delegation-vs-novation
 title: Transferring contract duties
 section: assignment-and-delegation
@@ -307,9 +365,9 @@ A **delegation** alone leaves the delegating party liable. Duties that require p
 title: Paying after an assignment
 section: notice-of-an-assignment
 
-Koala owes Cub \$15,000. Cub assigns it to a bank; Koala pays Cub.
+Koala owes Cub \$15,000. Cub assigns the debt to a bank; Koala pays Cub.
 
-Owed to the bank without notice? With notice?
+Koala still owes the bank without notice? With notice?
 
 ???
 
@@ -330,6 +388,30 @@ Builder recovers?
 
 A **material breach** instead excuses the other party from performing and gives it a claim for damages.
 
+## anticipatory-repudiation
+title: Anticipatory repudiation
+section: conditions-and-the-standard-of-performance
+
+Anticipatory repudiation
+
+???
+
+A clear statement, **before performance is due**, that a party will not perform.
+
+The other party may treat the contract as breached and **sue immediately**.
+
+## discharge-by-agreement
+title: Discharge by agreement
+section: ways-a-contract-is-discharged
+
+Discharge by agreement: three ways
+
+???
+
+1. **Mutual rescission:** both parties agree to cancel.
+2. **Novation:** a new party replaces an original one.
+3. **Accord and satisfaction:** the parties agree to a substitute performance, and it is carried out.
+
 ## accord-vs-satisfaction
 title: Agreement to a substitute performance
 section: ways-a-contract-is-discharged
@@ -342,8 +424,22 @@ Only on **satisfaction**, when the substitute performance is carried out. The **
 
 If the debtor fails to perform it, the creditor may sue on **either** the original obligation or the accord.
 
+## discharge-by-law
+title: Discharge by operation of law
+section: ways-a-contract-is-discharged
+
+Discharge by operation of law: examples
+
+???
+
+- **Impossibility**, commercial impracticability, or frustration of purpose
+- A new law makes performance **illegal**
+- The **statute of limitations** runs
+- **Bankruptcy** discharges the debt
+- One party **materially alters** the written contract without consent
+
 ## impossibility-vs-frustration
-title: Discharge when an event is canceled
+title: Room rented for a canceled event
 section: ways-a-contract-is-discharged
 
 Room rented only to watch a concert, now canceled.
@@ -355,6 +451,17 @@ Ground for discharge?
 **Frustration of purpose:** performance is still possible, but an unforeseen event destroyed the contract's main purpose for one party.
 
 **Impossibility** requires that performance itself be objectively impossible, as when the subject matter is destroyed.
+
+## compensatory-vs-consequential
+title: Compensatory vs. consequential damages
+section: remedies-for-breach
+
+Compensatory vs. consequential damages
+
+???
+
+- **Compensatory:** put the injured party where it would have been had the contract been performed
+- **Consequential:** further losses from the breach, only if **reasonably foreseeable** when the contract was made
 
 ## liquidated-damages
 title: Liquidated damages clause

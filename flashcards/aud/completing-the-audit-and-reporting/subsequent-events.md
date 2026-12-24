@@ -125,18 +125,6 @@ Nonissuer: four subsequent events procedures
 3. **Read the minutes** of meetings held after the balance sheet date
 4. **Read the latest interim financial statements**, if any
 
-## not-every-later-test
-title: Tests done after year-end
-section: procedures-to-identify-subsequent-events
-
-Subsequent events procedure: sales cutoff test or reading January minutes?
-
-???
-
-**Reading the minutes.** It looks for new information about the period after the balance sheet date.
-
-The cutoff test uses January documents, but it tests the year-end balances themselves.
-
 ## duty-after-report-date
 title: Duty after the report date
 section: the-report-date-ends-the-search
@@ -167,7 +155,7 @@ Needed revision refused before report release: action
 
 ???
 
-**Modifies the opinion** before releasing the report.
+**Modify the opinion** before releasing the report.
 
 ## revision-after-release
 title: Statements revised after release
@@ -191,31 +179,6 @@ Released statements misstated, management inactive: two steps
 
 1. **Notify** management and those charged with governance that it will seek to prevent future reliance on the report.
 2. If they still do not act, take appropriate action to **prevent reliance**, which may include notifying regulators and other known users, usually after consulting legal counsel.
-
-## omitted-procedure-first-step
-title: First step for an omitted procedure
-section: omitted-procedures-discovered-after-the-report-release-date
-
-Omitted procedure after release: what to assess first
-
-???
-
-How important the omitted procedure is to its **present ability to support the opinion** it expressed. If other procedures make up for the omission, nothing more is needed.
-
-## omitted-procedure-action
-title: Acting on an omitted procedure
-section: omitted-procedures-discovered-after-the-report-release-date
-
-Omitted procedure after release: when to perform it
-
-???
-
-When both are true:
-
-1. The omission **impairs its present ability to support the opinion**.
-2. It believes people are **relying, or likely to rely**, on the report.
-
-If it cannot perform the procedures, it consults legal counsel about its responsibilities.
 
 ## dual-dating
 title: Dual dating vs. a single later date
@@ -257,6 +220,21 @@ Single later report date: three things to update
 
 With dual dating, only the evidence on the revised matter is updated.
 
+## omitted-procedure
+title: Procedure omitted from the audit
+section: omitted-procedures-discovered-after-the-report-release-date
+
+Omitted procedure found after report release: when to perform it
+
+???
+
+When both are true:
+
+1. The omission impairs the auditor's **present ability to support the opinion**, because other procedures do not make up for it.
+2. People are **relying, or likely to rely**, on the report.
+
+If it cannot be performed, the auditor consults legal counsel.
+
 ## registration-statement-date
 title: Registration statement search date
 section: registration-statements-under-the-securities-act-of-1933
@@ -266,25 +244,3 @@ Registration statement: subsequent events end date
 ???
 
 The registration statement's **effective date**, or as close to it as is reasonable and practicable. The auditor can be liable for misleading statements as of that date unless it made a "reasonable investigation."
-
-## registration-statement-procedures
-title: Extra registration statement work
-section: registration-statements-under-the-securities-act-of-1933
-
-Registration statement: two extra subsequent events steps
-
-???
-
-1. **Read the entire prospectus** and other pertinent portions of the registration statement.
-2. **Inquire of, and obtain written representations from**, officers and other executives responsible for financial and accounting matters about later events with a material effect.
-
-## predecessor-in-registration
-title: Predecessor auditor in a filing
-section: registration-statements-under-the-securities-act-of-1933
-
-Registration statement: predecessor auditor's two steps
-
-???
-
-1. Read the **pertinent portions** of the prospectus and registration statement.
-2. Obtain a **representation letter from the successor auditor** stating whether its audit revealed anything that might materially affect the earlier statements.

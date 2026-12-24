@@ -95,6 +95,29 @@ At-risk amount: three kinds of debt that count
 
 Other nonrecourse debt does not count. A partner's share of it adds to basis but not to the amount at risk, which is the usual gap between the two.
 
+## basis-vs-at-risk
+title: Basis vs. amount at risk
+section: hurdle-2-at-risk-465
+
+Partner: \$20,000 cash contributed, \$30,000 share of a nonrecourse equipment loan, \$35,000 loss share.
+
+Loss clearing each limit?
+
+???
+
+**Basis: all \$35,000. At risk: only \$20,000.** Basis is \$50,000, because it includes a share of all partnership debt. A nonrecourse loan on equipment is not at risk.
+
+## passive-activity
+title: Passive activity
+section: hurdle-3-passive-activity-losses-469
+
+Passive activity: two kinds
+
+???
+
+1. A trade or business in which the taxpayer does **not materially participate**
+2. **Any rental activity**, whatever the hours, unless the owner is a real estate professional
+
 ## material-participation-hours
 title: Material participation by hours
 section: material-participation
@@ -187,19 +210,6 @@ Deductible loss?
 
 The other \$15,000 is suspended and carried forward.
 
-## rental-allowance-separate-filers
-title: Rental allowance on separate returns
-section: the-rental-allowance-for-married-taxpayers
-
-Rental allowance, married filing separately: together vs. apart all year
-
-???
-
-- **Lived together at any time:** none.
-- **Lived apart all year:** up to **\$12,500**, reduced by 50% of modified AGI over **\$50,000**, so it is gone at \$75,000.
-
-A couple filing jointly shares one \$25,000 allowance, measured with their combined modified AGI.
-
 ## excess-business-loss
 title: Excess business loss
 section: hurdle-4-excess-business-loss-461l
@@ -238,19 +248,15 @@ Gross income and deductions?
 
 **\$4,000 of income and no deductions.** Cost of goods sold reduces gross receipts, but a hobby's other expenses are **not deductible at all**, even for a taxpayer who itemizes.
 
-## wash-sale-basis
-title: Wash sale replacement basis
+## wash-sale-across-year-end
+title: Wash sale around year-end
 section: wash-sales-1091
 
-100 shares sold at a \$2,500 loss, 100 of the same stock bought 20 days later for \$7,000.
-
-Deductible loss, and new basis?
+Stock sold at a loss December 20, bought back January 5: loss deductible this year?
 
 ???
 
-**No loss is deductible, and basis is \$9,500.** Buying substantially identical stock within **30 days before or after** the sale disallows the loss, which is added to the new shares' basis.
-
-The old shares' holding period also tacks on to the new ones.
+**No.** The 30 days before or after the sale run across the end of the year, so this is a wash sale. The disallowed loss is added to the basis of the replacement shares.
 
 ## wash-sale-other-buyers
 title: Purchases that trigger a wash sale

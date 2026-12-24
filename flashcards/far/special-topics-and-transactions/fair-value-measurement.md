@@ -59,6 +59,20 @@ Principal market vs. most advantageous market
 
 If there is a **principal market**, the one with the greatest volume and level of activity, its price is used **even if another market pays more**. The **most advantageous market**, the one that maximizes the amount received for an asset after transaction and transport costs, is used only when there is no principal market.
 
+## principal-market-computation
+title: Principal market price
+section: principal-market-vs-most-advantageous-market
+
+Asset's principal market pays \$50, transport cost \$2, sales commission \$3. A smaller market pays \$58.
+
+Fair value?
+
+???
+
+**\$48**: \$50 - \$2 of transport.
+
+When a principal market exists, its price is used even if another market pays more. The commission is a transaction cost, so it is never deducted.
+
 ## transaction-vs-transport-costs
 title: Transaction vs. transport costs
 section: principal-market-vs-most-advantageous-market
@@ -144,17 +158,45 @@ Three fair value approaches
 - **Cost:** the current cost to replace an asset's service capacity, adjusted for obsolescence
 - **Income:** future cash flows or earnings converted to a single present value
 
-## techniques-by-approach
+## approaches-examples
 title: Matching techniques to approaches
 section: valuation-approaches
 
-Valuation approach: matrix pricing, multiples, option pricing
+Which approach: price-to-earnings multiples, discounted cash flows, replacement cost?
 
 ???
 
-**Market approach:** matrix pricing and market multiples.
+- **Market:** quoted prices, matrix pricing, multiples of comparable companies
+- **Income:** discounted cash flows, option pricing models
+- **Cost:** current replacement cost, less obsolescence
 
-**Income approach:** option pricing models.
+## cost-approach-computation
+title: Cost approach for a used machine
+section: cost-approach
+
+Specialized machine: new equivalent costs \$200,000; 40% of its useful life remains, no other obsolescence.
+
+Fair value, cost approach?
+
+???
+
+**\$80,000**: \$200,000 × 40%.
+
+The cost approach starts from what it would cost **today** to replace the asset's service capacity, not from its original cost or book value.
+
+## discounted-cash-flow-value
+title: Patent valued by discounted cash flows
+section: income-approach
+
+Patent expected to bring in \$50,000 at each year-end for five years. 8% ordinary annuity factor 3.99271.
+
+Fair value and hierarchy level?
+
+???
+
+**\$199,636** (\$50,000 × 3.99271), under the income approach.
+
+It is **Level 3**, because the owner's own forecast of cash flows is a significant unobservable input.
 
 ## expected-cash-flow
 title: Expected cash flow
@@ -201,6 +243,20 @@ Fair value level: similar-item prices, inactive markets, yield curves
 ???
 
 **Level 2.** All are observable, but none is a quoted price for an identical item in an active market, which Level 1 requires.
+
+## level-classification-drill
+title: Classifying four holdings
+section: fair-value-hierarchy
+
+Fair value level: NYSE stock, bond off yield curves, building off comparable sales?
+
+???
+
+- **NYSE stock:** Level 1
+- **Bond priced from observable yield curves:** Level 2
+- **Building valued from comparable sales:** Level 2
+
+A private company valued with internal forecasts would be Level 3.
 
 ## lowest-significant-input
 title: Level with mixed inputs
@@ -286,17 +342,3 @@ Fair value option: three events that allow election
 3. The **accounting for an investment changes**, as when it first becomes subject to the equity method.
 
 It cannot elect the option later because the price has moved.
-
-## option-exclusions
-title: Fair value option exclusions
-section: eligible-items-and-election-dates
-
-Fair value option: five ineligible items
-
-???
-
-1. Investments that must be **consolidated**
-2. **Pension**, other postretirement, and deferred compensation obligations
-3. Financial assets and liabilities under **leases**
-4. **Deposit liabilities** of banks and similar institutions
-5. Instruments the issuer classifies, in whole or in part, as **equity**

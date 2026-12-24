@@ -76,18 +76,6 @@ AGI rises, gifts under the limits: effect on medical and charitable deductions
 
 **Each can only shrink or stay the same**, because its floor rises: 7.5% of AGI for medical expenses and 0.5% of AGI for charitable gifts.
 
-## agi-change-salt-cap
-title: SALT cap after an AGI correction
-section: solution
-
-Joint MAGI, already above the SALT phase-down threshold, rises by \$40,000.
-
-Effect on the SALT cap?
-
-???
-
-It falls by **\$12,000**, or 30% of the added MAGI, but never below the **\$10,000** floor.
-
 ## wash-sale-code-w
 title: Wash sale reported by the broker
 section: solution-1
@@ -101,60 +89,6 @@ How is the sale reported?
 On **Form 8949 with code W and a \$3,000 adjustment**, which brings the result to zero. A sale that needs an adjustment cannot go straight to Schedule D.
 
 The basis of the replacement shares goes up by \$3,000.
-
-## net-capital-loss-overstated
-title: Capital loss copied to Form 1040
-section: solution-1
-
-Single: \$20,000 net capital loss, all deducted on the draft Form 1040.
-
-AGI change when corrected?
-
-???
-
-It **raises AGI by \$17,000**. Only \$3,000 of a net capital loss is deductible against other income, and the rest carries forward.
-
-## carryover-wrong-character
-title: Carryover on the wrong line
-section: solution-1
-
-Net capital loss far above \$3,000, long-term carryover entered as short-term.
-
-Does fixing it change this year's taxable income?
-
-???
-
-**No.** Once the \$3,000 limit binds, the error changes only **what carries forward**, and its character.
-
-It still matters. A short-term carryforward would be netted next year against short-term gains, which are taxed at ordinary rates.
-
-## carryover-character-computation
-title: Character of the next carryforward
-section: solution-1
-
-Single: \$5,000 net short-term gain, \$8,000 long-term loss, \$10,000 long-term carryover.
-
-Deducted now, and carried forward?
-
-???
-
-**\$3,000 is deducted, and \$10,000 carries forward, all long-term.** The net long-term loss is \$18,000, and after the \$5,000 gain the net capital loss is \$13,000.
-
-Nothing carries forward as short-term, because the short-term group ended with a gain.
-
-## hobby-on-schedule-c
-title: Hobby reported on Schedule C
-section: solution-1
-
-Hobby on Schedule C: \$4,000 of fees, \$7,000 of expenses, no cost of goods sold.
-
-AGI change when corrected?
-
-???
-
-It **raises AGI by \$7,000**. The \$3,000 loss comes off, and the \$4,000 of fees goes on as other income with no deduction for the expenses.
-
-Hobby income is not self-employment income, so Schedule SE is not needed.
 
 ## loss-limit-forms
 title: Forms behind an S corporation loss

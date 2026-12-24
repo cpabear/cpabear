@@ -73,6 +73,32 @@ A loss that is **probable but cannot be reasonably estimated**, and a loss that 
 
 The note describes the nature of the contingency and gives an estimate of the possible loss or range, or says that an estimate cannot be made.
 
+## remote-loss
+title: Remote losses
+section: loss-contingencies
+
+Remote loss contingency: accrue or disclose?
+
+???
+
+**Neither**, with one exception: a **guarantee** of another party's debt is disclosed even when the chance of paying is remote.
+
+## three-lawsuits
+title: Three lawsuits at year-end
+section: loss-contingencies
+
+Lawsuits: A probable, \$200,000. B reasonably possible, \$150,000. C remote, \$1,000,000.
+
+Accrue and disclose?
+
+???
+
+- **A:** accrue \$200,000
+- **B:** disclose the \$150,000 possible loss, with no accrual
+- **C:** nothing
+
+Likelihood decides, not size.
+
 ## range-no-best-estimate
 title: Range with no best estimate
 section: measuring-a-range-of-loss
@@ -127,6 +153,20 @@ Unasserted claim: first question to ask
 - **No:** neither accrue nor disclose, even if a claim would probably succeed.
 - **Yes:** apply the usual test to the outcome. Accrue a probable, estimable loss, and disclose a reasonably possible one.
 
+## unasserted-defect-claims
+title: Defect no customer has reported
+section: unasserted-claims
+
+400 faulty heaters sold, no complaints yet. Claims and losses probable, \$125 per repair.
+
+Accrue at year-end?
+
+???
+
+**Yes, \$50,000** (400 × \$125). The event, the sale of faulty heaters, has already happened. Assertion is probable, and so is a loss that can be estimated.
+
+If claims were unlikely ever to be made, nothing would be accrued or disclosed.
+
 ## insurance-recovery-gross
 title: Insurance recovery on a loss
 section: insurance-and-other-recoveries
@@ -140,6 +180,18 @@ Balance sheet?
 **A \$500,000 liability and a separate \$400,000 insurance receivable.** Kodiak owes the plaintiff and the insurer owes Kodiak, so the two are not offset.
 
 In the income statement, the recovery may reduce the related loss, for a net expense of \$100,000.
+
+## recovery-recognition
+title: Recognizing a recovery
+section: insurance-and-other-recoveries
+
+Insurance recovery on an accrued loss: when, how much, and netted?
+
+???
+
+Recognize it when **probable**, and only **up to the loss recognized**. Any more is a gain contingency.
+
+Report it as a separate **asset**. It does not reduce the liability, because the insurer and the plaintiff are different parties.
 
 ## settlement-after-issuance
 title: Settlement after issuance
@@ -171,20 +223,6 @@ When a claim has been asserted, or is probable of assertion, **and** the company
 
 Being named a potentially responsible party for such a site usually settles the question.
 
-## insolvent-prp-share
-title: Insolvent party's cleanup share
-section: environmental-remediation-liabilities
-
-\$1,000,000 cleanup. Kodiak's share is 40%. A 20% party is insolvent; paying parties absorb its share proportionately.
-
-Kodiak's accrual?
-
-???
-
-**\$500,000.** Its own \$400,000, plus 40/80 of the insolvent party's \$200,000, or \$100,000.
-
-Each party accrues its allocable share plus its share of any amount the others or the government will not pay.
-
 ## discounting-the-accrual
 title: Discounting the accrual
 section: environmental-remediation-liabilities
@@ -205,30 +243,6 @@ Environmental remediation liability vs. ARO
 
 - **Remediation liability:** arises from **improper** operation, such as a leak or spill. The cost is **expensed**.
 - **Asset retirement obligation:** arises from the **normal** operation of a long-lived asset, such as a legal duty to cap a landfill. Its fair value is **added to the asset's cost**.
-
-## counsel-names-likely-amount
-title: Counsel names a likely amount
-section: measuring-a-range-of-loss
-
-Probable loss \$150,000 to \$450,000, no best estimate. Counsel then names \$250,000 as most likely.
-
-Change in accrual and disclosure?
-
-???
-
-**Accrual:** up from the \$150,000 minimum to the \$250,000 best estimate.
-
-**Possible additional loss disclosed:** down from \$300,000 to \$200,000.
-
-## injured-guest-no-claim
-title: Injured guest who has not complained
-section: unasserted-claims
-
-Injured guest unlikely to sue but likely to win: accrue or disclose?
-
-???
-
-**Neither.** For an unasserted claim, the first question is whether it is probable that the claim will be **asserted**. Here it is not, so the chance of losing never comes into it.
 
 ## guarantee-inception-liability
 title: Guarantee with remote default
@@ -281,6 +295,8 @@ Debt guarantees disclosed but not recognized
 
 Guarantees **within a group**: a parent's guarantee of its subsidiary's debt, a subsidiary's guarantee of its parent's debt, and guarantees between companies under common control.
 
+They are disclosed, with the maximum possible payment, even if default is remote.
+
 ## guarantee-in-a-sale
 title: Guarantee given in a sale
 section: guarantees-issued-without-a-separate-fee
@@ -309,20 +325,6 @@ Guarantee of a supplier's loan for no fee: inception entry
 ???
 
 Debit **expense** and credit **guarantee liability** for the guarantee's fair value, for example the premium it would charge to issue the same guarantee in a standalone, arm's-length transaction with an unrelated party.
-
-## parent-guarantees-subsidiary-loan
-title: Parent's guarantee of a subsidiary's loan
-section: guarantees
-
-Parent guarantees its wholly owned subsidiary's \$5,000,000 loan. Default is remote.
-
-Recognize and disclose?
-
-???
-
-**It recognizes no liability.** A parent's guarantee of its subsidiary's debt is an exception to the recognition rule.
-
-**It discloses the guarantee**, with its nature, its term, and the \$5,000,000 maximum payment, even though default is remote.
 
 ## gain-contingency
 title: Jury award under appeal
@@ -366,17 +368,3 @@ Business interruption insurance: when recognized?
 ???
 
 **When the claim is settled.** The whole recovery is a gain contingency. Profits that were never earned were never recorded, so there is no recorded loss for it to offset.
-
-## gain-settled-after-year-end
-title: Gain settled after year-end
-section: gain-contingencies
-
-Polar's patent suit: win probable at December 31, settled for \$400,000 on February 5, before issuance.
-
-Reporting in the December 31 statements?
-
-???
-
-**Disclosed only**, as a subsequent event.
-
-A gain is recognized when it is **realized**, however probable it was at year-end. Polar records the \$400,000 gain in the new year.

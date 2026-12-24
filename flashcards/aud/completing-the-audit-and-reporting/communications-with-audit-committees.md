@@ -15,34 +15,16 @@ The people responsible for overseeing the entity's **strategic direction and its
 In a public company this is usually the audit committee of the board. In a small private company it may be the full board, or even the owner who also runs the business.
 
 ## explaining-the-audits-assurance
-title: Explaining what an audit provides
+title: Explaining the auditor's responsibilities
 section: the-auditors-responsibilities
 
-What to tell the board about an audit's assurance
+Nonintegrated audit: what to tell governance about the auditor's responsibilities
 
 ???
 
-That the audit is designed to provide **reasonable, not absolute, assurance**, and that it does not relieve management or those charged with governance of their own responsibilities.
-
-## internal-control-explanation
-title: Why the auditor considers internal control
-section: the-auditors-responsibilities
-
-Nonintegrated audit: what to tell governance about ICFR
-
-???
-
-That it considers internal control **to design its audit procedures**, not to express an opinion on internal control.
-
-## scope-and-timing-detail
-title: How much of the plan to share
-section: planned-scope-and-timing
-
-Audit committee wants surprise count sites: response
-
-???
-
-**Decline to name them.** The auditor gives an overview of the planned scope and timing, including how it plans to address significant risks, but keeps it general enough that the audit does not become predictable.
+1. The auditor gives an opinion based on **reasonable, not absolute, assurance**.
+2. The audit **does not relieve** management or governance of their own responsibilities.
+3. The auditor considers internal control to **design its procedures**, not to give an opinion on it.
 
 ## disagreements-with-management
 title: Disagreements with management
@@ -140,6 +122,18 @@ Issuer's alternative treatments: three things to communicate
 
 Telling the committee does not mean anything is wrong. The statements can be fairly presented under the method management chose.
 
+## uncorrected-misstatements-to-governance
+title: Telling governance about uncorrected misstatements
+section: uncorrected-misstatements
+
+Uncorrected misstatements: three things to give governance
+
+???
+
+1. Each misstatement and its effect, with **material ones identified individually**
+2. The **aggregate effect**, including misstatements from **prior periods**
+3. A **request to correct** them
+
 ## clearly-trivial-cutoff
 title: Cutoff for communicating misstatements
 section: uncorrected-misstatements
@@ -162,59 +156,37 @@ Corrected misstatements to communicate: nonissuer vs. issuer
 
 **Issuer:** every one, **material or not**, that might not have been detected except through the audit, other than clearly trivial ones.
 
-## independence-timing-issuers
-title: Timing of independence communications
-section: independence-communications
-
-PCAOB independence communications: when
-
-???
-
-**Before accepting an initial engagement, and at least annually after that.** In the annual communication, the firm also affirms in writing that it is independent under PCAOB rules.
-
-## independence-form-issuers
-title: Form of independence communications
-section: independence-communications
-
-PCAOB independence communication to the audit committee
-
-???
-
-**In writing:** all relationships between the firm (and its affiliates) and the company, or persons in financial reporting oversight roles, that may reasonably be thought to bear on independence.
-
-The auditor then **discusses** their potential effects on independence with the committee and **documents** the discussion.
-
 ## independence-nonissuers
 title: Independence communications for nonissuers
 section: independence-communications
 
-AICPA: written independence communication required?
+Nonissuer: written independence communication to governance required?
 
 ???
 
-**No.** The auditor may still discuss independence with them, for example when nonattest services raise threats that the auditor has addressed with safeguards.
+**No.** AU-C 260 has no such requirement; the PCAOB's applies to issuers. The auditor may still discuss independence, for example when nonattest services raise threats that safeguards have addressed.
 
 ## inadequate-two-way-communication
 title: Inadequate two-way communication
 section: two-way-communication
 
-Inadequate two-way communication: what to consider
+Two-way communication with governance is inadequate: what to consider
 
 ???
 
-It considers the effect on its **risk assessment** and on its ability to obtain **sufficient evidence**.
+The effect on the auditor's **risk assessment** and on its ability to obtain **sufficient evidence**.
 
-It may need to act, which can include modifying the opinion for a **scope limitation** or **withdrawing** from the engagement.
+The auditor may need to act, which can include modifying the opinion for a **scope limitation** or **withdrawing**.
 
 ## communicating-with-a-subgroup
 title: Communicating with a subgroup
 section: who-receives-the-communication
 
-Executive fraud told to audit committee: what else to decide
+Executive fraud reported to the audit committee: what else to decide
 
 ???
 
-**Whether it also needs to communicate with the governing body as a whole.** The audit committee is only a subgroup of those charged with governance, and a matter like this should not stop there.
+Whether it also needs to go to the **governing body as a whole**. The audit committee is only a subgroup of those charged with governance, and a matter this serious should not stop there.
 
 ## owner-who-manages
 title: Sole owner who also manages

@@ -15,16 +15,6 @@ Control of a leased asset's use: two requirements
 
 A contract for deliveries by whatever trucks the supplier chooses is a service, not a lease of the trucks.
 
-## substantive-substitution
-title: Supplier's right to swap assets
-section: what-is-a-lease
-
-Supplier may swap the asset: when is there no lease?
-
-???
-
-When the right is **substantive**: the supplier has the practical ability to substitute another asset **and** would benefit economically from doing so. There is then no identified asset.
-
 ## non-lease-components
 title: Non-lease components
 section: lease-and-non-lease-components
@@ -36,6 +26,20 @@ Rent that includes maintenance: lessee's treatment
 It **separates** the lease from the service and allocates the payment by relative standalone prices. As a practical expedient, elected by class of underlying asset, it may combine them into a single lease component.
 
 Payments for the lessor's property taxes and insurance are not a separate component.
+
+## lease-component-allocation
+title: Splitting rent from maintenance
+section: lease-and-non-lease-components
+
+Rent of \$10,000 a month includes maintenance. Standalone: lease \$9,000, maintenance \$3,000.
+
+Lease component?
+
+???
+
+**\$7,500**: \$10,000 × 9,000/12,000. The other \$2,500 is expensed as maintenance.
+
+If the lessee elects to combine the components, the full \$10,000 is a lease payment, which raises the liability.
 
 ## ownes-criteria
 title: OWNES criteria
@@ -89,6 +93,32 @@ At least **75% of the asset's remaining economic life**, the commonly used thres
 
 Skip the test when the lease begins at or near the **end** of the asset's economic life, commonly read as its last 25%.
 
+## classify-by-present-value
+title: Classifying a five-year lease
+section: classification-finance-vs-operating-lease-ownes
+
+Five-year lease, eight-year asset life. Payments' present value \$92,000, asset's fair value \$100,000. No other criterion met.
+
+Classification?
+
+???
+
+**Finance lease.** The present value is 92% of fair value, over the 90% threshold. The term is only 62.5% of the asset's life, under 75%, but **any one** criterion is enough.
+
+## classify-operating
+title: Classifying a returned machine
+section: classification-finance-vs-operating-lease-ownes
+
+Lease of 6 years, asset life 10. Present value 70% of fair value; standard machine returned at the end, no option.
+
+Classification?
+
+???
+
+**Operating lease.** The term is 60% of the life (under 75%), the present value is under 90%, and there is no transfer, purchase option, or specialized asset.
+
+It still goes on the balance sheet as an ROU asset and a lease liability.
+
 ## lease-term
 title: Lease term
 section: lease-term
@@ -126,6 +156,48 @@ Variable lease payments: in vs. out of the liability
 - **In:** payments that depend on an **index or rate**, measured at the index or rate at commencement. Later changes in the index are expensed as they occur.
 - **Out:** payments based on **usage or performance**, such as a percentage of the lessee's sales. They are expensed as incurred.
 
+## payments-in-liability
+title: Payments in the lease liability
+section: lease-payments
+
+Lease payments included in the lease liability: five
+
+???
+
+1. **Fixed** payments, less incentives receivable
+2. Variable payments tied to an **index or rate**
+3. A **purchase option** price, if exercise is reasonably certain
+4. **Termination penalties**, if the term assumes termination
+5. Amounts **probable of being owed** on a residual value guarantee
+
+## purchase-option
+title: Purchase option effects
+section: lease-payments
+
+Purchase option reasonably certain to be exercised: three effects
+
+???
+
+1. The **exercise price** goes into the lease payments.
+2. The lease is a **finance lease**.
+3. The ROU asset is amortized over the asset's **useful life**, not the lease term.
+
+If exercise is not reasonably certain, the option is ignored.
+
+## percentage-rent
+title: Rent based on sales
+section: lease-payments
+
+Operating lease: \$60,000 fixed rent a year plus 3% of store sales. This year's sales \$500,000.
+
+Lease cost, and amount in the liability?
+
+???
+
+**Cost \$75,000**: \$60,000 + \$15,000. Only the **fixed payments** are in the lease liability.
+
+Rent based on sales is expensed when incurred, never estimated in the liability.
+
 ## lessee-discount-rate
 title: Lessee discount rate
 section: discount-rate
@@ -149,6 +221,18 @@ Lease liability to ROU asset: three adjustments
 - **Add** lease payments made at or before commencement.
 - **Add** initial direct costs.
 - **Subtract** lease incentives received.
+
+## rou-asset-computation
+title: ROU asset with all adjustments
+section: the-rou-asset
+
+Lease liability \$90,000 after a \$10,000 payment at commencement. Broker commission \$4,000, landlord incentive received \$6,000.
+
+ROU asset?
+
+???
+
+**\$98,000**: \$90,000 + \$10,000 + \$4,000 - \$6,000.
 
 ## payment-at-commencement
 title: Payment at commencement
@@ -176,6 +260,18 @@ ROU asset?
 
 **\$71,542**: the \$51,542 liability plus the \$20,000 paid at commencement.
 
+## interest-in-first-payment
+title: Interest in a payment at commencement
+section: the-rou-asset
+
+Lease payment made at commencement: how much is interest?
+
+???
+
+**None.** No time has passed, so the whole payment is principal, and it is left out of the lease liability.
+
+Interest starts to accrue on the balance left after that payment.
+
 ## initial-direct-costs
 title: Initial direct costs
 section: what-counts-as-an-initial-direct-cost
@@ -187,6 +283,23 @@ Amount in the ROU asset?
 ???
 
 **\$9,000.** Initial direct costs are only the incremental ones, which would not have been incurred if the lease had not been obtained. The other \$6,000 would have been spent whether or not the lease was signed, so it is expensed as incurred.
+
+## commencement-entry
+title: Entry at commencement
+section: initial-measurement
+
+Operating lease: \$20,000 at the end of each of three years. 5% ordinary annuity factor 2.72325.
+
+Entry at commencement?
+
+???
+
+```journal
+Dr. Right-of-use asset[a] 54,465
+Cr. Lease liability[l] 54,465
+```
+
+\$20,000 × 2.72325. A finance lease has the **same entry**; the two differ only in how expense is recognized afterward.
 
 ## operating-lease-cost
 title: Operating lease cost
@@ -201,6 +314,40 @@ Annual lease cost?
 **\$35,000.** An operating lease has a single, straight-line cost: the total cost of the lease, spread evenly over its term.
 
 (\$132,000 of payments + \$8,000 commission) ÷ 4 = \$35,000.
+
+## operating-year-one-entries
+title: Operating lease year-end entries
+section: year-1-payment-and-expense
+
+Operating lease liability \$54,465, 5% rate, level \$20,000 payment at year-end.
+
+Year 1 entries?
+
+???
+
+```journal
+Dr. Lease expense[x] 20,000
+Cr. Cash[a] 20,000
+```
+
+```journal
+Dr. Lease liability[l] 17,277
+Cr. Right-of-use asset[a] 17,277
+```
+
+The liability falls by the payment less interest: \$20,000 - \$2,723. The interest is not shown as interest expense.
+
+## rent-free-period
+title: Rent-free months
+section: year-1-payment-and-expense
+
+36-month operating lease: first six months free, then \$3,000 a month.
+
+Monthly lease cost?
+
+???
+
+**\$2,500**: 30 × \$3,000 = \$90,000, spread straight-line over all **36** months, including the free ones.
 
 ## operating-rou-amortization
 title: Operating ROU amortization
@@ -229,16 +376,16 @@ Rising operating lease payments: ROU asset above or below liability?
 This ignores any unamortized initial direct costs and lease incentives, which also adjust the asset.
 
 ## rou-impairment
-title: ROU impairment
+title: Impaired operating lease asset
 section: impairment-of-the-rou-asset
 
-Operating lease ROU impairment: effect on liability and cost
+Operating lease's ROU asset is written down: effect on the lease liability and later cost
 
 ???
 
-The **liability does not change**. The cost is **no longer straight-line**: each period it is amortization of the remaining ROU asset, usually straight-line, plus interest on the liability, so it is front-loaded like a finance lease's.
+**Lease liability:** none. It is still the present value of the remaining payments.
 
-It is still reported as a single lease cost.
+**Later cost:** no longer straight-line. Each year's single lease cost is amortization of the reduced ROU asset plus interest on the liability, so it is **front-loaded**.
 
 ## finance-lease-payment
 title: Finance lease payment
@@ -272,6 +419,47 @@ Usually the **lease term**, or the asset's useful life if that is shorter.
 
 If ownership transfers or a purchase option is reasonably certain to be exercised, use the asset's **useful life**, because the lessee expects to keep the asset.
 
+## rou-amortization-computation
+title: ROU amortization with and without transfer
+section: year-1
+
+Finance lease ROU asset \$60,000, four-year term, six-year useful life.
+
+Annual amortization: title returns to lessor vs. passes to lessee?
+
+???
+
+- **Returns to lessor: \$15,000**, over the four-year term
+- **Passes to lessee: \$10,000**, over the six-year useful life, because the lessee keeps the asset
+
+## finance-first-year-expense
+title: Finance lease first-year expense
+section: year-1
+
+Four-year finance lease: ROU asset and liability \$80,000, 5% rate, first payment at year-end.
+
+Total Year 1 expense?
+
+???
+
+**\$24,000**: amortization \$20,000 (\$80,000 ÷ 4) + interest \$4,000 (\$80,000 × 5%).
+
+The total falls each year as interest declines, so the expense is front-loaded.
+
+## finance-second-year-interest
+title: Finance lease second-year interest
+section: amortization-schedule
+
+Finance lease liability \$100,000 on January 1, Year 1, 6% rate, \$25,000 paid each December 31.
+
+Year 2 interest?
+
+???
+
+**\$4,860**: \$81,000 × 6%.
+
+Year 1's payment covered \$6,000 of interest and \$19,000 of principal, so the liability fell to \$81,000.
+
 ## current-portion
 title: Current portion of a lease liability
 section: current-and-noncurrent-portions
@@ -283,6 +471,16 @@ Current portion?
 ???
 
 **\$19,000**, the principal in next year's payment. The \$3,000 of interest has not accrued yet, so it is not a liability at year-end. The other \$41,000 is noncurrent.
+
+## lease-presentation
+title: Combining lease balances
+section: current-and-noncurrent-portions
+
+Can finance and operating lease balances share a line?
+
+???
+
+**Never.** They may each be shown separately, or included in other lines that the notes name, but a finance lease balance and an operating lease balance never go in the same line item.
 
 ## operating-vs-finance-cost
 title: Operating vs. finance lease cost

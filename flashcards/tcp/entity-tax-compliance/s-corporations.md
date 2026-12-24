@@ -2,6 +2,19 @@
 chapter: tcp-s-corporations
 ---
 
+## s-corporation-eligibility
+title: Who can be an S corporation
+section: eligibility-in-brief
+
+S corporation: eligibility requirements
+
+???
+
+- **Domestic** corporation
+- No more than **100 shareholders** (family members can count as one)
+- **Eligible shareholders** only: U.S. citizens and residents, estates, certain trusts and exempt organizations. No partnerships, corporations, or nonresident aliens
+- **One class of stock** (voting differences are fine)
+
 ## s-and-c-short-years
 title: S and C short years
 section: the-s-and-c-short-years
@@ -59,6 +72,18 @@ Loss allowed?
 - Less nondeductible expenses: \$6,000
 - Less the loss: \$0, with \$4,000 suspended
 
+## suspended-loss-above-basis
+title: Loss that exceeds all basis
+section: adjustments-and-their-order
+
+S corp loss above stock and debt basis: what happens to it?
+
+???
+
+It is suspended and carries forward **indefinitely**, until income, a contribution, or a new loan from the shareholder restores basis.
+
+It is **personal** to the shareholder, so it does not pass to a buyer of the stock.
+
 ## charitable-gift-of-property
 title: Property the corporation gives to charity
 section: adjustments-and-their-order
@@ -70,6 +95,22 @@ S corp gives appreciated property to charity: stock basis reduction
 By the shareholder's share of the corporation's **adjusted basis** in the property, not its FMV.
 
 The charitable deduction that passes through generally reflects FMV, so the appreciation is deducted without ever reducing basis.
+
+## contributed-property-with-a-liability
+title: Contributing property with some debt
+section: contributions-of-noncash-property
+
+Sole owner gives an S corp equipment: FMV \$90,000, basis \$60,000, \$25,000 liability assumed.
+
+Gain, stock basis added, corporation's basis?
+
+???
+
+- **Gain: none**, since the liability is below basis
+- **Stock basis added: \$35,000** = \$60,000 - \$25,000
+- **Corporation's basis: \$60,000**, carried over
+
+Unlike a partner, the shareholder gets no basis back for a share of the debt.
 
 ## liability-above-basis
 title: Contributed property with a large liability
@@ -116,6 +157,18 @@ Loss clearing the basis limit, and bases left?
 
 The \$35,000 must still clear the at-risk and passive activity limits.
 
+## order-of-restoring-basis
+title: Rebuilding reduced debt basis
+section: restoring-debt-basis-and-repayments
+
+S corp losses cut stock and debt basis: which does later net income restore first?
+
+???
+
+**Debt basis first**, up to its original amount, then stock basis.
+
+It is the reverse of how losses use basis up: stock first, then debt.
+
 ## partial-loan-repayment
 title: Partial repayment with reduced debt basis
 section: restoring-debt-basis-and-repayments
@@ -158,6 +211,32 @@ S corp with AE&P: order of distribution layers
 
 With no AE&P, distributions are simply tax-free up to stock basis, then capital gain.
 
+## distribution-without-ep
+title: Distribution by a lifelong S corporation
+section: cash-distributions
+
+S corp, never a C corp. Sole owner's stock basis \$20,000, year's income \$10,000, cash distributions \$36,000.
+
+Tax on the distributions?
+
+???
+
+**\$30,000 tax-free and \$6,000 of capital gain.** The year's income raises basis to \$30,000 before the distributions are tested.
+
+With no accumulated E&P, no part can be a dividend.
+
+## aaa-vs-aep
+title: Two corporate-level accounts
+section: cash-distributions
+
+S corp: AAA vs. accumulated E&P
+
+???
+
+**AAA:** income of the **S years**, already taxed to the shareholders. It comes out first, tax-free up to stock basis.
+
+**Accumulated E&P:** earnings of the **C years**, never taxed to the shareholders. It comes out next, as a **dividend**.
+
 ## distribution-computation
 title: Distribution through all four layers
 section: cash-distributions
@@ -188,6 +267,21 @@ Changes S corp stock basis but not AAA: two kinds of items
 
 So a distribution that stock basis covers in full can still be partly a dividend: the dividend layer begins where AAA ends, not where basis ends.
 
+## aaa-and-basis-computation
+title: AAA and stock basis side by side
+section: what-aaa-leaves-out
+
+Sole owner: AAA \$10,000, stock basis \$15,000. Ordinary income \$30,000, tax-exempt \$4,000, cash contributed \$20,000.
+
+Each before distributions?
+
+???
+
+**AAA \$40,000; stock basis \$69,000.**
+
+- AAA adds only the \$30,000 of taxable income.
+- Stock basis adds all three: \$30,000 + \$4,000 + \$20,000.
+
 ## negative-aaa
 title: AAA below zero
 section: what-aaa-leaves-out
@@ -211,6 +305,20 @@ Ending stock basis, land basis?
 **Stock basis \$15,000; land \$80,000.** The corporation's \$50,000 gain passes through first and raises stock basis to \$95,000. The distribution then reduces it by the land's **FMV**, \$80,000.
 
 A loss on depreciated property is not recognized.
+
+## loss-property-by-distribution-type
+title: Loss property leaving an S corporation
+section: liquidating-distributions
+
+S corp distributes loss property: nonliquidating vs. liquidating distribution
+
+???
+
+**Nonliquidating:** the loss is **never recognized**.
+
+**Liquidating:** the loss is generally recognized, passes through, and lowers stock basis first. The related-shareholder limits for C corporations apply here too.
+
+Either way, the shareholder's basis in the property is FMV.
 
 ## liquidating-gain
 title: Shareholder's gain in a liquidation
@@ -303,13 +411,3 @@ Form 7203: four situations that require it
 2. Receiving a **distribution not reported as a dividend**.
 3. **Disposing of any stock**, even with no gain.
 4. Receiving a **loan repayment** from the corporation.
-
-## basis-records-without-a-form
-title: Basis records in quiet years
-section: who-must-attach-form-7203
-
-No Form 7203 required: must an S corp shareholder still track basis?
-
-???
-
-**Yes.** Each year's form starts from the last year's ending balances, and neither Form 1120-S nor the K-1 shows a shareholder's basis.

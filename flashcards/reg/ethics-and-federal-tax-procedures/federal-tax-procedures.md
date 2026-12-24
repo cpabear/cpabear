@@ -2,6 +2,18 @@
 chapter: reg-federal-tax-procedures
 ---
 
+## audit-types
+title: Three types of audits
+section: types-of-audits
+
+Correspondence vs. office vs. field audit
+
+???
+
+- **Correspondence:** by mail, for documents supporting a specific item
+- **Office:** the taxpayer brings records to an IRS office; a few issues
+- **Field:** a revenue agent works at the taxpayer's home or business; the most comprehensive
+
 ## math-error-notice
 title: Math error notice
 section: math-error-notices
@@ -14,6 +26,22 @@ Math error notice: taxpayer's response
 
 For a math or clerical error, the IRS may assess the corrected tax directly, with no notice of deficiency first.
 
+## disputed-audit-steps
+title: Path of a disputed audit
+section: appeals
+
+Disputed IRS audit: steps from the examination to court
+
+???
+
+1. Examiner proposes changes
+2. **30-day letter**
+3. **Appeals** conference, if requested
+4. **90-day letter** (notice of deficiency)
+5. **Tax Court** petition, or pay and sue for a refund
+
+Ignoring the 30-day letter leads straight to the 90-day letter.
+
 ## thirty-day-vs-ninety-day-letter
 title: 30-day vs. 90-day letter
 section: appeals
@@ -24,6 +52,18 @@ section: appeals
 
 - **30-day letter:** request an IRS **Appeals** conference. It is an administrative step.
 - **90-day letter** (statutory notice of deficiency): petition the **Tax Court** within 90 days, or 150 if addressed outside the United States. **This one is required** before assessment.
+
+## hazards-of-litigation
+title: What Appeals may weigh
+section: appeals
+
+Basis on which IRS Appeals may settle a case
+
+???
+
+The **hazards of litigation**: its estimate of how likely the IRS is to win in court.
+
+Appeals is separate from the examination function, and its conference is informal.
 
 ## missed-tax-court-deadline
 title: Missing the 90-day deadline
@@ -203,6 +243,35 @@ Corporation: shifting the burden of proof to the IRS
 2. It kept required records and **cooperated** with reasonable IRS requests.
 3. Its **net worth is no more than \$7 million**. This limit does not apply to individuals.
 
+## reasonable-cause-defense
+title: Defense to the accuracy-related penalty
+section: reasonable-cause-and-good-faith
+
+Taxpayer's defense to the accuracy-related penalty
+
+???
+
+**Reasonable cause and good faith.** The IRS looks at:
+
+- Efforts to find the correct tax
+- The complexity of the issue
+- Reasonable reliance on a competent tax professional
+
+For a tax shelter item, it is the only way out.
+
+## late-penalty-rates
+title: Rates for filing and paying late
+section: filing-and-payment-penalties
+
+Failure to file vs. failure to pay: penalty rates
+
+???
+
+- **Failure to file:** 5% of the unpaid tax per month or part of a month, up to 25%
+- **Failure to pay:** 0.5% per month or part of a month, up to 25%
+
+In a month when both apply, the first is reduced by the second, so the total is 5%.
+
 ## late-filing-and-payment
 title: Filing and paying late
 section: filing-and-payment-penalties
@@ -234,6 +303,20 @@ Owed besides the tax?
 
 An extension to file is not an extension to pay.
 
+## accuracy-related-grounds
+title: Accuracy-related penalty triggers
+section: accuracy-related-penalties-6662
+
+Accuracy-related penalty: rate and three main grounds
+
+???
+
+**20%** of the underpayment due to:
+
+1. **Negligence** or disregard of rules, including poor records
+2. A **substantial understatement** of tax
+3. A **substantial valuation misstatement** (40% if gross)
+
 ## substantial-understatement
 title: Substantial understatement by an individual
 section: accuracy-related-penalties-6662
@@ -245,6 +328,21 @@ Accuracy-related penalty?
 ???
 
 **\$2,000.** The \$10,000 understatement exceeds the greater of 10% of the correct tax (\$8,000) or \$5,000, so it is substantial. The 20% rate applies to the **whole** \$10,000, not just the excess over the threshold.
+
+## corporate-understatement-threshold
+title: Substantial understatement by a corporation
+section: accuracy-related-penalties-6662
+
+Substantial understatement: C corporation's threshold
+
+???
+
+More than the **lesser** of:
+
+1. **10%** of the correct tax (or \$10,000, if greater), or
+2. **\$10,000,000**
+
+An individual's threshold is the greater of 10% of the correct tax (5% with a QBI deduction) or \$5,000.
 
 ## valuation-misstatement
 title: Valuation misstatement
@@ -284,6 +382,30 @@ Civil fraud penalty?
 
 The accuracy-related penalty can still apply to the other \$10,000, but never to the same part.
 
+## refund-and-frivolous-penalties
+title: Bad refund claims and frivolous returns
+section: other-taxpayer-penalties
+
+Penalty: excessive refund claim vs. frivolous return
+
+???
+
+- **Excessive refund claim:** 20% of the excess, unless there is reasonable cause
+- **Frivolous return:** \$5,000
+
+## credit-ban
+title: Ban after a denied credit
+section: other-taxpayer-penalties
+
+EIC denied for reckless disregard vs. fraud: how long barred?
+
+???
+
+- **Reckless or intentional disregard:** 2 years
+- **Fraud:** 10 years
+
+The same ban covers the child tax credit and the American Opportunity credit.
+
 ## interest-on-underpayment
 title: Interest on an underpayment
 section: interest-on-underpayments-and-refunds
@@ -305,6 +427,29 @@ When the IRS pays no interest on a refund
 ???
 
 When it issues the refund **within 45 days** after the **later** of the return's due date (without extensions) or the date the return was filed.
+
+## primary-vs-secondary-authority
+title: Primary vs. secondary authority
+section: authoritative-hierarchy
+
+Primary vs. secondary tax authority
+
+???
+
+- **Primary:** the law itself, from the three branches: the Code and treaties, regulations and rulings, court decisions
+- **Secondary:** explains the law but is not law: treatises, journal articles, tax services
+
+## regulation-conflicts-with-code
+title: Regulation that conflicts with the Code
+section: authoritative-hierarchy
+
+Final regulation conflicts with the Code: which controls?
+
+???
+
+**The Code.** Courts decide for themselves what the statute means and no longer defer to an agency's reasonable reading (*Loper Bright*, 2024, which overruled *Chevron*).
+
+Regulations remain highly persuasive.
 
 ## administrative-authority-weight
 title: Weight of administrative authority
@@ -330,6 +475,18 @@ Substantial authority: PLR, treatise, committee report, legal opinion?
 
 **The private letter ruling and the committee report.** Conclusions in treatises, journal articles, legal opinions, and opinions of other tax professionals are **not** authority, no matter how well reasoned.
 
+## precedent-in-tax-court
+title: Precedent the Tax Court follows
+section: authoritative-hierarchy
+
+Circuits disagree: whose law does the Tax Court follow?
+
+???
+
+The **Court of Appeals to which the case would be appealed**, which is the taxpayer's circuit.
+
+A Supreme Court decision binds every court.
+
 ## tax-court-opinions
 title: Tax Court opinions as precedent
 section: weighing-tax-court-decisions
@@ -341,6 +498,21 @@ Tax Court opinions: rank three kinds as precedent
 1. **Regular opinion:** the most weight; generally a new or important point of law.
 2. **Memorandum opinion:** settled law applied to its facts; may be cited but carries less weight.
 3. **Summary opinion:** a small tax case; **not precedent** at all.
+
+## acquiescence
+title: Acquiescence vs. nonacquiescence
+section: weighing-tax-court-decisions
+
+IRS acquiescence vs. nonacquiescence
+
+???
+
+After losing a case, the IRS:
+
+- **Acquiesces:** accepts the result and will follow it in cases with the same controlling facts
+- **Does not acquiesce:** will keep challenging the position for other taxpayers
+
+The decision keeps its weight as authority either way.
 
 ## fbar-threshold
 title: FBAR filing threshold
@@ -366,6 +538,19 @@ With **FinCEN**, electronically, **not with the tax return**. It is due **April 
 
 It is separate from Form 8938, which is attached to the income tax return. A taxpayer may have to file both.
 
+## fbar-penalties
+title: FBAR penalties
+section: reporting-foreign-accounts-fbar
+
+FBAR penalty: non-willful vs. willful
+
+???
+
+- **Non-willful:** up to **\$10,000** per report, not per account
+- **Willful:** the greater of **\$100,000** or **50%** of the account balance, and possible criminal charges
+
+The dollar amounts are adjusted for inflation.
+
 ## fbar-signature-authority
 title: Employee who signs on a foreign account
 section: financial-interest-and-signature-authority
@@ -379,3 +564,15 @@ Who files an FBAR?
 **Both.** The company has a **financial interest** as owner. The controller has **signature authority**, which requires a filing even without any ownership.
 
 Exceptions cover employees of certain banks, regulated financial institutions, and publicly traded companies.
+
+## fbar-owned-entity
+title: FBAR through an owned company
+section: financial-interest-and-signature-authority
+
+FBAR for a corporation's foreign account: stake that makes the owner file
+
+???
+
+**More than 50%** of the vote or value, held directly or indirectly, gives the owner a **financial interest** in the corporation's accounts.
+
+For a partnership, it is more than 50% of profits or capital.

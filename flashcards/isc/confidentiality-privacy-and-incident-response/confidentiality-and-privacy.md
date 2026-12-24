@@ -2,6 +2,20 @@
 chapter: isc-confidentiality-and-privacy
 ---
 
+## encryption-terms
+title: Basic encryption terms
+section: encryption-fundamentals
+
+Plaintext vs. ciphertext vs. key
+
+???
+
+- **Plaintext:** the readable data.
+- **Ciphertext:** the unreadable result of encrypting it.
+- **Key:** the secret value the algorithm uses to encrypt and decrypt.
+
+The strength of encryption depends on the algorithm and on **keeping the keys secret**.
+
 ## symmetric-vs-asymmetric
 title: Symmetric vs. asymmetric encryption
 section: symmetric-and-asymmetric-encryption
@@ -12,6 +26,17 @@ Symmetric vs. asymmetric encryption
 
 - **Symmetric:** one shared secret key encrypts and decrypts. It is fast, so it suits large volumes of data. The hard part is getting the key to the other party safely.
 - **Asymmetric:** a public and private key pair. It is slower, so it suits exchanging keys and digital signatures.
+
+## encryption-algorithms
+title: Common encryption algorithms
+section: symmetric-and-asymmetric-encryption
+
+Symmetric or asymmetric: AES, RSA, 3DES, ECC?
+
+???
+
+- **Symmetric:** AES (the current standard) and 3DES, which is obsolete, as DES is.
+- **Asymmetric:** RSA and elliptic curve cryptography (ECC).
 
 ## encrypting-to-a-recipient
 title: Key for a confidential message
@@ -32,6 +57,18 @@ Digital signature: signing and verifying keys
 ???
 
 The **sender's private key** signs it, and anyone can verify it with the **sender's public key**. Both keys belong to the sender, the reverse of encrypting a confidential message.
+
+## digital-signature-limits
+title: What a digital signature shows
+section: symmetric-and-asymmetric-encryption
+
+Does a digital signature keep a message confidential?
+
+???
+
+**No.** It proves **who signed** the message and that the message **has not changed**. Anyone can use the sender's public key to verify it.
+
+To keep the message secret, encrypt it with the **recipient's public key**.
 
 ## hashing-vs-encryption
 title: Hashing vs. encryption
@@ -91,6 +128,18 @@ PKI roles: certificate, CA, RA, CRL
 - **RA:** may do the verification for the CA.
 - **CRL:** lists certificates that have been revoked.
 
+## at-rest-vs-in-transit
+title: Two states of data
+section: data-at-rest-and-data-in-transit
+
+Encrypting data at rest vs. in transit
+
+???
+
+**At rest** (on disks, in databases, on backup media): full-disk encryption, database encryption, and encrypted backups.
+
+**In transit** (moving across a network): TLS, as in HTTPS, VPNs, and secure file transfer.
+
 ## tls-uses-both
 title: How TLS encrypts data
 section: data-at-rest-and-data-in-transit
@@ -115,6 +164,18 @@ It breaks **separation of duties**: one person could read everything and hide ha
 
 Someone else should control the keys, stored apart from the data in a key management system or a **hardware security module (HSM)**, a tamper-resistant device the keys never leave in readable form.
 
+## key-rotation-and-loss
+title: Key rotation and lost keys
+section: key-management
+
+Encryption key: (a) compromise suspected, (b) lost with no backup
+
+???
+
+(a) **Rotate it at once** and re-encrypt the data under the new key. Keys are also rotated on a regular schedule.
+
+(b) **The data cannot be recovered**, which is why keys are backed up securely, apart from the data.
+
 ## split-knowledge-vs-dual-control
 title: Split knowledge vs. dual control
 section: key-management
@@ -125,26 +186,6 @@ Split knowledge vs. dual control
 
 - **Split knowledge:** no one person **knows** a whole key.
 - **Dual control:** two people must **act** together to perform a key operation.
-
-## md5-for-integrity
-title: Checking files with MD5
-section: hashing
-
-Why not use MD5 to prove file integrity?
-
-???
-
-MD5 is broken: attackers can make two different files with the same hash. Use **SHA-256** or stronger.
-
-## integrity-check-beyond-tls
-title: Integrity checks and TLS
-section: data-at-rest-and-data-in-transit
-
-Files sent over TLS: use of an extra SHA-256 check
-
-???
-
-TLS already protects integrity **in transit**. The extra check helps mainly with files **at rest**, or to verify a file end to end.
 
 ## confidentiality-vs-privacy
 title: Confidentiality vs. privacy
@@ -159,6 +200,22 @@ Confidentiality vs. privacy
 
 Privacy also covers notice, consent, limits on use, and people's rights to see and correct their data.
 
+## confidentiality-or-privacy
+title: Confidentiality or privacy issue
+section: confidentiality-and-privacy-compared
+
+Confidentiality or privacy?
+
+(a) Merger plans leak
+
+(b) Customer emails used beyond notice
+
+???
+
+(a) **Confidentiality.** The information is sensitive but describes no person.
+
+(b) **Privacy.** Personal information was used in a way the customers were not told about, even if no outsider saw it.
+
 ## reversible-techniques
 title: Which disguised data can be restored
 section: protecting-confidential-data-in-applications
@@ -172,6 +229,20 @@ Reversible: tokenization, encryption, pseudonymization, anonymization?
 - **Pseudonymization:** yes, with the link that is kept separately.
 - **Anonymization:** no. It removes identifying information permanently.
 
+## masking-vs-tokenization
+title: Masking vs. tokenization
+section: protecting-confidential-data-in-applications
+
+Data masking vs. tokenization
+
+???
+
+**Masking** replaces some or all characters with substitutes, such as XXX-XX-1234.
+
+**Tokenization** replaces the whole value with a **random token** and keeps the real value in a secured **token vault**.
+
+Both are ways to protect confidential data; masking is a form of **data obfuscation**, the general term for disguising data.
+
 ## static-vs-dynamic-masking
 title: Static vs. dynamic masking
 section: protecting-confidential-data-in-applications
@@ -182,6 +253,19 @@ Static vs. dynamic data masking
 
 - **Static:** the substitution cannot be reversed. It suits test data.
 - **Dynamic:** hides the data on screen but **leaves the stored value intact**. It is used in production.
+
+## protection-by-development-stage
+title: Protecting data while building software
+section: protecting-confidential-data-in-applications
+
+Protecting confidential data: design, development, testing, implementation
+
+???
+
+- **Design:** classify the data and define its protection.
+- **Development:** build in tokenization, masking, and encryption.
+- **Testing:** use masked, tokenized, or synthetic data, **never real production data**.
+- **Implementation:** turn on dynamic masking and access controls, and extend DLP to the application.
 
 ## tokenization-vs-encryption
 title: Tokenization vs. encryption for PCI DSS
@@ -194,6 +278,20 @@ PCI DSS scope: tokens vs. encrypted card numbers
 A token is **random**, with no mathematical relationship to the card number. The only way back is through the token vault, which stays in scope.
 
 An encrypted card number is still cardholder data, because anyone with the key can recover it.
+
+## dlp-definition
+title: Data loss prevention
+section: data-loss-prevention-dlp
+
+Data loss prevention (DLP): purpose and three steps
+
+???
+
+It detects and stops sensitive data from **leaving the organization without authorization**.
+
+1. **Inspect content** for patterns, such as card numbers or document labels.
+2. **Consider context:** who is sending, to whom, and where.
+3. **Enforce policy:** block, quarantine, encrypt, or alert.
 
 ## dlp-types
 title: Types of data loss prevention
@@ -222,16 +320,6 @@ The session is **encrypted**, so the tool can see where the traffic is going but
 1. **TLS inspection** at a web proxy decrypts outbound traffic, lets DLP inspect it, and re-encrypts it.
 2. **Endpoint DLP** sees the data on the device before it is encrypted.
 
-## dlp-incomplete-rules
-title: DLP tool that raised no alert
-section: data-loss-prevention-dlp
-
-Card-only DLP rules miss emailed health records: why?
-
-???
-
-The **rules were incomplete**. A DLP tool can block only the kinds of data it is set to recognize, and no rule covered health records.
-
 ## setting-up-dlp-rules
 title: Steps before relying on DLP
 section: data-loss-prevention-dlp
@@ -243,6 +331,20 @@ DLP rules: three setup steps
 1. **Classify** all of its sensitive data first, such as card data, health information, and intellectual property.
 2. **Write rules** for each class.
 3. **Test** that each rule detects its type of data.
+
+## breach-cost-categories
+title: Costs of a data breach
+section: financial-and-operational-implications-of-a-data-breach
+
+Data breach: five categories of cost
+
+???
+
+1. **Direct:** forensics, notification, credit monitoring
+2. **Regulatory and legal:** fines, lawsuits, settlements
+3. **Operational:** systems offline, staff pulled from regular work
+4. **Reputational:** lost customers, negative press
+5. **Insurance:** higher premiums, deductibles, coverage disputes
 
 ## annualized-loss-expectancy
 title: Annualized loss expectancy
@@ -285,6 +387,20 @@ Four data classification levels, least to most harm
 4. **Restricted:** severe (personal data, health information, trade secrets).
 
 Classification comes first, because it determines how the data must be protected.
+
+## controls-by-data-activity
+title: Controls from collection to deletion
+section: controls-over-confidential-and-personal-data
+
+Personal data: key control to collect, process, store, transmit, delete
+
+???
+
+- **Collect:** notice and consent, and only the data needed
+- **Process:** role-based access and audit logging
+- **Store:** encryption and a retention schedule
+- **Transmit:** TLS, a VPN, or secure file transfer
+- **Delete:** secure destruction, documented
 
 ## clear-purge-destroy
 title: Clear, purge, and destroy
@@ -373,6 +489,28 @@ Privacy criteria P5 to P8: topics
 - **P7:** quality (accurate, complete, and relevant).
 - **P8:** monitoring and enforcement, including complaints.
 
+## privacy-criteria-matching
+title: Matching findings to privacy criteria
+section: privacy-p1-p8
+
+P1, P3, P5, or P6?
+
+(a) No way to fix wrong records
+
+(b) Breach never reported to victims
+
+(c) No privacy notice
+
+???
+
+(a) **P5**, access: people can see and correct their information.
+
+(b) **P6**, disclosure and notification.
+
+(c) **P1**, notice.
+
+P3 is collection, limited to the purposes identified.
+
 ## files-kept-past-retention
 title: Client files kept too long
 section: confidentiality-c1
@@ -385,12 +523,18 @@ Design deficiency or operating deviation?
 
 An **operating deviation**. The control is suitably designed but was not performed. The auditor evaluates its effect on criterion **C1.2**, disposal of confidential information.
 
-## erasure-recipients
-title: Telling others about an erasure
-section: walking-through-a-data-subject-request
+## encryption-gap-classification
+title: Two encryption findings
+section: soc-2-confidentiality-and-privacy-criteria
 
-GDPR erasure: whom else must the controller tell?
+Design deficiency or operating deviation?
+
+(a) No rule to encrypt client data
+
+(b) Required encryption off for 3 months
 
 ???
 
-**Each recipient to whom it disclosed the data**, such as a vendor that mails its catalogs, unless that proves impossible or involves disproportionate effort. The same applies when it corrects data.
+(a) **Design deficiency:** a needed control is missing.
+
+(b) **Operating deviation:** the control was suitably designed but did not operate as designed for part of the period.

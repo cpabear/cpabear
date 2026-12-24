@@ -15,6 +15,20 @@ Static vs. flexible budget
 
 When a company makes fewer units than planned, its variable costs look favorable against the static budget only because of the lower volume.
 
+## flexible-budget-computation
+title: Preparing a flexible budget
+section: the-variance-framework
+
+Static budget: 10,000 units, variable costs \$60,000, fixed costs \$40,000. Made 12,000 units.
+
+Flexible budget cost?
+
+???
+
+**\$112,000:** 12,000 × \$6 of variable cost, plus \$40,000 of fixed cost.
+
+Raising the whole \$100,000 by 20% is the trap. Fixed costs don't change with volume within the relevant range.
+
 ## volume-vs-flexible-budget-variance
 title: Volume vs. flexible budget variance
 section: the-variance-framework
@@ -105,19 +119,19 @@ Standard quantity in the materials quantity variance?
 
 **8,800 pounds** (2,200 × 4), the quantity allowed for the **actual output**. The planned 2,500 units do not matter.
 
-## standards-with-equivalent-units
-title: Standard hours with work in process
-section: output-measured-in-equivalent-units
+## price-and-quantity-formulas
+title: Price and quantity variance formulas
+section: direct-materials-variances
 
-Beginning 200 units, 50% converted. Completed 1,000. Ending 100, 40% converted. Standard: 2 hours a unit.
-
-Standard hours allowed this period?
+Price variance vs. quantity variance: formulas
 
 ???
 
-**1,880 hours.** Count only the work done this period, as FIFO equivalent units do: 100 to finish the beginning units + 800 started and completed + 40 on the ending units = 940, × 2 hours.
+**Price:** (actual price - standard price) × **actual** quantity
 
-Using 1,000 completed units would credit the department for last period's work.
+**Quantity:** (actual quantity used - standard quantity allowed) × **standard** price
+
+A positive result is unfavorable. Labor works the same way, with rates and hours.
 
 ## materials-variances
 title: Materials price and quantity variances
@@ -218,7 +232,7 @@ Unfavorable variable overhead efficiency variance (labor-hour base)
 
 ???
 
-That **more labor hours were worked than allowed**. It says nothing about using overhead efficiently, and it moves with the labor efficiency variance.
+**More labor hours were worked than allowed.** It says nothing about using overhead efficiently, and it moves with the labor efficiency variance.
 
 Paying more for supplies and power, or using more of them per hour, shows in the spending variance.
 
@@ -340,36 +354,6 @@ Reduction in this year's income?
 
 If the variance were immaterial and closed to cost of goods sold, all \$50,000 would reduce this year's income.
 
-## setup-cost-variances
-title: Setup cost variances
-section: variances-for-batch-level-costs
-
-Standard: 4 setup hours per 300-unit batch, \$50 an hour. Actual: 3,000 units, 46 hours, \$2,400.
-
-Setup efficiency and spending variances?
-
-???
-
-- **Efficiency:** 3,000 ÷ 300 = 10 batches, × 4 = 40 hours allowed. (46 - 40) × \$50 = **\$300 U**
-- **Spending:** \$2,400 - (46 × \$50) = **\$100 U**
-
-Smaller batches than planned raise setup hours, so check the batch size before blaming the setup crew.
-
-## price-variance-both-timings
-title: Price variance under both timings
-section: direct-materials-variances
-
-Bought 10,000 pounds at \$3.10, used 9,200. Standard price \$3.00.
-
-Materials price variance at purchase, and at use?
-
-???
-
-- **At purchase:** 10,000 × \$0.10 = **\$1,000 U**
-- **At use:** 9,200 × \$0.10 = **\$920 U**
-
-The \$80 difference is the price variance on the 800 pounds still in inventory.
-
 ## rate-variance-from-payroll
 title: Labor rate variance from total payroll
 section: direct-labor-variances
@@ -396,13 +380,3 @@ Amount underapplied, and which variances explain it?
 
 - Spending: \$61,200 - \$60,000 = \$1,200 U
 - Production volume: 1,000 hours × \$5 = \$5,000 U
-
-## fixed-overhead-responsibility
-title: Responsibility for fixed overhead variances
-section: fixed-overhead-variances
-
-Which fixed overhead variance is the production manager's?
-
-???
-
-The **spending variance**. The production volume variance reflects how much of the plant's capacity was used, which usually depends on demand and scheduling decisions made above the production manager.

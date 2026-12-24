@@ -52,7 +52,7 @@ ABC: treatment of facility-level costs
 
 ???
 
-They leave them **unallocated**. These costs have no good driver, so any allocation to products would be arbitrary.
+Often left **unallocated**. These costs have no good driver, so any allocation to products would be arbitrary.
 
 ## abc-overhead-computation
 title: Overhead allocated under ABC
@@ -95,15 +95,7 @@ Switch to ABC: which way overhead shifts
 
 **From high-volume products to low-volume products.** A small specialty batch needs as many setups as a large standard batch, so a volume-based rate made the high-volume product carry part of the specialty product's cost.
 
-## volume-rate-pricing-error
-title: Pricing errors from a volume-based rate
-section: worked-example-grizzly-industries
-
-Labor-hour overhead rate: which products are overpriced?
-
-???
-
-It **overprices high-volume products**, losing volume to competitors, and **underprices low-volume specialty products**, perhaps selling them at a loss without knowing it.
+The old rate therefore **overpriced** high-volume products and **underpriced** low-volume ones.
 
 ## when-abc-pays-off
 title: When ABC is worth its cost
@@ -116,16 +108,6 @@ When ABC is worth its cost: three conditions
 1. **Overhead** is a large share of total cost.
 2. Products **differ** in batch size, complexity, or support needed.
 3. Management uses product cost for **pricing, product mix, or outsourcing** decisions.
-
-## abc-little-difference
-title: When ABC changes little
-section: when-abc-is-worth-it
-
-When ABC and a traditional rate give similar costs
-
-???
-
-When the company makes **one product**, or when its products use every activity **in proportion to volume**. The extra cost of ABC then buys little.
 
 ## abc-keep-or-drop
 title: ABC costs in a keep-or-drop decision
@@ -150,21 +132,6 @@ Customer profit under ABC?
 **\$58,000.** Subtract the cost of the activities the customer causes: \$80,000 - \$10,000 - \$12,000.
 
 These are selling and administrative costs, so they never enter inventory.
-
-## cost-per-purchase-order
-title: Purchasing cost per order under ABC
-section: worked-example-grizzly-industries
-
-Purchasing cost \$48,000, 400 orders. Product X: 50 orders, 10% of labor hours.
-
-Cost on labor hours vs. ABC?
-
-???
-
-- **Labor hours:** 10% × \$48,000 = **\$4,800**
-- **ABC:** 50 × \$120 an order = **\$6,000**
-
-Labor hours undercost Product X by \$1,200, because it needs many orders for the labor it uses.
 
 ## absorption-vs-variable
 title: Absorption vs. variable costing
@@ -205,15 +172,19 @@ Unit cost: variable vs. absorption?
 
 The \$3 selling cost is a period cost under both methods.
 
-## fixed-overhead-rate-units
-title: Units in the fixed overhead rate
+## income-under-both-methods
+title: Income under each method
 section: absorption-costing-and-variable-costing
 
-Absorption fixed overhead rate: units produced or sold?
+First year: made 10,000 units, sold 8,000 at \$100. Variable: \$40 to make, \$5 to sell. Fixed: \$200,000 factory, \$150,000 other.
+
+Income by each method?
 
 ???
 
-**Units produced.** For example, \$90,000 of fixed overhead for 10,000 units produced is \$9 a unit, however many of them are sold.
+**Variable \$90,000:** 8,000 × \$55 = \$440,000, less all \$350,000 of fixed cost.
+
+**Absorption \$130,000:** \$40,000 higher, because each of the 2,000 unsold units holds \$20 of factory fixed cost.
 
 ## income-difference-formula
 title: Absorption and variable income gap
@@ -278,6 +249,16 @@ Absorption minus variable income?
 
 The shortcut formula does not work when the two rates differ.
 
+## total-income-over-time
+title: Income over several years
+section: worked-example-kodiak-partners-two-years
+
+Absorption vs. variable costing: total income once all inventory is sold
+
+???
+
+**The same.** Absorption costing only moves fixed overhead between years, through inventory. Its income is higher in the year stock builds up and lower in the year that stock is sold.
+
 ## overproduction-incentive
 title: Producing more than customers buy
 section: why-the-choice-matters-to-managers
@@ -316,42 +297,6 @@ GAAP rate per unit?
 
 **\$10** (\$240,000 ÷ 24,000), not the normal \$12. The rate is decreased so that inventory is not carried above cost. At \$12, the units would absorb \$288,000, more than was incurred.
 
-## overhead-deferred-in-inventory
-title: Fixed overhead deferred in inventory
-section: absorption-costing-and-variable-costing
-
-50,000 units made, 46,000 sold, no beginning inventory. Fixed overhead \$300,000.
-
-Absorption minus variable income?
-
-???
-
-**\$24,000.** Fixed overhead is \$300,000 ÷ 50,000 = \$6 a unit, and 4,000 units stay in inventory. Absorption costing defers 4,000 × \$6 instead of expensing it.
-
-## selling-down-inventory
-title: Income when inventory is sold down
-section: absorption-costing-and-variable-costing
-
-Sales exceed production: why variable income is higher
-
-???
-
-Absorption costing **releases fixed overhead deferred in last year's inventory** into cost of goods sold. Variable costing already expensed that overhead in the year it was incurred.
-
-## three-costing-choices
-title: Three separate costing choices
-section: comparing-the-methods
-
-Process costing, ABC, and absorption costing: usable together?
-
-???
-
-**Yes.** They answer three different questions:
-
-1. How to accumulate costs: by job, by department, or a hybrid.
-2. How to assign overhead: plantwide, departmental, or activity-based rates.
-3. What to inventory: all manufacturing costs, or only the variable ones.
-
 ## operation-costing
 title: Operation costing
 section: operation-costing
@@ -364,17 +309,3 @@ Operation costing
 - **Conversion costs** are accumulated by operation and charged at one rate per unit to every unit that passes through, as in process costing.
 
 It fits batches that differ in materials but go through the same standard operations.
-
-## operation-costing-computation
-title: Cost per unit under operation costing
-section: operation-costing
-
-Conversion per coat: Cutting \$5, Sewing \$15, Lining \$7. Batch of 200 coats: \$8,000 of materials, no Lining.
-
-Operation cost per coat?
-
-???
-
-**\$60.** Materials are \$8,000 ÷ 200 = \$40 a coat, plus \$5 + \$15 = \$20 of conversion cost.
-
-A batch is charged only for the operations it goes through.

@@ -51,19 +51,9 @@ Excess Social Security tax, two jobs: who recovers it?
 
 ???
 
-**The employee**, as a credit on his or her income tax return.
+**The employee**, as a credit on the income tax return.
 
 Neither employer recovers any of its matching share, because each one applies the wage base to its own wages.
-
-## tips-and-overtime-fica
-title: Payroll taxes on tips and overtime
-section: fica
-
-Do the tip and overtime deductions reduce FICA?
-
-???
-
-**Not at all.** Tips and overtime stay fully subject to FICA and to income tax withholding. The deductions reduce only the employee's **income tax**.
 
 ## fica-wages-deferral
 title: FICA wages vs. income tax wages
@@ -115,36 +105,22 @@ Trust fund recovery penalty: who is liable?
 
 ???
 
-The individual is a **responsible person**, such as an owner, officer, or bookkeeper with authority over payments, **and willfully** failed to pay the taxes over.
+A **responsible person**, such as an owner, officer, or bookkeeper with authority over payments, who **willfully** failed to pay the taxes over.
 
 The penalty is personal, so it can be collected even if the business has failed.
 
-## deposit-schedule-lookback
-title: Monthly vs. semiweekly depositor
-section: depositing-employment-taxes
+## employee-vs-contractor-taxes
+title: Tax duties for each kind of worker
+section: why-it-matters
 
-Payroll tax deposits: what sets monthly vs. semiweekly?
-
-???
-
-The taxes reported for the **lookback period**, the 12 months ending June 30 of the prior year:
-
-- **\$50,000 or less:** monthly
-- **More than \$50,000:** semiweekly
-
-A new employer starts as **monthly**, because its lookback period has no taxes.
-
-## next-day-deposit
-title: Large one-day tax liability
-section: depositing-employment-taxes
-
-Monthly depositor owes \$100,000 of employment taxes in one day.
-
-Due when, and schedule afterward?
+Employee vs. independent contractor: the business's tax duties
 
 ???
 
-**The next business day.** The employer also becomes a **semiweekly** depositor for the rest of that year and all of the next.
+- **Employee:** withhold income tax and FICA, pay the employer's FICA and FUTA, issue a **Form W-2**
+- **Contractor:** none of these; report payments on **Form 1099-NEC**, and the worker pays self-employment tax
+
+Misclassifying an employee can leave the business owing the taxes, penalties, and interest.
 
 ## control-test-categories
 title: Common law control test
@@ -154,33 +130,13 @@ IRS common law test for worker status
 
 ???
 
-Whether the business has the **right to control what work is done and how**.
+Whether the business has the **right to control what work is done and how**:
 
-1. **Behavioral control**, such as instructions and training
-2. **Financial control**, such as tools, expenses, and a chance of profit or loss
-3. **Relationship of the parties**, such as benefits and permanence
+1. **Behavioral control:** instructions, training
+2. **Financial control:** tools, expenses, chance of profit or loss
+3. **Relationship of the parties:** benefits, permanence
 
-No single factor decides the question.
-
-## contractor-label
-title: Contract that labels the worker
-section: the-common-law-control-test
-
-"Contractor" whose hours and tools the business sets: status?
-
-???
-
-**Likely an employee.** The label does not control when the facts show that the business has the right to control how the work is done.
-
-## worker-status-determination
-title: IRS determination of worker status
-section: the-common-law-control-test
-
-Worker status dispute: who can ask the IRS, and how?
-
-???
-
-**Either one**, on **Form SS-8**.
+No single factor decides, and neither does the contract's label.
 
 ## statutory-employee-taxes
 title: Taxes on a statutory employee
@@ -208,13 +164,13 @@ They are self-employed whatever the control test says: no withholding, FICA, or 
 title: What triggers an employer mandate payment
 section: the-employer-mandate
 
-Employer mandate, no offer: what triggers the payment?
+Employer mandate: what triggers a payment by a large employer?
 
 ???
 
-At least one **full-time employee** must buy coverage on an exchange **and receive a premium tax credit**.
+At least one **full-time employee** buys coverage on an exchange **and receives a premium tax credit**.
 
-Full-time means averaging 30 or more hours a week.
+A large employer averaged **50 or more** full-time employees and equivalents in the prior year. Full-time means averaging **30 or more** hours a week.
 
 ## employer-mandate-two-payments
 title: Two employer mandate payments
@@ -265,24 +221,6 @@ Excess advance premium tax credit: repayment from 2026
 
 **All of it.** The cap on repaying excess advance payments was removed beginning in 2026.
 
-## small-business-health-credit
-title: Small business health care credit
-section: phase-out-of-the-credit
-
-Taxable employer, 19 FTEs, wages below the indexed amount, \$60,000 of SHOP premiums.
-
-Small business health care credit?
-
-???
-
-**\$12,000.**
-
-1. Before the phase-out: 50% × \$60,000 = \$30,000.
-2. Reduction for size: (19 - 10) ÷ 15 = 60%, or \$18,000.
-3. Credit: \$30,000 - \$18,000 = \$12,000.
-
-At 25 full-time equivalents, nothing is left.
-
 ## fcpa-anti-bribery
 title: FCPA anti-bribery rule
 section: anti-bribery-provisions
@@ -293,25 +231,18 @@ FCPA anti-bribery rule: what it prohibits
 
 **Corruptly** paying, offering, or promising **anything of value** to a **foreign official**, foreign political party, or candidate for foreign office to **obtain or keep business** or win preferential treatment.
 
-## fcpa-refused-offer
-title: Bribe offer that is refused
-section: anti-bribery-provisions
-
-Bribe offered but refused: FCPA violation?
-
-???
-
-**Yes.** An **offer or promise** is enough. Nothing has to be paid.
-
 ## fcpa-intermediary
-title: Payment through a consultant
+title: Bribes refused or passed through others
 section: anti-bribery-provisions
 
-Knowingly bribing through a consultant: FCPA violation?
+FCPA: is a refused offer a violation? A payment through a consultant?
 
 ???
 
-**Yes.** A payment through an **intermediary** counts when the payer **knows** that some of the money will be passed on as a bribe.
+**Both can be.**
+
+- An **offer or promise** is enough; nothing has to be paid.
+- A payment through an **intermediary** counts when the payer **knows** some of it will be passed on as a bribe.
 
 ## facilitating-payment
 title: Facilitating payment

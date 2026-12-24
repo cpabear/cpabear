@@ -40,32 +40,6 @@ LLC drops to one member: partnership vs. corporation
 - **Partnership LLC:** it becomes a **disregarded entity** at once, with no election or form.
 - **Corporate LLC:** it **stays a corporation**. An elected classification does not depend on the number of members.
 
-## new-member-contribution-vs-purchase
-title: How a second member comes in
-section: when-the-number-of-members-changes
-
-Joining a single-member LLC, taxable: contribution or purchase?
-
-???
-
-**The purchase.** The owner is treated as selling a share of each LLC asset, then both contribute their shares to a new partnership.
-
-With a contribution to the LLC, both are treated as contributing to a new partnership, and neither recognizes gain or loss.
-
-## gain-on-selling-part-of-llc
-title: Selling a share of a disregarded LLC
-section: when-the-number-of-members-changes
-
-Dana's disregarded LLC holds land (basis \$100,000). New member buys 25% from Dana for \$40,000.
-
-Dana's gain?
-
-???
-
-**\$15,000.** Dana is treated as selling 25% of the land: \$40,000 - (25% × \$100,000).
-
-Had the new member put the \$40,000 into the LLC instead, Dana would recognize no gain.
-
 ## form-8832-vs-2553
 title: Form 8832 vs. Form 2553
 section: elections
@@ -119,20 +93,6 @@ LLC into vs. out of corporate tax status: taxable?
 
 - **Partnership to corporation:** generally tax free. It is treated as contributing its assets for stock that the members then control.
 - **Corporation to partnership:** taxable. It is treated as a complete liquidation followed by a contribution to a new partnership, so the appreciation is taxed twice.
-
-## leaving-corporate-status-gain
-title: Gain on leaving corporate status
-section: tax-effect-of-changing-classification
-
-C corp LLC elects partnership status. Assets: FMV \$500,000, basis \$350,000.
-
-LLC's gain? Members taxed?
-
-???
-
-**\$150,000**, on its final Form 1120, as if it had sold its assets at fair market value in a complete liquidation.
-
-**The members are taxed too**: each recognizes gain or loss equal to the value received less the basis of the interest.
 
 ## member-pay-by-classification
 title: Pay for a member who works

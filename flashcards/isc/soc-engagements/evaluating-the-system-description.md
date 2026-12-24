@@ -164,20 +164,6 @@ Kind of misstatement?
 
 It is **likely material**, because backup frequency determines how much data customers could lose.
 
-## refusal-to-correct-backups
-title: Refusal to correct the description
-section: materiality-and-the-effect-on-the-report
-
-SOC 2® description misstates only backup frequency, uncorrected.
-
-Which opinion is modified?
-
-???
-
-The opinion on the **description**, usually **qualified** because the problem is confined to backups.
-
-Separately, the service auditor evaluates whether the backups as they really run meet the availability commitments.
-
 ## missed-commitment-and-dc2
 title: Missed commitment and DC2
 section: solution
@@ -189,16 +175,6 @@ Is DC2 met if a disclosed uptime commitment was missed?
 **Yes.** DC2 asks only that the principal commitments be disclosed, not that they were achieved.
 
 The outage belongs in the description under DC4, and the service auditor evaluates the controls behind it separately.
-
-## licensed-tool-inside-boundaries
-title: Licensed software and the boundaries
-section: solution
-
-Licensed outage-reporting portal: inside the system boundaries?
-
-???
-
-**Yes.** It is how customers report outages and security problems, so it is needed to provide the service and meet the commitments. That the software belongs to another company does not move it outside.
 
 ## availability-computation
 title: Measuring a missed availability commitment
@@ -225,28 +201,6 @@ Described control never once performed: operating deviation?
 **No, it is a misstatement of fact** in the description: a control that was never put in place cannot deviate.
 
 The statement comes out, and the service auditor then judges whether the criterion is met without the control.
-
-## identity-provider-cuec
-title: Customers who use their own sign-in
-section: solution
-
-SOC 2® description: what to add if customers' own sign-in bypasses the app's MFA
-
-???
-
-A **complementary user entity control (CUEC)**: those customers enforce strong authentication, including multi-factor authentication, in their own identity provider. The provider's access controls depend on it.
-
-## confined-refusal
-title: Support console left out
-section: conclusions-and-report-effect
-
-SOC 2® description omits only a support console showing customer data, uncorrected.
-
-Opinion on the description?
-
-???
-
-**Qualified.** The misstatement is material, because it bears directly on the commitment to restrict access to customer data. It is not pervasive, because it is confined to the support function.
 
 ## soc-1-services-to-cover
 title: Services a SOC 1® description covers

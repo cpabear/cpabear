@@ -62,17 +62,17 @@ Competitor pays an employee for secrets: how many threat agents?
 
 Least privilege, segregation of duties, and background checks answer people who hold access legitimately.
 
-## six-month-intrusion
-title: Six months inside a network
+## threat-agent-motives
+title: Threat agents and their motives
 section: types-of-threat-agents
 
-Hid six months, custom malware, copied secrets: threat agent?
+Hacktivists vs. organized crime vs. nation-state actors: motive
 
 ???
 
-An **advanced persistent threat (APT)**, very likely **external** and sponsored by a nation-state, though not every APT group is.
-
-The signs are the long, stealthy presence, the custom malware, the focus on intellectual property, and the resources.
+- **Hacktivists:** a political or social cause.
+- **Organized crime:** money, through fraud, extortion, and data theft.
+- **Nation-state actors:** espionage, sabotage, or political advantage for a government. They are the most sophisticated.
 
 ## physical-attack-matching
 title: Physical attacks and their defenses
@@ -118,6 +118,18 @@ Virus vs. worm vs. Trojan horse
 - **Worm:** replicates **by itself** across networks through vulnerabilities.
 - **Trojan horse:** is **disguised** as useful software that the user installs.
 
+## ransomware-spyware-rootkit
+title: Three more kinds of malware
+section: malware
+
+Ransomware vs. spyware vs. rootkit
+
+???
+
+- **Ransomware:** encrypts the victim's data and demands payment for the key. Many groups also threaten to publish stolen data.
+- **Spyware:** secretly monitors activity and collects information. A **keylogger** records keystrokes.
+- **Rootkit:** hides deep in the operating system for persistent, hidden access.
+
 ## logic-bomb
 title: Code triggered by an event
 section: logic-bombs-and-fileless-malware
@@ -153,6 +165,20 @@ Spear phishing vs. whaling vs. business email compromise
 - **Spear phishing:** aimed at a particular person or organization, using personal details.
 - **Whaling:** spear phishing aimed at **senior executives**.
 - **Business email compromise:** **impersonates** an executive or vendor so that staff send money or change payment details.
+
+## phishing-vs-pretexting
+title: Phishing vs. pretexting
+section: social-engineering
+
+Phishing vs. pretexting
+
+???
+
+**Phishing:** mass messages that impersonate a trusted party to steal credentials or deliver malware.
+
+**Pretexting:** an invented, believable scenario that wins trust and draws out information, in any medium.
+
+Both are **social engineering**, which manipulates people rather than technology.
 
 ## executive-in-email-attacks
 title: The executive in an email attack
@@ -276,6 +302,30 @@ SQL injection vs. XSS
 
 **Input validation** and secure coding prevent both, because both exploit software that trusts its input.
 
+## csrf-vs-session-hijacking
+title: Two attacks on a logged-in user
+section: web-application-and-mobile-device-attacks
+
+Cross-site request forgery vs. session hijacking
+
+???
+
+**Cross-site request forgery:** tricks a logged-in user's **own browser** into an action the user did not intend.
+
+**Session hijacking:** steals or predicts a session token, so the **attacker** can act as the logged-in user.
+
+## sql-injection-login
+title: Always-true login entry
+section: cyber-attack-techniques
+
+`' OR 1=1 --` typed in a username field: attack and prevention
+
+???
+
+**SQL injection.** The entry makes the login query's condition always true, so the attacker gets in without a password.
+
+**Input validation** and **parameterized queries** prevent it: the input is treated as data, never as part of the command.
+
 ## overflow-vs-return-oriented
 title: Buffer overflow vs. return-oriented programming
 section: cyber-attack-techniques
@@ -287,6 +337,18 @@ Buffer overflow vs. return-oriented programming
 A **buffer overflow** sends more data than a memory buffer can hold, overwriting adjacent memory, sometimes with the **attacker's own code**.
 
 **Return-oriented programming** chains together short pieces of code **already in memory**, so it gets around defenses that block injected code.
+
+## mobile-code
+title: Mobile code
+section: cyber-attack-techniques
+
+Mobile code
+
+???
+
+Code **downloaded from a remote source and run on the user's device**, such as a script in a web page or an email. Malicious mobile code can act on the device without the user's authorization.
+
+The name refers to code that moves, not to mobile phones.
 
 ## replay-vs-covert-channel
 title: Telling two attack techniques apart
@@ -355,6 +417,34 @@ Attack stage?
 
 (d) **Network exploitation**
 
+## gaining-vs-maintaining-access
+title: Two access stages compared
+section: stages-of-a-cyber-attack
+
+Gaining access vs. maintaining access
+
+???
+
+**Gaining access:** getting in, by exploiting a vulnerability, using stolen credentials, or tricking a user.
+
+**Maintaining access:** staying in, with **backdoors, rootkits, or new accounts** that survive reboots and password changes.
+
+## cyber-kill-chain
+title: Cyber Kill Chain steps
+section: stages-of-a-cyber-attack
+
+Lockheed Martin Cyber Kill Chain: seven steps
+
+???
+
+1. Reconnaissance
+2. Weaponization
+3. Delivery
+4. Exploitation
+5. Installation
+6. **Command and control**, when the compromised system contacts the attacker for instructions
+7. Actions on objectives
+
 ## protecting-logs
 title: Logs an attacker could erase
 section: covering-tracks-and-protecting-logs
@@ -367,26 +457,6 @@ Protecting logs from an attacker with admin rights
 
 Clearing a log should also set off an alert.
 
-## log-kept-on-its-own-system
-title: Log kept on its own server
-section: covering-tracks-and-protecting-logs
-
-Log kept only on its own server: why weak evidence?
-
-???
-
-Whoever **controls the system controls its log**. An attacker with administrator rights could delete or alter the entries.
-
-## devices-awaiting-instructions
-title: Devices that call out for instructions
-section: stages-of-a-cyber-attack
-
-Devices call out for instructions: Cyber Kill Chain step?
-
-???
-
-The **command and control** step, which corresponds to **maintaining access**.
-
 ## cloud-storage-exposure
 title: Exposed cloud storage
 section: cloud-environments
@@ -396,6 +466,28 @@ Panda's cloud storage is open to the internet: which risk?
 ???
 
 **Misconfiguration, and it is Panda's responsibility.** Under the shared responsibility model, the customer configures access to its own data. The provider supplies the tools.
+
+## cloud-risks
+title: Risks specific to the cloud
+section: cloud-environments
+
+Cloud risk?
+
+(a) Layer nobody secures
+
+(b) Poorly isolated customers
+
+(c) Flawed interfaces
+
+???
+
+(a) **Shared responsibility gap:** each side assumes the other secures it.
+
+(b) **Multi-tenancy:** customers share the infrastructure, so one's data could be exposed to another.
+
+(c) **Insecure APIs**
+
+Others are misconfiguration, account hijacking, provider insiders, and data location.
 
 ## iot-controls
 title: Controls around IoT devices
@@ -410,6 +502,37 @@ IoT devices: three controls
 3. **Put the devices on their own network segment**, allowed to reach only the systems they need.
 
 Devices left with default passwords are often drafted into botnets for DDoS attacks.
+
+## iot-risks
+title: Why IoT devices are risky
+section: internet-of-things-iot
+
+IoT devices: why hard to secure
+
+???
+
+- They ship with **default credentials** that are rarely changed.
+- **Firmware updates may never come.**
+- Limited computing power means many **cannot run encryption or security software**.
+- They come in thousands, each an entry point, often in **public places** where they can be tampered with.
+
+## mobile-device-risks
+title: Risks of mobile devices
+section: mobile-technologies
+
+Mobile risk?
+
+(a) Maker's restrictions removed
+
+(b) Work files in a personal cloud account
+
+???
+
+(a) **Jailbreaking or rooting**, which disables the device's built-in protections
+
+(b) **Data leakage**
+
+Others are loss or theft, unsecured Wi-Fi, malicious apps, outdated software, and personal devices without the company's security controls.
 
 ## man-in-the-middle
 title: Man-in-the-middle attack
@@ -435,25 +558,32 @@ Does a posted hotel Wi-Fi password stop an evil twin?
 
 An **always-on VPN** protects the guest by encrypting the traffic. On a company's own Wi-Fi, certificates (802.1X) let each device verify the real network before connecting.
 
-## blaming-the-cloud-provider
-title: Blaming the cloud provider
-section: cloud-environments
+## threat-modeling-questions
+title: Threat modeling
+section: threat-modeling-and-the-threat-landscape
 
-Polar's cloud storage needs no login: must the provider fix it?
-
-???
-
-**No.** This is a **misconfiguration**, and fixing it is Polar's job. Under the shared responsibility model, the provider supplies the tools to restrict access, and the customer configures access to its own data.
-
-## sensors-with-default-passwords
-title: Sensors that contact strangers
-section: internet-of-things-iot
-
-Default-password sensors contact unknown addresses: why?
+Threat modeling, and its four questions
 
 ???
 
-Attackers used the **default credentials** to take over the devices and have likely recruited them into a **botnet**.
+A structured way to find and address the threats to **a particular system**, ideally while it is being designed.
+
+1. What are we working on?
+2. What can go wrong?
+3. What are we going to do about it?
+4. Did we do a good enough job?
+
+## threat-landscape
+title: Threat landscape
+section: threat-modeling-and-the-threat-landscape
+
+Threat landscape
+
+???
+
+The **full set of threats facing an organization at a given time**. It depends on the industry, locations and laws, technology and attack surface, public profile, and current attack trends.
+
+It keeps changing, so the organization reassesses it regularly.
 
 ## stride-categories
 title: STRIDE threats and what they defeat
@@ -471,6 +601,18 @@ STRIDE: six threats and the property each defeats
 | **I**nformation disclosure | Confidentiality |
 | **D**enial of service | Availability |
 | **E**levation of privilege | Authorization |
+
+## pasta-vs-attack-trees
+title: Two threat modeling methods
+section: threat-modeling-and-the-threat-landscape
+
+PASTA vs. attack trees
+
+???
+
+**PASTA** (Process for Attack Simulation and Threat Analysis): a seven-stage method that ties threats to **business risk**.
+
+**Attack trees:** diagrams with the **attacker's goal at the root** and the ways to reach it as branches.
 
 ## prompt-injection-vs-poisoning
 title: Prompt injection vs. data poisoning
@@ -495,3 +637,39 @@ Control that stops a deepfake CFO's urgent wire
 A **procedural** one: a **second approver** and a **call-back to a phone number already on file** for any new payee or urgent wire.
 
 Training alone may not catch a convincing fake.
+
+## vendor-connection-threat
+title: Vendors with network access
+section: determining-the-threats-to-an-organization
+
+Vendors with network access: threat and controls
+
+???
+
+**Threat:** a compromised vendor becomes the **attacker's way in**, and vendors often hold more access than they need.
+
+**Controls:** vendor risk assessments, SOC reports, least-privilege access, and network segmentation.
+
+## customer-portal-threats
+title: Customer portal threats
+section: determining-the-threats-to-an-organization
+
+Customer portal: main threats and controls
+
+???
+
+**Threats:** web application attacks, credential stuffing, and DDoS.
+
+**Controls:** a web application firewall, rate limiting, and multi-factor authentication.
+
+## supply-chain-attack
+title: Malicious code in an update
+section: determining-the-threats-to-an-organization
+
+Malware arrives in a trusted vendor's software update: attack?
+
+???
+
+**A supply chain attack.** Malicious code is inserted into a trusted product or update.
+
+Controls: vendor due diligence, verifying the software's integrity, and tracking third-party components.

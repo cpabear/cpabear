@@ -14,6 +14,30 @@ Change in quantity demanded vs. change in demand
 
 **Demand:** a change in **anything else**, such as buyers' incomes, the prices of substitutes and complements, tastes, expectations, or the number of buyers. It shifts the whole curve.
 
+## surplus-vs-shortage
+title: Price away from equilibrium
+section: supply-and-demand
+
+Price above vs. below equilibrium
+
+???
+
+**Above:** a **surplus**. Quantity supplied exceeds quantity demanded.
+
+**Below:** a **shortage**. Quantity demanded exceeds quantity supplied.
+
+## demand-or-supply-increase
+title: Increase in demand vs. supply
+section: shifts-in-supply-and-demand
+
+Demand increases vs. supply increases: equilibrium price and quantity
+
+???
+
+**Demand increases:** price and quantity both rise.
+
+**Supply increases:** price falls, and quantity rises.
+
 ## supply-decrease-effect
 title: Effect of higher input costs
 section: shifts-in-supply-and-demand
@@ -63,6 +87,20 @@ Price increase, effect on revenue: elastic, inelastic, unit elastic
 - **Elastic** (absolute value above 1): revenue **decreases**.
 - **Inelastic** (below 1): revenue **increases**.
 - **Unit elastic** (equal to 1): revenue is **unchanged**.
+
+## revenue-after-price-increase
+title: Revenue after a price increase
+section: price-elasticity-of-demand
+
+Price \$10, 1,000 units sold, price elasticity -1.5. Price rises 10%.
+
+New revenue?
+
+???
+
+**\$9,350:** 850 units × \$11, down from \$10,000. Quantity falls by 1.5 × 10% = 15%.
+
+Demand is elastic, so the price increase lowers revenue.
 
 ## midpoint-elasticity
 title: Midpoint elasticity method
@@ -148,6 +186,32 @@ Real return, approximate and exact?
 - **Approximate: 5.2%.** Nominal rate - inflation rate.
 - **Exact: 5.0%.** (1 + nominal rate) ÷ (1 + inflation rate) - 1 = (1.092 ÷ 1.04) - 1.
 
+## inflation-and-fixed-rate-loans
+title: Inflation and a fixed-rate loan
+section: effects-on-investments-debt-and-future-expenses
+
+Inflation during a fixed-rate loan: borrower or lender gains?
+
+???
+
+The **borrower**, who repays in dollars that buy less.
+
+The lender's real return shrinks: a 5% loan earns only about 1% in real terms when inflation is 4%.
+
+## projecting-expense-with-inflation
+title: Projecting a cost with inflation
+section: effects-on-investments-debt-and-future-expenses
+
+Annual cost \$100,000 today, inflation 4% a year.
+
+Expected cost in 3 years?
+
+???
+
+**\$112,486:** \$100,000 × 1.04 × 1.04 × 1.04.
+
+Adding 3 × 4% gives \$112,000, which misses the compounding.
+
 ## monetary-vs-nonmonetary
 title: Monetary vs. nonmonetary items
 section: inflation-and-the-net-monetary-position
@@ -156,7 +220,7 @@ Monetary item? Receivables, inventory, equipment, bonds payable
 
 ???
 
-It is cash or a claim to receive or pay a **fixed number of dollars**. **Receivables and bonds payable** are monetary.
+**Receivables and bonds payable.** A monetary item is cash, or a claim to receive or pay a fixed number of dollars.
 
 Inventory and equipment are nonmonetary: they tend to rise in price along with the general price level.
 
@@ -284,6 +348,17 @@ Minimum price per unit?
 
 At full capacity, each unit of the order replaces a regular sale, so the lost contribution margin is an **opportunity cost** of the order.
 
+## single-supplier-risk
+title: Relying on one supplier
+section: market-influences-on-business-strategy
+
+One supplier for a key input: two ways to cut the risk, and their costs
+
+???
+
+- **Buy from several suppliers and regions**, usually at a higher price
+- **Acquire the supplier** (backward integration), which secures supply but ties up capital
+
 ## diversification-and-integration
 title: Diversification and vertical integration
 section: market-influences-on-business-strategy
@@ -325,3 +400,30 @@ Equity value?
 **\$14,500,000.** Enterprise value is \$3,000,000 × 6 = \$18,000,000. Then subtract debt and add cash: \$18,000,000 - \$4,000,000 + \$500,000.
 
 Enterprise value is the value to **all** capital providers, not only the owners.
+
+## acquisition-premium-and-synergies
+title: Highest price for a target
+section: divestitures
+
+Target worth \$30 million alone, realistic synergies \$4 million, asking price \$36 million.
+
+Buy it?
+
+???
+
+**No.** The \$6 million premium exceeds the \$4 million of synergies that must earn it back. The most to pay is \$34 million.
+
+Synergies are often overestimated, so test the estimate first.
+
+## reasons-to-divest
+title: Reasons to divest a unit
+section: divestitures
+
+Four reasons to sell a business unit
+
+???
+
+- It no longer fits the **strategy**
+- It **underperforms** and absorbs resources
+- **Regulators** require the separation
+- The cash would earn a **higher return** elsewhere

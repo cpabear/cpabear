@@ -43,37 +43,15 @@ AMT: steps from regular taxable income
 
 Net capital gain and qualified dividends keep their lower rates.
 
-## amt-exemption-phase-out
-title: AMT exemption phase-out
-section: alternative-minimum-tax-amt
-
-Single, 2026: AMT exemption \$90,000, phase-out from AMTI of \$500,000. AMTI \$560,000.
-
-Exemption left?
-
-???
-
-**\$60,000.** The exemption shrinks by **50 cents** for each dollar of AMTI above the starting point: 50% × \$60,000 = \$30,000. Before 2026, the rate was 25 cents.
-
 ## amt-disallowed-deductions
-title: Deductions under the AMT
+title: Items added back for the AMT
 section: alternative-minimum-tax-amt
 
-Added back for AMT: standard deduction, state tax, charity, home purchase interest?
+Added back for AMT: standard deduction, state tax, gifts, private activity bond interest?
 
 ???
 
-**The standard deduction and state income taxes.** Charitable contributions and interest on debt used to buy, build, or improve the home are deductible for the AMT as well.
-
-## amt-tax-exempt-interest
-title: Municipal interest and the AMT
-section: alternative-minimum-tax-amt
-
-AMT preference: general obligation or private activity bonds?
-
-???
-
-**Only the private activity bond interest**, which is added back. Interest on a state's or city's general obligation bonds stays tax-exempt for the AMT too.
+**All but the charitable gifts.** Interest on debt used to buy or improve the home also stays deductible, and interest on a city's general obligation bonds stays tax-exempt.
 
 ## iso-bargain-element
 title: Incentive stock options and the AMT
@@ -89,32 +67,27 @@ AMT adjustment?
 
 The adjustment applies only if the employee **still holds the shares at the end of the year of exercise**.
 
-## exclusion-vs-deferral-items
-title: AMT exclusion vs. deferral items
-section: the-minimum-tax-credit
+## credit-vs-deduction
+title: Value of a credit vs. a deduction
+section: tax-credits
 
-AMT exclusion vs. deferral items
-
-???
-
-- **Exclusion items** are permanent: the standard deduction, state and local taxes, and private activity bond interest.
-- **Deferral items** are timing differences: the incentive stock option bargain element and depreciation.
-
-Only AMT caused by **deferral items** becomes a minimum tax credit.
-
-## minimum-tax-credit-limit
-title: Using the minimum tax credit
-section: the-minimum-tax-credit
-
-Minimum tax credit \$10,000, regular tax \$40,000, tentative minimum tax \$33,000, no other credits.
-
-Credit used?
+\$1,000 credit vs. \$1,000 deduction at a 24% marginal rate: tax saved
 
 ???
 
-**\$7,000**, the amount by which regular tax exceeds the tentative minimum tax. The credit never pushes the tax below the tentative minimum tax.
+- **Credit:** \$1,000, dollar for dollar
+- **Deduction:** \$240, the amount times the marginal rate
 
-The other \$3,000 carries forward with no time limit.
+## refundable-vs-nonrefundable
+title: Two kinds of credit
+section: refundable-and-nonrefundable-credits
+
+Refundable vs. nonrefundable credit
+
+???
+
+- **Refundable:** paid out even when it exceeds the tax, so it can create a refund.
+- **Nonrefundable:** stops at zero tax. The excess is lost unless that credit has its own carryforward.
 
 ## refundable-credits
 title: Refundable vs. nonrefundable credits
@@ -164,6 +137,18 @@ Credit for a 17-year-old child and a dependent parent
 
 The child tax credit requires a qualifying child **under age 17 at year-end** with a Social Security number valid for employment.
 
+## care-credit-qualifying-individual
+title: Whose care counts
+section: child-and-dependent-care-credit
+
+Child and dependent care credit: whose care, and for what purpose?
+
+???
+
+Care for a **child under 13**, or for a disabled spouse or dependent, so that the taxpayer (and spouse) can **work or look for work**.
+
+The credit is nonrefundable.
+
 ## care-credit-expense-limit
 title: Dependent care credit computation
 section: child-and-dependent-care-credit
@@ -177,20 +162,6 @@ Child and dependent care credit?
 **\$1,750.** Eligible expenses are the smallest of the \$9,000 paid, the **\$6,000** limit for two or more individuals (\$3,000 for one), and the **lower-earning spouse's earned income**, \$5,000. The credit is \$5,000 × 35%.
 
 Excluded employer dependent care assistance would reduce the expenses further.
-
-## care-credit-rates
-title: Dependent care credit rates
-section: child-and-dependent-care-credit
-
-Dependent care credit: highest, plateau, and lowest rates
-
-???
-
-- **50%:** AGI of \$15,000 or less.
-- **35%:** once the rate has stepped down to it, and until AGI reaches \$75,000 (\$150,000 on a joint return).
-- **20%:** the floor, however high AGI goes.
-
-These amounts are fixed by statute.
 
 ## qualifying-care-expenses
 title: Care that qualifies for the credit
@@ -300,18 +271,3 @@ Student pays \$4,000 of tuition, is claimed as a parent's dependent: who takes t
 **Only the parent.** Expenses a student pays are treated as paid by the person who claims the student as a dependent.
 
 A student whom someone else claims cannot take either education credit.
-
-## adoption-expense-timing
-title: When adoption expenses count
-section: when-adoption-expenses-count
-
-Adoption expenses: \$6,000 in Year 1, \$4,000 in Year 3, when final.
-
-Credit years for a U.S. child vs. a foreign child?
-
-???
-
-- **U.S. child:** \$6,000 in **Year 2**, the year after payment, and \$4,000 in **Year 3**.
-- **Foreign child:** all \$10,000 in **Year 3**. Nothing counts until the adoption is final.
-
-A domestic adoption can produce a credit even if it never becomes final.

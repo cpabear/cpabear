@@ -17,6 +17,20 @@ Self-employment tax: taxable share of net profit, and the two rates in 15.3%
 
 No tax is due if net earnings after the 92.35% factor are less than \$400.
 
+## self-employment-tax-computation
+title: Self-employment tax computation
+section: self-employment-tax
+
+Sole proprietor, \$100,000 net profit, no wages, below the wage base.
+
+Self-employment tax, and deduction for it?
+
+???
+
+**\$14,130, and a \$7,065 deduction.** \$100,000 × 92.35% × 15.3% = \$14,130.
+
+**Half** is an adjustment to income.
+
 ## wages-use-wage-base
 title: Wages and the Social Security wage base
 section: self-employment-tax
@@ -74,18 +88,6 @@ Additional Medicare tax owed and withheld?
 
 An employer withholds only on an employee's wages above \$200,000, whatever the filing status. There is no employer match for this tax.
 
-## self-employment-loss-ignored
-title: Side business loss and the 0.9% tax
-section: self-employment-losses-and-the-threshold
-
-Single: \$260,000 of wages, \$30,000 self-employment loss.
-
-Additional Medicare tax?
-
-???
-
-**\$540:** 0.9% × (\$260,000 - \$200,000). Self-employment income above zero is added to wages for the threshold, but a self-employment **loss is ignored**.
-
 ## half-se-tax-deduction
 title: Deducting self-employment taxes
 section: self-employment-losses-and-the-threshold
@@ -111,6 +113,21 @@ Net investment income tax?
 **\$1,140.** The tax is **3.8%** of the **lesser** of net investment income (\$50,000) or MAGI above the threshold (\$230,000 - \$200,000 = \$30,000).
 
 The threshold is \$250,000 for joint filers and also for a qualifying surviving spouse, who uses \$200,000 for the 0.9% Medicare tax.
+
+## total-tax-with-niit
+title: Total tax with the 3.8% tax
+section: net-investment-income-tax-niit
+
+Single, MAGI \$240,000: \$45,000 regular tax, \$1,000 nonrefundable credit, \$60,000 net investment income.
+
+Total tax?
+
+???
+
+**\$45,520.**
+
+- Regular tax less the credit: \$44,000
+- Net investment income tax: 3.8% × \$40,000 = \$1,520, on the lesser of \$60,000 or MAGI over \$200,000
 
 ## not-net-investment-income
 title: Income outside net investment income
@@ -226,15 +243,3 @@ Early estimates too small: fix with a January payment or December withholding?
 **Extra withholding.** Withholding is treated as paid evenly through the year, unless the taxpayer elects otherwise.
 
 The penalty is figured separately for each installment, so a large fourth estimate does not cure an earlier underpayment.
-
-## farmers-and-fishermen
-title: Estimated tax for farmers and fishermen
-section: farmers-and-fishermen
-
-Farmer's estimated tax: three special rules
-
-???
-
-- **One** installment, due January 15 of the next year.
-- The current-year safe harbor is **two-thirds** of the year's tax, not 90%. The 110% rule does not apply.
-- No penalty applies if the farmer files the return and pays all the tax by **March 1**.

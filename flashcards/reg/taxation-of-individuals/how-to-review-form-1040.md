@@ -2,19 +2,6 @@
 chapter: reg-how-to-review-form-1040
 ---
 
-## diagnostic-vs-validation
-title: Validation checks vs. diagnostics
-section: how-to-work-a-diagnostic-message
-
-Tax software: validation check vs. diagnostic
-
-???
-
-- **Validation check:** whether the return **agrees** with itself and with the information returns entered, such as Forms W-2, box 1 adding up to the wages line.
-- **Diagnostic:** a likely mistake in **substance**, such as a K-1 loss with no basis computation.
-
-Both tell the reviewer where to look. Neither gives the answer.
-
 ## agi-first
 title: Order of the fixes
 section: how-to-work-a-diagnostic-message
@@ -26,18 +13,6 @@ Form 1040 review: fix gross income, adjustments, or itemized deductions first?
 **Gross income and the adjustments**, because they set AGI. AGI drives the medical and charitable floors, the SALT cap phase-down, the IRA and Schedule 1-A phase-outs, and the overall limit for the 37% bracket.
 
 Review the deductions that depend on AGI only after it is final.
-
-## incorrect-information-return
-title: Form 1099 with a wrong amount
-section: information-returns-that-do-not-match
-
-Form 1099 overstates income, never corrected: how to report
-
-???
-
-Report the **correct amount** and document the difference in the file. The taxpayer should first ask the payer for a form marked "CORRECTED."
-
-Leaving the form off the return guarantees a mismatch notice, because the IRS matches its copy.
 
 ## nominee-interest
 title: Interest that belongs to someone else
@@ -66,18 +41,6 @@ How is each reported?
 **\$300 as interest on Schedule B and \$450 as an adjustment on Schedule 1.** The penalty is deductible in full without itemizing, even when it exceeds the interest.
 
 Reporting only a net figure would leave Schedule B out of step with the form.
-
-## items-by-destination
-title: Hobby income, tips, and municipal interest
-section: where-items-go-on-the-2026-form-1040
-
-Where on Form 1040: hobby income, tips deduction, municipal interest?
-
-???
-
-- **Hobby income:** Schedule 1, as other income.
-- **Qualified tips deduction:** Schedule 1-A, a deduction **from AGI**.
-- **Municipal bond interest:** the tax-exempt interest line of Form 1040, **reported but not taxed**.
 
 ## rollover-withholding
 title: Rollover paid to the participant
@@ -121,17 +84,6 @@ Taxable for a full year?
 
 If the payer leaves the taxable amount undetermined, copying the gross amount taxes the after-tax money a second time.
 
-## plan-loan-deemed-vs-offset
-title: Unpaid 401(k) loan
-section: loans-from-an-employer-plan
-
-Unpaid 401(k) loan: payments stop vs. job ends
-
-???
-
-- **Payments stop:** a **deemed distribution**. It is taxable, bears the 10% additional tax unless an exception applies, and **cannot be rolled over**.
-- **Leaves the job:** a **loan offset**, an actual distribution that **can be rolled over** with other money by the due date of the return, including extensions.
-
 ## social-security-gross-benefits
 title: Social Security benefits and bank deposits
 section: medicare-premiums-and-tax-withheld-from-benefits
@@ -143,17 +95,6 @@ Amount for the taxable benefits computation?
 ???
 
 **\$21,000**, the benefits before anything is withheld. A return built from the bank deposits would understate them.
-
-## amounts-withheld-from-social-security
-title: Amounts withheld from Social Security
-section: medicare-premiums-and-tax-withheld-from-benefits
-
-Withheld from Social Security: Medicare premiums vs. income tax
-
-???
-
-- **Medicare premiums:** a medical expense, if the retiree itemizes, subject to the 7.5%-of-AGI floor.
-- **Tax withheld:** a payment credited against the year's tax.
 
 ## ira-basis-pro-rata
 title: Traditional IRA with basis
@@ -192,20 +133,6 @@ Form W-2: why box 5 often exceeds box 1
 Traditional 401(k) deferrals are left out of **box 1** but are still subject to payroll taxes, so they stay in box 5. **Box 1** goes on Form 1040.
 
 Designated **Roth** deferrals come out of after-tax pay, so they stay in box 1. A draft that subtracts them understates wages.
-
-## excess-deferrals-two-employers
-title: Deferrals with two employers
-section: roth-deferrals-and-excess-deferrals
-
-Age 35, deferral limit \$24,000. Traditional 401(k) deferrals of \$14,000 and \$13,000, two employers.
-
-Added to wages, and how to avoid a second tax?
-
-???
-
-**\$3,000**, for the year of the deferral. The limit applies to the **employee**, not to each employer, so neither Form W-2 shows an error.
-
-The plan must pay back the excess, with its earnings, by **April 15** of the next year. Otherwise it is taxed again when distributed.
 
 ## form-1099-div-boxes
 title: Reading Form 1099-DIV

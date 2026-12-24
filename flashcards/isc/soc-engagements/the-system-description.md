@@ -14,16 +14,6 @@ System description: who prepares it?
 
 A service auditor who drafted it would be assuming a management responsibility and then evaluating its own work, which **threatens independence**.
 
-## answering-managements-questions
-title: Answering management's questions
-section: what-the-description-is-and-who-relies-on-it
-
-May a service auditor answer questions about the description?
-
-???
-
-**Yes.** The service auditor may answer management's questions. What it should not do is draft the description.
-
 ## clean-opinion-on-description
 title: Unmodified opinion on the description
 section: what-the-description-is-and-who-relies-on-it
@@ -33,6 +23,24 @@ Clean opinion on a SOC 2® description: what it says of controls
 ???
 
 **Nothing.** The description is a subject matter of its own. Whether controls were suitably designed and operated effectively is covered by separate opinions.
+
+## description-criteria-list
+title: The nine description criteria
+section: the-soc-2-description-criteria-one-by-one
+
+SOC 2® description criteria, DC1 to DC9
+
+???
+
+1. Services provided
+2. Service commitments and system requirements
+3. System components and boundaries
+4. System incidents
+5. Criteria and the related controls
+6. CUECs
+7. Subservice organizations
+8. Criteria not relevant, and why
+9. Significant changes during the period (**Type 2 only**)
 
 ## source-of-description-criteria
 title: Source of the description criteria
@@ -322,38 +330,6 @@ Trust Services criterion: not relevant vs. not met
 
 Having no controls for a criterion never makes it irrelevant. That is a possible design deficiency.
 
-## criterion-type-1-never-addresses
-title: Criterion only for Type 2
-section: dc8-and-dc9-criteria-not-relevant-and-significant-changes
-
-Description criterion a SOC 2® Type 1 never addresses
-
-???
-
-**DC9**, significant changes during the period. A Type 1 description presents the system as of one date, so there is no period to cover.
-
-## billing-system-and-scanner
-title: Billing system and vulnerability scanner
-section: dc3-system-components-and-boundaries
-
-Inside the system boundaries: billing or the security scanner?
-
-???
-
-**The scanner.** Tools that help operate controls are likely part of the system, and the controls that rely on the scanner cannot be evaluated without it.
-
-Billing can be outside: invoicing is one of the criteria's own examples.
-
-## separate-data-migration
-title: Migration of new customers' data
-section: dc3-system-components-and-boundaries
-
-Can a separate team's data migration be outside SOC 2® boundaries?
-
-???
-
-**Yes, if it really is a separate system.** The description should say so clearly, since readers might assume the examination covered it.
-
 ## attack-absorbed-database-lost
 title: Two events to consider under DC4
 section: dc4-system-incidents
@@ -370,36 +346,6 @@ Must DC4 disclose it?
 
 In (a), the controls worked as designed and no commitment was missed, so it ordinarily need not be disclosed.
 
-## consent-handled-by-employers
-title: Consent handled by employers
-section: dc8-and-dc9-criteria-not-relevant-and-significant-changes
-
-Employers obtain consent: can P2.1 (consent) be not relevant to their processor?
-
-???
-
-**Yes, if it gives the reason.** When user entities collect the information and provide choice and consent, P2.1 can be disclosed as not relevant to the system.
-
-## policy-against-disclosures
-title: Policy against disclosures
-section: dc8-and-dc9-criteria-not-relevant-and-significant-changes
-
-Does a policy banning disclosures make their criteria not relevant?
-
-???
-
-**No.** A policy that prohibits an activity does not make a criterion irrelevant. The description must cover the policy and the **controls that prevent or detect** such disclosures.
-
-## vendor-report-cuecs
-title: CUECs in a vendor's own report
-section: understanding-the-system-and-its-boundaries
-
-CUECs in Bear Co.'s data center vendor's report: who performs them?
-
-???
-
-**Bear Co.** It is the vendor's user entity. If it does not perform them, the vendor's controls may not work as Bear Co. assumes, so its service auditor looks for them among Bear Co.'s controls for monitoring the vendor.
-
 ## boundary-question
 title: Deciding what is inside the boundaries
 section: worked-example-bear-cos-payroll-system
@@ -411,32 +357,6 @@ Inside the system boundaries: SIEM tool, problem-report email box, billing?
 **The SIEM tool and the email box.** The question for each item is whether it is needed to **provide the service or meet the commitments**. The tool operates security controls, and the email box is how clients report errors and security concerns.
 
 Billing can stay outside if the description says so.
-
-## boundary-split-item
-title: HR system and the boundaries
-section: worked-example-bear-cos-payroll-system
-
-HR system that notifies IT of departures: inside the system boundaries?
-
-???
-
-**No, but the notice is.** The HR system is not part of the service. Its termination notice starts the procedure for removing the employee's access, so the notice belongs inside.
-
-## rolled-forward-description
-title: Rolling forward last year's description
-section: managements-process-for-preparing-the-description
-
-SOC 2® description copied from last year: three likely errors
-
-???
-
-The ones about what is new this year:
-
-- **Incidents** (DC4)
-- **Vendors** (DC7)
-- **Significant changes** (DC9)
-
-A weak process calls for more corroboration by the service auditor.
 
 ## records-that-reveal-gaps
 title: Records outside the logs

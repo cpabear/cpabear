@@ -30,17 +30,39 @@ Trading vs. AFS vs. HTM debt: measurement
 | AFS | Fair value | OCI, except credit losses |
 | HTM | Amortized cost | Not recognized |
 
-## fair-value-option
-title: Fair value option
-section: debt-securities
+## trading-year-end-entry
+title: Trading security at year-end
+section: trading-securities
 
-Fair value option for an investment
+Trading bonds bought for \$50,000, fair value \$53,000 at year-end.
+
+Year-end entry?
 
 ???
 
-It measures the investment at fair value with **all changes in net income**. The election is made instrument by instrument, generally when the investment is first recognized, and it **cannot be reversed**.
+```journal
+Dr. Investment in trading securities[a] 3,000
+Cr. Unrealized holding gain (net income)[g] 3,000
+```
 
-It is also available for investments that would otherwise use the equity method.
+The same rise on available-for-sale bonds would be credited to **OCI** instead.
+
+## afs-year-end-entry
+title: AFS security at year-end
+section: available-for-sale-securities
+
+AFS bonds bought at par for \$100,000. Fair value \$94,000; market rates rose, and no credit loss exists.
+
+Year-end entry?
+
+???
+
+```journal
+Dr. Unrealized loss on AFS (OCI)[oci] 6,000
+Cr. Investment in AFS securities[a] 6,000
+```
+
+No allowance and no effect on net income, as long as the investor does not intend to sell and will not have to sell before recovery.
 
 ## afs-decline-split
 title: Reporting an AFS decline
@@ -116,6 +138,37 @@ Cr. Interest income[r] 5,760
 ```
 
 Use the market rate on the carrying amount for income, and the stated rate on face for cash.
+
+## htm-premium-bond
+title: HTM bond bought at a premium
+section: held-to-maturity-securities
+
+HTM bond: \$100,000 face, 8% annual interest, bought for \$104,000 to yield 7%.
+
+First-year interest income and carrying amount?
+
+???
+
+**Interest income \$7,280; carrying amount \$103,280.**
+
+Income is \$104,000 × 7%. The cash received is \$8,000, so \$720 of premium is amortized, which **lowers** both the income below the cash and the carrying amount toward face.
+
+## htm-credit-loss-entry
+title: HTM allowance entry
+section: held-to-maturity-securities
+
+HTM bond: amortized cost \$96,600, fair value \$93,000, lifetime expected credit losses \$1,200.
+
+Amount reported?
+
+???
+
+**\$95,400**: \$96,600 less the \$1,200 allowance. Fair value is ignored.
+
+```journal
+Dr. Credit loss expense[x] 1,200
+Cr. Allowance for credit losses (HTM)[ca] 1,200
+```
 
 ## htm-vs-afs-credit-losses
 title: HTM vs. AFS credit losses
@@ -276,6 +329,26 @@ Income recognized?
 
 An investor generally stops recording losses at zero, unless it has guaranteed the investee's obligations or committed to provide more support.
 
+## equity-method-entries
+title: Equity method entries
+section: core-mechanics
+
+30% equity method investee earns \$200,000 and pays \$50,000 of dividends.
+
+Investor's two entries?
+
+???
+
+```journal
+Dr. Investment in investee[a] 60,000
+Cr. Equity in earnings of investee[r] 60,000
+```
+
+```journal
+Dr. Cash[a] 15,000
+Cr. Investment in investee[a] 15,000
+```
+
 ## investee-preferred-dividends
 title: Investee preferred dividends
 section: investee-preferred-stock-and-other-comprehensive-income
@@ -334,6 +407,32 @@ Goodwill and yearly amortization?
 - Total excess: \$500,000 - (25% × \$1,600,000) = \$100,000
 - Equipment: 25% × \$80,000 = \$20,000, or \$2,000 a year
 - Goodwill: \$100,000 - \$20,000 = \$80,000, not amortized
+
+## equity-method-income-with-excess
+title: Equity method income with excess cost
+section: excess-of-cost-over-book-value
+
+30% investee earns \$200,000. Investor's excess cost: \$60,000 for a building (10 years left), \$90,000 goodwill.
+
+Equity in earnings?
+
+???
+
+**\$54,000**: 30% × \$200,000 = \$60,000, less \$60,000 ÷ 10 = \$6,000 of building excess.
+
+Goodwill is not amortized. The \$6,000 also reduces the investment account.
+
+## equity-method-impairment
+title: Equity method impairment
+section: excess-of-cost-over-book-value
+
+Equity method investment: when is it impaired?
+
+???
+
+When its value has an **other-than-temporary decline** below the carrying amount. The investment is evaluated **as a whole**.
+
+The goodwill inside it is never tested separately.
 
 ## equity-method-intra-entity-profit
 title: Equity method intra-entity profit
@@ -395,12 +494,15 @@ Investee's dividends: fair value vs. equity method
 
 **Equity method:** a reduction of the investment account. Recording them as income would double-count the investee's earnings.
 
-## concentration-of-credit-risk
-title: Concentration of credit risk
-section: disclosures
+## same-facts-two-methods
+title: Same investee, two methods
+section: comparing-fair-value-and-the-equity-method
 
-Credit risk concentration, no losses: disclosure required?
+Investee earns \$100,000, pays \$40,000 of dividends. Investor's stake rises \$9,000 in fair value.
+
+Investor's income: 10% stake vs. 30% (influence)?
 
 ???
 
-**Yes.** The potential for loss is enough to require the disclosure, which includes the maximum exposure to loss.
+- **10%: \$13,000**, its \$4,000 of dividends + the \$9,000 unrealized gain
+- **30%: \$30,000**, its share of net income. The dividends and the rise in value are ignored.

@@ -2,16 +2,6 @@
 chapter: aud-analytical-procedures
 ---
 
-## precision-of-expectation
-title: Precision of an expectation
-section: types-of-analytical-procedures
-
-Precision of the auditor's expectation
-
-???
-
-**How close the expectation is likely to be to the correct amount.** A more precise expectation can detect smaller misstatements, so it provides more assurance.
-
 ## types-ranked-by-precision
 title: Types ranked by precision
 section: types-of-analytical-procedures
@@ -115,15 +105,19 @@ What does this suggest?
 
 **Fictitious sales.** Grizzly recorded 10,000 more units than it could have produced, so the auditor treats the **occurrence** of revenue as a fraud risk and responds, for example by examining shipping records for sales near year-end.
 
-## returns-after-year-end
-title: Heavy sales returns in January
-section: analytical-procedures-related-to-revenue
+## substantive-analytic-steps
+title: Steps of a substantive analytic
+section: substantive-analytical-procedures
 
-Strong December, heavy January returns: what to suspect?
+Substantive analytical procedure: five steps in order
 
 ???
 
-**Side agreements** that let customers return the goods, so the December sales may not be revenue at all. Comparing sales returns by month just before and after year-end brings this out.
+1. Decide whether it **suits** the assertion and the assessed risk.
+2. Evaluate the **reliability of the data**.
+3. Develop an **expectation**.
+4. Set a **threshold** and compare the recorded amount with the expectation.
+5. **Investigate** significant differences.
 
 ## suitable-accounts
 title: Accounts suited to substantive analytics
@@ -136,18 +130,6 @@ Accounts best suited to substantive analytics
 Accounts with **large volumes of transactions and plausible, predictable relationships**. These are often income statement accounts, such as interest expense, payroll, and rental revenue.
 
 Balance sheet accounts are snapshots that a few unusual transactions can affect.
-
-## analytics-and-significant-risk
-title: Substantive analytics for a significant risk
-section: step-1-determine-suitability
-
-Significant risk, no control tests: analytics alone?
-
-???
-
-**No.** They must include **tests of details**.
-
-For an issuer, PCAOB standards go further: every significant risk requires tests of details, whether or not the auditor also tests controls.
 
 ## reliability-factors
 title: Reliability of data behind an expectation
@@ -231,34 +213,6 @@ Unexplained analytic difference: treat as what?
 ???
 
 As a **potential misstatement**, evaluated with the other misstatements found in the audit. The procedure has not provided the planned assurance, so the auditor usually performs tests of details on the account.
-
-## analytics-documentation
-title: Documenting a substantive analytic
-section: step-5-investigate-significant-differences
-
-Substantive analytics documentation: three items
-
-???
-
-1. The **expectation** and the factors considered in developing it.
-2. The **results of the comparison** with recorded amounts.
-3. Any **additional procedures** on significant differences, and their results.
-
-PCAOB standards require the same when the analytic is the principal procedure for a significant assertion.
-
-## refined-expectation
-title: Refining an expectation
-section: worked-example
-
-200 gym members all year: \$50 a month, \$60 from July 1 per invoices. Recorded revenue \$135,000, threshold \$5,000.
-
-Acceptable?
-
-???
-
-**Yes.** The refined expectation is (200 × \$50 × 6) + (200 × \$60 × 6) = \$60,000 + \$72,000 = \$132,000. The remaining \$3,000 difference is within the threshold.
-
-The first expectation, \$120,000, left a \$15,000 difference that had to be investigated.
 
 ## final-overall-review
 title: Overall review near the end

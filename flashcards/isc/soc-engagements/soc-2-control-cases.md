@@ -137,16 +137,6 @@ The **hold notice itself**, approved by the general counsel, dated **before the 
 
 The manager's explanation alone is not enough. With that evidence, the control worked as designed, and there is no exception to report.
 
-## one-control-two-criteria
-title: One control, two criteria
-section: case-4-confidentiality-and-privacy
-
-Control serving two criteria fails once: how many deviations?
-
-???
-
-**One deviation**, evaluated **against each criterion**. Serving two criteria does not turn it into two.
-
 ## backup-deletion-deadline
 title: Deleting data from backups on time
 section: deletion-and-backup-copies
@@ -160,24 +150,3 @@ Last day for production data?
 **Day 46** (60 - 14), because the last backup holding the data expires 14 days after the production data is deleted.
 
 A script scheduled for day 60 would leave copies until day 74, a design deficiency however reliably it runs.
-
-## crypto-shredding
-title: Crypto-shredding
-section: deletion-and-backup-copies
-
-Crypto-shredding
-
-???
-
-Each customer's data is encrypted with **that customer's own key**, and the **key is destroyed** at deletion. The backup copies still exist, but no one can read them.
-
-## deletion-script-failures
-title: Two deletion failures
-section: deletion-and-backup-copies
-
-Deletion script (a) skipped a customer, (b) was never built for backups: classify each
-
-???
-
-- **(a) Operating deviation:** the script was meant to run for every customer, and it missed one.
-- **(b) Design deficiency:** the script could not meet the commitment even if it ran perfectly every time.

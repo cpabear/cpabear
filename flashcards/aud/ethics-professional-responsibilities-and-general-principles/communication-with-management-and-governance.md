@@ -16,6 +16,22 @@ Planned scope and timing: five matters for governance
 4. The planned use of **others**, such as specialists, internal auditors, and component auditors
 5. The expected **timing** of the work and the report
 
+## questions-for-governance
+title: Questions for governance
+section: planned-scope-and-timing
+
+Planning: what the auditor asks those charged with governance
+
+???
+
+Their knowledge or views of:
+
+1. **Risks**
+2. Known or suspected **fraud**
+3. Significant communications with **regulators**
+
+The communication runs both ways.
+
 ## communicating-materiality
 title: Telling governance about materiality
 section: planned-scope-and-timing
@@ -26,30 +42,15 @@ Materiality: what to tell those charged with governance
 
 **The factors considered, not the specific amounts.** Specific materiality amounts and detailed sample sizes are usually not shared, because they could make the procedures predictable, and predictable procedures are easier to circumvent.
 
-## planning-matters-for-management
-title: Planning matters for management
-section: planned-scope-and-timing
-
-Planning matters coordinated with management, not governance
-
-???
-
-The practical ones:
-
-- the fieldwork schedule;
-- the client assistance request (PBC) list of schedules and documents;
-- access to people, facilities, and systems; and
-- the timing of management's draft financial statements.
-
 ## oral-communication-documentation
 title: Oral communications with governance
 section: presentation-materials-and-supporting-schedules
 
-Significant findings: when must they be in writing?
+Nonissuer: when must significant findings go to governance in writing?
 
 ???
 
-**In writing** when, in the auditor's judgment, oral communication would not be adequate.
+When, in the auditor's judgment, **oral communication would not be adequate**.
 
 For an oral communication, the auditor documents **what was said, when, and to whom**.
 
@@ -107,6 +108,16 @@ Material weakness possible with no misstatement found?
 
 **Yes.** Severity depends on what could happen, not on whether a misstatement occurred. The two drivers are the **likelihood** that the deficiency could lead to a misstatement and the **magnitude** of the misstatement that could result.
 
+## deficiencies-in-combination
+title: Several deficiencies in one account
+section: internal-control-deficiencies
+
+Several minor control deficiencies in one account: how to evaluate
+
+???
+
+**In combination.** Several deficiencies that affect the same account can together be a **material weakness**, even if none is one alone.
+
 ## compensating-control-classification
 title: Classifying with a compensating control
 section: internal-control-deficiencies
@@ -153,25 +164,15 @@ Four indicators of a material weakness
 3. A material misstatement that **the auditor found** and the entity's controls would have missed
 4. **Ineffective oversight** by those charged with governance
 
-## small-executive-fraud
-title: Small fraud by an executive
-section: indicators-of-a-material-weakness
-
-Does a CEO's small expense fraud prove a material weakness?
-
-???
-
-**No, but it is an indicator of one.** Fraud by senior management counts whatever its size. The auditor still evaluates the **severity** of the deficiency.
-
 ## corrected-material-misstatement
 title: Material misstatement the client corrects
 section: indicators-of-a-material-weakness
 
-Auditor-found material misstatement, corrected: still indicates?
+Auditor finds a material misstatement, client corrects it: meaning for controls
 
 ???
 
-It is an **indicator of a material weakness**. Correcting the misstatement lets the statements be fairly presented, but it does not change the fact that the client's controls did not catch it.
+It is still an **indicator of a material weakness**. The correction fixes the statements, not the control that failed to catch the misstatement.
 
 ## deficiencies-who-is-told
 title: Who is told of deficiencies
@@ -202,41 +203,20 @@ Nonissuer deficiency letter: four elements
 
 ???
 
-1. The **definition** of a material weakness and, where relevant, a significant deficiency
+1. **Definitions** of a material weakness and, where relevant, a significant deficiency
 2. The **deficiencies** and their potential effects
-3. **Context** about what the audit was designed to do
-4. An alert **restricting its use**
-
-## deficiency-letter-context
-title: Context in the deficiency letter
-section: communicating-deficiencies
-
-Nonissuer deficiency letter: two limits on control work
-
-???
-
-1. The auditor considered internal control only to design audit procedures and gives **no opinion** on its effectiveness.
-2. The work was **not designed to identify all deficiencies**.
-
-## deficiency-letter-users
-title: Users of the deficiency letter
-section: communicating-deficiencies
-
-Nonissuer deficiency letter: use restricted to whom?
-
-???
-
-To **management**, **those charged with governance**, others **within the organization**, and any **governmental authority** to which the auditor must report.
+3. **Limits:** no opinion on internal control, and not designed to find all deficiencies
+4. A **restriction on use** to the entity and any governmental authority the auditor must report to
 
 ## no-deficiencies-letter
 title: Letter when none are identified
 section: communicating-deficiencies
 
-Request for a "no significant deficiencies" letter: response
+Client asks for a letter saying no significant deficiencies were found: response
 
 ???
 
-**Declines.** The auditor may not issue a written communication stating that no significant deficiencies were identified. The audit was not designed to find them, so the statement could be misunderstood as assurance on internal control.
+**Decline.** The auditor may not issue such a letter. The audit was not designed to find all deficiencies, so readers could take the statement as assurance on internal control.
 
 ## management-response
 title: Management's response to the letter

@@ -2,6 +2,19 @@
 chapter: isc-sql-queries
 ---
 
+## select-query-clauses
+title: Clauses of a query
+section: the-basic-shape
+
+SQL: `SELECT`, `FROM`, `WHERE`, `ORDER BY`
+
+???
+
+- **`SELECT`:** which **columns** to return.
+- **`FROM`:** which **table** to read.
+- **`WHERE`:** which **rows** to keep.
+- **`ORDER BY`:** how to **sort** the result.
+
 ## order-by-and-completeness
 title: ORDER BY
 section: the-basic-shape
@@ -187,38 +200,6 @@ The credit limit where there is one, and **0 where it is NULL**: `COALESCE` retu
 
 It is a mistake when the replacement does not mean what the procedure needs, such as putting zeros nobody set into an average.
 
-## unpaid-is-not-open
-title: Query for unpaid invoices
-section: in-between-and-like
-
-Open, Paid, Disputed: unpaid invoices `Status = 'Open'` misses
-
-???
-
-**Disputed invoices**, which have not been paid either. Use `Status IN ('Open', 'Disputed')`, or `Status <> 'Paid'` if no status is ever blank.
-
-## like-second-letter
-title: Matching the second letter
-section: in-between-and-like
-
-Which match `LIKE '_e%'`: Den Builders, Honey Supply, Salmon Logistics?
-
-???
-
-**Den Builders** only. The underscore stands for exactly one character, so the second letter must be e. Any number of characters may follow.
-
-## limit-test-on-one-state
-title: Credit limit test for two states
-section: comparison-and-logical-operators
-
-Goal: Illinois and New York customers with limits over \$40,000.
-
-`State = 'IL' OR State = 'NY' AND CreditLimit > 40000`: who is wrongly included?
-
-???
-
-**Illinois customers with limits of \$40,000 or less.** `AND` is applied first, so the limit is tested only for New York. Write `State IN ('IL', 'NY') AND CreditLimit > 40000`.
-
 ## count-star-vs-column
 title: Counting rows vs. counting values
 section: count-sum-avg-min-and-max
@@ -322,16 +303,6 @@ END
 
 **'Late'.** `CASE` returns the result of the first condition that is true and ignores the rest, so 'Very late' never appears. Put the test for more than 90 days first.
 
-## case-with-null
-title: CASE and a missing value
-section: grouping-into-categories-with-case
-
-`CASE` bands by Amount: where does a NULL go?
-
-???
-
-It fails every `WHEN`, so it falls to the **`ELSE`** value, or to NULL when there is no `ELSE`. **Reconcile the band counts and totals to the source table.**
-
 ## customers-over-a-total
 title: Finding customers over a total
 section: group-by-and-having
@@ -342,15 +313,3 @@ Customers whose open invoices total over \$10,000: which test in `WHERE`, and wh
 
 - **`WHERE Status = 'Open'`**, because each invoice has its own status.
 - **`HAVING SUM(Amount) > 10000`**, because the totals exist only after `GROUP BY CustomerID`.
-
-## entries-without-an-approver
-title: Two counts of journal entries
-section: count-sum-avg-min-and-max
-
-Journal entries: `COUNT(*)` is 1,000, `COUNT(ApprovedBy)` is 940.
-
-What are the other 60, and what should the auditor find out?
-
-???
-
-**Entries with no approver recorded.** List them with `WHERE ApprovedBy IS NULL`, and find out whether they were posted without approval or the approval was not captured.

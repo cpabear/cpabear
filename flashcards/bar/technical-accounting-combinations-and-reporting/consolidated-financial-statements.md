@@ -2,6 +2,19 @@
 chapter: bar-consolidated-financial-statements
 ---
 
+## controlling-financial-interest
+title: Two routes to control
+section: two-ways-to-have-control
+
+Controlling financial interest: two routes
+
+???
+
+- **Votes** (voting interest model): more than 50% of the voting shares.
+- **Power and economics** (variable interest entity model): being the primary beneficiary.
+
+Whoever has it consolidates the other entity.
+
 ## consolidation-model-order
 title: Which consolidation model comes first
 section: two-ways-to-have-control
@@ -21,6 +34,32 @@ Bear owns exactly 50% of the voting shares of a non-VIE joint venture: consolida
 ???
 
 **No.** The voting interest model requires **more than 50%** of the outstanding voting shares. A 50-50 joint venture is usually accounted for by the equity method.
+
+## ownership-thresholds
+title: Accounting by ownership level
+section: the-voting-interest-model
+
+Owning under 20%, 20% to 50%, or over 50% of voting shares: usual accounting
+
+???
+
+- **Under 20%:** fair value
+- **20% to 50%:** equity method, for significant influence
+- **Over 50%:** consolidate
+
+These are presumptions, which the facts can rebut.
+
+## consolidating-a-partly-owned-subsidiary
+title: Combining and eliminating
+section: the-voting-interest-model
+
+75%-owned subsidiary: how much to combine and eliminate?
+
+???
+
+**100% of both:** all of its assets, liabilities, revenues, and expenses, and all intercompany balances and transactions.
+
+The other 25% is shown as a **noncontrolling interest** in equity, with its share of net income and comprehensive income attributed to it.
 
 ## protective-vs-participating
 title: Protective vs. participating rights
@@ -42,6 +81,19 @@ Which are participating rights: approving (1) mergers, (2) the budget, (3) new e
 ???
 
 **(2) and (4).** Budgets and the selection, firing, and pay of management are ordinary-course decisions. Mergers and equity issues are fundamental changes, so the right to approve them is protective.
+
+## majority-owner-does-not-consolidate
+title: Majority owner without control
+section: participating-and-protective-rights
+
+Owner of over 50% of the votes does not consolidate: two reasons
+
+???
+
+Control does not rest with it, because:
+
+1. The other owners hold **substantive participating rights**, such as approving the budget or managers' pay.
+2. The subsidiary is in **bankruptcy or legal reorganization**.
 
 ## variable-interest-definition
 title: Variable interest
@@ -70,27 +122,6 @@ VIE: four conditions
 3. Equity holders who do not bear its expected **losses** or receive its residual **returns**
 4. Nonsubstantive **voting rights**
 
-## insufficient-equity-at-risk
-title: Meaning of insufficient equity
-section: variable-interests-and-vies
-
-VIE's insufficient equity at risk: insufficient for what?
-
-???
-
-To finance the entity's activities **without additional subordinated financial support**.
-
-## nonsubstantive-voting-rights
-title: Nonsubstantive voting rights
-section: variable-interests-and-vies
-
-VIE's nonsubstantive voting rights: two conditions
-
-???
-
-1. Some investors' votes are **out of proportion** to their economic interests.
-2. Substantially all of the entity's activities involve, or are conducted for, an investor with **disproportionately few votes**.
-
 ## equity-at-risk-exclusions
 title: Equity that is not at risk
 section: measuring-equity-at-risk
@@ -115,15 +146,7 @@ Equity at risk presumed sufficient?
 
 **No.** Equity at risk is \$600,000 - \$150,000 = \$450,000, or 9% of total assets. Less than 10% is presumed insufficient, so the entity is a VIE unless it can show otherwise.
 
-## ten-percent-equity
-title: Equity of 10% or more
-section: measuring-equity-at-risk
-
-VIE test: does equity at risk of 15% of total assets prove it is sufficient?
-
-???
-
-**No.** Equity below 10% is presumed insufficient, but 10% or more is **not automatically sufficient**. An entity with risky assets may need more.
+Even 10% or more is **not automatically** sufficient.
 
 ## primary-beneficiary-tests
 title: Primary beneficiary tests
@@ -172,17 +195,6 @@ As a **gain or loss**. It still measures the VIE's identifiable assets and liabi
 
 If the VIE is a business, the acquisition method applies.
 
-## vie-scope-exceptions
-title: Entities outside the VIE guidance
-section: the-primary-beneficiary
-
-VIE guidance: who is outside it, and who may elect out
-
-???
-
-- **Outside altogether:** not-for-profit entities and employee benefit plans.
-- **May elect out:** a private company, for a legal entity **under common control** with it, when certain other conditions are met.
-
 ## shared-power
 title: Shared power over a VIE
 section: when-power-is-shared
@@ -216,6 +228,18 @@ Consolidated VIE: separate balance sheet items
 
 - Assets that can be used **only to settle the VIE's own obligations**.
 - Liabilities whose creditors have **no recourse** to the primary beneficiary's general credit.
+
+## noncontrolling-interest-definition
+title: Noncontrolling interest
+section: noncontrolling-interest
+
+Noncontrolling interest (NCI)
+
+???
+
+The part of a subsidiary's **equity that the parent does not own**.
+
+On the face of the statements, consolidated net income and comprehensive income are split between the NCI and the parent.
 
 ## nci-presentation
 title: Presenting noncontrolling interest
@@ -313,10 +337,18 @@ section: control-is-lost-deconsolidation
 
 75% parent sells 45% for \$450,000, keeps 30% worth \$290,000. Subsidiary's net assets \$800,000, NCI \$200,000.
 
-Gain?
+Gain and entry?
 
 ???
 
-**\$140,000:** (\$450,000 + \$290,000 + \$200,000) - \$800,000.
+**Gain \$140,000:**
 
-As a check, \$90,000 comes from the shares sold (\$450,000 - 45% × \$800,000) and \$50,000 from remeasuring the retained shares (\$290,000 - 30% × \$800,000).
+```journal
+Dr. Cash[a] 450,000
+Dr. Investment in Subsidiary[a] 290,000
+Dr. Noncontrolling Interest[e] 200,000
+Cr. Net Assets of Subsidiary[a] 800,000
+Cr. Gain on Deconsolidation[g] 140,000
+```
+
+The retained 30% is remeasured to **fair value**, its new carrying amount.

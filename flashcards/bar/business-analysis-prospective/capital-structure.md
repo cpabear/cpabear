@@ -15,6 +15,18 @@ Two reasons debt is usually the cheapest capital
 
 The catch: each added dollar of debt raises the risk of financial distress, which eventually pushes up the cost of both debt and equity.
 
+## optimal-capital-structure
+title: Optimal capital structure
+section: sources-of-capital
+
+Optimal capital structure
+
+???
+
+The mix of debt and equity that **minimizes WACC** while keeping financial risk acceptable.
+
+Adding cheap debt lowers WACC at first. Past some point, the risk of financial distress raises the cost of both debt and equity, and WACC climbs again.
+
 ## after-tax-cost-of-debt
 title: After-tax cost of debt
 section: cost-of-debt-after-tax
@@ -42,6 +54,18 @@ Cost of equity under CAPM?
 **11%.** Risk-free rate + beta × (market return - risk-free rate) = 4% + 1.4 × 5%.
 
 The trap is to multiply beta by the full 9% market return. Beta applies to the market risk **premium**.
+
+## beta-meaning
+title: Meaning of beta
+section: cost-of-common-equity
+
+Beta of 1.5: meaning
+
+???
+
+The stock has **1.5 times the market's systematic risk**. If the market moves 10%, the stock tends to move about 15%.
+
+A higher beta raises the cost of equity under CAPM. The market's own beta is 1.0.
 
 ## dividend-growth-model
 title: Dividend growth model
@@ -104,6 +128,20 @@ WACC?
 - Common: 60% × 12% = 7.2%.
 
 Only debt gets a tax adjustment. Use **market value** weights unless the question says to use book values.
+
+## what-raises-wacc
+title: Changes that move WACC
+section: weighted-average-cost-of-capital-wacc
+
+Effect on WACC: lower tax rate, higher beta, higher market interest rates
+
+???
+
+All three **raise** it.
+
+- Lower tax rate: interest saves less tax, so debt costs more
+- Higher beta: equity costs more
+- Higher market rates: debt costs more, and usually equity too
 
 ## capital-break-point
 title: Marginal cost of capital break point
@@ -220,6 +258,20 @@ Three types of loan covenant
 - **Negative:** actions the borrower must not take, such as paying dividends above a limit or selling major assets.
 - **Financial:** ratio thresholds the borrower must maintain, such as a maximum debt-to-equity ratio.
 
+## covenant-borrowing-room
+title: Room to borrow under a covenant
+section: loan-covenants
+
+Covenant: debt-to-equity of 2.0 at most. Debt \$1,500,000, equity \$1,000,000.
+
+Most it can borrow?
+
+???
+
+**\$500,000**, which takes debt to \$2,000,000, twice the equity.
+
+Test every other covenant too. The new interest also lowers times interest earned.
+
 ## technical-default
 title: Broken covenant with payments current
 section: loan-covenants
@@ -238,10 +290,36 @@ Debt callable after a covenant violation: classification
 
 ???
 
-As **current**, unless:
+**Current**, unless:
 
 1. before the statements are issued, the lender waives or loses the right to demand repayment for **more than one year** from the balance sheet date, or
 2. the loan has a grace period during which the violation will **probably** be cured.
+
+## convertible-bonds-trade-off
+title: Why issue convertible bonds
+section: financing-strategies
+
+Convertible bonds: benefit and cost to the issuer
+
+???
+
+**Benefit:** a lower coupon than straight debt, because investors accept less income for the chance to convert.
+
+**Cost:** dilution later if they convert. The bonds suit a company that expects its stock price to rise.
+
+## eps-debt-vs-equity
+title: EPS under debt and equity
+section: comparing-debt-and-equity-eps-analysis
+
+EBIT \$400,000, tax rate 25%, no debt now. Borrow \$1,000,000 at 8% (100,000 shares), or issue stock (150,000 shares).
+
+EPS under each?
+
+???
+
+**Borrow, \$2.40:** (\$400,000 - \$80,000) × 75% ÷ 100,000 shares.
+
+**Issue stock, \$2.00:** \$400,000 × 75% ÷ 150,000 shares.
 
 ## eps-indifference-point
 title: EPS indifference point
@@ -256,6 +334,18 @@ EBIT at which EPS is equal?
 **\$500,000.** Set (EBIT - \$100,000) ÷ 400,000 equal to EBIT ÷ 500,000. The tax rate cancels out. At \$500,000, both plans earn \$1.00 a share before tax.
 
 **Above** that EBIT, debt gives higher EPS. **Below** it, equity does.
+
+## bonds-vs-stock-effects
+title: Effects of bonds vs. stock
+section: effects-on-the-financial-statements
+
+Raise cash with bonds or stock: debt-to-equity, times interest earned, ownership
+
+???
+
+**Bonds:** debt-to-equity rises, times interest earned falls, and no ownership is given up.
+
+**Stock:** debt-to-equity falls, no interest is added, and existing owners are diluted.
 
 ## debt-and-roe
 title: When added debt raises ROE
@@ -300,6 +390,20 @@ When does conversion lower EPS?
 When EPS before conversion is **above \$0.90**.
 
 After-tax interest saved is \$60,000 × 75% = \$45,000, or \$0.90 per new share. Conversion dilutes EPS when that figure is less than EPS before conversion.
+
+## interest-tax-shield
+title: Interest tax shield
+section: effects-on-the-financial-statements
+
+Interest expense \$200,000, tax rate 25%.
+
+Interest tax shield?
+
+???
+
+**\$50,000** a year: interest × tax rate, the tax saved because interest is deductible.
+
+Dividends, common or preferred, save no tax.
 
 ## modigliani-miller
 title: Modigliani-Miller propositions

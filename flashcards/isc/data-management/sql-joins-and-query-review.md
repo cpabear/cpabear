@@ -207,27 +207,6 @@ section: stacking-results-with-union
 
 **By position, not by name.** If the second query lists CustomerID and InvoiceID in the opposite order, customer numbers land in the InvoiceID column with no error, because both are whole numbers.
 
-## vendor-totals-by-join
-title: Vendor totals by type of join
-section: left-joins-and-finding-unmatched-records
-
-Four vendors, one without payments: left vs. inner join rows
-
-???
-
-- **Left join: 4 rows.** The vendor with no payments has a NULL total.
-- **Inner join: 3 rows.** That vendor is left out.
-
-## join-to-spot-inactive-vendors
-title: Payments report for vendor cleanup
-section: left-joins-and-finding-unmatched-records
-
-Payments report to spot inactive vendors: which join?
-
-???
-
-A **left join from Vendors to Payments**. It shows the whole vendor master file, including vendors with no payments. An inner join would hide exactly those vendors.
-
 ## ghost-employee-query
 title: Payroll joined to employees
 section: left-joins-and-finding-unmatched-records
@@ -312,40 +291,6 @@ section: transactions-commit-and-rollback
 - **`ROLLBACK`** undoes every change since the transaction began, but only before `COMMIT`.
 - **Atomicity:** either every change in the transaction is made, or none is.
 
-## autocommit
-title: Autocommit mode
-section: transactions-commit-and-rollback
-
-`UPDATE` in autocommit mode: can it be rolled back?
-
-???
-
-**No.** Autocommit commits each statement the moment it runs, so nothing is left to roll back. The change can be undone only by another change, or by restoring a backup and replaying the database log.
-
-## developer-deletes-invoices
-title: Developer deleting paid invoices
-section: commands-that-change-data-or-structure
-
-Developer deletes invoices in production: three weaknesses
-
-???
-
-1. **Segregation of duties:** a developer can change production data.
-2. **Change management:** no request, approval, or testing.
-3. **Data retention:** records the company must keep, and their audit trail, were destroyed.
-
-## restricting-production-changes
-title: Limiting production database changes
-section: commands-that-change-data-or-structure
-
-Developers can change production data: three fixes
-
-???
-
-1. Take the rights away with **`REVOKE`**.
-2. Run data changes through **approved procedures**.
-3. **Review the database logs.**
-
 ## relevant-vs-complete
 title: Relevant vs. complete data set
 section: examining-a-query-for-relevance-and-completeness
@@ -408,16 +353,6 @@ Self-join: two jobs of `p1.PaymentID < p2.PaymentID`
 2. It lists each pair **once** rather than in both orders.
 
 Writing `<>` instead does only the first, so every pair appears twice.
-
-## self-join-pairs
-title: Counting pairs from a self-join
-section: near-duplicates-with-a-self-join
-
-Four matching payments, self-join with `p1.PaymentID < p2.PaymentID`: rows?
-
-???
-
-**6**, one for each pair: AB, AC, AD, BC, BD, and CD. The number of pairs is not the number of extra payments, which is at most 3.
 
 ## credit-limit-report-gaps
 title: Gaps in a credit limit report

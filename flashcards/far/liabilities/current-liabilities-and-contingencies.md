@@ -2,19 +2,6 @@
 chapter: far-current-liabilities-and-contingencies
 ---
 
-## liability-definition
-title: Liability definition
-section: liabilities-defined
-
-Liability definition: two parts
-
-???
-
-1. A **present obligation**, created by a past transaction or event, that the entity has little or no discretion to avoid.
-2. Settling it requires the entity to **transfer or provide an economic benefit** to others.
-
-The current definition does not include the word "probable".
-
 ## customer-advance-current-portion
 title: Unearned revenue on two-year passes
 section: customer-advances-and-refundable-deposits
@@ -87,16 +74,6 @@ Qualifying refinancing agreement: three conditions
 2. No provision has been **violated**, unless the lender waived it.
 3. The lender is expected to be **financially capable** of honoring it.
 
-## lender-right-to-cancel
-title: Lender's right to cancel
-section: refinancing-under-a-financing-agreement
-
-Lender can cancel refinancing at its own judgment: debt noncurrent?
-
-???
-
-**No.** The lender may be able to cancel only for violating a provision that is **objectively determinable or measurable**, such as a minimum current ratio.
-
 ## fluctuating-borrowing-limit
 title: Fluctuating borrowing limit
 section: refinancing-under-a-financing-agreement
@@ -128,6 +105,24 @@ Cr. Cash[a] 20,000
 ```
 
 The payable was recorded net of the 2% discount, and the lost discount is a financing expense. The gross method records the payable at \$20,000 and recognizes a discount only when it is taken.
+
+## gross-method-discount-taken
+title: Gross method with a discount taken
+section: trade-accounts-payable
+
+Gross method: \$30,000 of inventory bought 2/10, n/30, paid on day 8.
+
+Payment entry?
+
+???
+
+```journal
+Dr. Accounts payable[l] 30,000
+Cr. Cash[a] 29,400
+Cr. Purchase discounts[ca] 600
+```
+
+The gross method records discounts **taken**. The net method records discounts **lost**.
 
 ## held-check
 title: Check written but held at year-end
@@ -300,17 +295,24 @@ Must sick pay that accumulates but does not vest be accrued?
 
 Rights **vest** when they must be paid even if the employee leaves. They **accumulate** when unused days carry forward.
 
-## sabbatical-accrual
-title: Sabbatical accrual
-section: sabbatical-leave
+## vacation-accrual-computation
+title: Year-end vacation accrual
+section: compensated-absences-vacation-and-sick-pay
 
-Paid sabbaticals: accrued vs. not accrued
+40 employees, each with 5 unused vacation days that carry forward. Average pay \$200 a day.
+
+Accrual?
 
 ???
 
-**Accrued:** leave with no duties to the employer, when the benefit does not grow with additional service and the other compensated absence conditions are met. It pays for past work.
+40 × 5 × \$200 = **\$40,000**
 
-**Not accrued:** leave granted only for research or public service that benefits the employer. Its cost is recognized during the leave.
+```journal
+Dr. Vacation expense[x] 40,000
+Cr. Vacation liability[l] 40,000
+```
+
+Days that carry forward **accumulate**, so they are accrued even if they do not vest.
 
 ## self-insurance-liability
 title: Self-insurance liability
@@ -374,6 +376,18 @@ Under ASC 712, when payment is **probable** and the amount can be **reasonably e
 
 ASC 420's communication date rule covers only one-time termination benefits.
 
+## contract-termination-liability
+title: Contract with no further benefit
+section: exit-or-disposal-activities-asc-420
+
+Plant closed December 31. Noncancelable service contract runs two more years: recognize what, and when?
+
+???
+
+The **fair value of the remaining payments**, less expected recoveries, **at the cease-use date**, December 31.
+
+A **lease** is different: the lessee already has a liability, so it tests the right-of-use asset for impairment.
+
 ## aro-initial-entry
 title: ARO initial entry
 section: asset-retirement-obligations-asc-410-20
@@ -421,6 +435,20 @@ Revised cash flows, ARO vs. exit costs: which discount rate?
 | **Asset retirement obligation** | Current | Original |
 | **Exit cost liability** | Original | Original |
 
+## aro-settlement
+title: Settling an ARO
+section: asset-retirement-obligations-asc-410-20
+
+ARO accreted to \$500,000. The company removes the asset for \$460,000 in cash.
+
+Result?
+
+???
+
+**A \$40,000 gain on settlement**, the liability less the actual cost.
+
+Paying more than the liability would be a loss. The asset retirement cost is already fully depreciated by then.
+
 ## conditional-aro
 title: Conditional ARO
 section: conditional-asset-retirement-obligations
@@ -432,13 +460,3 @@ Legal asbestos duty, demolition date unknown: can recognition wait?
 **No**, if its fair value can be reasonably estimated. The legal duty already exists.
 
 Uncertain timing goes into the **measurement**, usually by weighting each possible date by its probability.
-
-## aro-without-an-estimate
-title: ARO that cannot be estimated
-section: conditional-asset-retirement-obligations
-
-ARO with no reasonable estimate: what to do?
-
-???
-
-It **discloses** the obligation and the reasons it cannot be estimated. It recognizes the liability in the first period in which a reasonable estimate can be made.

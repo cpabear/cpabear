@@ -163,21 +163,6 @@ Rising prices: LIFO's turnover, current ratio, and margin
 
 The faster turnover comes from the cost flow assumption, not from better inventory management.
 
-## lifo-to-fifo-turnover
-title: LIFO to FIFO turnover
-section: inventory-methods-and-the-ratios
-
-LIFO cost of goods sold \$610,000, average inventory \$80,000. LIFO reserve rose from \$10,000 to \$30,000.
-
-FIFO inventory turnover?
-
-???
-
-**5.9 times** = \$590,000 ÷ \$100,000.
-
-- FIFO cost of goods sold: \$610,000 - \$20,000 **increase** in the reserve
-- FIFO average inventory: \$80,000 + \$20,000 **average** reserve
-
 ## debt-ratios
 title: Debt ratios
 section: debt-to-equity-ratio
@@ -222,6 +207,18 @@ Times interest earned?
 **7.0 times** = \$210,000 ÷ \$30,000.
 
 The numerator is **EBIT**, not net income: \$140,000 + \$30,000 + \$40,000 = \$210,000.
+
+## which-ratio
+title: Choosing the right ratio
+section: times-interest-earned-tie-ratio
+
+Which ratio shows: ability to cover interest, speed of collection, return to owners?
+
+???
+
+- **Ability to cover interest:** times interest earned
+- **Speed of collection:** receivable turnover, or days sales outstanding
+- **Return to owners:** return on equity
 
 ## profit-margins
 title: Profit margins
@@ -294,16 +291,6 @@ DuPont components and ROE?
 
 **ROE = 5% × 2.0 × 2.5 = 25%**, which ties to \$60,000 ÷ \$240,000.
 
-## dupont-buyback
-title: DuPont effect of a buyback
-section: dupont-analysis
-
-Debt-financed buyback, ignoring interest: DuPont effect
-
-???
-
-The **equity multiplier rises**, because equity is lower, so **ROE rises**. The increase comes from leverage, not from better operations.
-
 ## ebitda
 title: EBITDA computation
 section: ebitda
@@ -368,16 +355,6 @@ Debt-to-assets 0.50, current ratio 1.5: effect of a five-year lease
 ???
 
 **Debt-to-assets rises, and the current ratio falls.** The lease adds the same amount to assets and liabilities, whether it is an operating or a finance lease. The liability due within a year is current, but the right-of-use asset is noncurrent.
-
-## lease-type-and-ebitda
-title: Lease type and EBITDA
-section: leases-and-the-ratios
-
-Higher lessee EBITDA: operating or finance lease?
-
-???
-
-A **finance lease**. Its cost is amortization and interest, and EBITDA adds both back. An operating lease has a single straight-line lease cost in operating expenses, and all of it reduces EBITDA.
 
 ## variance-direction
 title: Variance direction

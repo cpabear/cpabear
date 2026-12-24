@@ -16,6 +16,20 @@ Harvested capital loss: where worth most, where nothing
 
 Losses offset gains first, then up to \$3,000 of ordinary income, and the rest carries forward.
 
+## net-capital-loss-deduction
+title: Using a net capital loss
+section: investments-losses-gains-and-the-niit
+
+This year: \$12,000 long-term gain, \$8,000 long-term loss, \$11,000 short-term loss.
+
+Deductible against wages, and carried forward?
+
+???
+
+**\$3,000 against wages, \$4,000 carried forward** as a short-term loss.
+
+The long-term items net to a \$4,000 gain. The short-term loss absorbs it, leaving a \$7,000 net loss.
+
 ## wash-sale-purchases
 title: Purchases that cause a wash sale
 section: investments-losses-gains-and-the-niit
@@ -55,6 +69,18 @@ NIIT, and what kind of move would cut it?
 **\$760.** The tax is 3.8% of the lesser of net investment income (\$40,000) or MAGI over \$250,000 (\$20,000). The threshold is \$200,000 for a single filer.
 
 Here MAGI is the limit, so **anything that lowers MAGI** helps, such as a pretax 401(k) deferral. When investment income is the smaller amount, cut that instead.
+
+## net-investment-income
+title: What the NIIT reaches
+section: investments-losses-gains-and-the-niit
+
+Net investment income: what counts, and what does not
+
+???
+
+**Counts:** interest, dividends, capital gains, and **passive** business income.
+
+**Does not count:** wages, IRA and 401(k) withdrawals, municipal bond interest, and income from a business in which the taxpayer materially participates.
 
 ## december-fund-purchase
 title: Buying a mutual fund in December
@@ -108,16 +134,6 @@ NIIT saved by material participation?
 
 Passive business income is net investment income. Income from a business in which the owner materially participates is not, unless the business trades financial instruments or commodities.
 
-## participation-and-self-employment-tax
-title: Participation and self-employment tax
-section: material-participation-and-the-niit
-
-Material participation in an S corp: self-employment tax?
-
-???
-
-**No.** An S corporation shareholder's share of the income is not self-employment income, whether or not the shareholder participates.
-
 ## wash-sale-replacement-basis
 title: Basis after a wash sale
 section: investments-losses-gains-and-the-niit
@@ -129,18 +145,6 @@ Loss allowed, and basis of the new shares?
 ???
 
 **No loss; basis \$20,500.** The purchase came within 30 days, so the \$8,000 loss is disallowed and added to the new shares' cost: \$12,500 + \$8,000. The old holding period carries over.
-
-## wash-sale-earliest-repurchase
-title: Earliest safe repurchase date
-section: investments-losses-gains-and-the-niit
-
-Stock sold at a loss December 15, 2026: first day to rebuy safely?
-
-???
-
-**January 15, 2027**, the 31st day after the sale.
-
-A client who does not want to wait can buy a similar but **not substantially identical** investment right away.
 
 ## account-deadlines
 title: Deadlines for retirement and health moves
@@ -298,35 +302,6 @@ How to avoid any underpayment penalty in December?
 
 A \$20,000 estimate on January 15 would leave the first three installments short.
 
-## required-payment-from-a-projection
-title: Finding the required annual payment
-section: paying-enough-during-the-year
-
-Projected 2026 tax \$90,000. 2025: tax \$60,000, AGI \$300,000.
-
-Least to pay in evenly for 2026 with no underpayment penalty?
-
-???
-
-**\$66,000**, the lesser of:
-
-- 90% of this year's tax: \$81,000.
-- 110% of last year's tax, because AGI was over \$150,000: \$66,000.
-
-## sizing-december-withholding
-title: Sizing extra December withholding
-section: paying-enough-during-the-year
-
-Required payment \$66,000, withholding \$40,000, no estimates, projected tax \$90,000.
-
-Extra December withholding, and due with return?
-
-???
-
-**\$26,000 more**, which counts as paid evenly and brings each quarterly installment to \$16,500.
-
-The return still shows **\$24,000** due (\$90,000 - \$66,000). The safe harbor avoids the penalty, not the tax.
-
 ## self-employment-tax-timing
 title: Deferring self-employment income
 section: where-the-next-dollar-lands
@@ -338,17 +313,3 @@ When does deferring income change total self-employment tax?
 Only when earnings **cross the Social Security wage base in only one of the years**. Above the base, earnings bear only the 2.9% Medicare part, so moving them into a year below the base adds the 12.4% Social Security tax.
 
 If earnings stay below the base in both years, deferral only delays the tax.
-
-## combined-moves-overlap
-title: Combining planning moves
-section: comparing-the-options
-
-Alone, deferring income saves \$2,000 and harvesting a loss saves \$4,000.
-
-Why might both save less than \$6,000?
-
-???
-
-The moves can **remove the same tax**. If either one alone brings MAGI below the NIIT threshold, that saving counts only once. A move can also push next year's income past a breakpoint.
-
-Test combinations and partial amounts, and compare **two-year** totals.

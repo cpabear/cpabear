@@ -2,16 +2,6 @@
 chapter: far-foreign-currency-issues
 ---
 
-## functional-currency
-title: Functional currency
-section: what-counts-as-a-foreign-currency-transaction
-
-Functional currency
-
-???
-
-The currency of the **primary economic environment in which the entity operates**. For a U.S. company, that is usually the U.S. dollar.
-
 ## currency-of-settlement
 title: Foreign sale invoiced in dollars
 section: what-counts-as-a-foreign-currency-transaction
@@ -60,33 +50,6 @@ Transaction gain or loss?
 
 **\$10,000 loss.** Divide by an indirect quote: ¥6,000,000 ÷ 150 = \$40,000 at first, and ¥6,000,000 ÷ 120 = \$50,000 at year-end. The yen has strengthened, so the debt costs more dollars.
 
-## rising-quotes
-title: Rising exchange rate quotes
-section: direct-and-indirect-quotes
-
-Rising direct quote vs. rising indirect quote
-
-???
-
-- **Rising direct quote** (dollars per foreign unit): the foreign currency has **strengthened**.
-- **Rising indirect quote** (foreign units per dollar): it has **weakened**, because a dollar now buys more of it.
-
-Each quote is the reciprocal of the other.
-
-## purchase-recording-date
-title: Recording a foreign purchase
-section: when-the-transaction-is-recorded
-
-Bear orders a €50,000 machine at \$1.05/€, receives it FOB destination at \$1.10/€, and pays at \$1.12/€.
-
-Recorded cost?
-
-???
-
-**\$55,000**, at the rate on the date title and control pass to Bear: €50,000 × \$1.10. The order is an unrecognized commitment, so nothing is recorded at \$1.05.
-
-The later rise to \$1.12 affects only the payable, never the machine.
-
 ## receivable-year-end
 title: Foreign receivable at year-end
 section: balance-sheet-date
@@ -124,45 +87,6 @@ Cr. Accounts receivable[a] 63,000
 
 The loss is £50,000 × (\$1.26 - \$1.24). It is measured from the last balance sheet rate, not from the rate on the date of sale.
 
-## payable-year-end
-title: Foreign payable at year-end
-section: a-foreign-currency-payable
-
-€200,000 of inventory bought on credit at \$1.10/€. Unpaid at year-end, rate \$1.08/€.
-
-Year-end entry?
-
-???
-
-The euro has weakened, so the debt costs fewer dollars: €200,000 × (\$1.10 - \$1.08) = \$4,000.
-
-```journal
-Dr. Accounts payable[l] 4,000
-Cr. Foreign currency gain[g] 4,000
-```
-
-The inventory stays at its original cost of \$220,000.
-
-## foreign-loan-interest
-title: Foreign loan interest
-section: foreign-currency-loans
-
-€10,000 of interest accrued on a euro loan, unpaid at year-end. Average rate \$1.10/€, year-end rate \$1.13/€.
-
-Entry?
-
-???
-
-Expense at the **average rate**, payable at the **year-end spot rate**, and the difference as a transaction loss:
-
-```journal
-Dr. Interest expense[x] 11,000
-Dr. Foreign currency loss[lo] 300
-Cr. Interest payable[l] 11,300
-```
-
-The loan principal is also remeasured at the year-end spot rate.
-
 ## stronger-foreign-currency
 title: A stronger foreign currency
 section: summary-of-exchange-rate-effects
@@ -175,25 +99,3 @@ Stronger foreign currency: receivable vs. payable
 - **Payable: loss.** The company must pay more dollars.
 
 A weaker foreign currency reverses both.
-
-## one-year-gain-or-loss
-title: One year's exchange gain or loss
-section: summary-of-exchange-rate-effects
-
-One year's foreign currency gain or loss: starting rate
-
-???
-
-The rate at the **later** of the transaction date and the last balance sheet date. Earlier changes already went into an earlier year's income.
-
-## transaction-gain-presentation
-title: Transaction gain presentation
-section: summary-of-exchange-rate-effects
-
-Foreign currency **transaction** gains: where reported?
-
-???
-
-In **net income**, typically in other income and expense, not in other comprehensive income.
-
-The adjustment that does go to other comprehensive income comes from **translating** a foreign subsidiary's statements when its functional currency is its local currency.

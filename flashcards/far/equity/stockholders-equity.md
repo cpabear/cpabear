@@ -78,16 +78,6 @@ Land recorded at?
 
 Common Stock is credited for \$10,000 and APIC for \$90,000.
 
-## stock-for-nonemployee-services
-title: Stock issued for nonemployee services
-section: issuing-stock-for-noncash-consideration
-
-Attorney paid in stock: measure by the bill or the stock?
-
-???
-
-By the **stock**: the grant-date fair value of the shares issued. Stock issued to nonemployees for goods or services is a share-based payment, so the billed amount is not used.
-
 ## stock-rights
 title: Stock rights
 section: stock-rights-and-subscriptions
@@ -201,20 +191,6 @@ Preferred's share?
 
 Each class ends up with 9% of its par value.
 
-## puttable-preferred
-title: Puttable preferred stock
-section: preferred-stock-redeemable-at-the-holders-option
-
-Puttable preferred stock: SEC registrant vs. others
-
-???
-
-**SEC registrant:** **temporary equity**, in a separate caption between liabilities and stockholders' equity.
-
-**Not a registrant:** stockholders' equity, with the redemption terms disclosed.
-
-Either way it is not a liability, because redemption is possible but not certain.
-
 ## treasury-stock-nature
 title: What treasury stock is
 section: treasury-stock
@@ -226,6 +202,23 @@ Treasury stock: presentation, gains and losses
 As a **deduction from total stockholders' equity**. It is not an asset, because a company cannot own itself.
 
 **No gain or loss is ever recognized**, because these are transactions with owners. Differences go to APIC or retained earnings, never to income.
+
+## treasury-stock-purchase
+title: Buying treasury stock
+section: cost-method
+
+Cost method: 1,000 shares of \$5 par stock, issued at \$20, bought back at \$35.
+
+Entry?
+
+???
+
+```journal
+Dr. Treasury Stock[ce] 35,000
+Cr. Cash[a] 35,000
+```
+
+Par value and the original issue price do not matter. Total equity falls by \$35,000. Common Stock, APIC, and the number of shares **issued** stay the same.
 
 ## treasury-reissue-above-cost
 title: Treasury stock reissued above cost
@@ -285,18 +278,6 @@ Dr. Retained Earnings[e] 7,000
 Cr. Treasury Stock[ce] 22,000
 ```
 
-## retirement-below-issue-price
-title: Retiring stock below its issue price
-section: retirement-below-the-original-issue-price
-
-Shares retired below issue price: where does the difference go?
-
-???
-
-To **APIC**, often in an account called APIC (Retirement of Stock). It never goes to retained earnings or to income, because a company cannot profit from dealing in its own shares.
-
-Retirement leaves total stockholders' equity unchanged, since equity fell when the shares were reacquired.
-
 ## par-value-method-purchase
 title: Par value method: buying treasury stock
 section: par-value-method
@@ -331,6 +312,23 @@ Cash dividend: three dates
 3. **Payment date: entry.** Debit dividends payable and credit cash.
 
 The liability arises at declaration.
+
+## dividend-on-outstanding-shares
+title: Shares that receive dividends
+section: cash-dividends
+
+100,000 shares issued, 8,000 in treasury. Dividend of \$2 a share declared.
+
+Entry?
+
+???
+
+Only the 92,000 shares **outstanding** receive it:
+
+```journal
+Dr. Retained Earnings[e] 184,000
+Cr. Dividends Payable[l] 184,000
+```
 
 ## liquidating-dividend
 title: Which accounts absorb a dividend
@@ -386,17 +384,24 @@ Cr. APIC (Common)[e] 190,000
 
 Common Stock Dividend Distributable is **equity, not a liability**, because no assets will be paid out.
 
-## large-stock-dividend
-title: Large stock dividend
+## large-stock-dividend-entry
+title: Declaring a 40% stock dividend
 section: stock-dividends
 
-Large stock dividend: amount recorded
+40% stock dividend declared on 100,000 shares of \$1 par common, trading at \$30.
+
+Entry?
 
 ???
 
-At **par value** only, because it is likely to reduce the market price per share, much like a split. Large means **more than 20% to 25%** of the shares outstanding.
+A dividend above 20% to 25% is large, so it is recorded at **par value only**: 40,000 × \$1.
 
-Retained earnings falls by the par value of the new shares, and total equity does not change.
+```journal
+Dr. Retained Earnings[e] 40,000
+Cr. Common Stock Dividend Distributable[e] 40,000
+```
+
+The \$30 market price is not used, because so many new shares are likely to lower it, much like a split.
 
 ## stock-split
 title: Stock split
@@ -410,29 +415,17 @@ Shares **double**, and par value per share is **cut in half**. Retained earnings
 
 If the par value is not changed, the split is effected in the form of a dividend, and the par value of the new shares is transferred to Common Stock.
 
-## prior-period-adjustment
-title: Error from an earlier year
-section: prior-period-adjustments
+## distributions-and-total-equity
+title: Distributions and total equity
+section: stock-splits
 
-Year 3, single-year statements: \$40,000 of Year 1 depreciation was omitted. Tax rate 25%.
-
-How corrected?
+Cash, property, and stock dividends, and splits: which reduce total equity?
 
 ???
 
-By reducing **beginning retained earnings by \$30,000**, net of tax: \$40,000 × (1 - 25%). None of it goes through Year 3 net income.
+**Cash and property dividends**, at declaration, because assets will leave the company.
 
-When several years are presented, adjust the beginning balance of the earliest one and restate the periods presented.
-
-## retained-earnings-appropriation
-title: Retained earnings appropriation
-section: appropriations
-
-Retained earnings appropriation: effect on total and cash
-
-???
-
-**Nothing to either.** It is a reclassification within equity that tells readers those earnings are not available for dividends. It sets aside no cash or other asset.
+**Stock dividends** only move retained earnings into paid-in capital, and **stock splits** move nothing. Neither changes total equity.
 
 ## book-value-per-share
 title: Book value per share

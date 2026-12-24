@@ -26,16 +26,6 @@ When **control does not rest with the majority owner**.
 
 Examples are a subsidiary in legal reorganization or bankruptcy, or one under foreign exchange or government restrictions so severe that they cast significant doubt on the parent's control.
 
-## reasons-that-do-not-count
-title: Reasons to leave a subsidiary out
-section: when-consolidation-is-required
-
-Controlled subsidiary, other business, large NCI, sale planned: exclude?
-
-???
-
-**No.** None of these is a reason to leave out a subsidiary the parent controls. Neither is a negative NCI balance.
-
 ## full-consolidation
 title: Consolidating a partly owned subsidiary
 section: when-consolidation-is-required
@@ -88,16 +78,6 @@ Does a parent's cost or equity method change consolidated statements?
 
 **It does not.** Under the equity method, the worksheet removes the investment account and the equity in the subsidiary's earnings, and puts all of the subsidiary's revenues and expenses in their place.
 
-## equity-method-income-check
-title: Parent's equity method net income
-section: when-the-parent-uses-the-equity-method
-
-Parent's equity method net income equals what consolidated amount?
-
-???
-
-Consolidated net income **attributable to the parent**. Comparing the two is a useful check.
-
 ## upstream-vs-downstream
 title: Upstream vs. downstream
 section: intercompany-inventory-transactions
@@ -132,6 +112,20 @@ Cr. Inventory[a] 9,000
 ```
 
 The first removes the intercompany sale. The second removes the unrealized profit: (\$120,000 - \$90,000) × 30%.
+
+## consolidated-sales-and-cogs
+title: Consolidated sales and cost of goods sold
+section: downstream-sale-parent-to-subsidiary
+
+Sales: parent \$900,000, subsidiary \$400,000. COGS: \$600,000 and \$250,000. Parent sold the subsidiary \$50,000 of goods, all resold.
+
+Consolidated?
+
+???
+
+**Sales \$1,250,000; COGS \$800,000.** The \$50,000 intercompany sale comes out of both.
+
+Gross profit is unchanged, because the goods left the group. Any still in ending inventory would add their unrealized profit to COGS.
 
 ## profit-in-beginning-inventory
 title: Profit in beginning inventory
@@ -170,18 +164,6 @@ Consolidated gain, and when?
 **\$40,000, in Year 4:** the outside price less the group's original cost (\$110,000 - \$70,000).
 
 The \$25,000 intercompany gain is eliminated in Year 1, and the land stays on the consolidated balance sheet at \$70,000 until it leaves the group.
-
-## land-gain-later-years
-title: Intercompany land in later years
-section: intercompany-land-and-depreciable-assets
-
-Last year's intercompany land gain, cost method: debit this year?
-
-???
-
-The **seller's beginning retained earnings**, not the gain account, because last year's gain has been closed. The credit is to land again.
-
-If the parent used the equity method, the debit would go to its investment account.
 
 ## intercompany-equipment-entry
 title: Intercompany equipment entry
@@ -337,15 +319,3 @@ NCI dividends and buying more NCI shares: cash flow section?
 **Both are financing.** The NCI is part of consolidated equity, so these are transactions with owners. Paying cash to **obtain** control is the investing one.
 
 Under the indirect method, the reconciliation starts from consolidated net income, with no adjustment for the NCI's share.
-
-## pushdown-accounting
-title: Pushdown accounting
-section: pushdown-accounting
-
-Pushdown accounting
-
-???
-
-It puts the acquirer's new basis, including goodwill, in the subsidiary's **own separate statements**. The offset, and any bargain purchase gain, goes to **additional paid-in capital**, not earnings.
-
-The election is optional but irrevocable, and it does not change the consolidated statements.

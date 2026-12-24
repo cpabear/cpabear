@@ -16,6 +16,20 @@ Three demands on cash that EBITDA ignores
 
 It is also not a GAAP measure.
 
+## ebitda-from-operating-income
+title: EBITDA from operating income
+section: ebitda
+
+Operating income \$400,000, interest \$50,000, income taxes \$80,000, depreciation and amortization \$120,000.
+
+EBITDA?
+
+???
+
+**\$520,000:** \$400,000 + \$120,000.
+
+Operating income is already before interest and taxes. Add those back only when you start from net income.
+
 ## adjusted-ebitda-computation
 title: EBITDA and Adjusted EBITDA
 section: adjusted-ebitda
@@ -28,16 +42,6 @@ EBITDA and Adjusted EBITDA?
 
 - **EBITDA:** \$150,000 + \$20,000 + \$50,000 + \$80,000 = **\$300,000**
 - **Adjusted EBITDA:** \$300,000 + \$40,000 + \$10,000 = **\$350,000**
-
-## covenant-ebitda-definition
-title: EBITDA in a loan covenant
-section: adjusted-ebitda
-
-Adjusted EBITDA covenant: why check its definition?
-
-???
-
-Because Adjusted EBITDA has **no standard definition**. Management chooses what to exclude, so the covenant's version may differ from the one the company reports.
 
 ## excluding-stock-compensation
 title: Excluding stock-based compensation
@@ -105,18 +109,6 @@ Same-store sales growth?
 
 Count only stores open in **both** periods, which isolates organic growth.
 
-## same-store-sales-status
-title: Status of same-store sales
-section: same-store-sales-comparable-store-sales
-
-SEC: are GAAP-based same-store sales a non-GAAP measure?
-
-???
-
-**No.** It is an operating metric, or key performance indicator. The definition leaves out measures calculated only from GAAP amounts and operating data, such as same-store sales and sales per square foot.
-
-Regulation G and Item 10(e) therefore do not apply to it.
-
 ## regulation-g-vs-item-10e
 title: Regulation G vs. Item 10(e)
 section: sec-rules-on-non-gaap-measures
@@ -182,18 +174,6 @@ SEC filing: where may a non-GAAP measure not appear?
 
 On the **face of the financial statements** or in the **notes**. Its title also may not be confusingly similar to that of a GAAP measure.
 
-## earnings-release-rules
-title: Non-GAAP measures in earnings releases
-section: sec-rules-on-non-gaap-measures
-
-Form 8-K earnings release: three Item 10(e) requirements
-
-???
-
-1. Reconciliation to the comparable GAAP measure
-2. Equal or greater prominence for the GAAP measure
-3. A statement of why the measure is useful
-
 ## one-sided-adjustments
 title: Adjusting for gains and charges
 section: adjustments-that-can-make-a-measure-misleading
@@ -206,18 +186,6 @@ Problem and fix?
 
 It is **one-sided**: it adds back the charge but keeps the gain, which can make the measure misleading. Removing both gives **\$11 million**. Disclosing the adjustments does not cure the problem.
 
-## tailored-accounting
-title: Adjusted revenue based on billings
-section: adjustments-that-can-make-a-measure-misleading
-
-SEC objection to adjusted revenue based on billings
-
-???
-
-It is **individually tailored accounting**: it changes how an amount is recognized or measured instead of simply leaving it out, which can make the measure misleading.
-
-Switching between gross and net revenue, or from the accrual to the cash basis, are the staff's other examples.
-
 ## kpi-disclosures
 title: Performance indicators in MD&A
 section: key-performance-indicators-in-mda
@@ -229,6 +197,16 @@ SEC: three disclosures with a KPI in MD&A
 1. A clear **definition** and how it is calculated
 2. **Why** it gives investors useful information
 3. How **management uses** it to manage or monitor the business
+
+## leading-indicators
+title: Tracking retention and turnover
+section: non-financial-measures-of-performance
+
+Why track customer retention and employee turnover alongside profit?
+
+???
+
+They are **leading indicators**. Trouble shows up in them first, and only later in lower revenue and higher hiring costs. Financial results look back.
 
 ## customer-retention-rate
 title: Customer retention rate
@@ -243,6 +221,32 @@ Customer retention rate?
 **85%** = (1,050 - 200) ÷ 1,000.
 
 Subtract new customers, because they were not there to retain, and divide by the **starting** count.
+
+## employee-turnover-rate
+title: Employee turnover rate
+section: common-non-financial-measures
+
+Employees: 190 at the start of the year, 210 at the end. 30 left.
+
+Employee turnover rate?
+
+???
+
+**15%:** 30 separations ÷ average headcount of 200.
+
+## labor-productivity-and-defects
+title: Labor productivity and defect rate
+section: common-non-financial-measures
+
+60,000 units made in 24,000 labor hours, 900 of them defective.
+
+Labor productivity and defect rate?
+
+???
+
+**2.5 units an hour:** 60,000 ÷ 24,000.
+
+**1.5% defective:** 900 ÷ 60,000 units produced.
 
 ## net-promoter-score
 title: Net promoter score
@@ -307,6 +311,16 @@ Balanced scorecard: cause-and-effect order
 
 **Learning and growth, internal process, customer, financial.** For example, more training shortens response times, which improves customer retention, which grows revenue.
 
+## conflicting-scorecard-signals
+title: Conflicting scorecard signals
+section: the-balanced-scorecard
+
+Revenue target beaten; retention, training, and free cash flow targets missed: meaning?
+
+???
+
+**Strong sales are hiding weakness behind them.** Customers are leaving, skills aren't being built, and the growth isn't turning into cash. If this continues, financial results usually follow.
+
 ## benchmarking-types
 title: Types of benchmarking
 section: benchmarking
@@ -318,6 +332,16 @@ Benchmarking type: own branches, industry median, hospital vs. airline schedulin
 - Its own branches: **internal**
 - The industry median: **external (competitive)**
 - The airline's scheduling: **functional**, which compares one process with best-in-class performers, even in other industries
+
+## normalizing-before-benchmarking
+title: Normalizing before benchmarking
+section: benchmarking
+
+Benchmarking against peers: three things to normalize first
+
+???
+
+**Accounting policies, business models, and geographic mix.** A different depreciation method or revenue recognition pattern alone can make a company look weaker or stronger than its peers.
 
 ## ebitdar
 title: EBITDAR

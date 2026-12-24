@@ -33,26 +33,6 @@ Special purpose framework: statement not required
 
 The **statement of cash flows** is not required. Changes in owners' equity accounts are explained in a separate statement **or in the notes**.
 
-## basis-disclosure
-title: Basis disclosure
-section: presentation-rules-and-statement-titles
-
-Special purpose framework: notes on the basis
-
-???
-
-They describe the **basis** and **how it differs from GAAP**. The effects of the differences **need not be quantified**. For items similar to GAAP items, the notes give similar disclosures.
-
-## modification-support
-title: Test for a modification
-section: cash-basis-and-modified-cash-basis
-
-Cash basis modification: required test
-
-???
-
-It must have **substantial support**, which generally means it applies the **GAAP treatment** to that item. The entity also applies its modifications consistently and describes them in the notes.
-
 ## common-modifications
 title: Common modifications
 section: cash-basis-and-modified-cash-basis
@@ -80,19 +60,6 @@ Income?
 **\$62,000**: \$180,000 - \$110,000 - \$8,000.
 
 The loan is a liability, not revenue. The equipment is an asset, so only its depreciation is an expense.
-
-## cash-to-accrual-signs
-title: Cash-to-accrual signs
-section: converting-cash-basis-to-accrual-basis
-
-Cash to accrual revenue: rise in receivables, unearned revenue
-
-???
-
-- **Add** an increase in receivables: revenue was earned but not yet collected.
-- **Subtract** an increase in unearned revenue: cash was collected but not yet earned.
-
-Decreases go the other way.
 
 ## accrual-revenue
 title: Accrual revenue
@@ -233,15 +200,3 @@ Year 1 income tax basis reporting?
 ???
 
 As **\$24,000 of revenue in Year 1, with no liability**. Rent received in advance is taxable when received, whatever accounting method the taxpayer uses. GAAP would defer it as unearned rent.
-
-## lawsuit-loss-tax-basis
-title: Tax basis: lawsuit loss
-section: advance-rent-and-lawsuit-losses
-
-Lawsuit loss probable at \$70,000 in Year 1, settled and paid at \$65,000 in Year 2.
-
-Income tax basis: when, and how much?
-
-???
-
-**\$65,000 in Year 2**, when the settlement is paid, at the amount paid. GAAP would accrue \$70,000 in Year 1.

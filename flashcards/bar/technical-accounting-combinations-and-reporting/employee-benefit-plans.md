@@ -53,18 +53,6 @@ Defined benefit plan statements: two extra items
 
 They may be separate statements, combined with the net asset statements, or **in the notes**, as long as each is presented in its entirety in one place.
 
-## beginning-of-year-benefit-date
-title: Benefit information date
-section: required-financial-statements
-
-Accumulated plan benefits at beginning of year: what else is required?
-
-???
-
-A statement of net assets **as of that same date** and a statement of changes in net assets for the **preceding year**, so the assets and the obligation are compared at the same date.
-
-An end-of-year benefit date is preferred.
-
 ## plan-cash-flow-statement
 title: Statement of cash flows for a plan
 section: the-statement-of-cash-flows
@@ -97,19 +85,6 @@ Fully benefit-responsive investment contract: measured at?
 
 At **contract value**, the amount participants would receive if they transacted under the contract. Plan investments are otherwise generally at fair value.
 
-## formal-commitment-evidence
-title: Evidence of an employer's commitment
-section: contributions-receivable
-
-Formal commitment to a plan contribution: four signs
-
-???
-
-1. A **board resolution** approving a specified contribution
-2. A consistent pattern of paying **after year-end** under an established funding policy
-3. A **tax deduction** for a period ending on or before the reporting date
-4. Its own recognition of a **contribution payable**
-
 ## unpaid-employer-contribution
 title: Unpaid employer contributions
 section: contributions-receivable
@@ -119,16 +94,6 @@ Unpaid employer contribution: when is it a plan receivable?
 ???
 
 When it is due at the reporting date under a **legal or contractual requirement** or a **formal commitment** by the employer.
-
-## pension-cost-not-a-receivable
-title: Accrued pension cost and the plan
-section: contributions-receivable
-
-Sponsor's accrued pension cost alone: a plan receivable?
-
-???
-
-**No.** Accrued pension cost is not enough by itself. It measures the sponsor's expense, not an amount it has committed to pay into the plan.
 
 ## net-assets-computation
 title: Net assets available for benefits
@@ -220,18 +185,6 @@ Funded status?
 
 **Underfunded by \$500,000.** Compare net assets with accumulated plan benefits at the same date. If net assets were larger, the plan would be overfunded.
 
-## required-changes-in-benefits
-title: Changes in accumulated plan benefits
-section: example-statement-of-changes-in-accumulated-plan-benefits
-
-Change in accumulated plan benefits: three factors to show
-
-???
-
-1. Plan amendments
-2. Changes in the nature of the plan, such as a merger
-3. Changes in actuarial assumptions
-
 ## participant-loan-effect
 title: Effect of a new participant loan
 section: defined-contribution-plan-example
@@ -252,18 +205,6 @@ section: participant-loans-in-default
 
 The unpaid balance leaves notes receivable and is reported as **benefits paid**, because it is treated as a distribution. Unlike a new loan or a repayment, a default **reduces** net assets.
 
-## participant-loan-balance
-title: Ending balance of participant loans
-section: participant-loans-in-default
-
-401(k) participant notes \$300,000, new loans \$100,000, principal repaid \$60,000, defaults \$15,000.
-
-Ending balance?
-
-???
-
-**\$325,000** = \$300,000 + \$100,000 - \$60,000 - \$15,000.
-
 ## forfeited-balance
 title: Forfeited account balance
 section: forfeitures
@@ -275,18 +216,6 @@ Effect of each part on plan net assets?
 ???
 
 The **\$25,000** vested balance is a benefit paid, a deduction. The **\$15,000** forfeiture is neither an addition nor a deduction, because the money stays in the plan.
-
-## forfeitures-reducing-contributions
-title: Forfeitures used for contributions
-section: forfeitures
-
-Employer match \$900,000, forfeitures applied \$35,000.
-
-Employer contributions reported by the plan?
-
-???
-
-**\$865,000**, the amount the employer actually pays in. The forfeited money was already in the plan, so counting it again would overstate additions.
 
 ## defined-benefit-only-disclosures
 title: Defined benefit plan disclosures
@@ -301,13 +230,31 @@ Four note disclosures only a defined benefit plan needs
 3. Funding policy and changes in it.
 4. Priority of participants' claims if the plan terminates, and the benefits guaranteed by the PBGC.
 
-## eliminated-plan-disclosures
-title: Disclosures no longer required
+## disclosures-of-both-plans
+title: Disclosures common to both plans
 section: note-disclosures
 
-Benefit plans: two investment disclosures no longer required
+Pension plan notes: disclosures for both plan types
 
 ???
 
-1. Individual investments that represent **5% or more of net assets**.
-2. Net appreciation **broken down by type of investment**.
+- **Description of the plan:** participants, vesting, contributions, benefits, and amendments
+- **Accounting policies**
+- **Investments** by general type, with the fair value hierarchy
+- **Tax status**
+- **Related party** transactions
+- **Risks and uncertainties**
+
+## defined-contribution-disclosures
+title: Defined contribution plan disclosures
+section: note-disclosures
+
+Extra note disclosures of a defined contribution plan
+
+???
+
+How the accounts work:
+
+- How **employer contributions are allocated** to participants' accounts
+- How participants can **direct their investments**
+- The amount and treatment of **forfeited** nonvested balances

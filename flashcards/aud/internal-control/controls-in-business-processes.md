@@ -20,15 +20,13 @@ The other two types are physical or logical controls and segregation of duties.
 title: Comparing two automated matches
 section: automated-and-manual-controls-in-the-flow
 
-Three-way match price tolerance: Koala 1%, Panda 8%.
-
-Which is more precise, and what should the auditor check?
+Automated three-way match, price tolerance 1% vs. 8%: which is better designed?
 
 ???
 
-**Koala's.** The match at 8% lets much larger price errors through, although it runs just as consistently.
+**1%.** A match at 8% runs just as consistently but lets much larger price errors through, so it is less **precise**.
 
-The auditor looks at the control's **settings**, not only at whether it exists and runs.
+The auditor looks at an automated control's **settings**, not only at whether it exists and runs.
 
 ## it-dependent-manual-control
 title: Review that uses a system report
@@ -41,6 +39,29 @@ Controller's review of a system aging report: control type
 An **IT-dependent manual control**. The auditor also needs evidence that the **report is complete and accurate**, for example by testing its logic and parameters and agreeing its totals to the ledger.
 
 A careful review of a report that omits customers controls nothing about those customers.
+
+## purchasing-segregation
+title: Segregation of duties in purchasing
+section: automated-and-manual-controls-in-the-flow
+
+Purchasing: duties kept from buyers and from payables clerks
+
+???
+
+- **Buyers** cannot receive goods or add vendors.
+- **Payables clerks** cannot release payments.
+
+## purchasing-control-match
+title: Matching controls to purchasing risks
+section: automated-and-manual-controls-in-the-flow
+
+Purchasing control: unapproved buying, paying for goods not received, unrecorded invoices
+
+???
+
+- Unapproved buying: no purchase order until the **requisition is approved**
+- Paying for goods not received: **three-way match**
+- Invoices never recorded: **vendor statements reconciled** to the payables subledger
 
 ## cash-handling-duties
 title: Duties of people who handle payments
@@ -93,6 +114,16 @@ Checks vs. remittance advices: where each goes
 - **Checks** go to the **cashier**, who deposits them intact each day.
 - **Remittance advices** go to **accounts receivable**, which posts customer accounts from them and never handles the checks.
 
+## daily-deposit
+title: Depositing receipts intact
+section: controls-in-the-cash-receipts-process
+
+Why deposit cash receipts intact each day
+
+???
+
+The **bank's record then serves as a check** on the remittance list: the deposit should equal the day's receipts.
+
 ## remittance-list-comparison
 title: Comparing the remittance list
 section: controls-in-the-cash-receipts-process
@@ -104,6 +135,28 @@ Exposing lapping: compare the remittance list with what?
 With the **validated deposit slip** and with the **postings to customer accounts**.
 
 In lapping, a clerk steals one customer's payment and covers it with the next customer's, so the list, the deposit, and the postings stop agreeing. The person comparing them must be independent of both the cashier and receivables.
+
+## customer-statements
+title: Sending customer statements
+section: controls-in-the-cash-receipts-process
+
+Customer statements: who sends them, and what they expose
+
+???
+
+**Someone outside receivables**, who also handles customers' questions about their balances.
+
+They bring out payments a customer made that **never reached its account**.
+
+## who-reconciles-the-bank
+title: Who reconciles the bank account
+section: controls-in-the-cash-receipts-process
+
+Bank reconciliation: who should prepare it?
+
+???
+
+Someone who neither **handles cash** nor **posts receivables**. Otherwise the same person could take a payment and hide the difference.
 
 ## payroll-functions
 title: Four payroll functions
@@ -119,6 +172,16 @@ Payroll segregation of duties: four functions
 | Timekeeping | Employees and supervisors |
 | Payroll preparation | Payroll department |
 | Payment | Treasury |
+
+## employee-master-file
+title: Changing the employee master file
+section: controls-in-the-payroll-process
+
+Hires, pay rates, terminations: who may change the employee master file?
+
+???
+
+**Human resources alone.** Payroll staff calculate pay from the file but cannot change it, so they cannot add a fictitious employee or raise a rate.
 
 ## fictitious-employees
 title: Payments to people who do not work there
@@ -205,6 +268,18 @@ Does a register-to-ledger reconciliation reveal a missed disposal?
 
 It takes a **physical verification**, performed by someone independent of the people who use the assets, to find it.
 
+## property-control-match
+title: Matching controls to property risks
+section: controls-over-property-and-equipment
+
+Property control: unapproved purchase, repair capitalized, disposal unrecorded
+
+???
+
+- Unapproved purchase: approval against a **capital budget**
+- Repair recorded as an asset: a written **capitalization policy**, and accounting's review of large repair invoices
+- Unrecorded disposal: written authorization, and a **disposal notice** to accounting
+
 ## risk-control-matrix
 title: Risk and control matrix
 section: the-risk-and-control-matrix
@@ -216,6 +291,17 @@ Risk and control matrix: what each row links
 Each row links **what could go wrong and its assertion** to **the control that addresses it**, described as it actually operates, not as the policy manual says.
 
 If a relevant assertion has no control, the matrix should say so. The gap is itself a finding.
+
+## design-vs-operating
+title: Design vs. operating effectiveness
+section: design-and-implementation-versus-operating-effectiveness
+
+Design and implementation vs. operating effectiveness: question each answers
+
+???
+
+- **Design and implementation:** *could* the control prevent or detect a material misstatement, and is it in use?
+- **Operating effectiveness:** *did* it work as designed, consistently, by a competent person, **throughout the period**?
 
 ## redundant-controls
 title: How many controls to test
@@ -240,18 +326,6 @@ Key control over overtime: shift approval or quarterly budget comparison?
 **The approval of each shift.** It addresses the risk directly and precisely.
 
 The budget comparison touches the risk only broadly and would catch only a large, sustained problem.
-
-## operating-effectiveness-when-required
-title: When to test operating effectiveness
-section: design-and-implementation-versus-operating-effectiveness
-
-Testing operating effectiveness: three situations
-
-???
-
-1. When **relying on the control**
-2. When **substantive procedures alone are not enough**
-3. In an **integrated audit**
 
 ## control-risk-after-design-work
 title: Control risk after design work alone
@@ -278,16 +352,6 @@ Weekly manual control: sample size, implementation vs. operation
 
 An automated control with effective general IT controls may need only one test of its operation.
 
-## one-approval-inspected
-title: One approval inspected
-section: design-and-implementation-versus-operating-effectiveness
-
-One manual approval inspected: what it shows
-
-???
-
-It shows that the control is **implemented**, not that it **operated effectively throughout the year**. To rely on it, the auditor tests a sample of changes across the period and needs general IT controls that keep anyone from bypassing the approval.
-
 ## design-flaw-types
 title: Finding the flaw in a design
 section: is-the-control-effectively-designed
@@ -299,8 +363,6 @@ Design flaw: threshold over materiality, one office of three, checking own work
 - Threshold above materiality: **precision**
 - One office of three: **coverage**
 - Checking one's own work: the **performer** is not independent
-
-The other design questions cover risk, timing, information, and follow-up.
 
 ## design-deficiency
 title: Design deficiency
@@ -315,6 +377,33 @@ Design deficiency: two forms
 
 There is no benefit in testing the operation of a control that is not effectively designed.
 
+## seven-design-questions
+title: Seven questions about a design
+section: is-the-control-effectively-designed
+
+Is a control effectively designed? Seven things to check
+
+???
+
+1. **Risk** it addresses
+2. **Coverage** of all items and locations
+3. **Precision**
+4. **Timing**
+5. **Performer's** independence
+6. **Information** it uses
+7. **Follow-up** on exceptions
+
+## credit-check-coverage
+title: Credit check with a gap
+section: solution
+
+System holds over-limit orders, but only for new customers: flaw, assertion at risk
+
+???
+
+- **Flaw:** coverage. Sales to established customers are never checked, so the design is deficient even though the check works as configured.
+- **Assertion:** **valuation** of receivables, through sales to customers who may not pay.
+
 ## evidence-of-implementation
 title: Policy manuals and signatures
 section: has-it-been-placed-in-operation
@@ -326,6 +415,19 @@ Policy manual and signature: limits as control evidence
 A manual shows that the control was **designed**, not that anyone performs it.
 
 A reviewer who signs without reading leaves the same mark as one who reads every line. Probing questions about how the work is done expose the difference.
+
+## documenting-the-conclusion
+title: Documenting a control conclusion
+section: documenting-the-conclusion
+
+Conclusion on a control: four things to document
+
+???
+
+1. The **control**, and the risk and assertion it addresses
+2. The **procedures performed** and documents examined
+3. The **conclusion** on design and on implementation
+4. What it means for the **audit plan**
 
 ## design-vs-operation-deficiency
 title: Design vs. operation deficiency
@@ -352,17 +454,16 @@ Control not effectively designed: auditor's five responses
 4. Considers **fraud**.
 5. Evaluates **severity** and communicates serious deficiencies in writing.
 
-## substantive-work-after-deficiency
-title: Substantive work after a control fails
+## control-fixed-before-year-end
+title: Control fixed late in the year
 section: when-the-answer-is-no
 
-Poorly designed control: effect on substantive procedures
+Deficient control fixed in November: opinion on ICFR vs. on the statements
 
 ???
 
-- **Nature:** more persuasive procedures, aimed at the points where the process breaks
-- **Timing:** at or near year-end
-- **Extent:** larger samples or whole populations
+- **ICFR (at year-end):** the fixed control can support the opinion if it operates **long enough to be tested**.
+- **Financial statements:** the audit must still deal with the **months when it was missing**.
 
 ## investigation-threshold
 title: Threshold for investigating variances
@@ -376,57 +477,32 @@ Effectively designed?
 
 **No.** It is not **precise** enough: a misstatement of \$300,000 to \$500,000 need not trigger any investigation. It may still be useful entity-level monitoring.
 
-## vendor-bank-change-approval
-title: Approving vendor bank account changes
-section: is-the-control-effectively-designed
-
-Vendor bank changes held for manager's callback: why effective?
-
-???
-
-- It is **preventive** and covers **every** change.
-- The approver is **independent** of those who make changes.
-- The **callback** would expose a fraudulent request.
-
-## signed-count-sheets
-title: Count sheets signed without checking
-section: has-it-been-placed-in-operation
-
-Count sheets signed without checking: control in operation?
-
-???
-
-**No.** The design is reasonable, but the control is not performed as designed: a **deficiency in operation**. The signatures suggested that it worked, and a probing question exposed the gap.
-
-## recordkeeper-does-the-count
-title: Recordkeeper who counts the goods
-section: when-the-answer-is-no
-
-Perpetual records clerk also counts, unchecked: control risk?
-
-???
-
-Control risk is at the **maximum**, because no one independent compares the records with the goods. The auditor does **more substantive work** at the year-end count.
-
-## credit-check-fixed-in-december
-title: Credit check extended in December
-section: when-the-answer-is-no
-
-Credit check covers all customers from December 1: reliable at December 31?
-
-???
-
-**Not on its own.** The check does nothing about balances customers had **already run up** before December 1. Relying on it for December would also take a test of its operation.
-
 ## clerks-who-change-limits
-title: Clerks who can change credit limits
-section: is-the-control-effectively-designed
+title: Order clerks with too much access
+section: solution
 
-Order clerks change credit limits unreviewed: effective credit check?
+Order clerks can also raise credit limits and issue unapproved credits: what is wrong?
 
 ???
 
-**No.** A check against a limit that the clerk can raise is **not independent**. A clerk could raise a limit to push an order through.
+It combines **authorization with recordkeeping**. A clerk could:
+
+1. raise a limit to push an order through; or
+2. give a cooperating customer credits it is not owed.
+
+It is a **design deficiency** and an opportunity for fraud.
+
+## revenue-control-match
+title: Matching controls to revenue risks
+section: risk-and-control-matrix
+
+Revenue control: wrong prices, goods billed but not shipped, shipments never billed
+
+???
+
+- Wrong prices: orders priced from a **price file clerks cannot change**
+- Billed but not shipped: system invoices only **confirmed shipments**
+- Shipped but never billed: review of a daily **shipments-not-invoiced report**
 
 ## unbilled-shipments
 title: Shipments never billed
@@ -439,15 +515,3 @@ Does reconciling receivables to the ledger find unbilled shipments?
 **No.** An unbilled sale is in neither the subledger nor the ledger, so the two agree. The **completeness** (and cutoff) of revenue and receivables is affected.
 
 The control that addresses it compares shipping records with invoices.
-
-## credit-memo-access
-title: Clerks who issue credits
-section: solution
-
-Clerks issue unapproved credits, change billing addresses: possible fraud
-
-???
-
-A clerk could give a cooperating customer a **stream of small credits** and change its billing address, so its **statements never show them**.
-
-It is a design deficiency affecting the occurrence and accuracy of credit memos and the valuation of receivables.

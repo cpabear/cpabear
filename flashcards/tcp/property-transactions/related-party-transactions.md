@@ -14,6 +14,19 @@ Related for loss rules: half-sister, nephew, grandparent, daughter-in-law?
 
 Family means siblings (whole or half blood), spouse, ancestors, and lineal descendants. Aunts, uncles, nieces, nephews, cousins, and in-laws are **not** related.
 
+## related-entities
+title: Entities that are related
+section: irc-267b
+
+When are these related: owner and corporation, corporation and partnership?
+
+???
+
+- **Individual and corporation:** the individual owns **more than 50%** of the stock's value.
+- **Corporation and partnership:** the **same persons** own more than 50% of both.
+
+Count shares owned **constructively**, such as those of a spouse or child. Exactly 50% is not enough.
+
 ## accrued-bonus-to-owner
 title: Accrued bonus to an owner
 section: irc-267b
@@ -194,17 +207,7 @@ Character of the gain?
 
 **All \$120,000 is ordinary income** under §1239, not just the recapture.
 
-The rule applies when property is sold at a gain between related persons and is **depreciable in the buyer's hands**. Land the buyer cannot depreciate is outside it.
-
-## controlled-entity-definition
-title: Selling to a child's corporation
-section: related-persons-under-1239
-
-Depreciable property sold to a child's corporation: Section 1239?
-
-???
-
-**Yes.** Section 1239 covers sales to **controlled entities** (more than 50%). The taxpayer constructively owns the child's shares, so the corporation is controlled.
+It applies to property sold at a gain to an entity the seller **controls (more than 50%)** and **depreciable in the buyer's hands**. A corporation the seller's child owns counts too. Land the buyer cannot depreciate does not.
 
 ## depreciable-property-sold-to-a-sibling
 title: Depreciable property sold to a sibling
@@ -236,15 +239,17 @@ So the 3-year loan is short-term, the 9-year loan mid-term, and the 10-year loan
 title: Deemed transfer on a below-market loan
 section: below-market-loans-irc-7872
 
-Below-market loan by parent, employer, corporation: deemed transfer
+Below-market loans: deemed transfer by type of loan
 
 ???
 
-- **Parent to child:** a gift.
-- **Employer to employee:** compensation.
-- **Corporation to shareholder:** a dividend, up to E&P.
+| Loan | Deemed transfer |
+|---|---|
+| Parent to child | Gift |
+| Employer to employee | Compensation |
+| Corporation to shareholder | Dividend, up to E&P |
 
-The borrower is then treated as paying it back as interest.
+The borrower is then treated as paying it back as interest, so the lender has interest income.
 
 ## shareholder-lends-to-corporation
 title: Interest-free loan to a corporation
@@ -287,20 +292,6 @@ Income change for each?
 
 **Employee: up \$8,000.** The compensation is taxable, but personal interest is not deductible.
 
-## shareholder-term-loan
-title: Interest-free term loan to a shareholder
-section: term-loans-to-shareholders
-
-C corp with ample E&P lends a shareholder \$100,000 interest-free for three years, present value \$86,000.
-
-Shareholder reports what, when?
-
-???
-
-**A \$14,000 dividend, all in the year the loan is made.**
-
-The corporation reports the same \$14,000 as interest income, but over the three-year term, as original issue discount. On a demand loan, both amounts would be computed year by year.
-
 ## de-minimis-loan-exception
 title: Small loan exception
 section: de-minimis-exceptions
@@ -340,18 +331,6 @@ Gain, and interest income?
 **\$180,000 of gain and \$70,000 of interest income.**
 
 The amount realized drops to the \$330,000 present value, which is also the buyer's basis. The \$70,000 difference is original issue discount, reported as it accrues over the note's life.
-
-## imputed-interest-dollar-lines
-title: Dollar lines for imputed interest
-section: seller-financed-sales-and-original-issue-discount-irc-1274
-
-Imputed interest: \$250,000 rule vs. \$10,000 rule
-
-???
-
-**\$250,000: seller-financed sales.** Above that price, §1274 applies if the stated rate is below the applicable federal rate. At or below it, §483 imputes interest in much the same way.
-
-**\$10,000: below-market loans.** It is the de minimis exception under §7872.
 
 ## family-bargain-sale
 title: Bargain sale to a family member

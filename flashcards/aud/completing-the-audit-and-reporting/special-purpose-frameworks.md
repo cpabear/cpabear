@@ -18,41 +18,6 @@ Five special-purpose frameworks
 
 All but the contractual basis were long called other comprehensive bases of accounting (OCBOA).
 
-## regulatory-vs-contractual
-title: Regulatory vs. contractual basis
-section: the-five-special-purpose-frameworks
-
-Regulatory basis vs. contractual basis
-
-???
-
-- **Regulatory:** a regulatory agency requires entities under its jurisdiction to use it.
-- **Contractual:** the entity uses it to comply with an agreement with a third party **other than a regulator**, such as a lender.
-
-## other-basis-test
-title: Test for an other basis
-section: the-five-special-purpose-frameworks
-
-"Other basis" special-purpose framework: what qualifies
-
-???
-
-It is a **definite set of logical, reasonable criteria** that is **applied to all material items**. A price-level-adjusted basis is an example.
-
-## cash-basis-computation
-title: Cash-basis results
-section: cash-basis
-
-Billed \$300,000, collected \$260,000. Expenses billed \$205,000, paid \$190,000.
-
-Revenues over expenses, pure cash basis?
-
-???
-
-**\$70,000.** Revenues are the \$260,000 collected and expenses the \$190,000 paid.
-
-The \$40,000 of unpaid invoices and \$15,000 of unpaid bills do not appear in the statements at all.
-
 ## modified-cash-basis
 title: Modified cash basis
 section: cash-basis
@@ -62,16 +27,6 @@ Modified cash basis: accrual items allowed
 ???
 
 Only items with **substantial support in practice**, such as capitalizing and depreciating property, and recording long-term debt. The modifications must also stay modest.
-
-## too-many-modifications
-title: Too many modifications
-section: cash-basis
-
-"Modified cash basis" with receivables and allowances: real framework
-
-???
-
-The **accrual basis**, so its statements are judged against **GAAP**. Those changes go well beyond a modest modification of the cash basis.
 
 ## tax-basis-vs-gaap
 title: Tax basis vs. GAAP
@@ -97,30 +52,6 @@ Is IFRS a special-purpose framework?
 
 **No.** IFRS is a **general-purpose** framework, like U.S. GAAP and the GASB's standards. The auditor's opinion names IFRS, and the report needs no Basis of Accounting paragraph and no restricted-use alert.
 
-## frf-for-smes
-title: FRF for SMEs
-section: frameworks-that-are-not-special-purpose
-
-FRF for SMEs: classification and report paragraphs
-
-???
-
-It is **special-purpose**, in the **other-basis** category. The report includes a Basis of Accounting paragraph but no alert.
-
-## acceptance-understanding
-title: What to understand at acceptance
-section: acceptance-and-performing-the-audit
-
-Accepting a special-purpose audit: three things to understand
-
-???
-
-1. The **purpose** for which the statements are prepared.
-2. The **intended users**.
-3. The steps management took to determine that the framework is **acceptable** in the circumstances.
-
-For a contractual basis, add any significant interpretations of the contract that management made.
-
 ## statement-titles
 title: Titles of cash-basis statements
 section: acceptance-and-performing-the-audit
@@ -140,26 +71,6 @@ Must special-purpose notes quantify differences from GAAP?
 ???
 
 **No.** The summary of significant accounting policies must adequately describe the framework and **how it differs from GAAP**, but the effects of the differences need not be quantified.
-
-## similar-item-disclosures
-title: Disclosures for GAAP-like items
-section: acceptance-and-performing-the-audit
-
-Debt in tax-basis statements: required disclosures
-
-???
-
-**Informative disclosures similar to those GAAP would require**, plus any additional disclosures needed for fair presentation. The special-purpose framework does not excuse the company from them.
-
-## management-chooses-framework
-title: When management chooses the framework
-section: what-the-report-includes
-
-Management's choice of framework: duty the report adds
-
-???
-
-Management's responsibility for **determining that the framework is acceptable** in the circumstances.
 
 ## describing-the-purpose
 title: Describing the statements' purpose
@@ -208,27 +119,6 @@ General-use regulatory statements: two opinions
 
 1. An opinion on whether the statements are presented fairly in accordance with **GAAP**, usually **adverse**.
 2. A separate opinion on whether they are presented in accordance with the **regulatory basis**.
-
-## regulatory-general-use-omissions
-title: What a general-use report leaves out
-section: regulatory-basis-statements-intended-for-general-use
-
-General-use regulatory statements: two paragraphs left out
-
-???
-
-1. The **restricted-use alert**.
-2. The **Basis of Accounting** emphasis-of-matter paragraph, because the paragraph explaining the GAAP opinion already describes the regulatory basis and how it differs from GAAP.
-
-## undeterminable-gaap-differences
-title: Unmeasured differences from GAAP
-section: the-matter-giving-rise-to-the-adverse-opinion
-
-General-use regulatory basis, GAAP effects unknown: why adverse
-
-???
-
-The effects are **presumed to be material and pervasive**, and the report says so. The auditor does not have to restate the statements under GAAP.
 
 ## cash-basis-missing-receivables
 title: Receivables left out on the cash basis

@@ -13,31 +13,27 @@ Quality management system: reasonable assurance of what?
 1. The firm and its personnel **fulfill their responsibilities** under professional standards and legal and regulatory requirements, and perform engagements in accordance with them.
 2. The engagement **reports issued are appropriate** in the circumstances.
 
-## process-components
-title: The two process components
+## eight-components
+title: Eight components of the system
 section: eight-components
 
-Quality management: two process components
+Quality management system: eight components
 
 ???
 
-1. The firm's **risk assessment** process.
-2. The **monitoring and remediation** process.
+**Two processes:**
 
-## six-area-components
-title: The six area components
-section: eight-components
+1. The firm's risk assessment
+2. Monitoring and remediation
 
-Quality management: six components besides the two processes
+**Six areas:**
 
-???
-
-1. Governance and leadership.
-2. Relevant ethical requirements.
-3. Acceptance and continuance of clients and engagements.
-4. Engagement performance.
-5. Resources.
-6. Information and communication.
+3. Governance and leadership
+4. Relevant ethical requirements
+5. Acceptance and continuance
+6. Engagement performance
+7. Resources
+8. Information and communication
 
 ## quality-risk-assessment
 title: Objectives, risks, and responses
@@ -90,6 +86,19 @@ Engagement quality review required? Nonissuer vs. issuer
 **Nonissuer:** when law or regulation requires one, or when the firm decides that one is an appropriate response to its quality risks.
 
 **Issuer:** for **every audit** and every review of interim financial information, regardless of risk.
+
+## reviewer-eligibility
+title: Who can be the quality reviewer
+section: who-can-serve
+
+Engagement quality reviewer: who can serve
+
+???
+
+Someone **not on the engagement team** who:
+
+- has the **competence, time, and authority** for the review; and
+- is **objective and independent**.
 
 ## former-partner-as-reviewer
 title: Former engagement partner as reviewer
@@ -148,6 +157,21 @@ Nonissuer quality reviewer's concern unresolved: next step?
 Notifies the individuals named in the firm's policies that the review **cannot be completed**. The report waits until the matter is resolved.
 
 The reviewer does not take over the team's work, and does not sign off with a note of dissent.
+
+## engagement-partner-areas
+title: Engagement partner's responsibilities
+section: quality-management-on-the-engagement
+
+Engagement partner's quality responsibilities: six areas
+
+???
+
+1. **Leadership**
+2. **Ethical requirements**, including independence
+3. **Acceptance and continuance**
+4. **Resources:** people, time, and technology
+5. **Performance:** direction, supervision, review, and consultation
+6. **Monitoring and remediation** information that affects the engagement
 
 ## significant-engagement-deficiency
 title: Significant engagement deficiency
@@ -214,16 +238,15 @@ Unresolved difference of opinion: what the partner can't do
 **Date the auditor's report.** The team follows the firm's policies for resolving differences of opinion, and the partner determines that the conclusions reached are documented and implemented.
 
 ## qc-1000-vs-sqms-1
-title: Form QC
+title: QC 1000 vs. SQMS No. 1
 section: the-pcaobs-qc-1000
 
-PCAOB Form QC: who files it?
+PCAOB QC 1000 vs. AICPA SQMS No. 1
 
 ???
 
-**Registered firms with engagements under PCAOB standards.** It reports the results of their **annual evaluation** of the quality control system. Registration alone does not require it.
-
-The rest of QC 1000 is much like the AICPA's SQMS No. 1: a risk-based design with eight components.
+- **Same:** a risk-based system with eight components, evaluated every year.
+- **Added by QC 1000:** firms with engagements under PCAOB standards **report the results of the evaluation to the PCAOB** on Form QC. Registration alone does not require it.
 
 ## remediation-steps
 title: From finding to remediation
@@ -260,16 +283,6 @@ PCAOB inspection frequency
 
 **Annually** if it audits more than 100 issuers, and **at least every three years** otherwise.
 
-## annual-evaluation-conclusion
-title: Conclusion of the annual evaluation
-section: the-annual-evaluation
-
-Severe, unremediated quality deficiency in one office: conclusion?
-
-???
-
-**Except for matters related to that deficiency**, the system provides reasonable assurance that its objectives are being achieved. The effect is severe but **not pervasive**.
-
 ## annual-evaluation-choices
 title: Three possible annual conclusions
 section: the-annual-evaluation
@@ -283,13 +296,3 @@ The system:
 1. **Provides** reasonable assurance (unmodified opinion)
 2. Provides it **except for** matters related to severe but not pervasive deficiencies (qualified)
 3. **Does not provide** it (adverse)
-
-## remediated-severe-deficiency
-title: Severe deficiency fixed in time
-section: the-annual-evaluation
-
-Severe quality deficiency fixed before evaluation: clean conclusion?
-
-???
-
-**Yes.** A severe deficiency that has been **remediated, with its effects corrected**, by the time of the evaluation need not prevent that conclusion.

@@ -23,18 +23,6 @@ Testing automated vs. undocumented controls
 - **Automated control:** usually test one or a few instances, and rely on effective IT general controls for the rest.
 - **No documentary trail:** use observation and inquiry.
 
-## one-sample-many-attributes
-title: One sample for several controls
-section: testing-several-attributes-with-one-sample
-
-One sample for three controls needing 60, 90, and 45 items: size?
-
-???
-
-**90**, the largest size any attribute requires.
-
-The auditor evaluates each attribute **separately**, with its own deviation rate, upper deviation rate, and tolerable rate. One attribute can pass while another fails.
-
 ## population-covers-the-period
 title: Period covered by the population
 section: defining-the-population-and-sampling-unit
@@ -46,19 +34,6 @@ Control sampled through September, relied on all year: what else?
 **Extend testing to the remaining months, or perform other procedures** to cover them. The results say nothing about October through December.
 
 The population must include every item subject to the control during the period of planned reliance.
-
-## sampling-unit-daily-review
-title: Sampling unit for a daily control
-section: defining-the-population-and-sampling-unit
-
-Daily reconciliation review: population, sampling unit
-
-???
-
-- **Population:** all business days during the year
-- **Sampling unit:** one day's reconciliation
-
-The unit matches the way the control operates, so it is not an individual receipt.
 
 ## control-changes-midyear
 title: Control replaced during the year
@@ -121,6 +96,20 @@ Expected deviations above tolerable: test the control?
 
 **No.** The test cannot support reliance, so the auditor assesses control risk at the maximum and does not perform it.
 
+## upper-deviation-rate
+title: Upper deviation rate
+section: step-2-determine-the-upper-deviation-rate
+
+Upper deviation rate: meaning, formula, and use
+
+???
+
+The **highest rate of deviation** the population could have at the chosen confidence level.
+
+It equals the **sample deviation rate + the allowance for sampling risk**.
+
+The auditor relies on the control as planned only if it is **at or below the tolerable rate**.
+
 ## allowance-computation
 title: Computing the allowance for sampling risk
 section: step-2-determine-the-upper-deviation-rate
@@ -133,8 +122,6 @@ Sample deviation rate, and allowance for sampling risk?
 
 - **Sample deviation rate:** 3 ÷ 150 = **2%**
 - **Allowance for sampling risk:** 5.1% - 2% = **3.1 percentage points**
-
-The upper deviation rate is always the sample rate plus this allowance.
 
 ## zero-deviations
 title: Sample with no deviations
@@ -171,18 +158,6 @@ Upper deviation rate below tolerable: what else?
 **The nature of the deviations:** whether they were intentional, cluster in one period or with one employee, or suggest management override or fraud.
 
 A single deviation that points to fraud calls for investigation far beyond what the rate would suggest.
-
-## nonstatistical-yardstick
-title: Judging a nonstatistical control sample
-section: evaluating-a-nonstatistical-sample
-
-Nonstatistical control test: compare sample rate to what?
-
-???
-
-The **expected deviation rate** used to plan the sample. If the sample rate exceeds it, the auditor generally does not rely on the control as planned.
-
-Being below the tolerable rate is not enough on its own, because the true rate could be higher than the sample shows.
 
 ## nonstatistical-decision
 title: Nonstatistical sample decision
@@ -230,17 +205,3 @@ Discovery sampling
 It is attribute sampling designed to find **at least one deviation** if deviations exist at or above a very low (critical) rate.
 
 It is used when the expected rate is near zero and a **single deviation would be significant**, such as an unauthorized wire transfer.
-
-## discovery-sample-clean
-title: Discovery sample with no deviations
-section: sizing-a-discovery-sample
-
-Discovery sample: 95% confidence, 3% critical rate, 99 payments, no deviations.
-
-Conclusion?
-
-???
-
-With **95% confidence, the deviation rate is below 3%.** The auditor has not shown that it is zero.
-
-If even one deviation had appeared, that conclusion would not be possible, and the auditor would typically stop sampling and investigate it directly.

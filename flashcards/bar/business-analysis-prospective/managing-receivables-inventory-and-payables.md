@@ -113,6 +113,20 @@ Effective annual rate?
 
 Effective rate is always annual cost ÷ the money the borrower can actually **use**, and both the interest and the balance reduce that amount.
 
+## commitment-fee-rate
+title: Credit line with a commitment fee
+section: financing-with-receivables-factoring-versus-a-line-of-credit
+
+\$1,000,000 line, \$600,000 borrowed all year at 6%, 0.5% fee on the unused part.
+
+Effective annual rate?
+
+???
+
+**6.33%:** (\$36,000 of interest + \$2,000 fee) ÷ \$600,000 borrowed.
+
+The fee is 0.5% × the \$400,000 not used.
+
 ## five-cs-of-credit
 title: Five Cs of credit
 section: setting-credit-standards-the-five-cs-of-credit
@@ -142,45 +156,6 @@ Year-end days sales outstanding?
 **45 days**, though no customer pays late. The receivables come from recent, heavy sales, while the formula divides by the year's average.
 
 In a seasonal business, compare receivables with the **recent sales that produced them**. An aging schedule also shows slow payers sooner.
-
-## face-amount-of-loan
-title: Face amount of a discounted loan
-section: financing-with-receivables-factoring-versus-a-line-of-credit
-
-Polar needs \$100,000 for one year. Discounted loan at 8%, 10% compensating balance.
-
-Face amount and effective rate?
-
-???
-
-- **Face amount:** \$100,000 ÷ (1 - 8% - 10%) = **\$121,951**
-- **Effective rate:** 8% ÷ 82% = **9.76%**
-
-The bank keeps back the interest and the balance, so Polar can use only 82% of the loan.
-
-## investment-in-added-receivables
-title: Investment in added receivables
-section: analyzing-a-change-in-credit-policy
-
-Receivables up \$160,000. Contribution margin ratio 25%, required return 12%.
-
-Annual carrying cost?
-
-???
-
-**\$14,400.** The investment is the variable cost of the new receivables: \$160,000 × 75% = \$120,000, times 12%. A question may instead apply the 12% to the full \$160,000, for \$19,200.
-
-## loosen-credit-decision
-title: Deciding whether to loosen credit
-section: analyzing-a-change-in-credit-policy
-
-Looser credit: sales up \$600,000, 25% contribution margin, 4% bad debts, carrying cost \$14,400 a year.
-
-Loosen standards?
-
-???
-
-**Yes, for a gain of \$111,600 a year.** Contribution margin of \$150,000, less bad debts of \$24,000 and the carrying cost of \$14,400.
 
 ## eoq-computation
 title: Economic order quantity
@@ -299,30 +274,6 @@ Inventory loan types: least vs. most lender protection
 - **Least: the blanket lien.** The borrower may sell the inventory freely.
 - **Most: the warehouse receipt.** A third party holds the goods and releases them only with the lender's approval.
 
-## orders-per-year
-title: Orders and costs at the EOQ
-section: economic-order-quantity
-
-Annual demand 18,000 units, EOQ 600, \$40 per order, \$4 a year to hold a unit.
-
-Orders a year, ordering cost, and holding cost?
-
-???
-
-**30 orders** (18,000 ÷ 600). Ordering costs 30 × \$40 = **\$1,200**. Holding costs the average inventory of 300 units × \$4 = **\$1,200**. At the EOQ, the two are equal.
-
-## reorder-point-from-annual-demand
-title: Reorder point from annual demand
-section: reorder-point-and-safety-stock
-
-Annual usage 18,000 units over 360 days, lead time 6 days, safety stock 150.
-
-Reorder point?
-
-???
-
-**450 units.** Daily usage is 18,000 ÷ 360 = 50 units, so 50 × 6 = 300 units cover the lead time, plus 150 of safety stock.
-
 ## cost-of-skipping-discount
 title: Cost of skipping a trade discount
 section: the-cost-of-skipping-a-trade-discount
@@ -419,15 +370,3 @@ Borrow to take the discount?
 
 - Skipping the discount: (0.01 ÷ 0.99) × (365 ÷ 30) = **12.29%** a year
 - Borrowing: 7% ÷ 85% = **8.24%**
-
-## factoring-to-take-discount
-title: Factoring to take a trade discount
-section: the-cost-of-skipping-a-trade-discount
-
-Terms 2/10, net 30. Only source of funds: factoring at an effective 9.57% a year.
-
-Take the discount?
-
-???
-
-**Yes.** Skipping the discount costs **37.24% a year**, far more than factoring. The company should raise the money and pay on day 10.

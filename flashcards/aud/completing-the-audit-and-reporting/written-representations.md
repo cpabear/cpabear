@@ -23,16 +23,6 @@ Can written representations replace audit procedures?
 
 **No.** Written representations are **necessary but not sufficient** evidence. They never replace procedures the auditor would otherwise perform.
 
-## management-intent
-title: Evidence of management's intent
-section: what-written-representations-are-for
-
-Evidence of management's intent, besides a representation
-
-???
-
-Whether management's **past actions are consistent with its stated intent**.
-
 ## who-provides-representations
 title: Who provides the representations
 section: who-provides-the-representations
@@ -44,28 +34,6 @@ Written representations: requested from whom?
 Members of management with **appropriate responsibilities for the financial statements and knowledge of the matters concerned**, normally the **CEO and CFO** or people in equivalent roles.
 
 When appropriate, the auditor may also ask those charged with governance.
-
-## knowledge-and-belief
-title: Best of our knowledge and belief
-section: qualifying-language-in-the-letter
-
-Representation "to the best of our knowledge": acceptable?
-
-???
-
-**Yes**, if satisfied that the signers have appropriate responsibilities for the financial statements and knowledge of the matters.
-
-The wording does not let management leave out any required representation.
-
-## consulting-others-before-signing
-title: Relying on division controllers
-section: qualifying-language-in-the-letter
-
-Can controllers sign the representation letter for the CFO?
-
-???
-
-**No.** The CFO may ask the controllers before signing, but the CEO and CFO still sign the letter themselves. What others say supports management's representations and does not replace them.
 
 ## responsibility-representations
 title: Management's responsibilities
@@ -92,18 +60,6 @@ Four management representations about fraud
 2. It has disclosed its **assessment of the risk** of fraud.
 3. It has disclosed certain **known or suspected fraud**.
 4. It has disclosed any **allegations** of fraud.
-
-## whose-fraud-is-disclosed
-title: Whose fraud management must disclose
-section: representations-the-auditor-must-request
-
-Representation letter: fraud by which three groups?
-
-???
-
-1. **Management**
-2. **Employees with significant roles** in internal control
-3. **Others**, when the fraud could have a material effect
 
 ## specific-matters
 title: Specific financial statement matters
@@ -155,16 +111,6 @@ Management's representations on its ICFR assessment
 - It **evaluated** internal control against stated criteria, such as the COSO framework, and reached a **stated conclusion** as of year-end.
 - It did **not use the auditor's procedures** as part of the basis for its assessment.
 
-## icfr-deficiency-representations
-title: Control deficiencies management found
-section: representations-in-an-integrated-audit
-
-ICFR audit: deficiencies management must disclose
-
-???
-
-**All** deficiencies in design or operation that it identified, not only the serious ones. It separately identifies those it believes are **significant deficiencies or material weaknesses**.
-
 ## icfr-refusal
 title: Refusal in an integrated audit
 section: representations-in-an-integrated-audit
@@ -207,7 +153,7 @@ Representation conflicts with other evidence: response?
 
 ???
 
-It **performs procedures to resolve the matter**.
+**Perform procedures to resolve the matter.**
 
 If it stays unresolved, the auditor reconsiders **management's integrity** and the reliability of all representations and other evidence, and determines the possible effect on the opinion.
 

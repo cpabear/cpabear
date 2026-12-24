@@ -28,6 +28,20 @@ Whether the cost was **necessary to acquire the asset and get it ready for its i
 
 Repairing damage caused by careless installation fails it, so that cost is expensed.
 
+## machine-cost
+title: Cost of a new machine
+section: initial-measurement-historical-cost
+
+Machine invoice \$50,000 less 2% discount taken, freight \$1,500, installation \$2,000, damage in unloading \$800, first-year insurance \$600.
+
+Cost?
+
+???
+
+**\$52,500**: \$49,000 + \$1,500 + \$2,000.
+
+The repair of the damage and the insurance on a machine already in use did not get it ready, so they are expensed.
+
 ## cost-of-land
 title: Cost of land
 section: land-and-land-improvements
@@ -147,16 +161,6 @@ Does interest earned on unspent loan funds cut capitalized interest?
 
 Generally, **it does not**. Under U.S. GAAP, the interest earned is reported as investment income, not subtracted from the interest capitalized.
 
-## interest-on-land-development
-title: Interest on land under development
-section: when-capitalization-begins-and-ends
-
-Interest on a building site: land's or building's cost?
-
-???
-
-**The building's**, because the building is the asset the development produces. Land qualifies for interest capitalization only while it is being developed.
-
 ## noninterest-bearing-purchase
 title: Noninterest-bearing purchase
 section: assets-bought-on-deferred-payment-terms
@@ -248,6 +252,30 @@ Depreciation in Years 1 and 2?
 
 After the partial year, apply the full rate to the book value at the start of each year.
 
+## straight-line-partial-year
+title: Straight-line with a partial year
+section: comparing-the-methods
+
+\$66,000 machine bought October 1, \$6,000 salvage value, five-year life. Straight-line to the nearest month.
+
+First-year depreciation?
+
+???
+
+**\$3,000**: (\$66,000 - \$6,000) ÷ 5 = \$12,000 a year × 3/12.
+
+## first-year-method-ranking
+title: Methods in the first year
+section: comparing-the-methods
+
+First-year net income: straight-line vs. double-declining-balance
+
+???
+
+**Straight-line gives the higher income**, because it charges less in the early years.
+
+Later the ranking reverses. Total depreciation over the asset's life is the **same** under every method.
+
 ## composite-retirement
 title: Composite retirement
 section: component-and-composite-depreciation
@@ -272,15 +300,21 @@ Depletion per ton?
 
 Development and restoration costs go into the depletion base, and residual value comes out.
 
-## depletion-as-product-cost
-title: When depletion reaches income
-section: depletion-of-natural-resources
+## impairment-triggers
+title: Impairment triggers
+section: impairment-of-assets-held-for-use
 
-Depletion on mined ore: when does it reach income?
+Held-for-use asset: when must it be tested for impairment?
 
 ???
 
-**When the ore is sold.** Depletion is a product cost: it goes to inventory first and then to cost of goods sold.
+Only when a **triggering event** suggests its carrying amount may not be recoverable, such as:
+
+- a significant drop in market price
+- a major adverse change in its use
+- a history of operating losses
+
+There is no required annual test, unlike goodwill's.
 
 ## impairment-two-steps
 title: Two steps of the impairment test
@@ -295,6 +329,20 @@ Impairment of a held-for-use asset: two steps
 
 Undiscounted cash flows decide whether there is a loss; fair value decides how much.
 
+## impairment-loss-measured
+title: Impairment loss when the test fails
+section: impairment-of-assets-held-for-use
+
+Held for use: carrying amount \$800,000, undiscounted cash flows \$600,000, fair value \$500,000, costs to sell \$20,000.
+
+Impairment loss?
+
+???
+
+**\$300,000**: \$800,000 - \$500,000.
+
+It fails Step 1 because \$600,000 is less than \$800,000. Step 2 then uses **fair value**, not the undiscounted cash flows, and costs to sell are ignored for an asset held for use.
+
 ## impairment-recoverable-asset
 title: Impairment loss computation
 section: impairment-of-assets-held-for-use
@@ -306,6 +354,20 @@ Impairment loss?
 ???
 
 **\$0.** The undiscounted cash flows exceed the carrying amount, so the asset is recoverable and the test stops at Step 1. The lower fair value does not matter.
+
+## depreciation-after-impairment
+title: Depreciation after an impairment
+section: impairment-of-assets-held-for-use
+
+Held-for-use asset written down from \$800,000 to its \$500,000 fair value. Five years left, no salvage value.
+
+Next year's depreciation?
+
+???
+
+**\$100,000**: \$500,000 ÷ 5. The written-down amount is the **new cost basis**.
+
+If fair value recovers next year, nothing is written back up.
 
 ## asset-group-level
 title: Level of the impairment test
@@ -372,6 +434,20 @@ Impairment reversal: held for use vs. held for sale
 
 **Held for sale: yes**, but only up to the cumulative loss recognized while it was held for sale, so it is never carried above its carrying amount when it was classified as held for sale.
 
+## held-for-sale-recovery-limit
+title: Limit on a held-for-sale gain
+section: assets-held-for-sale
+
+Building, held for sale: \$410,000 written down to \$375,000. Fair value less costs to sell later rises to \$420,000.
+
+Gain recognized?
+
+???
+
+**\$35,000**, back to \$410,000.
+
+A recovery is recognized only up to the **cumulative loss** already taken while held for sale. The other \$10,000 waits until the building is sold.
+
 ## returned-to-held-for-use
 title: Asset returned to held and used
 section: changes-to-a-plan-of-sale
@@ -415,6 +491,25 @@ Insurance gain, proceeds reinvested: recognized under GAAP?
 ???
 
 **Yes.** An involuntary conversion is recorded like a sale, with the insurance proceeds as the sale proceeds. The gain is recognized even when the proceeds are reinvested in replacement property.
+
+## sale-at-a-gain
+title: Entry for a sale at a gain
+section: disposals
+
+Equipment: cost \$50,000, accumulated depreciation \$35,000 at the sale date. Sold for \$20,000 cash.
+
+Entry?
+
+???
+
+```journal
+Dr. Cash[a] 20,000
+Dr. Accumulated depreciation[ca] 35,000
+Cr. Equipment[a] 50,000
+Cr. Gain on sale of equipment[g] 5,000
+```
+
+Remove both the cost and its accumulated depreciation. The gain is \$20,000 less the \$15,000 book value.
 
 ## asset-to-be-abandoned
 title: Asset to be abandoned

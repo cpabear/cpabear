@@ -2,6 +2,31 @@
 chapter: aud-sec-pcaob-and-other-independence-rules
 ---
 
+## rules-by-client
+title: Independence rules by client
+section: who-sets-the-rules
+
+Whose independence rules, besides the AICPA's? Issuer, federal grantee, ERISA plan
+
+???
+
+- **Issuer:** SEC and PCAOB
+- **Federal grantee audited under the Yellow Book:** GAO (GAGAS)
+- **ERISA plan:** Department of Labor
+
+The rules stack, so in practice the **stricter** one governs.
+
+## aicpa-vs-sec-approach
+title: AICPA vs. SEC approach
+section: sec-independence-rules
+
+Approach to independence threats: AICPA vs. SEC
+
+???
+
+- **AICPA:** a conceptual framework plus specific rules. It asks whether **safeguards** can reduce a threat to an acceptable level.
+- **SEC:** specific prohibitions plus a general standard. The most serious threats are **simply prohibited**, and no safeguard cures them.
+
 ## sec-general-standard
 title: SEC general standard
 section: sec-independence-rules
@@ -74,6 +99,24 @@ SEC: covered person's brother at the client, two impairing roles
 
 Close family members are the immediate family plus parents, nondependent children, and siblings.
 
+## prohibited-nonaudit-services
+title: Services barred by Sarbanes-Oxley
+section: services-an-issuers-auditor-may-not-provide
+
+SOX: nine services an issuer's auditor may not provide
+
+???
+
+1. Bookkeeping
+2. Information systems design
+3. Appraisals, valuations, fairness opinions
+4. Actuarial
+5. Internal audit outsourcing
+6. Management or human resources
+7. Broker-dealer, investment adviser, investment banking
+8. Legal and unrelated expert services
+9. Others the PCAOB bars
+
 ## prohibited-services-sorting
 title: Services for an issuer audit client
 section: services-an-issuers-auditor-may-not-provide
@@ -85,6 +128,17 @@ SOX, allowed? Actuarial, bookkeeping, tax return, internal audit, fairness opini
 **Only the corporate tax return.** The Sarbanes-Oxley Act bars the other four, and no safeguard or preapproval cures that.
 
 For a nonissuer, the AICPA Code permits many nonaudit services if the client assumes the management responsibilities.
+
+## internal-audit-outsourcing
+title: Internal audit work for a client
+section: sec-independence-rules
+
+Internal audit work for an audit client: issuer vs. nonissuer
+
+???
+
+- **Issuer:** outsourcing is **prohibited**, and no safeguard makes it acceptable.
+- **Nonissuer:** **some services are allowed**, if management keeps responsibility for the function.
 
 ## selling-nonaudit-services
 title: Partner pay for selling services
@@ -140,13 +194,12 @@ The same steps apply to a nonaudit service related to internal control over fina
 title: Independence letter to the audit committee
 section: the-audit-committees-role
 
-PCAOB independence letter to the audit committee: when?
+PCAOB: independence communication to the audit committee
 
 ???
 
-**Before accepting an initial engagement, and at least annually afterward.** The firm also discusses the potential effects with the committee and documents the discussion.
-
-The annual communication adds a written **affirmation that the firm is independent**.
+- **What:** all relationships that may reasonably bear on independence, **in writing**. The firm then discusses their effects with the committee and documents the discussion.
+- **When:** before accepting an initial engagement, and **at least annually** afterward. The annual one also affirms that the firm is independent.
 
 ## partner-rotation
 title: Partner rotation
@@ -182,23 +235,25 @@ First year back for each?
 title: Audit team member joins an issuer
 section: employment-cooling-off
 
-Team member becomes issuer client's controller: cooling-off
+Audit team member becomes issuer client's controller: cooling-off period
 
 ???
 
-The individual must not have participated in the audit during the **one-year period before audit procedures began** for the fiscal period that includes the hire date.
+**One year.** The individual must not have participated in the audit during the year **before audit procedures began** for the fiscal period that includes the hire date.
 
-## cooling-off-hours-exclusion
-title: Hours that count for cooling off
+It applies to any **financial reporting oversight role**, such as CEO, CFO, or controller.
+
+## cooling-off-computation
+title: Measuring the cooling-off year
 section: employment-cooling-off
 
-SEC cooling-off rule: hours exclusion
+Year 3 audit procedures begin April 1, Year 3. Issuer hires an audit manager as CFO that August.
+
+No work on the audit since when?
 
 ???
 
-**10 or fewer hours** of audit, review, or attest services during the period.
-
-The **lead partner** and the **engagement quality review partner** are covered however few hours they worked.
+**April 1, Year 2.** The one-year period runs back from the start of audit procedures for the fiscal period that includes the hire date, not from the hire date itself.
 
 ## cooling-off-aicpa
 title: AICPA view of cooling off
@@ -222,6 +277,18 @@ SEC: ex-partner becomes client's controller, three conditions
 2. **No capital balance** in the firm.
 3. **No financial arrangement** with it except regular fixed payments, not dependent on the firm's revenues or profits, from a fully funded retirement plan or rabbi trust.
 
+## pcaob-tax-service-limits
+title: Limits on tax services
+section: pcaob-rules-on-tax-services
+
+PCAOB: three limits on an auditor's tax services
+
+???
+
+1. No marketing, planning, or giving an opinion in favor of **confidential or aggressive tax transactions**
+2. No tax services for people in a **financial reporting oversight role**, or their immediate family
+3. Written description and discussion with the audit committee **before preapproval**
+
 ## aggressive-tax-transactions
 title: Aggressive tax position transactions
 section: pcaob-rules-on-tax-services
@@ -232,18 +299,6 @@ Aggressive tax position transactions: two kinds
 
 1. A **listed transaction**, one the IRS has identified as tax avoidance
 2. One the **firm initially recommended** with a significant purpose of tax avoidance, unless its tax treatment is at least **more likely than not** to be allowed
-
-## barred-tax-transaction-work
-title: Barred work on tax transactions
-section: pcaob-rules-on-tax-services
-
-PCAOB: aggressive tax transactions, three barred acts
-
-???
-
-1. **Market** it
-2. **Plan** it
-3. Give an **opinion in favor** of its tax treatment
 
 ## personal-tax-services
 title: Personal tax returns for client executives
@@ -257,18 +312,42 @@ PCAOB: auditor prepares personal tax return, CFO vs. outside director
 
 **Outside director: yes.** A person who holds such a role only by sitting on the board is an exception.
 
-## promotion-tax-exception
-title: Tax client promoted to CFO
-section: when-someone-moves-into-an-oversight-role
+## ei-1000
+title: PCAOB's EI 1000
+section: pcaob-ethics-ei-1000
 
-PCAOB: finishing a newly promoted CFO's tax return, two conditions
+PCAOB EI 1000
 
 ???
 
-1. The engagement was **in process** before the promotion: the engagement letter was signed and substantive work had begun.
-2. The services are **completed on or before 180 days** after the promotion.
+The PCAOB's standard on **integrity and objectivity**. Firm personnel avoid conflicts of interest and neither knowingly misrepresent facts nor subordinate their judgment to others.
 
-The firm may not take on new tax work for the CFO or the CFO's immediate family.
+It replaces ET 102.
+
+## gagas-ethical-principles
+title: Ethical principles in GAGAS
+section: government-auditing-standards-gao
+
+GAGAS: five ethical principles
+
+???
+
+1. The **public interest**
+2. **Integrity**
+3. **Objectivity**
+4. Proper use of **government information, resources, and positions**
+5. **Professional behavior**
+
+## gagas-independence-periods
+title: When GAGAS requires independence
+section: government-auditing-standards-gao
+
+GAGAS: auditor must be independent during which two periods?
+
+???
+
+1. The period **covered by the subject matter**, such as the fiscal year under audit
+2. The period of the **engagement**
 
 ## gagas-nonaudit-services
 title: Nonaudit services under GAGAS
@@ -281,19 +360,50 @@ GAGAS: two determinations before a nonaudit service
 1. Management will assume **all management responsibilities**.
 2. Management has designated an individual with **suitable skill, knowledge, or experience** to oversee the service.
 
-Preparing the financial statements in their entirety from the trial balance is a significant threat, to be documented and addressed with safeguards.
+The auditor documents the conclusion.
 
-## bias-and-structural-threats
-title: Threats unique to GAGAS
-section: threats-under-gagas
+## gagas-statement-preparation
+title: Services safeguards can and cannot fix
+section: government-auditing-standards-gao
 
-GAGAS: two threats replacing adverse interest and advocacy
+GAGAS: can safeguards fix it? Management's duties, preparing the statements
 
 ???
 
-**Bias threat:** political, ideological, social, or other convictions lead an auditor to a position that is not objective.
+- **Assuming management responsibilities: no.** It impairs independence regardless of safeguards.
+- **Preparing the statements in their entirety from the trial balance: yes, but** it is a **significant threat** that must be documented and addressed with safeguards.
 
-**Structural threat:** the audit organization's placement within a government entity, together with the structure of the entity audited, affects its ability to work and report objectively.
+## gagas-seven-threats
+title: Seven threats under GAGAS
+section: threats-under-gagas
+
+GAGAS: seven threats to independence
+
+???
+
+**Shared with the AICPA Code:**
+
+1. Self-interest
+2. Self-review
+3. Familiarity
+4. Undue influence
+5. Management participation
+
+**Only in GAGAS:**
+
+6. Bias
+7. Structural
+
+## bias-and-structural-threats
+title: Bias vs. structural threat
+section: threats-under-gagas
+
+GAGAS: bias threat vs. structural threat
+
+???
+
+- **Bias:** political, ideological, social, or other convictions lead an auditor to a position that is not objective.
+- **Structural:** the audit organization's **placement within a government** affects its ability to work and report objectively, as when it reports to the officials it audits.
 
 ## structural-threat-safeguards
 title: Structural threat safeguards
@@ -306,6 +416,18 @@ GAGAS external auditors: three structural threat safeguards
 1. Being at a **different level** of government from the audited entity (federal auditing state).
 2. Being in a **different branch** (legislative auditing executive).
 3. Having a head who is **elected by the voters**, or appointed by, accountable to, and removable by the **legislature**.
+
+## dol-prohibited-relationships
+title: Relationships the DOL prohibits
+section: department-of-labor-erisa-plan-audits
+
+DOL: three ties to an ERISA plan or its sponsor that impair independence
+
+???
+
+1. A **direct**, or a **material indirect**, financial interest in the plan or sponsor
+2. A role as promoter, underwriter, investment adviser, voting trustee, director, officer, or employee of either
+3. **Maintaining the plan's financial records**
 
 ## dol-stricter-rules
 title: DOL rules vs. the AICPA Code
@@ -330,6 +452,28 @@ DOL, impairs? Plan's records, actuarial services, sponsor's tax work
 **Only keeping the plan's financial records**, even if management oversees the work.
 
 Actuarial services by an actuary associated with the firm do not by themselves impair independence, and the sponsor may engage the firm for other professional services.
+
+## dol-member-of-the-firm
+title: DOL member of the firm
+section: who-is-a-member-of-the-firm
+
+DOL: which people are members of the firm?
+
+???
+
+- **All partners and shareholder employees**, wherever they work and whether or not they serve the plan
+- **Professional employees** who work on the audit, or in an office that takes part in a significant portion of it
+
+## former-sponsor-employee
+title: Firm hires the sponsor's former controller
+section: department-of-labor-erisa-plan-audits
+
+DOL: firm hires the plan sponsor's ex-controller. Two conditions?
+
+???
+
+1. Has **completely disassociated** from the plan and the sponsor
+2. Does **not work on the plan's audit** for any period during which they were employed there
 
 ## partner-in-another-office
 title: Stock held by a partner in another office

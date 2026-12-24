@@ -16,39 +16,6 @@ Government capital assets not depreciated: five kinds
 4. Infrastructure under the modified approach
 5. Intangible assets with indefinite useful lives
 
-## noncapitalized-collection-conditions
-title: Collections a government need not capitalize
-section: what-counts-as-a-capital-asset
-
-Not capitalizing a government's art: three conditions
-
-???
-
-1. Held for public exhibition or research, not financial gain
-2. Protected and preserved
-3. Subject to a policy that proceeds from any sale buy other collection items
-
-Even then, capitalizing it is encouraged, though not required.
-
-## donation-to-noncapitalized-collection
-title: Gift to a noncapitalized collection
-section: donated-items-for-noncapitalized-collections
-
-Painting given to a city museum's noncapitalized collection: donor's cost \$5,000, acquisition value \$18,000.
-
-Government-wide entry?
-
-???
-
-Revenue at acquisition value, with an equal program expense, so net position does not change:
-
-```journal
-Dr. Culture and Recreation Expense[x] 18,000
-Cr. Contribution Revenue[r] 18,000
-```
-
-If the collection were capitalized, the debit would be to a capital asset instead.
-
 ## where-capital-assets-reported
 title: Statements that report capital assets
 section: where-capital-assets-are-reported
@@ -60,33 +27,6 @@ Capital assets: which government statements report them?
 **Reported:** the government-wide statements, proprietary fund statements, and fiduciary fund statements (if the fund holds any).
 
 **Not reported:** governmental fund statements. A governmental fund reports an expenditure when it buys a capital asset.
-
-## cost-of-purchased-asset
-title: Cost of a purchased capital asset
-section: initial-measurement
-
-General Fund buys a generator: \$84,000, plus freight \$2,000 and site preparation \$4,000.
-
-General Fund vs. government-wide amounts?
-
-???
-
-- **General Fund:** a \$90,000 capital outlay expenditure
-- **Government-wide:** a \$90,000 capital asset
-
-Historical cost includes the charges needed to put the asset in its intended location and condition.
-
-## acquisition-value
-title: Measuring donated capital assets
-section: initial-measurement
-
-Government's donated capital asset: recorded at?
-
-???
-
-**Acquisition value:** the price that would be paid to acquire an asset with equivalent service potential on the acquisition date. It is an entry price, **not fair value**.
-
-Assets received in a service concession arrangement are measured the same way.
 
 ## construction-interest
 title: Interest during construction
@@ -102,13 +42,13 @@ Interest during construction: enterprise fund vs. business
 title: Donated land
 section: example-donated-land
 
-Land donated to a city for a park, acquisition value \$500,000.
+Land donated to a city: fair value \$520,000, acquisition value \$500,000.
 
 Government-wide vs. governmental funds?
 
 ???
 
-**Government-wide:** program revenue of the culture and recreation function.
+**Government-wide:** recorded at **acquisition value**, an entry price, as program revenue.
 
 ```journal
 Dr. Land[a] 500,000
@@ -117,81 +57,8 @@ Cr. Capital Grants and Contributions[r] 500,000
 
 **Governmental funds:** nothing, because no financial resources were received.
 
-## depreciation-by-function
-title: Where depreciation is charged
-section: depreciation
-
-Government-wide depreciation: police car vs. city hall
-
-???
-
-**Police car:** public safety, the function that uses it.
-
-**City hall:** it may be a separate "unallocated depreciation" line, because the building serves essentially all functions.
-
-## change-in-useful-life
-title: Change in useful life
-section: changes-in-useful-life
-
-\$2,000,000 library, straight-line, no salvage, 10 of 40 years depreciated. Now expected to last 20 more years.
-
-New annual depreciation?
-
-???
-
-**\$75,000.** The carrying amount of \$2,000,000 - (10 × \$50,000) = \$1,500,000 is spread over 20 years.
-
-## useful-life-change-treatment
-title: Treatment of a new useful life
-section: changes-in-useful-life
-
-Government building's life shortened: restate past depreciation?
-
-???
-
-**No.** A change in useful life is a change in accounting estimate, applied **prospectively**.
-
-## renewal-periods
-title: Counting renewal periods in a useful life
-section: intangible-assets-with-indefinite-useful-lives
-
-Government's water right: when renewals count in its life
-
-???
-
-Only if there is evidence that the government will **seek renewal and be able to achieve it**, and any outlays to renew are **nominal** compared with the service capacity the renewal provides.
-
-Otherwise the useful life is no longer than the term of the right.
-
-## construction-in-progress
-title: Construction in progress
-section: construction-in-progress
-
-City spends \$900,000 in Year 1 and \$600,000 in Year 2 on a building that then opens.
-
-Government-wide entry, and depreciation start?
-
-???
-
-```journal
-Dr. Buildings[a] 1,500,000
-Cr. Construction in Progress[a] 1,500,000
-```
-
-Depreciation begins **when the project is placed in service**. Construction in progress is not depreciated.
-
-## gasb-lessee-model
-title: Lessee model under GASB vs. FASB
-section: leases-gasb-87
-
-Lessee accounting: GASB vs. FASB
-
-???
-
-GASB has a **single lessee model**, with no split between operating and finance leases. The asset is an intangible "lease asset" rather than a "right-of-use asset."
-
 ## lease-asset-measurement
-title: Measuring a lease asset
+title: Measuring a government's lease asset
 section: leases-gasb-87
 
 County lease: liability \$200,000, commencement payment \$15,000, initial direct costs \$5,000, incentive received \$10,000.
@@ -200,19 +67,9 @@ Lease asset?
 
 ???
 
-**\$210,000** = \$200,000 + \$15,000 + \$5,000 - \$10,000. Payments at commencement and initial direct costs add to the liability, and incentives reduce it.
+**\$210,000** = \$200,000 + \$15,000 + \$5,000 - \$10,000.
 
-## lease-asset-amortization
-title: Amortizing a lease asset
-section: leases-gasb-87
-
-Enterprise fund lease asset \$210,000, lease term 7 years, equipment life 10 years.
-
-Annual amortization?
-
-???
-
-**\$30,000** = \$210,000 ÷ 7. Amortize over the **shorter** of the lease term or the useful life.
+GASB has a **single lessee model**: unlike FASB, it does not split leases into operating and finance.
 
 ## lease-in-governmental-fund
 title: New lease in a governmental fund
@@ -233,30 +90,6 @@ Cr. Other Financing Sources (Lease)[ofs] 150,000
 
 The lease asset and lease liability appear only government-wide.
 
-## sbita-costs
-title: Cost of a subscription asset
-section: subscription-based-it-arrangements
-
-City software subscription: payments' present value \$300,000, paid at commencement \$50,000, configuration and testing \$40,000.
-
-Subscription asset?
-
-???
-
-**\$390,000** = \$300,000 + \$50,000 + \$40,000. Initial implementation costs, such as configuration and testing, are capitalized.
-
-## sbita-costs-expensed
-title: Vendor selection and training costs
-section: subscription-based-it-arrangements
-
-City cloud software: \$10,000 choosing a vendor, \$15,000 training staff.
-
-Government-wide treatment?
-
-???
-
-**Both are expensed**, \$25,000 in all. Preliminary project costs and training costs are not part of the subscription asset.
-
 ## net-capital-assets
 title: Computing net capital assets
 section: calculating-net-capital-assets
@@ -268,17 +101,6 @@ Net capital assets?
 ???
 
 **\$5,750,000** = \$7,900,000 of total cost - \$2,150,000. Land and construction in progress count at full cost, because neither is depreciated.
-
-## net-capital-assets-errors
-title: Errors in computing capital assets
-section: calculating-net-capital-assets
-
-Government's net capital assets: two common errors
-
-???
-
-1. **Leaving out a class**, such as construction in progress, infrastructure, or lease assets.
-2. **Subtracting depreciation from land**, which is not depreciated.
 
 ## modified-approach-costs
 title: Costs under the modified approach
@@ -303,28 +125,6 @@ Modified approach: two requirements
 1. Manage the assets with an **asset management system**.
 2. **Document** that they are preserved approximately at or above the **condition level** it has established and disclosed.
 
-## asset-management-system
-title: Parts of an asset management system
-section: infrastructure-and-the-modified-approach
-
-Asset management system, modified approach: three requirements
-
-???
-
-1. An up-to-date **inventory** of the assets
-2. **Condition assessments** at least every **three years**
-3. A **yearly estimate** of the amount needed to preserve them
-
-## losing-the-modified-approach
-title: No longer qualifying as modified
-section: infrastructure-and-the-modified-approach
-
-Modified approach requirements no longer met: effect
-
-???
-
-It begins **depreciating the infrastructure prospectively**.
-
 ## impairment-trigger
 title: When a capital asset is impaired
 section: impairment
@@ -336,20 +136,6 @@ Government capital asset: when is it impaired?
 When its **service utility** has declined significantly and unexpectedly: the decline is large and outside the asset's normal life cycle.
 
 An impairment the government can show will be temporary is not written down.
-
-## impairment-approach-by-cause
-title: Impairment approach by cause
-section: impairment
-
-Government impairment approach: damage, new law, construction stoppage
-
-???
-
-| Cause | Approach |
-|---|---|
-| Physical damage | Restoration cost |
-| New law, regulation, or obsolescence | Service units |
-| Construction stoppage | Lower of carrying amount or fair value |
 
 ## restoration-cost-approach
 title: Restoration cost approach
@@ -364,40 +150,3 @@ Impairment loss?
 **\$750,000.** Restoration is 15% of current replacement cost (\$900,000 ÷ \$6,000,000), and 15% × \$5,000,000 = \$750,000.
 
 The trap is reporting the \$900,000 repair cost, which is in today's dollars, not historical-cost terms.
-
-## service-units-approach
-title: Service units approach
-section: other-measurement-approaches
-
-Regulation cuts a city plant from 10 million to 8 million gallons a day. Carrying amount \$6,000,000.
-
-Impairment loss?
-
-???
-
-**\$1,200,000.** The plant lost 2 ÷ 10 = 20% of its service units, and 20% × \$6,000,000 = \$1,200,000.
-
-## construction-stoppage
-title: Construction stoppage
-section: other-measurement-approaches
-
-City halts a project for good: construction in progress \$2,000,000, fair value \$700,000.
-
-Government-wide asset and loss?
-
-???
-
-The asset at **\$700,000**, the lower of its carrying amount or fair value, and an impairment loss of **\$1,300,000**.
-
-## capital-asset-note-separate-classes
-title: Classes shown separately in the note
-section: note-disclosures
-
-GASB 104: four asset kinds shown apart from owned assets
-
-???
-
-1. Lease assets
-2. Right-to-use assets an operator recognizes in a public-private or public-public partnership
-3. Subscription assets
-4. Other intangible assets

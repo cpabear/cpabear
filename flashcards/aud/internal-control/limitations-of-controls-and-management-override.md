@@ -129,18 +129,6 @@ Override method? Lowest reserves, unsupported revenue entry, sale to relative's 
 
 Each of the three has its own required audit procedure.
 
-## bias-pattern
-title: Bias in reasonable estimates
-section: biased-accounting-estimates
-
-Estimates all reasonable: what could still suggest bias?
-
-???
-
-A **pattern**: the estimates all lean the same way, for example always toward higher income.
-
-Bias often shows up in the estimates taken together rather than in any single one.
-
 ## unusual-transaction-signs
 title: Warning signs in unusual transactions
 section: significant-unusual-transactions
@@ -168,18 +156,6 @@ Pretax income misstated how, each year?
 - **Year 2: understated by \$60,000**
 
 The error reverses over the two years, but each year's statements are misstated. Examining payments made after year-end is a way to find it.
-
-## side-agreements
-title: Side agreements with customers
-section: other-override-techniques
-
-Finding a customer's secret side agreement
-
-???
-
-By going **outside the entity**: confirming the terms of significant sales directly with customers, **including the absence of side agreements**. Asking people outside accounting, such as sales staff, about unusual terms also helps.
-
-The entity's own records will not show it, because keeping it out of them is the point.
 
 ## three-required-procedures
 title: Required procedures for override risk
@@ -266,7 +242,7 @@ Retrospective review of estimates
 
 ???
 
-The judgments and assumptions behind **last year's significant estimates** with **how things actually turned out**.
+Comparing the judgments and assumptions behind **last year's significant estimates** with **how things actually turned out**.
 
 The auditor is looking for a **pattern** that suggests management is shading its current estimates too.
 
@@ -311,6 +287,18 @@ Bear's unusual plant sale for a note: three procedures besides inquiry
 
 A sale to a buyer that has no way to pay may have no economic substance.
 
+## signs-of-higher-override-risk
+title: Signs of higher override risk
+section: effect-on-the-overall-audit-strategy
+
+Override risk higher than usual: three causes
+
+???
+
+1. **New management**
+2. Intense **pressure to meet targets**
+3. **Weak oversight** by the board
+
 ## heightened-override-response
 title: Response to heightened override risk
 section: effect-on-the-overall-audit-strategy
@@ -319,16 +307,20 @@ Higher override risk: effect on procedures
 
 ???
 
-- **Nature:** more evidence from independent outside sources, and more unpredictability
+- **Nature:** more evidence from independent outside sources, less reliance on controls, more unpredictability
 - **Timing:** more work at or near year-end, and some without notice
 - **Extent:** larger samples and wider journal entry testing
 
-## reliance-when-override-is-likely
-title: Relying on controls open to override
-section: effect-on-the-overall-audit-strategy
+## fraud-documentation
+title: Documenting the fraud response
+section: documenting-the-response
 
-Controls vulnerable to override: auditor's approach
+Fraud: five things to document
 
 ???
 
-The auditor may **rely less on those controls** and take a **more substantive approach**.
+1. Decisions from the **team discussion**
+2. The **fraud risks**, including management override
+3. The **responses**, linked to those risks
+4. The **results**, including how journal entries were selected
+5. **Communications** about fraud

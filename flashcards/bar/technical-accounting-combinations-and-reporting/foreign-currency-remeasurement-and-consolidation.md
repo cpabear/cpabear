@@ -140,40 +140,6 @@ Write-down?
 
 There would be no write-down in the local currency.
 
-## remeasuring-payables-and-prepaids
-title: Remeasuring payables and prepaid insurance
-section: remeasurement-the-temporal-method
-
-Remeasurement rate: accounts payable vs. prepaid insurance
-
-???
-
-- **Accounts payable: current rate.** They are monetary.
-- **Prepaid insurance: historical rate** when the premium was paid. A prepaid expense is nonmonetary.
-
-## remeasuring-equipment
-title: Remeasuring equipment and its depreciation
-section: remeasurement-the-temporal-method
-
-Remeasurement rate: equipment and its depreciation
-
-???
-
-**Both at the historical rate** when the equipment was bought. Depreciation follows its asset, not this year's average rate.
-
-## wrong-method-for-euro-subsidiary
-title: Errors in converting a euro subsidiary
-section: remeasurement-the-temporal-method
-
-Euro functional currency, inventory at historical rate, plug in income: two errors?
-
-???
-
-1. All assets and liabilities, including inventory and equipment, take the **current rate**.
-2. The balancing figure is a translation adjustment, reported in **OCI**.
-
-The accountant used the temporal method instead of translation.
-
 ## highly-inflationary-definition
 title: Highly inflationary economy
 section: highly-inflationary-economies
@@ -219,18 +185,6 @@ Economy turns highly inflationary: CTA and nonmonetary assets
 
 The change is applied prospectively.
 
-## inflation-overrides-indicators
-title: Indicators vs. high inflation
-section: highly-inflationary-economies
-
-Indicators favor local currency. Three years' inflation: 20%, 25%, 40%.
-
-Method to convert into dollars?
-
-???
-
-**Remeasurement**, with the gain or loss in net income. Cumulative inflation is 1.20 × 1.25 × 1.40 - 1 = 110%, so the economy is highly inflationary, which overrides the indicators.
-
 ## two-step-conversion
 title: Third-currency subsidiary
 section: two-steps-local-to-functional-to-reporting-currency
@@ -257,16 +211,6 @@ Consolidating a foreign subsidiary: five steps
 3. **Translate** into the reporting currency, if it differs.
 4. **Combine and eliminate** in dollars.
 5. **Attribute** net income and OCI to the parent and the NCI.
-
-## foreign-fair-value-adjustments
-title: Fair value adjustments for foreign subsidiaries
-section: translation-in-the-consolidation-process
-
-Foreign goodwill and fair value adjustments: added before or after translation?
-
-???
-
-**Before**, in the subsidiary's own currency. They are its assets and liabilities, so they are then translated at the current rate like the rest.
 
 ## foreign-goodwill
 title: Goodwill of a foreign subsidiary
@@ -320,13 +264,3 @@ Translation adjustment?
 
 - Net assets acquired: €500,000 × \$0.05 = \$25,000
 - Income since October 1: €20,000 × \$0.03 = \$600
-
-## starting-point-for-cta
-title: CTA after a midyear acquisition
-section: a-subsidiary-acquired-during-the-year
-
-Foreign subsidiary bought midyear: starting CTA
-
-???
-
-The CTA starts at **zero on the acquisition date**, and only income earned **after the acquisition** counts, at the average rate for that part of the year.

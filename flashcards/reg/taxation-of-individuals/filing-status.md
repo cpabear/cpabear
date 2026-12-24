@@ -79,6 +79,16 @@ Best status, Years 1 through 4?
 
 The year of death is a joint return year. Qualifying surviving spouse status covers only the two years after it.
 
+## widowed-no-children
+title: Widowed with no children
+section: common-exam-scenarios-and-traps
+
+Spouse died last year, no children, not remarried: filing status this year?
+
+???
+
+**Single.** Qualifying surviving spouse status requires a dependent child or stepchild in the home all year. The joint return was only for the year of death.
+
 ## qss-vs-hoh-person
 title: Qualifying person, QSS vs. HOH
 section: 2-qualifying-surviving-spouse-qss
@@ -150,6 +160,17 @@ Married with a dependent child, spouse left July 20: head of household?
 
 The taxpayer files as married filing separately, or jointly if both spouses agree.
 
+## reasons-to-file-separately
+title: Why file separately
+section: 5-married-filing-separately-mfs
+
+Married filing separately: two reasons to choose it
+
+???
+
+1. To avoid **joint liability** for the other spouse's tax.
+2. To use **large medical expenses**: the 7.5% floor is lower on one spouse's own AGI.
+
 ## mfs-lost-credits
 title: Credits lost by filing separately
 section: 5-married-filing-separately-mfs
@@ -184,6 +205,18 @@ Deadline to switch returns: separate to joint vs. joint to separate
 
 - **Separate to joint:** within **3 years after the original due date**, not counting extensions. The window closes early in some cases, such as a Tax Court petition for the year.
 - **Joint to separate:** not after the **due date** of the return. The one exception is for a decedent's personal representative.
+
+## rules-for-every-dependent
+title: Tests for every dependent
+section: dependents
+
+Dependents: three rules for qualifying children and relatives alike
+
+???
+
+1. The dependent files **no joint return**, except only to claim a refund.
+2. The dependent is a U.S. **citizen, national, or resident**, or a resident of Canada or Mexico.
+3. The taxpayer is **not someone else's dependent**.
 
 ## cares-tests
 title: Qualifying child tests
@@ -274,6 +307,18 @@ Qualifying relative: four tests
 3. **Gross income** below the exemption amount.
 4. **Support:** the taxpayer provides more than half.
 
+## relatives-outside-the-home
+title: Relatives who may live elsewhere
+section: qualifying-relative
+
+Qualifying relative living elsewhere: aunt, mother-in-law, cousin, friend?
+
+???
+
+**The aunt and the mother-in-law.** They are listed relatives, like parents, siblings, uncles, nieces, and nephews.
+
+A cousin or a friend must live with the taxpayer **all year** as a member of the household.
+
 ## multiple-support-agreement
 title: Multiple support agreement
 section: qualifying-relative
@@ -297,6 +342,18 @@ Qualifying relative income test passed?
 ???
 
 **No.** Rent counts at its **gross receipts**, \$7,000, before any expenses, and his gross income must be less than \$5,300.
+
+## adult-child-with-income
+title: Working adult child at home
+section: the-gross-income-test
+
+Son, 26, not a student, earns \$50,000 and lives with a parent: parent's dependent?
+
+???
+
+**No.** He is too old to be a qualifying child, and his gross income is far too high for a qualifying relative.
+
+A qualifying child has no gross income test, but a qualifying relative does.
 
 ## income-ignored-for-relative
 title: Income the relative test ignores
@@ -323,6 +380,16 @@ Mira's share of support?
 ???
 
 **\$12,000 of \$17,000**, more than half. Lodging counts at its **fair rental value**, not at what it costs Mira.
+
+## student-scholarship-support
+title: Scholarships and the support test
+section: what-counts-as-support
+
+Child who is a full-time student: does a scholarship count as self-support?
+
+???
+
+**No.** A scholarship is left out of the support test entirely, so even a large one does not make the taxpayer's child self-supporting.
 
 ## items-that-are-not-support
 title: Sorting support items

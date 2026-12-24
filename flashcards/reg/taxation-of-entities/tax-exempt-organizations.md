@@ -2,6 +2,18 @@
 chapter: reg-tax-exempt-organizations
 ---
 
+## charity-exempt-purposes
+title: Purposes of a §501(c)(3) organization
+section: exempt-purposes
+
+§501(c)(3): exempt purposes
+
+???
+
+Religious, charitable, scientific, literary, or educational purposes, testing for public safety, fostering amateur sports competition, or preventing cruelty to children or animals.
+
+No part of its net earnings may benefit a private individual.
+
 ## campaigns-vs-lobbying
 title: Charity campaigning vs. lobbying
 section: key-characteristics
@@ -56,6 +68,20 @@ Public charity vs. private foundation
 - **Public charity:** broad support from the public or government, or direct charitable activity (churches, schools, hospitals).
 - **Private foundation:** funded by one individual, family, or company, and mainly **makes grants** to other organizations.
 
+## foundation-restrictions
+title: Rules only for private foundations
+section: private-foundations
+
+Private foundation: three rules a public charity escapes
+
+???
+
+1. An **excise tax on net investment income**.
+2. A **minimum distribution** each year, about 5% of investment assets.
+3. Strict **self-dealing** rules on transactions with substantial contributors, managers, and their families.
+
+Its donors face lower deduction limits too.
+
 ## donor-advised-fund-deduction
 title: Timing of a donor-advised fund gift
 section: donor-advised-funds
@@ -66,86 +92,9 @@ Deductible when?
 
 ???
 
-In **Year 1**, when the gift is complete, under the **higher limits for public charities**, because the sponsoring organization that holds the fund is a public charity.
+In **Year 1**, when the gift is complete, under the higher limits for gifts to public charities.
 
-A gift to a donor-advised fund does not count toward the deduction for taxpayers who take the standard deduction.
-
-## donor-advised-fund-control
-title: Control of a donor-advised fund
-section: donor-advised-funds
-
-Donor-advised fund: who controls the assets?
-
-???
-
-The **sponsoring organization** owns and controls the assets. The donor keeps only the right to **advise** on which charities get grants and when.
-
-A donor who wants to direct the grants needs a private foundation.
-
-## foundation-tax-and-distribution
-title: Foundation excise tax and distributions
-section: private-foundations
-
-Private nonoperating foundation: assets \$10,000,000, net investment income \$400,000.
-
-Excise tax? Distribution?
-
-???
-
-- **Excise tax:** 1.39% × \$400,000 = **\$5,560**.
-- **Minimum distribution:** about 5% × \$10,000,000 = **\$500,000** for charitable purposes.
-
-## self-dealing
-title: Self-dealing with a foundation
-section: private-foundations
-
-Private foundation self-dealing: with whom
-
-???
-
-**Disqualified persons:** substantial contributors, the foundation's managers, and their families.
-
-A public charity is not subject to these strict self-dealing rules.
-
-## donor-agi-limits
-title: AGI limits by kind of charity
-section: private-foundations
-
-Donor AGI limits: public charity vs. nonoperating foundation
-
-???
-
-| Gift | Public charity | Nonoperating foundation |
-|---|---:|---:|
-| Cash | 60% | 30% |
-| Capital gain property | 30% | 20% |
-
-## foundation-gift-computation
-title: Cash gift to a family foundation
-section: private-foundations
-
-AGI \$500,000, \$200,000 of cash to a private nonoperating foundation. Ignore the 0.5% floor.
-
-Deductible now, and the rest?
-
-???
-
-**\$150,000**, or 30% of AGI. The other \$50,000 carries forward **5 years**.
-
-At a public charity, the 60% limit would have allowed all \$200,000 this year, before the floor.
-
-## appreciated-land-gift
-title: Appreciated land given to a foundation
-section: private-operating-foundations
-
-Land held ten years (basis \$30,000, FMV \$90,000) to a private foundation.
-
-Deductible: nonoperating vs. operating?
-
-???
-
-- **Nonoperating:** \$30,000. Appreciated property other than publicly traded stock is generally deductible only at **basis**.
-- **Operating:** \$90,000, the **fair market value**, under the same rules as a gift to a public charity.
+The sponsoring organization, a public charity, owns the assets. The donor keeps only the right to **advise** on the grants.
 
 ## private-operating-foundation
 title: Private operating foundation
@@ -155,23 +104,9 @@ Private operating foundation
 
 ???
 
-It must spend **substantially all (85%)** of its adjusted net income, or of its minimum investment return if less, directly on running its own charitable programs, and meet an assets, endowment, or support test.
+A private foundation that **runs its own charitable programs**, such as a museum, rather than making grants. It must spend **substantially all (85%)** of its adjusted net income, or of its minimum investment return if less, on them.
 
-It escapes the **minimum distribution** requirement. Most other rules, such as self-dealing, still apply.
-
-## excess-compensation-tax
-title: Excess compensation excise tax
-section: excise-taxes-on-large-organizations
-
-Exempt organization pays its president \$1,400,000 in 2026, none of it for medical services.
-
-Excise tax?
-
-???
-
-**\$84,000**, or 21% of the \$400,000 above \$1,000,000. From 2026, a covered employee is **any** current employee, not only the five highest paid.
-
-Pay to a licensed medical professional for medical services does not count.
+It escapes the minimum distribution requirement, and its donors get the public charity limits.
 
 ## types-of-501c-organizations
 title: Matching organizations to their type
@@ -181,10 +116,12 @@ section: other-section-501c-organizations
 
 ???
 
-- **(c)(4):** the social welfare advocacy group (civic leagues)
-- **(c)(5):** the labor union (also agricultural and horticultural)
-- **(c)(6):** the chamber of commerce (business leagues)
-- **(c)(7):** the country club (social and recreational clubs)
+- **(c)(4):** civic leagues and social welfare organizations
+- **(c)(5):** labor, agricultural, and horticultural organizations
+- **(c)(6):** business leagues, such as chambers of commerce
+- **(c)(7):** social and recreational clubs, such as country clubs
+
+Gifts to them are generally not deductible as charitable contributions.
 
 ## social-welfare-lobbying
 title: Lobbying by a social welfare group
@@ -237,17 +174,3 @@ What is taxed? Gifts deductible?
 **Only the \$2,000 of interest**, at the highest corporate rate. Contributions, dues, and political fundraising proceeds are exempt function income.
 
 The donors **cannot deduct** their contributions, but the gifts are not subject to gift tax.
-
-## political-spending-tax
-title: Campaign spending by a business league
-section: political-spending-by-other-exempt-organizations
-
-§501(c)(6) league spends \$30,000 on a candidate; net investment income \$45,000.
-
-Tax on the spending?
-
-???
-
-**\$6,300.** It includes the **lesser** of its political expenditures or its net investment income, \$30,000, taxed at 21%. It keeps its exemption.
-
-Lobbying for or against legislation is not a political expenditure for this purpose.

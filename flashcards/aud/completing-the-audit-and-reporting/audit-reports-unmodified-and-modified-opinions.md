@@ -12,16 +12,6 @@ Unmodified opinion: what it says about the statements
 
 That they **present fairly, in all material respects**, the entity's financial position, results of operations, and cash flows in accordance with the applicable financial reporting framework.
 
-## clean-opinion-limits
-title: Limits of a clean opinion
-section: the-unmodified-opinion
-
-Unmodified opinion: does it mean error-free statements?
-
-???
-
-**No.** It says they are fairly presented in all **material** respects, based on **reasonable** assurance, which is a high level of assurance but not a guarantee.
-
 ## nonissuer-report-order
 title: Order of a nonissuer's report
 section: the-nonissuer-report
@@ -144,52 +134,16 @@ Reporting each CAM: four requirements
 3. Describe how it was addressed in the audit.
 4. Refer to the relevant accounts or disclosures.
 
-## cam-documentation
-title: Documenting CAM decisions
-section: cam-wording-and-documentation
-
-Eight audit committee matters, five on material accounts, two CAMs: number to document
-
-???
-
-**Five.** For every matter that relates to material accounts or disclosures, the auditor documents whether it is a CAM and why.
-
-The other three relate only to immaterial accounts and need no such documentation.
-
-## kam-definition
-title: Definition of a key audit matter
+## cams-vs-kams
+title: CAMs vs. KAMs
 section: key-audit-matters-nonissuers
 
-Key audit matters (KAMs)
+Critical vs. key audit matters: when reported
 
 ???
 
-They are the matters that, in the auditor's professional judgment, were of **most significance** in the audit of the current period, selected from the matters communicated with those charged with governance.
-
-## kam-when-reported
-title: When KAMs are reported
-section: key-audit-matters-nonissuers
-
-When a nonissuer's report includes KAMs
-
-???
-
-Only when the auditor is **engaged to report them**, or when law or regulation requires it. CAMs, the issuer counterpart, are required for most issuer audits.
-
-If the auditor is engaged to report KAMs and concludes there are none, the report says so.
-
-## kam-reported-elsewhere
-title: KAMs described in other sections
-section: key-audit-matters-nonissuers
-
-KAMs described outside the KAM section: two kinds
-
-???
-
-1. A matter that causes a **qualified opinion** (described in Basis for Qualified Opinion).
-2. **Substantial doubt** about going concern (described in the going concern section).
-
-The key audit matters section refers to each.
+- **CAMs (issuer):** required for most issuer audits.
+- **KAMs (nonissuer):** only if the auditor is **engaged to report them**, or law or regulation requires it. They are the matters of **most significance** in the audit, chosen from those communicated to governance.
 
 ## cams-kams-modified-opinions
 title: CAMs and KAMs with modified opinions
@@ -229,15 +183,17 @@ Pervasive effect on the statements: three meanings
 2. It is confined, but represents a **substantial portion** of the financial statements.
 3. For a disclosure, it is **fundamental to users' understanding** of the statements.
 
-## confined-misstatement-opinion
-title: Opinion for a confined misstatement
-section: when-the-statements-are-misstated
+## opinion-by-scenario
+title: Choosing an opinion in three cases
+section: modified-opinions
 
-Material but confined misstatement: opinion
+Opinion? Leases wrongly expensed; inventory alone unverifiable; most balances unverifiable
 
 ???
 
-**Qualified.** The statements are fairly presented except for the effects of this matter. An adverse opinion is for misstatements so material and widespread that the statements as a whole are misleading.
+- **Leases expensed: qualified.** The misstatement is material but confined to identifiable accounts.
+- **Inventory alone: qualified.** The scope limitation is material but not pervasive.
+- **Most balances: disclaimer.** The possible effects are pervasive.
 
 ## lost-records-opinion
 title: Opinion when most records are lost
@@ -263,17 +219,19 @@ Nonissuer bars confirmations: three steps before opinion
 
 If the possible effects are then material and pervasive, the auditor disclaims an opinion or, where practicable, withdraws.
 
-## limitation-before-acceptance
-title: Limitation known before acceptance
-section: limitations-known-before-acceptance
+## opinion-wording
+title: Key wording by opinion
+section: how-the-report-changes
 
-Nonissuer's terms limit audit scope: when to decline
+Key opinion wording: qualified, adverse, disclaimer
 
 ???
 
-When the auditor believes the limitation will result in a **disclaimer** of opinion on the statements as a whole, unless law or regulation requires the auditor to accept.
+- **Qualified:** "**except for** the effects of the matter described," the statements "present fairly"
+- **Adverse:** the statements "**do not present fairly**"
+- **Disclaimer:** "we **do not express an opinion**"
 
-A limitation that would lead only to a qualified opinion does not bar acceptance under this rule.
+A nonissuer's report gives the reason in a section such as "Basis for Adverse Opinion."
 
 ## quantifying-write-down
 title: Effects of a missing write-down
@@ -291,16 +249,6 @@ Income effects to report in the basis section?
 
 If quantifying the effects is impracticable, the section says so.
 
-## other-matters-with-adverse
-title: Other matters behind an adverse opinion
-section: describing-the-matter-in-the-basis-section
-
-Adverse opinion: describe other modifying matters too?
-
-???
-
-**Yes.** Even with an adverse opinion or a disclaimer, the basis section describes any other matters the auditor knows of that would have required a modification, and their effects.
-
 ## expected-modification-communication
 title: Warning of a modified opinion
 section: communicating-an-expected-modification
@@ -309,7 +257,7 @@ Nonissuer, modified opinion expected: what to tell governance
 
 ???
 
-**Before the report is issued**, it describes the circumstances that led to the expected modification and the proposed wording.
+**Before the report is issued**, the circumstances that led to the expected modification and the proposed wording.
 
 They may respond with more information or have the misstatement corrected, but they have no veto over the report.
 

@@ -2,6 +2,18 @@
 chapter: far-commitments-and-warranties
 ---
 
+## commitment-vs-liability
+title: Commitment vs. liability
+section: commitments
+
+Signed purchase contract, nothing delivered or paid: liability or commitment?
+
+???
+
+**A commitment.** Neither side has performed, so nothing is recorded, and a material commitment is **disclosed**.
+
+Two things do get recorded: a **deposit** paid (an asset) and an **expected loss** on a firm purchase commitment.
+
 ## capital-commitment
 title: Capital commitment
 section: commitments
@@ -101,29 +113,17 @@ Cr. Cash[a] 120,000
 
 The cameras go into inventory at the \$9 price used to measure the loss.
 
-## assurance-vs-service-warranty
-title: Assurance vs. service warranty
-section: warranties
-
-Assurance-type vs. service-type warranty: definitions
-
-???
-
-**Assurance-type:** it promises only that the product works as intended.
-
-**Service-type:** it is sold separately, or it provides a service beyond that assurance.
-
 ## accounting-by-warranty-type
-title: Accounting by warranty type
+title: Two types of warranty
 section: warranties
 
 Assurance-type vs. service-type warranty: accounting
 
 ???
 
-**Assurance-type:** accrue its expected cost as an expense at the sale.
+**Assurance-type** (the product works as intended): accrue its expected cost as an expense at the sale.
 
-**Service-type:** it is a separate performance obligation, so defer part of the price and recognize it as revenue over the coverage period.
+**Service-type** (sold separately, or a service beyond that): a separate performance obligation. Defer part of the price and recognize it as revenue over the coverage period.
 
 ## assurance-warranty-accrual
 title: Assurance warranty accrual
@@ -143,6 +143,38 @@ Cr. Warranty liability[l] 8,000
 ```
 
 The expense belongs to the period of the sale, not the period of the repairs.
+
+## warranty-claim-entry
+title: Entry for a warranty claim
+section: warranties
+
+\$2,400 of repairs in Year 2 on units sold in Year 1 with an assurance warranty: \$1,600 parts, \$800 wages.
+
+Entry?
+
+???
+
+```journal
+Dr. Warranty liability[l] 2,400
+Cr. Parts inventory[a] 1,600
+Cr. Wages payable[l] 800
+```
+
+There is no expense in Year 2. It was recognized in Year 1, with the sales.
+
+## warranty-two-year-liability
+title: Warranty liability in the first year
+section: warranties
+
+First-year sales \$1,000,000. Warranty costs expected: 2% in the year of sale, 4% in the next. \$15,000 spent so far.
+
+Year-end liability?
+
+???
+
+**\$45,000**: \$1,000,000 × 6% = \$60,000 of expense, less \$15,000 spent.
+
+The whole 6% is expensed in the year of sale, not only the 2% expected in that year.
 
 ## warranty-rollforward
 title: Warranty rollforward
@@ -204,16 +236,6 @@ Revenue at delivery?
 **\$4,500**, which is \$5,400 × 5,000/6,000. The other \$900 is deferred and recognized over the two years of maintenance.
 
 The maintenance is a separate performance obligation even though the customer pays nothing extra for it.
-
-## inseparable-warranty
-title: Inseparable warranty
-section: service-type-coverage-included-in-the-price
-
-Inseparable assurance and service warranty: accounting
-
-???
-
-As **one performance obligation**. It defers part of the price for the whole warranty instead of accruing the cost of the assurance part.
 
 ## premium-offer-liability
 title: Premium offer liability
@@ -284,27 +306,3 @@ Lawyer cannot evaluate a claim: accrue, disclose, or neither?
 ???
 
 **Disclose**, and say that an estimate cannot be made. The lawyer's words do not mean the loss is probable, so nothing is accrued, but they do not mean it is remote either.
-
-## counsel-silent-on-likelihood
-title: Large claim, no opinion from counsel
-section: reviewing-supporting-documentation
-
-Lawyer cannot evaluate a claim of up to \$2,000,000 and never called a loss probable.
-
-Can the notes leave it out?
-
-???
-
-**No.** Nothing suggests the chance of loss is remote, so a loss is at least reasonably possible.
-
-The company discloses the claim and says that an estimate cannot be made. It may cite the amount claimed.
-
-## counsel-response-and-audit-scope
-title: Counsel's response and audit scope
-section: reviewing-supporting-documentation
-
-Lawyer cannot evaluate a claim: audit scope limitation?
-
-???
-
-**No.** It is an **inherent uncertainty** in the claim, not a limit on the audit.

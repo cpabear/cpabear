@@ -16,6 +16,40 @@ Change management: five things true of every change
 4. **Segregated:** the person who writes it does not approve it or move it into production.
 5. **Reversible:** a failed change can be rolled back.
 
+## sdlc-phases
+title: System development life cycle
+section: purpose-of-change-management
+
+System development life cycle (SDLC): phases in order
+
+???
+
+1. Plan
+2. Analyze (gather requirements)
+3. Design
+4. Develop or acquire
+5. Test
+6. Implement
+7. Maintain
+
+Each later change to the system makes a small trip through the same phases.
+
+## risks-of-poor-change-control
+title: Risks of weak change management
+section: purpose-of-change-management
+
+Risk of a change that is (a) unauthorized, (b) untested, (c) undocumented
+
+???
+
+(a) It can slip in **malicious code or errors**.
+
+(b) It can **corrupt data** or break something else.
+
+(c) Problems become **impossible to trace**.
+
+The risks apply to hardware as much as to software.
+
 ## one-person-change
 title: Change handled by one person
 section: purpose-of-change-management
@@ -25,6 +59,40 @@ One person develops, approves, and deploys a change: deficiency?
 ???
 
 A **segregation of duties** deficiency. One person could put an **unauthorized or untested change** into production, so different people should develop, approve, and deploy it.
+
+## change-tools
+title: Change management tools
+section: tools-and-documentation
+
+Which change tool?
+
+(a) Records approvals
+
+(b) Brings back old code
+
+(c) Compiles and deploys
+
+???
+
+(a) **Change tracking (ticketing) system:** each request, its approvals, and its status.
+
+(b) **Version control system:** every version of the source code.
+
+(c) **Build automation tool.**
+
+Test libraries store test cases, and monitoring tools watch the system after a change.
+
+## change-documents
+title: Change management documents
+section: tools-and-documentation
+
+System component inventory vs. change request vs. rollback procedures
+
+???
+
+- **System component inventory:** a complete list of the hardware, software, and configuration items in the environment.
+- **Change request:** what is proposed, why, its risk, and the approvals needed.
+- **Rollback procedures:** steps for reversing a change that causes problems.
 
 ## baseline-configuration
 title: Baseline configuration
@@ -61,16 +129,6 @@ Three change environments, in order
 3. **Production:** the live system the business uses.
 
 Someone other than the developer performs the promotion to production.
-
-## developer-production-access
-title: Developer access to production
-section: environments
-
-Developers can update the live system: deficiency and fix
-
-???
-
-A **segregation of duties** deficiency. Remove the developers' access to production and have a separate person or team promote approved changes.
 
 ## production-data-in-testing
 title: Production data in test environments
@@ -173,19 +231,6 @@ Post-implementation review: when, and what it asks
 
 **A few months after go-live.** It asks whether the new system meets the objectives in its business case, whether its controls work as designed, and what the project can teach the next one.
 
-## converting-a-payroll-system
-title: Replacing a payroll system
-section: system-conversion-approaches
-
-Bear's lowest-risk payroll conversion: approach, two protections
-
-???
-
-**Parallel conversion.** Running both systems side by side:
-
-1. Lets Bear **compare results** before retiring the old system.
-2. Keeps a **fallback** if the new one fails.
-
 ## patch-steps
 title: Patch management steps
 section: patch-management
@@ -209,17 +254,6 @@ Critical patch would break a needed application: response?
 ???
 
 A documented **exception**, approved by the system's business owner or another manager with authority to accept the risk, plus **compensating controls** that reduce the exposure, such as isolating the system on its own network segment.
-
-## patch-exception-expiry
-title: Keeping a patch exception temporary
-section: when-a-patch-cannot-be-applied
-
-Patch exception: two things that keep it temporary
-
-???
-
-1. An **expiration date**, when the exception is reviewed again.
-2. A **plan** to patch, upgrade, or replace the system.
 
 ## emergency-change-requirements
 title: Emergency change follow-up
@@ -273,19 +307,7 @@ Change advisory board (CAB)
 
 ???
 
-**Higher-risk normal changes.** The board, drawn from IT and the business areas affected, weighs the change's risk, timing, and effect on other systems before it is authorized.
-
-## standard-change-exception
-title: Standard change with no approval
-section: standard-changes
-
-"Standard" change, no individual approval: when is it acceptable?
-
-???
-
-When its type is in the **approved catalog** of standard changes and its **documented procedure was followed**.
-
-It is an exception if the change did not qualify, such as a change to a payment approval threshold logged as standard to avoid review.
+A group drawn from IT and the business areas affected that reviews **higher-risk normal changes**. It weighs each change's risk, timing, and effect on other systems before it is authorized.
 
 ## configuration-parameter-controls
 title: Controls over configuration settings
@@ -332,6 +354,31 @@ Why compare settings with the baseline after an upgrade?
 
 An upgrade can **add new settings** with default values or **reset existing ones**.
 
+## testing-change-policies
+title: Testing change control policies
+section: testing-change-control-policies
+
+Change control policies: questions on code review, duties, and access
+
+???
+
+- **Code review:** does someone **other than the developer** review the code?
+- **Segregation of duties:** does a different person approve and deploy the change?
+- **Access:** can only authorized people change production?
+
+Test also for acceptance criteria, authorization, test results, and logging.
+
+## ci-vs-cd
+title: CI vs. CD
+section: continuous-integration-and-continuous-deployment-cicd
+
+Continuous integration (CI) vs. continuous deployment (CD)
+
+???
+
+- **CI:** developers merge code into a shared repository **frequently**, and each merge triggers **automated builds and tests**.
+- **CD:** code that passes the tests is **released to production automatically**.
+
 ## cicd-authorization
 title: Authorization under continuous deployment
 section: continuous-integration-and-continuous-deployment-cicd
@@ -368,14 +415,3 @@ Sole IT employee lists own changes for review: why inadequate?
 The list shows **only the changes that person chose to include**. The report must come from the system's own log, which IT cannot alter without that being recorded.
 
 Someone outside IT should then match every logged change to an approved request and document the review.
-
-## unit-tests-only-pipeline
-title: Error that reached month-end close
-section: continuous-integration-and-continuous-deployment-cicd
-
-CI/CD, unit tests only, unreviewed change goes live: two weaknesses
-
-???
-
-1. **Inadequate testing.** Unit tests check components in isolation. Integration, system, or acceptance testing is designed to catch such an error.
-2. **No independent authorization** before the change reached production.

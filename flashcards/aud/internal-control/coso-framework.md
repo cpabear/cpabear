@@ -52,18 +52,6 @@ External auditor: part of the client's internal control?
 
 The auditor's procedures support an opinion on the financial statements. They do not operate as one of the client's controls.
 
-## auditor-finds-misstatement
-title: Misstatement found by the auditor
-section: who-is-responsible-for-internal-control
-
-Auditor finds Koala's material misstatement: meaning for controls?
-
-???
-
-It reveals a deficiency, and a material misstatement that the client's own controls missed is an **indicator of a material weakness**.
-
-The correction fixes the statements, not the control.
-
 ## framework-layers
 title: Layers of the framework
 section: how-the-framework-is-built
@@ -93,6 +81,19 @@ Five components of internal control
 - **I**nformation and communication
 - **M**onitoring activities
 - Control **E**nvironment
+
+## sort-components
+title: Naming the component
+section: how-the-framework-is-built
+
+COSO component: code of conduct, bank reconciliation, fraud hotline, internal audit tests
+
+???
+
+- Code of conduct: **control environment**
+- Bank reconciliation: **control activities**
+- Anonymous hotline: **information and communication**
+- Internal audit's tests of controls: **monitoring activities**
 
 ## effective-internal-control
 title: Effective internal control
@@ -163,10 +164,10 @@ COSO risk response: exit market, insure, two signatures, tolerate petty cash gap
 
 ???
 
-- Leaving the market: **avoid**
-- Flood insurance: **share** (as are outsourcing and hedging)
-- Two signatures: **reduce**, usually through control activities
-- Petty cash differences: **accept**
+- Exiting the market: **avoid**
+- Buying insurance: **share** (as are outsourcing and hedging)
+- Requiring two signatures: **reduce**, usually through control activities
+- Tolerating small petty cash differences: **accept**
 
 ## analyzing-a-risk
 title: Analyzing an identified risk
@@ -180,15 +181,17 @@ How **likely** it is to occur, and how large its **impact** would be.
 
 A risk that is both unlikely and small may deserve no action at all. One that is likely and large calls for a strong response.
 
-## technology-controls-component
-title: Component for general technology controls
+## control-activities-principles
+title: Principles of control activities
 section: control-activities
 
-COSO component that includes general IT controls
+COSO control activities: three principles
 
 ???
 
-**Control activities.** The other two principles are selecting and developing control activities that mitigate risks to acceptable levels, and deploying them through **policies** (what is expected) and **procedures** (which put the policies into action).
+1. Select and develop **control activities** that reduce risks to acceptable levels.
+2. Select and develop **general controls over technology**.
+3. Deploy them through **policies** (what is expected) and **procedures** (how it is done).
 
 ## physical-vs-logical
 title: Physical vs. logical access controls
@@ -226,6 +229,17 @@ One employee deposits and records checks: functions combined?
 **Custody** (handling and depositing the checks) and **recordkeeping** (recording the receipts).
 
 The employee could take a payment and hide it in the records.
+
+## more-incompatible-duties
+title: Two more duty conflicts
+section: segregation-of-duties
+
+Duties combined: buyer who receives goods, clerk who records and pays invoices
+
+???
+
+- Approves purchases and receives the goods: **authorization and custody**
+- Records invoices and releases the payments: **recordkeeping and custody**
 
 ## compensating-controls
 title: Too few people to separate duties
@@ -273,6 +287,31 @@ COSO component? Producing an exception report, fixing errors, judging controls
 - Producing the report: **information and communication**
 - Finding and correcting errors: **control activities**
 - Judging whether controls work: **monitoring activities**
+
+## information-principles
+title: Principles of information and communication
+section: information-and-communication
+
+COSO information and communication: three principles
+
+???
+
+1. Obtain or generate and use **relevant, quality information**.
+2. Communicate **internally**, including responsibilities for internal control.
+3. Communicate with **external parties** about matters affecting internal control.
+
+## monitoring-principles
+title: Principles of monitoring
+section: monitoring-activities
+
+COSO monitoring activities: two principles
+
+???
+
+1. Perform **ongoing and/or separate evaluations**.
+2. Evaluate and **communicate deficiencies** on time to those who must correct them, including senior management and the board.
+
+Management then tracks whether the deficiencies are actually corrected.
 
 ## ongoing-vs-separate
 title: Ongoing vs. separate evaluations

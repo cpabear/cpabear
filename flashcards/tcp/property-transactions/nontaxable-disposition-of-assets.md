@@ -58,6 +58,19 @@ Recognized gain, and building's basis?
 
 Check: \$250,000 FMV - \$130,000 deferred gain = \$120,000.
 
+## like-kind-basis-formula
+title: Basis of the new property
+section: gain-recognition-deferral-and-basis
+
+Like-kind exchange: basis of the new property, two ways
+
+???
+
+1. Old property's adjusted basis **- boot received + boot given + gain recognized**
+2. New property's FMV **- deferred gain** (or + deferred loss)
+
+Both give the same number, so use one to check the other.
+
 ## like-kind-loss
 title: Exchange of property at a loss
 section: gain-recognition-deferral-and-basis
@@ -176,18 +189,6 @@ An independent **exchange accommodation titleholder** holds it. Counting from th
 
 - **45 days:** identify in writing the property to be given up.
 - **180 days:** sell that property and have the parked property transferred to the taxpayer.
-
-## replacement-bought-from-relative
-title: Intermediary buying from a relative
-section: related-parties-and-qualified-intermediaries
-
-Deferred exchange, replacement bought from Harper's brother for cash: result?
-
-???
-
-**The exchange fails.** Harper recognizes the whole realized gain in the year of the transfer, and the replacement's basis is its cost.
-
-The related party cashed out, which is the same result as a related party swap followed by a quick sale.
 
 ## exchange-expenses
 title: Exchange expenses
@@ -340,20 +341,6 @@ Conversion gain deferred, replacement falls short: taxed in which year?
 
 **The year the gain was realized**, not the year the replacement fell short. The owner files an amended return for that earlier year.
 
-## replacement-from-related-party
-title: Replacement bought from a related party
-section: replacement-property-from-a-related-party
-
-Involuntary conversion, related-party replacement: three barred taxpayers
-
-???
-
-1. A C corporation
-2. A partnership in which C corporations own more than 50% of the capital or profits
-3. Any other taxpayer whose realized conversion gains for the year total more than \$100,000
-
-The exception is property the related person itself bought from an unrelated person during the replacement period.
-
 ## opportunity-fund-deferral
 title: Qualified opportunity fund deferral
 section: qualified-opportunity-fund-deferral
@@ -367,29 +354,3 @@ Opportunity fund: amount to defer it all, and gain taxed after 5 years?
 **\$200,000 invested** (the gain, not the proceeds), generally within 180 days of the sale.
 
 **\$180,000 taxed**, 5 years after the investment. Holding for 5 years adds basis equal to 10% of the deferred gain (30% for a qualified rural opportunity fund). An earlier sale of the investment triggers the tax sooner.
-
-## destroyed-residence
-title: Destroyed principal residence
-section: a-framework-for-reviewing-transactions
-
-Single owner's home (basis \$100,000) destroyed, insurance \$500,000, full \$250,000 exclusion.
-
-Reinvestment to defer the remaining gain?
-
-???
-
-**\$250,000.** The exclusion applies first, and the proceeds are then reduced by the excluded gain: \$500,000 - \$250,000.
-
-Of the \$400,000 realized gain, \$250,000 is excluded and \$150,000 can be deferred.
-
-## home-acquired-in-exchange
-title: Rental from an exchange turned home
-section: a-framework-for-reviewing-transactions
-
-Like-kind rental turned home: wait for the sale exclusion
-
-???
-
-The home must be sold **more than 5 years after the exchange**.
-
-Even then, gain allocated to periods of nonqualified use, such as the years it was rented before the client moved in, is not excluded.

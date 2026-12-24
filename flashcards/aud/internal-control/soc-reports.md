@@ -6,34 +6,25 @@ chapter: aud-soc-reports
 title: Naming the four parties
 section: why-soc-reports-matter
 
-SOC roles: Koala, processor PayBear, auditor Honeycomb, PayBear's CPA Fir & Birch
+SOC roles: company, its payroll processor, company's auditor, processor's auditor
 
 ???
 
-- Koala Co.: the **user entity**
-- Honeycomb & Hollow: the **user auditor**
-- PayBear Inc.: the **service organization**
-- Fir & Birch CPAs: the **service auditor**
+- Company: the **user entity**
+- Payroll processor: the **service organization**
+- Company's auditor: the **user auditor**
+- Processor's auditor: the **service auditor**
 
 ## degree-of-interaction
-title: Interaction with an investment manager
+title: High vs. low interaction
 section: degree-of-interaction
 
-Panda's discretionary investment manager: degree of interaction
+Interaction with provider: discretionary investment manager vs. payroll processor
 
 ???
 
-**Low.** The manager initiates and records the transactions itself, so Panda may have no practical way to check the work. The controls that matter sit mostly **at the service organization**.
-
-## high-degree-of-interaction
-title: Interaction with a payroll processor
-section: degree-of-interaction
-
-Panda approves payroll changes, checks registers: degree of interaction
-
-???
-
-**High.** Panda authorizes the transactions and can check what comes back, so it can apply **effective controls of its own** over the processing.
+- **Investment manager: low.** It initiates and records the transactions itself, so the controls that matter sit mostly at the service organization.
+- **Payroll processor: high.** The client authorizes the changes and checks the output, so it can apply effective controls of its own.
 
 ## bank-clearing-checks
 title: Bank that clears a company's checks
@@ -87,6 +78,18 @@ SOC 2 vs. SOC 3: users and detail
 - **SOC 2:** restricted to specified parties with sufficient knowledge of the system, and includes the detailed description of tests and results.
 - **SOC 3:** for general use, such as posting on a website, and short, without that detail.
 
+## which-soc-report
+title: Choosing the SOC report
+section: types-of-soc-reports
+
+SOC 1, 2, or 3: statement audit, customer's security review, public website
+
+???
+
+- Audit of the client's financial statements: **SOC 1**
+- Customer's review of the provider's security: **SOC 2**
+- Posting on the provider's website: **SOC 3**
+
 ## soc-2-as-substitute
 title: SOC 2 report in a financial statement audit
 section: types-of-soc-reports
@@ -119,6 +122,21 @@ SOC 1 Type 1: enough for control risk below the maximum?
 **No.** It helps the auditor understand the controls but gives no evidence that they operated.
 
 The auditor needs a **Type 2** report covering an appropriate period, or must perform other tests of those controls.
+
+## using-soc-1-steps
+title: Steps in using the report
+section: using-a-soc-1-report
+
+Using a SOC 1 Type 2 report: six steps
+
+???
+
+1. Understand the **services**.
+2. Evaluate the **service auditor**.
+3. Check that the **controls and period** fit the audit.
+4. Evaluate the **tests and results**.
+5. Address any **gap period**.
+6. Consider **complementary user entity controls**.
 
 ## evaluating-service-auditor
 title: Evaluating the service auditor
@@ -154,6 +172,20 @@ No suitable SOC report: three other ways to get evidence
 2. Have **another auditor** perform them.
 3. Perform more **substantive procedures** on the records the user entity keeps.
 
+## asking-about-the-provider
+title: Asking management about the provider
+section: using-a-soc-1-report
+
+Client uses a service organization: what to ask client management
+
+???
+
+Whether the provider has reported any of these affecting the client's statements:
+
+1. **Fraud**
+2. **Noncompliance** with laws and regulations
+3. **Uncorrected misstatements**
+
 ## gap-period
 title: Measuring the gap period
 section: gap-periods-and-bridge-letters
@@ -166,17 +198,28 @@ SOC 1 Type 2 ends October 31, Year 2; client's year ends December 31: gap period
 
 A longer gap, or heavier reliance on the controls, calls for more evidence.
 
+## gap-period-evidence
+title: Evidence for the gap period
+section: gap-periods-and-bridge-letters
+
+SOC 1 gap period: two ways to cover it
+
+???
+
+1. Ask the service organization about **significant changes**, often answered in a bridge letter.
+2. Perform procedures **at the user entity**, such as testing its own reconciliations of the provider's output.
+
 ## bridge-letter
 title: Bridge letter
 section: gap-periods-and-bridge-letters
 
-Bridge letter
+Bridge letter: who writes it, and its value as evidence
 
 ???
 
-**The service organization's management**, not the service auditor. It states whether the system or its controls have changed significantly since the report period ended.
+**The service organization's management**, not the service auditor. It states whether controls have changed significantly since the SOC report period ended.
 
-It carries **no opinion**, and no one has examined it. The user auditor treats it as **inquiry evidence** and decides what else is needed.
+It carries **no opinion**, so the user auditor treats it as **inquiry evidence** and decides what else is needed.
 
 ## deviations-unmodified-opinion
 title: Deviations with an unmodified opinion
@@ -250,15 +293,17 @@ Evidence about those controls **from another source**, such as the data center's
 The description also identifies **complementary subservice organization controls**: those the processor assumes the data center performs.
 
 ## who-prepares-description
-title: Responsibility for the system description
+title: Who does what in SOC
 section: who-is-responsible-for-what
 
-SOC 1: who prepares the system description?
+SOC 1: who describes the system, gives the opinion, performs CUECs, tests CUECs?
 
 ???
 
-- **Service organization management** prepares the description, identifies the control objectives, and provides a written assertion.
-- **The service auditor** examines the description and controls and gives the opinion.
+- Describes the system and asserts: **service organization management**
+- Gives the opinion: **service auditor**
+- Performs complementary user entity controls (CUECs): **user entity**
+- Tests CUECs it relies on: **user auditor**
 
 ## no-evidence-opinion
 title: No evidence about a significant service
@@ -280,18 +325,6 @@ Can the user auditor's report refer to the service auditor?
 
 ???
 
-**Not in an unmodified opinion**, unless law or regulation requires it. A reference could be misread as dividing responsibility or as a qualification.
+**Not in an unmodified opinion**, unless law or regulation requires it. A user auditor never divides responsibility with a service auditor.
 
-If a reference helps explain a **modified** opinion, the report should state that it does not diminish the user auditor's responsibility.
-
-## service-vs-referred-to-auditor
-title: Service auditor vs. referred-to auditor
-section: effect-on-the-auditors-report
-
-Divide responsibility with: service auditor or component's auditor?
-
-???
-
-**Only the firm that audited the component.** In a group audit, the group auditor may decide to make reference to it as a **referred-to auditor**.
-
-A user auditor never divides responsibility with a service auditor.
+If a reference helps explain a **modified** opinion, the report says that it does not diminish the user auditor's responsibility.

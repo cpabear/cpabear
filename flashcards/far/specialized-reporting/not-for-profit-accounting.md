@@ -2,6 +2,20 @@
 chapter: far-not-for-profit-accounting
 ---
 
+## three-nfp-statements
+title: The three NFP statements
+section: financial-statements-overview
+
+NFP: three required financial statements
+
+???
+
+1. **Statement of financial position** (balance sheet)
+2. **Statement of activities**, which reports the change in net assets
+3. **Statement of cash flows**
+
+An NFP has no owners, so there is no statement of stockholders' equity. It has no other comprehensive income either.
+
 ## expenses-by-function-and-nature
 title: Required analysis of expenses
 section: financial-statements-overview
@@ -11,6 +25,18 @@ NFP expense analysis: two required ways
 ???
 
 By **function** (program services, management and general, fundraising) and by **nature** (salaries, rent, depreciation, supplies), together in one location: the face of the statement of activities, a separate statement, or the notes.
+
+## purpose-of-nfp-position
+title: Purpose of the NFP balance sheet
+section: statement-of-financial-position
+
+NFP statement of financial position: what does it help readers judge?
+
+???
+
+The NFP's **liquidity**, its **financial flexibility**, and the relationship between its assets and liabilities.
+
+Assets appear in order of liquidity or as current and noncurrent.
 
 ## net-asset-classes
 title: Net asset classes
@@ -51,6 +77,18 @@ NFP restriction met in the period of the gift: option
 
 It may elect to report the contribution **directly as without donor restrictions**, skipping the release. The election is an accounting policy, applied consistently and disclosed.
 
+## functional-expense-drill
+title: Sorting expenses by function
+section: program-services-vs-supporting-services
+
+NFP clinic expenses by function: nurses' pay, accountant's pay, donor mailing
+
+???
+
+- **Nurses' pay:** program services
+- **Accountant's pay:** supporting services, management and general
+- **Donor mailing:** supporting services, fundraising
+
 ## joint-cost-criteria
 title: Joint cost criteria
 section: joint-cost-allocation
@@ -63,19 +101,19 @@ NFP joint cost allocation: three criteria
 
 Purpose and content require a call for a specific action that helps accomplish the mission, not just a request for money.
 
-## joint-cost-audience
-title: Mailing to past donors
-section: joint-cost-allocation
+## nfp-cash-flow-sort
+title: Sorting an NFP's cash receipts
+section: statement-of-cash-flows
 
-\$50,000 mailing: 70% fire safety tips, 30% appeal. Sent only to past donors, chosen as likely to give.
+NFP receives: unrestricted gifts \$50,000, service fees \$20,000, endowment gifts \$100,000, investments sold \$30,000.
 
-NFP's program expense?
+Each section's total?
 
 ???
 
-**\$0.** The mailing fails the **audience** criterion, so all \$50,000 is fundraising expense.
-
-The audience could pass only if it were also chosen because it needs, or can act on, the program message.
+- **Operating: \$70,000**, the unrestricted gifts and the fees
+- **Investing: \$30,000**, the investments sold
+- **Financing: \$100,000**, the gifts donors restricted to the endowment
 
 ## long-term-gift-cash-flow
 title: Long-term gift cash flow
@@ -105,6 +143,18 @@ Operating cash flow?
 
 The indirect method starts with the change in **total** net assets. The gains brought in no cash, and the endowment gifts belong in financing activities.
 
+## contribution-vs-exchange
+title: Contribution vs. exchange
+section: exchange-transactions
+
+NFP: contribution vs. exchange transaction
+
+???
+
+**Contribution:** the giver gets **no equal value** in return. ASC 958 applies.
+
+**Exchange:** each side gets about **equal value**, as with tuition or patient fees. ASC 606 applies, and the revenue is without donor restrictions.
+
 ## conditional-promise-test
 title: Conditional promise test
 section: contributions-general-rules
@@ -127,6 +177,20 @@ NFP cost-reimbursement grant: revenue when?
 ???
 
 **As it incurs the allowable costs**, with a receivable for any reimbursement not yet received. Most such grants are conditional contributions, and incurring the costs is the barrier.
+
+## promise-revenue-now
+title: Two promises compared
+section: contributions-general-rules
+
+NFP is promised \$50,000 "for scholarships" and \$80,000 "if you raise a matching \$80,000," not yet raised.
+
+Revenue now?
+
+???
+
+**\$50,000**, with donor restrictions. "For scholarships" is only a **restriction**.
+
+The matching requirement is a **condition**, so the \$80,000 is not revenue until the match is raised.
 
 ## pledge-due-next-year
 title: Pledge due next year
@@ -207,6 +271,25 @@ Cr. Contribution revenue (donated services)[r] 6,000
 
 The service enhances a nonfinancial asset, so the debit goes to the asset, not to an expense. Donated services that build no asset, such as a CPA's accounting work, are debited to expense.
 
+## donated-time-computation
+title: Revenue from donated time
+section: contributed-services
+
+A CPA donates \$8,000 of accounting work an NFP would have bought. Other volunteers serve meals worth \$5,000.
+
+Revenue?
+
+???
+
+**\$8,000**, with an equal expense:
+
+```journal
+Dr. Accounting expense[x] 8,000
+Cr. Contribution revenue (donated services)[r] 8,000
+```
+
+Serving meals takes no specialized skill and builds no asset, so it is not recorded.
+
 ## collection-items
 title: Collection items
 section: contributed-collection-items
@@ -220,6 +303,25 @@ NFP collections not capitalized: three conditions
 3. A policy that sales proceeds buy **other collection items** or pay for the **direct care** of existing collections.
 
 If it does not capitalize them, it records neither an asset nor revenue.
+
+## donated-supplies-entry
+title: Donated supplies
+section: contributed-materials-and-supplies
+
+Donor gives an NFP medical supplies worth \$15,000 that cost the donor \$9,000. None used yet.
+
+Entry?
+
+???
+
+Recorded at **fair value**, not the donor's cost:
+
+```journal
+Dr. Inventory (donated supplies)[a] 15,000
+Cr. Contribution revenue (donated materials)[r] 15,000
+```
+
+The statement of activities shows gifts in kind on a separate line from cash gifts.
 
 ## free-use-of-facilities
 title: Free use of facilities
@@ -320,29 +422,6 @@ Dr. Cash[a] 90,000
 Cr. Liability to hospital[l] 90,000
 ```
 
-## beneficiary-reporting
-title: Beneficiary reporting
-section: transfers-through-intermediaries
-
-Foundation without variance power: beneficiary's reporting
-
-???
-
-- **Interrelated:** an interest in the net assets of the foundation.
-- **Not interrelated:** a receivable (or beneficial interest) and contribution revenue.
-
-## donor-keeps-redirect-right
-title: Donor keeps the right to redirect
-section: other-transfers-that-are-not-contributions
-
-Donor keeps the right to redirect: foundation records what?
-
-???
-
-The cash and an **equal liability**. The donor has not yet given anything away, so neither the foundation nor the charity has a contribution, and the donor keeps an asset.
-
-This is the reverse of variance power, which belongs to the **recipient** and makes the gift its contribution.
-
 ## nfp-investment-return
 title: NFP investment return
 section: investments
@@ -364,20 +443,6 @@ Net asset class for the loss?
 ???
 
 **With donor restrictions**, \$30,000. The endowment is **underwater** because its fair value is below the original gift (or the amount the donor or law requires to be maintained), and it stays in that class anyway.
-
-## tuition-and-scholarships
-title: Tuition and scholarships
-section: industry-notes-colleges-and-health-care
-
-NFP university: tuition \$6,000,000, merit scholarships \$1,000,000, teaching assistant pay \$300,000.
-
-Net tuition revenue and expense?
-
-???
-
-**Net tuition revenue \$5,000,000; expense \$300,000.**
-
-Scholarships that require no service reduce tuition revenue (a scholarship allowance). Payments for services the students perform are expenses.
 
 ## patient-service-revenue
 title: Patient-service revenue

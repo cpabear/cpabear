@@ -92,22 +92,6 @@ That **no emergency changes occurred, and the control's operating effectiveness 
 
 Management's word is only inquiry, so the service auditor corroborates it from the system's records for the whole period.
 
-## encryption-off-images-unscanned
-title: Encryption gap and scanning gap
-section: telling-them-apart
-
-Design deficiency or operating deviation?
-
-(a) Required backup encryption off for 6 weeks
-
-(b) Scan procedure omits container images
-
-???
-
-(a) **Operating deviation:** the control is suitably designed but was switched off for part of the period.
-
-(b) **Design deficiency:** even performed perfectly, the procedure would leave the container images unscanned.
-
 ## customer-skipped-its-cuec
 title: Customer that skipped its control
 section: telling-them-apart
@@ -129,18 +113,6 @@ Type of finding under A1.2?
 ???
 
 **A design deficiency.** A regional outage would take the backups down with production, so even perfectly run backups could not support recovery within 4 hours.
-
-## design-finding-in-a-type-1
-title: Design finding in Type 1
-section: type-1-and-type-2-engagements
-
-SOC 2® Type 1, one criterion unmet by design: which opinion is modified?
-
-???
-
-The opinion on **suitability of design**. It is **qualified** if the problem is confined to that criterion.
-
-A Type 1 report has no tests of operation, so there is no opinion on operating effectiveness.
 
 ## fraud-deviation
 title: Deviation caused by fraud
@@ -208,18 +180,6 @@ Clean sample of 25, but internal audit found 3 failures: do they count?
 **Yes.** They are known deviations. A clean sample estimates failures not yet seen; it cannot cancel one already known.
 
 The service auditor investigates them, weighs them in its conclusion, and reports them with how they were found.
-
-## late-only-overnight
-title: Tickets late only overnight
-section: isolated-or-systematic
-
-Tickets late because no one watches overnight: isolated or systematic?
-
-???
-
-It is **systematic**: every overnight ticket would be late. The service auditor identifies **all overnight tickets** rather than extending the sample.
-
-It also considers whether this is really a **design deficiency**, since the control has no overnight coverage.
 
 ## sample-size-factors
 title: Factors that set the sample size
@@ -383,18 +343,6 @@ Control for CC7.2 failed: when is the SOC 2® opinion still unmodified?
 **Unmodified** if other tested controls meet CC7.2 in time, such as automated alerts on repeated failed sign-ins.
 
 Otherwise, it is **qualified** for CC7.2. Either way, the results report the deviations.
-
-## late-escalation-results-entry
-title: Results entry for late escalations
-section: writing-the-test-result
-
-Of 25 tickets, 2 were escalated after 3 and 5 hours, not within 1. Support manager: both overnight, queue unwatched.
-
-Results entry?
-
-???
-
-"Exception noted. For 2 of the 25 tickets sampled, the ticket was escalated to the security team 3 hours and 5 hours after it was submitted. Inquiry of the support manager indicated that both were submitted overnight, when the support queue is not monitored."
 
 ## failure-at-a-vendor
 title: Control failure at a vendor

@@ -2,6 +2,36 @@
 chapter: tcp-formation-and-liquidation
 ---
 
+## entity-legal-characteristics
+title: Owners and liability by entity
+section: legal-characteristics
+
+C corp, S corp, partnership: owners allowed, ownership classes, who has personal liability
+
+???
+
+| | C corp | S corp | Partnership |
+|---|---|---|---|
+| Owners | Any number | Up to 100 | At least 2 |
+| Classes | Many | One | Flexible |
+| Personal liability | None | None | General partners |
+
+Limited partners and LLC members are protected too.
+
+## entity-tax-characteristics
+title: Income, losses, and debt by entity
+section: legal-characteristics
+
+C corp, S corp, partnership: entity tax, losses, and owner's basis from entity debt
+
+???
+
+| | C corp | S corp | Partnership |
+|---|---|---|---|
+| Entity tax | 21% | Generally none | None |
+| Losses | Stay inside | Pass through | Pass through |
+| Basis from entity debt | None | Owner's direct loans only | Yes |
+
 ## c-corporation-double-tax
 title: C corporation that pays out its profit
 section: the-annual-tax-comparison
@@ -136,18 +166,6 @@ The owner is treated as contributing all of the LLC's assets and liabilities to 
 
 The owner has gain if the **liabilities exceed the basis of the assets** (Section 357(c)).
 
-## bringing-in-a-new-investor
-title: Existing shareholder joining an exchange
-section: transfers-to-an-existing-corporation
-
-Kim owns \$500,000 of Cub Inc. stock.
-
-IRS guideline: transfer needed to count in a new investor's Section 351 control group?
-
-???
-
-**At least \$50,000**, 10% of the value of the stock Kim already owns. Stock issued for property of relatively small value does not count when the main purpose is to qualify someone else's exchange.
-
 ## control-requirement-comparison
 title: Control requirement by entity
 section: comparing-formations
@@ -242,16 +260,6 @@ Total tax?
 
 - Corporation: 21% × \$100,000 gain = \$21,000.
 - Shareholder: 20% × (\$400,000 - \$100,000) = \$60,000.
-
-## minority-in-subsidiary-liquidation
-title: Minority owners when a subsidiary liquidates
-section: c-corporation
-
-Tax-free liquidation of a 90% subsidiary: property going to the minority
-
-???
-
-Only the parent gets tax-free treatment. On property distributed to the minority, the subsidiary recognizes **gain but not loss**, and the minority shareholders recognize **capital gain or loss** (FMV received - stock basis).
 
 ## s-liquidation-character-mismatch
 title: Character mismatch in an S liquidation

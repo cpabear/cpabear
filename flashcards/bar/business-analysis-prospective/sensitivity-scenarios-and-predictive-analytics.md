@@ -50,18 +50,6 @@ Discount rate at which an NPV decision flips
 
 The project's **internal rate of return**: the rate at which NPV is exactly zero.
 
-## cushion-before-npv-flips
-title: Cushion before NPV turns negative
-section: where-the-decision-flips
-
-Machine \$190,000, \$50,000 a year after tax for six years, annuity factor 4.6229.
-
-Percentage drop in cash flow before NPV is zero?
-
-???
-
-**17.8%.** NPV is zero at \$190,000 ÷ 4.6229 = \$41,100 a year, which is \$8,900 below the \$50,000 expected.
-
 ## expected-npv
 title: Probability-weighted NPV
 section: probability-weighted-expected-value
@@ -143,29 +131,6 @@ Monte Carlo simulation of NPV: inputs and output
 **In:** a **probability distribution** for each uncertain input, and which inputs move together. A computer draws values and computes the NPV thousands of times.
 
 **Out:** a **distribution of NPVs**. If 1,200 of 10,000 trials are negative, the estimated chance of a negative NPV is 12%.
-
-## beyond-expected-npv
-title: Questions to ask beyond expected NPV
-section: probability-weighted-expected-value
-
-Expected NPV \$36,000, but a 30% chance of -\$80,000.
-
-Two questions to ask before going ahead?
-
-???
-
-1. **Can the company absorb** the worst case?
-2. **How reliable are the probabilities** behind the expected value?
-
-## sensitivity-after-scenarios
-title: Adding sensitivity to scenarios
-section: sensitivity-analysis-versus-scenario-analysis
-
-Sensitivity analysis: what it adds to scenario analysis
-
-???
-
-It shows **which single assumption** drives the worst case, and **the value at which NPV turns negative**. Management then knows what to verify or protect against.
 
 ## four-kinds-of-analytics
 title: Four kinds of analytics
@@ -268,18 +233,6 @@ High R Square, but low t statistics on drivers that move together
 
 Their coefficients can also take signs that make no business sense.
 
-## multicollinearity-consequences
-title: Using a model with multicollinearity
-section: drivers-that-move-together-multicollinearity
-
-Multicollinearity: what is still reliable, what is not
-
-???
-
-**Reliable:** its predictions, as long as the drivers keep moving together. **Not reliable:** any one coefficient, such as the effect of raising advertising alone.
-
-Drop one of the correlated drivers, combine them into one measure, or gather data in which they move independently.
-
 ## accuracy-precision-recall
 title: Accuracy, precision, and recall
 section: classification-models
@@ -306,6 +259,18 @@ A rule that predicts **no one** will default is also right 95% of the time, and 
 
 When the event is rare, judge the model by its **precision and recall**.
 
+## false-positive-vs-false-negative
+title: False positive vs. false negative
+section: choosing-a-cutoff-the-cost-of-each-error
+
+Loan default model: false positive vs. false negative
+
+???
+
+**False positive:** flagged, but the borrower would have paid. **False negative:** not flagged, and the borrower defaults.
+
+When a miss costs far more than a false alarm, a **lower cutoff** pays.
+
 ## lowering-the-cutoff
 title: Lowering a classification cutoff
 section: choosing-a-cutoff-the-cost-of-each-error
@@ -316,47 +281,6 @@ Lower classification cutoff: effect on recall and precision
 
 **Recall can only rise**, because every case flagged before is still flagged. **Precision usually falls**, because the added flags are cases the model is less sure of.
 
-## cutoff-total-cost
-title: Choosing between two cutoffs
-section: choosing-a-cutoff-the-cost-of-each-error
-
-Acting on a flag costs \$500, a missed case \$4,000. Cutoff A: 50 flags, 10 misses. B: 80 flags, 4 misses.
-
-Better cutoff?
-
-???
-
-**Cutoff B**, at \$56,000 against \$65,000. Total cost = cases flagged × cost of acting + false negatives × cost of a miss.
-
-- A: \$25,000 + \$40,000.
-- B: \$40,000 + \$16,000.
-
-When a miss costs far more than a false alarm, a lower cutoff pays.
-
-## three-driver-prediction
-title: Prediction with a negative coefficient
-section: using-the-model-to-predict
-
-Units = 57.13 + 19.64 × dealers + 5.06 × advertising (\$000) - 0.57 × rep's years.
-
-8 dealers, \$10,000 of advertising, 10 years?
-
-???
-
-**About 259 units:** 57.13 + 157.12 + 50.60 - 5.70. Advertising of \$10,000 enters as 10.
-
-## dropping-a-weak-driver
-title: Keeping or dropping a driver
-section: reading-regression-output
-
-Sales driver with a p-value of 0.551; adjusted R Square rises without it.
-
-Keep it?
-
-???
-
-**No.** Its p-value is far above 0.05, so the data give no reason to think it predicts sales, and the simpler model has the higher adjusted R Square.
-
 ## extrapolation
 title: Predicting outside the data
 section: limits-extrapolation-causation-and-overfitting
@@ -366,40 +290,3 @@ Regression fitted on 6 to 15 dealers, used for 25: what problem?
 ???
 
 It is **extrapolation**: the model will produce a number, but nothing in the data supports it. Look for other evidence, such as results in similar markets or a pilot.
-
-## precision-and-recall-computation
-title: Computing precision and recall
-section: classification-models
-
-50 flagged as likely to default. Defaults: 20 flagged, 10 not flagged.
-
-Precision and recall?
-
-???
-
-- **Precision:** 20 ÷ 50 flagged = **40%**
-- **Recall:** 20 ÷ 30 that defaulted = **66.7%**
-
-## less-accurate-model
-title: Judging a default model's accuracy
-section: classification-models
-
-Model: 90% accurate, catches 20 of 30 defaults. Predicting no defaults: 92.5% accurate.
-
-When is the model still worth using?
-
-???
-
-When **a missed default costs more than reviewing the false alarms**. The rule is right more often, but it catches no defaults at all.
-
-## per-unit-service-pricing
-title: Per-unit vs. fixed service pricing
-section: integrated-case-bear-cos-recommendation
-
-Service priced per unit, not a flat fee: effect on risk
-
-???
-
-It **lowers** it. A fixed cost becomes a variable one, which reduces **operating leverage**: if volume falls short, the service cost falls too.
-
-The trade-off is that the service costs more than the flat fee if volume beats the budget.

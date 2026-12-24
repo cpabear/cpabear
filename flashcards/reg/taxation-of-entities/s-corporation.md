@@ -40,6 +40,21 @@ S corp, voting and otherwise identical nonvoting stock: one class?
 
 What creates a second class is a difference in economic rights, such as a preferred right to dividends. Shareholder "loans" that are really equity can too.
 
+## eligible-trusts
+title: Trusts as shareholders
+section: trusts-as-shareholders
+
+Trusts that may own S corp stock: four kinds
+
+???
+
+1. **Grantor trust**, such as a revocable living trust
+2. **Trust that receives the stock under a will**, for 2 years
+3. **Qualified subchapter S trust (QSST)**, with one income beneficiary
+4. **Electing small business trust (ESBT)**
+
+An IRA cannot own the stock.
+
 ## counting-shareholders
 title: Counting to 100 shareholders
 section: trusts-as-shareholders
@@ -76,6 +91,18 @@ S status consent: elect vs. revoke
 
 - **Elect:** **every** shareholder who owns stock when the election is filed. For an election filed during the year it takes effect, anyone who sold stock earlier that year must consent too.
 - **Revoke:** holders of **more than 50%** of the shares, voting and nonvoting.
+
+## termination-events
+title: Ways an S election ends
+section: termination-of-the-election
+
+S election: three ways it ends
+
+???
+
+1. **Revocation** by holders of more than 50% of the shares.
+2. **Losing eligibility**, such as an ineligible or 101st shareholder or a second class of stock.
+3. **Excess passive investment income** for three years in a row, but only with E&P from C corporation years.
 
 ## revocation-effective-date
 title: Effective date of a revocation
@@ -142,6 +169,47 @@ Generally not for **five tax years**, unless the IRS consents.
 
 The IRS can also waive a termination that was inadvertent and promptly corrected.
 
+## s-corporation-ordinary-income
+title: S corporation ordinary business income
+section: ordinary-business-income-and-separately-stated-items
+
+S corp: sales \$600,000, COGS \$250,000, wages \$150,000, dividends \$8,000, donation \$5,000.
+
+Ordinary business income?
+
+???
+
+**\$200,000** = \$600,000 - \$250,000 - \$150,000.
+
+The dividends and the donation are **separately stated**, because they can affect each shareholder's tax differently.
+
+## form-1120-s-page-1
+title: Deductions on Form 1120-S page 1
+section: ordinary-business-income-and-separately-stated-items
+
+Deducted on Form 1120-S page 1: owner's wages, distributions, donations, fines?
+
+???
+
+**Only the owner's wages.**
+
+- **Distributions** are never deductible.
+- **Donations** are separately stated.
+- **Fines** are nondeductible for everyone, but each shareholder's share still reduces stock basis.
+
+## s-corporation-entity-tax
+title: Income tax on the S corporation itself
+section: ordinary-business-income-and-separately-stated-items
+
+When an S corporation itself owes federal income tax
+
+???
+
+Only when it **used to be a C corporation**:
+
+- **Built-in gains tax:** on appreciation from before the conversion, recognized within five years
+- **Tax on excess net passive income:** while E&P from C corporation years remains
+
 ## fringe-benefits-shareholder
 title: Health premiums for a shareholder-employee
 section: fringe-benefits-for-more-than-2-shareholders
@@ -151,20 +219,6 @@ section: fringe-benefits-for-more-than-2-shareholders
 ???
 
 **Included in W-2 wages.** A more-than-2% shareholder is treated like a partner for fringe benefits, so the premiums are not a tax-free benefit. The shareholder may then deduct them as self-employed health insurance.
-
-## constructive-ownership-2-percent
-title: Relatives and the 2% test
-section: who-is-a-more-than-2-shareholder
-
-Nia owns 10% of an S corp. Nia's mother and brother work there, own none.
-
-More-than-2% shareholder?
-
-???
-
-**The mother only.** For this test, a person is treated as owning stock owned by a spouse, children, grandchildren, and parents, but **not** by siblings or grandparents.
-
-Owning more than 2% on any one day counts for the whole year.
 
 ## aaa-computation
 title: Accumulated adjustments account for the year
@@ -209,6 +263,18 @@ S corp with accumulated E&P: distribution order
 
 With no accumulated E&P, distributions are tax free up to stock basis, and the rest is capital gain.
 
+## distribution-without-ep
+title: Distribution above stock basis
+section: distribution-ordering-when-accumulated-ep-exists
+
+S corp with no accumulated E&P distributes \$50,000 to its sole owner. Stock basis \$35,000.
+
+Owner's tax result?
+
+???
+
+**\$35,000 tax free and \$15,000 of capital gain.** With no E&P from C corporation years, no part is a dividend, and AAA does not matter.
+
 ## distribution-computation-with-ep
 title: Taxing a distribution with E&P
 section: distribution-ordering-when-accumulated-ep-exists
@@ -241,6 +307,20 @@ S corp stock basis: order of adjustments
 
 Basis never falls below zero. Because distributions come before losses, a large one can leave no basis to deduct the year's losses.
 
+## stock-basis-computation
+title: Stock basis for the year
+section: stock-basis-ordering
+
+S corp owner: stock basis \$30,000, income \$40,000, exempt interest \$3,000, fine \$1,000, distribution \$20,000.
+
+Ending stock basis?
+
+???
+
+**\$52,000** = \$30,000 + \$40,000 + \$3,000 - \$20,000 - \$1,000.
+
+Tax-exempt income increases basis, and nondeductible expenses reduce it.
+
 ## stock-basis-loss-computation
 title: Loss after a distribution
 section: stock-basis-ordering
@@ -269,11 +349,13 @@ A partner's outside basis, by contrast, includes a share of the partnership's de
 title: Guaranteed loan vs. re-lent money
 section: payments-on-a-guarantee-and-back-to-back-loans
 
-S corp debt basis: guaranteed loan or re-lent money?
+S corp debt basis: guarantee its bank loan, or borrow and relend?
 
 ???
 
-**Lending the borrowed money.** What matters is **to whom the corporation owes the debt**, not where the cash came from. Signing a guarantee creates no basis.
+**Borrow personally and lend the money to the corporation.** The corporation then owes the shareholder, so the loan creates debt basis. Guaranteeing the corporation's own bank loan creates none.
+
+What matters is **to whom the corporation owes the debt**, not where the cash came from.
 
 ## payment-on-a-guarantee
 title: Paying on a guarantee
@@ -296,6 +378,18 @@ S corp stock and debt basis: loss and restoration order
 ???
 
 Losses reduce **stock basis first**, to zero, and then debt basis. Later net income restores **debt basis first**, before it increases stock basis.
+
+## debt-basis-restoration-computation
+title: Income after debt basis is reduced
+section: losses-limited-to-stock-and-debt-basis
+
+S corp owner: \$15,000 loan with debt basis \$5,000, stock basis \$0. This year's income \$18,000.
+
+New debt and stock basis?
+
+???
+
+**Debt \$15,000, stock \$8,000.** Net income restores debt basis first, up to the face of the loan (\$10,000 here). The rest increases stock basis.
 
 ## prorating-losses
 title: Several losses, not enough basis

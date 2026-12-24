@@ -27,19 +27,6 @@ Nonissuer, internal audit's work: three things to evaluate
 
 If any one falls short, the external auditor cannot use the function's work at all.
 
-## internal-audit-reporting-line
-title: Support for internal audit objectivity
-section: evaluating-the-function
-
-Internal audit's objectivity: two supports
-
-???
-
-1. It reports to the **audit committee**.
-2. It has **no operating responsibilities**.
-
-Objectivity concerns the function's status and policies, while certifications and experience bear on competence.
-
 ## external-auditor-does-more
 title: When the external auditor does more itself
 section: how-much-to-use
@@ -67,18 +54,6 @@ Perform procedures on it, **including reperforming some of it**, to confirm that
 
 Evaluating the function's objectivity and competence is not enough by itself.
 
-## direct-assistance-written-agreements
-title: Written agreements for direct assistance
-section: direct-assistance
-
-Direct assistance: two written agreements
-
-???
-
-**The entity:** that the internal auditors may follow the external auditor's instructions without interference.
-
-**The internal auditors:** to keep the audit matters confidential and to report any threat to their objectivity.
-
 ## direct-assistance-prohibited-work
 title: Work barred from direct assistance
 section: direct-assistance
@@ -93,29 +68,6 @@ Those that involve or relate to:
 2. **Higher assessed risks** that need more than limited judgment
 3. **Work they were involved in** that internal audit reports to management or governance
 4. **Decisions about using** internal audit
-
-## whose-work-in-integrated-audit
-title: Whose work counts in an integrated audit
-section: using-the-work-of-others-in-an-integrated-audit
-
-Issuer: whose control tests, besides internal audit's?
-
-???
-
-- **Other company personnel**, such as a compliance group.
-- **Third parties** working under the direction of management or the audit committee, such as a consulting firm.
-
-How much depends on their competence and objectivity, and on the risk associated with the control.
-
-## competence-vs-objectivity
-title: Managers who test their own controls
-section: using-the-work-of-others-in-an-integrated-audit
-
-Manager's tests of the manager's own controls: usable?
-
-???
-
-**No.** The manager's degree of objectivity is low, and high competence does not make up for it. Competence and objectivity are separate thresholds, not a trade-off.
 
 ## specialist-definition
 title: Definition of a specialist
@@ -152,19 +104,6 @@ Nonissuer report: refer to an auditor's specialist?
 
 It may in a **modified** report, if it helps explain the modification. The report must then say that the reference does not reduce the auditor's responsibility.
 
-## agreement-with-specialist
-title: Agreement with an auditor's specialist
-section: working-with-an-auditors-specialist
-
-Agreement with an auditor's specialist: four matters
-
-???
-
-1. The **nature, scope, and objectives** of the work.
-2. Their respective **roles and responsibilities**.
-3. The nature, timing, and extent of **communication**, including the form of any report.
-4. For a specialist from outside the firm, **confidentiality** of the client's information.
-
 ## evaluating-specialist-work
 title: Evaluating a specialist's work
 section: working-with-an-auditors-specialist
@@ -176,16 +115,6 @@ Auditor's specialist's work: three parts to evaluate
 1. **Findings:** relevant, reasonable, and consistent with other evidence.
 2. **Significant assumptions and methods:** relevant and reasonable.
 3. **Significant source data:** relevant, complete, and accurate.
-
-## inadequate-specialist-work
-title: Specialist's work that falls short
-section: working-with-an-auditors-specialist
-
-Inadequate specialist's work: what to do first
-
-???
-
-**Agrees with the specialist on further work, or performs additional procedures itself.** Only if the matter still cannot be resolved is there a scope limitation, which may call for a modified opinion.
 
 ## it-auditor-status
 title: Status of the firm's IT auditors
@@ -206,18 +135,6 @@ Nonissuer group audit: basis for scoping
 ???
 
 Based on the **assessed risks of material misstatement of the group financial statements**. The current standard no longer uses the concept of a "significant component."
-
-## component-auditor-status
-title: Status of component auditors
-section: key-ideas-in-sas-149
-
-Nonissuer: component auditors on the engagement team?
-
-???
-
-**Yes.** They perform work for the group audit and are subject to the group engagement partner's direction, supervision, and review.
-
-A **referred-to auditor**, by contrast, is not on the engagement team.
 
 ## component-performance-materiality
 title: Component performance materiality
@@ -274,18 +191,6 @@ Component auditor not independent: supervise or refer?
 ???
 
 **Neither.** A lack of independence cannot be cured. The group auditor obtains the evidence another way: with its own team or with a different component auditor that is independent.
-
-## component-auditor-inexperienced
-title: Component auditor new to an industry
-section: when-a-component-auditor-falls-short
-
-Component auditor new to the industry: work usable?
-
-???
-
-**Yes, usually, with more involvement:** more detailed instructions, more frequent communication, visits, and review of more of its working papers.
-
-Only serious concerns about competence rule out using the work.
 
 ## dividing-responsibility
 title: Dividing responsibility for the opinion

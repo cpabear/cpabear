@@ -26,19 +26,6 @@ Physical inventory count: management vs. auditor
 
 Responsibility for the count and the inventory records stays with management.
 
-## count-instructions
-title: Count instructions
-section: observing-the-physical-count
-
-Inventory count instructions: four features
-
-???
-
-1. Prenumbered tags or count sheets.
-2. Two-person count teams.
-3. A plan for identifying damaged and obsolete goods.
-4. A halt to shipping and receiving during the count.
-
 ## floor-to-records
 title: Test counts from floor to records
 section: observing-the-physical-count
@@ -68,9 +55,9 @@ Final inventory listing: three audit tests
 
 ???
 
-1. Traces the test counts to the listing.
-2. Accounts for **all prenumbered tags**: used, unused, and voided.
-3. Recalculates quantity times price and foots the totals.
+1. **Trace the test counts** to the listing.
+2. Account for **all prenumbered tags**: used, unused, and voided.
+3. **Recalculate** quantity times price and foot the totals.
 
 With perpetual records, the auditor also compares the count results with them and investigates significant differences.
 
@@ -183,28 +170,6 @@ Obsolete inventory: two procedures besides observation
 1. **Inquire** of management, production, and sales personnel about obsolete, damaged, or excess goods.
 2. **Analyze aging and turnover reports**, often with data analytics that flag items with no recent sales.
 
-## idle-capacity-risk
-title: Overhead risk in a slow year
-section: fixed-overhead-and-abnormal-capacity
-
-Low output absorbs all fixed overhead: ending inventory effect
-
-???
-
-**Overstated.** Each unit in ending inventory carries idle-plant cost that should have been expensed. The auditor compares production with normal capacity, recalculates the overhead rate, and looks for capitalized idle-capacity costs.
-
-## overhead-at-normal-capacity
-title: Splitting overhead in a slow year
-section: fixed-overhead-and-abnormal-capacity
-
-Fixed overhead \$600,000. Normal capacity 60,000 units, actual 40,000 after a strike.
-
-Overhead to units vs. expense?
-
-???
-
-**\$400,000 to the units and \$200,000 expensed.** The rate stays at \$600,000 ÷ 60,000 = \$10 a unit, and 40,000 × \$10 = \$400,000.
-
 ## transit-goods-cutoff
 title: Purchases in transit at year-end
 section: cutoff-and-ownership
@@ -238,29 +203,3 @@ First-year audit, opening inventory: three procedures
 1. Review the **predecessor's working papers**, including those on the prior year-end count.
 2. Test the records behind the balance, such as prior-year count sheets and costing.
 3. With reliable perpetual records, observe a current count and **reconcile it back** to the opening quantities.
-
-## opening-inventory-opinion
-title: Opinion without opening inventory evidence
-section: opening-inventory-in-a-first-year-audit
-
-Opening inventory unsupported, not pervasive: opinion by statement
-
-???
-
-- **Financial position:** unmodified.
-- **Results of operations and cash flows:** qualified, or a disclaimer if the possible effects are pervasive.
-
-Opening inventory affects this year's activity, not the year-end balance sheet.
-
-## inventory-disclosures
-title: Inventory note disclosures
-section: presentation-and-disclosure
-
-Auditing inventory notes: four disclosures
-
-???
-
-1. The costing method.
-2. The major categories: raw materials, work in process, and finished goods.
-3. Significant write-downs.
-4. Any inventory **pledged as collateral**.

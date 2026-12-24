@@ -314,3 +314,15 @@ Nonstatistical projection just under tolerable: do what?
 **Perform more testing, or ask the client to investigate and correct the population.** A nonstatistical sample cannot measure the sampling risk that remains.
 
 If the projection is well below tolerable misstatement, the auditor can usually accept the balance.
+
+## isolated-looking-misstatement
+title: Misstatement that looks like a one-off
+section: misstatements-that-look-isolated
+
+Sampled misstatement looks like a one-time error: project it?
+
+???
+
+**Yes.** AICPA and PCAOB standards give no option to leave it out, however small it is and however convincing management's explanation.
+
+Knowing the cause still helps: the auditor can extend its procedures to every item that shares the feature.

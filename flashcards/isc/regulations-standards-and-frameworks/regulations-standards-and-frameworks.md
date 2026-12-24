@@ -24,6 +24,18 @@ Clinic with no electronic transactions: covered by HIPAA?
 
 **No.** A health care provider is covered only if it transmits health information electronically in standard transactions. Treating patients does not make it a covered entity by itself.
 
+## hipaa-business-associate
+title: HIPAA business associate
+section: who-hipaa-covers
+
+HIPAA business associate, and the agreement it needs
+
+???
+
+A person or organization that performs services **for a covered entity involving PHI**, such as a cloud host, a billing company, or an IT consultant.
+
+The covered entity needs a **business associate agreement** with each one, and business associates are directly subject to parts of the HIPAA rules.
+
 ## hipaa-subcontractor
 title: Subcontractor of a business associate
 section: who-hipaa-covers
@@ -73,6 +85,31 @@ HIPAA: uses of PHI that need no authorization (TPO)
 
 Marketing does **not**. Like most other uses, it needs the individual's written authorization. HIPAA's word is "authorization," not "consent."
 
+## hipaa-agree-or-object
+title: Chance to agree or object
+section: permitted-uses-and-disclosures
+
+HIPAA: two disclosures that need only a chance to agree or object
+
+???
+
+1. Listing a patient in a **hospital directory**
+2. Talking with **family members** involved in the patient's care
+
+No written authorization is needed, but the patient must have the opportunity to say no.
+
+## hipaa-public-interest
+title: Public interest disclosures
+section: permitted-uses-and-disclosures
+
+HIPAA public interest disclosures: examples
+
+???
+
+Disclosures **required by law**, public health activities, reports of abuse, judicial proceedings, law enforcement, and preventing a serious threat to health or safety.
+
+They need **no authorization** from the individual.
+
 ## hipaa-minimum-necessary
 title: Minimum necessary standard
 section: permitted-uses-and-disclosures
@@ -100,6 +137,18 @@ Limited data set vs. de-identified information
 A **limited data set** is still PHI. It drops direct identifiers but may keep dates, towns, and ZIP codes. Without authorization, it may be used only for research, public health, or health care operations, under a **data use agreement**.
 
 **De-identified information** is not PHI, so the rule's limits do not apply.
+
+## hipaa-three-rules
+title: The three HIPAA rules
+section: the-three-hipaa-rules
+
+HIPAA: Privacy vs. Security vs. Breach Notification Rule
+
+???
+
+- **Privacy Rule:** when PHI **in any form** may be used and disclosed, and individuals' rights.
+- **Security Rule:** administrative, physical, and technical safeguards for **electronic** PHI.
+- **Breach Notification Rule:** who must be told of a breach of unsecured PHI, and when.
 
 ## hipaa-privacy-vs-security-rule
 title: Privacy Rule vs. Security Rule
@@ -133,39 +182,31 @@ HIPAA safeguard type?
 
 (c) **Technical**, along with access controls, authentication, and transmission security.
 
+## hipaa-individual-rights
+title: Patients' rights under HIPAA
+section: the-three-hipaa-rules
+
+HIPAA Privacy Rule: three individual rights
+
+???
+
+1. **Access** to one's own PHI
+2. **Amendment** of it
+3. **An accounting of disclosures**
+
+Covered entities also provide a **notice of privacy practices**.
+
 ## hipaa-breach-notices
 title: Who gets HIPAA breach notices
 section: the-three-hipaa-rules
 
-HIPAA breach, 900 patients: deadlines for patients and HHS
+HIPAA breach notices: who and when, 500 or more people vs. fewer
 
 ???
 
-- **Patients:** without unreasonable delay and within **60 days** of discovery.
-- **HHS:** at the same time as the patients, because the breach affects **500 or more** people.
-
-## hipaa-media-notice
-title: Media notice of a breach
-section: the-three-hipaa-rules
-
-HIPAA breach, 620 in Ohio, 280 in Kentucky: media notice where?
-
-???
-
-**Ohio only.** The test is **more than 500** residents of one state or jurisdiction.
-
-The deadline is the same as for individuals: without unreasonable delay and within 60 days of discovery.
-
-## hipaa-small-breach
-title: HIPAA notice of a small breach
-section: the-three-hipaa-rules
-
-HIPAA breach, 40 patients: deadlines for HHS and patients
-
-???
-
-- **HHS:** within 60 days after the end of the **calendar year**, because fewer than 500 people are affected.
-- **Patients:** without unreasonable delay and within 60 days of discovery, as in a larger breach.
+- **Individuals:** always without unreasonable delay and within **60 days** of discovery.
+- **HHS:** at the same time for **500 or more** people. Otherwise, within 60 days after the end of the **calendar year**.
+- **Media:** on the individuals' deadline, if **more than 500** residents of one state are affected.
 
 ## hipaa-accounting-of-disclosures
 title: Accounting of disclosures
@@ -214,16 +255,6 @@ HIPAA: three situations that are not breaches
 
 In the first two, it must go no further.
 
-## hipaa-returned-letter
-title: Misaddressed letter
-section: what-counts-as-a-breach
-
-Misaddressed letter returned unopened: HIPAA breach?
-
-???
-
-**No.** It is not a breach when the organization believes in good faith that the unauthorized recipient **could not reasonably have retained** the information.
-
 ## hipaa-cloud-provider-breach
 title: Breach at an insurer's cloud provider
 section: the-three-hipaa-rules
@@ -235,54 +266,6 @@ Insurer's cloud provider has a PHI breach: provider notifies whom?
 **The insurer**, without unreasonable delay and within **60 days** of discovering the breach, because the cloud provider is a business associate.
 
 The insurer, as the covered entity, gives the notices to its members and HHS.
-
-## hipaa-written-authorization
-title: Which disclosure needs authorization
-section: permitted-uses-and-disclosures
-
-Needs HIPAA authorization?
-
-(a) Billing
-
-(b) Paid marketing list
-
-(c) State-required reports
-
-???
-
-**(b).** Marketing, especially marketing a third party pays for, is not a permitted use without written authorization.
-
-(a) is **payment**, and (c) is a **public interest** disclosure required by law.
-
-## hipaa-fitness-app
-title: HIPAA and a fitness app
-section: who-hipaa-covers
-
-Does HIPAA apply to a fitness app collecting data for its maker?
-
-???
-
-**No.** It is not a health plan, a clearinghouse, or a provider that conducts standard electronic transactions, and it is not acting for one. So it is neither a **covered entity** nor a **business associate**.
-
-Other laws may still apply to its data.
-
-## hipaa-measures-to-classify
-title: Sorting Security Rule measures
-section: the-three-hipaa-rules
-
-HIPAA safeguard category?
-
-1. Server room badge readers
-2. Automatic logoff
-3. Staff security training
-4. Encryption of ePHI sent online
-
-???
-
-1. **Physical**
-2. **Technical**, because it is an access control on the system itself, even though it runs on a workstation
-3. **Administrative**
-4. **Technical**, as transmission security
 
 ## gdpr-scope
 title: When the GDPR applies
@@ -309,6 +292,30 @@ U.S. firm, no EU office: GDPR?
 ???
 
 **(b) only.** For an organization outside the EU, what matters is **where the people are** when it offers them goods or services or monitors them, not their citizenship.
+
+## gdpr-personal-data
+title: Personal data under the GDPR
+section: key-concepts
+
+GDPR: personal data
+
+???
+
+**Any information relating to an identified or identifiable natural person** (the data subject), such as a name, an ID number, location data, or an online identifier.
+
+It is about people, not companies.
+
+## gdpr-special-categories
+title: Sensitive data under the GDPR
+section: key-concepts
+
+GDPR: special categories of data
+
+???
+
+**Sensitive** personal data, such as health, genetic, and biometric data, racial or ethnic origin, religious beliefs, and sexual orientation.
+
+It may be processed only under **narrow conditions**.
 
 ## gdpr-six-principles
 title: Six GDPR principles
@@ -347,6 +354,33 @@ GDPR principle broken?
 
 (c) **Storage limitation:** keep data in identifiable form no longer than the purpose needs.
 
+## gdpr-lawful-bases
+title: Lawful bases for processing
+section: principles-of-processing
+
+GDPR: six lawful bases for processing
+
+???
+
+1. **Consent**
+2. Performance of a **contract**
+3. A **legal obligation**
+4. A person's **vital interests**
+5. A task in the **public interest**
+6. **Legitimate interests** of the controller or a third party, unless overridden by the person's rights
+
+Any one is enough, so consent is not always needed.
+
+## gdpr-consent
+title: Valid consent under the GDPR
+section: key-concepts
+
+GDPR: valid consent
+
+???
+
+**Freely given, specific, informed, and unambiguous**, and as easy to withdraw as to give.
+
 ## gdpr-controller-vs-processor
 title: Controller vs. processor
 section: key-concepts
@@ -368,6 +402,18 @@ Coded data, key kept separately: personal data under GDPR?
 ???
 
 **Yes.** Pseudonymized data cannot be linked to a person without separately held additional information, but that information exists, so it is still personal data and the GDPR still applies.
+
+## gdpr-by-design-and-default
+title: By design vs. by default
+section: key-concepts
+
+GDPR: data protection by design vs. by default
+
+???
+
+**By design:** data protection is built into systems **from the start**.
+
+**By default:** with no action by the person, only the data **needed for the purpose** is processed.
 
 ## gdpr-breach-notice
 title: GDPR breach notification
@@ -407,16 +453,6 @@ GDPR access request received May 10: deadline
 
 It may add **two further months** (to August 10) for complex or numerous requests, but must tell the person of the extension and the reasons within the first month. Responses are free unless a request is manifestly unfounded or excessive.
 
-## gdpr-no-eu-office
-title: U.S. seller with no EU office
-section: scope
-
-Kingfisher (U.S., no EU office) sells online to France: GDPR exempt?
-
-???
-
-**No.** The GDPR applies to an organization outside the EU that **offers goods or services to people in the EU**, which Kingfisher does through its website. It does not need an office there.
-
 ## gdpr-two-customer-requests
 title: Rights behind two requests
 section: key-concepts
@@ -444,6 +480,18 @@ Is PCI DSS a law, and how is it enforced?
 **No.** It is an industry standard published by the PCI Security Standards Council. The card brands and the banks that process payments make compliance a condition of accepting or processing cards, so it is enforced **by contract**.
 
 HIPAA and the GDPR are laws.
+
+## pci-who-must-comply
+title: Who must follow PCI DSS
+section: scope-1
+
+PCI DSS: which entities and systems are in scope?
+
+???
+
+**Every entity that stores, processes, or transmits account data**, such as merchants, processors, banks that issue cards, and service providers.
+
+In scope too is **any system that could affect the security** of that data.
 
 ## pci-sensitive-authentication-data
 title: Card data barred from storage
@@ -484,6 +532,36 @@ PCI DSS: six goals
 5. Regularly monitor and test networks
 6. Maintain an information security policy
 
+## pci-requirements-1-to-6
+title: PCI DSS Requirements 1 to 6
+section: the-12-requirements-grouped-by-six-goals
+
+PCI DSS Requirements 1 to 6
+
+???
+
+1. Network security controls
+2. Secure configurations, not vendor defaults
+3. Protect **stored** account data
+4. Strong cryptography when cardholder data **crosses public networks**
+5. Protect against malicious software
+6. Secure systems and software
+
+## pci-requirements-7-to-12
+title: PCI DSS Requirements 7 to 12
+section: the-12-requirements-grouped-by-six-goals
+
+PCI DSS Requirements 7 to 12
+
+???
+
+7. Restrict access by business need to know
+8. Identify users and authenticate access
+9. Restrict **physical** access
+10. Log and monitor all access
+11. Test security regularly
+12. Information security policies and programs
+
 ## pci-access-requirements
 title: PCI DSS access requirements
 section: the-12-requirements-grouped-by-six-goals
@@ -510,20 +588,8 @@ PCI DSS: customized approach vs. compensating control
 
 ???
 
-- **Customized approach:** the entity designs its own controls to meet a requirement's stated objective, supported by a targeted risk analysis.
-- **Compensating control:** part of the **defined approach**, for an entity that cannot meet a requirement as stated but has reduced the risk with other controls.
-
-## pci-when-compensating-allowed
-title: When compensating controls are allowed
-section: defined-and-customized-approaches
-
-PCI DSS compensating control: what reason is valid?
-
-???
-
-A **legitimate, documented technical or business constraint** that keeps it from meeting the requirement as stated, such as an old server whose vendor no longer releases patches.
-
-It is **not** an option under the customized approach.
+- **Customized approach:** the entity designs its own controls to meet a requirement's stated objective.
+- **Compensating control:** part of the **defined approach**, for an entity that cannot meet a requirement as stated because of a **legitimate, documented constraint** but has reduced the risk with other controls.
 
 ## pci-service-providers
 title: Outsourcing and PCI DSS
@@ -553,18 +619,6 @@ PCI DSS requirement?
 2. **Requirement 10:** log and monitor all access to system components and cardholder data.
 3. **Requirement 11:** test security of systems and networks regularly.
 
-## pci-encrypted-verification-codes
-title: Encrypted card verification codes
-section: the-12-requirements-grouped-by-six-goals
-
-PCI DSS: may encrypted card verification codes be kept?
-
-???
-
-**No.** The code is **sensitive authentication data**, which may not be stored after the transaction is authorized, even encrypted.
-
-It falls under **Requirement 3**, protect stored account data.
-
 ## one-vendor-three-labels
 title: One vendor under three sources
 section: one-organization-under-all-three
@@ -579,30 +633,14 @@ Hospital's cloud vendor: HIPAA, GDPR, and PCI DSS titles
 
 Each label needs its own written agreement. The hospital is the covered entity, the controller, and the merchant.
 
-## dentist-and-german-retailer
-title: Sources that apply to two businesses
+## breach-deadlines-compared
+title: Breach deadlines compared
 section: one-organization-under-all-three
 
-HIPAA, GDPR, or PCI DSS?
-
-(a) U.S. dentist, e-billing, no cards
-
-(b) German store with cards
+Breach notice deadline: HIPAA, GDPR, PCI DSS
 
 ???
 
-(a) **HIPAA only.** The dentist is a covered health care provider with no EU patients and no card payments.
-
-(b) **The GDPR and PCI DSS.** The retailer is established in the EU and accepts cards. HIPAA does not reach a retailer.
-
-## host-of-hospital-records
-title: Host of hospital records
-section: one-organization-under-all-three
-
-HIPAA, GDPR, or PCI DSS: host of U.S. hospitals' records
-
-???
-
-**HIPAA**, as a **business associate**, because it handles PHI on behalf of covered entities.
-
-It must sign business associate agreements and is directly subject to parts of the HIPAA rules.
+- **HIPAA:** affected individuals within **60 days** of discovery
+- **GDPR:** the supervisory authority within **72 hours** of becoming aware
+- **PCI DSS:** no deadline for telling cardholders; the incident response plan covers notice to the **payment brands and the acquirer**

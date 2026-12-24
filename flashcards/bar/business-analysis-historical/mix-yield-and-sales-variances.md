@@ -46,23 +46,6 @@ Materials yield variance?
 
 Divide the output by the yield percentage. Do not multiply.
 
-## labor-mix-computation
-title: Labor mix variance computation
-section: labor-mix-and-yield-variances
-
-Standard: 25% senior at \$100 an hour, 75% junior at \$40. Actual: 350 senior and 650 junior hours.
-
-Labor mix variance?
-
-???
-
-**\$6,000 U.** At the standard mix, the 1,000 hours would be 250 senior and 750 junior.
-
-- Senior: (350 - 250) × \$100 = \$10,000 U
-- Junior: (650 - 750) × \$40 = \$4,000 F
-
-Labor mix and labor yield together make up the labor **efficiency** variance.
-
 ## sales-price-variance
 title: Sales price variance
 section: sales-variances-price-volume-mix-and-quantity
@@ -90,6 +73,22 @@ Sales volume variance in contribution margin?
 **\$7,500 U** = (7,500 - 8,000) × **budgeted contribution margin** of \$15.
 
 Some questions measure it in revenue, using the budgeted price instead (here \$25,000 U), so read the requirement.
+
+## revenue-price-and-volume
+title: Explaining a change in revenue
+section: sales-variances-price-volume-mix-and-quantity
+
+Budget: 10,000 units at \$50. Actual: 11,000 units at \$54.
+
+Price and volume variances, in revenue?
+
+???
+
+**Price \$44,000 F:** \$4 × 11,000 units sold.
+
+**Volume \$50,000 F:** 1,000 extra units × the budgeted \$50.
+
+Together they explain the \$94,000 increase, from \$500,000 to \$594,000.
 
 ## sales-mix-vs-quantity
 title: Sales mix vs. sales quantity variance
@@ -254,16 +253,6 @@ Favorable variances from bad decisions: price, overhead spending, efficiency
 
 Favorable is an arithmetic label, not a verdict.
 
-## favorable-volume-variance
-title: Favorable production volume variance
-section: favorable-variances-that-are-bad-news
-
-When is a favorable production volume variance bad?
-
-???
-
-When the plant made **more units than customers want**. It builds inventory and, under absorption costing, raises reported income.
-
 ## when-to-investigate
 title: Variances worth investigating
 section: when-to-investigate
@@ -278,56 +267,6 @@ Variance worth investigating: four features
 4. The likely **benefit** of correcting the cause exceeds the cost of investigating.
 
 Large favorable variances count too.
-
-## investigation-break-even
-title: Break-even probability to investigate
-section: weighing-the-cost-of-an-investigation
-
-Investigating costs \$2,000. Fixing a problem costs \$2,000 and saves \$12,000.
-
-Break-even probability to investigate?
-
-???
-
-**20%** = \$2,000 cost of investigating ÷ \$10,000 **net** saving (\$12,000 - \$2,000).
-
-Investigate when the probability × the net saving exceeds the cost of investigating.
-
-## more-units-little-profit
-title: More units, little more profit
-section: interpreting-variances
-
-Units sold 20% over budget, contribution margin up 1%. Sales quantity variance \$38,000 F.
-
-What explains the weak result?
-
-???
-
-An unfavorable **sales mix variance** (\$36,000 U). Sales shifted toward products with a low contribution margin, which gave back almost all of the gain from selling more units.
-
-## bonus-for-cheap-materials
-title: Bonus for a cheaper supplier
-section: interrelated-variances
-
-Cheaper supplier: materials price variance \$12,000 F, quantity variance \$15,000 U.
-
-Does the purchasing manager deserve a bonus?
-
-???
-
-**No.** The variances are interrelated, so judge them together: the switch cost a net **\$3,000 U** on materials alone. Poorer material may also have hurt labor efficiency.
-
-## choosing-recipe-variance
-title: Judging a change in recipe
-section: choosing-the-right-variance-scenario-cases
-
-Cheaper recipe ingredient: two variances to judge it
-
-???
-
-The **materials mix and yield variances**. Mix shows the saving from the cheaper blend, and yield shows whether it took more total input to make the same output.
-
-A favorable mix variance alone does not settle it.
 
 ## cheaper-crew-net-effect
 title: Net effect of a cheaper crew
@@ -383,13 +322,3 @@ Which variance? (a) Electricity rate, (b) slow crew, (c) idle fixed overhead
 - (a) **Variable overhead spending variance**
 - (b) **Labor efficiency variance**
 - (c) **Production volume variance**
-
-## income-lost-to-lower-volume
-title: Income lost to lower volume
-section: choosing-the-right-variance-scenario-cases
-
-Income lost to lower unit sales: which variance?
-
-???
-
-The **sales volume variance**, measured at the **budgeted contribution margin** per unit.

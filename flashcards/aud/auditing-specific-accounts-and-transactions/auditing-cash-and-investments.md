@@ -101,20 +101,6 @@ December receipts per books?
 
 Subtract the beginning deposits in transit (booked last month) and add the ending ones (booked but not yet at the bank).
 
-## proof-of-cash-disbursements
-title: Disbursements in a proof of cash
-section: proof-of-cash
-
-December checks paid by bank \$300,000. Outstanding checks: beginning \$40,000, ending \$25,000.
-
-December disbursements per books?
-
-???
-
-**\$285,000** = \$300,000 - \$40,000 + \$25,000.
-
-Subtract the beginning outstanding checks (booked last month) and add the ending ones (booked but not yet paid by the bank).
-
 ## lapping
 title: Lapping
 section: lapping
@@ -179,20 +165,6 @@ It **raises** the ratio, because current assets and current liabilities fall by 
 
 The correction restores both cash and accounts payable at year-end.
 
-## held-checks-corrected-ratio
-title: Current ratio after correcting held checks
-section: holding-checks-at-year-end
-
-Current assets \$500,000, current liabilities \$200,000. Recorded vendor checks still held at year-end \$100,000.
-
-Correct current ratio?
-
-???
-
-**2.0 to 1**, not 2.5. Add \$100,000 back to both cash and accounts payable: \$600,000 ÷ \$300,000.
-
-The clue is a large amount of late-December checks still unpaid at the end of the cutoff bank statement period.
-
 ## simultaneous-inspection
 title: When to inspect securities on hand
 section: existence-rights-and-classification
@@ -243,29 +215,6 @@ Auditing fair value: Level 1, Level 2, Level 3
 - **Level 2:** evaluate the pricing service or broker.
 - **Level 3:** test the model's method, assumptions, and data, or develop an independent estimate.
 
-## level-1-fair-value-test
-title: Testing an exchange-traded stock
-section: fair-value-audit-considerations
-
-Exchange-traded stock: two steps to test fair value
-
-???
-
-1. **Agree the price** to an independent source as of the measurement date, such as the closing exchange price on December 31.
-2. **Recalculate** quantity times price.
-
-## market-decline-after-year-end
-title: Market decline after year-end
-section: fair-value-audit-considerations
-
-Quoted price falls 30% in February, before the auditor's report.
-
-December 31 fair value wrong?
-
-???
-
-**No.** Fair value is evaluated **as of the measurement date**, using conditions at that date. A significant decline may call for a subsequent events disclosure.
-
 ## persuasive-broker-quote
 title: A persuasive broker quote
 section: pricing-services-and-broker-quotes
@@ -281,16 +230,6 @@ Four features of a persuasive broker quote
 
 An indicative, nonbinding quote is weaker.
 
-## pricing-service-relevance
-title: Relevance of a pricing service's price
-section: pricing-services-and-broker-quotes
-
-Pricing service: trades that are the strongest evidence
-
-???
-
-Trades of the **identical security in an active market**. Trades of similar securities are weaker, and with no recent trades the auditor evaluates how the price was developed and whether its inputs reflect what market participants would assume.
-
 ## adjusted-outside-price
 title: Management's adjustment to an outside price
 section: pricing-services-and-broker-quotes
@@ -300,18 +239,6 @@ Management discounts a broker quote: how to treat it
 ???
 
 As a **significant assumption**. The auditor asks why it was made, obtains evidence that **market participants would make it**, and notices whether the adjustments always move value in the direction that helps reported results.
-
-## afs-intent-to-sell
-title: Entire decline in a bond's value
-section: credit-losses-on-debt-securities
-
-AFS bond: when the entire decline goes to earnings
-
-???
-
-When the entity **intends to sell** the security, or **more likely than not will be required to sell** it before it recovers its amortized cost.
-
-The auditor looks for evidence in minutes, a written representation, cash flow forecasts, debt maturities, and covenants.
 
 ## afs-credit-loss
 title: Splitting a bond's decline in value

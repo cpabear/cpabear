@@ -70,11 +70,13 @@ Both end in an opinion.
 title: Materially misstated subject matter
 section: examination-engagements
 
-Assertion-based examination, misstated: opinion on what?
+Examination finds a material misstatement: type of opinion, and on what?
 
 ???
 
 A **qualified or adverse** opinion, stated directly on the **subject matter**, not on the assertion. Without a material misstatement, the practitioner may report on either one.
+
+A scope limitation can lead to a **qualified opinion or a disclaimer**.
 
 ## no-review-subject-matters
 title: Subject matter that cannot be reviewed
@@ -89,6 +91,17 @@ Attestation: three subjects that cannot be reviewed
 3. **Compliance** with specified requirements
 
 The choices are an examination or agreed-upon procedures (and, for prospective statements, a compilation).
+
+## attestation-review-report
+title: Review vs. examination report
+section: review-engagements
+
+Attestation report: how a review's wording differs from an examination's
+
+???
+
+1. It says that a review is **substantially less in scope** than an examination and that no opinion is expressed.
+2. It ends with a **negative-form conclusion**, "we are not aware of any material modifications that should be made," instead of an opinion.
 
 ## aup-procedures-responsibility
 title: Appropriateness of AUP procedures
@@ -130,6 +143,18 @@ AUP: assertion or restricted report required?
 
 **Neither.** The responsible party no longer has to provide an assertion, and the report includes an alert restricting its use only **when the practitioner decides one is needed**.
 
+## aup-report-statements
+title: Statements in an AUP report
+section: agreed-upon-procedures-engagements
+
+AUP report: three statements about its limits
+
+???
+
+1. The report **may not be suitable for any other purpose**, and users decide whether the procedures meet their needs.
+2. The practitioner did **not examine or review**, and expresses **no opinion or conclusion**.
+3. **Additional procedures** might have brought other matters to light.
+
 ## aup-materiality-limit
 title: Materiality limit on findings
 section: findings-and-materiality-limits
@@ -166,43 +191,6 @@ Forecast and projection: who may receive each
 - **Forecast: general use.** It may be distributed to any third party.
 - **Projection: limited use.** It is for the responsible party and third parties **negotiating directly** with it, such as a bank considering its loan application.
 
-## compiling-prospective-standards
-title: Standards for compiling a forecast
-section: compiling-prospective-financial-statements
-
-Compiling a forecast: which standards?
-
-???
-
-The **SSARSs** (AR-C 80), not the attestation standards. A compilation gives no assurance, so independence is **not required**, although a lack of it is disclosed in the report.
-
-An examination of a forecast falls under the attestation standards.
-
-## compiled-forecast-statements
-title: Added wording in a compiled forecast
-section: compiling-prospective-financial-statements
-
-Compiled forecast report: two added statements
-
-???
-
-1. The forecasted or projected results **may not be achieved**.
-2. The accountant **assumes no responsibility to update the report** for events and circumstances occurring after its date.
-
-## projection-required-presentation
-title: Required content of a projection
-section: compiling-prospective-financial-statements
-
-Compiling a projection: three required items
-
-???
-
-1. A **summary of significant assumptions**
-2. **Identification of the hypothetical assumptions**
-3. A **description of the limitations** on the presentation's usefulness
-
-A forecast needs only the first.
-
 ## pro-forma-engagements
 title: Services on pro forma information
 section: pro-forma-financial-information
@@ -224,48 +212,3 @@ Audited buyer, reviewed target: highest pro forma service
 ???
 
 A **review**. Assurance on pro forma information cannot exceed the assurance on the historical statements, and in a business combination the **lowest** level among the significant parts sets the limit. An examination would need both companies' statements to be audited.
-
-## pro-forma-opinion-scope
-title: Scope of a pro forma opinion
-section: what-the-pro-forma-report-covers
-
-Pro forma examination opinion: three points
-
-???
-
-1. Whether management's **assumptions** are a reasonable basis for presenting the transaction's effects.
-2. Whether the **adjustments** give appropriate effect to those assumptions.
-3. Whether the **pro forma column** properly applies the adjustments.
-
-## pro-forma-historical-amounts
-title: Pro forma opinion and historical amounts
-section: what-the-pro-forma-report-covers
-
-Does a pro forma opinion cover historical amounts?
-
-???
-
-**No.** The practitioner does not re-examine the historical amounts, which were already audited. The audit report on those statements covers them.
-
-## pro-forma-interest-adjustment
-title: Pro forma interest adjustment
-section: what-the-pro-forma-report-covers
-
-Borrowed \$800,000 at 5% at year-end to buy a company.
-
-Pro forma interest adjustment, as if bought on day one?
-
-???
-
-An increase in interest expense of **\$40,000**, a full year of interest: \$800,000 × 5%. The historical statements include none of it, because the loan was not outstanding until year-end.
-
-## participating-vs-referred-to
-title: Participating vs. referred-to practitioner
-section: using-the-work-of-other-practitioners
-
-Participating vs. referred-to practitioner
-
-???
-
-- **Participating:** a member of the **engagement team**, working under the engagement partner's direction and supervision.
-- **Referred-to:** **not on the team**. That practitioner reports on part of the subject matter, and the practitioner's report may refer to that work.

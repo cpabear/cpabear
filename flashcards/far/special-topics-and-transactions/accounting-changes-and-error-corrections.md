@@ -17,6 +17,18 @@ Accounting changes and errors: how each is applied
 
 Only a change in estimate leaves prior periods alone.
 
+## classify-the-change
+title: Sorting three changes
+section: the-four-types-at-a-glance
+
+Prospective or retrospective: salvage value, FIFO to average, straight-line to DDB?
+
+???
+
+- **Salvage value:** prospective (change in estimate)
+- **FIFO to weighted average:** retrospective (change in principle)
+- **Straight-line to double-declining balance:** prospective (change in estimate effected by a change in principle)
+
 ## useful-life-change
 title: Useful life change
 section: changes-in-accounting-estimate
@@ -30,6 +42,20 @@ Year 4 depreciation?
 **\$15,000.** Book value is \$90,000 - \$30,000 = \$60,000, spread over the 7 - 3 = 4 years that remain.
 
 The first 3 years are not restated. The trap is dividing by the new total life instead of the remaining life.
+
+## life-and-salvage-change
+title: Life and salvage value both change
+section: changes-in-accounting-estimate
+
+\$100,000 machine, 10-year life, no salvage value. After 4 years: 5 years remain, \$20,000 salvage value.
+
+Year 5 depreciation?
+
+???
+
+**\$8,000**: (\$60,000 book value - \$20,000 salvage value) ÷ 5 remaining years.
+
+Accumulated depreciation of \$40,000 stands. Start from book value, subtract the **new** salvage value, and use the **remaining** life.
 
 ## depreciation-method-change
 title: Depreciation method change
@@ -78,24 +104,6 @@ Whether last year's statements **used the facts available when they were prepare
 - They did, and later events or new information changed the amount: change in estimate.
 - They made a mathematical mistake, misapplied GAAP, or overlooked or misused facts that existed: error.
 
-## lawsuit-settlement
-title: Settling an accrued lawsuit
-section: change-in-estimate-or-error
-
-\$200,000 lawsuit accrual in Year 1, the best estimate then. Settled for \$240,000 cash in Year 2.
-
-Settlement entry?
-
-???
-
-```journal
-Dr. Litigation liability[l] 200,000
-Dr. Loss from litigation[lo] 40,000
-Cr. Cash[a] 240,000
-```
-
-The extra \$40,000 is a change in estimate, so it is a Year 2 loss. Year 1 is not restated.
-
 ## voluntary-principle-change
 title: Voluntary principle change
 section: changes-in-accounting-principle
@@ -133,6 +141,20 @@ Cr. Retained earnings[e] 18,000
 
 Higher inventory means that past cost of goods sold would have been lower, so retained earnings increases.
 
+## principle-change-with-tax
+title: Change in principle with tax
+section: changes-in-accounting-principle
+
+FIFO to weighted average on January 1, Year 3; only Year 3 presented. Inventory \$20,000 lower; tax rate 25%.
+
+Cumulative effect, and where?
+
+???
+
+**A \$15,000 decrease in retained earnings at January 1, Year 3**: \$20,000 × (1 - 25%). None of it goes through income.
+
+If Year 2 were presented too, it would be restated, and the effect on earlier years would adjust retained earnings at January 1, Year 2.
+
 ## change-to-lifo
 title: Change to LIFO
 section: changes-in-accounting-principle
@@ -142,16 +164,6 @@ Change to LIFO: how applied?
 ???
 
 **Not retrospectively.** The beginning inventory in the year of change becomes the first LIFO layer, and no cumulative adjustment is made, because LIFO layers for earlier years usually cannot be reconstructed.
-
-## indirect-effects
-title: Royalties based on reported income
-section: changes-in-accounting-principle
-
-Royalty change caused by a change in principle: when recognized?
-
-???
-
-**In the period of change.** A change in payments based on reported income, such as royalties or profit sharing, is an **indirect effect**, so it is left out of the retrospective restatement.
 
 ## impracticable-situations
 title: Impracticable situations
@@ -164,16 +176,6 @@ Impracticable retrospective application: three situations
 1. The company cannot do it after **every reasonable effort**.
 2. It needs assumptions about management's **past intent** that cannot be independently substantiated.
 3. It needs significant **estimates** of past amounts, and what was known then cannot be objectively separated from later information.
-
-## cost-of-retrospective-application
-title: Cost of retrospective application
-section: when-retrospective-application-is-impracticable
-
-Costly retrospective application: is it impracticable?
-
-???
-
-**No.** Cost or inconvenience alone is not enough.
 
 ## impracticable-treatment
 title: Impracticable treatment
@@ -249,6 +251,32 @@ Cr. Accumulated depreciation[ca] 20,000
 
 The tax return was right, so the tax effect corrects the overstated deferred tax liability. If the return had also omitted the deduction, the \$5,000 debit would go to income taxes payable or a refund receivable.
 
+## retained-earnings-statement
+title: Prior period adjustment on the statement
+section: error-corrections
+
+Retained earnings \$500,000 as reported. Expense of \$40,000 omitted in a prior year; tax rate 25%.
+
+Beginning balance as restated?
+
+???
+
+**\$470,000**: \$500,000 - \$40,000 × (1 - 25%).
+
+The statement shows the balance as previously reported, the \$30,000 adjustment net of tax, and then the restated balance. This year's net income is not affected.
+
+## three-kinds-of-error
+title: Sources of accounting errors
+section: error-corrections
+
+Accounting error: three sources
+
+???
+
+1. **Mathematical mistakes**
+2. **Mistakes in applying GAAP**, including the use of a non-GAAP method
+3. **Oversight or misuse of facts** that existed when the statements were prepared
+
 ## ending-inventory-error
 title: Ending inventory error
 section: counterbalancing-errors
@@ -265,6 +293,34 @@ Effect on net income and ending retained earnings, Years 1 and 2?
 | Ending retained earnings | Overstated \$12,000 | Correct |
 
 Year 1's ending inventory is Year 2's beginning inventory, so the error reverses through cost of goods sold.
+
+## unrecorded-accrued-expense
+title: Accrued expense left out
+section: counterbalancing-errors
+
+\$9,000 of accrued wages omitted at end of Year 1, expensed when paid in Year 2. Ignore taxes.
+
+Effect on net income, Years 1 and 2?
+
+???
+
+**Year 1 overstated \$9,000; Year 2 understated \$9,000.**
+
+The expense landed in the wrong year. Retained earnings is correct by the end of Year 2, so this error counterbalances.
+
+## two-inventory-errors
+title: Two inventory errors at once
+section: counterbalancing-errors
+
+Year 1 ending inventory understated \$10,000; Year 2 ending inventory overstated \$4,000. Ignore taxes.
+
+Year 2 net income error?
+
+???
+
+**Overstated \$14,000.**
+
+Low **beginning** inventory cuts Year 2 cost of goods sold by \$10,000, and high **ending** inventory cuts it by another \$4,000. Both raise net income.
 
 ## counterbalancing-timing
 title: Inventory error found later
@@ -291,6 +347,23 @@ Counterbalancing vs. non-counterbalancing errors
 
 **Non-counterbalancing:** errors such as unrecorded depreciation, which do not reverse until the asset is disposed of. They always require a correcting entry.
 
+## error-found-same-year
+title: Error found before closing
+section: correcting-entries
+
+Repair of \$5,000 debited to Equipment, found before the books close.
+
+Correcting entry?
+
+???
+
+```journal
+Dr. Repairs expense[x] 5,000
+Cr. Equipment[a] 5,000
+```
+
+Same period, books still open: just move the amount. Only a mistake in a **closed** year goes through retained earnings.
+
 ## asset-charged-to-expense
 title: Asset charged to expense
 section: correcting-an-asset-charged-to-expense
@@ -308,3 +381,16 @@ Cr. Retained earnings[e] 30,000
 ```
 
 Two years of depreciation at \$10,000 should have been recorded, so retained earnings is understated by \$50,000 - \$20,000. Year 3 depreciation is then recorded as usual.
+
+## principle-change-disclosures
+title: Disclosing a change in principle
+section: disclosures
+
+Change in principle: what the notes disclose
+
+???
+
+1. The **nature** of the change and why the new principle is **preferable**
+2. How it was applied
+3. Its effect on income from continuing operations, net income, other affected lines, and **per-share amounts** for each period presented
+4. The **cumulative effect** on opening retained earnings

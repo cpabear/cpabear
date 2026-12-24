@@ -40,6 +40,20 @@ Dependent care credit?
 
 The \$5,000 paid outside the FSA does not all count, because it is over the reduced cap.
 
+## dependent-care-fsa-vs-credit
+title: Choosing between exclusion and credit
+section: flexible-spending-accounts
+
+\$12,000 of day care for two children, 24% bracket. FSA limit \$7,500; credit is 20% of up to \$6,000.
+
+Income tax saved: FSA vs. credit?
+
+???
+
+**FSA: \$1,800** (24% × \$7,500), plus FICA. **Credit: \$1,200** (20% × \$6,000).
+
+The family cannot have both here, because the \$7,500 exclusion uses up the \$6,000 credit cap.
+
 ## hsa-triple-advantage
 title: HSA tax advantages
 section: health-savings-accounts
@@ -53,6 +67,32 @@ HSA: three tax advantages
 3. Distributions for qualified medical expenses are tax-free.
 
 A nonqualified distribution is taxable and, before age 65, also bears a **20% penalty**.
+
+## hsa-payroll-vs-direct
+title: Two ways to fund an HSA
+section: health-savings-accounts
+
+HSA contribution: through payroll vs. paid in directly
+
+???
+
+**Payroll:** excluded from wages, which saves income tax **and FICA**.
+
+**Direct:** deducted **for AGI**, whether or not the person itemizes, which saves income tax only.
+
+## hsa-nonqualified-withdrawal
+title: Spending HSA money on something else
+section: health-savings-accounts
+
+Age 50, 24% bracket, takes \$5,000 from an HSA for a vacation.
+
+Federal tax cost?
+
+???
+
+**\$2,200:** \$1,200 of income tax (24%) plus a \$1,000 penalty (20%).
+
+From age 65, only the income tax applies.
 
 ## hsa-eligibility
 title: Who can contribute to an HSA
@@ -100,19 +140,9 @@ HSA testing period failed: tax consequences
 
 ???
 
-The contributions that **only the last-month rule allowed** are included in gross income for the year eligibility ends, plus a **10% additional tax** on them.
+The contributions that **only the last-month rule allowed** are included in gross income for the year eligibility ends, plus a **10% additional tax** on them. The money itself stays in the HSA.
 
-Contributions the person's own months of coverage supported are not affected.
-
-## hsa-testing-period-exceptions
-title: Leaving HDHP coverage without a cost
-section: partial-year-eligibility-and-the-last-month-rule
-
-HSA testing period: two exceptions
-
-???
-
-**Death or disability.** For any other reason, the extra contributions become taxable, though the money itself stays in the HSA.
+Death and disability are the only exceptions.
 
 ## temporary-deductions-list
 title: Temporary deductions for 2025-2028
@@ -128,6 +158,23 @@ Four temporary individual deductions, 2025-2028
 4. The senior deduction
 
 They are taken **after AGI**, so they reduce taxable income but not AGI, and they are available **whether or not the taxpayer itemizes**.
+
+## temporary-deduction-maximums
+title: Caps on the temporary deductions
+section: temporary-deductions-for-2025-2028
+
+Maximums: tips, overtime, car loan interest, senior
+
+???
+
+| Deduction | Maximum |
+|---|---:|
+| Tips | \$25,000 per return |
+| Overtime | \$12,500 (\$25,000 joint) |
+| Car loan interest | \$10,000 |
+| Senior | \$6,000 per person 65 or older |
+
+These amounts are fixed in the statute, not indexed.
 
 ## qualified-overtime
 title: Qualified overtime deduction
@@ -214,6 +261,18 @@ AGI floors: medical, personal casualty, charitable
 
 A personal casualty loss must come from a federally declared disaster (or, from 2026, a state-declared one) and is first reduced by \$100. The charitable floor is measured on the contribution base, which is generally AGI.
 
+## mortgage-interest-limits
+title: Debt that supports the deduction
+section: itemized-deductions
+
+Home mortgage interest: which debt counts
+
+???
+
+Up to **\$750,000** (\$375,000 married filing separately) of debt used to **buy, build, or substantially improve** the home.
+
+Interest on home equity debt spent on anything else, such as a car or tuition, is not deductible.
+
 ## wagering-losses
 title: Wagering losses
 section: itemized-deductions
@@ -273,6 +332,18 @@ The **lesser of**:
 
 The prior-year test needs a filed return for a full 12-month year. No penalty applies if the tax due after withholding is less than \$1,000.
 
+## estimated-tax-due-dates
+title: Installment dates for individuals
+section: estimated-tax-payments
+
+Individual estimated tax: four due dates
+
+???
+
+**April 15, June 15, September 15, and January 15** of the next year. Each installment is 25% of the required annual payment.
+
+A calendar-year C corporation's fourth installment is due earlier, on December 15.
+
 ## quarterly-estimate-computation
 title: Sizing quarterly estimates
 section: estimated-tax-payments
@@ -291,6 +362,22 @@ Quarterly estimate to avoid a penalty?
 
 The safe harbor avoids the penalty, not the tax. Morgan still owes \$15,000 with the return.
 
+## estimate-in-a-falling-income-year
+title: Estimates when income falls
+section: estimated-tax-payments
+
+Last year: tax \$90,000, AGI \$250,000. This year: tax \$60,000, withholding \$30,000.
+
+Quarterly estimate to avoid a penalty?
+
+???
+
+**\$6,000.**
+
+1. 90% of this year's tax: \$54,000.
+2. 110% of last year's tax: \$99,000.
+3. The lesser, \$54,000, less \$30,000 withheld = \$24,000, ÷ 4.
+
 ## annualized-income-installment
 title: Annualized income installment method
 section: the-annualized-income-installment-method
@@ -305,17 +392,36 @@ First annualized installment?
 
 The required installment is the lesser of the annualized amount or the regular one, and the difference is added to the next regular installment. So the method helps only while income lags behind.
 
-## capital-gain-property-gift
-title: Long-term stock given to charity
+## charitable-agi-limits
+title: Percentage limits by type of gift
 section: charitable-contributions-of-noncash-property
 
-Long-term gain property to a public charity: deduction, limit
+AGI limits: gifts to a public charity
 
 ???
 
-**Fair market value, up to 30% of AGI.** The donor can elect to deduct only **basis**, which raises the limit to 50%.
+| Gift | Limit |
+|---|---:|
+| Cash | 60% |
+| Long-term gain property, at FMV | 30% |
+| Same property, electing basis | 50% |
+| Ordinary income property, at basis | 50% |
 
-Cash has a 60% limit. Deductions over a limit carry forward 5 years.
+Amounts over a limit carry forward 5 years.
+
+## thirty-percent-limit-computation
+title: Stock gift over the AGI limit
+section: charitable-contributions-of-noncash-property
+
+AGI \$100,000. Long-term stock (basis \$20,000, FMV \$45,000) to a public charity. Ignore the 0.5% floor.
+
+Deduction this year?
+
+???
+
+**\$30,000**, which is 30% of AGI. The other \$15,000 carries forward 5 years.
+
+Electing basis would allow only \$20,000 and lose the \$25,000 of appreciation for good.
 
 ## basis-only-gifts
 title: Tangible property given to charity

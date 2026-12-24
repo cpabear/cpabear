@@ -2,30 +2,6 @@
 chapter: tcp-reviewing-asset-disposition-schedules
 ---
 
-## selling-costs-land-and-building
-title: Selling costs on land and building
-section: solution
-
-Property sold for \$500,000: \$400,000 building, \$100,000 land. Selling costs \$30,000, land cost \$70,000.
-
-Gain on the land?
-
-???
-
-**\$24,000.** The selling costs are split the same way as the price, so the land bears 20% of them, or \$6,000: \$100,000 - \$70,000 - \$6,000.
-
-The land goes in Part I of Form 4797, and the building, if it has a gain, in Part III.
-
-## vacant-building-depreciation
-title: Depreciation on a vacant rental
-section: solution
-
-Vacant rental still listed, no depreciation claimed: does basis fall?
-
-???
-
-**Yes.** A building listed for rent is in service even while vacant, so depreciation was allowable. Basis falls by the allowable amount although it was never deducted, which raises the gain on a sale.
-
 ## missed-depreciation-recovery
 title: Recovering missed depreciation
 section: solution
@@ -52,20 +28,6 @@ Gain, and new machine's basis?
 
 Like-kind treatment would wrongly show no gain and a \$65,000 basis.
 
-## trade-in-self-employment-income
-title: Trade-in gain and self-employment income
-section: solution
-
-Correction adds \$20,000 of recapture on Form 4797, \$20,000 of depreciation on Schedule C.
-
-Effect on taxable and self-employment income?
-
-???
-
-**Taxable income does not change. Self-employment income falls by \$20,000.**
-
-The extra depreciation reduces Schedule C income, but gain reported on Form 4797 is not self-employment income.
-
 ## installment-sale-all-recapture
 title: Installment sale of expensed equipment
 section: solution
@@ -79,18 +41,6 @@ Gain to report, and when?
 **\$36,000 of ordinary income in the year of sale, and no gain later.**
 
 The gain is less than the \$60,000 of depreciation, so all of it is §1245 recapture, and nothing is left for the installment method. Later payments bring only interest income.
-
-## lookback-after-software-change
-title: Lookback after a software change
-section: solution
-
-Section 1231 lookback after a tax software change: how to check
-
-???
-
-**By reading the prior five years' returns**, since a conversion can drop the history.
-
-For an individual, the correction makes part of the net gain ordinary and also shrinks the unrecaptured §1250 gain taxed at up to 25%.
 
 ## book-basis-vs-tax-basis
 title: Machine sale on a draft schedule
@@ -117,20 +67,6 @@ What to correct?
 ???
 
 **Nothing.** The assumed mortgage is part of the amount realized, so the price is right as reported. Clear the message with a note citing the closing statement.
-
-## expensed-asset-casualty-gain
-title: Insurance on fully expensed equipment
-section: solution-1
-
-Fire destroys a fully expensed machine (cost \$45,000). Insurance \$30,000, no replacement.
-
-Amount and character of the gain?
-
-???
-
-**\$30,000 of ordinary income.** The tax basis is zero, and the gain is less than the \$45,000 of depreciation, so all of it is §1245 recapture.
-
-Nothing above recapture is left for the casualty netting. With no replacement, there is no involuntary conversion deferral to elect.
 
 ## property-sold-to-shareholder
 title: Building and land sold to a shareholder

@@ -58,18 +58,6 @@ First normal form (1NF): requirements
 
 Numbered columns such as Product1, Product2 are a repeating group, just like a list in one cell.
 
-## numbered-columns
-title: Numbered phone columns
-section: first-normal-form
-
-Vendors: VendorID (key), Phone1, Phone2, Phone3.
-
-Normal form broken?
-
-???
-
-**First normal form**: the phone columns are a repeating group, and a fourth number has nowhere to go. Move the numbers to a separate table with one row per vendor and phone number.
-
 ## second-normal-form
 title: Second normal form
 section: second-normal-form
@@ -220,16 +208,6 @@ Ruled out: ItemCode determines Warehouse, or Description?
 
 ItemCode may determine Description, but the rows cannot prove it. Check the data dictionary.
 
-## customer-city-on-orders
-title: Customer details on every order
-section: third-normal-form
-
-Orders also stores customer name and city: normal form broken?
-
-???
-
-**Third normal form**: the name and city depend on CustomerID, a non-key field. When a customer moves, every one of its order rows must change, and missing one leaves the data inconsistent.
-
 ## orders-after-the-split
 title: Linking orders to customers
 section: third-normal-form
@@ -253,29 +231,6 @@ Key (EmployeeID, ProjectID): where do name, budget, hours belong?
 
 HoursWorked depends on the whole key, so it stays.
 
-## timesheet-as-junction-table
-title: Role of a normalized timesheet table
-section: second-normal-form
-
-Timesheet (EmployeeID, ProjectID, HoursWorked): kind of table?
-
-???
-
-A **junction table** for the many-to-many relationship between employees and projects. Together the IDs are its primary key, and each is also a **foreign key** to its own table.
-
-## repeated-region-manager
-title: Regional manager on every row
-section: when-denormalization-is-deliberate
-
-Repeated data in a dimension table: four conditions
-
-???
-
-1. A controlled ETL process **loads** it from normalized sources.
-2. Users **cannot edit** it.
-3. Each load is **reconciled** to the source.
-4. The data dictionary **documents** the design.
-
 ## reporting-a-finding
 title: Writing up a database finding
 section: examining-a-databases-structure
@@ -289,6 +244,20 @@ Database design finding: four things to state
 3. Whether that error **has already happened**.
 4. The **fix**: correct the data first, then add the constraint or change the design so it cannot recur.
 
+## examining-a-database
+title: Examining a relational database
+section: examining-a-databases-structure
+
+Examining a relational database: five things to check
+
+???
+
+1. **Entity integrity:** every table has a primary key.
+2. **Referential integrity:** relationships are enforced foreign keys.
+3. **Domain integrity:** types, `NOT NULL`, and allowed values are enforced.
+4. **Data dictionary:** it exists and agrees with the schema.
+5. **Normalization:** any redundancy is deliberate.
+
 ## limits-of-check
 title: Limits of a CHECK constraint
 section: rules-that-span-rows-or-tables
@@ -301,43 +270,9 @@ Which can a `CHECK` enforce?
 
 ???
 
-**Only the first.** A `CHECK` tests the fields of the row being saved. In most databases it cannot look at other rows or other tables, which the second and third rules need.
+**Only the first.** A `CHECK` tests the fields of the row being saved. In most databases it cannot look at other rows or other tables.
 
-## rules-spanning-tables
-title: Enforcing rules that span tables
-section: rules-that-span-rows-or-tables
-
-Rules that span tables: where are they applied?
-
-???
-
-In the **application or a trigger**. An application can be bypassed by imports and direct changes, and a trigger can be switched off, often for bulk loads and migrations.
-
-## duplicate-po-number
-title: Purchase orders with no primary key
-section: solution
-
-No primary key; PO 6120 appears twice, for two vendors.
-
-Risk in the three-way match?
-
-???
-
-One vendor's invoice can be **approved against the other vendor's PO**, because documents are matched by PO number.
-
-A foreign key must point to a **primary or unique key**, and PONumber is neither.
-
-## negative-line-threshold
-title: Negative line on a purchase order
-section: solution
-
-Manager approval needed at \$10,000. PO: 500 units at \$22, and -60 units at \$22.
-
-Sent to the manager? Missing constraint?
-
-???
-
-**No.** The total is \$11,000 - \$1,320 = \$9,680, just under the threshold, although \$11,000 of goods were ordered. `CHECK (Quantity > 0)` would refuse the negative line, and returns belong on debit memos.
+The second and third rules need the **application or a trigger**, both of which can be bypassed or switched off.
 
 ## one-id-two-names
 title: Query that groups orders by buyer

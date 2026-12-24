@@ -16,6 +16,19 @@ Operating system: three control functions
 
 An unpatched operating system, or one left on default settings, can expose every application running on it.
 
+## server-types
+title: Types of servers
+section: servers
+
+Server types: application, database, web, file
+
+???
+
+- **Application server:** runs business software, such as the ERP system.
+- **Database server:** stores and manages the data that applications use.
+- **Web server:** delivers web pages and web applications to users.
+- **File server:** central storage for documents.
+
 ## hypervisor-risk
 title: Hypervisor risk
 section: servers
@@ -39,15 +52,7 @@ Virtual machine vs. container
 - **Virtual machine:** runs its **own operating system** under a hypervisor.
 - **Container:** packages an application with the libraries and settings it needs, and **shares the host's operating system**.
 
-## container-isolation
-title: Isolation of containers
-section: containers
-
-Better isolated: virtual machine or container?
-
-???
-
-The **virtual machine**. Containers on a host share its kernel, so a flaw in the kernel can expose the host and every other container on it.
+The virtual machine is better isolated: a flaw in the shared kernel can expose every container on the host.
 
 ## patching-containers
 title: Patching containers
@@ -73,6 +78,19 @@ Router, switch, firewall, load balancer
 - **Switch:** connects devices **within** the same network.
 - **Firewall:** allows or blocks traffic by predefined rules. It is a preventive control.
 - **Load balancer:** spreads traffic across several servers so that none is overwhelmed.
+
+## end-user-devices
+title: Risk of end-user devices
+section: end-user-devices
+
+End-user devices: two roles in an attack or a leak
+
+???
+
+1. A frequent **entry point** for attacks, such as a phishing email opened on a laptop.
+2. A frequent **exit point** for data, such as a lost phone.
+
+Typical controls are device encryption, mobile device management, automatic locking, and remote wipe.
 
 ## middleware
 title: Middleware
@@ -111,22 +129,6 @@ NIST: five characteristics of cloud computing
 3. Resource pooling.
 4. Rapid elasticity.
 5. Measured service (pay for what you use).
-
-## matching-cloud-characteristics
-title: Matching NIST cloud characteristics
-section: cloud-computing
-
-NIST cloud characteristic?
-
-- Capacity grows and shrinks
-- Shared hardware
-- Billing by use
-
-???
-
-- Grows and shrinks with demand: **rapid elasticity**.
-- Shared among many customers: **resource pooling**.
-- Billed by use: **measured service**.
 
 ## cloud-service-models
 title: IaaS, PaaS, and SaaS
@@ -187,16 +189,16 @@ Two public clouds, no private: hybrid, multi-cloud, or both?
 An organization can be one, the other, or both.
 
 ## vendor-lock-in
-title: Multi-cloud and vendor lock-in
+title: Vendor lock-in
 section: multi-cloud
 
-Multi-cloud: when is there still vendor lock-in?
+Vendor lock-in
 
 ???
 
-When its application is **built on that provider's proprietary services**. The benefit is real only if workloads are spread out or can actually move.
+It is **hard to move to another provider**, usually because applications are built on the first provider's **proprietary services**.
 
-Each added provider also brings its own responsibility split, security settings, contract, and SOC reports to oversee.
+Using several clouds reduces it only if workloads are spread out or can actually move.
 
 ## security-of-vs-in-the-cloud
 title: Security of the cloud vs. in the cloud
@@ -271,36 +273,6 @@ Five usual duties of a cloud provider
 4. **Handle data lawfully**, and return or delete it when the contract ends.
 5. **Give assurance** over its controls, usually through SOC reports.
 
-## building-on-a-provider-platform
-title: Own application on a provider's platform
-section: cloud-service-models
-
-Illini's app on a provider's OS and middleware: which cloud model?
-
-???
-
-**PaaS (Platform as a Service).** Under IaaS, Illini would manage the operating system and middleware too. Under SaaS, the provider would supply the application.
-
-## saas-administrator-rights
-title: Administrator rights in a SaaS application
-section: the-shared-responsibility-model
-
-SaaS admin rights: does Polar or the provider decide?
-
-???
-
-**Polar.** Identity and access management stays with the customer even under SaaS. Polar must decide whether the employee needs the rights, and set the permissions itself.
-
-## report-on-a-cloud-provider
-title: Assurance over a cloud provider
-section: reading-a-providers-soc-report
-
-Which report: cloud provider's controls worked all year?
-
-???
-
-A **SOC 2® Type 2 report**. It gives an opinion on the design and operating effectiveness of controls, for the Trust Services categories selected, **over a period of time**.
-
 ## coso-cloud-accountability
 title: Accountability for cloud use
 section: coso-guidance-on-cloud-computing-governance
@@ -312,6 +284,21 @@ COSO: who is accountable for an entity's cloud use?
 **The entity's board and management.** Outsourcing the technology does not outsource accountability.
 
 The guidance applies COSO's enterprise risk management framework, with its five components and 20 principles, to the decision to use cloud services and to ongoing oversight.
+
+## cloud-governance-questions
+title: Governing cloud use
+section: coso-guidance-on-cloud-computing-governance
+
+Cloud governance: what the board and management ask about
+
+???
+
+- **Strategy:** do cloud risks fit the entity's **risk appetite**?
+- **Provider risk:** an outage, a failure, or lock-in
+- **Data location** and compliance
+- **Contract terms:** service levels, incident notice, SOC reports, and an exit plan
+- **Unauthorized use**
+- **Ongoing monitoring**
 
 ## shadow-it
 title: Shadow IT

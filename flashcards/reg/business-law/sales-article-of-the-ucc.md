@@ -10,21 +10,24 @@ Contract for goods and services: test for governing law
 
 ???
 
-By the **predominant purpose test**. If the main purpose is to buy goods, Article 2 governs the whole contract; if services, the common law does.
+The **predominant purpose test**. If the main purpose is to buy goods, Article 2 governs the whole contract; if services, the common law does.
 
 Under the 2022 amendments, adopted by most states, when services predominate, the Article 2 rules that relate mainly to the goods still apply to the goods part.
 
-## merchant-status
-title: Merchant status
+## merchant-only-rules
+title: Rules only for merchants
 section: merchants
 
-Furniture dealer Grizzly sells a showroom desk, then its old truck.
-
-Merchant?
+UCC Article 2: four rules that turn on being a merchant
 
 ???
 
-**In the desk sale, yes; in the truck sale, likely not.** A merchant deals in goods **of the kind sold**, or holds itself out as having special knowledge or skill about them. Grizzly does not deal in vehicles.
+1. **Firm offers** without consideration
+2. **Additional terms** in an acceptance join the contract
+3. **Written confirmation** satisfies the Statute of Frauds
+4. **Warranty of merchantability**
+
+A merchant deals in goods **of the kind sold** or claims special knowledge of them.
 
 ## essential-term-quantity
 title: Term a sales contract must state
@@ -46,17 +49,19 @@ Offer for goods irrevocable without consideration: when?
 
 ???
 
-It is made by a **merchant**, in a **signed writing**, that **assures** the offer will be held open.
+When it is made by a **merchant**, in a **signed writing** that **assures** the offer will be held open.
 
-This **firm offer** stays open for the time stated, or a reasonable time if none is stated, but never more than **3 months**, even if the writing promises longer.
+This **firm offer** stays open for the time stated, or a reasonable time if none is stated, but never more than **3 months**.
 
 ## additional-terms-between-merchants
 title: Additional terms between merchants
 section: acceptance-and-the-battle-of-the-forms
 
-Added terms between merchants: three exclusions
+UCC acceptance adds terms, both merchants: when are they left out?
 
 ???
+
+They join the contract automatically **unless**:
 
 1. The offer **expressly limits** acceptance to its own terms.
 2. The new terms **materially alter** the contract.
@@ -108,24 +113,10 @@ UCC Statute of Frauds: four exceptions (SWAP)
 
 ???
 
-- **S**pecially made goods not suitable for sale to others, once the seller has substantially begun
+- **S**pecially made goods not suitable for others, once the seller has substantially begun
 - **W**ritten confirmation between merchants
 - **A**dmission in court that a contract was made
-- **P**erformance: goods or payment received and accepted
-
-## partial-performance-quantity
-title: Oral contract partly performed
-section: statute-of-frauds
-
-Oral contract for 100 chairs at \$50 each. Buyer has received and accepted 30.
-
-Enforceable for how many?
-
-???
-
-**30.** Performance makes an oral contract enforceable only for the **quantity** received and accepted, or paid for.
-
-An admission in court works the same way, up to the quantity admitted.
+- **P**erformance: goods or payment received and accepted, but only for **that quantity**
 
 ## quantity-in-the-writing
 title: Writing with the wrong quantity
@@ -194,50 +185,27 @@ A **shipment** contract is presumed.
 title: Risk of loss with a carrier
 section: risk-of-loss
 
-Risk of loss: shipment vs. destination contract
+Risk of loss passes when: shipment vs. destination contract
 
 ???
 
-- **Shipment:** when the seller delivers the goods to the **carrier**.
-- **Destination:** when the goods are **tendered at the destination**.
+Risk passes to the buyer:
 
-The parties can agree otherwise.
+- **Shipment:** when the seller delivers the goods to the **carrier**
+- **Destination:** when the goods are **tendered at the destination**
+
+If the goods are nonconforming, it stays with the seller until the seller cures or the buyer accepts.
 
 ## risk-of-loss-pickup
 title: Risk of loss when the buyer picks up
 section: risk-of-loss
 
-Risk of loss before pickup: merchant vs. non-merchant seller
+Goods destroyed before pickup: who bears the loss, merchant vs. non-merchant seller?
 
 ???
 
 - **Merchant seller:** the **seller**. Risk passes only when the buyer **receives** the goods.
 - **Non-merchant seller:** the **buyer**. Risk passes when the seller **tenders** delivery by making the goods available.
-
-## risk-of-loss-nonconforming
-title: Risk of loss after a seller's breach
-section: risk-of-loss
-
-Risk of loss on nonconforming goods, shipment contract
-
-???
-
-**The seller.** When the buyer may reject nonconforming goods, the risk stays with the seller until it **cures** the defect or the buyer **accepts** the goods, even though risk normally passes at the carrier.
-
-## approval-vs-return
-title: Sale on approval vs. sale or return
-section: sale-on-approval-and-sale-or-return
-
-Sale on approval vs. sale or return
-
-???
-
-| | On approval | Sale or return |
-|---|---|---|
-| Buyer's purpose | Try the goods | Resell them |
-| Title and risk | Seller, until approval | Buyer, on delivery |
-
-The buyer's creditors can reach the goods only in a sale or return, or after approval.
 
 ## express-warranty-vs-puffery
 title: Express warranty vs. puffery
@@ -255,12 +223,12 @@ The seller need not say "warrant," and the buyer does not have to prove reliance
 title: Merchantability vs. fitness warranty
 section: implied-warranty-of-fitness-for-a-particular-purpose
 
-Warranty of merchantability vs. fitness
+Implied warranty of merchantability vs. fitness for a particular purpose
 
 ???
 
-- **Merchantability:** given only by a **merchant** who deals in goods of the kind. The goods are fit for their **ordinary** purposes.
-- **Fitness:** given by **any seller** with reason to know the buyer's **particular** purpose and that the buyer relies on the seller's skill or judgment, if the buyer does rely.
+- **Merchantability:** given only by a **merchant** in goods of the kind. The goods are fit for their **ordinary** purposes.
+- **Fitness:** given by **any seller** who has reason to know the buyer's **particular** purpose and that the buyer relies on the seller's judgment, if the buyer does rely.
 
 ## as-is-sale
 title: Effect of an as-is sale
@@ -274,17 +242,6 @@ section: disclaimers
 - **Not disclaimed:** **express** warranties and the warranty of **title**.
 
 Title can be disclaimed only by specific language or by circumstances showing that the seller does not claim full title.
-
-## disclaimer-wording
-title: Disclaiming the implied warranties
-section: disclaimers
-
-Wording to disclaim merchantability vs. fitness
-
-???
-
-- **Merchantability:** must mention "**merchantability**" and, if written, be **conspicuous**. It can be oral.
-- **Fitness:** must be **in writing** and **conspicuous**.
 
 ## adequate-assurance
 title: Grounds for insecurity
@@ -324,18 +281,6 @@ Seller's suit for the full price: three cases
 
 Otherwise, the seller is limited to damages based on the resale or market price.
 
-## reclaiming-delivered-goods
-title: Reclaiming goods from an insolvent buyer
-section: reclaiming-goods-from-an-insolvent-buyer
-
-Reclaiming goods from an insolvent buyer: deadline
-
-???
-
-**Within 10 days after the buyer received them.** The limit does not apply if the buyer misrepresented its solvency **in writing** to that seller within **3 months** before delivery.
-
-Goods already resold to a buyer in the ordinary course or another good-faith purchaser cannot be reclaimed.
-
 ## buyer-cover-damages
 title: Buyer's damages after cover
 section: buyers-remedies
@@ -369,7 +314,7 @@ Who owns it?
 
 ???
 
-**The customer.** Entrusting goods to a merchant who deals in goods of that kind gives it the power to transfer the owner's rights to a **buyer in the ordinary course**. The owner's remedy is against the jeweler.
+**The customer.** Entrusting goods to a merchant who deals in goods of that kind gives it the power to transfer the owner's rights to a **buyer in the ordinary course**. The owner's remedy is against the dealer.
 
 A shop that only repairs watches would have no such power.
 
@@ -377,11 +322,11 @@ A shop that only repairs watches would have no such power.
 title: Stolen goods vs. a bad check
 section: voidable-title
 
-Can owner recover from good-faith buyer: stolen? Bad check?
+Good-faith buyer's title: from a thief vs. from someone who paid by bad check
 
 ???
 
-- **Stolen: yes.** A thief has no title and can pass none.
-- **Bad check: no.** The seller had **voidable title**, which becomes good title in a good-faith purchaser for **value**.
+- **From a thief: none.** A thief has no title and can pass none, so the owner can recover the goods.
+- **From the bad-check buyer: good title.** That person had **voidable title**, which becomes good title in a good-faith purchaser for **value**.
 
-Someone who received the goods as a gift gives no value, so the owner could still recover them.
+A person who received the goods as a gift gives no value.

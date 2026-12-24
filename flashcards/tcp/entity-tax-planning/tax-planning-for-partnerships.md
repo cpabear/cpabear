@@ -29,18 +29,6 @@ Section 704(c) depreciation shortfall: three methods
 - **Traditional with curative allocations:** makes it up with **other actual** partnership tax items of the same character.
 - **Remedial:** creates **notional** items: a deduction for the cash partner and equal income for the contributor.
 
-## section-704c-full-cure
-title: Method that always cures a shortfall
-section: section-704c-methods
-
-Section 704(c) method that always cures a shortfall
-
-???
-
-**The remedial method**, because it creates notional items in whatever amount is needed.
-
-Curative allocations need **other actual partnership tax items** of the same character, and there may not be enough of them.
-
 ## ceiling-rule-shortfall
 title: Ceiling rule computation
 section: section-704c-methods
@@ -178,15 +166,7 @@ Riley's gain?
 1. FMV of the other property less outside basis: \$100,000 - \$70,000 = \$30,000.
 2. Net precontribution gain: \$50,000.
 
-## limits-of-the-seven-year-rule
-title: When the receipt rule stops applying
-section: receiving-other-property-within-7-years-737
-
-Contributing partner's gain on receiving other property: time limit
-
-???
-
-It ends **7 years** after the contribution. Getting back the **contributed property itself does not count** as receiving other property.
+The rule ends **7 years** after the contribution.
 
 ## gain-on-sale-with-liabilities
 title: Gain on the sale of an interest
@@ -253,6 +233,18 @@ The **capital gain** can be reported as payments are received.
 
 The **ordinary income from hot assets** (receivables, recapture, and inventory) is taxed in the **year of sale**, whatever cash has come in.
 
+## seller-and-buyer-of-an-interest
+title: Why the buyer wants an election
+section: planning-a-sale
+
+Sale of an appreciated partnership interest: why the buyer wants a Section 754 election
+
+???
+
+It raises the buyer's share of **inside basis** to match the price paid. The buyer gets more depreciation and is not taxed on gain built up **before** the purchase.
+
+Without it, inside basis stays the same.
+
 ## disguised-sale-presumption
 title: Disguised sale presumption
 section: disguised-sales-707a2b
@@ -301,13 +293,3 @@ Retiring general partner's goodwill, service partnership: in agreement vs. silen
 
 - **Provided for:** Section 736(b), **capital gain** to the retiring partner.
 - **Silent:** Section 736(a), **ordinary income** to the retiring partner, which lowers the remaining partners' taxable income.
-
-## goodwill-in-a-capital-partnership
-title: Goodwill where capital produces income
-section: payments-to-a-retiring-or-deceased-partner-736
-
-Retiring partner's goodwill, capital a material factor, agreement silent: tax?
-
-???
-
-As a **Section 736(b)** payment for partnership property, so capital gain. The special rule for a silent agreement covers only general partners in **service partnerships**.

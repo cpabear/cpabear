@@ -92,6 +92,25 @@ New annual amortization?
 
 It is a change in estimate, applied prospectively, so past amortization is not restated.
 
+## amortization-partial-year
+title: Amortization in the year of purchase
+section: finite-lived-intangibles-amortization
+
+Patent bought April 1 for \$96,000. Economic life 8 years, legal life 16 years.
+
+First-year entry?
+
+???
+
+\$96,000 ÷ 8 = \$12,000 a year × 9/12 = **\$9,000**.
+
+```journal
+Dr. Amortization expense[x] 9,000
+Cr. Accumulated amortization (patent)[ca] 9,000
+```
+
+Crediting the patent account directly is acceptable too.
+
 ## intangible-residual-value
 title: Intangible residual value
 section: residual-value
@@ -157,20 +176,6 @@ It **tests the asset for impairment, then amortizes it** over its remaining usef
 
 An impairment loss alone does not make the life finite: the written-down asset keeps being tested, not amortized.
 
-## goodwill-computation
-title: Goodwill computation
-section: indefinite-lived-intangibles-and-goodwill
-
-Business bought for \$900,000. Fair values: identifiable assets \$1,500,000, liabilities \$800,000.
-
-Goodwill?
-
-???
-
-**\$200,000.** Identifiable net assets are \$1,500,000 - \$800,000 = \$700,000, and goodwill is \$900,000 - \$700,000.
-
-Use fair values, not book values. Goodwill arises only in a business combination.
-
 ## goodwill-amortization
 title: Goodwill amortization
 section: indefinite-lived-intangibles-and-goodwill
@@ -182,6 +187,20 @@ Goodwill amortization: public vs. private company
 **Public company: no.** It is tested for impairment at least annually, at the reporting unit level.
 
 **Private company: only if it elects to**, on a straight-line basis over **10 years or less**.
+
+## finite-vs-indefinite
+title: Finite-lived vs. indefinite-lived
+section: indefinite-lived-intangibles-and-goodwill
+
+Finite-lived vs. indefinite-lived intangible: amortization and impairment
+
+???
+
+| | Finite | Indefinite |
+|---|---|---|
+| Amortized | Yes | No |
+| Tested | After a triggering event | At least annually |
+| Test | Undiscounted cash flows, then fair value | Fair value only |
 
 ## purchased-software-cost
 title: Purchased software cost
@@ -250,6 +269,20 @@ Capitalized hosting implementation costs: where and how long?
 - **Period:** straight-line over the hosting term, including renewals the customer is reasonably certain to exercise.
 - **Expense line:** the same one as the hosting fees.
 
+## hosting-implementation-computation
+title: Hosting implementation computation
+section: cloud-computing-arrangements
+
+Four-year cloud service contract. Vendor evaluation \$5,000, configuration and testing \$48,000, training \$7,000.
+
+Capitalized, and annual amortization?
+
+???
+
+**\$48,000 capitalized; \$12,000 a year** (\$48,000 ÷ 4), in the same expense line as the hosting fees.
+
+Vendor evaluation and training are expensed as incurred.
+
 ## hosting-cash-flows
 title: Hosting arrangement cash flows
 section: cash-flows-of-a-hosting-arrangement
@@ -317,20 +350,6 @@ Expense them **as incurred**, or **the first time the advertising takes place**.
 
 Under neither policy are the costs spread over the months the advertising runs.
 
-## advertising-expense-computation
-title: Advertising expense computation
-section: advertising-costs
-
-Expense at first showing. Paid in Year 1: \$18,000 commercial first airing December; airtime \$15,000 December, \$30,000 January.
-
-Year 1 expense?
-
-???
-
-**\$33,000**: \$18,000 of production + \$15,000 of December airtime.
-
-Airtime is expensed when the advertising runs, not when it is paid for. The \$30,000 is prepaid advertising at year-end.
-
 ## crypto-measurement
 title: Crypto asset measurement
 section: crypto-assets
@@ -342,15 +361,3 @@ Bitcoin: type of asset and measurement
 It is an **intangible asset**, measured at **fair value** each period, with changes in **net income**.
 
 It is not cash, a financial instrument, or tangible property. Crypto assets at fair value are presented separately from other intangibles.
-
-## crypto-out-of-scope
-title: Non-fungible tokens (NFTs)
-section: crypto-assets
-
-Non-fungible token (NFT): measurement
-
-???
-
-At **cost less impairment**, under the general intangible asset guidance. The fair value rule covers a crypto asset only if it meets all of the rule's conditions, and one of them is that the asset is **fungible**.
-
-An asset created or issued by the company itself or its related parties fails too.

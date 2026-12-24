@@ -50,52 +50,6 @@ Top-down ICFR audit: five steps in order
 4. Understand the likely sources of misstatement.
 5. Select the controls to test.
 
-## entity-level-controls
-title: Spotting entity-level controls
-section: the-top-down-risk-based-approach
-
-Entity-level control? (a) period-end reporting, (b) invoice matching, (c) override
-
-???
-
-**(a) and (c).** Entity-level controls also include those over the control environment, risk assessment, shared service centers, and the monitoring of other controls.
-
-(b) is a process-level control. The auditor evaluates entity-level controls first, because they affect how much testing the process level needs.
-
-## evidence-from-timing
-title: Timing and strength of evidence
-section: timing-of-tests-and-changes-in-controls
-
-ICFR test evidence: period length and timing
-
-???
-
-A **longer** period gives more evidence than a short one, and testing **closer to year-end** gives more than testing earlier in the year. The auditor balances the two.
-
-## interim-roll-forward
-title: Controls tested at an interim date
-section: timing-of-tests-and-changes-in-controls
-
-Control tested in August, ICFR opinion December 31: what to determine
-
-???
-
-What **additional evidence** it needs about how the control operated during the **remaining period**.
-
-It needs less for a low-risk control with clean interim results and a short remaining period, and more for a high-risk control tested months before year-end.
-
-## superseded-control
-title: Testing a superseded control
-section: timing-of-tests-and-changes-in-controls
-
-ICFR: when to skip testing a replaced control
-
-???
-
-When the new control **achieves the control objective** and has been in effect **long enough to test** its design and operating effectiveness.
-
-The auditor still tests the old control if its control risk assessment in the financial statement audit depends on it, because that audit covers the whole year.
-
 ## weakness-fixed-before-year-end
 title: Weakness fixed before year-end
 section: timing-of-tests-and-changes-in-controls
@@ -118,18 +72,6 @@ Material weakness: "reasonable possibility"
 
 When the likelihood is either **reasonably possible or probable**, as those terms are used for loss contingencies under U.S. GAAP. In other words, the chance is **more than remote**.
 
-## small-balance-magnitude
-title: Small balance, missing completeness control
-section: likelihood-magnitude-and-compensating-controls
-
-Warranty liability \$50,000, completeness controls failed, materiality \$400,000.
-
-Does the small balance rule out a material weakness?
-
-???
-
-**No.** The recorded amount generally caps how much a balance can be **overstated**, but an **understatement** can be larger. The unrecorded liability could exceed materiality.
-
 ## compensating-control-precision
 title: Compensating for a failed control
 section: likelihood-magnitude-and-compensating-controls
@@ -141,16 +83,6 @@ Does the review compensate?
 ???
 
 **No.** A compensating control mitigates a deficiency only if it is **precise enough** to prevent or detect a misstatement that could be material. This review would miss a \$300,000 error.
-
-## prudent-officials
-title: Prudent officials test
-section: likelihood-magnitude-and-compensating-controls
-
-Prudent officials test failed: what it indicates
-
-???
-
-It is an **indicator of a material weakness**. The auditor asks what would satisfy prudent officials in the conduct of their own affairs.
 
 ## who-hears-about-deficiencies
 title: Who is told of each deficiency
@@ -168,16 +100,6 @@ Issuer's ICFR deficiencies: who is told, by severity
 
 Material weaknesses are communicated before the ICFR report is issued. The audit committee is told that management received the list of all deficiencies.
 
-## ineffective-audit-committee
-title: Ineffective audit committee
-section: communicating-deficiencies
-
-Ineffective audit committee oversight: whom to tell
-
-???
-
-The **board of directors, in writing**.
-
 ## no-lesser-deficiencies-report
 title: Reporting no lesser deficiencies
 section: communicating-deficiencies
@@ -187,6 +109,20 @@ ICFR audit: may it report no lesser deficiencies?
 ???
 
 **No.** An audit of ICFR does not give assurance that every lesser deficiency was found, so the auditor may not issue such a report.
+
+## forming-the-icfr-opinion
+title: Evidence behind the ICFR opinion
+section: the-opinion-on-internal-control
+
+Forming the ICFR opinion: three sources of evidence
+
+???
+
+1. The auditor's own **tests of controls**
+2. **Misstatements** found in the financial statement audit
+3. **Every deficiency** identified
+
+The auditor also evaluates whether **management's report** on ICFR has the required elements and is properly presented.
 
 ## icfr-opinion-choices
 title: Possible opinions on ICFR
@@ -226,16 +162,6 @@ ICFR report's limitations section: two warnings
 
 1. Because of its inherent limitations, ICFR **may not prevent or detect** misstatements.
 2. Controls judged effective today **may become inadequate** as conditions change.
-
-## corrective-actions-after-year-end
-title: Corrective actions after year-end
-section: what-the-report-contains
-
-Later fixes in management's ICFR report: auditor's treatment
-
-???
-
-The auditor **disclaims an opinion** on it.
 
 ## management-report-elements
 title: Management's report on ICFR

@@ -2,6 +2,19 @@
 chapter: reg-licensing-and-disciplinary-systems
 ---
 
+## board-functions
+title: What a state board does
+section: role-and-authority
+
+State board of accountancy: main functions
+
+???
+
+- Grants and renews **licenses** and **firm permits**
+- Sets education, exam, experience, and **CPE** requirements
+- Requires **peer review** of firms that do attest work
+- Investigates complaints and **disciplines** licensees
+
 ## board-vs-aicpa
 title: State board vs. AICPA
 section: role-and-authority
@@ -37,16 +50,6 @@ CPA license: traditional vs. newer pathway
 | Experience | Typically 1 year | 2 years |
 
 Both require passing all four exam sections. The newer pathway applies only in states that adopt it.
-
-## exam-credit-window
-title: CPA Exam credit window
-section: licensing-requirements
-
-CPA Exam credit window
-
-???
-
-**Each state board** sets it. The NASBA model is a **rolling 30 months**, and some boards allow longer.
 
 ## cpe-typical-rule
 title: Continuing professional education
@@ -86,20 +89,6 @@ Meets UAA ownership rules?
 
 The other test is met: licensed CPAs hold a **simple majority** of the financial interests and voting rights.
 
-## system-vs-engagement-review
-title: Type of peer review
-section: firm-permits
-
-Peer review type: audits, reviews, tax returns only
-
-???
-
-- **Audits:** a **system review** of the firm's whole system for managing quality.
-- **Reviews or compilations:** an **engagement review** of a sample of engagements.
-- **Tax returns only:** no peer review.
-
-Under the AICPA's program, a firm is reviewed once every three years.
-
 ## using-the-cpa-title
 title: Using the CPA title
 section: who-may-use-the-cpa-title
@@ -121,6 +110,20 @@ Allowed unlicensed: compilation report, tax returns, bookkeeping?
 **Prepare tax returns and keep books**, as long as the person avoids the CPA title.
 
 Only a licensee may issue a report on another entity's financial statements, whether it is an audit, review, or **compilation** report.
+
+## discipline-grounds
+title: Grounds for board discipline
+section: grounds-for-discipline
+
+State board discipline: grounds
+
+???
+
+- **Fraud** in getting the license
+- Dishonesty, fraud, or **gross negligence** in the work
+- Violating the accountancy law or professional standards
+- **Conviction** of a felony or a crime of dishonesty
+- **Discipline by another authority**
 
 ## discipline-by-another-authority
 title: Discipline by another regulator

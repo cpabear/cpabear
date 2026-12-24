@@ -28,6 +28,28 @@ Compensation and gain?
 
 **\$4,000 of compensation and \$1,500 of gain.** Pay in property is income at its fair market value when received, and that value becomes the employee's basis, so only later appreciation is gain.
 
+## fringe-benefits-sorted
+title: Which fringe benefits are taxable
+section: fringe-benefits
+
+Employer pays health insurance, moving costs, transit pass, golf club dues: which taxable?
+
+???
+
+**The moving costs and the club dues.** A fringe benefit is wages unless a specific exclusion covers it.
+
+Health insurance is fully excluded, and a transit pass up to a monthly limit. Moving reimbursements are excluded only for the Armed Forces and some intelligence employees.
+
+## educational-assistance
+title: Employer educational assistance
+section: fringe-benefits
+
+Employer pays an employee's tuition or student loan: excluded amount
+
+???
+
+Up to **\$5,250** a year, tuition and student loan payments combined (indexed starting in 2027). Anything above that is wages.
+
 ## group-term-life-inclusion
 title: Group-term life insurance
 section: group-term-life-insurance-above-50000
@@ -55,6 +77,18 @@ Taxable discount?
 **\$100.** The excluded discount on merchandise is limited to the gross profit percentage times the customer price: 40% × \$500 = \$200. The rest of the \$300 discount is wages.
 
 For services, the limit is 20% of the customer price.
+
+## no-additional-cost-service
+title: No-additional-cost service
+section: qualified-employee-discounts
+
+No-additional-cost service
+
+???
+
+A fringe benefit **excluded with no dollar limit**: a service the employer sells to customers in the employee's own line of business that costs nothing substantial to provide.
+
+Example: a standby seat for an airline employee.
 
 ## municipal-vs-treasury-interest
 title: Municipal vs. Treasury interest
@@ -92,6 +126,16 @@ Qualified dividends: holding period
 **More than 60 days** during the 121-day period that begins 60 days before the ex-dividend date.
 
 Qualified dividends are taxed at the long-term capital gain rates of 0%, 15%, or 20%. The dividend must also come from a U.S. corporation or a qualifying foreign corporation.
+
+## credit-union-dividends
+title: Credit union dividends
+section: dividends
+
+Credit union "dividends" on a share account: how taxed?
+
+???
+
+As **interest**, at ordinary rates. They are never qualified dividends.
 
 ## advance-rent-and-deposits
 title: Advance rent and security deposits
@@ -132,6 +176,22 @@ Provisional income: three parts
 
 At most **85%** of the benefits is taxable. Tax-exempt interest is the item most often left out: it is not taxed itself, but it can make benefits taxable.
 
+## social-security-base-amounts
+title: Social Security base amounts
+section: retirement-income-and-social-security
+
+Social Security: provisional income ranges and the most that is taxable
+
+???
+
+| Single | Joint | Taxable |
+|---|---|---|
+| Under \$25,000 | Under \$32,000 | None |
+| To \$34,000 | To \$44,000 | Up to 50% |
+| Over \$34,000 | Over \$44,000 | Up to 85% |
+
+Spouses who file separately but lived together at any time have a base amount of **zero**.
+
 ## taxable-social-security
 title: Computing taxable Social Security
 section: retirement-income-and-social-security
@@ -161,6 +221,21 @@ Taxable part of a full year's payments?
 
 Once the whole \$60,000 has been recovered, every later payment is fully taxable.
 
+## early-distribution-both-plans
+title: Exceptions for IRAs and employer plans
+section: exceptions-to-the-10-additional-tax
+
+10% early distribution tax: four exceptions for IRAs and employer plans alike
+
+???
+
+1. Death
+2. Disability
+3. Substantially equal periodic payments
+4. Medical expenses above 7.5% of AGI
+
+The tax applies before age **59½**, on top of income tax, and only to the taxable part.
+
 ## early-distribution-exceptions
 title: Early distributions, IRA vs. employer plan
 section: exceptions-to-the-10-additional-tax
@@ -180,6 +255,18 @@ section: exceptions-to-the-10-additional-tax
 - Separation from service in or after the year the employee turns 55
 - Payment to a former spouse under a qualified domestic relations order
 
+## other-income-sorted
+title: Prizes, unemployment, and inheritances
+section: other-common-inclusions
+
+Taxable: unemployment compensation, lottery prize, inheritance, gambling winnings?
+
+???
+
+**All but the inheritance.** Gambling winnings are included in full, before any losses.
+
+Gifts and inheritances are excluded, but the income they later earn is taxable.
+
 ## taxable-damages
 title: Damages from a lawsuit
 section: other-common-inclusions
@@ -194,6 +281,22 @@ Gross income?
 
 Damages for emotional distress not caused by a physical injury are taxable too.
 
+## canceled-debt-exclusions
+title: Exclusions for canceled debt
+section: other-common-inclusions
+
+Canceled debt: main exclusions from gross income
+
+???
+
+1. Discharge in a **Title 11 bankruptcy**
+2. **Insolvency**, but only to its extent
+3. Qualified farm debt
+4. Qualified real property business debt
+5. Student loans discharged because of death or total disability
+
+Otherwise, canceled debt is income to the borrower.
+
 ## canceled-debt-insolvency
 title: Canceled debt outside bankruptcy
 section: other-common-inclusions
@@ -206,7 +309,7 @@ Gross income?
 
 **\$20,000.** Canceled debt is excluded only **to the extent of the insolvency**, here \$30,000.
 
-A discharge in a Title 11 bankruptcy case has its own exclusion. A taxpayer who excludes canceled debt generally reduces tax attributes such as NOLs and basis.
+A taxpayer who excludes canceled debt generally reduces tax attributes such as NOLs and basis.
 
 ## digital-assets-received
 title: Digital assets received as income
@@ -221,6 +324,17 @@ How tokens are reported: employee, contractor, staking
 - **Staking rewards:** other ordinary income, when the taxpayer gains control of them.
 
 Each is measured at **fair market value** when received, and that value becomes the basis of the tokens.
+
+## life-insurance-at-death
+title: Life insurance proceeds
+section: major-exclusions
+
+Life insurance proceeds: beneficiary vs. someone who bought the policy from the insured
+
+???
+
+- **Beneficiary:** excluded, whatever the amount.
+- **Buyer for value:** taxable above the price paid plus the premiums paid later.
 
 ## life-insurance-installments
 title: Life insurance paid in installments
@@ -292,6 +406,16 @@ Consultant has a client pay a \$10,000 fee to the consultant's son: who is taxed
 
 **The consultant.** Income is taxed to the person who **earns** it, and directing that it be paid to someone else does not shift it.
 
+## community-income
+title: Income in a community property state
+section: community-property
+
+Community property state, separate returns: who reports one spouse's wages?
+
+???
+
+**Each spouse reports half.** Income earned during the marriage belongs half to each.
+
 ## state-refund-tax-benefit
 title: Taxable state income tax refund
 section: the-tax-benefit-rule
@@ -305,6 +429,16 @@ Taxable refund?
 **\$700**, the **lesser** of the refund or the amount by which last year's itemized deductions exceeded the standard deduction.
 
 Had the taxpayer taken the standard deduction last year, none of the refund would be taxable, because the state tax was never deducted.
+
+## final-form-1040
+title: Final return of a decedent
+section: income-in-the-year-of-death
+
+Cash-method decedent's final Form 1040: period, and whether a joint return is allowed
+
+???
+
+**January 1 through the date of death**, reporting income received by then. A surviving spouse who has not remarried by year-end may file jointly, with the survivor's own income for the whole year.
 
 ## income-in-respect-of-decedent
 title: Paycheck received after death

@@ -50,18 +50,6 @@ Cost-benefit test for a new control
 
 When the **expected losses it prevents exceed its cost**. The same logic applies as for a capital project.
 
-## justifying-negative-npv
-title: Justifying a project with negative NPV
-section: intangible-and-nonfinancial-factors
-
-Portal: NPV -\$37,908, five-year annuity factor 3.7908. Customer satisfaction benefits not priced.
-
-Number that helps management decide?
-
-???
-
-The annual after-tax value those benefits must have: \$37,908 ÷ 3.7908 = **\$10,000**. If management believes satisfaction is worth at least that each year, the portal is justified.
-
 ## composite-unit-breakeven
 title: Breakeven with two products
 section: several-products-and-the-sales-mix
@@ -223,79 +211,6 @@ Cash breakeven, and result between it and accounting breakeven?
 **12,000 units** (\$300,000 ÷ \$25), against an accounting breakeven of 16,000.
 
 Between the two, the company reports an operating **loss** but still brings in more cash than it pays out. Cash breakeven measures liquidity, not profitability.
-
-## bundle-breakeven-dollars
-title: Breakeven from a product bundle
-section: several-products-and-the-sales-mix
-
-Bundle: 3 Trail (\$20 contribution margin each) with a Summit (\$45), sold for \$250. Fixed costs \$315,000.
-
-Breakeven in bundles and dollars?
-
-???
-
-**3,000 bundles and \$750,000.** A bundle's contribution margin is 3 × \$20 + \$45 = \$105, and \$315,000 ÷ \$105 = 3,000. In dollars, 3,000 × \$250, or \$315,000 ÷ 42%.
-
-## bundle-target-net-income
-title: Target net income with two products
-section: target-profit-after-tax
-
-Bundle: 3 Trail and 1 Summit, contribution margin \$105. Fixed costs \$315,000, tax rate 25%.
-
-Units of each for net income of \$126,000?
-
-???
-
-**13,800 Trail and 4,600 Summit.** Pretax income must be \$126,000 ÷ 75% = \$168,000. Then (\$315,000 + \$168,000) ÷ \$105 = 4,600 bundles.
-
-## mix-shift-to-higher-margin
-title: Shift toward the higher-margin product
-section: when-the-mix-shifts
-
-Mix of low- to high-margin units goes from 3:1 to 1:1: breakeven units?
-
-???
-
-It **falls**, because the average contribution margin per unit is higher, so fewer units cover the same fixed costs.
-
-## operating-leverage-from-income
-title: Operating leverage from contribution margin
-section: margin-of-safety-and-operating-leverage
-
-Contribution margin \$800,000, operating income \$200,000.
-
-Degree of operating leverage, and income if sales rise 5%?
-
-???
-
-**4.0**, from \$800,000 ÷ \$200,000. Operating income should rise 5% × 4.0 = 20%, to **\$240,000**.
-
-## margin-of-safety-from-dol
-title: Margin of safety from operating leverage
-section: margin-of-safety-and-operating-leverage
-
-Degree of operating leverage 4.0: margin of safety percentage?
-
-???
-
-**25%.** The margin of safety percentage is 1 ÷ degree of operating leverage = 1 ÷ 4.0.
-
-## choosing-a-production-line
-title: Choosing between two production lines
-section: comparing-cost-structures-the-indifference-point
-
-Price \$50. Manual line: fixed \$200,000, variable \$30 a unit. Automated: \$320,000 and \$22.
-
-Better line at 18,000 units?
-
-???
-
-**The automated line**, \$184,000 against \$160,000.
-
-- Automated: 18,000 × \$28 - \$320,000
-- Manual: 18,000 × \$20 - \$200,000
-
-The two tie at 15,000 units (\$120,000 ÷ \$8).
 
 ## risk-of-automated-line
 title: Risk of the automated line

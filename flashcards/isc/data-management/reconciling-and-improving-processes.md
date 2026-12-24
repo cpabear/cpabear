@@ -109,6 +109,18 @@ Compensating control works: is the gap still reported?
 
 **Yes.** A compensating control does not erase the finding, which is still recorded and still fixed. It lowers the risk that remains until then, because an error or fraud would probably be caught elsewhere.
 
+## three-way-match
+title: Three-way match
+section: the-documented-process
+
+Three-way match
+
+???
+
+Comparing the **vendor's invoice** with the **purchase order** and the **receiving record** before payment.
+
+It stops payment for goods that were never ordered or never received, or that were billed at the wrong price or quantity.
+
 ## compensating-control-scenario
 title: Budget review as a compensating control
 section: compensating-controls
@@ -166,36 +178,6 @@ It covers **every transaction**, so it shows how often each path occurs. It miss
 
 The two complement each other: the walkthrough shows how people work and why.
 
-## credit-limit-check-now-automated
-title: Credit limit review moved into ERP
-section: deciding-what-each-difference-means
-
-Narrative says manual credit review, ERP now blocks: classify
-
-???
-
-**Documentation update.** The risk is still covered, by a stronger control. Update the narrative, and **test the system's block**.
-
-## packing-slip-check-skipped
-title: Packing slips not compared
-section: deciding-what-each-difference-means
-
-Documented packing slip check often skipped: classify
-
-???
-
-**Deviation.** The control is well designed but was not performed. Enforce it, and find out **why and how often** it is skipped.
-
-## shipments-never-compared
-title: Shipments not compared with invoices
-section: deciding-what-each-difference-means
-
-Shipment-to-invoice check neither documented nor done: classify
-
-???
-
-**Control gap.** Nothing ensures that **every shipment is billed**.
-
 ## testing-an-automated-match
 title: Testing an automated match
 section: what-a-walkthrough-does-not-show
@@ -223,45 +205,6 @@ Five process improvements, in order to consider
 5. System changes.
 
 Before eliminating a step, confirm that it is not a control. Eliminate before automating, since automating a useless step only makes it faster.
-
-## when-rpa-fits
-title: Robotic process automation
-section: choosing-improvements
-
-Robotic process automation (RPA): suitable work
-
-???
-
-**Stable, high-volume, rule-based work** between systems that cannot be connected directly.
-
-1. A bot breaks when the screens it reads change.
-2. It repeats a flawed process faithfully.
-
-## controls-over-a-bot
-title: Controls over a software bot
-section: choosing-improvements
-
-RPA bot: three controls it needs
-
-???
-
-1. **A bot account of its own with least privilege**, not a borrowed employee login.
-2. **Change management** over the bot's rules.
-3. **Monitoring** of its output and exceptions.
-
-## controls-when-outsourcing
-title: Controls when outsourcing a process
-section: choosing-improvements
-
-Bear outsources invoice processing: who is responsible?
-
-???
-
-**Bear keeps responsibility.** It needs:
-
-1. Due diligence and service levels.
-2. The provider's **SOC 1 Type 2 report**.
-3. The **complementary user entity controls** that the report assumes Bear performs.
 
 ## saving-payback-net-benefit
 title: Saving, payback, and net benefit
@@ -323,16 +266,6 @@ Effective warning control: two requirements
 1. A **log** of who passed each warning and when.
 2. A **regular review of the log** by someone independent of those users.
 
-## block-with-an-override
-title: Block that a role can override
-section: blocking-and-warning-controls
-
-ERP block that clerks can override: how strong?
-
-???
-
-It is in effect **a warning without a review**. A block is reliable only when no one can get around it.
-
 ## bot-with-borrowed-login
 title: Bot using a supervisor's login
 section: choosing-improvements
@@ -345,44 +278,6 @@ Posting bot uses the AP supervisor's login: three problems
 2. The bot can **approve invoices and change vendors**, though it only needs to post.
 3. The supervisor's **password sits in the bot's script**.
 
-## bot-credentials
-title: Credentials for a software bot
-section: choosing-improvements
-
-RPA bot's login: what kind of user ID?
-
-???
-
-**Its own user ID with least privilege**, only the access its task needs. Keep the credentials in a **secured vault**, not in the bot's script.
-
-## saving-from-partial-automation
-title: Saving when a bot handles most
-section: comparing-costs-and-benefits
-
-2,000 expense reports a month, 9 minutes each, \$45 an hour. A \$15,000-a-year bot leaves 20% to reviewers.
-
-Annual saving?
-
-???
-
-**\$114,600**
-
-- Today: 300 hours a month × 12 × \$45 = \$162,000.
-- With the bot: 60 hours a month × 12 × \$45 = \$32,400, plus \$15,000 = \$47,400.
-
-## beyond-the-bot-numbers
-title: Questions beyond a bot's payback
-section: comparing-costs-and-benefits
-
-Expense approval bot: four questions beyond payback
-
-???
-
-1. Are the policy rules **stable** enough to automate?
-2. Could the **expense system** do the checks itself?
-3. What **controls** does the bot need?
-4. Who will **sample** the auto-approved reports, which no one now reviews?
-
 ## partial-match-by-count-and-value
 title: Match skipped on small invoices
 section: solution-the-reconciliation
@@ -394,35 +289,3 @@ Unmatched share by count and by value, and fraud risk?
 ???
 
 **75% by count and 20% by value.** The company may pay for goods never received, and a fictitious invoice kept under \$2,000 is never compared with a receipt.
-
-## access-never-restricted
-title: Access differing from the narrative
-section: solution-the-reconciliation
-
-Documented access limit never set up: deviation or gap?
-
-???
-
-**A control gap.** The described control does not exist, so there is nothing to perform.
-
-The risk: a clerk who can change a vendor's bank account and also record and release its invoices could redirect payments.
-
-## replaced-control
-title: Control that no longer exists
-section: solution-the-reconciliation
-
-Narrative says signed checks, now dual-approved ACH: classify
-
-???
-
-**Documentation update**, because the risk is still covered by a reasonable replacement. The narrative and flowchart must be rewritten, and the **new control must be assessed and tested**, since nobody has done so yet.
-
-## payment-file-reconciliation
-title: Payment file sent to the bank
-section: solution-the-reconciliation
-
-ACH file passes through a shared folder: missing check?
-
-???
-
-**Agreeing the batch's count and total to the ERP payment proposal** before the treasurer approves, since the file could be altered in the shared folder. Restrict the folder too, or send the file to the bank over a secured connection.

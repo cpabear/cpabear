@@ -34,6 +34,20 @@ Materiality: judged from whose viewpoint?
 
 **Users as a group:** investors, lenders, and others who have a reasonable knowledge of business and study the statements with reasonable diligence.
 
+## qualitative-factors
+title: Qualitative materiality factors
+section: qualitative-materiality
+
+Small misstatement: five things that can make it material
+
+???
+
+1. Turns a **profit into a loss**, or the reverse
+2. Affects compliance with a **debt covenant**
+3. Involves **fraud or an illegal act**
+4. Increases **management's bonus**
+5. Hides a **change in earnings** or another trend
+
 ## profit-to-loss
 title: Small misstatement, small profit
 section: qualitative-materiality
@@ -59,6 +73,20 @@ Materiality benchmark: stable or volatile earnings, bank, NFP
 - Bank or investment fund: **total assets**
 - Not-for-profit or government: **total expenses**
 
+## benchmark-ranges
+title: Typical benchmark percentages
+section: materiality-for-the-financial-statements-as-a-whole
+
+Typical materiality ranges: pretax income, revenue, assets, equity
+
+???
+
+- **Income before taxes:** 5% to 10%
+- **Revenue or total assets:** 0.5% to 1%
+- **Equity:** 1% to 2%
+
+These come from audit firms' guidelines, not from the standards.
+
 ## percentages-not-prescribed
 title: Benchmark percentages
 section: materiality-for-the-financial-statements-as-a-whole
@@ -68,6 +96,18 @@ Overall materiality: required percentage?
 ???
 
 **None.** Audit firms publish guidelines, such as 5% to 10% of income before taxes, but the standards prescribe no percentages. Setting materiality is a matter of professional judgment.
+
+## volatile-earnings-computation
+title: Materiality with volatile earnings
+section: materiality-for-the-financial-statements-as-a-whole
+
+Pretax income swings yearly, now \$40,000. Revenue \$60,000,000.
+
+Materiality: 5% of pretax income or 0.5% of revenue?
+
+???
+
+**0.5% of revenue: \$300,000.** Earnings that are volatile or near zero are a poor benchmark. Here they would give only \$2,000.
 
 ## overall-materiality-nfp
 title: Overall materiality for a not-for-profit
@@ -92,6 +132,18 @@ Materiality for a particular item: when set lower?
 When **users care about that item at a smaller amount**, such as related party transactions or executive compensation.
 
 The auditor also sets a performance materiality for the item, which is lower still.
+
+## related-party-level-applied
+title: Small related party purchase
+section: materiality-for-particular-items
+
+Materiality \$500,000, or \$40,000 for related parties. Undisclosed \$60,000 purchase from the CFO's company.
+
+Material?
+
+???
+
+**Yes.** It is above the lower level set for related party transactions and disclosures, even though it is only 12% of overall materiality.
 
 ## annualized-benchmark
 title: Materiality from eight months of results
@@ -144,6 +196,18 @@ Three conditions that lower performance materiality
 2. More misstatements are expected this year.
 3. The auditor's understanding of the entity is limited, as in a first-year audit.
 
+## performance-materiality-computation
+title: Setting performance materiality
+section: performance-materiality
+
+Materiality \$400,000. Range for performance materiality 50% to 75%. Last audit found many misstatements.
+
+Which end, and amount?
+
+???
+
+**The low end: \$400,000 × 50% = \$200,000.** More expected misstatement calls for a bigger cushion between performance and overall materiality, so the auditor does more work.
+
 ## plan-vs-evaluate
 title: Performance vs. overall materiality
 section: performance-materiality
@@ -176,6 +240,18 @@ PCAOB: term for performance materiality
 ???
 
 **Tolerable misstatement**, set at the **account or disclosure** level, below materiality for the financial statements as a whole. It plays the same role as performance materiality does for a nonissuer.
+
+## ranking-materiality-amounts
+title: Ranking the materiality amounts
+section: tolerable-misstatement
+
+Largest to smallest: clearly trivial, performance, and overall materiality
+
+???
+
+1. **Overall materiality**
+2. **Performance materiality** (tolerable misstatement for a sample equals it or is lower)
+3. **Clearly trivial**
 
 ## clearly-trivial
 title: Clearly trivial misstatements
@@ -210,6 +286,17 @@ When to revise materiality during the audit
 ???
 
 Whenever the auditor becomes aware of information that **would have led to a different amount had it been known at the start**, such as actual results that differ significantly from the estimates used in planning.
+
+## after-lowering-materiality
+title: After materiality is lowered
+section: revising-materiality-during-the-audit
+
+Overall materiality lowered midaudit: what else to reconsider
+
+???
+
+1. **Performance materiality**
+2. Whether the **nature, timing, and extent** of further procedures are still adequate
 
 ## revised-materiality-computation
 title: Effect of lower earnings on materiality

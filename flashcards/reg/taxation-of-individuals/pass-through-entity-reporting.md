@@ -135,21 +135,6 @@ Self-employment income: proprietor, general or limited partner, S corp owner?
 - A **limited partner** has self-employment income only from guaranteed payments for services.
 - An **S corporation shareholder** has none from flow-through income, but one who works for the corporation must be paid reasonable wages.
 
-## qualified-joint-venture
-title: Qualified joint venture for spouses
-section: spouses-who-own-a-business-together
-
-Spouses' qualified joint venture: four conditions
-
-???
-
-1. They file a **joint return**.
-2. They are the **only owners**.
-3. **Both materially participate**.
-4. The business is not held through a state law entity such as an **LLC**.
-
-Each spouse then files a separate Schedule C and Schedule SE for his or her share. No Form 1065 is filed.
-
 ## guaranteed-payment-timing
 title: Fiscal-year partnership, calendar-year partner
 section: timing-entity-year-vs-owner-year

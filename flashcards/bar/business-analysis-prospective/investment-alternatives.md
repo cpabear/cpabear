@@ -2,6 +2,20 @@
 chapter: bar-investment-alternatives
 ---
 
+## present-value-of-lump-sum
+title: Present value of a single sum
+section: present-value-and-future-value
+
+\$100,000 due in 5 years, 8% discount rate. Factors: 0.680583 for \$1, 3.992710 for an annuity.
+
+Present value?
+
+???
+
+**\$68,058:** \$100,000 × 0.680583.
+
+The annuity factor is for equal payments every year, not one payment at the end.
+
 ## annuity-due
 title: Ordinary annuity vs. annuity due
 section: annuities
@@ -15,6 +29,18 @@ Present value?
 **\$3,487.** Payments at the **beginning** of each period are an annuity due, so multiply the ordinary annuity value by (1 + rate): \$1,000 × 3.169865 × 1.10.
 
 Using the factor as given (\$3,170) treats the payments as coming at the end of each year.
+
+## perpetuity-value
+title: Value of a perpetuity
+section: perpetuities
+
+\$6,000 at the end of every year, forever. Discount rate 8%.
+
+Present value?
+
+???
+
+**\$75,000:** \$6,000 ÷ 0.08. This is how a fixed preferred dividend is valued.
 
 ## growing-perpetuity
 title: Terminal value of growing cash flows
@@ -44,6 +70,28 @@ NPV, and buy or not?
 
 A positive NPV means the project earns more than the required return. At zero, it earns exactly the required return.
 
+## npv-of-zero
+title: Meaning of a zero NPV
+section: net-present-value-npv
+
+NPV of exactly zero: IRR, profitability index, and value created
+
+???
+
+IRR **equals the required return**, the profitability index **equals 1.0**, and the project adds **no value**. It earns exactly what investors require.
+
+## npv-assumption-changes
+title: Changes in NPV assumptions
+section: net-present-value-npv
+
+Effect on NPV: higher discount rate, lower salvage value, longer life
+
+???
+
+- Higher discount rate: **falls**
+- Lower salvage value: **falls**
+- Longer life, with the same annual inflows: **rises**
+
 ## relevant-npv-items
 title: Items that belong in NPV
 section: net-present-value-npv
@@ -71,6 +119,34 @@ Annual after-tax cash flow?
 
 Check: net income of \$30,000 (\$40,000 pretax × 75%) + depreciation of \$40,000 = \$70,000.
 
+## replacement-initial-outlay
+title: Initial outlay of a replacement
+section: estimating-the-cash-flows
+
+New machine \$100,000, plus \$5,000 to install. Old one sells for \$20,000, tax basis \$12,000. Tax rate 25%.
+
+Initial outlay?
+
+???
+
+**\$87,000:** \$105,000 less after-tax sale proceeds of \$18,000.
+
+The \$8,000 gain costs \$2,000 of tax, so the sale brings in \$20,000 - \$2,000.
+
+## terminal-cash-flow
+title: Terminal cash flow
+section: estimating-the-cash-flows
+
+Last year: machine sells for \$20,000, tax basis zero, and \$15,000 of working capital is recovered. Tax rate 25%.
+
+Terminal cash flow?
+
+???
+
+**\$30,000:** \$20,000 × 75% + \$15,000.
+
+The sale is a taxable gain. Recovering working capital is not income, so it isn't taxed.
+
 ## accelerated-tax-depreciation
 title: Accelerated tax depreciation and NPV
 section: tax-depreciation-and-the-timing-of-tax-savings
@@ -92,6 +168,30 @@ Internal rate of return
 ???
 
 The discount rate that makes the project's **NPV exactly zero**. Accept the project if its internal rate of return **exceeds the required rate of return**.
+
+## irr-from-annuity-factor
+title: IRR from an annuity factor
+section: internal-rate-of-return-irr
+
+Cost \$37,908, inflows \$10,000 a year for 5 years. Annuity factors: 3.7908 at 10%, 3.6048 at 12%.
+
+IRR?
+
+???
+
+**10%.** Cost ÷ annual inflow = 3.7908, the 10% factor, so NPV is zero at that rate.
+
+## irr-weaknesses
+title: Weaknesses of IRR
+section: internal-rate-of-return-irr
+
+Internal rate of return: three weaknesses
+
+???
+
+- Ignores the project's **size**
+- Assumes cash flows are **reinvested at the IRR** itself
+- Can give **more than one answer** when cash flows change sign more than once
 
 ## npv-irr-conflict
 title: When NPV and IRR disagree
@@ -190,6 +290,18 @@ Economic value added?
 
 Do **not** deduct interest. The capital charge already covers the return lenders require.
 
+## negative-economic-value-added
+title: Profit with negative economic value added
+section: economic-value-added-eva
+
+Accounting profit positive, economic value added negative: meaning
+
+???
+
+The company earned **less than its investors require**, so it is destroying value.
+
+Accounting profit deducts the cost of debt (interest) but charges nothing for shareholders' capital.
+
 ## eva-vs-roi
 title: EVA vs. return on investment
 section: eva-versus-return-on-investment
@@ -281,6 +393,33 @@ Discount rate, and how to choose?
 
 Discount the after-tax cash flows of each alternative and choose the **lower present value of cost**.
 
+## lease-present-value
+title: Present value of leasing
+section: lease-or-buy-decisions
+
+Lease: \$20,000 at each year-end for 5 years. Tax rate 25%, after-tax borrowing rate 6%, annuity factor 4.212364.
+
+Present value of the cost?
+
+???
+
+**\$63,185:** after-tax payment of \$15,000 (\$20,000 × 75%) × 4.212364.
+
+Compare it with the present value of the cost of buying, and choose the lower.
+
+## black-scholes-assumptions
+title: Assumptions of Black-Scholes
+section: black-scholes-option-pricing-model
+
+Black-Scholes model: four assumptions
+
+???
+
+- Stock prices follow a **lognormal** distribution
+- Exercise **only at expiration**
+- **Constant** volatility and risk-free rate
+- **Frictionless** markets
+
 ## black-scholes-call-inputs
 title: Inputs that move a call's value
 section: black-scholes-option-pricing-model
@@ -318,6 +457,18 @@ Intrinsic and time value now, and at expiration with the stock still at \$35?
 **Now:** intrinsic value \$5 (\$35 - \$30), time value \$2 (\$7 - \$5).
 
 **At expiration:** intrinsic value \$5, time value zero. Intrinsic value is never negative; an option that is out of the money has an intrinsic value of zero.
+
+## put-intrinsic-value
+title: Value of a put option
+section: intrinsic-value-and-time-value
+
+Stock \$44. A put with a \$50 exercise price sells for \$8.
+
+In the money? Intrinsic and time value?
+
+???
+
+**Yes.** Intrinsic value is **\$6** (\$50 - \$44), because the holder can sell a \$44 share for \$50. The other **\$2** is time value.
 
 ## discount-rate-sensitivity
 title: Cash flows most exposed to the rate

@@ -25,6 +25,22 @@ Permanent vs. temporary book-tax difference
 - **Permanent:** counted for books or for tax but never for the other. It never reverses, changes the effective tax rate, and creates **no** deferred tax.
 - **Temporary:** counted for both but in different years. It reverses, and it creates a **deferred tax asset or liability**.
 
+## permanent-add-backs
+title: Expenses that never reverse
+section: permanent-differences
+
+Book expenses that are permanent differences
+
+???
+
+- Federal income tax
+- Fines, penalties, political contributions, and lobbying
+- Entertainment and half of business meals
+- Life insurance premiums when the corporation is the beneficiary
+- Interest on debt that carries tax-exempt bonds
+
+All are added back on Schedule M-1.
+
 ## spot-the-permanent-difference
 title: Which expense is a permanent difference
 section: permanent-differences
@@ -78,6 +94,18 @@ Net M-1 adjustment?
 
 Both are permanent.
 
+## dividends-deduction-and-m-1
+title: Dividends-received deduction and Schedule M-1
+section: permanent-differences
+
+Is the dividends-received deduction on Schedule M-1?
+
+???
+
+**No.** Schedule M-1 ends at taxable income **before** the NOL deduction and special deductions, and the dividends-received deduction is a special deduction.
+
+It is still a permanent difference.
+
 ## iso-vs-nqso
 title: Incentive vs. nonqualified options
 section: stock-options
@@ -114,6 +142,42 @@ M-1 adjustment and deferred tax effect?
 ???
 
 **Subtract \$72,000**, the excess of tax over book depreciation. It is a temporary difference that creates a **deferred tax liability**, which reverses as the books record depreciation with none left on the return.
+
+## depreciation-reversal
+title: Years after bonus depreciation
+section: temporary-differences
+
+Equipment fully deducted for tax in Year 1. Books depreciate \$10,000 a year.
+
+Year 2 M-1 adjustment?
+
+???
+
+**Add back \$10,000.** No tax depreciation is left, so book depreciation is now the larger one. The Year 1 temporary difference is reversing, and the deferred tax liability shrinks.
+
+## warranty-adjustment
+title: Warranty accrual
+section: temporary-differences
+
+Warranty expense accrued \$50,000, warranty costs paid \$32,000.
+
+M-1 adjustment?
+
+???
+
+**Add back \$18,000.** Tax allows the deduction only when warranty costs are **paid**.
+
+The difference is temporary and creates a deferred tax asset. It reverses as the accrued costs are paid.
+
+## capital-loss-on-m-1
+title: Net capital loss on the books
+section: temporary-differences
+
+Corporation's \$20,000 net capital loss: M-1 adjustment, and its type
+
+???
+
+**Add back \$20,000, a temporary difference.** The loss reduces book income but is not deductible this year. It carries back 3 years and forward 5, against capital gains only.
 
 ## installment-sale-difference
 title: Installment sale difference
@@ -206,6 +270,19 @@ M-1 adjustments?
 
 Both are temporary differences.
 
+## m-1-directions
+title: Direction of M-1 adjustments
+section: schedule-m-1-format
+
+Schedule M-1: what is added, what is subtracted
+
+???
+
+From net income per books:
+
+- **Add** federal income tax, other book expenses that are not deductible, and income taxed but not on the books.
+- **Subtract** book income that is not taxed, and deductions on the return but not on the books.
+
 ## schedule-m-1-computation
 title: Schedule M-1 computation
 section: schedule-m-1-format
@@ -220,6 +297,20 @@ Taxable income?
 
 - **Add** the tax expense, \$80,000, and the fines, \$5,000.
 - **Subtract** the tax-exempt interest, \$10,000, and the excess depreciation, \$35,000.
+
+## taxable-to-book-income
+title: Working back to book income
+section: schedule-m-1-format
+
+Taxable income \$400,000, federal income tax \$70,000, exempt interest \$10,000, no other differences.
+
+Net income per books?
+
+???
+
+**\$340,000.** Run Schedule M-1 backward, with the signs reversed: \$400,000 - \$70,000 + \$10,000.
+
+Check: \$340,000 + \$70,000 - \$10,000 = \$400,000.
 
 ## m-1-starting-point
 title: Book income before or after tax
@@ -247,6 +338,21 @@ section: schedule-m-3-format
 | (d) | Tax return | \$0 |
 
 Expenses are entered as positive amounts, so a smaller tax deduction is a **negative** difference.
+
+## temporary-difference-accounts
+title: Accounts that signal timing differences
+section: reviewing-a-trial-balance-for-book-tax-differences
+
+Trial balance accounts that signal temporary differences
+
+???
+
+- **Depreciation:** book vs. MACRS, bonus, and §179
+- **Bad debts and the allowance:** estimate vs. write-offs
+- **Warranties:** accruals vs. payments
+- **Deferred revenue:** advance payments already taxable
+
+Interest expense, charitable contributions, and capital losses can signal one too.
 
 ## interest-expense-review
 title: Interest expense on a trial balance

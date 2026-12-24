@@ -2,16 +2,17 @@
 chapter: far-public-company-reporting
 ---
 
-## regulation-s-x-vs-s-k
-title: Regulation S-X vs. S-K
+## three-sec-forms
+title: Purpose of three SEC forms
 section: the-secs-role
 
-Regulation S-X vs. Regulation S-K
+Form 10-K vs. 10-Q vs. 8-K: purpose
 
 ???
 
-- **S-X:** the form and content of the **financial statements** in SEC filings.
-- **S-K:** the **other disclosures**, such as the description of the business, risk factors, and MD&A.
+- **10-K:** the annual report, with **audited** statements
+- **10-Q:** the quarterly report for each of the first three quarters, with **reviewed**, unaudited statements
+- **8-K:** a report of a **material event** between those filings
 
 ## filer-categories
 title: Filer categories
@@ -26,19 +27,6 @@ SEC filer categories: three public float ranges
 - **Non-accelerated:** under \$75 million
 
 Public float is the market value of common equity held by **nonaffiliates**, measured on the last business day of the **second fiscal quarter**.
-
-## smaller-reporting-company
-title: Smaller reporting company
-section: filer-categories
-
-Smaller reporting company: two alternative tests
-
-???
-
-1. Public float **below \$250 million**, or
-2. Annual revenue **below \$100 million** with public float **below \$700 million**.
-
-A company that qualifies under the revenue test is a **non-accelerated filer** even if its public float is \$75 million or more.
 
 ## icfr-reports
 title: ICFR reports
@@ -79,13 +67,13 @@ Balance sheets for **two** years, and the other statements generally for **three
 title: Form 10-K deadlines
 section: form-10-k-annual-report
 
-10-K due dates by filer category
+10-K due: how many days after year-end, by filer category?
 
 ???
 
-- Large accelerated: **60**
-- Accelerated: **75**
-- Non-accelerated: **90**
+- Large accelerated: **60 days**
+- Accelerated: **75 days**
+- Non-accelerated: **90 days**
 
 The largest filers have the shortest deadline.
 
@@ -115,12 +103,12 @@ Form 10-Q, Part I: first three items
 title: Form 10-Q deadlines
 section: form-10-q-quarterly-report
 
-10-Q due dates by filer category
+10-Q due: how many days after quarter-end, by filer category?
 
 ???
 
-- Large accelerated and accelerated: **40**
-- Non-accelerated: **45**
+- Large accelerated and accelerated: **40 days**
+- Non-accelerated: **45 days**
 
 ## interim-integral-view
 title: How GAAP views a quarter
@@ -132,54 +120,23 @@ Quarter under GAAP: stand-alone or part of the year?
 
 It is an **integral part of the year**. Each quarter's income tax expense applies the **estimated annual effective tax rate** to year-to-date pretax income. Costs that benefit the whole year, such as annual property taxes, may be spread across the quarters.
 
-## form-10-q-balance-sheet-dates
-title: Form 10-Q: balance sheet dates
-section: periods-presented-in-a-10-q
+## form-8-k-events
+title: Events reported on Form 8-K
+section: form-8-k-current-report
 
-Calendar-year 10-Q for June 30, Year 2: two balance sheets
-
-???
-
-**June 30, Year 2, and December 31, Year 1**, the end of the preceding fiscal year.
-
-June 30, Year 1, is added only when it is needed to understand the effect of seasonal swings.
-
-## form-10-q-flow-periods
-title: Form 10-Q: periods covered
-section: periods-presented-in-a-10-q
-
-Third-quarter 10-Q: income statement vs. cash flow periods
+Form 8-K: five events that trigger one
 
 ???
 
-- **Income statement:** the current quarter **and** the year to date (three and nine months).
-- **Statement of cash flows:** the **year to date only** (nine months).
+Any five of these:
 
-Each is compared with the same periods of the preceding year.
-
-## interim-inventory-recovery
-title: Interim inventory recovery
-section: inventory-in-interim-periods
-
-First quarter: \$30,000 inventory write-down, no reversal expected. Third quarter: value rises \$45,000.
-
-Reported in each?
-
-???
-
-**First quarter: a \$30,000 loss. Third quarter: a \$30,000 gain.** A recovery in a later quarter of the same fiscal year is recognized only up to the losses recognized earlier in the year, so inventory never goes above cost.
-
-## interim-lifo-liquidation
-title: Interim LIFO liquidation
-section: inventory-in-interim-periods
-
-Interim LIFO liquidation: 1,000 units that cost \$10, to be replaced by year-end at \$16.
-
-Cost of goods sold?
-
-???
-
-**\$16,000**, the expected replacement cost. The \$6,000 above the layer's cost is recorded as a **liability** until the inventory is replaced, because the liquidation will not exist at year-end.
+- Bankruptcy
+- A significant acquisition or disposal
+- A material agreement signed or ended
+- A change of auditor
+- Earlier statements that should no longer be relied on
+- A director or principal officer leaving
+- A material cybersecurity incident
 
 ## form-8-k-deadline
 title: Form 8-K deadline
@@ -201,6 +158,20 @@ Complex capital structure
 
 It has **potentially dilutive securities**: options, warrants, convertibles, or contingent shares. The company reports **basic and diluted EPS**, with equal prominence. Nonconvertible preferred stock alone leaves the structure simple, with basic EPS only.
 
+## basic-eps-formula
+title: Basic EPS formula
+section: basic-eps
+
+Basic EPS: formula
+
+???
+
+$$
+\frac{\text{Net income} - \text{Preferred dividends}}{\text{Weighted-average common shares}}
+$$
+
+The numerator is income available to **common** shareholders. Common dividends are never subtracted.
+
 ## preferred-dividends-in-eps
 title: Preferred dividends in EPS
 section: numerator-income-available-to-common-shareholders
@@ -211,6 +182,20 @@ Basic EPS: which preferred dividends are subtracted?
 
 - **Cumulative:** the **current year's** dividend, whether or not declared. Prior-year arrears are not subtracted again.
 - **Noncumulative:** only dividends **declared**.
+
+## basic-eps-computation
+title: Computing basic EPS
+section: numerator-income-available-to-common-shareholders
+
+Net income \$460,000. Cumulative preferred dividend \$60,000 a year, none declared. 100,000 weighted-average common shares.
+
+Basic EPS?
+
+???
+
+**\$4.00**: (\$460,000 - \$60,000) ÷ 100,000.
+
+The preferred is **cumulative**, so this year's dividend is subtracted even though it was not declared. If it were noncumulative, EPS would be \$4.60.
 
 ## loss-per-share
 title: Loss per share
@@ -285,6 +270,20 @@ If-converted adjustments?
 - **Denominator:** add 15,000 shares (5,000 × 3)
 
 There is **no tax adjustment**, because preferred dividends are not tax-deductible.
+
+## diluted-eps-with-bonds
+title: Diluted EPS with convertible bonds
+section: if-converted-method-convertible-securities
+
+Income to common \$400,000, 100,000 shares. Convertible bonds: \$20,000 after-tax interest, 20,000 shares.
+
+Diluted EPS?
+
+???
+
+**\$3.50**: (\$400,000 + \$20,000) ÷ (100,000 + 20,000).
+
+It is dilutive, because basic EPS is \$4.00 and the bonds add only \$1.00 a share (\$20,000 ÷ 20,000).
 
 ## convertible-bond-discount
 title: Convertible bond discount

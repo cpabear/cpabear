@@ -17,32 +17,6 @@ Reviewing an owner's basis schedule: four steps
 
 The order matters because basis never goes below zero, so it decides what is taxable and what is deductible.
 
-## sources-beyond-the-k1
-title: Documents beyond the K-1
-section: how-to-review-a-basis-schedule
-
-Basis support: mortgaged contribution, shareholder loan, property distribution
-
-???
-
-- **Contributed mortgaged property:** the deed and the assumption agreement.
-- **Shareholder's loan:** the note or loan agreement.
-- **Property distributed:** the statement attached to the K-1.
-
-These lines are often keyed by hand, so they are where errors are most likely.
-
-## beginning-balances
-title: Tying the beginning balances
-section: how-to-review-a-basis-schedule
-
-Basis review: opening balances to tie to last year
-
-???
-
-**Stock basis, debt basis, outside basis, and the amount at risk** should all equal last year's ending balances.
-
-Each suspended loss is carried **under the limit that suspended it**, because it comes back only under that rule.
-
 ## item-l-cross-check
 title: Testing a partner's basis with the K-1
 section: cross-checking-a-partners-basis-with-the-k-1
@@ -55,20 +29,6 @@ Outside basis: two K-1 amounts that add up to it
 
 Item L alone is not basis: it is a tax-basis capital account, which leaves out liabilities. A schedule that misses the sum needs an explanation.
 
-## legitimate-basis-differences
-title: Valid basis and K-1 differences
-section: cross-checking-a-partners-basis-with-the-k-1
-
-Outside basis differs from item L plus K1 liabilities: three valid reasons
-
-???
-
-1. The partner **bought or inherited** the interest, so basis started at cost or value while capital carried over.
-2. A **loss was suspended** for lack of basis.
-3. A **distribution exceeded basis**.
-
-The last two reduce capital in full, while basis stops at zero.
-
 ## losses-first-election
 title: Election to take losses first
 section: s-corporation-stock-basis
@@ -80,20 +40,6 @@ S corp election to reorder basis decreases
 It takes **losses and deductions before nondeductible expenses**, so more loss is deductible now.
 
 The cost: nondeductible expenses that then exceed stock and debt basis **carry over**, and the election **binds later years**.
-
-## basis-by-share
-title: Loss larger than one block's basis
-section: basis-by-share-when-part-of-the-stock-is-sold
-
-Pat's two 50-share S corp blocks: bases \$3,000 and \$20,000. Allocated loss \$12,000.
-
-Basis of each afterward?
-
-???
-
-**\$0 and \$11,000.** The loss is spread equally over the shares, \$6,000 to each block. The first block absorbs \$3,000, and its \$3,000 excess reduces the second: \$20,000 - \$6,000 - \$3,000.
-
-Form 7203 shows one total, so ask for the basis of each block when only part of the stock is sold.
 
 ## debt-basis-reductions
 title: What reduces debt basis
@@ -143,18 +89,6 @@ Partner's \$30,000 guaranteed payment added to outside basis: right entry?
 
 **None.** The partner reports the payment as income, but it does not change basis. The partnership already deducted it in computing the income or loss the partners share, so it reaches basis only through the distributive share.
 
-## box-19-codes
-title: Distribution codes in box 19
-section: partner-outside-basis
-
-Partnership K-1, box 19: codes A, C, and D
-
-???
-
-- **A:** cash and marketable securities.
-- **C:** other property, at the **partnership's adjusted basis**.
-- **D:** **deemed distributions of money** from a net decrease in the partner's share of liabilities, including the partner's own liabilities that the partnership assumed.
-
 ## partner-draws
 title: Timing of a partner's draws
 section: partner-outside-basis
@@ -191,18 +125,6 @@ Owner guarantees the loan, no reimbursement: basis in an LLC vs. an S corp
 
 **S corporation:** **no change** until the shareholder actually pays on the guarantee.
 
-## constructive-liquidation
-title: Constructive liquidation test
-section: recourse-debt-when-loss-and-profit-shares-differ
-
-Constructive liquidation: what is assumed
-
-???
-
-Every asset, **cash included**, becomes worthless (except property securing a nonrecourse loan, which goes to that lender), every liability comes due, and the partnership sells its assets for nothing.
-
-A partner's share is what the partner would have to **contribute to make up a deficit** in the partner's capital account.
-
 ## different-loss-and-profit-shares
 title: Debt shares when ratios differ
 section: recourse-debt-when-loss-and-profit-shares-differ
@@ -229,20 +151,6 @@ A **\$10,000 gain.** The repayment itself is tax-free, but the loan was allocate
 
 Do not also count the cash repaid as a distribution.
 
-## negative-amount-at-risk
-title: Amount at risk below zero
-section: when-the-amount-at-risk-goes-negative
-
-Partner: \$50,000 basis, \$8,000 at risk, \$30,000 of past losses deducted. Breaks even, \$20,000 distribution.
-
-Partner reports?
-
-???
-
-**\$12,000 of income.** The distribution is within basis, so there is no gain, but it takes the amount at risk to -\$12,000. The deficit is recaptured, up to losses deducted earlier and not yet recaptured.
-
-The amount at risk returns to zero, and the \$12,000 becomes a deduction next year, subject to the at-risk limit again.
-
 ## suspended-loss-next-year
 title: Order for a loss carried from last year
 section: suspended-losses-in-later-years
@@ -266,29 +174,3 @@ All S corp stock sold to an outsider: basis-suspended vs. passive losses
 **Basis-suspended losses are lost.** They are personal to the shareholder and do not pass to a buyer. (Only a spouse, or a former spouse incident to a divorce, can take them over.)
 
 **Passive losses are freed** in full by the same sale.
-
-## passive-losses-on-gift
-title: Suspended passive losses on a gift
-section: gifts-and-deaths
-
-S corp interest given to a child: \$6,000 basis, \$15,000 of suspended passive losses.
-
-What happens to the losses?
-
-???
-
-They are **added to the interest's basis** just before the gift, so the child takes a \$21,000 basis. Nobody ever deducts them.
-
-For figuring a loss, the child's basis cannot exceed the interest's FMV at the time of the gift.
-
-## passive-losses-at-death
-title: Suspended passive losses at death
-section: gifts-and-deaths
-
-Owner dies: \$10,000 basis, \$25,000 FMV, \$40,000 of suspended passive losses.
-
-Deductible on the final return?
-
-???
-
-**\$25,000**: the losses above the \$15,000 step-up in basis the heir receives (\$40,000 - \$15,000). The other \$15,000 is never deductible.

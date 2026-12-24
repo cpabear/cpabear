@@ -38,6 +38,40 @@ Escalating a security event: five criteria
 4. Whether it could trigger **legal notification** duties.
 5. **Business impact.**
 
+## incident-severity-levels
+title: Severity levels
+section: security-events-and-security-incidents
+
+Severity?
+
+(a) Quarantined malware
+
+(b) Production hit by ransomware
+
+(c) Hijacked admin
+
+???
+
+(a) **Low:** routine operations handled it, so log and monitor.
+
+(b) **Critical:** a confirmed compromise with major business impact.
+
+(c) **High:** an active threat that could cause major harm.
+
+**Medium** is suspicious activity with no confirmed compromise. The severity level sets the speed of the response.
+
+## incident-vs-breach
+title: Incident vs. breach
+section: incidents-and-breaches
+
+Security incident vs. data breach
+
+???
+
+Every breach is an incident, but **not every incident is a breach**. An incident threatens any information or system; a breach meets a law's own definition, such as a compromise of personal data or PHI.
+
+**Notification laws apply to breaches.**
+
 ## incident-common-criteria
 title: From anomaly to recovery in SOC 2®
 section: security-events-and-security-incidents
@@ -62,6 +96,18 @@ Ransomware locks Panda's customer data, none leaves: GDPR breach?
 **Yes.** The GDPR's definition covers loss, destruction, and alteration as well as disclosure, and Panda has lost the use of the data.
 
 An attack that only takes down a public website holding no personal data is an incident but not a personal data breach.
+
+## cyber-insurance-role
+title: What cyber insurance does
+section: cyber-insurance
+
+Cyber insurance: which risk response, and what it does not do
+
+???
+
+It **transfers (shares)** part of the financial impact of an incident to the insurer.
+
+It **does not prevent incidents**, and it does not replace a security program: policies have limits, exclusions, and required controls.
 
 ## failed-logins-then-success
 title: Failed logins, then a success
@@ -110,6 +156,20 @@ Cyber insurance: retention, sub-limit, waiting period
 - **Sub-limit:** caps what the policy pays for one kind of loss, inside the overall limit.
 - **Waiting period:** the first hours of an outage, whose lost income is not covered.
 
+## cyber-insurance-exclusions
+title: Cyber insurance exclusions
+section: cyber-insurance
+
+Cyber insurance: common exclusions
+
+???
+
+- Acts of war, and in many policies certain state-backed attacks
+- Incidents that **began before the policy started**
+- Losses from **not maintaining required controls**
+- Intentional acts by the insured
+- Failures of infrastructure, such as power grids
+
 ## cyber-claim-computation
 title: Computing a cyber insurance payment
 section: retentions-sub-limits-and-waiting-periods
@@ -127,16 +187,33 @@ Insurer pays?
 
 The insured bears the other \$80,000.
 
-## keeping-cyber-coverage
-title: Keeping cyber insurance coverage
-section: cyber-insurance
+## response-plan-contents
+title: Contents of a response plan
+section: the-incident-response-plan
 
-Cyber insurance: two steps that protect coverage
+Incident response plan: common contents
 
 ???
 
-1. Read the policy's control requirements, and keep **every required control in place** for the whole policy period.
-2. **Build the policy into the incident response plan**, including the insurer's notification requirements.
+- Purpose and scope
+- **Roles and responsibilities**
+- Classification and escalation
+- **Methods** for detecting and analyzing incidents
+- **Response steps:** containment, eradication, recovery
+- Communication
+- **Timelines**, including legal deadlines
+- Documentation and evidence
+- Post-incident review
+
+## response-plan-upkeep
+title: Keeping a response plan current
+section: the-incident-response-plan
+
+Incident response plan: who approves it, and when it is updated
+
+???
+
+**Senior management** approves it. It is **tested**, for example with tabletop exercises, and **updated after every significant incident**.
 
 ## incident-commander
 title: Incident commander vs. team lead
@@ -148,6 +225,18 @@ Incident commander vs. response team lead
 
 - **Incident commander:** has overall authority during the incident and decides on escalation and resources.
 - **Response team lead:** directs the hands-on technical response.
+
+## legal-hr-communications-roles
+title: Nontechnical response roles
+section: roles-and-responsibilities
+
+Incident response role: legal counsel, communications, human resources
+
+???
+
+- **Legal counsel:** advises on notification duties, evidence preservation, and liability.
+- **Communications:** handles messages to customers, the media, and employees.
+- **Human resources:** joins when an insider is involved or discipline may follow.
 
 ## out-of-band-communication
 title: Communicating during an email compromise
@@ -287,6 +376,19 @@ CPA's basic test of incident response plan compliance
 
 Reading the plan alone shows only how the response was designed.
 
+## response-test-procedures
+title: Evidence that a plan was followed
+section: testing-whether-the-entity-followed-its-plan
+
+Testing an incident response: evidence of steps, timing, notices, lessons
+
+???
+
+- **Steps:** tickets and containment, eradication, and recovery records
+- **Timing:** timestamps for detection, escalation, and containment
+- **Notices:** notification letters and regulatory filings
+- **Lessons:** the lessons-learned report and the plan's revision history
+
 ## slow-response-findings
 title: Findings from a slow response
 section: testing-whether-the-entity-followed-its-plan
@@ -323,34 +425,3 @@ Empty incident log: confirming no incidents occurred
 **Start from the source**, such as the SIEM alerts that met the plan's incident criteria, and see how each was resolved.
 
 An empty log may only mean that incidents went unrecognized or unrecorded.
-
-## response-test-evidence
-title: Evidence that a plan was followed
-section: testing-whether-the-entity-followed-its-plan
-
-Incident response evidence: (1) steps taken, (2) timing and notices
-
-???
-
-1. **Tickets, SIEM logs, and containment and recovery records**, compared with the plan's steps.
-2. **Timestamps, notification letters, and regulatory filings**, compared with the plan's targets and legal deadlines.
-
-## post-incident-review-test
-title: Testing the post-incident review
-section: testing-whether-the-entity-followed-its-plan
-
-Post-incident review: what the CPA confirms
-
-???
-
-That the **root cause was identified** and the **plan was updated**. The evidence is the lessons-learned report, the plan's revision history, and updated detection rules.
-
-## interviewing-response-team
-title: Interviewing the response team
-section: testing-whether-the-entity-followed-its-plan
-
-Interviewing the response team: what the CPA learns
-
-???
-
-Whether people **followed the escalation path** and **knew their roles**. The evidence is the interview notes, compared with the plan.

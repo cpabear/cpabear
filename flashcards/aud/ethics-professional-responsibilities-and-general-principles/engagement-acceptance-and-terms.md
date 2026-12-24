@@ -23,31 +23,27 @@ Audit precondition: three management responsibilities
 
 1. **Preparing and fairly presenting** the financial statements in accordance with the framework
 2. **Internal control** relevant to preparing statements free from material misstatement
-3. Giving the auditor **access** to information and people
-
-## auditor-access
-title: Access promised to the auditor
-section: preconditions-for-an-audit
-
-Audit precondition: auditor's access, three parts
-
-???
-
-1. **All relevant information**
-2. Any **additional information** the auditor requests
-3. **Unrestricted access to people** within the entity
+3. **Access** for the auditor to all relevant information, anything else it requests, and, without restriction, the entity's people
 
 ## missing-precondition
-title: Missing precondition or severe limitation
+title: Missing precondition
 section: preconditions-for-an-audit
 
-Missing audit precondition: auditor's response
+Management will not acknowledge its responsibilities: accept the audit?
 
 ???
 
-**Not accept the engagement**, unless law or regulation requires it, because a precondition is missing.
+**No, unless law or regulation requires it.** A precondition for the audit is missing.
 
-The auditor should likewise decline if management limits the scope so severely that the auditor expects to disclaim an opinion.
+## severe-scope-limitation
+title: Scope limited before acceptance
+section: preconditions-for-an-audit
+
+Management limits the scope and a disclaimer is expected: accept the audit?
+
+???
+
+**No.** The auditor should decline when a limitation imposed by management is so severe that the auditor expects to **disclaim an opinion**.
 
 ## special-purpose-framework-acceptable
 title: Special purpose framework
@@ -68,6 +64,19 @@ Frameworks presumed acceptable: four standard setters
 ???
 
 Those of the **FASB, GASB, FASAB, and IASB**, each for the **kinds of entities it was written for**. The GASB's standards fit a county, not a privately held manufacturer.
+
+## framework-factors
+title: Judging whether a framework is acceptable
+section: determining-whether-the-framework-is-acceptable
+
+Is the financial reporting framework acceptable? Four factors
+
+???
+
+1. The **nature of the entity:** business, not-for-profit, or government
+2. The **purpose of the statements:** common needs of many users, or needs of specific users
+3. The **nature of the statements:** a complete set or a single statement
+4. Whether **law or regulation** prescribes the framework
 
 ## acceptance-factors
 title: Acceptance decision factors
@@ -216,6 +225,18 @@ Changing an audit to a review: two justifications
 
 Avoiding an unfavorable result or hiding a scope limitation is not a justification.
 
+## sort-change-requests
+title: Sorting requests to change
+section: changes-in-the-terms-of-the-engagement
+
+Change audit to review? Audit no longer needed, bad finding, missing evidence
+
+???
+
+- Lender no longer requires an audit: **justified**
+- Request follows the auditor's discovery of a problem: **not justified**
+- Auditor could not get sufficient evidence: **not justified**, because the change would hide a scope limitation
+
 ## unjustified-change-response
 title: Refusing an unjustified change
 section: changes-in-the-terms-of-the-engagement
@@ -242,10 +263,10 @@ Audit changed to a review: what the report says of the audit
 title: Change to agreed-upon procedures
 section: changing-to-an-agreed-upon-procedures-engagement
 
-Audit changed to AUP: does the report list agreed confirmations?
+Audit changed to agreed-upon procedures: may the report list work already done?
 
 ???
 
-**Yes.** An agreed-upon procedures report lists the procedures performed and the findings, so confirmations are described like any other procedure.
+**Yes**, if it is among the agreed procedures. This kind of report always lists the procedures performed and the findings.
 
-The report still does not refer to the original audit or call the work audit procedures, and it expresses no opinion.
+It still does not refer to the original audit, and it expresses no opinion.

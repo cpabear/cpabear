@@ -2,6 +2,18 @@
 chapter: bar-costing-methods
 ---
 
+## product-vs-period-costs
+title: Product costs vs. period costs
+section: product-costs-and-the-flow-of-costs
+
+Product costs vs. period costs
+
+???
+
+**Product costs** (direct materials, direct labor, manufacturing overhead) sit in inventory until the goods are sold, then become cost of goods sold.
+
+**Period costs** (selling and administrative) are expensed as incurred.
+
 ## prime-vs-conversion-cost
 title: Prime cost vs. conversion cost
 section: product-costs-and-the-flow-of-costs
@@ -29,6 +41,20 @@ Cost of goods manufactured?
 
 This is the cost of the goods **finished**, not the goods sold.
 
+## cost-of-goods-sold-from-manufactured
+title: Cost of goods sold for a manufacturer
+section: product-costs-and-the-flow-of-costs
+
+Cost of goods manufactured \$500,000. Finished goods: beginning \$60,000, ending \$80,000.
+
+Cost of goods sold?
+
+???
+
+**\$480,000:** \$60,000 + \$500,000 - \$80,000.
+
+Finished goods inventory grew by \$20,000, so cost of goods sold is \$20,000 less than the cost of goods manufactured.
+
 ## overtime-premium
 title: Overtime premium
 section: overtime-premium-and-idle-time
@@ -40,23 +66,6 @@ Factory overtime premium: charged where?
 Usually to **manufacturing overhead**, because the total volume of work caused the overtime, not the job that happened to be worked on after hours.
 
 The exception is a **rush order**: when one customer's demand for early delivery causes the overtime, the premium is charged to that job.
-
-## overtime-and-idle-time-split
-title: Splitting pay for overtime and idle time
-section: overtime-premium-and-idle-time
-
-\$30 an hour, 44 hours: 4 of general overtime at time and a half, 3 idle.
-
-Direct labor vs. overhead?
-
-???
-
-**\$1,230 is direct labor and \$150 is overhead.**
-
-- Direct labor: 41 hours on jobs × \$30 = \$1,230
-- Overhead: premium of 4 × \$15 = \$60, plus idle time of 3 × \$30 = \$90
-
-Total pay is (44 × \$30) + (4 × \$15) = \$1,380.
 
 ## normal-costing
 title: Normal costing
@@ -82,6 +91,18 @@ Applied overhead: estimated vs. actual amounts
 - **Overhead applied:** that rate × the **actual** quantity of the base the job uses.
 
 Actual overhead is in neither step.
+
+## job-cost-with-applied-overhead
+title: Total cost of a job
+section: the-job-cost-sheet
+
+Overhead rate: 75% of direct labor cost. Job of 100 units: materials \$5,000, direct labor \$4,000.
+
+Job cost and cost per unit?
+
+???
+
+**\$12,000, or \$120 a unit:** \$5,000 + \$4,000 + \$3,000 of applied overhead (75% × \$4,000).
 
 ## materials-requisition-entry
 title: Entry for materials requisitioned
@@ -186,49 +207,6 @@ To Machining: direct vs. step-down, Maintenance first?
 
 Under step-down, nothing comes back to a department already allocated.
 
-## applied-overhead-computation
-title: Computing applied overhead
-section: the-predetermined-overhead-rate
-
-Estimated: \$900,000 overhead, 60,000 machine hours. Actual hours: 58,000.
-
-Applied overhead?
-
-???
-
-**\$870,000.** The rate is \$900,000 ÷ 60,000 = \$15 a machine hour, times the 58,000 **actual** hours.
-
-If actual overhead was \$880,000, overhead is underapplied by \$10,000.
-
-## prorating-underapplied-overhead
-title: Entry to prorate underapplied overhead
-section: overapplied-and-underapplied-overhead
-
-Overhead underapplied by \$10,000 (material). Applied overhead: 20% in WIP, 30% finished goods, 50% cost of goods sold.
-
-Proration entry?
-
-???
-
-```journal
-Dr. Work in Process[a] 2,000
-Dr. Finished Goods[a] 3,000
-Dr. Cost of Goods Sold[x] 5,000
-Cr. Manufacturing Overhead[clr] 10,000
-```
-
-Underapplied overhead is a debit balance, so a credit clears it.
-
-## job-order-for-large-units
-title: Costing a shipyard's contracts
-section: job-order-costing
-
-Three ferry contracts: job order or process costing?
-
-???
-
-**Job order costing.** Each ferry is a distinct contract whose costs are tracked separately. Process costing suits identical units in continuous production, such as bottled soft drinks.
-
 ## job-order-or-process
 title: Job order or process costing
 section: process-costing
@@ -239,6 +217,20 @@ Job order or process costing? Law firm, paint maker, bridge builder, bottler
 
 - **Job order:** the law firm and the bridge builder, whose engagements and contracts are each distinct.
 - **Process:** the paint manufacturer and the bottler, which make identical units continuously.
+
+## units-started-and-completed
+title: Units started and completed
+section: the-production-cost-report
+
+Beginning WIP 3,000 units, started 18,000, ending WIP 4,000.
+
+Units completed, and units started and completed?
+
+???
+
+**17,000 completed:** 3,000 + 18,000 - 4,000.
+
+**14,000 started and completed:** 17,000 less the 3,000 already in process at the start.
 
 ## weighted-average-vs-fifo
 title: Weighted average vs. FIFO process costing
@@ -307,7 +299,7 @@ Process costing: costs from the prior department
 
 ???
 
-As **transferred-in cost**, treated like a material added at the **start** of its process. Every unit in the department therefore has all of its transferred-in cost, however far along its conversion is.
+Carried as **transferred-in cost**, treated like a material added at the **start** of its process. Every unit in the department therefore has all of its transferred-in cost, however far along its conversion is.
 
 ## weighted-average-to-fifo
 title: Converting weighted average units to FIFO
@@ -414,21 +406,6 @@ FIFO equivalent units for materials, and why?
 ???
 
 **10,000**, the units started this month. The 2,000 beginning units received their materials last month, so FIFO leaves them out. Weighted average would count them, for 12,000.
-
-## conversion-units-both-methods
-title: Conversion units under both methods
-section: why-the-two-methods-differ
-
-Beginning WIP 2,000 units, 30% complete; completed 10,500; ending 1,500, 60% complete.
-
-Conversion units: weighted average vs. FIFO?
-
-???
-
-- **Weighted average:** 10,500 + (1,500 × 60%) = **11,400**
-- **FIFO:** 11,400 - (2,000 × 30%) = **10,800**
-
-The 600 difference is the work already done on beginning units.
 
 ## conversion-cost-in-ending-wip
 title: Conversion cost in ending inventory

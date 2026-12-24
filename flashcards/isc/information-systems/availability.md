@@ -2,6 +2,18 @@
 chapter: isc-availability
 ---
 
+## business-resiliency
+title: Business resiliency
+section: business-resiliency-continuity-and-disaster-recovery
+
+Business resiliency
+
+???
+
+The ability to **anticipate, absorb, respond to, and recover from disruptions**, whatever the cause.
+
+It is the broad goal. The business continuity plan and the disaster recovery plan put it into practice.
+
 ## bcp-vs-drp
 title: BCP vs. DRP
 section: business-resiliency-continuity-and-disaster-recovery
@@ -29,6 +41,20 @@ Recovery plan tests: four kinds, least to most realistic
 4. **Full interruption test:** actually switch over.
 
 A plan that has never been tested gives false comfort, however well it is written.
+
+## evaluating-recovery-plan
+title: Evaluating a continuity plan
+section: business-resiliency-continuity-and-disaster-recovery
+
+Evaluating a BCP or DRP: five questions
+
+???
+
+1. Does it cover **all critical functions and systems**?
+2. Does it assign **specific people** to specific tasks?
+3. Does it include **communication** with employees, customers, and regulators?
+4. Is it **updated** when systems or personnel change?
+5. Above all, has it been **tested**?
 
 ## hot-warm-cold-sites
 title: Hot, warm, and cold sites
@@ -70,6 +96,20 @@ Data center: why both a UPS and a generator?
 - **Generator:** carries the load for hours or days but needs time to start.
 
 The UPS covers the gap until the generator is running.
+
+## replication-objectives
+title: Purpose of mirroring and replication
+section: mirroring-and-replication
+
+Mirroring and replication: three objectives
+
+???
+
+1. **Minimize downtime** through quick failover to the copy.
+2. **Protect against data loss** by keeping copies in a separate location.
+3. **Support high availability** for systems that cannot be down.
+
+Neither one replaces backups.
 
 ## sync-vs-async-replication
 title: Synchronous vs. asynchronous replication
@@ -134,6 +174,20 @@ It identifies the organization's **critical business functions** and estimates *
 
 It drives the rest of availability planning: the recovery objectives, what to recover first, and how much to spend.
 
+## bia-steps
+title: Steps in a BIA
+section: business-impact-analysis-bia
+
+Business impact analysis: five steps in order
+
+???
+
+1. **Identify critical functions** and the systems they depend on.
+2. **Assess the impact** of a disruption to each.
+3. **Set recovery objectives**, such as the RTO and RPO.
+4. **Identify the resources** needed to recover.
+5. **Prioritize recovery.**
+
 ## rto-vs-rpo
 title: RTO vs. RPO
 section: business-impact-analysis-bia
@@ -158,6 +212,17 @@ Maximum tolerable downtime (MTD) vs. RTO
 The MTD is the total time a function can be unavailable before the damage becomes severe or irreversible.
 
 The RTO can be **no longer than the MTD**, and is usually set shorter, so that recovery finishes before the damage becomes intolerable.
+
+## agreed-service-time
+title: Agreed service time and downtime
+section: measures-of-system-availability
+
+Agreed service time vs. downtime
+
+???
+
+- **Agreed service time:** the period the system is **supposed to be available** under the service level agreement (SLA), such as business hours only.
+- **Downtime:** time the system is unavailable **during** the agreed service time.
 
 ## availability-percentage
 title: Availability percentage
@@ -256,6 +321,20 @@ section: recovery-considerations
 
 Up to 24 hours of data could be lost, far more than the 4-hour RPO allows. It is a **design deficiency**: the control could not meet the objective even if it ran perfectly.
 
+## evaluating-backup-strategy
+title: Evaluating a backup strategy
+section: recovery-considerations
+
+Evaluating a backup strategy: five questions
+
+???
+
+1. Does the **frequency** meet the RPO?
+2. Is a copy kept in a **separate location**?
+3. Are **restores tested**? An untested backup may not work.
+4. Are backups **encrypted**?
+5. Is the restore procedure **documented**?
+
 ## three-two-one-rule
 title: The 3-2-1 rule
 section: backup-retention-and-the-3-2-1-rule
@@ -281,36 +360,6 @@ section: backup-retention-and-the-3-2-1-rule
 **No.** Every backup it still has was taken after the corruption began. Retention must outlast the time it takes to **detect** a problem.
 
 A grandfather-father-son rotation helps: it keeps daily, weekly, and monthly backups for progressively longer.
-
-## differentials-not-needed
-title: Differential backups a restore skips
-section: data-backup-types
-
-Sunday full, daily differentials, Friday morning crash: why skip Monday to Wednesday?
-
-???
-
-Each differential holds everything changed since the last **full** backup, so **Thursday's** already includes what the earlier ones hold. Restore Sunday's full backup, then Thursday's differential.
-
-## untested-recovery-plan
-title: Recovery plan with no recent test
-section: recovery-considerations
-
-8-hour RTO, recovery plan untested: why a deficiency?
-
-???
-
-There is **no evidence** that the system can be restored within 8 hours. An untested backup may also be incomplete, corrupted, or impossible to restore.
-
-## backups-in-the-same-building
-title: Where backups are kept
-section: recovery-considerations
-
-Backups kept in the same building: remaining risk
-
-???
-
-A fire or flood could destroy **both the system and its backups**. At least one copy should be kept in a separate location.
 
 ## soc-2-availability-criteria
 title: Availability criteria in SOC 2®

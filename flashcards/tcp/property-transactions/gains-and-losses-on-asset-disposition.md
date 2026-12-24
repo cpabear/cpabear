@@ -2,6 +2,23 @@
 chapter: tcp-gains-and-losses-on-asset-disposition
 ---
 
+## three-kinds-of-property
+title: Three groups of assets
+section: three-kinds-of-property
+
+Capital asset, Section 1231, or ordinary: how a gain or loss is taxed
+
+???
+
+| | Gain | Loss |
+|---|---|---|
+| Capital | Capital | Capital |
+| §1231, net, after recapture | Long-term capital | Ordinary |
+| Ordinary | Ordinary | Ordinary |
+
+- **Capital:** investments, and personal-use property (its losses are not deductible)
+- **Ordinary:** inventory, receivables, business property held 1 year or less
+
 ## holding-period-count
 title: Counting the holding period
 section: holding-period
@@ -11,6 +28,18 @@ Machine bought May 8, Year 1: first day held more than one year?
 ???
 
 **May 9, Year 2.** The count starts the day after the purchase and includes the day of sale. A sale on May 8, Year 2, gives a holding period of exactly one year, which is not more than one year.
+
+## holding-period-carried-over
+title: Holding periods that carry over
+section: holding-period
+
+Holding period of property from a gift, a like-kind exchange, and an inheritance
+
+???
+
+- **Gift, donor's basis:** the donor's period is added.
+- **Like-kind exchange:** the old property's period is added.
+- **Inheritance:** always more than one year, however soon the heir sells.
 
 ## business-property-one-year-or-less
 title: Business equipment held exactly one year
@@ -38,7 +67,7 @@ What is reported?
 
 **\$6,000 of ordinary income, then a \$1,500 short-term capital loss.**
 
-The income is the ether's fair market value when the designer gains control of it, it is subject to self-employment tax, and it becomes the basis. The later drop in price does not reduce the income already reported.
+The income is the ether's fair market value when received. It is subject to self-employment tax and becomes the basis. The later drop in price does not reduce it.
 
 ## section-1231-property
 title: Section 1231 property
@@ -86,6 +115,20 @@ Net Section 1231 gain vs. net loss
 
 Section 1231 property gets the better of both treatments, although it is not a capital asset.
 
+## section-1231-netting-computation
+title: Netting two business sales
+section: the-1231-netting-process
+
+Business assets held 4 years: land sold at a \$150,000 gain, truck at a \$20,000 loss. No prior Section 1231 losses.
+
+Result?
+
+???
+
+**\$130,000 of long-term capital gain.** Both are §1231 items, so they are netted: \$150,000 - \$20,000.
+
+The truck's loss is not deducted separately as an ordinary loss. It is ordinary only when the year's §1231 items net to a **loss**.
+
 ## section-1231-lookback
 title: Section 1231 lookback
 section: the-1231-lookback-rule
@@ -127,6 +170,20 @@ Character of the gain?
 **\$30,000 is §1245 ordinary income and \$15,000 is §1231 gain.**
 
 Adjusted basis is \$50,000, so the gain is \$45,000. It is ordinary up to **all** depreciation taken, bonus and §179 included, and only the gain above that is §1231 gain. A sale at a loss has nothing to recapture.
+
+## section-1245-sale-at-a-loss
+title: Equipment sold below its basis
+section: sale-at-a-loss
+
+Equipment held 4 years: cost \$50,000, depreciation \$35,000, sold for \$11,000.
+
+Recapture, and character of the result?
+
+???
+
+**No recapture, and a \$4,000 §1231 loss:** \$11,000 - (\$50,000 - \$35,000).
+
+Recapture applies only to a **gain**. It never creates or increases a loss.
 
 ## section-1245-property
 title: Identifying Section 1245 property
@@ -223,20 +280,6 @@ Adjusted basis is \$420,000, so the gain is \$280,000:
 
 There is no §1250 recapture, because the depreciation was straight-line.
 
-## lookback-and-25-percent-layer
-title: Lookback and the 25% layer
-section: the-rule-2
-
-Net Section 1231 gain \$90,000, \$70,000 of it unrecaptured Section 1250 gain. Nonrecaptured losses \$20,000.
-
-Taxed at up to 25%?
-
-???
-
-**\$50,000.** Lookback recapture comes out of the 25% portion first: \$70,000 - \$20,000.
-
-The \$20,000 is ordinary income, and the other \$20,000 is taxed at 0%, 15%, or 20%. The 25% portion can also never exceed the net §1231 gain.
-
 ## capital-loss-ordering
 title: Capital losses and rate layers
 section: capital-losses-and-the-25-layer
@@ -327,16 +370,6 @@ Worthless subsidiary stock: two tests for an ordinary loss
 1. It owns at least **80%** of the subsidiary's voting power and 80% of its value.
 2. More than **90%** of the subsidiary's gross receipts, for all its years, came from active sources rather than passive income such as rents, dividends, and interest.
 
-## worthless-stock-below-80-percent
-title: Worthless stock of a 60% subsidiary
-section: worthless-stock
-
-Worthless stock of a 60% operating subsidiary: character and use of loss
-
-???
-
-A **capital loss**, because ownership is below 80%. A corporation can use it **only against capital gains**.
-
 ## qsbs-exclusion-percentages
 title: Qualified small business stock exclusion
 section: section-1202-qualified-small-business-stock
@@ -348,20 +381,6 @@ Qualified small business stock acquired after July 4, 2025: exclusion percentage
 **50% at 3 years, 75% at 4 years, and 100% at 5 years or more**, up to a per-issuer cap.
 
 Gain left taxable by a partial exclusion is taxed at a maximum of 28%. Older stock gets nothing until it has been held more than 5 years.
-
-## qsbs-rollover
-title: Reinvesting small business stock proceeds
-section: rolling-over-qsbs-gain-1045
-
-Casey's qualified small business stock (2 years, basis \$200,000) sells for \$700,000; \$600,000 rolled over within 45 days.
-
-Gain, and new basis?
-
-???
-
-**\$100,000 of gain and a \$200,000 basis.** Gain is recognized only to the extent the \$700,000 realized exceeds the \$600,000 reinvested. The other \$400,000 of gain reduces the new basis: \$600,000 - \$400,000.
-
-The old stock must be held more than 6 months and the new stock bought within 60 days of the sale.
 
 ## installment-gain
 title: Installment sale gain
@@ -376,6 +395,21 @@ Gain in year of sale?
 **\$12,000.** The gross profit percentage is \$60,000 ÷ \$150,000 = 40%, and \$30,000 × 40% = \$12,000.
 
 Each later \$40,000 payment brings \$16,000 of gain. The method applies automatically unless the seller elects out.
+
+## gross-profit-percentage
+title: Gross profit percentage
+section: the-rule-4
+
+Installment sale: gross profit percentage and contract price
+
+???
+
+**Gross profit ÷ contract price**
+
+- **Gross profit:** selling price - adjusted basis - selling expenses
+- **Contract price:** selling price - mortgage the buyer assumes + any excess of that mortgage over basis
+
+Each year's gain is the payments received × the percentage.
 
 ## installment-mortgage-over-basis
 title: Assumed mortgage above basis

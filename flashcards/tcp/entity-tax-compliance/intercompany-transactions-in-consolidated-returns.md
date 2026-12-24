@@ -113,20 +113,6 @@ Consolidation adjustment?
 
 **None.** The parent's income and the subsidiary's deduction fall in the same year and cancel out. Leave both sides in: removing only the income, or only the deduction, misstates consolidated taxable income.
 
-## capitalized-intercompany-services
-title: Services another member capitalizes
-section: services-rent-and-interest
-
-Consolidated member bills another \$100,000 for building work, capitalized. Its salary cost \$70,000.
-
-Amount deferred, and until when?
-
-???
-
-**\$30,000**, the net profit, because the seller's intercompany item includes its own costs of doing the work. It is taken into account as the buyer depreciates the building.
-
-If the buyer had deducted the fee at once, nothing would be deferred.
-
 ## intercompany-vs-outside-dividends
 title: Dividends from inside vs. outside the group
 section: intercompany-dividends
@@ -167,66 +153,6 @@ When the matching rule can no longer work: **either the seller or the buyer leav
 
 The remaining deferred gain is taken into account **immediately before** the event, on the group's return.
 
-## deferring-profit-in-group-income
-title: Group income with unsold goods
-section: inventory
-
-Parent earns \$500,000, including \$40,000 profit on goods sold to its subsidiary, 25% unsold. Subsidiary earns \$100,000.
-
-Consolidated income?
-
-???
-
-**\$590,000.** The profit on the unsold goods, 25% × \$40,000 = \$10,000, is deferred: \$500,000 + \$100,000 - \$10,000.
-
-## deferred-inventory-profit-next-year
-title: Deferred profit in the next year
-section: inventory
-
-Parent defers \$10,000 of intercompany profit in 2026. Subsidiary sells the goods in 2027.
-
-Who reports it, and when?
-
-???
-
-**The parent, in 2027.** The seller takes its deferred profit into account when the buying member sells the goods outside the group.
-
-## intercompany-loss-resale
-title: Outside sale after an intercompany loss
-section: land-and-other-property-held-by-the-group
-
-2026: land (basis \$200,000) sold to a consolidated member for \$150,000. 2028: resold outside for \$170,000.
-
-Each reports in 2028?
-
-???
-
-The **seller reports its deferred \$50,000 loss**, and the **buyer a \$20,000 gain** (\$170,000 - \$150,000).
-
-The net \$30,000 loss is what a single corporation would have had: \$170,000 - \$200,000. Neither reports anything in 2026.
-
-## seller-leaves-with-deferred-gain
-title: Seller that leaves the group
-section: the-acceleration-rule
-
-Kodiak Realty deferred a \$40,000 gain on land sold to its parent, which sells Kodiak at the end of 2026.
-
-Gain reported when, on whose return?
-
-???
-
-**Immediately before Kodiak Realty leaves**, on the **group's 2026** consolidated return. The matching rule can no longer work once the seller is outside the group, so the acceleration rule applies.
-
-## accelerated-gain-and-stock-basis
-title: Accelerated gain when stock is sold
-section: the-acceleration-rule
-
-Sale of subsidiary stock accelerates its \$40,000 intercompany gain: effect on the parent's stock gain
-
-???
-
-**It lowers it by \$40,000.** The accelerated gain is part of the subsidiary's income in the group, so it increases the parent's basis in the stock before the sale.
-
 ## consolidated-taxable-income-worksheet
 title: Consolidated taxable income computation
 section: 2026-the-consolidation-worksheet
@@ -243,28 +169,6 @@ Consolidated income?
 - Exclude the intercompany dividend: -\$30,000
 - Defer the profit on unsold goods, 40% × \$50,000: -\$20,000
 
-## contributions-below-the-floor
-title: Group contributions below the 1% floor
-section: 2026-the-consolidation-worksheet
-
-Consolidated group's charitable gifts exceed the 1% floor, not the 10% cap: what happens to the part below the floor?
-
-???
-
-It is **lost for good**, not carried forward, because the contributions did not exceed the cap. The deduction is total contributions minus 1% of adjusted consolidated taxable income.
-
-## drd-limit-and-member-losses
-title: DRD limit when another member has a loss
-section: 2026-the-consolidation-worksheet
-
-Can a consolidated subsidiary's loss reduce the parent's DRD?
-
-???
-
-**Yes.** The DRD's taxable income limit is measured on **consolidated** taxable income, so one member's loss can make it bind even when the member that received the dividend has plenty of income.
-
-The limit does not apply if the full DRD would create or increase a consolidated NOL.
-
 ## subsidiary-stock-basis-adjustments
 title: Adjustments to subsidiary stock basis
 section: basis-in-subsidiary-stock
@@ -276,18 +180,6 @@ Consolidated subsidiary stock basis: increases and decreases
 **Increases:** the subsidiary's taxable income included in the consolidated total, and its tax-exempt income.
 
 **Decreases:** its losses the group uses, its noncapital, nondeductible expenses (including the federal income tax allocated to it), and distributions to the parent.
-
-## deferred-gain-and-stock-basis
-title: Deferred gain and stock basis
-section: basis-in-subsidiary-stock
-
-Consolidated subsidiary sells land to its parent in Year 1 at a \$20,000 gain. Parent still holds it.
-
-How does stock basis change for Year 1?
-
-???
-
-**It does not.** A deferred intercompany gain changes stock basis only in the year it is **taken into account**, such as when the parent sells the land outside the group.
 
 ## subsidiary-stock-basis-computation
 title: Year-end basis in subsidiary stock
@@ -314,44 +206,3 @@ Excess loss account, and when it is taxed
 **Negative basis** in a consolidated subsidiary's stock, which arises when the negative adjustments (losses the group used, distributions, and allocated tax) exceed the parent's basis.
 
 It is taken into income if the parent **sells the stock** or the **subsidiary leaves the group**.
-
-## tiered-basis-adjustments
-title: Stock basis in a subsidiary chain
-section: tiered-subsidiaries
-
-Consolidated chain: Bear Co. owns Cub Supply, which owns Den Builders. Income: Cub Supply \$40,000, Den Builders \$80,000.
-
-Rise in Bear's basis?
-
-???
-
-**\$120,000.** Adjustments start at the lowest tier and carry up.
-
-Cub Supply's basis in Den Builders rises by \$80,000, and Bear Co.'s basis in Cub Supply rises by that \$80,000 plus Cub Supply's own \$40,000.
-
-## dividend-in-a-subsidiary-chain
-title: Dividend from a lower-tier subsidiary
-section: tiered-subsidiaries
-
-Consolidated chain: Bear Co. owns Cub Supply, which owns Den Builders. Den Builders pays a \$20,000 dividend.
-
-Change in each stock basis?
-
-???
-
-- **Cub Supply's basis in Den Builders:** down \$20,000.
-- **Bear Co.'s basis in Cub Supply:** no net change. The lower-tier decrease is offset by the excluded dividend, which counts as tax-exempt income.
-
-Only a distribution from Cub Supply itself would reduce it.
-
-## allocated-tax-and-stock-basis
-title: Allocated tax and stock basis
-section: basis-in-subsidiary-stock
-
-Consolidated subsidiary: \$120,000 taxable income, \$25,200 allocated tax, no dividend.
-
-Change in the parent's stock basis?
-
-???
-
-**Up \$94,800**: \$120,000 - \$25,200. The allocated tax is a nondeductible expense, so it reduces stock basis.

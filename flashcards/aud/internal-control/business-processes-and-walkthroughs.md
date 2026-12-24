@@ -16,6 +16,18 @@ Five stages of a transaction flow
 4. **Processed** (priced, posted, summarized, and corrected)
 5. **Reported** (in the general ledger, the statements, and the disclosures)
 
+## accounts-and-processes
+title: Matching accounts to processes
+section: from-significant-accounts-to-processes
+
+Business process behind: receivables, payables, cost of sales
+
+???
+
+- Revenue, receivables, and the allowance: **order to cash**
+- Purchases, payables, and expenses: **purchase to pay**
+- Inventory and cost of sales: **inventory and production**
+
 ## information-processing-controls
 title: Information-processing controls
 section: what-a-business-process-is-to-the-auditor
@@ -118,6 +130,18 @@ Flowchart symbols: rectangle, diamond, parallelogram, cylinder, rounded box
 - **Cylinder:** a file or database
 - **Rounded box:** the start or end
 
+## flowchart-gaps
+title: Gaps a flowchart shows
+section: documenting-a-process
+
+Process flowchart: three signs of a control gap
+
+???
+
+1. A **document that goes nowhere**
+2. A decision with **no "no" branch**
+3. One person holding both the **goods and the records** of them
+
 ## walkthrough-definition
 title: Walkthrough
 section: what-the-standards-require
@@ -142,16 +166,6 @@ Nonissuer: four groups of controls the auditor must identify
 2. Controls over **journal entries** and other adjustments
 3. Controls whose **operating effectiveness** the auditor plans to test
 4. **Others** the auditor judges appropriate
-
-## substantive-alone-controls
-title: When testing a control is unavoidable
-section: what-the-standards-require
-
-Substantive procedures alone not enough: what about controls?
-
-???
-
-The auditor plans to **test their operating effectiveness**, so they are among the controls the auditor must identify. The auditor then identifies the related IT applications and general IT controls.
 
 ## design-and-implementation
 title: Design and implementation
@@ -185,9 +199,9 @@ Integrated audit: is a walkthrough required?
 
 ???
 
-**A walkthrough is not itself required**, but it will frequently be the most effective way to meet these objectives, which are required.
+**Not itself required, but usually the most effective way** to do what is: understand the flow of transactions, find where misstatements could arise, and identify the controls over them.
 
-The auditor must do the work personally or **supervise** those providing direct assistance.
+The auditor does the work personally or **supervises** those providing direct assistance.
 
 ## placed-in-operation
 title: Placed in operation
@@ -224,6 +238,18 @@ Walkthrough: purpose of probing questions
 The answers show where a necessary control is **missing or poorly designed**, and reveal **types of transactions** that the one sample transaction cannot show.
 
 The auditor asks them at each point where important processing occurs.
+
+## corroborating-an-automated-control
+title: Checking an automated control
+section: steps-and-probing-questions
+
+Walkthrough: seeing if the system's credit hold works
+
+???
+
+**Try to enter an order over the credit limit** and see whether the system stops it.
+
+At each control point, the auditor asks what the control requires, then corroborates by inspecting, observing, or reperforming.
 
 ## operating-effectiveness-nonissuer
 title: Operating effectiveness for a nonissuer
@@ -274,36 +300,6 @@ Data conversion to a new system: four controls
 3. Clear the exception reports from the data load.
 4. Have someone independent of the project approve the results before the old system is retired.
 
-## explanation-of-a-control
-title: Supervisor's account of a control
-section: what-the-standards-require
-
-Supervisor explains a control in detail: implemented?
-
-???
-
-**No.** Inquiry alone does not establish implementation. The auditor must corroborate it, for example by **inspecting** a recently investigated rejection or **observing** her clear one.
-
-## automated-check-in-a-walkthrough
-title: Duplicate check seen in a walkthrough
-section: what-a-walkthrough-can-and-cannot-show
-
-Nonissuer: automated check seen once, ITGCs effective; proof for the year?
-
-???
-
-**Yes**, if the procedures meet the requirements of a test of controls. The control is **automated**, and the general IT controls provide for its consistent operation.
-
-## manual-review-in-a-walkthrough
-title: Monthly review seen in a walkthrough
-section: what-a-walkthrough-can-and-cannot-show
-
-Nonissuer: manual review seen once; proof it operated all year?
-
-???
-
-**No.** Seeing a **manual** control performed once says nothing about the other months. The auditor would test a **sample of months**.
-
 ## where-misstatements-arise
 title: Points where misstatements can arise
 section: what-could-go-wrong
@@ -327,6 +323,29 @@ Assertion affected? Purchases unauthorized, unrecorded, or miscoded
 - Bought without authorization: **occurrence**
 - Received but never recorded: **completeness**
 - Coded to the wrong account: **classification** (the wrong period would be **cutoff**)
+
+## purchasing-errors
+title: Errors in paying for purchases
+section: what-could-go-wrong
+
+Assertion affected: invoice paid twice, goods received but not invoiced or accrued
+
+???
+
+- Invoice paid twice, at the wrong price, or for goods never received: **occurrence and accuracy**
+- Goods received but not accrued at month-end: **completeness**
+
+## incomplete-receipts-data
+title: Effect of unrecorded receipts
+section: what-could-go-wrong
+
+Receipts can go unrecorded: what else is unreliable?
+
+???
+
+The **received-not-invoiced report**, and any accrual or search for unrecorded liabilities based on it.
+
+A weak process control also weakens the **data the process produces**.
 
 ## nonroutine-transactions
 title: Nonroutine transactions
@@ -356,28 +375,10 @@ The controls over routine sales never touch the building sale, which is usually 
 title: Clerk who can release blocked invoices
 section: what-could-go-wrong
 
-Unreviewed clerk overrides of three-way match: effective design?
+Clerk can override the three-way match, with no review: effective design?
 
 ???
 
-**No.** An unreviewed override can bypass the match. A sound design limits overrides to a **supervisor** and has **someone independent review** an override report.
+**No.** The clerk could release payment for goods never received, at the wrong price, or twice.
 
-## override-assertions
-title: Assertions at risk from an override
-section: what-could-go-wrong
-
-Unreviewed three-way match overrides: two assertions affected
-
-???
-
-The clerk could release payment for goods never received, at the wrong price, or twice. That affects **occurrence** and **accuracy**, and it opens a door to theft.
-
-## matched-status-data
-title: What a matched status proves
-section: what-could-go-wrong
-
-"Matched" status with unreviewed overrides: reliable data?
-
-???
-
-**No.** With an unreviewed override, the status no longer means that the invoice matched. A weakness in a process control also weakens the **data the process produces**.
+A sound design limits overrides to a **supervisor** and has **someone independent review** an override report.

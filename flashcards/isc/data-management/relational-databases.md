@@ -140,26 +140,6 @@ Unexplained numbers?
 
 A system-assigned key is unique, not gapless. A gap is a lead to follow up, not proof that a record was deleted.
 
-## employee-table-keys
-title: SSN or EmployeeID as the key
-section: natural-and-surrogate-keys
-
-Why is EmployeeID a better primary key than SSN?
-
-???
-
-An SSN is **confidential**, and as a primary key it would be copied into every table that refers to an employee. It may also be **missing** when a new hire is set up, or need **correcting** later.
-
-## ssn-constraint
-title: Constraint on the SSN field
-section: primary-and-candidate-keys
-
-Non-key SSN in an Employees table: which constraint?
-
-???
-
-**`UNIQUE`**, so the same person cannot be set up twice. A second record is one way a **ghost employee** gets onto the payroll.
-
 ## one-to-many-foreign-key
 title: One-to-many relationship
 section: relationships-and-cardinality
@@ -208,16 +188,6 @@ Integrity rule broken?
 2. **Referential integrity:** the payment is an orphan, a child record with no parent.
 3. **Domain integrity:** the value is not one the field allows.
 
-## links-between-databases
-title: Links between two databases
-section: links-between-databases
-
-CRM customers, billing system invoices: why no foreign key?
-
-???
-
-A foreign key works only **inside one database**. The usual design copies the customer data into the billing system, declares the foreign key to the copy, and **regularly reconciles the copy to the CRM** by record counts and customer numbers.
-
 ## referential-actions
 title: Referential actions on delete
 section: what-happens-when-a-parent-record-changes
@@ -242,16 +212,6 @@ Vendors to invoices: safe referential action
 
 `CASCADE` belongs between a document and its own parts, such as a draft invoice and its lines.
 
-## inactive-vendor-payment
-title: Payment to an inactive vendor
-section: deactivating-instead-of-deleting
-
-Does a foreign key block payment to an inactive vendor?
-
-???
-
-**No.** A foreign key tests only whether the parent row exists, and the inactive vendor's row still does. The application or a **trigger** has to refuse the payment, and an examiner should also query for payments dated after the InactiveDate.
-
 ## check-and-null
 title: CHECK and NULL values
 section: domain-integrity
@@ -261,18 +221,6 @@ section: domain-integrity
 ???
 
 **Only -5.** A `CHECK` rejects a value only when its condition is false. For a NULL the condition is unknown, so the value passes. Only `NOT NULL` stops a missing value.
-
-## default-value-risk
-title: Risk of a default value
-section: default-values
-
-ReceiptDate `NOT NULL DEFAULT CURRENT_DATE`: risk?
-
-???
-
-A receipt keyed without a date gets **the date it was keyed**, which looks like one somebody entered. The default turns missing data into wrong data, and no search for missing dates will find it.
-
-A default is sound when it states a true business rule, such as "new invoices are open".
 
 ## blank-is-not-null
 title: NOT NULL field with no tax ID
@@ -336,38 +284,6 @@ A declared rule may not be applied. The constraint may have been **disabled** fo
 
 Checks built only into an application screen are bypassed by imports, interfaces, and direct inserts.
 
-## deleting-a-customer-with-cascade
-title: Deleting a customer with open invoices
-section: what-happens-when-a-parent-record-changes
-
-Invoices to Customers: `ON DELETE CASCADE`. A customer with \$75,000 of open invoices is deleted.
-
-Effect, and better rule?
-
-???
-
-The delete also erases **the invoices, their lines, and their audit trail**, \$75,000 of receivables. Use **`RESTRICT`** (or `NO ACTION`), and mark former customers inactive instead.
-
-## unexpected-status-values
-title: Status values not in the dictionary
-section: domain-integrity
-
-Status values outside the data dictionary show what?
-
-???
-
-**Domain integrity is not enforced.** With no `CHECK` or lookup table on Status, any text can be saved.
-
-## lowercase-status-rows
-title: Rows with the status "paid"
-section: domain-integrity
-
-Case-sensitive `Status = 'Paid'`: effect on 'paid' rows
-
-???
-
-It **misses them**, so those invoices may be reported as unpaid. Correct the rows, then add a `CHECK` or a lookup table.
-
 ## distinct-count-gap
 title: Gap between two invoice counts
 section: entity-integrity
@@ -426,16 +342,3 @@ Dictionary says required, catalog says nullable: finding?
 ???
 
 **A required field the database does not enforce.** Each dictionary rule should appear in the schema as a constraint, here `NOT NULL`. The next step is to query the data for rows that already break the rule.
-
-## status-missing-from-dictionary
-title: Void status in the data
-section: how-an-examiner-uses-the-dictionary
-
-Status in the data but not the dictionary: two explanations
-
-???
-
-- It is a **real status** the dictionary leaves out: update the dictionary.
-- It is an **invalid entry**: correct the rows.
-
-Either way, add a `CHECK` or a lookup table that matches the dictionary.

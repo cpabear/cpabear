@@ -44,29 +44,19 @@ Allowed of each, and the rest?
 
 The other \$18,000 and \$2,000 are suspended, each keeping its **character**.
 
-## distributed-property-from-an-s-corporation
-title: Stock distributed by an S corporation
+## distributed-property-by-entity
+title: Property received from each entity
 section: danas-basis-and-holding-period-in-the-distributed-stock
 
-Appreciated stock distributed by an S corp: basis and holding period
+Appreciated land distributed, business continues: S corp vs. partnership
 
 ???
 
-Basis is the stock's **FMV**, and the holding period **starts the day after** the distribution.
-
-The S corporation recognizes the built-in gain, so the shareholder starts fresh.
-
-## distributed-property-from-a-partnership
-title: Stock distributed by a partnership
-section: danas-basis-and-holding-period-in-the-distributed-stock
-
-Stock distributed by a partnership, nonliquidating: basis and holding period
-
-???
-
-Basis is the **partnership's basis**, limited to the partner's remaining outside basis, and the holding period **includes the partnership's**.
-
-The partnership recognizes no gain, so the gain stays in the property.
+| | S corp | Partnership |
+|---|---|---|
+| Entity's gain | Recognized | None |
+| Owner's basis | FMV | Partnership's basis, up to outside basis left |
+| Holding period | Starts fresh | Includes the partnership's |
 
 ## refinancing-recourse-debt
 title: Refinancing recourse with nonrecourse debt
@@ -81,33 +71,6 @@ Basis schedule entry?
 A **\$72,000 deemed cash distribution.** The partner's share falls from \$120,000 to \$48,000 (40%).
 
 The trap is making no entry because the partnership's **total** debt did not change.
-
-## code-d-reconciliation
-title: Tying code D to the liability lines
-section: solution-1
-
-Item K1 liabilities fall from \$90,000 to \$70,000. Partnership assumed \$15,000 of the partner's own debt.
-
-Box 19, code D amount?
-
-???
-
-**\$35,000**: the \$20,000 net decrease in the partner's share plus the \$15,000 of the partner's own debt the partnership assumed.
-
-If the liability lines on the basis schedule do not net to this amount, a line is wrong or missing.
-
-## excess-cash-and-suspended-loss
-title: Distributions that use up basis
-section: solution-1
-
-Partner's basis \$40,000. Nonliquidating: \$30,000 cash, \$18,000 deemed cash, land (inside basis \$10,000).
-
-Gain, and basis in the land?
-
-???
-
-- **Gain: \$8,000** (\$48,000 of cash and deemed cash - \$40,000).
-- **Basis in the land: \$0.** Cash comes out before other property, so no basis is left for the land.
 
 ## gain-and-suspended-loss-same-year
 title: Excess cash in a loss year
@@ -137,48 +100,6 @@ A **\$15,000 increase** in the basis of its remaining capital gain property: the
 
 It benefits **all the partners**. Without the election, that basis simply drops out.
 
-## seller-financed-debt-at-risk
-title: Amount at risk with a seller's note
-section: solution-2
-
-Limited partner's \$70,000 basis: \$30,000 of a seller's nonrecourse note on a warehouse, the rest own cash.
-
-Amount at risk?
-
-???
-
-**\$40,000.** Financing from the seller of the property is **never qualified nonrecourse financing**, even on real estate. It counts for basis but not at risk.
-
-A bank's nonrecourse mortgage on the warehouse could qualify, and would count for both.
-
-## portfolio-income-and-passive-losses
-title: Rental loss allowed to a limited partner
-section: solution-2
-
-Limited partner: \$50,000 rental loss, \$20,000 rental house income, \$10,000 interest and dividends.
-
-Loss allowed this year?
-
-???
-
-**\$20,000**, against the rental house income. The other \$30,000 is suspended as passive.
-
-Interest and dividends are **portfolio income, never passive**. And a limited partner cannot use the \$25,000 allowance for active participation.
-
-## wages-and-excess-business-loss
-title: Computing an excess business loss
-section: solution-2
-
-Business deductions \$400,000, business income \$50,000, W-2 wages \$150,000, threshold \$256,000.
-
-Excess business loss, and where it goes?
-
-???
-
-**\$94,000** = \$400,000 - \$50,000 - \$256,000. **Wages are not business income** for this limit, so they do not reduce the net business loss.
-
-The excess becomes part of the **net operating loss carryforward** to next year.
-
 ## ending-amount-at-risk
 title: At-risk amount after a passive suspension
 section: solution-2
@@ -192,20 +113,6 @@ Ending amount at risk?
 **Zero.** The amount at risk falls by the whole loss that cleared the at-risk limit, even the part a later limit suspends. Otherwise the same dollars could clear the limit again next year.
 
 Reducing it by only the \$15,000 deducted is the usual error.
-
-## releasing-suspended-losses
-title: What releases each suspended loss
-section: solution-2
-
-Suspended basis, at-risk, and passive losses: what releases each
-
-???
-
-Each amount comes back only under **its own limit**:
-
-- **Basis:** when stock, debt, or outside basis increases.
-- **At-risk:** when the amount at risk increases.
-- **Passive:** when the owner has passive income or sells the entire interest in a fully taxable sale to an unrelated party.
 
 ## gains-off-the-k1
 title: Gains the K-1 does not show

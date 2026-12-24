@@ -60,28 +60,6 @@ Tests of details over analytics: three situations
 2. The account consists of a **few large items**, such as major fixed asset additions.
 3. Relationships among the data are **not predictable enough** for analytical procedures.
 
-## items-not-flagged
-title: Items an analysis did not flag
-section: tests-of-details
-
-Issuer, analysis flags items: what about the rest?
-
-???
-
-Whether the **items not selected could still contain a material misstatement**. If so, the auditor performs substantive procedures on them.
-
-For the items flagged, the auditor must investigate and determine whether they indicate misstatements or control deficiencies.
-
-## one-procedure-two-purposes
-title: One procedure with several purposes
-section: tests-of-details
-
-Issuer: one procedure, two purposes. Must achieve what?
-
-???
-
-**The objective of each purpose.** Meeting one objective does not count as meeting the other.
-
 ## evaluating-an-exception
 title: Evaluating an exception
 section: evaluating-exceptions-in-tests-of-details
@@ -95,30 +73,6 @@ Test of details exception: three things to determine
 3. Its **amount**.
 
 Misstatements found in a sample are then projected to the population.
-
-## projected-misstatement
-title: Projecting a sample misstatement
-section: evaluating-exceptions-in-tests-of-details
-
-Vouched \$200,000 of \$2,000,000 in sales, found a \$3,000 overstatement.
-
-Projected misstatement?
-
-???
-
-**\$30,000.** The sample rate is \$3,000 ÷ \$200,000 = 1.5%, and 1.5% × \$2,000,000 = \$30,000.
-
-## systematic-error
-title: Response to a systematic error
-section: evaluating-exceptions-in-tests-of-details
-
-Price missing from the price file: measuring the error
-
-???
-
-It asks the client to **identify every sale affected**, so that the misstatement can be measured rather than estimated.
-
-It also evaluates the failure to update the price file as a possible **control deficiency**.
 
 ## misstatement-as-control-evidence
 title: Misstatements as evidence about controls
@@ -156,16 +110,6 @@ Higher RMM: nature, timing, and extent
 - **Timing:** at or near year-end.
 - **Extent:** larger samples, more items tested.
 
-## most-important-dimension
-title: Weak procedure on a larger sample
-section: nature-timing-and-extent
-
-High-risk assertion: does extent or nature matter more?
-
-???
-
-**Nature.** Testing more items with a weak procedure does not make it a strong one. For a high-risk assertion, an external confirmation is stronger than internal inquiry.
-
 ## covering-the-remaining-period
 title: Covering the period after an interim test
 section: nature-timing-and-extent
@@ -193,18 +137,6 @@ Three factors that favor interim substantive testing
 
 Higher risk, weak or untested controls, and volatile or judgmental balances point to year-end.
 
-## unexpected-interim-misstatements
-title: Unexpected misstatements at interim
-section: misstatements-found-at-an-interim-date
-
-Unexpected interim misstatements: what to evaluate
-
-???
-
-Whether to modify the **related risk assessment** and the planned **nature, timing, or extent** of the substantive procedures covering the remaining period.
-
-The usual result is more persuasive work for that period, such as tests of details in place of an analytical rollforward.
-
 ## match-procedure-to-assertion
 title: Matching procedures to assertions
 section: examples-by-account
@@ -218,3 +150,16 @@ Assertion: confirming receivables, unrecorded liabilities, aging
 - Aging analysis: **valuation**
 
 When a question asks for the most appropriate procedure, identify the assertion at risk first.
+
+## existence-tests-by-account
+title: Existence and occurrence tests
+section: examples-by-account
+
+Testing existence or occurrence: receivables, inventory, equipment, sales
+
+???
+
+- **Receivables:** confirm balances with customers.
+- **Inventory:** observe the physical count.
+- **Equipment:** inspect the assets, especially major additions.
+- **Sales:** vouch recorded sales to shipping documents.

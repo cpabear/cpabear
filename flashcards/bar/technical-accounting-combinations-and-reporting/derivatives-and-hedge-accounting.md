@@ -16,6 +16,17 @@ Derivative: three characteristics
 
 If any one is missing, the contract is not a derivative.
 
+## underlying-vs-notional
+title: Two parts of a derivative's settlement
+section: what-is-a-derivative
+
+Underlying vs. notional amount
+
+???
+
+- **Underlying:** the variable that drives settlement, such as an interest rate, price, or index.
+- **Notional amount:** the quantity it applies to, such as a number of units or a dollar principal.
+
 ## normal-purchases-exclusion
 title: Contract to buy raw materials
 section: what-is-a-derivative
@@ -48,6 +59,30 @@ A purchased option gives the **right, but not the obligation**, to buy (call) or
 
 A forward is a privately negotiated agreement that commits both sides to a set price on a future date.
 
+## forward-vs-futures
+title: Forward vs. futures contract
+section: common-derivatives
+
+Forward vs. futures contract
+
+???
+
+- **Forward:** privately negotiated between two parties.
+- **Futures:** standardized and **exchange-traded**, settled **daily** through margin.
+
+Both lock in today the price of a future purchase or sale.
+
+## freestanding-vs-embedded
+title: Freestanding vs. embedded derivative
+section: freestanding-and-embedded-derivatives
+
+Freestanding vs. embedded derivative
+
+???
+
+- **Freestanding:** a separate contract, such as a swap, a forward, or a purchased option.
+- **Embedded:** a feature inside a **host contract** that makes some of its cash flows behave like a derivative, such as a bond whose interest is tied to a stock index.
+
 ## bifurcation-criteria
 title: When to separate an embedded derivative
 section: freestanding-and-embedded-derivatives
@@ -60,15 +95,15 @@ Separating an embedded derivative: three conditions
 2. The hybrid instrument is **not already remeasured at fair value through earnings**.
 3. A separate instrument with the same terms **would be a derivative**.
 
-## hybrid-at-fair-value
-title: Hybrid carried at fair value
+## clearly-and-closely-related
+title: Features of a debt host
 section: freestanding-and-embedded-derivatives
 
-Index-linked bond at fair value through earnings: separate the feature?
+Bond interest tied to a stock index or gold: clearly and closely related to the debt?
 
 ???
 
-**No.** The feature is not clearly and closely related to the debt host, but its changes in value are already in earnings, so there is nothing to separate.
+**No.** Equity-indexed and commodity-indexed features are not clearly and closely related to a debt host, so they usually must be separated from it. An ordinary **interest rate** feature usually is closely related.
 
 ## bifurcated-note-entry
 title: Issuing a note with a bifurcated feature
@@ -100,6 +135,23 @@ Derivative not designated as a hedge: accounting
 
 At **fair value** on the balance sheet, with every change in **earnings** in the period it occurs. This is true of swaps, options, and forwards alike.
 
+## undesignated-option-entry
+title: Entry for an undesignated option
+section: derivatives-without-hedge-accounting
+
+Call option bought for \$3,000, not designated as a hedge, worth \$7,500 at year-end.
+
+Year-end entry?
+
+???
+
+```journal
+Dr. Call Option[a] 4,500
+Cr. Gain on Call Option[g] 4,500
+```
+
+The whole change, time value included, goes to earnings.
+
 ## hedge-accounting-requirements
 title: Requirements for hedge accounting
 section: qualifying-for-hedge-accounting
@@ -112,18 +164,6 @@ Hedge accounting: four requirements
 2. An **eligible hedged item**.
 3. An **eligible hedging instrument**, generally a derivative.
 4. A hedge expected to be **highly effective**, at inception and on an ongoing basis (in practice, offsetting about 80% to 125%).
-
-## eligible-hedged-item
-title: Eligible forecasted transaction
-section: qualifying-for-hedge-accounting
-
-Forecasted transaction as hedged item: which hedge?
-
-???
-
-In a **cash flow hedge**, and it must be **probable** and specifically identified. Like any hedged item, it must be exposed to a risk that could affect earnings.
-
-A fair value hedge covers a recognized asset or liability, or a firm commitment.
 
 ## hedge-documentation-timing
 title: Late hedge documentation
@@ -149,6 +189,18 @@ That the hedge is **perfectly effective**, so no effectiveness testing is needed
 
 It still needs formal designation and documentation at inception.
 
+## effectiveness-timing
+title: How often effectiveness is assessed
+section: assessing-effectiveness-and-the-shortcut-method
+
+Hedge effectiveness: when assessed
+
+???
+
+At **inception**, and whenever financial statements or earnings are reported, **at least every three months**.
+
+The first assessment is usually quantitative. Later ones may be qualitative if the facts support an expectation of high effectiveness.
+
 ## three-hedge-types
 title: Three kinds of hedges
 section: three-kinds-of-hedges
@@ -160,6 +212,17 @@ Where derivative gains go: fair value, cash flow, net investment hedges
 - **Fair value hedge:** earnings.
 - **Cash flow hedge:** OCI, then reclassified to earnings when the hedged transaction affects earnings.
 - **Net investment hedge:** OCI, as part of the cumulative translation adjustment, until the foreign operation is sold or liquidated.
+
+## fair-value-vs-cash-flow-hedge
+title: Exposure each hedge covers
+section: three-kinds-of-hedges
+
+Fair value vs. cash flow hedge: what is hedged
+
+???
+
+- **Fair value hedge:** changes in the fair value of a recognized asset or liability, or a **firm commitment**.
+- **Cash flow hedge:** variability in the future cash flows of a recognized asset or liability, or a **probable forecasted transaction**.
 
 ## hedged-item-adjustment
 title: Hedged item's carrying amount
@@ -219,6 +282,41 @@ Total interest cost?
 
 The cost equals SOFR × \$2,000,000. The fixed-rate debt now behaves like variable-rate debt.
 
+## swap-value-direction
+title: Swap values when rates move
+section: fair-value-hedges
+
+Market rates rise: value of a pay-fixed vs. receive-fixed swap
+
+???
+
+- **Pay fixed, receive variable: rises.** It receives more and pays the same.
+- **Receive fixed, pay variable: falls.** It pays more and receives the same.
+
+When rates fall, the reverse.
+
+## fair-value-hedge-rates-rise
+title: Fair value hedge when rates rise
+section: example-bear-co-hedges-fixed-rate-debt
+
+Fair value hedge of a \$1,000,000 fixed-rate note. Rates rise, and the swap becomes a \$20,000 liability.
+
+Swap and note entries?
+
+???
+
+```journal
+Dr. Loss on Interest Rate Swap[lo] 20,000
+Cr. Interest Rate Swap[l] 20,000
+```
+
+```journal
+Dr. Note Payable[l] 20,000
+Cr. Gain on Hedged Note Payable[g] 20,000
+```
+
+The note is now carried at \$980,000, and the two offset in earnings.
+
 ## hedged-afs-bonds
 title: Hedged available-for-sale bonds
 section: hedging-an-available-for-sale-debt-security
@@ -265,6 +363,40 @@ Net interest expense?
 
 The cost is locked in at 5%.
 
+## swap-net-settlement
+title: Net settlement of a swap
+section: example-polar-inc-hedges-variable-rate-debt
+
+\$5,000,000 notional swap: pay 4% fixed, receive SOFR, which is 5.2% for the year.
+
+Net settlement?
+
+???
+
+**Receive \$60,000:** (5.2% - 4%) × \$5,000,000. Only the net interest changes hands, never the notional amount.
+
+## cash-flow-hedge-settlement
+title: Settling a cash flow hedge swap
+section: example-polar-inc-hedges-variable-rate-debt
+
+Cash flow hedge swap settles for \$20,000, its carrying amount, as the loan interest it hedges is paid.
+
+Two entries?
+
+???
+
+Collect the swap, then reclassify the gain from AOCI:
+
+```journal
+Dr. Cash[a] 20,000
+Cr. Interest Rate Swap[a] 20,000
+```
+
+```journal
+Dr. Other Comprehensive Income[oci] 20,000
+Cr. Interest Expense[x] 20,000
+```
+
 ## swap-for-each-debt
 title: Matching the swap to the debt
 section: comparing-the-two-interest-rate-swap-hedges
@@ -292,6 +424,16 @@ Reclassified amount, and where?
 
 Under U.S. GAAP, the gain does not adjust the inventory's cost, which stays at the price paid.
 
+## hedge-income-statement-line
+title: Income statement line for a hedge
+section: where-gains-and-losses-go
+
+Hedge gains and losses in earnings: which line?
+
+???
+
+The **same line as the hedged item's** earnings effect: interest expense for a swap on debt, cost of goods sold for a hedge of an inventory purchase.
+
 ## intrinsic-vs-time-value
 title: Intrinsic value and time value
 section: options-intrinsic-value-and-time-value
@@ -304,6 +446,18 @@ Intrinsic value? Time value?
 
 **Intrinsic value \$3,000; time value \$1,200.** Intrinsic value is what the option would be worth if exercised now: (\$53 - \$50) × 1,000. Time value is the rest, and it shrinks to zero by expiration.
 
+## put-intrinsic-value
+title: Intrinsic value of a put
+section: options-intrinsic-value-and-time-value
+
+Put option: strike \$40, underlying \$43, fair value \$1,500.
+
+Intrinsic value?
+
+???
+
+**Zero.** A put has intrinsic value only when the strike price is **above** the underlying's price, and intrinsic value is never negative. The whole \$1,500 is time value.
+
 ## excluded-time-value
 title: Excluded time value of an option
 section: options-intrinsic-value-and-time-value
@@ -314,6 +468,20 @@ Option's excluded time value: two ways it reaches earnings
 
 - **By default:** the initial time value is amortized on a systematic and rational basis over the option's life. Any difference from the actual change in time value goes to OCI.
 - **By election:** each change in time value goes to earnings as it occurs.
+
+## why-hedge-accounting-stops
+title: Causes of discontinued hedge accounting
+section: discontinuing-hedge-accounting
+
+Hedge accounting stops: three causes
+
+???
+
+1. The derivative **expires** or is sold or terminated.
+2. The hedge is **no longer highly effective**.
+3. The entity **removes the designation**.
+
+In each case it stops **prospectively**.
 
 ## ending-fair-value-hedge
 title: Discontinued fair value hedge

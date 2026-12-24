@@ -2,6 +2,19 @@
 chapter: reg-agency
 ---
 
+## ways-an-agency-arises
+title: Ways an agency arises
+section: formation-of-an-agency
+
+Four ways an agency is created
+
+???
+
+1. **Agreement**, oral or written
+2. **Ratification** of an act that was unauthorized
+3. **Estoppel:** the principal's conduct leads a third party to reasonably believe there is an agency
+4. **Operation of law**, such as in an emergency
+
 ## capacity-and-consideration
 title: Capacity and consideration in an agency
 section: formation-of-an-agency
@@ -58,29 +71,21 @@ Ratification: four requirements
 ???
 
 1. The agent purported to act for the principal.
-2. The principal knew all the **material facts** when ratifying.
-3. The principal ratifies the **entire** transaction, not part of it.
+2. The principal knew all the **material facts**.
+3. The principal ratifies the **entire** transaction.
 4. The principal had **capacity**, both at the time of the act and when ratifying.
 
-## implied-ratification
-title: Ratifying without saying so
-section: ratification
-
-Knowingly accepting an unauthorized contract's benefits: ratified?
-
-???
-
-**Yes.** Ratification may be express or **implied from conduct**, such as accepting the benefits of the contract.
+It may be implied from conduct, such as keeping the contract's benefits.
 
 ## withdrawal-before-ratification
 title: Third party withdraws before ratification
 section: timing-and-effect-of-ratification
 
-Third party withdraws before Grizzly ratifies: is there a contract?
+Third party withdraws before the principal ratifies: is there a contract?
 
 ???
 
-**No.** The third party may withdraw at any time before the principal ratifies, so Grizzly is too late.
+**No.** The third party may withdraw at any time before ratification, so the principal is too late.
 
 Once ratification takes effect, though, it binds both sides, whether or not the third party still wants the deal.
 
@@ -125,7 +130,7 @@ Four duties a principal owes an agent
 title: Amount a principal owes its agent
 section: reimbursement-and-indemnification
 
-Agent for an undisclosed principal pays \$12,000 on an authorized contract, plus \$700 of authorized travel.
+Agent for an undisclosed principal pays \$12,000 on an authorized contract, \$700 of authorized travel, a \$200 speeding ticket.
 
 Principal owes agent?
 
@@ -133,15 +138,7 @@ Principal owes agent?
 
 **\$12,700.** The principal must **indemnify** the agent for the \$12,000 loss and **reimburse** the \$700 expense.
 
-## losses-the-agent-bears
-title: Agent's speeding ticket
-section: reimbursement-and-indemnification
-
-Must the principal repay an agent's \$200 speeding ticket from a business trip?
-
-???
-
-**No.** The ticket was for the agent's own violation. The principal owes nothing for the agent's **own negligence**, unauthorized expenses, or acts the agent knew were illegal.
+The agent bears the ticket. The principal owes nothing for the agent's own violations or negligence, or for unauthorized expenses.
 
 ## contract-liability-by-disclosure
 title: Contract liability by type of principal
@@ -151,45 +148,25 @@ Disclosed, partially disclosed, undisclosed principal: is the agent liable?
 
 ???
 
-| Principal | Agent liable? |
-|---|---|
-| Disclosed | Generally no |
-| Partially disclosed | Yes |
-| Undisclosed | Yes |
+| Principal | Third party knows | Agent liable? |
+|---|---|---|
+| Disclosed | Who it is | Generally no |
+| Partially disclosed | There is one, not who | Yes |
+| Undisclosed | Nothing | Yes |
 
-The principal is liable in all three cases, because the agent had actual authority.
-
-## partially-disclosed-principal
-title: Partially disclosed principal
-section: contracts
-
-Partially disclosed principal: what the third party knows
-
-???
-
-That there **is** a principal, but **not who** it is.
-
-With an undisclosed principal, the third party knows nothing and believes the agent is acting for itself.
+An authorized contract binds the principal in all three cases.
 
 ## undisclosed-principal-authority
-title: Authority that binds an undisclosed principal
+title: Undisclosed principal
 section: contracts
 
-Authority that can bind an undisclosed principal
+Undisclosed principal: which authority binds it, and whom may the third party hold liable?
 
 ???
 
-**Actual authority** can. **Apparent authority cannot**, because the third party never knew there was a principal to rely on.
+**Actual authority only.** Apparent authority cannot bind it, because the third party never knew there was a principal to rely on.
 
-## electing-principal-or-agent
-title: Whom the third party may pursue
-section: contracts
-
-Undisclosed principal revealed: who can be held liable?
-
-???
-
-**Either the principal or the agent, but not both.** The third party chooses which one to pursue.
+Once the principal is discovered, the third party may hold **either** the principal or the agent liable, **but not both**.
 
 ## agent-without-authority
 title: Agent with no authority at all
@@ -274,11 +251,27 @@ Principal liable for an independent contractor's torts: three cases
 title: Ending an agency early
 section: by-the-parties
 
-Revoking an agency before its term ends: effective?
+Principal revokes an agency before its term ends: effective?
 
 ???
 
-**It works.** Either party always has the **power** to end the agency by revocation or renunciation, but may not have the **right**. If ending it breaches a contract, the party who ended it owes damages.
+**Yes.** Either party always has the **power** to end the agency by revocation or renunciation, but may not have the **right**. If ending it breaches a contract, the party who ended it owes damages.
+
+## automatic-termination
+title: Events that end an agency at once
+section: by-operation-of-law
+
+Agency ends by operation of law: five events
+
+???
+
+1. **Death** of either party
+2. **Incapacity** of either party
+3. **Bankruptcy** of the principal
+4. **Destruction** of the subject matter
+5. A change in law that makes the agency **illegal**
+
+No notice to third parties is needed.
 
 ## agency-coupled-with-an-interest
 title: Agency coupled with an interest
@@ -290,17 +283,17 @@ Agency coupled with an interest
 
 The agent holds a **property interest in the subject matter**, such as a lender authorized to sell the collateral.
 
-The principal **cannot revoke it**, and it survives the principal's death or incapacity. An ordinary agency ends automatically on either party's death or incapacity.
+The principal **cannot revoke it**, and it survives the principal's death or incapacity.
 
 ## notice-of-termination
 title: Notice that an agency has ended
 section: notice-to-third-parties
 
-Fired agent: notice to end apparent authority
+Fired agent: notice the principal must give to end apparent authority
 
 ???
 
-- **Actual notice** to third parties who dealt with the agent.
-- **Constructive notice**, such as a newspaper notice, to those who knew of the agency but had not dealt with the agent.
+- **Actual notice** to third parties who dealt with the agent
+- **Constructive notice**, such as a newspaper notice, to those who knew of the agency but had not dealt with the agent
 
-No notice is needed when an agency ends by operation of law, such as the principal's death.
+Without it, the principal is still bound by the agent's acts.

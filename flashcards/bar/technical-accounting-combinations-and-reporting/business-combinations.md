@@ -65,17 +65,6 @@ Amount of each?
 
 **Land \$360,000; equipment \$540,000.** The cost to allocate is \$900,000, fees included, against \$1,000,000 of combined fair value. Each asset is recorded at 90% of its fair value, and there is no gain.
 
-## acquired-in-process-rd
-title: In-process R&D acquired
-section: business-or-asset-acquisition
-
-Acquired in-process R&D: business combination vs. asset acquisition
-
-???
-
-- **Business combination:** capitalized at fair value, as an indefinite-lived intangible until the project is completed or abandoned.
-- **Asset acquisition:** expensed, unless it has an alternative future use.
-
 ## acquirer-in-share-exchange
 title: Acquirer in a share exchange
 section: identifying-the-acquirer-and-the-acquisition-date
@@ -134,6 +123,16 @@ Acquiree's trained workforce, worth \$90,000: how reported in a business combina
 
 As **part of goodwill**, never as a separate intangible. An assembled workforce meets neither the contractual-legal nor the separability criterion.
 
+## acquired-contract-liabilities
+title: Acquiree's deferred revenue
+section: recognizing-identifiable-assets-and-liabilities
+
+Acquiree's deferred revenue: how the acquirer measures it
+
+???
+
+Under the **revenue standard (ASC 606)**, as if the acquirer had originated the contracts itself. It is an exception to fair value measurement.
+
 ## reacquired-right
 title: Reacquired right
 section: reacquired-rights
@@ -143,16 +142,6 @@ Reacquired license, 3 years left, renewal expected: period to measure and amorti
 ???
 
 The **3 years remaining in the contract**, for both. Expected renewals are ignored, so a reacquired right is an exception to fair value measurement. It is recognized separately from goodwill.
-
-## defensive-intangible
-title: Defensive intangible asset
-section: defensive-intangible-assets
-
-Brand bought only to retire it: amount recorded
-
-???
-
-At **fair value based on how market participants would use it**, not at zero. It is a separate asset, rarely indefinite-lived, and is amortized over the period in which it contributes, directly or indirectly, to the acquirer's cash flows.
 
 ## acquiree-contingencies
 title: Acquiree's pending lawsuit
@@ -262,6 +251,40 @@ Add:
 
 Subtract the **fair value of the identifiable net assets**, not their book value.
 
+## goodwill-from-fair-values
+title: Goodwill when book values differ
+section: goodwill
+
+\$900,000 for 100%. Recorded net assets: book \$560,000, fair value \$700,000. Unrecorded customer list worth \$75,000.
+
+Goodwill?
+
+???
+
+**\$125,000:** \$900,000 - (\$700,000 + \$75,000).
+
+Ignore book values, and count identifiable intangibles the acquiree never recorded.
+
+## acquisition-entry-with-shares
+title: Entry for cash, shares, and an earn-out
+section: goodwill
+
+100% for \$500,000, 10,000 \$1 par shares worth \$30, and an earn-out worth \$50,000. Fair values: assets \$1,000,000, liabilities \$200,000.
+
+Entry?
+
+???
+
+```journal
+Dr. Identifiable Assets[a] 1,000,000
+Dr. Goodwill[a] 50,000
+Cr. Liabilities Assumed[l] 200,000
+Cr. Cash[a] 500,000
+Cr. Common Stock[e] 10,000
+Cr. Additional Paid-In Capital[e] 290,000
+Cr. Contingent Consideration Liability[l] 50,000
+```
+
 ## pushdown-accounting
 title: Pushdown accounting
 section: pushdown-accounting
@@ -325,6 +348,21 @@ Cr. Cash[a] 630,000
 Cr. Noncontrolling Interest[e] 250,000
 ```
 
+## goodwill-parent-and-nci
+title: Splitting goodwill with an NCI
+section: example-bear-co-acquires-80-of-grizzly-inc
+
+\$360,000 buys 80%. NCI's fair value \$85,000, identifiable net assets \$400,000.
+
+Goodwill: parent's and NCI's portions?
+
+???
+
+- **Parent: \$40,000** (\$360,000 - 80% × \$400,000)
+- **NCI: \$5,000** (\$85,000 - 20% × \$400,000)
+
+Total goodwill of \$45,000 does not split 80/20, because the parent's price can include a **control premium**.
+
 ## step-acquisition
 title: Combination achieved in stages
 section: business-combinations-achieved-in-stages
@@ -367,6 +405,24 @@ Cr. Gain on Contingent Consideration[g] 12,000
 
 **Goodwill does not change.** A change in fair value from events after the acquisition date goes to earnings.
 
+## earn-out-settlement-entry
+title: Settling an earn-out
+section: example-bear-co-acquires-panda-industries-with-an-earn-out
+
+Earn-out liability carried at \$60,000. The target is met, and \$75,000 is paid.
+
+Entry?
+
+???
+
+```journal
+Dr. Contingent Consideration Liability[l] 60,000
+Dr. Loss on Contingent Consideration[lo] 15,000
+Cr. Cash[a] 75,000
+```
+
+The loss goes to earnings, never to goodwill.
+
 ## measurement-period-limits
 title: Measurement period limits
 section: measurement-period-adjustments
@@ -378,6 +434,17 @@ Measurement period: maximum length
 Until the acquirer has the information it was seeking (or learns it cannot get it), and never more than **one year** from the acquisition date.
 
 Only new information about **facts and circumstances that existed at the acquisition date** qualifies. A fire after closing does not.
+
+## adjustment-to-goodwill-or-earnings
+title: Later changes: goodwill or earnings
+section: measurement-period-adjustments
+
+After an acquisition: what adjusts goodwill vs. earnings
+
+???
+
+- **Goodwill:** new information, within the measurement period, about facts that **existed at the acquisition date**, such as a better appraisal.
+- **Earnings:** effects of **later events**, such as an earn-out target becoming more likely.
 
 ## measurement-period-entry
 title: Measurement period adjustment entry
@@ -395,3 +462,15 @@ Cr. Equipment[a] 30,000
 ```
 
 It is recorded in the **period the adjustment is determined**, with no restatement of prior periods. Depreciation is also caught up in current earnings, as if the accounting had been complete on the acquisition date.
+
+## joint-venture-formation
+title: Forming a joint venture
+section: related-topic-joint-venture-formations
+
+New joint venture's own statements: how contributed net assets are measured
+
+???
+
+At **fair value**, a new basis of accounting. Total net assets are measured at the fair value of 100% of its equity.
+
+Any excess over identifiable net assets is goodwill. A shortfall adjusts additional paid-in capital, not income.

@@ -130,20 +130,6 @@ Proof of cash: four columns, and why use one
 
 Each column must reconcile on its own, so a difference shows up in the column, and the month, where it arose. A bank reconciliation compares only two balances on one date.
 
-## deposits-in-transit-rollforward
-title: Deposits in transit rollforward
-section: proof-of-cash
-
-Deposits in transit start at \$6,000. Book receipts \$90,000; bank deposits \$88,000, including an unbooked \$3,000 note.
-
-Ending?
-
-???
-
-**\$11,000**: \$6,000 + \$90,000 - \$85,000.
-
-The \$85,000 is the company's own deposits, \$88,000 - \$3,000. Leave out items that start at the bank, such as collected notes and interest.
-
 ## intercompany-cash-in-transit
 title: Intercompany cash in transit
 section: reconciling-intercompany-balances
@@ -175,18 +161,6 @@ Likely cause?
 
 **A sign error.** The \$630 deposit in transit was subtracted from the balance per bank instead of added, which throws the total off by twice the deposit.
 
-## error-in-the-reconciliation-itself
-title: Error in the reconciliation itself
-section: investigating-an-unexplained-difference
-
-Sign error in a bank reconciliation: \$1,260 difference, books right.
-
-Effect of expensing the \$1,260?
-
-???
-
-It would put cash **\$1,260 below its true balance**, to cover an error that is not in the books at all. Fix the reconciliation instead.
-
 ## ending-receivables-from-rollforward
 title: Ending receivables from a rollforward
 section: the-rollforward-identity
@@ -199,18 +173,6 @@ Ending balance?
 
 **\$101,500**: \$80,000 + \$500,000 + \$500 - \$470,000 - \$6,000 - \$3,000.
 
-## ledger-above-the-rollforward
-title: Ledger above the rollforward
-section: investigating-an-unexplained-difference
-
-Receivables ledger \$2,500 above the rollforward: what to do first?
-
-???
-
-**Investigate.** Compare the ledger's postings with each source total, such as credit memos and write-offs, and look for manual entries to the control account.
-
-Adjust only for a ledger error found that way.
-
 ## difference-that-grows-each-month
 title: Difference that grows each month
 section: investigating-an-unexplained-difference
@@ -222,16 +184,6 @@ Ledger exceeds the subledger by more each month: likely cause?
 **Something is failing systematically**, such as a batch of transactions that reaches the ledger but not the subledger, or manual entries to the control account.
 
 It could also be a sign of **lapping** or another misappropriation.
-
-## growing-difference-below-materiality
-title: Growing difference below materiality
-section: investigating-an-unexplained-difference
-
-Immaterial difference that grows monthly: may it be written off?
-
-???
-
-**No.** Its size does not settle the matter. Find when and how it arises, starting with the first month, and correct the record that is wrong. Treat the failure as a **control deficiency** to fix and report.
 
 ## adjusted-bank-balance
 title: Adjusted bank balance
@@ -266,37 +218,6 @@ Cr. Accounts payable[l] 180
 
 Had the books recorded the check at less than \$680, the difference would be subtracted from the book balance.
 
-## bank-rec-items-that-need-entries
-title: Bank reconciliation items that need entries
-section: corrected-reconciliation-and-entry
-
-Bank reconciliation: items that need an entry vs. not
-
-???
-
-**Entry (book side):** service charges, interest, NSF checks, notes collected by the bank, and errors in the books.
-
-**No entry (bank side):** deposits in transit, outstanding checks, and bank errors.
-
-## nsf-check-entry
-title: Entry for an NSF check
-section: corrected-reconciliation-and-entry
-
-Customer's \$1,200 check returned NSF.
-
-Entry?
-
-???
-
-The customer still owes the money, so the receivable comes back:
-
-```journal
-Dr. Accounts receivable[a] 1,200
-Cr. Cash[a] 1,200
-```
-
-Post it to the customer's account in the subledger too, or the receivables will not reconcile.
-
 ## certified-check-not-outstanding
 title: Certified checks
 section: certified-and-stale-checks
@@ -325,18 +246,6 @@ Cr. Accounts payable[l] 600
 ```
 
 A liability is removed only when it is paid or the creditor legally releases the debtor.
-
-## transfer-in-two-reconciliations
-title: One transfer, two reconciliations
-section: transfers-between-bank-accounts
-
-Own-account transfer booked December 30, clears in January: each bank reconciliation?
-
-???
-
-**Paying account:** an outstanding check. **Receiving account:** a deposit in transit.
-
-Both are bank-side timing items with no entry, and total cash does not change.
 
 ## transfer-recorded-in-two-periods
 title: Transfer recorded in two periods
@@ -396,47 +305,6 @@ Two lines in the receivables rollforward?
 **An increase of \$700** for the account reinstated, and **a decrease of \$700** for the cash collected.
 
 Leave out the reinstatement, and the rollforward comes out \$700 too low.
-
-## reinstating-an-account
-title: Entry to reinstate an account
-section: review-findings-1
-
-Customer pays \$700 on an account written off last year.
-
-Entry before the cash entry?
-
-???
-
-Reinstate the account:
-
-```journal
-Dr. Accounts receivable[a] 700
-Cr. Allowance for credit losses[ca] 700
-```
-
-Then record the collection as usual: debit cash and credit accounts receivable.
-
-## aging-run-after-year-end
-title: Aging run after year-end
-section: review-findings-1
-
-Aging run January 5 reflects January payments: fix for the December 31 allowance?
-
-???
-
-**No ledger entry.** Both records are right as of their own dates. Rerun the aging as of December 31, and compute the allowance on the **corrected aging**, not the one first run.
-
-## allowance-true-up
-title: Allowance true-up
-section: corrected-schedules-and-entries
-
-Allowance \$5,000, write-offs \$7,000, recoveries \$500, aging requires \$6,500.
-
-Credit loss expense?
-
-???
-
-**\$8,000.** Before adjustment, the allowance is \$5,000 - \$7,000 + \$500, a \$1,500 **debit**. Getting to a \$6,500 credit takes \$1,500 + \$6,500.
 
 ## solve-for-collections
 title: Solving for collections

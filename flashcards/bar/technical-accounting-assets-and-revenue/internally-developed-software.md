@@ -19,11 +19,11 @@ If a substantive plan to sell it exists or is being developed during the project
 title: Software behind an online subscription
 section: software-used-to-provide-a-hosted-service
 
-Koala's online software, customers cannot possess it: which cost rules?
+Software sold only as an online subscription: which cost rules?
 
 ???
 
-The **internal-use** rules, because Koala is selling a service.
+The **internal-use** rules, because the company is selling a service.
 
 The rules for software to be sold apply only if customers can take possession at any time without significant penalty **and** can feasibly run it themselves or have an unrelated party host it.
 
@@ -89,16 +89,6 @@ Amount capitalized?
 
 **\$12,000.** Data conversion is expensed, with one exception: the cost to develop or obtain **software** that lets the new system access or convert old data.
 
-## software-upgrades
-title: Upgrades and enhancements
-section: which-costs-are-capitalized
-
-Internal-use software upgrade: when capitalized
-
-???
-
-Only when the upgrade **adds functionality** the software did not have before. Routine maintenance is expensed.
-
 ## internal-use-cost-computation
 title: Internal-use cost computation
 section: example-bear-co-builds-an-erp-system
@@ -113,6 +103,24 @@ Amount capitalized?
 
 Overhead and training are expensed. They never qualify, even during the development stage.
 
+## internal-use-software-entry
+title: Entry for an internal software project
+section: example-bear-co-builds-an-erp-system
+
+Internal software: vendor evaluation \$30,000, coding \$200,000, testing \$40,000, training \$20,000, all paid.
+
+Entry?
+
+???
+
+```journal
+Dr. Software (internal use)[a] 240,000
+Dr. Software development expense[x] 50,000
+Cr. Cash[a] 290,000
+```
+
+Coding and testing belong to application development. Evaluating vendors is a preliminary cost, and training is always expensed.
+
 ## ready-for-intended-use
 title: Timing of capitalization and amortization
 section: amortization
@@ -124,6 +132,16 @@ Internal software tested October, used January: capitalization ends? Amortizatio
 **Both in October**, when the software is ready for its intended use, meaning all substantial testing is done.
 
 Amortization does not wait for the software to be placed in service.
+
+## internal-use-amortization-method
+title: Amortization method for internal-use software
+section: amortization
+
+Internal-use software: amortization method
+
+???
+
+**Straight-line** over its estimated useful life, unless another systematic and rational basis better reflects how the software is used.
 
 ## dependent-module
 title: Software completed in modules
@@ -198,6 +216,19 @@ Technological feasibility: two ways to establish it
 - A **detailed program design**, or
 - if the company does not use one, a **working model** that has been tested and confirmed to be consistent with the product design.
 
+## internal-use-vs-for-sale
+title: Two software cost models
+section: scope-and-technological-feasibility
+
+Software for internal use vs. to be sold: when capitalization starts
+
+???
+
+- **Internal use:** preliminary project stage is complete, funding is committed, and completion is probable.
+- **To be sold:** **technological feasibility** is established. Everything before it is R&D expense.
+
+Internal-use software usually starts earlier.
+
 ## for-sale-milestones
 title: Milestones for software to be sold
 section: scope-and-technological-feasibility
@@ -266,16 +297,6 @@ The **greater of** two amounts, using the unamortized cost at the start of the y
 - **Revenue-based:** cost × current revenue ÷ (current + expected future revenue)
 - **Straight-line:** cost ÷ remaining economic life, including this year
 
-## internal-use-amortization-method
-title: Amortization method for internal-use software
-section: amortization
-
-Internal-use software: amortization method
-
-???
-
-**Straight-line** over its estimated useful life, unless another systematic and rational basis better reflects how the software is used.
-
 ## for-sale-amortization-computation
 title: First-year amortization computation
 section: amortization-1
@@ -290,6 +311,23 @@ Year 1 amortization?
 
 - Revenue-based: \$300,000 × 25% = \$75,000
 - Straight-line: \$300,000 ÷ 5 = \$60,000
+
+## second-year-software-amortization
+title: Second-year amortization computation
+section: amortization-1
+
+Software to sell: \$200,000 unamortized, 4 years left. Year 2 revenue \$300,000, later revenue \$700,000.
+
+Year 2 amortization?
+
+???
+
+**\$60,000**, the greater of:
+
+- Revenue-based: \$200,000 × \$300,000 ÷ \$1,000,000 = \$60,000
+- Straight-line: \$200,000 ÷ 4 = \$50,000
+
+Both start from the **unamortized** cost, and the ratio leaves out Year 1 revenue.
 
 ## revenue-estimate-change
 title: Change in expected software revenue
@@ -323,6 +361,19 @@ Cr. Capitalized software costs[a] 25,000
 ```
 
 This test runs at **every balance sheet date**, with no triggering event needed. The write-down is never reversed.
+
+## internal-use-vs-for-sale-impairment
+title: Impairment tests for software
+section: impairment-the-net-realizable-value-test
+
+Software impairment test: internal use vs. to be sold
+
+???
+
+- **Internal use:** when events call for it. Two steps: undiscounted cash flows, then **fair value**.
+- **To be sold:** at **every balance sheet date**. Unamortized cost against **net realizable value**.
+
+Neither loss is ever reversed.
 
 ## software-amortization-presentation
 title: Where software amortization is reported

@@ -40,16 +40,6 @@ Most tax the NOLs save a year at 21%?
 
 **\$25,200 a year:** 21% × the \$120,000 annual Section 382 limitation (\$4,000,000 × 3%).
 
-## pricing-acquired-nols
-title: Paying for a target's NOLs
-section: section-382-planning
-
-Valuing a target's NOLs in an ownership change
-
-???
-
-At the **present value** of the tax saved by the deductions it can actually take each year under the Section 382 limitation, not at 21% of their face value.
-
 ## absorbing-an-expiring-capital-loss
 title: Using an expiring capital loss
 section: capital-loss-carryovers
@@ -63,19 +53,19 @@ C corp's Year 1 net capital loss: last year usable, against which gains?
 1. **Capital gains**, by selling appreciated capital assets.
 2. A **net Section 1231 gain**, by selling business property at a gain. It is treated as long-term capital gain, subject to the 5-year lookback for earlier Section 1231 losses.
 
-## harvesting-a-gain
-title: Selling at a gain and buying back
-section: harvesting-gains-without-giving-up-the-investment
+## capital-loss-carryover-savings
+title: Tax saved by a capital loss
+section: capital-loss-carryovers
 
-Stock sold at an \$80,000 gain to use a capital loss carryforward, bought back the next day.
+C corp: \$90,000 capital loss carryforward expiring this year, stock with \$150,000 of unrealized gain. 21% rate.
 
-Does the wash sale rule block this?
+Tax saved by acting this year?
 
 ???
 
-**No.** The wash sale rule disallows only **losses**. The carryforward absorbs the gain, and the new shares take a basis equal to the price paid, so a later sale produces less gain.
+**\$18,900**, or 21% × \$90,000. Sell enough stock to recognize **\$90,000** of gain, which the carryforward absorbs.
 
-A **loss** is disallowed if substantially identical stock is bought within 30 days before or after the sale.
+Next year the carryforward is gone, and the same gain would be taxed in full.
 
 ## moving-payroll-between-states
 title: Two apportionment formulas compared
@@ -90,18 +80,6 @@ Share of income taxed: equal three-factor vs. single sales factor?
 **Three factors: 50%**, or (20% + 70% + 60%) ÷ 3.
 
 **Single sales factor: 20%.**
-
-## payroll-under-a-sales-factor
-title: Moving payroll out of a state
-section: apportionment
-
-Does moving payroll out cut state tax: three-factor vs. single sales factor?
-
-???
-
-**Three factors: Yes.** Less payroll in the state lowers its share.
-
-**Single sales factor: No.** The formula looks only at where the customers are.
 
 ## throwback-vs-throwout
 title: Throwback vs. throwout
@@ -240,6 +218,18 @@ Estimated tax, corporation not large: two safe amounts
 
 Each of the four installments is 25% of the lesser amount.
 
+## corporate-installment-dates
+title: Corporate installment due dates
+section: required-installments
+
+Calendar-year C corp estimated tax: due dates, and who must pay
+
+???
+
+**April 15, June 15, September 15, and December 15**, when it expects to owe **\$500 or more**.
+
+An individual's fourth installment is due later, on January 15, and the individual threshold is \$1,000.
+
 ## large-corporation-installments
 title: Installments of a large corporation
 section: required-installments
@@ -265,20 +255,6 @@ Corporate annualized income method: months per installment
 **3, 3, 6, and 9.** The second installment uses the first 3 months again.
 
 The cumulative share of the annualized tax due by each date is 25%, 50%, 75%, and 100%, less the earlier installments.
-
-## annualized-catch-up
-title: Catching up to regular installments
-section: returning-to-the-regular-installment
-
-Corporate installments: regular \$40,000 each; annualized \$15,000, \$15,000, \$130,000.
-
-Third payment?
-
-???
-
-**\$90,000**: the regular \$40,000 plus the two earlier \$25,000 reductions, since that is less than the annualized amount.
-
-The annualized method postpones payments. It does not forgive them.
 
 ## built-in-loss-contribution
 title: Contributing property worth less than basis
@@ -307,6 +283,21 @@ How to deduct the loss now and still give the C corp the value?
 **Sell the land to an unrelated party**, deduct the loss, and **contribute the cash**.
 
 Contributing the land defers the loss. Selling it to the corporation disallows the loss, because the shareholder owns more than 50%.
+
+## cost-of-distributing-property
+title: Cost of distributing appreciated property
+section: distributing-property
+
+C corp, ample E&P, distributes land (FMV \$200,000, basis \$100,000) to its owner. Rates: 21% corporate, 20% dividend.
+
+Total tax?
+
+???
+
+**\$61,000**, at two levels:
+
+- Corporation: 21% × \$100,000 gain = \$21,000.
+- Shareholder: 20% × \$200,000 dividend = \$40,000.
 
 ## capital-contribution-and-section-1244
 title: Section 1244 and later capital contributions
@@ -363,6 +354,18 @@ Waiving family attribution: three conditions
 2. The parent acquires no interest for **10 years**.
 3. The parent files an **agreement with the IRS**.
 
+## unreasonable-compensation
+title: Pay an owner cannot justify
+section: compensation-planning
+
+C corp salary to an owner-employee vs. dividend: tax cost, and the limit on salary
+
+???
+
+**Salary** is deductible, so it is taxed once, to the owner. A **dividend** is not deductible, so the same income is taxed twice.
+
+Only **reasonable** pay is deductible. The excess is treated as a dividend.
+
 ## buy-sell-life-insurance
 title: Life insurance and buy-sell agreements
 section: stock-redemptions
@@ -384,15 +387,3 @@ Partial liquidation: who gets exchange treatment?
 ???
 
 **Shareholders that are not corporations.** The test looks at whether the **corporation's** business genuinely contracts, not at how a shareholder's percentage changes, so a pro rata distribution qualifies.
-
-## partial-liquidation-safe-harbor
-title: Partial liquidation safe harbor
-section: partial-liquidations
-
-Partial liquidation safe harbor: three requirements
-
-???
-
-1. **Stop a business** actively conducted for at least **5 years**, and not acquired in a taxable transaction in that time.
-2. **Distribute** that business's assets or sale proceeds.
-3. **Still conduct** another business that meets the same 5-year test.

@@ -2,6 +2,18 @@
 chapter: isc-business-process-models
 ---
 
+## three-process-notations
+title: Three process notations
+section: which-notation-answers-which-question
+
+Flowchart vs. data flow diagram vs. BPMN diagram: what each shows best
+
+???
+
+- **Flowchart:** the **order** of the steps, the documents, and the decisions.
+- **Data flow diagram (DFD):** what **data** each process reads and writes, and where it is kept.
+- **BPMN diagram:** **who** performs each step, in lanes, as well as the order.
+
 ## document-vs-system-flowchart
 title: Document vs. system flowchart
 section: flowcharts
@@ -27,6 +39,19 @@ Flowchart shapes: computer step, hand step, keyed data, decision
 - **Manual operation** (step by hand): trapezoid.
 - **Manual input** (keyed data): a shape with a sloped top.
 - **Decision:** diamond.
+
+## flowchart-other-symbols
+title: Flowchart symbols for records
+section: flowcharts
+
+Flowchart shapes: document, database, start or end, paper file
+
+???
+
+- **Document:** a shape with a wavy bottom.
+- **Database:** cylinder.
+- **Terminal** (start or end): rounded-end box.
+- **Offline file** (paper): inverted triangle, marked A, N, or D for alphabetical, numerical, or by date.
 
 ## dfd-elements
 title: Elements of a data flow diagram
@@ -127,6 +152,18 @@ A **pool** is a participant, such as a company or a vendor. A **lane** is a role
 
 Each activity sits in the lane of the role that performs it, so an auditor can see whether one role does too much.
 
+## bpmn-shapes
+title: Basic BPMN shapes
+section: bpmn-diagrams
+
+BPMN shapes: circle, rounded rectangle, diamond
+
+???
+
+- **Circle:** an **event**, something that happens, such as a start or an end.
+- **Rounded rectangle:** an **activity**, work performed.
+- **Diamond:** a **gateway**, where the flow splits or merges.
+
 ## sequence-vs-message-flow
 title: Sequence flow vs. message flow
 section: bpmn-diagrams
@@ -148,17 +185,6 @@ BPMN gateways: X, +, and O
 - **X, exclusive:** exactly one path is taken.
 - **+, parallel:** every path is taken, with no conditions.
 - **O, inclusive:** every path whose condition is true is taken, one or more.
-
-## two-approvals-gateway
-title: Gateway before two approvals
-section: gateway-types
-
-Two approvals at BPMN gateways: X vs. +
-
-???
-
-- **X:** one approval **or** the other.
-- **+:** **both** approvals, and the payment waits until both are done.
 
 ## parallel-path-time
 title: Time through a parallel split
@@ -206,26 +232,6 @@ Best process model: files used, incompatible duties, form copies
 - **Files used:** a data flow diagram, at level 0 or below.
 - **Incompatible duties:** a BPMN diagram with lanes, or a flowchart in department columns.
 - **Form copies:** a document flowchart.
-
-## store-named-approved
-title: Data store named "Approved timesheets"
-section: data-flow-diagrams
-
-DFD store named "Approved timesheets": proof of approval?
-
-???
-
-**No.** The name says what the data should be, not who approved it or when. A flowchart or BPMN diagram with the approval in its own lane would show it, and a walkthrough would confirm it.
-
-## report-with-no-outgoing-flow
-title: Report process with no output
-section: data-flow-diagrams
-
-DFD process with inputs but no output: term?
-
-???
-
-A **black hole**. Either the diagram leaves out the output, such as the report going to sales managers, or the step produces nothing anyone uses and can be eliminated.
 
 ## problems-on-the-page
 title: Process problems on a diagram
@@ -307,23 +313,15 @@ Capacity now, and with approval at 85?
 
 Adding staff anywhere but the bottleneck only lengthens the queue in front of it.
 
-## payroll-in-one-lane
-title: Payroll process in one lane
-section: reading-a-model-for-improvements
-
-One clerk adds employees, enters hours, and pays: what fraud?
-
-???
-
-**Adding and paying a fictitious employee.** The clerk authorizes (adds employees), records (enters hours and calculates pay), and controls the payment, a segregation of duties conflict.
-
 ## separating-payroll-duties
 title: Separating payroll duties
 section: reading-a-model-for-improvements
 
-One clerk adds employees and releases pay: four fixes
+One clerk adds employees and releases pay: fraud risk, and four fixes
 
 ???
+
+**A fictitious (ghost) employee.**
 
 1. **HR** adds employees.
 2. **Someone else** approves and releases each payroll.

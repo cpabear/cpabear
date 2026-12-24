@@ -37,16 +37,6 @@ Trend indexes: revenue 125, COGS 140; effect on gross margin percentage?
 
 **It fell.** Cost of goods sold grew faster than revenue, so it takes a larger share of each sales dollar.
 
-## base-year-choice
-title: Choosing a base year
-section: trend-indexes-and-a-base-year
-
-Base year amounts that make a trend index meaningless
-
-???
-
-A **zero or negative** amount, such as a net loss. The base year should be a typical one with a positive amount.
-
 ## common-size-bases
 title: Common-size bases
 section: vertical-analysis-common-size-statements
@@ -60,6 +50,20 @@ Common-size base: income statement vs. balance sheet
 
 Percentages of a base let an analyst compare companies of different sizes, or a company with its industry average.
 
+## current-and-quick-ratios
+title: Current ratio and quick ratio
+section: liquidity-ratios
+
+Cash \$50,000, receivables \$100,000, inventory \$150,000, prepaids \$20,000. Current liabilities \$160,000.
+
+Current ratio and quick ratio?
+
+???
+
+**Current 2.0:** \$320,000 ÷ \$160,000.
+
+**Quick 0.94:** \$150,000 ÷ \$160,000. It counts only cash, short-term investments, and receivables, so inventory and prepaids stay out.
+
 ## high-current-low-quick
 title: High current ratio, low quick ratio
 section: liquidity-ratios
@@ -69,6 +73,112 @@ Current ratio 2.5, quick ratio 0.6: what the gap says
 ???
 
 Most of its current assets are **inventory and prepaid items**, which the quick ratio leaves out. The current ratio may overstate its ability to pay short-term obligations, especially if the inventory moves slowly.
+
+## roa-vs-roe
+title: ROA vs. ROE
+section: profitability-ratios
+
+Return on assets vs. return on equity
+
+???
+
+Both start with net income. **ROA** divides it by average total assets, and **ROE** by average stockholders' equity.
+
+The gap between them is **leverage**: ROE = ROA × equity multiplier.
+
+## reading-margins-together
+title: Reading two margins together
+section: profitability-ratios
+
+Gross margin steady, operating margin down: cause?
+
+???
+
+**Operating expenses grew faster than sales.** A steady gross margin means cost of goods sold kept pace with sales, so look at selling and administrative costs.
+
+## times-interest-earned
+title: Times interest earned
+section: solvency-ratios
+
+Net income \$150,000, income tax expense \$50,000, interest expense \$50,000.
+
+Times interest earned?
+
+???
+
+**5.0 times:** EBIT of \$250,000 ÷ interest of \$50,000.
+
+Add taxes and interest back to net income first. Net income ÷ interest is the usual mistake.
+
+## debt-to-assets-vs-debt-to-equity
+title: Debt-to-assets vs. debt-to-equity
+section: solvency-ratios
+
+Total assets \$1,000,000, total liabilities \$600,000.
+
+Debt-to-assets, debt-to-equity, and equity multiplier?
+
+???
+
+- **Debt-to-assets 0.60:** \$600,000 ÷ \$1,000,000
+- **Debt-to-equity 1.50:** \$600,000 ÷ \$400,000
+- **Equity multiplier 2.50:** \$1,000,000 ÷ \$400,000, or 1 + debt-to-equity
+
+## receivables-turnover-and-days
+title: Receivables turnover and collection days
+section: activity-and-efficiency-ratios
+
+Net credit sales \$3,650,000. Receivables: beginning \$450,000, ending \$550,000.
+
+Receivables turnover and days sales outstanding?
+
+???
+
+**7.3 times:** \$3,650,000 ÷ average receivables of \$500,000.
+
+**50 days:** 365 ÷ 7.3.
+
+## inventory-turnover-and-days
+title: Inventory turnover and days held
+section: activity-and-efficiency-ratios
+
+Sales \$2,000,000, cost of goods sold \$1,200,000, average inventory \$300,000.
+
+Inventory turnover and days in inventory?
+
+???
+
+**4.0 times:** \$1,200,000 ÷ \$300,000.
+
+**91 days:** 365 ÷ 4.0.
+
+Use cost of goods sold, not sales, because inventory is carried at cost.
+
+## rising-days-sales-outstanding
+title: Rising days sales outstanding
+section: activity-and-efficiency-ratios
+
+Days sales outstanding rises from 35 to 50: likely causes
+
+???
+
+**Looser credit terms, weaker collection, or doubtful accounts.** More cash is tied up in receivables, and the allowance for credit losses may be too low.
+
+Sales bunched near year-end also raise it, with no change in how customers pay.
+
+## lifo-effect-on-ratios
+title: LIFO's effect on ratios
+section: comparing-lifo-and-fifo-companies
+
+Rising prices, LIFO vs. FIFO: gross margin, current ratio, inventory turnover
+
+???
+
+- Gross margin: **lower**
+- Current ratio: **lower**
+- Inventory turnover: **higher**
+
+LIFO charges the newest, highest costs to cost of goods sold and leaves the old, low costs in inventory.
 
 ## restating-lifo-to-fifo
 title: Restating LIFO to FIFO
@@ -83,6 +193,20 @@ FIFO amounts?
 - **Inventory:** \$400,000 + \$70,000 = **\$470,000** (add the full reserve)
 - **Cost of goods sold:** \$1,500,000 - \$20,000 = **\$1,480,000** (subtract the year's increase)
 - **Pretax income:** \$300,000 + \$20,000 = **\$320,000**
+
+## three-component-dupont
+title: Three-component DuPont model
+section: three-component-dupont-model
+
+DuPont return on equity: three components
+
+???
+
+**Net profit margin × asset turnover × equity multiplier**
+
+- Net income ÷ revenue: profitability
+- Revenue ÷ average total assets: efficiency
+- Average total assets ÷ average equity: leverage
 
 ## equity-multiplier-from-debt-ratio
 title: Return on equity computation
@@ -152,16 +276,6 @@ Margin, turnover, and ROI?
 - **ROI = 10% × 2.0 = 20%**
 
 A division can raise ROI by earning more on each sales dollar, or by making its sales with fewer assets.
-
-## roi-operating-income
-title: Income and assets used in ROI
-section: return-on-investment-and-residual-income
-
-Division's ROI: why operating income?
-
-???
-
-A division manager controls **operations**, but usually not how the company is **financed or taxed**. Operating income is before interest and taxes.
 
 ## residual-income
 title: Residual income
@@ -268,15 +382,29 @@ Subsequent event: what decides recognized vs. disclosed?
 - It existed at the balance sheet date: **recognized**.
 - It arose after that date: **not recognized**, but disclosed when needed to keep the statements from being misleading.
 
-## classify-subsequent-events
-title: Classifying subsequent events
-section: events-reported-only-in-the-notes
+## data-structure-format-source
+title: Three attributes of data
+section: data-attributes-and-sources
 
-Recognized subsequent event? Plant fire, bond issue, failing customer's bankruptcy
+Data for an analysis: structure vs. format vs. source
 
 ???
 
-**Only the customer's bankruptcy**, because it gives evidence of a condition that existed at year-end. The fire and the bond issue arose afterward, so neither changes the December 31 amounts.
+- **Structure:** how it is organized (tables, hierarchies, time series)
+- **Format:** data types and encoding (dates, currency, text)
+- **Source:** where it comes from (ERP system, general ledger, external feed)
+
+## spike-in-a-chart
+title: Spike in a revenue chart
+section: analytical-outputs
+
+Chart shows revenue spiking in December: three explanations to test
+
+???
+
+**Normal seasonality, channel stuffing, or a one-time event.** Channel stuffing pushes extra goods to distributors before year-end.
+
+The chart shows the pattern. Finding the cause takes other evidence and judgment.
 
 ## completeness-vs-accuracy
 title: Completeness vs. accuracy of data
@@ -300,3 +428,13 @@ Extract records match source documents: proof of completeness?
 **No.** A test that starts from the records in the extract can show they are right, but it cannot find missing ones.
 
 Test completeness against something **outside** the extract: agree the record count and total to an independent control total, such as the general ledger, and look for gaps in document numbers.
+
+## window-dressing
+title: Paying payables before year-end
+section: common-pitfalls
+
+Current ratio above 1.0, payables paid down just before year-end: why?
+
+???
+
+**Window dressing.** The payment raises the current ratio on the balance sheet date, so liquidity looks better than it usually is. Working capital doesn't change.

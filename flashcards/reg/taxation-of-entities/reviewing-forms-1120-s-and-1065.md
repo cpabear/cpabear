@@ -2,19 +2,6 @@
 chapter: reg-reviewing-forms-1120-s-and-1065
 ---
 
-## validation-vs-diagnostic
-title: Validation check vs. diagnostic
-section: how-to-work-a-diagnostic-message
-
-Tax software: validation check vs. diagnostic
-
-???
-
-- **Validation check:** tests whether the return **agrees with itself**, such as whether the balance sheet balances.
-- **Diagnostic:** flags a **likely misclassification**.
-
-Both tell you where to look, not the answer.
-
 ## clearing-a-validation-check
 title: Clearing a failed validation check
 section: how-to-work-a-diagnostic-message
@@ -70,20 +57,6 @@ Reported how?
 
 Interest follows the **use of the proceeds**, not the collateral.
 
-## per-share-per-day
-title: S corporation stock sold during the year
-section: allocations-when-ownership-changes
-
-Lee sells 50% of an S corp on day 146 of 365. Year's income \$73,000, books not closed.
-
-Lee's share?
-
-???
-
-**\$14,600.** An S corporation allocates per share, per day: \$73,000 ÷ 365 = \$200 a day, × 146 days × 50%. The seller is treated as owning the stock on the day of the sale.
-
-A partnership does the opposite: it closes its books unless the partners agree to prorate.
-
 ## tax-capital-vs-outside-basis
 title: Tax capital account vs. outside basis
 section: partners-capital-accounts
@@ -92,23 +65,9 @@ Partner's tax capital vs. outside basis: difference
 
 ???
 
-By the partner's **share of partnership liabilities**, which is in outside basis but not in tax capital.
+They differ by the partner's **share of partnership liabilities**, which is in outside basis but not in tax capital.
 
 That is why tax capital can be negative while outside basis, which never goes below zero, is positive: losses financed with debt reduce capital, and the debt still adds to basis.
-
-## late-filing-penalty
-title: Late Form 1065 or 1120-S
-section: small-returns-due-dates-and-late-filing
-
-Calendar-year partnership, 3 partners, files May 20, no extension. \$250 per partner per month.
-
-Penalty?
-
-???
-
-**\$2,250** = \$250 × 3 partners × 3 months. Forms 1065 and 1120-S are due March 15 for a calendar year, and part of a month counts as a month, up to 12.
-
-The penalty applies even though the entity owes no income tax, unless there is reasonable cause.
 
 ## accrued-bonus-to-owner
 title: Bonus accrued to a small shareholder
@@ -138,20 +97,6 @@ Move the \$45,000 to **guaranteed payments**, report it on Schedule K and that p
 
 A partner cannot be an employee of his or her own partnership.
 
-## se-earnings-with-recapture
-title: Self-employment earnings with recapture
-section: partners-pay-and-self-employment-earnings
-
-40% general partner: \$30,000 guaranteed payment for services. Partnership income after it \$100,000, including \$15,000 §1245 recapture.
-
-SE earnings?
-
-???
-
-**\$64,000** = 40% × (\$100,000 - \$15,000) + \$30,000.
-
-Recapture comes out first, because gain on business property other than inventory is not self-employment income.
-
 ## owner-level-election
 title: Elections made by the entity vs. owner
 section: elections-and-limits-entity-or-owner
@@ -178,18 +123,6 @@ Fix: effect on ordinary income? Schedule K total?
 - **Schedule K total:** up only \$4,000.
 
 Moving an item to Schedule K leaves the total alone, because the total includes both places. Only disallowing a deduction changes it. So a clean Schedule M-1 does not prove the classification is right.
-
-## balance-sheet-out-of-balance
-title: Schedule L that does not balance
-section: solution
-
-S corp Schedule L off by \$60,000. Book income \$90,000, distributions \$30,000.
-
-Likely cause?
-
-???
-
-Retained earnings came from the **preclosing** trial balance, which still shows the beginning balance. An imbalance equal to income less distributions (\$90,000 - \$30,000) almost always means a closing-entry problem. Enter the postclosing balance. Taxable income is unaffected.
 
 ## guaranteed-payment-three-places
 title: Where a guaranteed payment appears

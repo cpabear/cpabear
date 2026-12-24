@@ -16,18 +16,6 @@ Accounting estimates: three inherent risk factors
 
 The higher they are, the higher the inherent risk and the chance of management bias.
 
-## control-risk-untested
-title: Risk when controls are not tested
-section: why-estimates-carry-risk
-
-Estimate, controls untested: control risk and RMM
-
-???
-
-**Control risk is at the maximum**, so the risk of material misstatement **equals inherent risk**.
-
-The auditor assesses inherent risk and control risk for an estimate separately.
-
 ## higher-risk-estimates
 title: Ranking estimates by risk
 section: why-estimates-carry-risk
@@ -39,18 +27,6 @@ More inherent risk: stable warranty reserve or Level 3 fair value?
 **The Level 3 fair value.** It rests on unobservable inputs, so it is more complex and subjective.
 
 Goodwill impairment, pension obligations, and credit loss allowances built on economic forecasts also sit at the higher end. Straight-line depreciation and accrued payroll sit at the lower end.
-
-## retrospective-review
-title: Retrospective review
-section: why-estimates-carry-risk
-
-Retrospective review of estimates
-
-???
-
-Comparing **last year's estimates with how they actually turned out**. It shows how reliable management's process is and whether there is a pattern of bias.
-
-It is not meant to second-guess judgments made with the information available at the time.
 
 ## significant-risk-requirements
 title: Estimate that is a significant risk
@@ -92,25 +68,19 @@ Management's estimate process: three parts to evaluate
 
 In practice, the auditor recalculates the estimate, reperforms the model, and traces the data to source records.
 
-## auditors-independent-estimate
-title: Building an independent estimate
-section: three-ways-to-respond
+## warranty-recalculation
+title: Recalculating a warranty reserve
+section: example-bear-cos-warranty-reserve
 
-Auditor's own estimate: new model required?
+40,000 units sold, 2% claim rate, \$50 per claim, no claims paid yet. Recorded warranty reserve \$30,000.
 
-???
-
-**No.** The auditor may use a different method, or use **management's model** with assumptions or data that the auditor develops independently, such as a discount rate drawn from market data. Either way, the result is the auditor's own amount, to compare with management's.
-
-## what-a-range-includes
-title: Limits on an auditor's range
-section: three-ways-to-respond
-
-Auditor's range for an estimate: which amounts?
+Misstatement?
 
 ???
 
-Only amounts that the **evidence supports** and that the auditor has **evaluated as reasonable**. A range so wide that it would accept almost any answer is not useful.
+**\$10,000 understated.** The recalculated reserve is 40,000 × 2% × \$50 = \$40,000.
+
+A recalculation is only as good as its data, so the auditor also traces the claim rate to past claim records.
 
 ## outside-the-range
 title: Misstatement measured from a range
@@ -150,18 +120,6 @@ Estimates later events barely help: two kinds
 - **Estimates whose outcome unfolds over many years**, such as a pension obligation: only a sliver of the outcome is known by the report date.
 - **Fair value measurements:** they reflect market conditions on the measurement date, so a later price change reflects new conditions.
 
-## customer-bankruptcy-after-year-end
-title: Customer failure after year-end
-section: using-events-after-year-end
-
-Sound customer ruined by a January flood: year-end allowance understated?
-
-???
-
-**No.** The flood is a **new condition**, though the loss may need disclosure as a nonrecognized subsequent event.
-
-If the customer had been sliding toward bankruptcy all year, its failure would confirm a condition that existed at year-end.
-
 ## uncertainty-not-addressed
 title: Estimation uncertainty not addressed
 section: when-management-has-not-addressed-estimation-uncertainty
@@ -173,16 +131,6 @@ Nonissuer ignored estimation uncertainty: two audit steps
 First, **ask management** to do more, such as reconsider its point estimate or its disclosure.
 
 To the extent the response still falls short, **develop the auditor's own point estimate or range**, where possible.
-
-## ignored-uncertainty-and-controls
-title: Ignored uncertainty and internal control
-section: when-management-has-not-addressed-estimation-uncertainty
-
-Nonissuer ignored estimation uncertainty: ICFR evaluation
-
-???
-
-Whether management's failure is a **deficiency in internal control**. If it is, the auditor communicates it as the standards require.
 
 ## outside-a-point-estimate
 title: Misstatement measured from a point estimate
@@ -207,18 +155,6 @@ Auditor's response?
 ???
 
 **Resolve the conflict.** The minutes contradict a significant assumption, and the auditor evaluates all the evidence, not just what supports management. Often it asks management to revise the model, then tests the revision.
-
-## management-specialist-evidence
-title: Work of management's specialist
-section: contradictory-evidence-and-specialists
-
-Management's specialist: three qualities to evaluate
-
-???
-
-**Competence, capabilities, and objectivity.**
-
-If the auditor engages its own specialist instead, the auditor remains responsible for the conclusion.
 
 ## bias-indicators
 title: Indicators of management bias

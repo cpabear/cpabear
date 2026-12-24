@@ -175,6 +175,17 @@ Property with a recovery period of **20 years or less**, including qualified imp
 
 Buildings (27.5- and 39-year) do not, apart from the separate elective allowance for qualified production property.
 
+## used-property-bonus-rule
+title: Bonus depreciation on used property
+section: eligible-property
+
+Bonus depreciation on used property: two conditions
+
+???
+
+1. The taxpayer did **not use it before**.
+2. The taxpayer did **not buy it from a related party**.
+
 ## qualified-production-property
 title: Qualified production property
 section: eligible-property
@@ -300,6 +311,18 @@ Year 2 consequence?
 
 The SUV is depreciated under ADS from then on.
 
+## section-197-list
+title: Section 197 intangibles
+section: section-197-intangibles
+
+Section 197 intangibles: period, and what is left out
+
+???
+
+**15 years**, straight-line, from the month of acquisition. Includes goodwill, customer lists, trademarks, franchises, and covenants not to compete, however short their own term.
+
+**Left out:** self-created intangibles and off-the-shelf software.
+
 ## section-197-amortization
 title: First-year amortization of goodwill
 section: section-197-intangibles
@@ -311,16 +334,6 @@ First-year tax amortization?
 ???
 
 **\$6,000.** A Section 197 intangible is amortized straight-line over 15 years (180 months), beginning with the month of acquisition: \$360,000 ÷ 180 = \$2,000 a month × 3 months.
-
-## section-197-loss-disallowed
-title: Loss on one acquired intangible
-section: section-197-intangibles
-
-One Section 197 intangible abandoned, others kept: loss?
-
-???
-
-It is **not deductible**. The loss is added to the basis of the Section 197 intangibles the company keeps from the same transaction.
 
 ## domestic-vs-foreign-research
 title: Domestic vs. foreign research costs

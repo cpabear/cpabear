@@ -2,6 +2,16 @@
 chapter: far-subsequent-events
 ---
 
+## subsequent-event-definition
+title: Subsequent event definition
+section: the-evaluation-period
+
+Subsequent event: the window it falls in
+
+???
+
+**After the balance sheet date but before the statements are issued** (or available to be issued).
+
 ## evaluation-end-date
 title: Evaluation end date
 section: the-evaluation-period
@@ -86,6 +96,22 @@ December accident, January suit: which type of subsequent event?
 
 **Type I.** What matters is when the event behind the claim happened, not when the suit was filed. A January suit over a January accident is Type II.
 
+## type-ii-examples
+title: Common Type II events
+section: type-ii-nonrecognized-subsequent-events
+
+Type II subsequent events: common examples
+
+???
+
+- Business combination
+- Bond or stock issue
+- Fire or other casualty
+- Drop in the market value of investments
+- Suit over an accident after year-end
+
+Each is new since year-end, so disclose it if material and adjust nothing.
+
 ## inventory-sale-vs-investment-decline
 title: Inventory sale vs. investment decline
 section: type-ii-nonrecognized-subsequent-events
@@ -149,6 +175,20 @@ Total liabilities: balance sheet vs. pro forma?
 
 Pro forma data sit alongside the historical statements, not in place of them. They suit only an event too significant to judge without numbers.
 
+## net-effect-of-three-events
+title: Three events before issuance
+section: classifying-events-in-practice
+
+January, before issuance: last year's injury suit settled \$20,000 over accrual, \$500,000 fire loss, stocks held fall \$75,000.
+
+Year-end adjustment?
+
+???
+
+**\$20,000 more loss.** Only the settlement concerns a condition that existed at year-end.
+
+The fire and the fall in share prices arose afterward, so they are disclosed if material.
+
 ## stock-dividend-after-year-end
 title: Stock dividend after year-end
 section: classifying-events-in-practice
@@ -160,6 +200,16 @@ section: classifying-events-in-practice
 **Earnings per share**, for all periods presented, using the new share count. A stock dividend or split changes the number of shares without changing the company's resources.
 
 The declaration is otherwise a Type II event, which is disclosed.
+
+## fraud-found-after-year-end
+title: Fraud discovered after year-end
+section: classifying-events-in-practice
+
+Fraud committed last year, discovered in January before issuance: adjust or disclose?
+
+???
+
+**Adjust.** The fraud took place during the reporting period, so its discovery is evidence about conditions that existed at year-end (Type I).
 
 ## gain-settled-after-year-end
 title: Gain settled after year-end
@@ -200,24 +250,3 @@ Held-for-sale criteria met after year-end: balance sheet
 As **held and used**. It stays in property, plant, and equipment, is depreciated through year-end, and is not remeasured to fair value less costs to sell.
 
 The notes describe the planned sale. The asset is reclassified in the period the criteria are met.
-
-## reissued-statements
-title: Reissued statements
-section: reissued-and-revised-financial-statements
-
-Reissued statements: recognize events after original issuance?
-
-???
-
-**No**, unless GAAP or regulatory requirements call for the adjustment.
-
-## revised-statement-dates
-title: Revised statement dates
-section: reissued-and-revised-financial-statements
-
-Non-SEC filer's revised statements: two evaluation dates
-
-???
-
-1. The date through which subsequent events were evaluated in the **original** statements.
-2. The date through which they were evaluated in the **revised** statements.

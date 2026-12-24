@@ -2,6 +2,23 @@
 chapter: aud-engagement-documentation
 ---
 
+## purposes-of-documentation
+title: Purposes of audit documentation
+section: the-experienced-auditor-standard
+
+Audit documentation: main purpose, and four others
+
+???
+
+**Main purpose:** it is the main support for the **auditor's report**.
+
+It also:
+
+1. helps the team plan and supervise the work;
+2. lets reviewers evaluate it;
+3. gives next year's audit a record; and
+4. supports inspections and peer reviews.
+
 ## experienced-auditor-test
 title: Experienced auditor test
 section: the-experienced-auditor-standard
@@ -24,18 +41,6 @@ What oral explanations of audit work can accomplish
 
 **Only clarify what the file already shows.** On its own, an oral explanation does not support work that is not documented.
 
-## sole-practitioner-file
-title: File of a sole practitioner
-section: documentation-in-a-smaller-audit
-
-Audit performed alone: which three records have no purpose?
-
-???
-
-**No purpose:** a record of the engagement team discussion, instructions to staff, and evidence of review by other team members.
-
-**Still applies:** the experienced auditor standard. Outsiders, such as peer reviewers and regulators, must be able to follow the file without asking the partner.
-
 ## four-items-recorded
 title: What each test's workpaper records
 section: what-documentation-must-show
@@ -44,22 +49,10 @@ Audit test workpaper: four things recorded
 
 ???
 
-1. The **identifying characteristics** of the specific items tested.
-2. **Who performed** the work and the date it was completed.
-3. **Who reviewed** it, and the date and extent of the review.
-4. The **conclusions** reached.
-
-## identifying-characteristics
-title: Identifying the items tested
-section: what-documentation-must-show
-
-Workpaper: "Tested 25 disbursements; no exceptions." What is missing?
-
-???
-
-The **identifying characteristics** of the items, such as check or invoice numbers and dates. Without them, another auditor could not find the same 25 items.
-
-The workpaper also needs to show who performed and reviewed the work, and when.
+1. The **identifying characteristics** of the items tested, such as invoice numbers, so another auditor could find the same items
+2. **Who performed** the work and when it was completed
+3. **Who reviewed** it, and the date and extent of the review
+4. The **conclusions** reached
 
 ## departure-from-requirement
 title: Departing from a presumptive requirement
@@ -82,6 +75,18 @@ Audit file: information inconsistent with the conclusion
 
 The file must show **how the inconsistency was addressed**. Leaving the information out, or including it without explanation, does not meet the standard.
 
+## discussions-of-findings
+title: Discussions of significant findings
+section: what-documentation-must-show
+
+Significant finding discussed with management: what to document
+
+???
+
+**What** was discussed, **when**, and **with whom**.
+
+The same goes for discussions with those charged with governance and others.
+
 ## significant-findings-kinds
 title: Significant findings or issues
 section: significant-matters-and-judgments
@@ -95,16 +100,6 @@ Significant findings to document: four kinds
 3. Circumstances that caused **significant difficulty** in applying procedures.
 4. Findings that could lead to a **modified report**.
 
-## separate-compliance-checklist
-title: Checklists to prove compliance
-section: what-the-file-need-not-contain
-
-Audit plan, engagement letter on file: checklist also needed?
-
-???
-
-**No.** No separate record is needed when other documents in the file already demonstrate compliance. An adequately documented audit plan shows that the audit was planned, and a signed engagement letter shows that the terms were agreed.
-
 ## what-to-leave-out
 title: Material the final file can omit
 section: what-the-file-need-not-contain
@@ -117,6 +112,17 @@ Final audit file: four things it can omit
 2. Notes that reflect incomplete or preliminary thinking.
 3. Earlier copies of documents corrected for typographical or other errors.
 4. Duplicate documents.
+
+## report-date-vs-release-date
+title: Report date vs. release date
+section: assembly-and-retention
+
+Auditor's report date vs. report release date
+
+???
+
+- **Report date:** no earlier than when the auditor has **sufficient appropriate evidence** for the opinion.
+- **Report release date:** when the auditor **grants the entity permission to use the report**. The file completion and retention periods run from it.
 
 ## completion-and-retention-periods
 title: Completion and retention periods

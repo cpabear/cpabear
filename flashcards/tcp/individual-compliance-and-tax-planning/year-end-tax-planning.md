@@ -56,33 +56,6 @@ Tax on \$2,000 more from an IRA?
 
 Once 85% of the benefits is taxable, the next dollar costs only the bracket rate.
 
-## salt-cap-at-high-income
-title: SALT cap at high income
-section: the-marginal-rate-that-matters
-
-2026 SALT cap \$40,400, cut by 30% of MAGI over \$505,000. Couple: MAGI \$530,000, state and local taxes \$48,000.
-
-SALT deduction?
-
-???
-
-**\$32,900** = \$40,400 - 30% × \$25,000. That is less than the taxes they paid, so the cap controls.
-
-## salt-and-niit-marginal-cost
-title: Real cost of extra interest
-section: the-marginal-rate-that-matters
-
-32% bracket, state tax over a SALT cap falling by 30% of added income, NIIT applies in full.
-
-Tax on \$5,000 more interest?
-
-???
-
-**\$2,270, or 45.4%.**
-
-- Regular tax: taxable income rises by \$5,000 plus \$1,500 of lost SALT deduction, and 32% × \$6,500 = \$2,080.
-- NIIT: 3.8% × \$5,000 = \$190.
-
 ## timing-equal-rates
 title: Timing when rates stay the same
 section: timing-income-and-deductions
@@ -106,6 +79,20 @@ section: timing-income-and-deductions
 **Accelerate income** into this year, for example by exercising nonqualified options, selling appreciated property, or converting to a Roth IRA, and **defer deductions** to next year.
 
 It is the reverse of the usual advice. A promotion or a spouse's return to work can call for it.
+
+## tax-saved-by-timing
+title: Value of moving income and deductions
+section: timing-income-and-deductions
+
+32% bracket this year, 24% next year. A \$25,000 bonus and \$10,000 of deductible costs can fall in either year.
+
+Tax saved by the best timing?
+
+???
+
+**\$2,800**, with the bonus next year and the deductions this year.
+
+Each dollar moved is worth the 8-point difference in rates: 8% × \$25,000 = \$2,000, plus 8% × \$10,000 = \$800.
 
 ## surviving-spouse-timing
 title: Timing after a spouse's death
@@ -191,46 +178,6 @@ Points deductible in full when paid: requirements
 - Paying points is an established local practice.
 - The amount is no more than is generally charged there.
 
-## refinancing-points
-title: Points on a refinance
-section: prepaid-interest-and-points
-
-Refinancing points, part for main home improvement: how deducted?
-
-???
-
-**Spread over the loan's term**, except the part for the **improvement**, which is deductible when paid.
-
-Points on a second-home loan are also spread over its term.
-
-## december-installment-sale
-title: December sale paid in January
-section: deferring-a-gain-with-an-installment-sale
-
-December land sale for \$400,000 (basis \$120,000): \$100,000 at closing, \$300,000 in January.
-
-Gain in each year?
-
-???
-
-**\$70,000 this year and \$210,000 next year.** The gross profit percentage is \$280,000 ÷ \$400,000 = 70%, applied to each payment.
-
-The installment method applies automatically when a payment arrives after the year of sale, unless the seller elects out.
-
-## installment-method-exclusions
-title: Limits of the installment method
-section: deferring-a-gain-with-an-installment-sale
-
-Installment method: three barred sales
-
-???
-
-1. Sales at a loss
-2. Sales of inventory
-3. Sales of stock or securities traded on an established market, even when a private buyer pays over time
-
-**Depreciation recapture** is always taxed in the year of sale.
-
 ## roth-deferrals-before-a-raise
 title: 401(k) choice before a promotion
 section: timing-income-and-deductions
@@ -310,18 +257,6 @@ December or January?
 
 The floor is 7.5% of AGI. Gather costs into the year that is closest to or already over it.
 
-## medical-payment-timing
-title: When a medical expense counts
-section: bunching-medical-expenses
-
-Medical deduction now: charged dental work vs. prepaid surgery
-
-???
-
-**The dental work**, because a charge counts when made, even if the card bill is paid in January.
-
-The **prepayment generally does not**: the deduction is for care already received.
-
 ## year-end-gift-dates
 title: When a charitable gift is made
 section: when-a-year-end-gift-is-made
@@ -358,20 +293,6 @@ Why a QCD usually beats withdrawing and donating
 It is an **exclusion from gross income**, not a deduction. So it helps a client who takes the standard deduction, escapes the 0.5% floor and the percentage-of-AGI limits, and **lowers AGI**.
 
 No charitable deduction is allowed for the same dollars.
-
-## qcd-and-rmd-order
-title: QCD and the required distribution
-section: qualified-charitable-distributions
-
-\$20,000 RMD, with a \$5,000 QCD meant to count toward it.
-
-Does the order of withdrawals matter?
-
-???
-
-**Yes.** The first dollars distributed in a year satisfy the required distribution, so the charitable distribution must come **before** the full \$20,000 is taken in cash.
-
-Done first, it leaves only \$15,000 to take as taxable cash.
 
 ## itemized-total-in-a-bunching-year
 title: Itemized total in a bunching year
@@ -413,15 +334,3 @@ Best to give to charity?
 
 - **Y** is deductible only at its \$20,000 basis, because it was held one year or less.
 - **Z** should be sold for its loss and the cash given.
-
-## gain-tax-avoided-by-giving-stock
-title: Tax avoided by giving stock
-section: deductions-itemize-or-take-the-standard-deduction
-
-Stock held 5 years (basis \$5,000, value \$30,000) given to a public charity. Rates 15% + 3.8% NIIT.
-
-Tax on the gain avoided?
-
-???
-
-**\$4,700**, or 18.8% × the \$25,000 gain. The client also deducts the stock's full \$30,000 value, subject to the 0.5% floor and the AGI limit.

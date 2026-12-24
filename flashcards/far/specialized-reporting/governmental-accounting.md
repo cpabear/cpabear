@@ -2,16 +2,6 @@
 chapter: far-governmental-accounting
 ---
 
-## fund-definition
-title: Fund definition
-section: fund-accounting
-
-Fund (governmental accounting)
-
-???
-
-A **fiscal and accounting entity with a self-balancing set of accounts** that tracks the resources dedicated to a particular activity or objective. It shows that money that came with strings attached was used as required.
-
 ## focus-vs-basis
 title: Focus vs. basis
 section: measurement-focus-and-basis-of-accounting
@@ -59,6 +49,18 @@ General Fund vs. government-wide?
 
 - **General Fund:** a \$500,000 **expenditure**, with no asset and no depreciation.
 - **Government-wide:** a \$500,000 **capital asset**, with \$50,000 of depreciation expense.
+
+## modified-accrual-or-accrual
+title: Modified accrual or full accrual
+section: measurement-focus-and-basis-of-accounting
+
+Basis: capital projects fund, enterprise fund, pension trust fund, government-wide
+
+???
+
+**Modified accrual:** the capital projects fund, like every governmental fund.
+
+**Accrual:** the other three. Proprietary funds, fiduciary funds, and the government-wide statements all use the economic resources focus.
 
 ## measurable-and-available
 title: Revenue under modified accrual
@@ -133,18 +135,6 @@ Cr. Deferred inflows of resources[di] 80,000
 
 **Both** the General Fund and the government-wide statements. Property taxes are revenue of the year **for which they are levied**, whenever the cash arrives.
 
-## two-deferred-inflows
-title: Two deferred inflows
-section: property-taxes-collected-in-advance
-
-Government-wide deferred inflow: taxes paid early or unavailable?
-
-???
-
-**Only the taxes paid early**, before the levy year, which appear in both views.
-
-Taxes not yet available appear only in the governmental funds, because the government-wide statements have no availability test.
-
 ## claim-in-installments
 title: Claim paid in installments
 section: liabilities-that-are-not-yet-due
@@ -159,6 +149,18 @@ General Fund vs. governmental activities?
 - **Governmental activities:** a \$600,000 expense and a \$450,000 year-end liability.
 
 A governmental fund reports only what has **come due**. The same rule covers compensated absences, such as unused vacation.
+
+## enterprise-fund-capital-asset
+title: Capital asset in an enterprise fund
+section: accrual-accounting-in-proprietary-and-fiduciary-funds
+
+City's water utility (an enterprise fund) buys an \$8,000,000 treatment plant: expenditure or asset?
+
+???
+
+**An asset.** An enterprise fund uses the economic resources focus and the accrual basis, like a company, so the fund itself **capitalizes and depreciates** the plant.
+
+The General Fund would report an expenditure instead.
 
 ## governmental-fund-types
 title: Governmental fund types
@@ -224,6 +226,19 @@ CIPPOE: fiduciary fund types
 
 GASB counts the last two as one type, so its official count of fiduciary fund types is four.
 
+## four-activities-four-funds
+title: Matching activities to funds
+section: choosing-the-right-fund
+
+Which fund: police salaries, gas tax for roads, water utility, motor pool?
+
+???
+
+- **Police salaries:** General Fund
+- **Gas tax restricted to roads:** special revenue fund
+- **Water utility serving residents:** enterprise fund
+- **Motor pool serving other departments:** internal service fund
+
 ## bond-financed-building-funds
 title: Funds for a bond-financed building
 section: choosing-the-right-fund
@@ -256,16 +271,17 @@ A **permanent fund** if only the earnings may be spent, and a **special revenue 
 
 It is not a private-purpose trust fund, the older textbook answer: under GASB 84, gifts a government receives are never fiduciary activities.
 
-## special-assessment-debt
-title: Special assessment debt
-section: special-assessment-projects
+## money-held-in-trust
+title: Funds for money held in trust
+section: choosing-the-right-fund
 
-Special assessment bonds: debt service in which fund?
+Which fund: public cemetery endowment, city employees' pensions, unclaimed property?
 
 ???
 
-- City **obligated in some manner** for the debt (such as covering delinquent assessments): **debt service fund**, with the debt a government-wide liability.
-- City **not obligated in any manner**: **custodial fund**, with the debt only disclosed in the notes.
+- **Endowment whose earnings maintain a public cemetery:** permanent fund, a **governmental** fund, because it supports the government's own program
+- **Employees' pensions:** pension trust fund
+- **Unclaimed property held for its owners:** private-purpose trust fund
 
 ## funds-in-government-wide
 title: Funds in the government-wide statements
@@ -292,33 +308,15 @@ Governmental funds to government-wide: four reconciling items
 3. **Accrued interest.**
 4. **Revenues deferred** in the funds because they were not available.
 
-## bond-issue-fund-entry
-title: Bond issue in a governmental fund
+## bonds-issued-two-views
+title: Bonds issued: two views
 section: bond-premiums-and-issuance-costs
 
-City issues \$2,000,000 of bonds at 103. Underwriter withholds \$25,000 of issuance costs.
+City issues \$1,000,000 of general obligation bonds at par to build a school.
 
-Capital projects fund entry?
+Governmental fund vs. government-wide?
 
 ???
 
-```journal
-Dr. Cash[a] 2,035,000
-Dr. Expenditures (bond issuance costs)[xp] 25,000
-Cr. Other financing sources (bonds issued)[ofs] 2,000,000
-Cr. Other financing sources (premium on bonds)[ofs] 60,000
-```
-
-The fund reports no debt, so nothing is deferred or amortized.
-
-## bond-issue-government-wide
-title: Bond issue in the government-wide statements
-section: bond-premiums-and-issuance-costs
-
-City issues \$1,000,000 of bonds at 104, with \$15,000 of issuance costs (no insurance).
-
-Government-wide reporting?
-
-???
-
-A **\$1,040,000 liability** (face plus unamortized premium) and a **\$15,000 expense**. The premium is amortized over the life of the bonds. Issuance costs are expensed when incurred, not capitalized.
+- **Capital projects fund:** a \$1,000,000 **other financing source**. The fund reports no debt.
+- **Government-wide:** a \$1,000,000 **liability**.
