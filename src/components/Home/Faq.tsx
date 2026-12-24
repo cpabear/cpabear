@@ -33,10 +33,10 @@ function useItems(): Item[] {
       q: "What do you do with my study data?",
       a: (
         <>
-          We use the history and Ask AI chats of readers with an account to run CPA Bear, to
-          improve it, and for research on how people study for the exam. Nothing we publish
-          identifies you. Without an account, we save nothing about what you read or answer.
-          The <Link to="/privacy">Privacy Policy</Link> has the details.
+          We use it to run CPA Bear, to improve it, and for research on how people study for the
+          exam. With an account, that is your history and your Ask AI chats. Without one, we may
+          collect data about how you use the site, but not your name or email address. Nothing we
+          publish identifies you. The <Link to="/privacy">Privacy Policy</Link> has the details.
         </>
       ),
     },
@@ -54,7 +54,7 @@ function useItems(): Item[] {
     },
     {
       q: "What does Ask AI do?",
-      a: `It reads the section or question on your screen and answers questions about it: why a choice is wrong, a hint, a step-by-step solution, or the idea behind a table. Without an account, you can read its answers to a practice question's suggested questions, up to ${LIMITS.guestAnswers} a day. A free account lets you ask your own, up to 10 a day.`,
+      a: `It reads the section, question, or flashcard on your screen and answers questions about it: why a choice is wrong, a hint, a step-by-step solution, or the idea behind a table. Without an account, you can read its answers to a practice question's suggested questions, up to ${LIMITS.guestAnswers} a day. A free account lets you ask your own, up to 10 a day.`,
     },
     {
       q: "Are there task-based simulations?",

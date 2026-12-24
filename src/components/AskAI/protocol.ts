@@ -54,10 +54,13 @@ export type ReaderWork = {
   picked?: number | null;
   /** For a task-based simulation, their responses so far. */
   work?: SimulationWork | null;
+  /** Whether an open-ended question's answer is open, or a flashcard is
+   *  turned over to its answer. */
+  answerShown?: boolean;
 };
 
 export type QuestionRef = ReaderWork & {
-  /** A question ID, such as MCQ-FAR-00123. */
+  /** A question ID, such as MCQ-FAR-00123, or a flashcard's key. */
   id: string;
 };
 
@@ -80,14 +83,12 @@ export type ViewSection = {
 };
 
 export type ViewQuestion = ReaderWork & {
-  /** A question ID, such as MCQ-FAR-00123. */
+  /** A question ID, such as MCQ-FAR-00123, or a flashcard's key. */
   id: string;
   /** The page's label for it, such as "Practice Question 3" or "Question 2". */
   label: string | null;
   share: number;
   part: ViewPart;
-  /** Whether an open-ended question's answer is open. */
-  answerShown?: boolean;
   /** Seconds since the reader last clicked, tapped, or typed in it, when
    *  that was in the last ten minutes. */
   touched?: number | null;
@@ -264,6 +265,8 @@ export type AskAiQuestion = {
   /** A task-based simulation, whole: the API writes it out for the model
    *  (src/components/Exam/simulation/text.ts). */
   | { kind: "simulation"; task: TbsQuestion }
+  /** A flashcard (plugins/flashcards.ts), in the book's Markdown. */
+  | { kind: "flashcard"; title: string; front: string; back: string }
 );
 
 export type AskAiMeta = { version: unknown };

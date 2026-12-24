@@ -23,6 +23,7 @@ import {
   Check,
   Copy,
   ArrowRight,
+  Layers,
   LogIn,
   Quote,
   ScrollText,
@@ -41,16 +42,17 @@ import { holdReadingPlace } from "./keepPlace";
 import { band } from "./page";
 import { SHEET_FULL, SHEET_HALF, setHalfSheet, type SheetHeight } from "./sheet";
 import { getAskSide, setAskSide, useAskSide } from "./side";
-import { useIsAskScreen } from "./screen";
+import { useAskScreenKind, useIsExam } from "./screen";
 import { resetAskWidth, setAskWidth, widthLimits } from "./width";
 import { focusToggle } from "./Toggle";
 import {
   FIRST_PRESETS,
+  flashcardPresets,
   presetsFor,
   simulationPresets,
-  type Preset,
-  type SimulationPreset,
+  type AnyPreset,
 } from "./presets";
+import { cardChapter } from "@site/src/components/Flashcards/address";
 import { FEEDBACK_REASONS, LIMITS } from "./protocol";
 import {
   ASK_AI_NAME,
@@ -116,7 +118,7 @@ function useMedia(media: string): boolean {
 }
 
 export default function Panel(): React.JSX.Element {
-  const exam = useIsAskScreen();
+  const exam = useIsExam();
   const phone = useMedia(exam ? SHEET.exam : SHEET.page);
   const { open } = useAskAI();
   if (phone) return <Sheet open={open} />;
@@ -631,23 +633,40 @@ function Body({ state, phone }: { state: AskState; phone: boolean }): React.JSX.
 
 /* Suggested questions */
 
-/** The presets for a question: multiple-choice questions and simulations have
- *  them, and a simulation's depend on whether the reader has begun it. */
-function presetsOf(question: QuestionAttachment | null): (Preset | SimulationPreset)[] {
+/** The icon beside a question's label: a practice question's, or a
+ *  flashcard's. */
+function QuestionIcon({ id }: { id: string | null | undefined }): React.JSX.Element {
+  const Icon = id && cardChapter(id) ? Layers : ScrollText;
+  return <Icon aria-hidden="true" />;
+}
+
+/** A question as a sentence names it: its label, or a flashcard's title in
+ *  quotation marks. */
+function nameOf({ kind, label }: QuestionAttachment): string {
+  return kind === "flashcard" ? `"${label}"` : label;
+}
+
+/** The presets for a question: multiple-choice questions, simulations, and
+ *  flashcards have them. A simulation's depend on whether the reader has begun
+ *  it, and a flashcard's on whether they have turned it over. */
+function presetsOf(question: QuestionAttachment | null): AnyPreset[] {
   switch (question?.kind) {
     case "multiple-choice":
       return presetsFor({ question: question.id, calculation: question.calculation ?? false });
     case "simulation":
       return simulationPresets(hasResponses(question.id));
+    case "flashcard":
+      return flashcardPresets(workOn(question.id).answerShown ?? false);
     default:
       return [];
   }
 }
 
 /** Whether only a live answer can answer a question's presets, as with a
- *  simulation's, so a reader who is not signed in signs in to ask one. */
+ *  simulation's or a flashcard's, so a reader who is not signed in signs in to
+ *  ask one. */
 function isLiveOnly(question: QuestionAttachment): boolean {
-  return question.kind === "simulation";
+  return question.kind !== "multiple-choice";
 }
 
 /** Whether some of a question's presets are not asked yet. */
@@ -663,7 +682,7 @@ type Suggestion = { key: string; label: string; presetId?: string };
 
 const asPreset =
   (question: QuestionAttachment) =>
-  (preset: Preset | SimulationPreset): Suggestion => ({
+  (preset: AnyPreset): Suggestion => ({
     key: usedKey(question.id, preset.id),
     label: preset.label,
     presetId: preset.id,
@@ -695,7 +714,7 @@ function Suggestions({
       {/* A small heading says these are suggested questions, and names the
           question they are about when it is not the chat's own. */}
       <p className={styles.suggestionsHeading} id={headingId}>
-        {caption ? <ScrollText aria-hidden="true" /> : <Sparkles aria-hidden="true" />}
+        {caption ? <QuestionIcon id={question?.id} /> : <Sparkles aria-hidden="true" />}
         {caption ? `Suggested questions about ${caption}` : "Suggested questions"}
       </p>
       {signIn ? (
@@ -773,7 +792,7 @@ function FollowUps({
           question={target}
           used={state.used}
           disabled={state.busy}
-          caption={target.label}
+          caption={nameOf(target)}
           signIn={guest && isLiveOnly(target)}
         />
       </div>
@@ -817,9 +836,10 @@ type Reading = {
   kind: "question" | "section";
   id: string | null;
   label: string;
-  /** On a simulation, the reader's responses, so that the panel follows them:
-   *  its presets depend on them. */
-  responses?: string;
+  /** On a simulation, the reader's responses, and on a flashcard, whether it is
+   *  turned over, so that the panel follows them: the presets depend on
+   *  them. */
+  work?: string;
 };
 
 /** What Ask AI will read with the next message, kept up to date as the
@@ -834,20 +854,20 @@ function useReading(): Reading | null {
       cancelAnimationFrame(frame);
       frame = requestAnimationFrame(() => {
         const view = currentView();
-        const responses = view?.focus?.id && workOn(view.focus.id).work?.responses;
+        const { work, answerShown } = view?.focus?.id ? workOn(view.focus.id) : {};
         const next: Reading | null =
           view?.focus && view.focusLabel
             ? {
                 kind: view.focus.kind,
                 id: view.focus.id,
                 label: view.focusLabel,
-                ...(responses ? { responses: JSON.stringify(responses) } : {}),
+                work: JSON.stringify([work?.responses, answerShown]),
               }
             : null;
         setReading((previous) =>
           previous?.label === next?.label &&
           previous?.id === next?.id &&
-          previous?.responses === next?.responses
+          previous?.work === next?.work
             ? previous
             : next,
         );
@@ -887,7 +907,7 @@ function Conversation({
   const scrollRef = useRef<HTMLDivElement>(null);
   const stick = useRef(false);
   const reading = useReading();
-  const exam = useIsAskScreen();
+  const screen = useAskScreenKind();
   const count = state.messages.length;
   const target = state.target;
   // A new chat starts with the presets for the question the reader is on,
@@ -958,16 +978,21 @@ function Conversation({
         {count === 0 ? (
           <div className={styles.intro}>
             <p className={styles.lead}>
-              {!guest && exam ? (
+              {!guest && screen ? (
                 <>
-                  Ask about the question on your screen, or anything else in the
-                  book.
+                  Ask about the {screen === "exam" ? "question" : "card"} on your
+                  screen, or anything else in the book.
                 </>
               ) : !guest ? (
                 <>
                   Ask about anything in the book. {ASK_AI_NAME} reads what is on
                   your screen, practice questions included, so you can ask about
                   "this table" or "question 3".
+                </>
+              ) : screen === "flashcards" ? (
+                <>
+                  {ASK_AI_NAME} can give you a hint for a card, explain its
+                  answer, and show you an example.
                 </>
               ) : target && isLiveOnly(target) ? (
                 <>
@@ -989,7 +1014,7 @@ function Conversation({
                 items={presets.map(asPreset(target))}
                 question={target}
                 disabled={state.busy}
-                caption={target.label}
+                caption={nameOf(target)}
                 signIn={guest && isLiveOnly(target)}
               />
             ) : null}
@@ -1024,7 +1049,7 @@ function UserBubble({ message }: { message: UserMessage }): React.JSX.Element {
     <div className={styles.userTurn} data-asked="">
       {message.question ? (
         <span className={styles.attachmentLabel}>
-          <ScrollText aria-hidden="true" />
+          <QuestionIcon id={message.question.id} />
           {message.question.label}
         </span>
       ) : null}
@@ -1032,7 +1057,7 @@ function UserBubble({ message }: { message: UserMessage }): React.JSX.Element {
       {message.whereText ? (
         <span className={styles.attachmentLabel} title="What you were reading">
           {message.where?.kind === "question" ? (
-            <ScrollText aria-hidden="true" />
+            <QuestionIcon id={message.about} />
           ) : (
             <BookOpen aria-hidden="true" />
           )}
@@ -1060,7 +1085,7 @@ function AnswerBlock({
 }): React.JSX.Element {
   // A link from the exam opens a tab of its own, so that it does not end the
   // test, as the links in the exam's explanations do.
-  const exam = useIsAskScreen();
+  const exam = useIsExam();
   return (
     <div className={styles.answerTurn}>
       {message.state === "thinking" ? (
@@ -1262,7 +1287,7 @@ function Attachments({
           title={`${ASK_AI_NAME} reads what is on your screen, starting with this`}
         >
           {where.kind === "question" ? (
-            <ScrollText aria-hidden="true" />
+            <QuestionIcon id={where.id} />
           ) : (
             <BookOpen aria-hidden="true" />
           )}
@@ -1272,7 +1297,7 @@ function Attachments({
       ) : null}
       {question ? (
         <span className={styles.chip}>
-          <ScrollText aria-hidden="true" />
+          <QuestionIcon id={question.id} />
           <span className={styles.chipText}>{question.label}</span>
           {remove(question.label)}
         </span>

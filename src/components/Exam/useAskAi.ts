@@ -69,6 +69,7 @@ export function useAskAi(props: {
   useEffect(() => {
     if (!visible) return;
     setAskScreen({
+      kind: "exam",
       title: exam.title,
       question: question && attachmentOf(question, number),
       workOn: (id) => workOn(id, latest.current.questionOf(id), latest.current.session),

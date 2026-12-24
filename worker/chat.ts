@@ -17,6 +17,7 @@ import {
   type SavedAnswer,
   type SavedTurn,
 } from "../src/components/AskAI/saved";
+import { cardChapter } from "../src/components/Flashcards/address";
 import { configuredProviders, currentUser } from "./auth";
 import { bookVersion, loadPage, loadQuestion, loadSavedAnswer } from "./context";
 import type { Env } from "./env";
@@ -39,8 +40,8 @@ import { refundQuestion, takeQuestion } from "./usage";
 //
 // The browser sends where the reader is (the page, the heading, the question
 // they opened Ask AI from, any highlighted text, and what is on their screen:
-// the sections and practice questions that show, by ID, with how much of the
-// screen each fills) and either a preset ID or their own words. This handler
+// the sections and practice questions that show, or the flashcard, by ID, with
+// how much of the screen each fills) and either a preset ID or their own words. This handler
 // reads the book's text for those from the build (context.ts), so the
 // browser cannot put anything but highlights and questions in front of the
 // model. Book text already sent earlier in the chat is not sent again.
@@ -80,6 +81,9 @@ type ValidRequest = TurnRequest & {
 const ID = /^[\w-]{1,200}$/;
 const QUESTION_ID = /^(MCQ|PRB|TBS)-(FAR|AUD|REG|BAR|ISC|TCP)-\d{5}$/;
 const QUESTION_LABEL = /^(Practice Question|Review Question|Question) \d{1,4}$/;
+/** What the chat, or the reader's screen, may be about: a practice question,
+ *  a simulation, or a flashcard. */
+const isQuestion = (id: string) => QUESTION_ID.test(id) || cardChapter(id) !== null;
 const PARTS: readonly ViewPart[] = ["all", "start", "middle", "end"];
 
 /** The choice the reader picked, or null. */
@@ -133,7 +137,7 @@ function validView(value: unknown): ReaderView | null {
   const questions = (Array.isArray(view.questions) ? view.questions : [])
     .slice(0, VIEW_LIMITS.questions)
     .flatMap((question): ViewQuestion[] => {
-      if (typeof question?.id !== "string" || !QUESTION_ID.test(question.id)) return [];
+      if (typeof question?.id !== "string" || !isQuestion(question.id)) return [];
       const touched = question.touched;
       const work = validWork(question.work);
       return [
@@ -159,7 +163,9 @@ function validView(value: unknown): ReaderView | null {
   const validFocus =
     focus &&
     (focus.kind === "question" || focus.kind === "section") &&
-    (focus.id === null || (typeof focus.id === "string" && ID.test(focus.id)))
+    (focus.id === null ||
+      (typeof focus.id === "string" &&
+        (focus.kind === "question" ? isQuestion(focus.id) : ID.test(focus.id))))
       ? { kind: focus.kind, id: focus.id }
       : null;
   return {
@@ -193,7 +199,7 @@ function validate(body: ChatRequest | null): ValidRequest | string {
   const question: QuestionRef | null =
     context.question &&
     typeof context.question.id === "string" &&
-    ID.test(context.question.id)
+    isQuestion(context.question.id)
       ? {
           id: context.question.id,
           picked: validPick(context.question.picked),

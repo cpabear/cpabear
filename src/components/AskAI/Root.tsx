@@ -1,6 +1,7 @@
 import React, { Suspense, lazy, useEffect, useRef, useState } from "react";
 import { useLocation } from "@docusaurus/router";
-import { useIsBookPage } from "@site/src/components/activeDoc";
+import { isAt, useIsBookPage } from "@site/src/components/activeDoc";
+import { STUDY_PATH } from "@site/src/components/Flashcards/address";
 import { ASK_AI_FLAG, isFlagOn } from "@site/src/components/ReaderSettings";
 import Launcher from "./Launcher";
 import CornerToggle from "./Toggle";
@@ -86,8 +87,9 @@ export default function AskAIRoot(): React.JSX.Element | null {
   return (
     <>
       {/* Outside the book, such as on the home page, there is nothing for
-          Ask AI to read, so it has no buttons there. */}
-      {open || !onBookPage ? null : (
+          Ask AI to read, so it has no buttons there. The flashcards have
+          one of their own, in the dock where the launcher would sit. */}
+      {open || !onBookPage || isAt(pathname, STUDY_PATH) ? null : (
         <>
           <CornerToggle />
           <Launcher />

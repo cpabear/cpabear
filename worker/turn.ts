@@ -8,12 +8,14 @@ import type {
   ViewPart,
   ViewQuestion,
 } from "../src/components/AskAI/protocol";
-import type { Preset, SimulationPreset } from "../src/components/AskAI/presets";
+import type { AnyPreset } from "../src/components/AskAI/presets";
 import {
   ancestry,
   SCREEN_QUESTIONS,
   screenSections,
 } from "../src/components/AskAI/reading";
+import { STUDY_PATH } from "../src/components/Flashcards/address";
+import { SESSION_PATH } from "../src/components/Practice/session";
 import {
   chapterBlock,
   highlightBlock,
@@ -43,7 +45,7 @@ export type Quote = { text: string; section: string | null };
 
 /** A question to build: chat.ts's request, or a saved answer's. */
 export type TurnRequest = {
-  preset: Preset | SimulationPreset | undefined;
+  preset: AnyPreset | undefined;
   message: string;
   path: string | null;
   section: string | null;
@@ -119,8 +121,14 @@ function clip(text: string, length = 80): string {
   return flat.length > length ? `${flat.slice(0, length - 3)}...` : flat;
 }
 
-/** A practice question on the screen, named as the reader sees it. */
-function questionName(id: string, label: string | null): string {
+/** A practice question on the screen, named as the reader sees it, or a
+ *  flashcard, named by its title in the build. */
+function questionName(
+  id: string,
+  label: string | null,
+  question: AskAiQuestion | undefined,
+): string {
+  if (question?.kind === "flashcard") return `the flashcard "${question.title}" (${id})`;
   return label ? `${label} (${id})` : id;
 }
 
@@ -141,14 +149,21 @@ function questionDoing(view: ViewQuestion, question: AskAiQuestion | undefined):
   return "";
 }
 
-/** Where a message comes from: a chapter, its practice set, or a practice
- *  session (/practice/session), whose questions come from any chapters. */
-type Place = "chapter" | "set" | "session";
+/** Where a message comes from: a chapter, its practice set, a practice
+ *  session (/practice/session), or the flashcards (/flashcards/study). The
+ *  questions of a session, and the cards, come from any chapters. */
+type Place = "chapter" | "set" | "session" | "cards";
 
 function placeOf(path: string | null): Place {
-  if (!path?.startsWith("/practice/")) return "chapter";
-  return path.replace(/\/+$/, "") === "/practice/session" ? "session" : "set";
+  const at = path?.replace(/\/+$/, "") ?? "";
+  if (at === STUDY_PATH) return "cards";
+  if (at === SESSION_PATH) return "session";
+  return at.startsWith("/practice/") ? "set" : "chapter";
 }
+
+/** Whether the page itself belongs to no chapter, so that the question on it
+ *  says which chapter goes with a message. */
+const isDrawn = (place: Place) => place === "session" || place === "cards";
 
 const EXAM_SCREEN =
   "They are in the exam view: a screen laid out like the CPA exam's, with one question at a time, a calculator, and a spreadsheet.";
@@ -163,6 +178,8 @@ function placeLine(page: AskAiPage, place: Place): string {
       return `The reader is on the practice set for the chapter "${page.title}" (${page.exam}): a page of practice questions kept apart from the chapter, grouped under the chapter's section titles. The <section> text comes from the chapter itself.`;
     case "session":
       return `The reader is in a practice session: questions drawn from one or more chapters. The chapter "${page.title}" (${page.exam}) teaches the question they are on. They do not have it open, so the <section> text is not on their screen.`;
+    case "cards":
+      return `The reader is studying flashcards, one at a time. A card shows its question, and its answer once they turn it over. The chapter "${page.title}" (${page.exam}) teaches the card they are on. They do not have it open, so the <section> text is not on their screen.`;
   }
 }
 
@@ -180,13 +197,16 @@ function readerViewBlock(
 ): string {
   const lines = [placeLine(page, place)];
   if (view?.exam) lines.push(EXAM_SCREEN);
+  const nameOf = (id: string) =>
+    questionName(
+      id,
+      view?.questions.find((item) => item.id === id)?.label ?? null,
+      questions.get(id),
+    );
   // The question attached to the message, which a preset is about.
   const aboutLine = about
     ? (() => {
-        const name = questionName(
-          about.id,
-          view?.questions.find((item) => item.id === about.id)?.label ?? null,
-        );
+        const name = nameOf(about.id);
         return about.preset
           ? `Their message is a suggested question about ${name}.`
           : `Their message comes with ${name} attached: they opened you from it, or asked a suggested question about it earlier.`;
@@ -212,7 +232,16 @@ function readerViewBlock(
   if (sectionLines.length) {
     lines.push("On their screen, from top to bottom:", ...sectionLines);
   }
-  if (view.questions.length) {
+  const card = place === "cards" ? view.questions[0] : undefined;
+  if (card && questions.has(card.id)) {
+    lines.push(
+      `On their screen: ${nameOf(card.id)}, ${
+        card.answerShown
+          ? "turned over, so they see its question and its answer"
+          : "face up, so they see its question and not its answer"
+      }.`,
+    );
+  } else if (view.questions.length) {
     lines.push(
       sectionLines.length
         ? "Practice questions on their screen, within those sections:"
@@ -224,16 +253,13 @@ function readerViewBlock(
         ? `; they last clicked in it ${ago(item.touched)}`
         : "";
       lines.push(
-        `- ${questionName(item.id, item.label ?? null)}: ${PART_WORDS[item.part]}, ${percent(item.share)}${doing ? `; ${doing}` : ""}${touched}`,
+        `- ${nameOf(item.id)}: ${PART_WORDS[item.part]}, ${percent(item.share)}${doing ? `; ${doing}` : ""}${touched}`,
       );
     }
   }
   const focus = view.focus;
   if (focus?.kind === "question" && focus.id) {
-    const item = view.questions.find((question) => question.id === focus.id);
-    lines.push(
-      `They are most likely looking at ${questionName(focus.id, item?.label ?? null)}.`,
-    );
+    if (!card) lines.push(`They are most likely looking at ${nameOf(focus.id)}.`);
   } else if (focus?.kind === "section") {
     const title = titleOf(focus.id);
     if (title) {
@@ -285,20 +311,21 @@ export async function buildTurn(
     answers[id] = state;
   };
 
-  // The page: the chapter, or in a practice session, which is no chapter's,
-  // the chapter of the question the reader is on, or opened Ask AI from.
+  // The page: the chapter, or in a practice session or among the flashcards,
+  // which are no chapter's, the chapter of the question or card the reader is
+  // on, or opened Ask AI from.
   const place = placeOf(request.path);
   let uid = request.path ? await pageAtPath(env, request.path) : null;
-  if (place === "session") {
+  if (isDrawn(place)) {
     const focused = request.view?.focus?.kind === "question" ? request.view.focus.id : null;
     const on = focused ?? request.question?.id;
     uid = (on && (await loadQuestion(env, on))?.page) || null;
   }
   const page = uid ? await loadPage(env, uid) : null;
-  // A session's page has none of the chapter's sections on it.
+  // Such a page has none of the chapter's sections on it.
   const view =
     page && request.view
-      ? { ...request.view, sections: place === "session" ? [] : request.view.sections }
+      ? { ...request.view, sections: isDrawn(place) ? [] : request.view.sections }
       : null;
 
   // The question the reader opened Ask AI from, with its chapter and the
@@ -329,7 +356,8 @@ export async function buildTurn(
     }
   }
 
-  // Practice questions on the screen, from this chapter, or any in a session:
+  // Practice questions on the screen, from this chapter, or from any in a
+  // session, or the flashcard:
   // what the reader is most likely looking at first, then the ones that fill
   // the most of the screen.
   const screenQuestions = new Map<string, AskAiQuestion>();
@@ -342,7 +370,7 @@ export async function buildTurn(
     for (const item of ordered) {
       if (screenQuestions.has(item.id)) continue;
       const found = await loadQuestion(env, item.id);
-      if (!found || (found.page !== page.uid && place !== "session")) continue;
+      if (!found || (found.page !== page.uid && !isDrawn(place))) continue;
       screenQuestions.set(item.id, found);
       const firstTime = !isSent(`question:${item.id}`);
       if (firstTime) {

@@ -1,19 +1,25 @@
 /* The study view (/flashcards/study): one card at a time, its text alone on
    the page, over a dock with the progress bar and the buttons. There is no
    box around the card. Everything but the card's own text is one size,
-   --fc-ui, told apart by weight and color. */
+   --fc-ui, told apart by weight and color.
+
+   The Ask AI panel takes a side of the window on desktop, and on phones the
+   lower half (custom.css), so the view goes by the room it has: the outline
+   shows beside the card where `frame` has room for both, and the card and the
+   dock take their phone layout where `card` is narrow. */
+
+.frame {
+  container: frame / inline-size;
+  width: 100%;
+}
 
 .page {
   --fc-ui: 0.9375rem;
   --fc-body: calc(var(--cpab-text-base) * var(--cpab-text-scale));
-  --fc-large: calc(1.5rem * var(--cpab-text-scale));
   --fc-small: calc(1rem * var(--cpab-text-scale));
   --fc-quiet: var(--ifm-color-emphasis-700);
   --fc-wash: color-mix(in srgb, var(--ifm-font-color-base) 5%, transparent);
   --fc-corner: color-mix(in srgb, var(--ifm-font-color-base) 4%, transparent);
-  /* The height between the navbar and the dock. */
-  --fc-dock: 7rem;
-  --fc-view: calc(100dvh - var(--ifm-navbar-height) - var(--fc-dock));
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   width: 100%;
@@ -168,13 +174,20 @@
 
 /* The card, and the space on each side of it, over the dock. */
 .main {
+  container: card / inline-size;
   display: flex;
   flex-direction: column;
-  min-height: calc(100dvh - var(--ifm-navbar-height));
+  min-height: calc(100dvh - var(--ifm-navbar-height) - var(--ask-ai-bottom));
   overflow-x: clip;
 }
 
 .table {
+  --fc-large: calc(1.5rem * var(--cpab-text-scale));
+  --fc-dock: 7rem;
+  /* The height between the navbar and the dock. */
+  --fc-view: calc(
+    100dvh - var(--ifm-navbar-height) - var(--fc-dock) - var(--ask-ai-bottom)
+  );
   display: grid;
   flex: 1;
   grid-template-columns: minmax(3.5rem, 1fr) minmax(0, 46rem) minmax(3.5rem, 1fr);
@@ -329,7 +342,7 @@
   box-sizing: border-box;
   width: 100%;
   min-width: 0;
-  min-height: max(20rem, min(100%, var(--fc-view)));
+  min-height: min(max(20rem, 100%), var(--fc-view));
   padding: 2.5rem 2rem;
   outline: 0;
   -webkit-backface-visibility: hidden;
@@ -418,10 +431,11 @@
   line-height: 1.5;
 }
 
-/* The dock stays at the foot of the window. A tall card scrolls behind it. */
+/* The dock stays at the foot of the window, or on top of Ask AI's half sheet.
+   A tall card scrolls behind it. */
 .dock {
   position: sticky;
-  bottom: 0;
+  bottom: var(--ask-ai-bottom);
   z-index: 1;
   display: grid;
   grid-template-areas:
@@ -566,6 +580,31 @@
 
 .sheetButton {
   display: none;
+}
+
+/* Ask AI, by name, since its icon alone would not say what it opens. */
+.ask {
+  display: inline-flex;
+  flex: none;
+  gap: 0.4rem;
+  align-items: center;
+  height: 2.25rem;
+  padding: 0 0.75rem;
+  border: 0;
+  border-radius: 1.125rem;
+  background: none;
+  color: var(--ifm-link-color);
+  font: inherit;
+  font-weight: 500;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background 120ms;
+}
+
+@media (hover: hover) {
+  .ask:hover {
+    background: var(--fc-wash);
+  }
 }
 
 /* Previous, Show answer, and Next: text alone, with a soft fill under the
@@ -789,15 +828,29 @@
   }
 }
 
-/* On phones there is no room beside the card, which is dragged instead, and
-   the dock stacks. */
-@media (max-width: 768px) {
-  .page {
-    --fc-large: calc(1.3125rem * var(--cpab-text-scale));
-    --fc-dock: 8rem;
+/* The same on a desktop, beside an Ask AI panel that leaves too little room for
+   the outline and the card. */
+@container frame (max-width: 700px) {
+  .page[data-sidebar] {
+    grid-template-columns: minmax(0, 1fr);
   }
 
+  .sidebar,
+  .sidebarButton {
+    display: none;
+  }
+
+  .sheetButton {
+    display: inline-flex;
+  }
+}
+
+/* On phones there is no room beside the card, which is dragged instead, and
+   the dock stacks. */
+@container card (max-width: 768px) {
   .table {
+    --fc-large: calc(1.3125rem * var(--cpab-text-scale));
+    --fc-dock: 8rem;
     grid-template-columns: minmax(0, 1fr);
   }
 
@@ -847,7 +900,7 @@
   }
 }
 
-@media (max-width: 360px) {
+@container card (max-width: 360px) {
   .move {
     padding: 0 0.3rem;
   }

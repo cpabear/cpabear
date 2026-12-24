@@ -85,8 +85,8 @@ function usePlans(): Plan[] {
         ...shared,
         {
           icon: MessageCircleQuestion,
-          text: "Ask AI about any section or question",
-          note: "10 of your own questions a day, and every suggested answer",
+          text: "Ask AI about any section, question, or flashcard",
+          note: "10 questions a day, and no limit on suggested answers for multiple choice",
           highlight: "Ask AI",
         },
       ],
@@ -201,7 +201,7 @@ export default function Pricing() {
     <div className={styles.pricing}>
       <SectionHeading id="pricing" title="Pricing">
         Everything is free today. Read and practice without an account, or
-        create one to ask AI about the section or question on your screen.
+        create one to ask AI about what is on your screen.
       </SectionHeading>
 
       <ul className={styles.assurances}>
