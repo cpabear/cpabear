@@ -1,0 +1,47 @@
+{
+  "question": "TBS-REG-00042",
+  "hash": "77b36d138349",
+  "answers": [
+    {
+      "id": "TBS-REG-00042.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A partnership nets its routine business items into one figure, ordinary business income. Any item that could be taxed differently in a partner's own return is listed separately.\n\n- **Separately stated.** This covers portfolio income, capital gains and losses, section 1231 items, charitable contributions, and the section 179 deduction. Each partner applies their own limits to them.\n- **Ordinary.** Regular and bonus depreciation, wages, and guaranteed payments are deducted in ordinary business income.\n- **Nondeductible.** Fines and half of business meals are never deducted, though they still reduce partners' bases.\n- **Distributions.** They are neither income nor deductions.\n\nFor each item here, ask whether a partner's own limits or tax character could matter. See [Ordinary business income vs. separately stated items](/reg/taxation-of-entities/general-partnership#ordinary-business-income-vs-separately-stated-items).",
+      "followups": [
+        "Why is section 179 treated differently from bonus depreciation?",
+        "How is a guaranteed payment reported to the partner?",
+        "How do nondeductible expenses affect a partner's basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00042.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Bonus depreciation (first table, B2).** It has no partner-level limit, so it is part of ordinary business income, like regular depreciation.\n2. **Section 179 (B3).** The partners must apply the dollar and business income limits again, so it is separately stated on Schedule K.\n3. **Food pantry gift (B4).** A partnership takes no charitable deduction of its own. It is separately stated, so each partner applies personal limits.\n4. **Savings interest (B5).** This is portfolio income, which partners report separately even though the account serves the business. It is separately stated.\n5. **Trailer loss (B6).** The trailer was business property held more than a year, so this is a section 1231 loss. It is separately stated.\n6. **City fine (B7).** A fine paid to a government for breaking a law can never be deducted, so it is a nondeductible expense.\n7. **Distributions (B8).** Paying out cash is a withdrawal, so it is not an income or deduction item.\n8. **Ordinary business income (second table, B2).** From the Income Summary, start with $980,000 of revenue. Subtract materials $310,000, wages $240,000, the guaranteed payment $60,000, regular depreciation $27,000, bonus $18,000, rent $48,000, fuel $36,000, and insurance $22,000. Also subtract the deductible half of meals, $3,000. The result is $216,000.\n9. **Ivy's box 1 (second table, B3).** Ivy's share is 50% × $216,000 = $108,000. The $60,000 guaranteed payment goes in box 4, not box 1.\n10. **Nondeductible expenses (second table, B4).** Add the other half of meals, $3,000, to the $1,000 fine: $4,000. The tax-exempt bond interest is income, not an expense.",
+      "followups": [
+        "Where does a partnership report its distributions?",
+        "Why is the guaranteed payment deducted before splitting income?",
+        "When is a trailer loss ordinary instead of section 1231?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00042.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Income Summary.** This supplies every amount in both tables. For each line, decide whether it belongs in ordinary business income, is separately stated, is nondeductible, or is none of these. Do not start from net income. The distributions note below the table is for the last row of the first table.\n\n**Partnership Agreement Excerpt.** Use the sharing ratios in paragraph 1 for Ivy's share. Paragraph 2 shows the guaranteed payment is for services and owed regardless of income, which matters for ordinary business income and for box 1.\n\n**Notes from Year-End Meeting.** Use the notes on the savings account and stock for the portfolio items, on the trailer for its character, and on the fine for why it was paid. They also say which assets got bonus depreciation and which got section 179. The 2027 lease and 2028 retirement plans change nothing.",
+      "followups": [
+        "What is portfolio income?",
+        "Which partnership items must be separately stated?",
+        "How are business meals treated on a partnership return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-REG-00042.tbs-concept": 1,
+    "TBS-REG-00042.tbs-steps": 1,
+    "TBS-REG-00042.tbs-exhibits": 1
+  }
+}

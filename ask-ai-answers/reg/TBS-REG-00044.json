@@ -1,0 +1,47 @@
+{
+  "question": "TBS-REG-00044",
+  "hash": "817c1eaa57a2",
+  "answers": [
+    {
+      "id": "TBS-REG-00044.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A partner is not an employee of the partnership. Payments for services or capital that do not depend on income are guaranteed payments, and self-employment tax then depends on the kind of partner.\n\n- **General partner.** Self-employment earnings include the share of ordinary business income and guaranteed payments for services. They exclude rent, interest, and gains on business property, including recapture.\n- **Limited partner.** Only guaranteed payments for services count.\n- **Health premiums.** Premiums paid for a partner's services are a guaranteed payment.\n- **QBI.** A guaranteed payment is not qualified business income to the partner, though the partnership's deduction for it reduces QBI.\n\nHere, check each partner's role before testing each sentence of the memo. See [Self-employment tax](/reg/taxation-of-entities/general-partnership#self-employment-tax).",
+      "followups": [
+        "Why is a partner not treated as an employee?",
+        "How does a preferred return differ from a distribution?",
+        "Can a limited partner owe self-employment tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00044.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **\"Your guaranteed payments total\".** Replace it with the $84,000 version. The $12,000 of premiums for Elena's services is also a guaranteed payment: $72,000 + $12,000 = $84,000.\n2. **\"Larchmont will report these payments\".** Replace it. Elena is a partner, so there is no W-2 or withholding. The payments go on the K-1, and Elena pays self-employment tax on them.\n3. **\"Your net earnings from self-employment\".** Replace it with $176,000. The Draft Schedule K Summary note shows recapture, which is excluded. So Elena's share is 40% × ($250,000 - $20,000) = $92,000. Adding the $84,000 of guaranteed payments gives $176,000.\n4. **\"You may deduct the $12,000\".** Replace it. The Email from Elena Voss shows neither spouse can join an employer plan, so Elena may deduct the premiums in computing AGI. That deduction does not reduce self-employment earnings.\n5. **\"You received no guaranteed payments\".** Replace it with $92,000. Tomas is a general partner, so the ordinary income share counts even without guaranteed payments: 40% × $230,000 = $92,000.\n6. **\"Your $6,000 guaranteed payment\".** Keep it. Priya is a limited partner, and this payment is for capital, not services.\n7. **\"The $18,000 of net rental\".** Keep it. Real estate rent without services to the tenant and interest are excluded, and both are separately stated.\n8. **\"Larchmont itself must also pay\".** Delete it. A partnership pays no employment tax on payments to partners.\n9. **\"Elena's $84,000 of guaranteed payments\".** Keep it. A guaranteed payment is not Elena's QBI, but Larchmont's deduction reduces everyone's QBI.",
+      "followups": [
+        "How would self-employment tax change if Priya managed?",
+        "Why does recapture stay out of self-employment earnings?",
+        "When may a partner deduct health insurance premiums?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00044.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Draft Schedule K Summary.** Check the guaranteed payment sentences against lines 4a to 4c. Use line 1 and its note for every self-employment figure, and decide how the router recapture is treated. Lines 2 and 5 support the sentence about other items. The distributions line plays no part in the memo.\n\n**Partnership Agreement Excerpt.** Paragraphs 1 and 3 show who is a general or limited partner and who works. Check the Tomas and Priya sentences against them. Paragraph 2 gives the profit shares. Paragraphs 4 and 5 show which payments are for services and which for capital.\n\n**Email from Elena Voss.** Use it for the premiums, and for whether an employer plan is open to Elena or a spouse. The lease facts test the rent sentence. Decide whether Tomas's college salary changes the figure from Larchmont.",
+      "followups": [
+        "What makes a payment a guaranteed payment?",
+        "Which partnership income is left out of self-employment earnings?",
+        "How do guaranteed payments affect qualified business income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-REG-00044.tbs-concept": 1,
+    "TBS-REG-00044.tbs-steps": 1,
+    "TBS-REG-00044.tbs-exhibits": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "TBS-REG-00009",
+  "hash": "1748d7ded224",
+  "answers": [
+    {
+      "id": "TBS-REG-00009.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A depreciation review checks each asset's convention, elections, and eligibility before the arithmetic.\n\n- **Mid-quarter.** It applies when more than 40% of the year's additions, other than buildings, go into service in the last quarter. Basis is measured after Section 179, before bonus.\n- **Same-year disposals.** They get no depreciation and do not count in that test.\n- **Year of sale.** An older asset keeps its convention and gets only part of a year.\n- **Related parties.** Property bought from a parent gets neither Section 179 nor bonus.\n- **Election out of bonus.** It covers a whole property class.\n\nSettle the convention first, since the rates depend on it. See [The Review, Step by Step](/reg/property-transactions/how-to-review-a-depreciation-schedule#how-to-review-a-depreciation-schedule).",
+      "followups": [
+        "How does the 40% test work?",
+        "How is depreciation figured in the year of sale?",
+        "What counts as a related party purchase?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00009.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Convention (C2).** Count the mowers after Section 179, the pickup, loader, and paving, but not the trailer: $226,000. The loader and paving, $170,000 or 75.2%, are fourth-quarter. That exceeds 40%, so choose Mid-quarter.\n2. **Excavator (C3).** It keeps half-year. Year of sale gets half: $52,000 × 17.49% × 50% = $4,547.\n3. **Mowers (C4).** With no bonus, apply the first-quarter rate to the $20,000 left after Section 179: $20,000 × 25% = $5,000.\n4. **Pickup (C5).** She bought it from her father, so only regular MACRS applies, at the second-quarter rate: $36,000 × 25% = $9,000.\n5. **Trailer (C6).** It was bought and sold in 2026, so enter 0.\n6. **Loader (C7).** She elected out of bonus for 7-year property, so use the fourth-quarter rate: $80,000 × 3.57% = $2,856.\n7. **Paving (C8).** It is 15-year land improvement, which the election does not cover. Take 100% bonus: $90,000.\n8. **Section 179 (C9).** Only the mowers qualify, because the pickup came from a related party. Enter their $40,000 election.",
+      "followups": [
+        "Why does the trailer get no depreciation at all?",
+        "Does the excavator switch to mid-quarter for 2026?",
+        "Why does the paving qualify for bonus depreciation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00009.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Draft Depreciation Schedule.** This gives each asset's date, cost, and class, and the draft figures you are checking. Use it as your starting list, but test the draft's convention and each deduction against the other two exhibits.\n\n**Notes from Client Meeting.** This decides almost every row. Check each asset for when it went into service, any sale, who sold it to Teresa, and her bonus and Section 179 choices. The business-income and dollar limits do not restrict anything.\n\n**MACRS Rates (Excerpt).** Pick the rate by the convention, the class, the recovery year, and for mid-quarter the quarter placed in service. Note that rates apply after Section 179 and bonus.",
+      "followups": [
+        "When does the mid-quarter convention apply?",
+        "Which property can take bonus depreciation?",
+        "What does an election out of bonus cover?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-REG-00009.tbs-concept": 1,
+    "TBS-REG-00009.tbs-steps": 1,
+    "TBS-REG-00009.tbs-exhibits": 1
+  }
+}

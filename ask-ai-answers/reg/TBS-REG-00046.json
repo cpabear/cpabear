@@ -1,0 +1,47 @@
+{
+  "question": "TBS-REG-00046",
+  "hash": "19dbd8b9a1ea",
+  "answers": [
+    {
+      "id": "TBS-REG-00046.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "An S corporation with old C corporation earnings and profits taxes a distribution in layers. The accumulated adjustments account (AAA) tracks S income that was already taxed to shareholders.\n\n- **First layer.** AAA comes out first. It is a tax-free return of basis, and any excess over basis is capital gain. A distribution cannot push AAA below zero.\n- **Second layer.** Accumulated E&P comes next. It is a dividend and does not reduce stock basis.\n- **Rest.** What remains reduces stock basis, and any excess over basis is capital gain.\n- **Tax-exempt income.** It raises basis but goes to the other adjustments account, not AAA.\n\nHere, build AAA first, then split the December distribution by share ownership. See [Distribution ordering when accumulated E&P exists](/reg/taxation-of-entities/s-corporation#distribution-ordering-when-accumulated-ep-exists).",
+      "followups": [
+        "Why is tax-exempt income kept out of AAA?",
+        "What does electing to distribute E&P first do?",
+        "When do nondeductible expenses reduce basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00046.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **AAA before the distribution (first table, B2).** The Equity Accounts Workpaper gives $20,000. From the Schedule K Summary, add $70,000 of income and $3,000 of interest, then subtract the $10,000 section 179 deduction and $1,000 of penalties: $82,000. Tax-exempt interest is left out.\n2. **Year-end AAA (B3).** AAA comes out first, and the $120,000 distribution is more than the $82,000 in it, so enter 0.\n3. **Year-end E&P (B4).** The Board Resolution distributes $120,000. The next $30,000 uses all the E&P, so enter 0. That leaves $8,000.\n4. **Gwen's dividend (second table, B2).** The E&P layer is a dividend, and Gwen owns 750 of the 1,000 shares: 75% × $30,000 = $22,500.\n5. **Gwen's capital gain (C2).** Basis is $40,000 + 75% × $79,000 income items = $99,250. The AAA share of $61,500 and the remaining $6,000 fit within it, so the gain is 0.\n6. **Gwen's stock basis (D2).** Subtract those two layers, then Gwen's $750 of penalties and $7,500 of section 179: $99,250 - $61,500 - $6,000 - $750 - $7,500 = $23,500.\n7. **Rafael's dividend (B3).** Rafael owns the other 250 shares, so Rafael's dividend from the E&P layer is 25% × $30,000 = $7,500.\n8. **Rafael's capital gain (C3).** Basis is $1,000 + 25% × $79,000 = $20,750. After the $20,500 AAA share, $250 is left. The last layer is $2,000, so the gain is $2,000 - $250 = $1,750.\n9. **Rafael's stock basis (D3).** The distribution takes it to 0. Basis cannot go lower, so the section 179 share waits until there is basis.",
+      "followups": [
+        "What happens to Rafael's suspended section 179 deduction?",
+        "Why does a dividend leave stock basis unchanged?",
+        "What would bypassing AAA do to these shareholders?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00046.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Schedule K Summary.** These lines move AAA and both shareholders' basis. For each line, decide whether it changes AAA, another account, or only basis, and how the section 179 deduction passes through. The salary is already deducted in ordinary business income, so do not subtract it again. You can skip gross receipts.\n\n**Equity Accounts Workpaper.** Take the opening AAA and E&P balances for the first table. Take each shareholder's shares and January 1 basis for the second. The note on lending tells you there is no debt basis to consider.\n\n**Board Resolution.** Use the total distributed and each shareholder's amount. Check whether the board elected to change the usual order of the layers.",
+      "followups": [
+        "What is the accumulated adjustments account?",
+        "How is a distribution taxed when E&P exists?",
+        "What goes into the other adjustments account?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-REG-00046.tbs-concept": 1,
+    "TBS-REG-00046.tbs-steps": 1,
+    "TBS-REG-00046.tbs-exhibits": 1
+  }
+}

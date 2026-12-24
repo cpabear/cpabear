@@ -1,0 +1,47 @@
+{
+  "question": "TBS-REG-00010",
+  "hash": "d277fe0c1be8",
+  "answers": [
+    {
+      "id": "TBS-REG-00010.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Costs paid around the start of a business are treated by what they are for.\n\n- **Organizational costs.** Costs of creating the corporation.\n- **Start-up costs.** Costs of investigating the business or getting it ready, that an operating business could deduct.\n- **First-year rule.** Each of those two types gets $5,000 up front, reduced dollar for dollar above $50,000. The rest is amortized over 180 months from the month business begins.\n- **Others.** Stock-selling costs are never deducted. Equipment is depreciated. Loan fees are amortized over the loan.\n\nSort each cost, then watch the date business began. See [Organizational and Start-Up Costs](/reg/property-transactions/determination-of-basis#organizational-and-start-up-costs).",
+      "followups": [
+        "When does a business begin?",
+        "Why are stock-selling costs never deducted?",
+        "What does the $5,000 phase-out do?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00010.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Legal fees (first table, B2).** Drafting the charter and bylaws is part of creating the corporation, so choose Organizational cost.\n2. **Market study and training wages (B3, B4).** The study investigates the business, and the training happens before opening. Choose Start-up cost for both.\n3. **Stock commissions (B5).** Costs of selling stock only reduce what the stock brings in. Choose Neither deductible nor amortizable.\n4. **Press and tanks (B6).** Equipment is recovered through depreciation, so choose Capitalized as part of the basis of a depreciable asset.\n5. **Loan fees (B7).** They pay for borrowing money, so choose Loan cost, amortized over the term of the loan.\n6. **Radio advertising (B8).** It was paid after business began on August 1. Choose Deductible as an ordinary business expense when incurred.\n7. **Organizational deduction (second table, B2).** The ledger's three organizing costs total $7,160. Deduct $5,000 now. Spread the other $2,160 over 180 months, which gives $60 for August to December. The total is $5,060.\n8. **Start-up deduction (B3).** Start-up costs total $50,900. The $5,000 allowance drops by the $900 above $50,000, to $4,100. The other $46,800 is $260 a month, or $1,300 for five months. The total is $5,400.\n9. **Loan cost amortization (B4).** Spread the $9,000 over the 60-month loan, which is $150 a month. September through December gives $600.\n10. **2027 start-up deduction (B5).** The first-year allowance is gone, so only amortization remains. A full year is $260 × 12 = $3,120.",
+      "followups": [
+        "Why is the press not a start-up cost?",
+        "Why does amortization start in August?",
+        "Why is October advertising deducted right away?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00010.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Company Facts.** The date business began splits pre-opening from operating costs and starts amortization. The incorporation date and the default-election rule also matter for the second table.\n\n**Cost Ledger (Excerpt).** This feeds both tables. For each entry, check its date and purpose: creating the corporation, getting the business ready, selling stock, buying equipment, borrowing, or running the business. The first table asks about only some entries, but the totals in the second also need others that belong in the same groups.",
+      "followups": [
+        "What are organizational costs?",
+        "What counts as a start-up cost?",
+        "Over how long are loan fees amortized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-REG-00010.tbs-concept": 1,
+    "TBS-REG-00010.tbs-steps": 1,
+    "TBS-REG-00010.tbs-exhibits": 1
+  }
+}

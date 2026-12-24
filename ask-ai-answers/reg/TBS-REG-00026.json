@@ -1,0 +1,47 @@
+{
+  "question": "TBS-REG-00026",
+  "hash": "e31757408432",
+  "answers": [
+    {
+      "id": "TBS-REG-00026.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Adjustments to income are deductions subtracted from gross income to reach AGI. You can take them even with the standard deduction.\n\n- **Educator expenses.** Unreimbursed classroom costs of an eligible teacher, up to the cap.\n- **HSA.** Spouses with family coverage share one limit. Employer contributions reduce it, and each spouse 55 or older may add a catch-up to their own HSA. An excess bears a 6% excise tax while it remains.\n- **Self-employment tax.** Half of it is an adjustment.\n- **Others.** An early withdrawal penalty is deductible in full. Student loan interest is capped at $2,500 and phases out with income.\n\nBuild each Ashgrove adjustment separately, then subtract the total from gross income. See [Adjustments to Gross Income](/reg/taxation-of-individuals/adjustments-and-deductions#adjustments-to-gross-income).",
+      "followups": [
+        "Who counts as an eligible educator?",
+        "How is self-employment tax computed?",
+        "Who can make an HSA catch-up contribution?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00026.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Educator (B2).** Mara works over 900 hours as a teacher. Subtract the reimbursement: $410 - $90 = $320, under the $350 cap.\n2. **HSA (B3).** Start with the family limit, subtract the school's contribution, and add Julian's catch-up: $8,750 - $2,000 + $1,000 = $7,750.\n3. **Self-employment tax (B4).** Schedule C profit is below the wage base. Apply 92.35%, then 15.3%: $66,500 × 92.35% × 15.3% = $9,396.\n4. **Half of the tax (B5).** Only one half of the self-employment tax is an adjustment to income: $9,396 × 50% = $4,698.\n5. **Penalty (B6).** The 1099-INT penalty of $180 is deductible in full.\n6. **Student loan (B7).** Julian paid $3,100 of interest, but the yearly deduction is capped at $2,500, so enter the cap.\n7. **AGI (B8).** Gross income is wages, profit, and interest: $71,800 + $66,500 + $1,150 = $139,450. Adjustments total $320 + $7,750 + $4,698 + $180 + $2,500 = $15,448. AGI is $139,450 - $15,448 = $124,002. Union dues are not deductible.\n8. **Employer HSA money (B2, second table).** It was already left out of wages, so it is excluded and not deducted again.\n9. **Excess contribution (B3).** Julian put in $7,900, more than $7,750. The excess bears the 6% excise tax each year unless it and its earnings are withdrawn by the return's due date.",
+      "followups": [
+        "When does the 20% HSA additional tax apply?",
+        "Why aren't union dues deductible?",
+        "Why is the whole early withdrawal penalty deductible?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00026.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Information Returns.** Use wages and interest income for AGI. Use the penalty and student loan interest for their rows. For the HSA rows, use the W-2 code W entry and each 5498-SA total. Decide whether the code DD coverage cost matters.\n\n**Schedule C Summary.** Use the net profit for Julian's self-employment tax and for gross income in AGI. The expense lines are already netted into it, so do not subtract them again.\n\n**Email from Mara Ashgrove.** Item 1 gives the facts for educator expenses. Item 2 gives coverage type, ages, contributions, and how the spouses divide the limit. Item 3 supports the student loan deduction. For item 4, decide whether union dues can be deducted.",
+      "followups": [
+        "Can adjustments be claimed with the standard deduction?",
+        "How do spouses share a family HSA limit?",
+        "Which student loan interest is deductible?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-REG-00026.tbs-concept": 1,
+    "TBS-REG-00026.tbs-steps": 1,
+    "TBS-REG-00026.tbs-exhibits": 1
+  }
+}

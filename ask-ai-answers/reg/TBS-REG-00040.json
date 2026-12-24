@@ -1,0 +1,47 @@
+{
+  "question": "TBS-REG-00040",
+  "hash": "fad42389fbd4",
+  "answers": [
+    {
+      "id": "TBS-REG-00040.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A corporation's capital losses and operating losses carry over under different rules, so track each by the year it arose.\n\n- **Capital losses.** They offset only capital gains, carry back 3 years and forward 5, and are used oldest first. A carried loss is treated as short-term.\n- **Old NOLs.** Losses from before 2018 are deducted in full and expire.\n- **Newer NOLs.** Losses from years beginning after 2017 carry forward indefinitely, usually with no carryback. The deduction is limited to 80% of taxable income after any older NOLs.\n\nBrannock applies the capital loss rules first, then the NOLs. See [Net operating losses](/reg/taxation-of-entities/c-corporation#net-operating-losses).",
+      "followups": [
+        "How does an individual's capital loss carryover differ?",
+        "Which NOLs can still be carried back?",
+        "Why is the oldest capital loss used first?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00040.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **2021 capital loss (B2 of the first table).** The 2026 Results give a net capital gain of $10,000 - $4,000 = $6,000. The oldest loss uses it: $9,000 - $6,000 = $3,000 expires, since 2026 is year five.\n2. **Capital loss to 2027 (B3).** No gain is left for the 2024 loss, so carry forward $12,000.\n3. **Taxable income before the NOL (B4).** The carryover wipes out the $6,000 gain, leaving operating income of $230,000.\n4. **NOL deduction (B5).** Take the 2017 loss of $40,000 in full. Then limit the 2025 loss to 80% × ($230,000 - $40,000) = $152,000. The total is $192,000.\n5. **Taxable income (B6).** Subtract the NOL deduction from taxable income before it: $230,000 - $192,000 = $38,000.\n6. **NOL to 2027 (B7).** The part of the 2025 loss not used in 2026 carries forward: $310,000 - $152,000 = $158,000.\n7. **2024 loss deadline (B2 of the second table).** A corporate capital loss carries forward five years, so the 2024 loss can last be used in 2029.\n8. **Character (B3).** A corporate carryover is short-term, so choose short-term capital loss.\n9. **2025 NOL period (B4).** This loss arose after 2017, so it has no expiry date: choose forward indefinitely.",
+      "followups": [
+        "What would the deduction be without the older NOL?",
+        "Can a corporation deduct net capital losses against ordinary income?",
+        "Does the 2027 expectation change any carryover?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00040.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Carryover Schedule from the 2025 Return.** Use each loss's year and remaining balance. The year tells you which rules and time limit apply. The order matters when using them. The note on past capital gains shows what happened to earlier carryback and carryforward years.\n\n**2026 Results.** Use operating income for the NOL computation. Combine the land gain and stock loss to see what capital gain is available. Note the holding periods, then decide whether they change the netting for a corporation. The note on 2027 income changes no answer.",
+      "followups": [
+        "How long can a corporation carry a capital loss?",
+        "What limits the NOL deduction?",
+        "How are capital gains and losses netted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-REG-00040.tbs-concept": 1,
+    "TBS-REG-00040.tbs-steps": 1,
+    "TBS-REG-00040.tbs-exhibits": 1
+  }
+}

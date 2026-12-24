@@ -1,0 +1,47 @@
+{
+  "question": "TBS-REG-00022",
+  "hash": "f13bd916197e",
+  "answers": [
+    {
+      "id": "TBS-REG-00022.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Tax basis is recovered over a period and method that depend on the type of asset.\n\n- **Buying a business.** Under the residual method, identifiable assets take their fair market values. The rest of the price is goodwill.\n- **Section 197 intangibles.** Goodwill, customer lists, trade names, and covenants made with a business purchase are amortized over 15 years, whatever their contract term or book treatment. Count from the month of acquisition.\n- **Buildings.** Use straight-line with the mid-month convention: 27.5 years for residential rental property, 39 years for nonresidential. A building is residential if dwelling units give at least 80% of its gross rent. Land is not depreciated.\n\nTallgrass bought a business and a mixed-use building and sold a store, so classify each asset first. See [Section 197 Intangibles](/reg/property-transactions/cost-recovery-depreciation-and-amortization#section-197-intangibles).",
+      "followups": [
+        "Why is goodwill amortized for tax but not for books?",
+        "How does the mid-month convention work?",
+        "When is a mixed-use building residential rental property?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00022.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Goodwill basis (B2).** The agreement's price is $3,000,000, and the appraised assets total $2,550,000. The excess is goodwill: $3,000,000 - $2,550,000 = $450,000.\n2. **Intangibles (B3 to B6).** Each is a Section 197 intangible, amortized over 180 months. April through December gives 9 months. The customer list is $270,000 ÷ 180 × 9 = $13,500. The covenant is $120,000 ÷ 180 × 9 = $6,000, despite its 4-year term. The trade name is $90,000 ÷ 180 × 9 = $4,500. Goodwill is $450,000 ÷ 180 × 9 = $22,500.\n3. **Acquired building (B7).** It is 39-year property. An April start gives 8.5 months under the mid-month convention: $1,170,000 ÷ 39 × 8.5 ÷ 12 = $21,250.\n4. **Fenwick Street building (B8).** The Controller's Memo shows apartment rent of $68,000 out of $80,000, or 85%. That passes the 80% test, so the whole building uses 27.5 years. Remove the land: $1,650,000 - $275,000 = $1,375,000. A July start gives 5.5 months: $1,375,000 ÷ 27.5 × 5.5 ÷ 12 = $22,917.\n5. **Ridge Road store (B9).** A September sale counts as mid-September, so 2026 gets 8.5 months. Use the building cost only: $702,000 ÷ 39 × 8.5 ÷ 12 = $12,750.",
+      "followups": [
+        "Why do the seller's bases not affect Tallgrass?",
+        "What if apartment rent were under 80%?",
+        "Does the Ridge Road sale price change its depreciation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00022.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Asset Purchase Agreement (Excerpt).** Take the closing date, which starts depreciation and amortization, and the cash price for the residual method. The covenant's term is in clause 4; decide whether it sets the amortization period.\n\n**Appraisal Summary.** Use the fair market values to find the goodwill and as the bases of the intangibles and building. Decide whether the seller's adjusted basis column matters to Tallgrass.\n\n**Controller's Memo on Real Property.** For Fenwick Street, use the purchase date, price, land allocation, and both rent figures to classify and depreciate the building. For Ridge Road, use the service date, building cost, and sale date. Decide what the land figure and sale price affect. Item 3 is book treatment only; check whether tax follows it.",
+      "followups": [
+        "What is the residual method of allocating a purchase price?",
+        "Which intangibles fall under Section 197?",
+        "How do I classify a building for depreciation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-REG-00022.tbs-concept": 1,
+    "TBS-REG-00022.tbs-steps": 1,
+    "TBS-REG-00022.tbs-exhibits": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "TBS-REG-00017",
+  "hash": "e772688601ac",
+  "answers": [
+    {
+      "id": "TBS-REG-00017.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A surety promises to pay if the debtor does not. The surety can use some defenses, but not the debtor's personal ones.\n\n- **Still liable.** The debtor's bankruptcy, no notice to the surety, or the debtor's fraud unknown to the creditor.\n- **Released.** The creditor's fraud, or a material change to the debt without an unpaid surety's consent.\n- **Reduced.** Releasing collateral without consent cuts liability by the collateral's value.\n- **Co-sureties.** They share a loss in proportion to their limits. Releasing one without the others' consent cuts their liability by that one's share.\n\nApply these to Westbrook's loans one at a time, starting with what the bank did. See [The Surety's Defenses](/reg/business-law/debtor-creditor-relationships#the-suretys-defenses).",
+      "followups": [
+        "What is a surety's right of subrogation?",
+        "How is contribution among co-sureties figured?",
+        "How does a surety differ from a guarantor of collection?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00017.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "The first table:\n\n1. **Halberd collection (B2).** The limits total $720,000, so Corwin's share is $120,000 ÷ $720,000, or one sixth, of $300,000: $50,000. Releasing her without consent leaves Ames and Baird $300,000 - $50,000 = $250,000.\n2. **Contribution (B3).** Baird's share of the $300,000 is $240,000 ÷ $720,000, or one third: $100,000. Ames recovers that.\n3. **Sloane (B4).** The bank gave up the $20,000 truck without consent, so the most is $60,000 - $20,000 = $40,000.\n\nThe second table:\n\n4. **Kemp (B2).** The debtor's bankruptcy is the risk a surety takes, so Kemp remains liable for the full debt.\n5. **Ortega (B3).** The bank need not give notice or sue Fenn first, so she remains liable.\n6. **Pryor (B4).** A higher rate and longer term are material, and Pryor was unpaid. Pryor is released.\n7. **Quinn (B5).** The bank's own officer lied to get the signature, so Quinn is released.\n8. **Reyes (B6).** The bank did not know of the owner's lie, so Reyes remains liable.\n9. **Sloane (B7).** The released collateral reduces, but does not end, the obligation.",
+      "followups": [
+        "What if Ames and Baird had consented to the release?",
+        "Would a paid surety be released by Pryor's changes?",
+        "What can Reyes do after paying the bank?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00017.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Suretyship Agreement.** Note each surety's maximum and that the bank may demand payment from any of them once Halberd defaults. The limits set each one's share, which you need for the Halberd amounts.\n\n**Loan Officer's Memo.** For Halberd, note the principal owed, who was released, and whether the others were asked. For Jett, note the loan, the truck's value, and whether Sloane consented. These facts also matter for Sloane's row in the second table. For the other five loans, note that each surety guaranteed the full loan and was not paid. Halberd's lack of assets is why the bank looks to the sureties.",
+      "followups": [
+        "Which defenses can a surety use?",
+        "How do co-sureties share a loss?",
+        "What happens when a creditor releases collateral?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-REG-00017.tbs-concept": 1,
+    "TBS-REG-00017.tbs-steps": 1,
+    "TBS-REG-00017.tbs-exhibits": 1
+  }
+}

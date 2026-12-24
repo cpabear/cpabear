@@ -1,0 +1,47 @@
+{
+  "question": "TBS-REG-00056",
+  "hash": "2216f3d62709",
+  "answers": [
+    {
+      "id": "TBS-REG-00056.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A partnership's items pass through to the partner, and each keeps its character. Items that the partner must limit or tax differently are stated separately.\n\n- **Ordinary income and guaranteed payments.** Both go on Schedule E, and for a general partner both count for self-employment tax.\n- **Separately stated items.** Capital gains, dividends, interest, Section 179, and contributions each go to their own forms, where the partner's own limits apply.\n- **Tax-exempt interest.** It is reported but not taxed, and it raises basis.\n- **Distributions.** They reduce basis and produce gain only if cash exceeds basis.\n\nGideon's K-1 items are each placed by these rules, then used to build AGI. See [Why Items Are Separately Stated](/reg/taxation-of-individuals/pass-through-entity-reporting#why-items-are-separately-stated).",
+      "followups": [
+        "How does a partner's basis change during the year?",
+        "Why are guaranteed payments subject to self-employment tax?",
+        "What limits apply to Section 179 at the partner level?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00056.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Capital gain (first table, B2).** Capital gains keep their character and go to Schedule D.\n2. **Section 179 (B3).** Its limits apply again to Gideon, so use Form 4562, then Schedule E.\n3. **Contributions (B4).** Gideon itemizes, so the gift goes on Schedule A.\n4. **Tax-exempt interest (B5).** Report it on Form 1040, line 2a, though it is not taxed.\n5. **Distributions (B6).** The $70,000 is well under the $205,000 starting basis, so it is not reported as income.\n6. **Schedule E income (second table, B2).** Add ordinary income and guaranteed payments, then subtract Section 179: $96,000 + $60,000 - $14,000 = $142,000.\n7. **Self-employment earnings (B3).** Reduce the box 14 amount by Section 179, $156,000 - $14,000 = $142,000, then apply the factor: $142,000 × 92.35% = $131,137.\n8. **Self-employment tax (B4).** Earnings are under the $184,500 wage base, so the full rate applies: $131,137 × 15.3% = $20,064.\n9. **AGI (B5).** Add Schedule E income, interest, ordinary dividends, and capital gain: $142,000 + $1,832 + $2,400 + $5,600 = $151,832. Subtract half the self-employment tax: $151,832 - $10,032 = $141,800. Qualified dividends are already in the ordinary dividends.\n10. **Charity (B6).** Only gifts above 0.5% of AGI count. The floor is $141,800 × 0.5% = $709, so deduct $3,000 - $709 = $2,291.",
+      "followups": [
+        "Why are qualified dividends not added separately?",
+        "When would a distribution cause a gain?",
+        "When does the additional Medicare tax apply?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00056.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Schedule K-1 (Form 1065).** Each box is an item to place or compute. The box numbers match the first table, and boxes 1, 4a, 12, and 14 feed the amounts in the second.\n\n**Partner's Instructions (Excerpt).** Use it for where guaranteed payments, Section 179, and distributions go, and for the adjustment before Schedule SE.\n\n**Notes from Client Meeting.** The participation fact and filing status set the treatment of the income. Use the starting basis for the distributions, the wage base for self-employment tax, and the plan to itemize for Schedule A. The Section 179 limit matters only to check that the deduction is allowed. You can skip the possible 2027 sale, and the state tax and mortgage interest, which no amount asked for uses.",
+      "followups": [
+        "What does material participation change for a partner?",
+        "How is self-employment tax computed for a general partner?",
+        "What floor applies to charitable deductions in 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-REG-00056.tbs-concept": 1,
+    "TBS-REG-00056.tbs-steps": 1,
+    "TBS-REG-00056.tbs-exhibits": 1
+  }
+}

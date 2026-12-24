@@ -1,0 +1,47 @@
+{
+  "question": "TBS-REG-00051",
+  "hash": "76be0688fe30",
+  "answers": [
+    {
+      "id": "TBS-REG-00051.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Each regulator can take away only what it grants or governs. Ask who issued the license, registration, privilege, or membership at stake.\n\n- **State boards.** Only the issuing board can suspend or revoke a license. A board can also discipline a CPA who practices in its state under the practice privilege, and can stop a non-licensee from using the CPA title.\n- **IRS Office of Professional Responsibility.** It enforces Circular 230 against people who practice before the IRS.\n- **SEC and PCAOB.** The SEC can bar an accountant from practicing before it. The PCAOB can revoke a firm's registration to audit issuers.\n- **AICPA and state societies.** These voluntary groups can act only on their members' membership.\n\nIn the firm's log, one person may answer to several bodies, so test each action separately. See [How State Boards Fit With Other Regulators](/reg/ethics-and-federal-tax-procedures/licensing-and-disciplinary-systems#how-state-boards-fit-with-other-regulators).",
+      "followups": [
+        "What grounds can a state board use to discipline a CPA?",
+        "What process does a licensee get before being sanctioned?",
+        "How does the practice privilege work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00051.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Lena's license (first table, B2).** Only the board that issued a license can revoke it, and Lena's is from State M. A felony conviction is a ground after notice and a hearing. Select the State M Board of Accountancy.\n2. **Lena's disbarment (B3).** Disbarment from IRS practice comes under Circular 230, so select the IRS Office of Professional Responsibility.\n3. **Tomas (B4).** Using State N's privilege means consenting to its board's jurisdiction. State M issued his license, so it can act too. Select both boards.\n4. **Ana's SEC bar (B5).** The privilege of practicing before the SEC is the SEC's to deny, so select SEC.\n5. **Firm registration (B6).** Registration to audit issuers is with the PCAOB, which can revoke it. Select PCAOB.\n6. **Owen (B7).** Passing the exam does not allow use of the title. A board can ask a court to stop even a non-licensee. Select the State M board.\n7. **Priya (B8).** The licensing board sets CPE and renews licenses. Select the State M board.\n8. **Kenji's expulsion (B9).** Only the AICPA can expel its own member, so select AICPA.\n9. **Ana's move (second table, B2).** The privilege covers states other than your principal place of business. Once that is State N, she needs a State N license, usually by reciprocity, without retaking the CPA Exam.\n10. **Kenji's license (B3).** The AICPA is voluntary and has no power over licenses. Kenji's license continues, but the State M board could open its own investigation.",
+      "followups": [
+        "Why can State N discipline a CPA it never licensed?",
+        "What can a board do to a non-licensee?",
+        "What is reciprocity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00051.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Regulatory Matters Log.** Each row supplies the facts for one action in the first table. Note who did what, for which kind of client, and under what authority. For Owen, note how he describes himself and what he still lacks. You can skip the audit fee and Lena's sentencing date.\n\n**Licensing and Membership Records.** Use this to see which state issued each license and who belongs to which voluntary group. The note below the table matters for Tomas's privilege and the firm's registration. The peer review rating changes no answer.\n\n**Email from Managing Partner.** This gives the two questions for the second table. For Ana, focus on where her principal place of business will be. For Kenji, ask whether the AICPA has any power over a state license.",
+      "followups": [
+        "What is a principal place of business for a CPA?",
+        "How does AICPA membership differ from a CPA license?",
+        "What does PCAOB registration require of a firm?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-REG-00051.tbs-concept": 1,
+    "TBS-REG-00051.tbs-steps": 1,
+    "TBS-REG-00051.tbs-exhibits": 1
+  }
+}

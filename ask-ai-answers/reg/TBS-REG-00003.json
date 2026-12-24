@@ -1,0 +1,47 @@
+{
+  "question": "TBS-REG-00003",
+  "hash": "95ce03612fb9",
+  "answers": [
+    {
+      "id": "TBS-REG-00003.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Late filing, late payment, and an understated return are three separate penalties, each with its own base.\n\n- **Failure to file.** 5% a month, or part of a month, on tax unpaid at the due date. It is reduced by the failure-to-pay penalty for the same months, and has a minimum when very late.\n- **Failure to pay.** 0.5% a month, or part, on the unpaid balance. A filing extension does not extend the time to pay.\n- **Substantial understatement.** 20% on the underpayment. For individuals, the understatement must exceed the greater of 10% of the correct tax or $5,000. It is 5% for those claiming the qualified business income deduction. Adequately disclosed items with a reasonable basis drop out.\n\nHolt and Ferro raise the first two, and Vance the third. See [Taxpayer Penalties](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#taxpayer-penalties).",
+      "followups": [
+        "How much extension time does Form 4868 give?",
+        "What counts as reasonable cause for filing late?",
+        "What is adequate disclosure of a return position?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00003.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Holt, failure to pay (C2).** From Filing and Payment Records, the balance unpaid at April 15 is $62,000 - $24,000 - $8,000 = $30,000. It accrues 0.5% a month, or $150, for months 1 to 4: 4 × $150 = $600. The August $10,000 payment lowers it to $20,000 for months 5 to 7, through October 20: 3 × $100 = $300. Total $900.\n2. **Holt, failure to file (C3).** Filing on August 3 is 3 months and 19 days late, which counts as 4 months. The penalty is 5% × 4 × $30,000 = $6,000. Subtract the $600 failure-to-pay penalty for those months: $5,400.\n3. **Ferro, failure to file (C4).** Form 4868 moved the deadline to October 15, and she filed September 2. Enter 0.\n4. **Ferro, failure to pay (C5).** The extension did not extend payment. The $10,000 balance is 12.5% of $80,000, over the 10% limit for presumed reasonable cause. April 15 to September 2 counts as 5 months: 0.5% × 5 × $10,000 = $250.\n5. **Vance, understatement (C6).** From the Examination Report Summary, the understatement is $104,000 - $93,000 = $11,000. Remove the disclosed $2,600 settlement item: $8,400.\n6. **Vance, threshold (C7).** Vance claimed the qualified business income deduction, so use 5%: 5% × $104,000 = $5,200, which exceeds $5,000.\n7. **Vance, penalty (C8).** $8,400 exceeds $5,200, so the 20% applies to all of it: 20% × $8,400 = $1,680.",
+      "followups": [
+        "Why are the two monthly penalties netted?",
+        "When is reasonable cause presumed during an extension?",
+        "Why does the QBI deduction lower the threshold?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00003.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Filing and Payment Records.** This feeds the four Holt and Ferro rows. For each, note whether Form 4868 was filed and when the return was filed. Find the tax shown and the amounts paid by April 15, then the dates of later payments. For Ferro, compare the balance paid with the return with the tax shown. Adjusted gross income does not matter. The line below the table rules out reasonable cause, installment agreements, and levy notices.\n\n**Examination Report Summary.** This is for the three Vance rows. Note the tax shown and the correct tax. For each adjustment, check disclosure and support to decide whether it counts. The note about the qualified business income deduction affects the threshold. The minimum failure-to-file penalty belongs to the late-filing rows.",
+      "followups": [
+        "How is a part of a month counted?",
+        "What makes an understatement substantial for an individual?",
+        "Does an extension to file extend the time to pay?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-REG-00003.tbs-concept": 1,
+    "TBS-REG-00003.tbs-steps": 1,
+    "TBS-REG-00003.tbs-exhibits": 1
+  }
+}

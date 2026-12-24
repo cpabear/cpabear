@@ -1,0 +1,47 @@
+{
+  "question": "TBS-REG-00039",
+  "hash": "e3b9d1452c87",
+  "answers": [
+    {
+      "id": "TBS-REG-00039.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A corporate distribution is a dividend only to the extent of earnings and profits (E&P), a tax measure of what the corporation can pay from earnings.\n\n- **Current E&P.** It is spread over all of the year's distributions in proportion to their amounts.\n- **Accumulated E&P.** It then covers the rest, in date order.\n- **Beyond E&P.** The excess first reduces stock basis, and any amount past basis is capital gain.\n- **The corporation.** It deducts no dividends, and distributions never push E&P into a deficit.\n\nSo compute the dividend part of each Halvorsen payment first, then split it among that date's shareholders. See [Distributions](/reg/taxation-of-entities/c-corporation#distributions).",
+      "followups": [
+        "What increases or decreases earnings and profits?",
+        "How is a distribution of property treated?",
+        "Does a dividend ever reduce stock basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00039.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **\"Because the distributions exceed current E&P.\"** The Research Note allocates $80,000 pro rata: $80,000 × $60,000 ÷ $160,000 = $30,000 to March and $50,000 to October. Keep the original text.\n2. **\"Accumulated E&P is also allocated.\"** It goes in date order instead. March needs $30,000 more, so October gets the remaining $6,000. Choose the date-order revision.\n3. **Ben, \"$17,400 is a dividend.\"** March is $60,000 of E&P on a $60,000 payment, so all $24,000 is a dividend. His later sale changes nothing.\n4. **Ana, \"Her dividends total $69,600.\"** She gets 60% of each dividend amount: $36,000 + 60% × $56,000 = $69,600. Keep the original text.\n5. **Ana, \"The remaining $26,400.\"** It first reduces her $15,000 basis to zero. The other $11,400 is long-term gain, since she has held the stock since 2011. Choose that revision.\n6. **Cora, \"$22,400 is a dividend.\"** Her 40% of $56,000 is $22,400. The other $17,600 reduces her basis to $192,400. Keep the original text.\n7. **\"Halvorsen may deduct the $116,000.\"** A corporation cannot deduct its own dividends, so delete the text.\n8. **\"Because its distributions exceeded its E&P.\"** E&P falls only by the dividends paid, so the year-end balance is $36,000 + $80,000 - $116,000 = $0. Choose the revision showing $0.",
+      "followups": [
+        "What if current E&P had been negative?",
+        "Why does Ben's later sale not matter?",
+        "Does the corporation's E&P ever go negative?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00039.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Stock Records.** Use each shareholder's shares, acquisition date, and basis. Ownership on each payment date matters for splitting the distributions, and basis matters for any part that is not a dividend. Basis is shown before 2026 distributions.\n\n**Distributions and E&P.** Take the payment dates, amounts, and recipients from the first table. Use the two E&P balances to test how much of each payment is a dividend and what E&P remains for 2027.\n\n**Research Note.** Check the passages on allocation against its three points, especially how current and accumulated E&P are each applied. It does not cover basis, the corporation's deduction, or the year-end E&P balance, so judge those passages by the general distribution rules.",
+      "followups": [
+        "How is current E&P allocated among distributions?",
+        "What happens to a distribution exceeding E&P?",
+        "Can a corporation deduct the dividends it pays?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-REG-00039.tbs-concept": 1,
+    "TBS-REG-00039.tbs-steps": 1,
+    "TBS-REG-00039.tbs-exhibits": 1
+  }
+}

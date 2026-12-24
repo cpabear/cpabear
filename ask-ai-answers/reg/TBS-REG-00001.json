@@ -1,0 +1,47 @@
+{
+  "question": "TBS-REG-00001",
+  "hash": "8f797a04376d",
+  "answers": [
+    {
+      "id": "TBS-REG-00001.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Circular 230 governs practice before the IRS. It makes some actions duties, bans others, and leaves the rest to the practitioner's choice.\n\n- **Client's error.** A practitioner who knows of an error or omission on a return must promptly tell the client, with its consequences.\n- **Fees and checks.** Contingent fees are barred except in limited cases, a published fee binds for a time, and a client's federal refund check may not be negotiated.\n- **Conflicts.** Adverse clients may both be represented only under set conditions.\n- **Records and advice.** Client records go back on request. Clients must hear of likely penalties. Client information may generally be relied on in good faith.\n\nEach proposal here turns on one of these, often on an exception. See [Duties of Every Practitioner](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#duties-of-every-practitioner).",
+      "followups": [
+        "When may a practitioner charge a contingent fee?",
+        "What makes a conflict of interest under Circular 230?",
+        "Which records must a practitioner return to a client?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00001.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Cardale (B2).** The firm knows of the $46,000 omission from the 2025 return. It must promptly tell the client, even though another firm prepared that return. Answer: Required.\n2. **Halberd (B3).** A contingent fee is allowed for an IRS examination of an original return, which is what Halberd's 2024 return is. Nothing requires such a fee. Answer: Permitted, but not required.\n3. **Sayers (B4).** Innocent spouse relief for Noor is directly adverse to Elliot. The managing partner's email shows competent representation and no legal bar, so the remaining condition is consent. Answer: Permitted only with each affected client's informed consent, confirmed in writing.\n4. **Wren (B5).** A practitioner may not negotiate a client's refund check or deposit it into a firm-controlled account, including a trust account. Answer: Prohibited.\n5. **Odom (B6).** The advertised $275 binds for 30 days after the last publication on March 4. Priscilla engaged the firm on March 22, so charging $325 is Prohibited.\n6. **Fenwick's records (B7).** The client's own records must be returned on request, even during a fee dispute, and state law gives no exception here. Answer: Prohibited.\n7. **Fenwick's 2026 return (B8).** A return the firm prepared and withholds until its fee is paid is not a client record. Holding it is Permitted, but not required.\n8. **Ruxton (B9).** A practitioner advising on a position must tell the client of likely penalties and how disclosure can avoid them. Answer: Required.\n9. **Barrow (B10).** A practitioner may rely in good faith on client information that does not look incorrect, inconsistent, or incomplete. Skipping the invoices is Permitted, but not required.",
+      "followups": [
+        "Must the firm tell the IRS about Cardale's omission?",
+        "When must the Sayers' consent be confirmed in writing?",
+        "Why is a client trust account treated as the firm's account?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00001.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Email from Managing Partner.** All nine responses come from its eight proposals. In each, find the detail that could trigger an exception: who prepared the 2025 return (Cardale), what stage Halberd's return is at, who is adverse to whom (the Sayers), where Tobias's check would go, which items Fenwick wants and what state law says, and what Theo's schedule looks like. Proposal 7 needs the level of support for Ruxton's deduction.\n\n**Newspaper Advertisement.** This is for Priscilla Odom's row. Find the fee for her service, the last date the advertisement ran, and compare that date with when she engaged the firm in the email. The other fees do not matter.",
+      "followups": [
+        "How long does an advertised fee bind a practitioner?",
+        "May a practitioner rely on a client's figures without checking?",
+        "What must a practitioner do on learning of an omission?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-REG-00001.tbs-concept": 1,
+    "TBS-REG-00001.tbs-steps": 1,
+    "TBS-REG-00001.tbs-exhibits": 1
+  }
+}

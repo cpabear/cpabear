@@ -1,0 +1,47 @@
+{
+  "question": "TBS-REG-00006",
+  "hash": "f3544774d92a",
+  "answers": [
+    {
+      "id": "TBS-REG-00006.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "How far an accountant's negligence liability reaches depends on who the claimant is, what the accountant knew, and which test the state follows.\n\n- **Ultramares.** Only parties in privity or near privity, such as a known party relying for a known purpose.\n- **Restatement.** Also members of a limited group the accountant knew would rely, even if unnamed.\n- **Foreseeable users.** Anyone whose reliance was reasonably foreseeable.\n\nEvery claimant also needs reliance and causation. Fraud reaches any third party who reasonably relied and was harmed. The client may recover the loss a breach or negligence caused, reduced here by its own share of fault.\n\nSort the claimants by what the firm knew about each. See [Liability to Third Parties](/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#liability-to-third-parties).",
+      "followups": [
+        "What is near privity?",
+        "What must a client prove to show negligence?",
+        "How does contributory negligence differ from comparative negligence?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00006.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Calder (B2).** The Engagement Letter names Calder and its loan purpose, so it is in near privity. It can recover in a state following any of the three approaches.\n2. **Westfall (B3).** The firm knew leasing companies would get the return, but not which one. It can recover only in a state following the Restatement or the foreseeable users approach.\n3. **Harlan (B4).** The firm never knew suppliers would see the return, though such reliance is foreseeable. Recovery is only possible in a foreseeable users state.\n4. **Pinecrest (B5).** It never saw the return, so it did not rely on it or lose money because of it. It can recover in no state.\n5. **Harlan, if the partner knew (B6).** Knowingly reporting overstated receipts is fraud, and the three approaches limit only negligence. It can recover in a state following any of the three approaches.\n6. **Late filing (second table, B2).** The delay caused the penalties in the IRS Notice: $5,760 + $640 = $6,400. The tax and the fee were owed anyway.\n7. **Missed election (second table, B3).** The firm's negligence cost $48,000 of extra tax. Ridgeline was 30% at fault, so it recovers $48,000 × 70% = $33,600.",
+      "followups": [
+        "Why doesn't the tax count as Ridgeline's damages?",
+        "Would contributory negligence change the election claim?",
+        "What defenses could the firm raise against Harlan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00006.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Engagement Letter (Excerpt).** This is for the third-party rows. Note whom Ridgeline said would receive the 2025 return, why, and whether each recipient was named. It also shows the fee and the filing deadline the firm promised, which matter for the late-filing claim.\n\n**Memo from General Counsel.** For each claimant, check whether it saw and relied on the return, what the firm knew about it, and whether the firm's error caused its loss. For Ridgeline's claims, find what each delay or omission cost and any fault assigned to Ridgeline. The state's negligence rule is at the end.\n\n**IRS Notice (Summary).** This is for the late-filing claim. Decide which amounts the firm's delay caused and which Ridgeline would have paid anyway.",
+      "followups": [
+        "Which third parties can sue under the Restatement approach?",
+        "What damages does a breach of contract allow?",
+        "Does fraud change who can sue an accountant?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-REG-00006.tbs-concept": 1,
+    "TBS-REG-00006.tbs-steps": 1,
+    "TBS-REG-00006.tbs-exhibits": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "TBS-REG-00018",
+  "hash": "74c3e8a44835",
+  "answers": [
+    {
+      "id": "TBS-REG-00018.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Under Article 9, priority among secured parties depends mostly on who perfected, when, and on what kind of collateral.\n\n- **Classification.** The debtor's use decides it: goods held for sale are inventory, goods used in business are equipment, and household goods are consumer goods.\n- **Basic priority.** A perfected interest beats an unperfected one.\n- **Purchase money in equipment.** It wins if perfected within 20 days after delivery.\n- **Purchase money in inventory.** It wins only if perfected by delivery and the earlier filer was notified.\n- **Buyers.** Some buyers take free of a security interest.\n\nClassify each item in Pemberton's case first, because the priority rule depends on it. See [Priority](/reg/business-law/debtor-creditor-relationships#priority).",
+      "followups": [
+        "What is a purchase money security interest?",
+        "How can a security interest be perfected?",
+        "When does a buyer take free of a security interest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00018.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "The first table, classified by each owner's use:\n\n1. **Desks (B2).** Pemberton held them for sale, so they are inventory.\n2. **Copier (B3).** Pemberton uses it in its office, so it is equipment.\n3. **Okafor's desk (B4).** She bought it for home use, so it is consumer goods.\n\nThe second table:\n\n4. **Ridgeway desks (B2).** Ridgeway filed on April 25 and First Harbor got notice on April 28, both before May 3 delivery. Ridgeway Furniture Mfg. has priority.\n5. **Copier (B3).** Ventro filed on June 20, within 20 days of June 5, so Ventro Business Machines has priority.\n6. **Forklift (B4).** Delmar never filed, so perfected First Harbor Bank wins.\n7. **Brandt's desk (B5).** Okafor bought from Pemberton in the ordinary course, free of First Harbor's lien. Brandt, a consumer buying without knowledge, beats Pemberton's unfiled interest. He takes free of every security interest.\n\nThe third table, from the Controller's Notes:\n\n8. **Copier proceeds (B2).** Sale costs come first, then Ventro's debt. First Harbor, which sent a signed demand, gets the rest: $16,500 - $1,200 - $14,000 = $1,300.\n9. **Desk deficiency (B3).** The sale netted $15,000 - $1,000 = $14,000 after Ridgeway's costs. Pemberton still owes the rest of the debt: $19,500 - $14,000 = $5,500.",
+      "followups": [
+        "What if Ridgeway's notice had arrived after delivery?",
+        "Why did Pemberton's interest in Okafor's desk need no filing?",
+        "What if the copier sale had left no surplus?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00018.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Secured Parties Summary.** For each lender or seller, note what its security agreement covers, whether and when it filed, and when goods were delivered. Look for after-acquired property wording. The note below the table gives the date First Harbor received Ridgeway's notice.\n\n**Controller's Notes.** The first four points show how each item is used, which classifies it. The Okafor point drives the desk rows: note her purpose, the missing filing, and what Brandt knew. The default balances and the two repossession sales supply the amounts in the third table. Check who sent a demand for leftover proceeds, and when.",
+      "followups": [
+        "How does Article 9 classify collateral?",
+        "Which perfected interest has priority?",
+        "How are repossession sale proceeds applied?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-REG-00018.tbs-concept": 1,
+    "TBS-REG-00018.tbs-steps": 1,
+    "TBS-REG-00018.tbs-exhibits": 1
+  }
+}

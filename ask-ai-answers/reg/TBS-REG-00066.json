@@ -1,0 +1,47 @@
+{
+  "question": "TBS-REG-00066",
+  "hash": "d86fdba90572",
+  "answers": [
+    {
+      "id": "TBS-REG-00066.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Filing status and child credits turn on marital status, who keeps up the home, and each child's age and identification number.\n\n- **Head of household.** You must be unmarried, pay more than half the home's cost, and have a qualifying person living there.\n- **Qualifying surviving spouse.** It lasts only for the two years after the year of death, with a dependent child.\n- **Child tax credit.** The child must be under 17 and have a Social Security number. On a joint return, at least one spouse needs one.\n- **Other dependents.** A dependent who fails those tests may still earn the $500 credit.\n\nHere, each household's notes supply the facts for these tests. See [3. Head of Household (HOH)](/reg/taxation-of-individuals/filing-status#3-head-of-household-hoh).",
+      "followups": [
+        "When can a grandparent claim a grandchild?",
+        "How long does qualifying surviving spouse status last?",
+        "How does the credit phase-out work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00066.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Barnaby (first table, B2).** He is unmarried, pays the home's costs, and his grandchildren live there: head of household. Lucinda agrees he claims them, and his AGI of $96,000 exceeds her $41,000.\n2. **Lucinda (B3).** She paid none of the home's costs, so she files as single.\n3. **Hester (B4).** Surviving spouse status covered only 2024 and 2025. With Jude in her home in 2026, she files as head of household.\n4. **Nico (second table, B2).** He is under 17 with a Social Security number, and Marco has one: child tax credit, $2,200.\n5. **Sofia (B3).** She has only an ITIN, so she gets the credit for other dependents, $500.\n6. **Luca (B4).** At 17 he is too old for the child credit, so take the credit for other dependents, $500.\n7. **Barnaby's credit (third table, B2).** Both children qualify, and his income is too low for a phase-out, so his credit is 2 × $2,200 = $4,400.\n8. **Quinteros' total (B3).** Before phase-out the credits are $2,200 + $500 + $500 = $3,200. Income exceeds $400,000 by $12,500, which counts as 13 steps: 13 × $50 = $650. The credit is $3,200 - $650 = $2,550.",
+      "followups": [
+        "Why doesn't Beatriz's ITIN block Nico's credit?",
+        "Why can't Lucinda file as head of household?",
+        "Why is $12,500 treated as 13 increments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00066.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Farrow Household Notes.** These are for Barnaby's and Lucinda's statuses and Barnaby's credit. Look at who paid the home's costs, each adult's age, marital status and income, the children's ages and numbers, and Lucinda's agreement. You can skip her car.\n\n**Quintero Household Notes.** These drive the second table and the total. For each child, check age and identification number, and note the parents' numbers. Use the modified adjusted gross income for the phase-out. The dependent care contribution changes no response.\n\n**Oyelowo Household Notes.** These are for Hester's status. Use the date of the husband's death, whether Hester has remarried, who pays for the home, and Jude's living arrangement. Note which status Hester's earlier returns used.",
+      "followups": [
+        "Who counts as a qualifying person for head of household?",
+        "What identification number does a child credit require?",
+        "What does it mean to keep up a home?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-REG-00066.tbs-concept": 1,
+    "TBS-REG-00066.tbs-steps": 1,
+    "TBS-REG-00066.tbs-exhibits": 1
+  }
+}

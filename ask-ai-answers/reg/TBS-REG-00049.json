@@ -1,0 +1,47 @@
+{
+  "question": "TBS-REG-00049",
+  "hash": "5931fd5871ba",
+  "answers": [
+    {
+      "id": "TBS-REG-00049.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "An S corporation's page 1 holds only its trade or business. Items that each shareholder must treat separately go to Schedule K.\n\n- **Rental real estate.** Rent and its related expenses go on Form 8825, not page 1.\n- **Section 1231 gain.** It is separately stated. Recapture on equipment is ordinary income and stays on page 1.\n- **Owners' health premiums.** For more-than-2% shareholders, they are deducted as compensation, not as an employee benefit.\n- **Nondeductible items.** Political gifts and half of meals go to line 16c and reduce stock basis.\n\nHere, test each software message against the source data before changing the draft. See [Classification reference](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#classification-reference).",
+      "followups": [
+        "Why is rental activity kept off page 1?",
+        "Why do nondeductible expenses reduce stock basis?",
+        "What makes gain on equipment ordinary income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00049.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Rent (first table, B2).** Move the rent and the related expenses to Form 8825, because renting the floor is a separate activity.\n2. **Land gain (B3).** Move the amount to a separately stated income line of Schedule K. It is section 1231 gain, and land has no recapture.\n3. **Owners' premiums (B4).** Reclassify to another line of page 1, compensation. Ordinary business income does not change.\n4. **Political gift (B5).** Move the amount to nondeductible expenses on Schedule K, line 16c.\n5. **Machine gain (B6).** No change: the draft is correct. The Source Data give a basis of $40,000 - $30,000 = $10,000, so the whole $6,000 gain is recapture.\n6. **Officer pay (second table, B2).** The owners' health premiums are treated as officer compensation. Add them to the officer salaries: $230,000 + $15,000 + $11,000 = $256,000.\n7. **Ordinary income (B3).** Second-floor expenses total $9,000 + $4,000 + $2,000 = $15,000, so net rent is $36,000 - $15,000 = $21,000. From the Draft Form 1120-S figure of $313,000, remove that rent and the $25,000 land gain, and add back the $3,000 political gift: $270,000.\n8. **Rental income (B4).** The second floor's net rent of $21,000 is a rental real estate result, so it goes on this line.\n9. **Section 1231 gain (B5).** Only the land's $25,000 gain belongs here, because the machine gain is recapture.\n10. **Nondeductible (B6).** The draft already shows $5,000 for half of the meals. Adding the $3,000 political gift gives $8,000.",
+      "followups": [
+        "What would change if the machine sold above cost?",
+        "How are owners' premiums reported for tax?",
+        "Where does net rental income go on Schedule K?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00049.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Source Data.** This is the fact base for every message and line. Use note 1 for the land, note 2 for the machine's cost and depreciation, note 3 for the second-floor expenses, and note 4 for who the premiums cover. The distributions change none of the lines you enter.\n\n**Draft Form 1120-S.** Start each corrected amount from the draft figure. Check line 20's description to see which items are bundled there, and compare line 16c and Schedule K lines 2 and 9 with the source data.\n\n**Software Messages.** Each message is one row of the first table. Check what it flags against the source data, then choose whether the draft needs a change. A message alone does not prove an error.",
+      "followups": [
+        "Which items must an S corporation state separately?",
+        "When is rental real estate reported on Form 8825?",
+        "How are meals treated on an S corporation return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-REG-00049.tbs-concept": 1,
+    "TBS-REG-00049.tbs-steps": 1,
+    "TBS-REG-00049.tbs-exhibits": 1
+  }
+}

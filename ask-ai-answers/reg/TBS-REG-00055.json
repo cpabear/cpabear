@@ -1,0 +1,47 @@
+{
+  "question": "TBS-REG-00055",
+  "hash": "d184b8404d0a",
+  "answers": [
+    {
+      "id": "TBS-REG-00055.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A vehicle is listed property, so its business-use percentage controls which depreciation it can get.\n\n- **More than 50% business use.** Accelerated MACRS, bonus depreciation, and Section 179 are available.\n- **50% or less.** Use ADS straight-line, with no bonus and no Section 179.\n- **Recapture.** If use later falls to 50% or less, earlier depreciation above the ADS amount becomes ordinary income.\n- **Passenger automobile caps.** Vehicles rated 6,000 pounds or less have annual limits, multiplied by business use.\n\nCommuting and personal miles are not business use. Wren's three vehicles are each tested separately. See [Partial Business Use and Recapture](/reg/property-transactions/cost-recovery-depreciation-and-amortization#partial-business-use-and-recapture).",
+      "followups": [
+        "What makes a vehicle a passenger automobile?",
+        "Why is commuting not business use?",
+        "How does ADS differ from regular MACRS?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00055.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Vehicle A use (first table, B2).** From the mileage log, business miles over total miles is 3,500 ÷ 10,000 = 35%.\n2. **Vehicle A depreciation (C2).** Use is now 50% or less, so apply the ADS year 2 rate: $36,000 × 35% × 20% = $2,520. This is under the reduced cap.\n3. **Vehicle B use (B3).** Commuting does not count, so business use is 12,600 ÷ 18,000 = 70%.\n4. **Vehicle B depreciation (C3).** Bonus applies to $52,000 × 70% = $36,400, but the first-year cap limits it to $20,300 × 70% = $14,210.\n5. **Vehicle C use (B4).** Leave out the commuting miles again, so business use is 4,600 ÷ 10,000 = 46%.\n6. **Vehicle C depreciation (C4).** The heavy SUV has no caps, but 46% use requires ADS: $60,000 × 46% × 10% = $2,760.\n7. **Recapture (second table, B2).** ADS would have allowed $36,000 × 80% × 10% = $2,880 for 2025. Subtract that from the depreciation claimed: $16,160 - $2,880 = $13,280.\n8. **Character (B3).** Recaptured depreciation is ordinary income, since nothing was sold.\n9. **Method for Vehicle C (B4).** Listed property used 50% or less takes ADS straight-line.",
+      "followups": [
+        "Where is the recaptured amount reported?",
+        "What happens to Vehicle A's basis after recapture?",
+        "Can a heavy SUV ever qualify for bonus depreciation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00055.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Vehicle Records.** Use each cost, weight rating, and date placed in service for the depreciation column. Vehicle A's 2025 business use and depreciation claimed are for the income question. The elections note tells you whether bonus or Section 179 is in play. You can skip the loan interest.\n\n**2026 Mileage Logs.** These drive the business-use column. Decide which kinds of miles count, and note the spouse's use of Vehicle A.\n\n**Depreciation Limits and Rates.** For caps, match the year placed in service, the year of recovery, and whether bonus was claimed. Check the weight test to see which vehicles the caps reach. Then choose the MACRS or ADS rate column based on each vehicle's business use.",
+      "followups": [
+        "Why do the caps depend on business use?",
+        "How does vehicle weight change the depreciation rules?",
+        "What records prove business use?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-REG-00055.tbs-concept": 1,
+    "TBS-REG-00055.tbs-steps": 1,
+    "TBS-REG-00055.tbs-exhibits": 1
+  }
+}

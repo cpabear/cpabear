@@ -1,0 +1,47 @@
+{
+  "question": "TBS-REG-00060",
+  "hash": "6f3251e8f3e4",
+  "answers": [
+    {
+      "id": "TBS-REG-00060.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "An exempt organization's purpose sets its type, and its type and size set its annual return.\n\n- **501(c)(3).** Charities with broad public support, and churches, are public charities. A family-funded grant maker is usually a private foundation.\n- **Other types.** A 501(c)(4) promotes social welfare and may lobby freely. A 501(c)(6) is a business league, and a 501(c)(7) is a social club.\n- **Returns.** Size decides between Form 990-N, 990-EZ, and 990. Private foundations always file 990-PF, and churches need not file.\n- **Gifts.** Only gifts to qualifying recipients are deductible, less any benefit received.\n\nThe Orsinis' foundation also owes an excise tax on investment income. See [Public charities](/reg/taxation-of-entities/tax-exempt-organizations#public-charities).",
+      "followups": [
+        "What separates a private foundation from a public charity?",
+        "Which organizations may lobby without limit?",
+        "When does an exempt organization owe tax on business income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00060.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Larkhaven (first table, B2, C2).** Education with broad support makes it a 501(c)(3) public charity. Receipts under $200,000 and assets under $500,000 allow Form 990-EZ.\n2. **Orsini foundation (B3, C3).** One family funds it and it only makes grants, so it is a private foundation filing Form 990-PF.\n3. **Bayside (B4, C4).** Heavy lobbying fits a 501(c)(4). Its three-year average is ($38,000 + $44,000 + $57,000) ÷ 3 = $46,333, within $50,000, so Form 990-N.\n4. **Roofing association (B5, C5).** A trade association is a 501(c)(6) business league. Its $640,000 of receipts require Form 990.\n5. **Racquet club (B6, C6).** Member recreation makes it a 501(c)(7) social club. Its $1,900,000 of assets exceed the Form 990-EZ limit, so Form 990.\n6. **Church (B7, C7).** A church is a 501(c)(3) public charity and is not required to file.\n7. **Excise tax (second table, B2).** Net investment income is interest, dividends, and net gain less fees: $7,500 + $11,000 + $4,500 - $3,000 = $20,000. Then $20,000 × 1.39% = $278.\n8. **Orsini deduction (B3).** The tickets count only above the value received: $500 - (2 × $90) = $320. Add the foundation, Larkhaven, and church gifts: $60,000 + $5,000 + $3,000 + $320 = $68,320. Subtract the floor, 0.5% × $900,000 = $4,500, leaving $63,820. Club dues, the Bayside gift, business dues, and Gina's tutoring time do not count.",
+      "followups": [
+        "Why can't Gina deduct the value of tutoring?",
+        "Why does the foundation's size not matter for its return?",
+        "Where are the roofing dues deducted instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00060.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Client Organizations.** Use each purpose, activity, and source of support for the type column in the first table. Weigh who funds it and what it mainly does.\n\n**2026 Financial Data.** Receipts and year-end assets decide the return column, and for a small organization you may need more than one year. The Orsini activity table feeds the excise tax. Decide which items are investment income and which costs reduce it.\n\n**Annual Return Requirements.** Take each form's test from here, noting which types are excluded. The other amounts give the excise rate, the deduction floor, and the percentage limits.\n\n**Orsini Payments.** Each line matters for the deduction. Check each recipient's type, any benefit received in return, and whether the payment is a gift at all. The note about Gina's tutoring also needs a decision.",
+      "followups": [
+        "Which gifts qualify for a charitable deduction?",
+        "What counts as net investment income?",
+        "How is gross receipts \"normally\" measured?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-REG-00060.tbs-concept": 1,
+    "TBS-REG-00060.tbs-steps": 1,
+    "TBS-REG-00060.tbs-exhibits": 1
+  }
+}

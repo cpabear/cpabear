@@ -1,0 +1,47 @@
+{
+  "question": "TBS-REG-00050",
+  "hash": "7e023014df0b",
+  "answers": [
+    {
+      "id": "TBS-REG-00050.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Section 351 lets people transfer property to a corporation tax free if they control it right after. Control means the property transferors own at least 80%.\n\n- **Services.** Stock for services is ordinary income, and it does not count toward the transferors' 80%.\n- **Boot.** Cash received makes realized gain taxable, up to the cash.\n- **Debt.** Debt assumed for a business purpose is not boot, but any excess over the property's basis is gain.\n- **Basis.** Stock basis is property basis, less boot and debt assumed, plus gain. The corporation takes the property basis plus the gain.\n\nHere, check control first, then each person's boot, debt, or services. See [Formation](/reg/taxation-of-entities/c-corporation#formation).",
+      "followups": [
+        "What counts as boot in a section 351 exchange?",
+        "Why can assumed debt create gain?",
+        "How does this differ from forming a partnership?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00050.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Control (third table, B2).** Under the Subscription Agreement Excerpt, Celia gives only services, so Celia's shares are counted in the shares outstanding but not toward the transferors' 80%. Alma and Bruno still hold 180 of 200 shares, 90%, so section 351 applies.\n2. **Alma's gain (first table, B2).** From Schedule 1: Transferred Property, Alma's realized gain is the $120,000 value minus the $55,000 basis, or $65,000. Only the $20,000 of cash received is taxed.\n3. **Alma's stock basis (C2).** Take basis, subtract the cash, and add the gain: $55,000 - $20,000 + $20,000 = $55,000.\n4. **Bruno's gain (B3).** The assumed mortgage is more than the lot's basis, so the excess is gain: $70,000 - $40,000 = $30,000.\n5. **Bruno's stock basis (C3).** For basis, the assumed debt counts like money received. Start with the lot's $40,000, subtract the $70,000 debt, and add the gain: $40,000 - $70,000 + $30,000 = 0.\n6. **Celia (B4, C4, and third table, B3).** Celia's shares pay for services: 20 × $1,000 = $20,000 of ordinary income, which is also Celia's basis.\n7. **Equipment (second table, B2).** A corporation takes the transferor's property basis and adds the gain the transferor recognized. For Alma's equipment, that is $55,000 + $20,000 = $75,000.\n8. **Lot (second table, B3).** The same rule applies to the lot: Bruno's $40,000 basis plus the $30,000 gain gives $70,000.",
+      "followups": [
+        "What if Celia also contributed cash?",
+        "Why does Alma's basis not change overall?",
+        "What would happen if control were only 75%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00050.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Subscription Agreement Excerpt.** Take the share counts and value, what each person gives and receives, and that everything closes as one transaction. Celia's paragraph says what the 20 shares are for. Decide how that affects control.\n\n**Schedule 1: Transferred Property.** Use adjusted basis, fair market value, and the assumed liability for gains and both sets of basis. The acquisition dates and the note on each person's prior use are not needed for any amount here.\n\n**Email from Bruno Saldana.** It confirms the mortgage was assumed and Bruno was released, and why it was taken out. The fishing boat loan stays with Bruno, so leave it out. Do not rely on the attorney's view: decide gain for each person yourself.",
+      "followups": [
+        "What are the requirements of section 351?",
+        "How is a shareholder's stock basis computed?",
+        "How is stock received for services taxed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-REG-00050.tbs-concept": 1,
+    "TBS-REG-00050.tbs-steps": 1,
+    "TBS-REG-00050.tbs-exhibits": 1
+  }
+}

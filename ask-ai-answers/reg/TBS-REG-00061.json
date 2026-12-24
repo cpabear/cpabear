@@ -1,0 +1,47 @@
+{
+  "question": "TBS-REG-00061",
+  "hash": "c897e81a8389",
+  "answers": [
+    {
+      "id": "TBS-REG-00061.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Circular 230 sets the conduct rules for practice before the IRS, and some of its rules are absolute while others have stated exceptions.\n\n- **Client information.** You may rely on it in good faith, but must ask more when it looks wrong, inconsistent, or incomplete.\n- **Written advice.** It may not weigh the odds of an audit.\n- **Conflicts.** Consent works only with competent and diligent representation, no legal bar, and written confirmation.\n- **Contingent fees.** They are generally barred, with narrow exceptions.\n- **Records.** A client's records go back promptly on request, even during a fee dispute.\n- **Competence.** It may be gained through study or consultation.\n\nHere, check each passage for a condition or exception it drops or invents. See [Duties of Every Practitioner](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#duties-of-every-practitioner).",
+      "followups": [
+        "When is a contingent fee allowed?",
+        "What counts as a client's records?",
+        "What sanctions can the IRS impose on a practitioner?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00061.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Client information (\"You may rely\").** Keep the original text. Circular 230 lets you rely in good faith without verifying, but you must inquire if information seems incorrect, inconsistent, or incomplete.\n2. **Written advice (\"In written advice\").** Delete the text. Written advice may not consider either the chance of no examination or the chance the issue is not raised.\n3. **Conflicts (\"Because both\").** Oral consent is not enough. Choose the revision allowing both if we reasonably believe we can represent each competently and diligently, no law prohibits it, and each gives informed consent, confirmed in writing within 30 days.\n4. **Retention (\"We will keep\").** Keep the original text. Confirmations are kept at least 36 months after the representation ends and given to the IRS on request.\n5. **Ambrey fee (\"We will not charge\").** A contingent fee is allowed for an amended return filed within 120 days after written notice of examination. The notice came October 30, 2026, so February 10, 2027 is in time. Choose the revision allowing 20% for that reason.\n6. **Client records (\"Until Tullis\").** State law gives no right to hold records. Return the bank statements, payroll reports, and prior-year depreciation schedules, keeping copies. The unpaid amended 2025 return may be held.\n7. **Competence (\"Joss Kincaid\").** Keep the original text. Joss may become competent through study or consultation.\n8. **Best practices (\"The best practices\").** These are aspirational. Choose the revision saying that failing to follow them does not by itself lead to discipline, though everyone should follow them.\n9. **Sanctions (\"Because Bram\").** Misappropriating client funds is disreputable conduct. Bram may be censured, suspended, or disbarred, and a monetary penalty may be added or imposed alone. Leaving the firm does not end OPR's authority.",
+      "followups": [
+        "Why can the firm hold the amended 2025 return?",
+        "What must a written conflict consent confirm?",
+        "Who is responsible for the firm's Circular 230 procedures?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00061.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Email from Managing Partner.** The state law fact matters for the Tullis records passage, because it controls what the firm may hold back. Rosamund's principal authority is background for the duty to have procedures. You can skip the office move.\n\n**Pending Matters.** Match each item to its passage. For Ambrey, note the notice date, the planned filing date, and the fee. For Varnum and Nils, note their opposing stakes in the $90,000 payment and what the engagement partner believes. For Tullis, sort the records by who supplied or prepared each, and whether it was delivered or paid for. For the Rook estate, note Joss's experience. For Bram, note what he did with the clients' money, his credential, and that he has left the firm.",
+      "followups": [
+        "Can a practitioner ever charge a fee based on results?",
+        "What records must a practitioner return on request?",
+        "What must a practitioner do to be competent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-REG-00061.tbs-concept": 1,
+    "TBS-REG-00061.tbs-steps": 1,
+    "TBS-REG-00061.tbs-exhibits": 1
+  }
+}

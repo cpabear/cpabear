@@ -1,0 +1,47 @@
+{
+  "question": "TBS-REG-00005",
+  "hash": "55140892e941",
+  "answers": [
+    {
+      "id": "TBS-REG-00005.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "The strength of the authority behind a position decides whether disclosure is needed to avoid the substantial understatement penalty.\n\n- **Substantial authority.** The weight of authority for it is substantial compared with the weight against. No disclosure is needed.\n- **Reasonable basis only.** It is protected only if adequately disclosed: on Form 8275, or Form 8275-R if contrary to a regulation.\n- **Neither.** Disclosure does not help.\n\nStatutes, regulations, rulings, and court decisions count as authority. Journal articles and counsel's opinions do not. A decision from the taxpayer's own appeals court is substantial authority by itself.\n\nWeigh each position separately. See [Standards for Return Positions](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#standards-for-return-positions).",
+      "followups": [
+        "What is the Golsen rule?",
+        "How does the Tax Court treat its own summary opinions?",
+        "What makes disclosure adequate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00005.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Binding decision (first table, B2).** Larchmont's appeals go to the Fifth Circuit, so the Tax Court follows that court's decision.\n2. **Authority against (first table, B3).** A proposed regulation binds no one but counts as authority. Choose it.\n3. **Kiln payment (second table, B2, C2).** The Fifth Circuit decision is substantial authority by itself. Choose Substantial authority and No disclosure is needed.\n4. **Dallas payment (B3, C3).** The amended Code says government contributions are not capital. Older cases, the article, and counsel's letter do not help. Choose Neither substantial authority nor a reasonable basis, and Disclosure will not help.\n5. **Certification fee (B4, C4).** The District Court decision gives a reasonable basis, but the regulation and Tax Court opinion outweigh it, so authority is not substantial. Because it is contrary to a regulation, disclose on Form 8275-R.\n6. **Relining (B5, C5).** The Arizona decision gives a reasonable basis, but the ruling and Tax Court opinion outweigh it, so it falls short of substantial authority. Disclose on Form 8275.\n7. **Understatement (third table, B2).** Correct tax is 21% of $10,920,000, or $2,293,200. Less the $1,344,000 shown, that is $949,200. Remove the kiln payment's tax, 21% × $2,300,000 = $483,000: $949,200 - $483,000 = $466,200.\n8. **Threshold (third table, B3).** For a C corporation it is the lesser of $10,000,000 or the greater of $10,000 and 10% of the correct tax: 10% × $2,293,200 = $229,320.",
+      "followups": [
+        "Why is the kiln payment left out without disclosure?",
+        "When is Form 8275-R used instead of Form 8275?",
+        "How is a corporation's substantial understatement threshold set?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00005.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Memo from Tax Manager.** This drives the four positions in the second table and the amounts in the third. For each, note the authority on both sides, its court and date, whether a later statute changed the law, and whether the position contradicts a regulation or only a ruling.\n\n**Research Notes.** These are for the first table and the kiln payment's row. For each source, note the court or issuer, which way it points, and whether it can be weighed as authority.\n\n**Client Profile.** Use the principal place of business to find the appeals court. The draft taxable income and tax start the third table. The note on tax shelters and reportable transactions rules out their special rules.",
+      "followups": [
+        "Which sources count as authority for a tax position?",
+        "Which appeals court does a corporation's case go to?",
+        "What is a reasonable basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-REG-00005.tbs-concept": 1,
+    "TBS-REG-00005.tbs-steps": 1,
+    "TBS-REG-00005.tbs-exhibits": 1
+  }
+}

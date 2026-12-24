@@ -1,0 +1,47 @@
+{
+  "question": "TBS-REG-00032",
+  "hash": "d1dca8c14b64",
+  "answers": [
+    {
+      "id": "TBS-REG-00032.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "The estimated tax penalty works like interest, charged separately on each quarterly installment that is paid short or late.\n\n- **Required annual payment.** It is the lesser of 90% of this year's tax or 100% of last year's. Last year's figure becomes 110% if last year's AGI exceeded $150,000. The prior year must have covered 12 months.\n- **Installments.** Under the regular method, one fourth is due on each of four dates.\n- **Order of payments.** A payment first cures earlier shortfalls, then covers the current installment.\n- **Withholding.** It is treated as paid evenly across the four dates, unless the taxpayer elects actual dates. Estimated payments count when made.\n\nSo test the Laurents' payments date by date, not only by the year's total. See [Estimated Tax and the Underpayment Penalty](/reg/taxation-of-individuals/other-individual-taxes#estimated-tax-and-the-underpayment-penalty).",
+      "followups": [
+        "When does no estimated tax penalty apply at all?",
+        "What is the annualized income installment method?",
+        "How are farmers and fishermen treated differently?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00032.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Basis and required payment (B2 of the first table, B2 of the second).** The 2025 Return Summary shows AGI of $172,000, above $150,000, so the prior-year test is 110% × $30,000 = $33,000. That is less than 90% × $38,400 = $34,560. Choose 110% of the 2025 tax and enter $33,000.\n2. **Installment (B3).** Each of the four due dates requires one fourth of the annual payment: $33,000 ÷ 4 = $8,250.\n3. **April (B4).** Withholding of $12,000 counts as $3,000 on each date. With the $4,000 payment, April has $7,000, so the shortfall is $8,250 - $7,000 = $1,250.\n4. **June (B5).** The $7,000 paid for June first cures April's $1,250, leaving $5,750. The June shortfall is $8,250 - $5,750 = $2,500.\n5. **September (B6).** September has $3,000 + $6,000 = $9,000. After curing $2,500, $6,500 remains, so the shortfall is $8,250 - $6,500 = $1,750.\n6. **January (B7).** The $12,000 counted in January cures September's $1,750 and covers the whole $8,250 installment, so enter 0.\n7. **Penalty (B8).** Charge 7% on each shortfall until the next payment cures it. April is $1,250 × 7% × 61 ÷ 365 = $15. June is $2,500 × 7% × 92 ÷ 365 = $44. September is $1,750 × 7% × 122 ÷ 365 = $41. The total is $100.\n8. **All withholding instead (third table, B2).** $21,000 counts as $5,250 on each date. Cumulative payments then meet every cumulative requirement, so there is no penalty, because withholding is treated as paid in equal parts.",
+      "followups": [
+        "Why doesn't the large January payment remove the penalty?",
+        "Would electing actual withholding dates help the Laurents?",
+        "When would the 100% prior-year test apply instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-REG-00032.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**2025 Return Summary.** Use total tax for the prior-year test, and AGI to decide which percentage of that tax applies. The note about a 12-month year shows whether that test is available. Last year's withholding and estimates change no answer.\n\n**2026 Draft Return Summary.** Use total tax for the current-year test, and Mia's withholding for the installment schedule. The balance due changes no answer.\n\n**Record of 2026 Payments.** Match each estimated payment to its due date. The paragraph under the table gives withholding by period and says no election was made. Decide from that when withholding counts.\n\n**Email from Theo Laurent.** It explains why Theo expects no penalty, which the installment figures test. His question about 2027 payments changes no answer.",
+      "followups": [
+        "Which two amounts set the required annual payment?",
+        "How is withholding timed for the penalty?",
+        "How is each payment applied to the installments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-REG-00032.tbs-concept": 1,
+    "TBS-REG-00032.tbs-steps": 1,
+    "TBS-REG-00032.tbs-exhibits": 1
+  }
+}
