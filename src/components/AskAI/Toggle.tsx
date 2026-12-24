@@ -2,6 +2,7 @@ import React from "react";
 import clsx from "clsx";
 import { ASK_AI_NAME, openAskAI } from "./store";
 import PanelIcon from "./PanelIcon";
+import { getAskScreen } from "./screen";
 import styles from "./buttons.module.css";
 
 /**
@@ -26,21 +27,18 @@ export default function CornerToggle(): React.JSX.Element {
       data-pagefind-ignore="all"
       onClick={() => openAskAI({ focus: true })}
     >
-      <PanelIcon />
+      <PanelIcon open={false} />
     </button>
   );
 }
 
 /**
  * After the panel closes on desktop, gives keyboard focus back to the toggle
- * the reader can see: the navbar's, or the corner's while the navbar is
- * scrolled away. Call it once the panel has closed, so the toggle is shown.
+ * the reader can see: the navbar's, the corner's while the navbar is
+ * scrolled away, or the one on the exam's toolbar. Call it once the panel has closed, so the toggle is shown.
  */
 export function focusToggle(): void {
   const navbarHidden = document.querySelector('.navbar[class*="navbarHidden"]');
-  document
-    .querySelector<HTMLElement>(
-      `[data-ask-ai-toggle="${navbarHidden ? "corner" : "navbar"}"]`,
-    )
-    ?.focus();
+  const toggle = getAskScreen() ? "exam" : navbarHidden ? "corner" : "navbar";
+  document.querySelector<HTMLElement>(`[data-ask-ai-toggle="${toggle}"]`)?.focus();
 }

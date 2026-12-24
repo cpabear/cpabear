@@ -1,6 +1,8 @@
 import { useEffect, useLayoutEffect, useRef } from "react";
 import type { CSSProperties, KeyboardEvent, ReactNode } from "react";
 
+import { boxInExam, examArea } from "../../screen";
+
 export interface ColorSpan {
   start: number;
   end: number;
@@ -56,14 +58,16 @@ export function FormulaInput(props: FormulaInputProps) {
   };
   useLayoutEffect(syncScroll);
 
-  // The hint is placed against the window, since the grid clips its children.
+  // The hint is placed against the exam's frame, since the grid clips its children.
   useLayoutEffect(() => {
     if (!popup.current || !wrapper.current) return;
-    const box = wrapper.current.getBoundingClientRect();
+    const box = boxInExam(wrapper.current);
+    const room = examArea();
     const tall = popup.current.offsetHeight;
-    const below = box.bottom + 2 + tall <= window.innerHeight;
-    popup.current.style.left = `${Math.max(0, Math.min(box.left, window.innerWidth - popup.current.offsetWidth))}px`;
-    popup.current.style.top = `${below ? box.bottom + 2 : box.top - tall - 2}px`;
+    const bottom = box.top + box.height;
+    const below = bottom + 2 + tall <= room.height;
+    popup.current.style.left = `${Math.max(0, Math.min(box.left, room.width - popup.current.offsetWidth))}px`;
+    popup.current.style.top = `${below ? bottom + 2 : box.top - tall - 2}px`;
   });
 
   const report = () => {

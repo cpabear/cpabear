@@ -1,6 +1,7 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { Check, X } from "lucide-react";
 
+import { examArea } from "../../screen";
 import { columnKind, columnValues, filterBlock } from "../engine/filters";
 import type { FilterOwner } from "../engine/filters";
 import { activeSheet } from "../engine/session";
@@ -49,8 +50,9 @@ export function FilterPanel({ api, target, onClose }: { api: SheetApi; target: F
 
   useLayoutEffect(() => {
     const element = box.current!;
-    const left = Math.min(target.x, window.innerWidth - element.offsetWidth - 2);
-    const top = Math.min(target.y, window.innerHeight - element.offsetHeight - 2);
+    const area = examArea();
+    const left = Math.min(target.x - area.left, area.width - element.offsetWidth - 2);
+    const top = Math.min(target.y - area.top, area.height - element.offsetHeight - 2);
     setSpot({ left: Math.max(2, left), top: Math.max(2, top) });
   }, [target.x, target.y]);
 

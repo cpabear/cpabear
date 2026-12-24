@@ -1,5 +1,8 @@
 import { type PointerEvent, type ReactNode, useEffect, useRef, useState } from "react";
 
+import { type Placement, placedStyle } from "../placement";
+import { boxInExam, examArea } from "../screen";
+
 interface FloatingWindowProps {
   title: string;
   open: boolean;
@@ -42,7 +45,7 @@ export function FloatingWindow(props: FloatingWindowProps) {
   const windowRef = useRef<HTMLDivElement>(null);
   const grip = useRef<{ dx: number; dy: number } | null>(null);
   // Null until dragged: the stylesheet then decides where the window opens.
-  const [position, setPosition] = useState<{ left: number; top: number } | null>(null);
+  const [position, setPosition] = useState<Placement | null>(null);
 
   useEffect(() => {
     const host = windowRef.current;
@@ -51,19 +54,6 @@ export function FloatingWindow(props: FloatingWindowProps) {
       clearSelectionOutside(host);
     } else if (!open && props.reopenInPlace) setPosition(null);
   }, [open, props.reopenInPlace]);
-
-  // Keep the window within reach when the browser window shrinks, or a phone is turned.
-  useEffect(() => {
-    const onResize = () =>
-      setPosition((now) =>
-        now && {
-          left: Math.min(now.left, window.innerWidth - 80),
-          top: Math.min(now.top, window.innerHeight - 40),
-        },
-      );
-    window.addEventListener("resize", onResize);
-    return () => window.removeEventListener("resize", onResize);
-  }, []);
 
   if (!open) return null;
 
@@ -76,19 +66,22 @@ export function FloatingWindow(props: FloatingWindowProps) {
 
   const drag = (event: PointerEvent<HTMLDivElement>) => {
     if (!grip.current) return;
-    const left = event.clientX - grip.current.dx;
-    const top = event.clientY - grip.current.dy;
+    const room = examArea();
+    const left = event.clientX - grip.current.dx - room.left;
+    const top = event.clientY - grip.current.dy - room.top;
+    const { width } = boxInExam(windowRef.current!);
     if (props.freeDrag) {
-      setPosition({ left, top });
+      setPosition({ left, top, width, room });
       return;
     }
-    const box = windowRef.current!.getBoundingClientRect();
     // Keep the title bar reachable, whatever the pointer does.
-    const maxLeft = window.innerWidth - box.width;
-    const maxTop = window.innerHeight - 40;
+    const maxLeft = room.width - width;
+    const maxTop = room.height - 40;
     setPosition({
       left: Math.min(Math.max(left, 0), Math.max(maxLeft, 0)),
       top: Math.min(Math.max(top, 0), Math.max(maxTop, 0)),
+      width,
+      room,
     });
   };
 
@@ -103,7 +96,10 @@ export function FloatingWindow(props: FloatingWindowProps) {
       aria-label={props.title}
       tabIndex={-1}
       className={`exam-window ${props.className ?? ""}`}
-      style={{ ...(position && !props.docked && { ...position, right: "auto" }), zIndex: props.zIndex }}
+      style={{
+        ...(position && !props.docked && { ...placedStyle(position), right: "auto" }),
+        zIndex: props.zIndex,
+      }}
       onPointerDownCapture={(event) => {
         props.onActivate();
         clearSelectionOutside(event.currentTarget);

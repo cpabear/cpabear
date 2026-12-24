@@ -1,11 +1,12 @@
 // The questions Ask AI offers as one-click buttons on a multiple-choice
-// question. Other chats (an open-ended question, or the section the reader
-// is on) start from the message box alone. The panel shows a preset's label
+// question or a task-based simulation. Other chats (an open-ended question,
+// or the section the reader is on) start from the message box alone. The panel shows a preset's label
 // and sends only its ID; the chat API (worker/chat.ts) sends the model the
 // prompt kept here. A stable ID per preset lets the API record which preset
 // each message used, and names the answers written ahead of time for it
 // (saved.ts). Change a prompt's wording freely, but give it a new ID if it
-// starts asking for something else.
+// starts asking for something else. A simulation's presets have no answers
+// written ahead of time: "Check my responses" depends on the reader's work.
 
 import { MEMORY_AIDS } from "./memory-aids";
 
@@ -61,6 +62,46 @@ export const PRESETS: Preset[] = [
   },
 ];
 
+/** A preset for a task-based simulation, offered whether the reader has
+ *  responded to anything in it yet or not, or only before or after. */
+export type SimulationPreset = Omit<Preset, "when"> & { when?: "untouched" | "responded" };
+
+export const SIMULATION_PRESETS: SimulationPreset[] = [
+  {
+    id: "tbs-start",
+    label: "Help me get started",
+    prompt:
+      "Help me get started on this simulation without giving away any of its answers. Say what the task asks for, which exhibits matter and what to take from each, and the order to work in. Then give me the first step to try.",
+    when: "untouched",
+  },
+  {
+    id: "tbs-check",
+    label: "Check my responses",
+    prompt:
+      "Check my responses so far. Say how many are right. For each wrong one, say what I likely did, and work it the right way from the exhibits. Say which are still blank, without giving away their answers.",
+    when: "responded",
+  },
+  {
+    id: "tbs-steps",
+    label: "Walk me through the solution step by step",
+    prompt:
+      "Walk me through solving this simulation step by step, the way I should work it on the exam. Say which exhibit each fact comes from, and show every computation.",
+  },
+  {
+    id: "tbs-concept",
+    label: "Explain the underlying concept",
+    prompt:
+      "Explain the concept this simulation tests: the idea in plain English, the rules it uses, and how they apply to these facts.",
+  },
+];
+
+/** A simulation's presets, in order. */
+export function simulationPresets(responded: boolean): SimulationPreset[] {
+  return SIMULATION_PRESETS.filter(
+    (preset) => !preset.when || (preset.when === "responded") === responded,
+  );
+}
+
 /** The most presets a chat starts with. */
 export const FIRST_PRESETS = 3;
 
@@ -91,6 +132,10 @@ export function isCalculationChoices(choices: string[]): boolean {
   return choices.length > 0 && amounts * 2 > choices.length;
 }
 
-export function presetById(id: string | null | undefined): Preset | undefined {
-  return id ? PRESETS.find((preset) => preset.id === id) : undefined;
+export function presetById(
+  id: string | null | undefined,
+): Preset | SimulationPreset | undefined {
+  return id
+    ? [...PRESETS, ...SIMULATION_PRESETS].find((preset) => preset.id === id)
+    : undefined;
 }

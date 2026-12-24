@@ -4,7 +4,7 @@ import { describe, expect, it } from "vitest";
 
 import { formatNumber, parseEntry, storeNumber } from "../src/components/Exam/simulation/format";
 import { reviewSegments, scoreSimulation } from "../src/components/Exam/simulation/responses";
-import { parseRichText } from "../src/components/Exam/simulation/richtext";
+import { parseRichText } from "../src/components/Exam/simulation/markup";
 import type { TbsQuestion } from "../src/components/Exam/simulation/types";
 import { BLUEPRINT_SKILLS, SKILL_EXCEPTIONS, SKILL_MARKS } from "./blueprint-skills";
 import { BANNED_CHARACTERS, perfectResponses, strings } from "./check";

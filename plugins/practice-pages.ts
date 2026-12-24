@@ -2,6 +2,7 @@ import { mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import type { LoadContext, Plugin } from "@docusaurus/types";
 import { loadFreshModule } from "@docusaurus/utils";
+import { questionShard, type AskAiQuestion } from "../src/components/AskAI/protocol";
 import type { TbsQuestion } from "../src/components/Exam/simulation/types";
 import type { Catalog } from "../src/components/ChapterPicker/picks";
 import type {
@@ -11,7 +12,7 @@ import type {
   SectionIndex,
 } from "../src/components/Practice/session";
 import { ASK_AI_DIR } from "./ask-ai-context";
-import { plainText } from "./book-refs";
+import { hash, plainText } from "./book-refs";
 import { findQuestions } from "./question-ids";
 
 // The pages to practice on:
@@ -38,7 +39,8 @@ import { findQuestions } from "./question-ids";
 //   loaders.js                functions that load a chapter's page and its set's
 //
 // The build also gets a copy of the catalog, for the Worker, which checks a
-// session's address against it before it goes into a reader's history.
+// session's address against it before it goes into a reader's history, and one
+// of each simulation, beside the book's questions, for Ask AI.
 
 /** Where the build puts the Worker's copy of the catalog. */
 export const PRACTICE_CATALOG_FILE = "practice.json";
@@ -131,6 +133,8 @@ const firstText = (question: TbsQuestion): string => {
 export default function practicePages(context: LoadContext): Plugin {
   const { siteDir } = context;
   let catalog: PracticeCatalog = [];
+  /** Every simulation, by ID, as Ask AI's API reads it. */
+  const tasks = new Map<string, AskAiQuestion>();
   return {
     name: "practice-pages",
 
@@ -180,11 +184,20 @@ export default function practicePages(context: LoadContext): Plugin {
         // A file named after its folder is served at the folder's own address,
         // which Docusaurus ends with a slash.
         const url = doc.permalink.replace(/\/$/, "");
-        const tasks = simulations.get(url) ?? [];
+        const ownTasks = simulations.get(url) ?? [];
         simulations.delete(url);
-        const tbs: ChapterIndex["tbs"] = tasks.map((task) => [task.id, summaryOf(firstText(task))]);
+        for (const task of ownTasks) {
+          tasks.set(task.id, {
+            kind: "simulation",
+            task,
+            page: uid,
+            section: null,
+            hash: hash(JSON.stringify(task)),
+          });
+        }
+        const tbs: ChapterIndex["tbs"] = ownTasks.map((task) => [task.id, summaryOf(firstText(task))]);
         (indexes[section] ??= {})[uid] = { mcq, tbs };
-        work.push(actions.createData(`simulations/${uid}.json`, JSON.stringify(tasks)));
+        work.push(actions.createData(`simulations/${uid}.json`, JSON.stringify(ownTasks)));
         loaders.push(
           `  ${JSON.stringify(uid)}: {\n` +
             `    set: () => import(${JSON.stringify(set.source)}),\n` +
@@ -247,6 +260,14 @@ export default function practicePages(context: LoadContext): Plugin {
       const dir = path.join(outDir, ASK_AI_DIR);
       mkdirSync(dir, { recursive: true });
       writeFileSync(path.join(dir, PRACTICE_CATALOG_FILE), JSON.stringify(catalog));
+      // One file for each, named and shaped like those of the book's questions
+      // (ask-ai-context.ts), which hold a hundred.
+      const questions = path.join(dir, "questions");
+      mkdirSync(questions, { recursive: true });
+      for (const [id, question] of tasks) {
+        const file = path.join(questions, `${questionShard(id)}.json`);
+        writeFileSync(file, JSON.stringify({ [id]: question }));
+      }
     },
   };
 }

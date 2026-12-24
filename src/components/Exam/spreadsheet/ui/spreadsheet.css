@@ -15,8 +15,8 @@
   height: 680px;
   min-width: 400px;
   min-height: 300px;
-  max-width: 100vw;
-  max-height: 100dvh;
+  max-width: 100cqw;
+  max-height: 100cqh;
 }
 
 .exam-window--sheet[hidden] {
@@ -1295,7 +1295,7 @@
   z-index: 70;
   min-width: 150px;
   /* A list longer than the screen scrolls inside itself. */
-  max-height: calc(100dvh - 4px);
+  max-height: calc(100cqh - 4px);
   padding: 3px 0;
   border: 1px solid var(--ss-edge);
   border-radius: 3px;

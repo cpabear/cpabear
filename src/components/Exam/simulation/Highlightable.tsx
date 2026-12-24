@@ -1,5 +1,6 @@
 import { type ReactNode, useEffect, useLayoutEffect, useRef, useState } from "react";
 
+import { examArea, onExamArea } from "../screen";
 import {
   type Span,
   addSpan,
@@ -65,7 +66,13 @@ export function Highlightable({ highlights, onChange, children }: HighlightableP
       if (!span) return;
       const rects = range.getClientRects();
       const end = rects.length > 0 ? rects[rects.length - 1] : range.getBoundingClientRect();
-      setMenu({ span, x: end.right, top: end.top, bottom: end.bottom });
+      const area = examArea();
+      setMenu({
+        span,
+        x: end.right - area.left,
+        top: end.top - area.top,
+        bottom: end.bottom - area.top,
+      });
     };
     const onKeyUp = (event: KeyboardEvent) => {
       if (event.shiftKey || event.key === "Shift") offer(event);
@@ -87,11 +94,11 @@ export function Highlightable({ highlights, onChange, children }: HighlightableP
     };
     document.addEventListener("pointerdown", onPointerDown, true);
     document.addEventListener("scroll", dismiss, true);
-    window.addEventListener("resize", dismiss);
+    const unsubscribe = onExamArea(dismiss);
     return () => {
       document.removeEventListener("pointerdown", onPointerDown, true);
       document.removeEventListener("scroll", dismiss, true);
-      window.removeEventListener("resize", dismiss);
+      unsubscribe();
     };
   }, [menu]);
 
@@ -114,7 +121,7 @@ export function Highlightable({ highlights, onChange, children }: HighlightableP
           aria-label="Highlighting"
           className="exam-highlight-menu"
           style={{
-            left: Math.max(4, Math.min(menu.x, window.innerWidth - MENU_WIDTH - 4)),
+            left: Math.max(4, Math.min(menu.x, examArea().width - MENU_WIDTH - 4)),
             top: above ? menu.top - 2 : menu.bottom + 2,
             transform: above ? "translateY(-100%)" : undefined,
           }}

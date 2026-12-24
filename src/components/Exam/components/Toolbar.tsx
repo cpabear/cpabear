@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 
-import { CalculatorIcon, ClockFace, HelpIcon, OverviewIcon, SpreadsheetIcon } from "../icons";
+import { ASK_AI_NAME, toggleAskAI, useAskAI } from "@site/src/components/AskAI/store";
+import { AskIcon, CalculatorIcon, ClockFace, HelpIcon, OverviewIcon, SpreadsheetIcon } from "../icons";
 
 interface ToolbarProps {
   secondsRemaining: number;
@@ -23,22 +24,48 @@ function clockParts(seconds: number) {
 }
 
 function Tool(props: {
-  name: "calculator" | "spreadsheet" | "overview" | "help";
+  "aria-controls"?: string;
+  "data-ask-ai-toggle"?: string;
+  name: "calculator" | "spreadsheet" | "overview" | "help" | "ask";
   label: string;
   icon: ReactNode;
   pressed?: boolean;
   onClick?: () => void;
 }) {
+  const { name, label, icon, pressed, onClick, ...rest } = props;
   return (
     <button
       type="button"
-      className={`exam-tool exam-tool--${props.name}`}
-      aria-pressed={props.pressed}
-      onClick={props.onClick}
+      className={`exam-tool exam-tool--${name}`}
+      aria-pressed={pressed}
+      onClick={onClick}
+      {...rest}
     >
-      {props.icon}
-      <span className="exam-tool__label">{props.label}</span>
+      {icon}
+      <span className="exam-tool__label">{label}</span>
     </button>
+  );
+}
+
+/**
+ * Ask AI, which is not the exam's. It stands apart from the exam's tools, at
+ * the right end of the toolbar, so they stay where the exam has them. On a
+ * phone it is the last of the row.
+ */
+function AskTool() {
+  const { open } = useAskAI();
+  return (
+    <div className="exam-tools exam-tools--ask" data-ask-ai-control="">
+      <Tool
+        name="ask"
+        label={ASK_AI_NAME}
+        icon={<AskIcon />}
+        pressed={open}
+        onClick={toggleAskAI}
+        aria-controls="ask-ai-panel"
+        data-ask-ai-toggle="exam"
+      />
+    </div>
   );
 }
 
@@ -94,6 +121,8 @@ export function Toolbar(props: ToolbarProps) {
           onClick={props.onToggleHelp}
         />
       </div>
+
+      <AskTool />
     </div>
   );
 }

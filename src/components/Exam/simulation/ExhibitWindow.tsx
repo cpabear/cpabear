@@ -1,10 +1,13 @@
 import { type ReactNode, useEffect, useRef } from "react";
 
+import { placedStyle } from "../placement";
+import { boxInExam, examArea } from "../screen";
 import { GripIcon } from "./icons";
 import {
   BOTTOM_MARGIN,
   type Edge,
   type Rect,
+  type Viewport,
   WINDOW_MAX_HEIGHT,
   resizeBox,
 } from "./layout";
@@ -12,11 +15,11 @@ import { useDrag } from "./useDrag";
 
 const EDGES: Edge[] = ["n", "e", "s", "w", "ne", "sw", "nw", "se"];
 
-const viewport = () => ({ width: window.innerWidth, height: window.innerHeight });
-
 interface ExhibitWindowProps {
   title: string;
   rect: Rect;
+  /** The exam's room when the window was put there. */
+  room: Viewport;
   zIndex: number;
   onChange: (rect: Rect) => void;
   onActivate: () => void;
@@ -36,24 +39,22 @@ export function ExhibitWindow(props: ExhibitWindowProps) {
     windowRef.current?.focus({ preventScroll: true });
   }, []);
 
-  // As in the exam, a window goes wherever it is dragged, off the screen
+  // Both drags start from the window as it stands, measured rather than read
+  // from the rect: its height may still be automatic, and with less room than
+  // it was placed in, it may sit elsewhere. As in the exam, a window goes wherever it is dragged, off the screen
   // included; Cascade and Tile bring it back.
   const move = useDrag(
     (event) =>
-      (event.target as HTMLElement).closest("button") ? null : { left: rect.left, top: rect.top },
-    (origin, dx, dy) => onChange({ ...rect, left: origin.left + dx, top: origin.top + dy }),
+      (event.target as HTMLElement).closest("button") ? null : boxInExam(windowRef.current!),
+    (origin, dx, dy) => onChange({ ...rect, width: origin.width, left: origin.left + dx, top: origin.top + dy }),
   );
 
   const resize = useDrag(
-    (event) => {
-      // Measured rather than read from the rect, whose height may still be automatic.
-      const box = windowRef.current!.getBoundingClientRect();
-      return {
-        edge: event.currentTarget.dataset.edge as Edge,
-        box: { left: box.left, top: box.top, width: box.width, height: box.height },
-      };
-    },
-    (origin, dx, dy) => onChange(resizeBox(origin.box, origin.edge, dx, dy, viewport())),
+    (event) => ({
+      edge: event.currentTarget.dataset.edge as Edge,
+      box: boxInExam(windowRef.current!),
+    }),
+    (origin, dx, dy) => onChange(resizeBox(origin.box, origin.edge, dx, dy, examArea())),
   );
 
   return (
@@ -64,13 +65,13 @@ export function ExhibitWindow(props: ExhibitWindowProps) {
       tabIndex={-1}
       className="exam-window exam-exhibit"
       style={{
-        left: rect.left,
-        top: rect.top,
+        ...placedStyle({ ...rect, room: props.room }),
         width: rect.width,
+        maxWidth: "100cqw",
         height: rect.height ?? undefined,
         maxHeight:
           rect.height === null
-            ? `min(${WINDOW_MAX_HEIGHT}px, calc(100dvh - ${rect.top + BOTTOM_MARGIN}px))`
+            ? `min(${WINDOW_MAX_HEIGHT}px, calc(100cqh - ${rect.top + BOTTOM_MARGIN}px))`
             : undefined,
         zIndex: props.zIndex,
       }}

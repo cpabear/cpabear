@@ -438,14 +438,46 @@ const TOPICS: Topic[] = [
     ),
   },
   {
+    title: "Ask AI",
+    body: (
+      <>
+        <p>
+          Ask AI, at the right of the toolbar, is a study assistant. It opens beside the test and
+          reads the question on your screen, your answer to it and, for a simulation, its exhibits
+          and your responses so far. Pick a suggested question or type your own. The arrow at the
+          top of its panel moves it to the other side of the screen, and its inner edge drags to
+          make it wider or narrower.
+        </p>
+        <p>
+          It does not give away an answer unless you ask for it. The clock keeps running while it is
+          open. The exam has nothing like it.
+        </p>
+      </>
+    ),
+    phoneBody: (
+      <>
+        <p>
+          Ask AI, at the right of the toolbar, is a study assistant. It opens over the lower half of
+          the screen, with the question above it, and reads that question, your answer to it and,
+          for a simulation, its exhibits and your responses so far. Pick a suggested question or
+          type your own. Drag the panel up for more room, and down to close it.
+        </p>
+        <p>
+          It does not give away an answer unless you ask for it. The clock keeps running while it is
+          open. The exam has nothing like it.
+        </p>
+      </>
+    ),
+  },
+  {
     title: "CPA Bear View",
     body: (
       <>
         <p>
           CPA Bear View, at the top right, shows the same questions as one page in the textbook&apos;s
-          design, without the clock, the calculator or the spreadsheet. Ask AI works there. The test
-          waits while you are away: Exam view, at the top of that page, brings you back to it with
-          your answers and the time you had left.
+          design, without the clock, the calculator or the spreadsheet. The test waits while you are
+          away: Exam view, at the top of that page, brings you back to it with your answers and the
+          time you had left.
         </p>
         <p>
           Practice opens in the view you used last. You can also choose it on the practice page

@@ -3,14 +3,17 @@ import { useLocation } from "@docusaurus/router";
 import { currentView, getAskState, useAskAI } from "./store";
 import { spot, type Region, type Spot } from "./spotlight";
 import type { Outline } from "./reading";
+import { useIsAskScreen } from "./screen";
+import { getAskSide } from "./side";
 import styles from "./spotlight.module.css";
 
 // The spotlight: while the panel is open on desktop, the parts of the chapter
 // Ask AI does not read with the next message fade back, the parts it reads
 // alongside the focus fade a little, and the focus stays as it is. The
-// panel's left edge is the spotlight's bar: a hairline that lights up in the
+// panel's inner edge is the spotlight's bar: a hairline that lights up in the
 // link accent beside what Ask AI reads, full strength beside the focus. Phones
-// have neither, since the panel covers the chapter there.
+// have neither, since the panel covers the chapter there, nor does the exam
+// view, which shows one question and none of the chapter.
 
 const DESKTOP = "(min-width: 997px)";
 
@@ -54,12 +57,15 @@ async function loadOutline(pathname: string): Promise<Outline | null> {
 
 type Edge = { left: number; top: number; bottom: number };
 
-/** The panel's left edge, in window coordinates, while it shows. */
+/** The panel's inner edge, in window coordinates, while it shows. */
 function panelEdge(): Edge | null {
   const aside = document.getElementById("ask-ai-panel");
   if (!aside || aside.hidden) return null;
   const rect = aside.getBoundingClientRect();
-  return rect.width > 0 ? { left: rect.left, top: rect.top, bottom: rect.bottom } : null;
+  if (rect.width === 0) return null;
+  // The bar is the panel's outermost pixel.
+  const left = getAskSide() === "right" ? rect.left : rect.right - 1;
+  return { left, top: rect.top, bottom: rect.bottom };
 }
 
 /** Marks each block of the chapter Ask AI reads with its role, for the
@@ -109,7 +115,8 @@ export default function Spotlight(): React.JSX.Element | null {
     return () => query.removeEventListener("change", update);
   }, []);
 
-  const active = open && desktop;
+  const exam = useIsAskScreen();
+  const active = open && desktop && !exam;
 
   useEffect(() => {
     if (!active) return;

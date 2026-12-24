@@ -81,6 +81,7 @@ export default function Answer({
   streaming,
   marks,
   onNavigate,
+  newTab = false,
 }: {
   text: string;
   /** While the answer is still arriving, a journal or statement may be
@@ -90,6 +91,8 @@ export default function Answer({
    *  a green check or a red x, and its bold label the same color. */
   marks?: ChoiceMarks | null;
   onNavigate?: () => void;
+  /** Opens the answer's links in a new tab. */
+  newTab?: boolean;
 }): React.JSX.Element {
   const components: Components = {
     p({ node, children }) {
@@ -133,7 +136,7 @@ export default function Answer({
     a({ href, children }) {
       if (href && href.startsWith("/") && !href.startsWith("//")) {
         return (
-          <Link to={href} onClick={onNavigate}>
+          <Link to={href} onClick={onNavigate} target={newTab ? "_blank" : undefined}>
             {children}
           </Link>
         );

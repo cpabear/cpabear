@@ -9,11 +9,14 @@ import React, {
   type ReactNode,
   type Ref,
 } from "react";
+import { createPortal } from "react-dom";
 import clsx from "clsx";
 import { useLocation } from "@docusaurus/router";
 import { Drawer } from "@base-ui/react/drawer";
 import { Popover } from "@base-ui/react/popover";
 import {
+  ArrowLeftToLine,
+  ArrowRightToLine,
   ArrowUp,
   BookOpen,
   Check,
@@ -34,13 +37,18 @@ import useBaseUrl from "@docusaurus/useBaseUrl";
 import Answer from "./Answer";
 import InfoIcon from "./InfoIcon";
 import { holdReadingPlace } from "./keepPlace";
+import { band } from "./page";
+import { SHEET_FULL, SHEET_HALF, setHalfSheet, type SheetHeight } from "./sheet";
+import { getAskSide, setAskSide, useAskSide } from "./side";
+import { useIsAskScreen } from "./screen";
 import { resetAskWidth, setAskWidth, widthLimits } from "./width";
 import { focusToggle } from "./Toggle";
 import {
   FIRST_PRESETS,
   presetsFor,
+  simulationPresets,
   type Preset,
-  type PresetFacts,
+  type SimulationPreset,
 } from "./presets";
 import { FEEDBACK_REASONS, LIMITS } from "./protocol";
 import {
@@ -61,10 +69,12 @@ import {
   restoreContext,
   setDraft,
   goToSignIn,
+  hasResponses,
   stop,
   updateTarget,
   useAskAI,
   usedKey,
+  workOn,
   type AskState,
   type AssistantMessage,
   type QuestionAttachment,
@@ -72,12 +82,17 @@ import {
 } from "./store";
 import styles from "./panel.module.css";
 
-// The Ask AI panel. On desktop it sits along the right edge, below the
-// navbar, and custom.css hides the sidebar and the table of contents to make
-// room (see the data-ask-ai-panel attribute in Root.tsx). On phones it is a bottom
-// sheet, like the reader settings. Both hold the same chat.
+// The Ask AI panel. On desktop it sits along the right edge, or the left if
+// the reader moves it there (side.ts), below the navbar, and custom.css hides
+// the table of contents to make room (see the data-ask-ai-panel attribute in
+// Root.tsx). In the exam view it is the window's full height, with the exam
+// beside it. On phones it is a bottom sheet with two heights (sheet.ts). All
+// hold the same chat.
 
-const PHONE_QUERY = "(max-width: 996px)";
+/** Where the panel is a bottom sheet. The exam's screen needs more room than a
+ *  chapter beside the panel, so there it is one on small windows and upright
+ *  tablets too. Both widths are repeated in custom.css. */
+const SHEET = { page: "(max-width: 996px)", exam: "(max-width: 1079px)" };
 
 // A polar bear gazing into a crystal ball (static/img/ask-ai), a 3D render
 // in the style of the home page's bears, under the intro before the first
@@ -87,27 +102,32 @@ function IntroBear() {
   return <img src={src} alt="" width={194} height={256} />;
 }
 
-function useIsPhone(): boolean {
+function useMedia(media: string): boolean {
   return useSyncExternalStore(
     (listener) => {
-      const query = window.matchMedia(PHONE_QUERY);
+      const query = window.matchMedia(media);
       query.addEventListener("change", listener);
       return () => query.removeEventListener("change", listener);
     },
-    () => window.matchMedia(PHONE_QUERY).matches,
+    () => window.matchMedia(media).matches,
     () => false,
   );
 }
 
 export default function Panel(): React.JSX.Element {
-  const phone = useIsPhone();
+  const exam = useIsAskScreen();
+  const phone = useMedia(exam ? SHEET.exam : SHEET.page);
   const { open } = useAskAI();
-  return phone ? <Sheet open={open} /> : <Aside open={open} />;
+  if (phone) return <Sheet open={open} />;
+  // In the body, since the exam view hides the site, which the rest of Ask AI
+  // is part of.
+  return createPortal(<Aside open={open} exam={exam} />, document.body);
 }
 
 /* Desktop */
 
-function Aside({ open }: { open: boolean }): React.JSX.Element {
+function Aside({ open, exam }: { open: boolean; exam: boolean }): React.JSX.Element {
+  const side = useAskSide();
   // The panel starts where the navbar ends, which moves while the
   // announcement bar above it scrolls away and when it is closed, and as
   // the navbar slides away and back with scrolling. The position goes on
@@ -185,6 +205,8 @@ function Aside({ open }: { open: boolean }): React.JSX.Element {
       className={styles.aside}
       aria-label={ASK_AI_NAME}
       hidden={!open}
+      data-side={side}
+      data-exam={exam ? "" : undefined}
       onKeyDown={onKeyDown}
     >
       {open ? <Resizer /> : null}
@@ -198,7 +220,8 @@ function Aside({ open }: { open: boolean }): React.JSX.Element {
 const KEY_STEP = 16;
 
 /**
- * The handle along the panel's left edge: drag it to make the panel wider
+ * The handle along the panel's inner edge, the left one while the panel is on
+ * the right: drag it to make the panel wider
  * or narrower, double-click it to go back to the default width (width.ts).
  * With the keyboard it is a separator: the left and right arrows move it,
  * Home and End go to the narrowest and widest. While the panel's width
@@ -239,6 +262,9 @@ function Resizer(): React.JSX.Element {
     event.preventDefault();
     handle.setPointerCapture(event.pointerId);
     const startX = event.clientX;
+    // The panel grows toward the page: to the left from the right side of the
+    // window, and to the right from the left.
+    const outward = getAskSide() === "right" ? -1 : 1;
     const startWidth = aside.getBoundingClientRect().width;
     let last = startWidth;
     let frame = 0;
@@ -247,8 +273,7 @@ function Resizer(): React.JSX.Element {
     setDragging(true);
     const finish = holdReadingPlace({ untilDone: true });
     const onMove = (move: PointerEvent) => {
-      // The panel grows to the left, as the edge moves left.
-      const wanted = startWidth + (startX - move.clientX);
+      const wanted = startWidth + outward * (move.clientX - startX);
       cancelAnimationFrame(frame);
       frame = requestAnimationFrame(() => {
         last = setAskWidth(wanted);
@@ -279,10 +304,12 @@ function Resizer(): React.JSX.Element {
     const now = aside.getBoundingClientRect().width;
     const step = event.shiftKey ? KEY_STEP * 4 : KEY_STEP;
     const { min, max } = widthLimits();
+    const [wider, narrower] =
+      getAskSide() === "right" ? ["ArrowLeft", "ArrowRight"] : ["ArrowRight", "ArrowLeft"];
     const next =
-      event.key === "ArrowLeft"
+      event.key === wider
         ? now + step
-        : event.key === "ArrowRight"
+        : event.key === narrower
           ? now - step
           : event.key === "Home"
             ? min
@@ -332,19 +359,100 @@ function closeFromPanel(): void {
   if (inPanel) requestAnimationFrame(focusToggle);
 }
 
+/** Moves the panel to the other side of the window. The chapter, or the exam,
+ *  takes the room it leaves. */
+function SideButton(): React.JSX.Element {
+  const other = useAskSide() === "right" ? "left" : "right";
+  return (
+    <IconButton
+      label={`Move ${ASK_AI_NAME} to the ${other}`}
+      onClick={() => {
+        holdReadingPlace();
+        setAskSide(other);
+      }}
+      className={styles.sideButton}
+    >
+      {other === "left" ? (
+        <ArrowLeftToLine aria-hidden="true" />
+      ) : (
+        <ArrowRightToLine aria-hidden="true" />
+      )}
+    </IconButton>
+  );
+}
+
 /* Phones */
 
+/** A window too short for the half sheet, such as a phone's on its side. */
+const SHORT = "(max-height: 500px)";
+
+/**
+ * The chat as a bottom sheet with two heights (sheet.ts). At half, the page
+ * above it is not dimmed and still works, and a tap there leaves the sheet
+ * open. A swipe up, the handle, or typing in the message box brings it to its
+ * full height, and a swipe down back to half, then away.
+ */
 function Sheet({ open }: { open: boolean }): React.JSX.Element {
+  const short = useMedia(SHORT);
+  const [height, setHeight] = useState<SheetHeight>(SHEET_HALF);
+  const half = !short && height === SHEET_HALF;
+  const { question } = useAskAI();
+
+  // It opens at half its height every time.
+  const [wasOpen, setWasOpen] = useState(open);
+  if (open !== wasOpen) {
+    setWasOpen(open);
+    if (open) setHeight(SHEET_HALF);
+  }
+  useEffect(() => {
+    if (!open || !half) return;
+    setHalfSheet(true);
+    return () => setHalfSheet(false);
+  }, [open, half]);
+
+  // The question it was opened from stays in view above it.
+  const from = question?.id;
+  useEffect(() => {
+    if (!open || !from) return;
+    const root = document.getElementById(from);
+    if (!root?.dataset.question) return;
+    const { from: top, to: bottom } = band();
+    const at = root.getBoundingClientRect().top;
+    if (at > bottom - 0.4 * (bottom - top)) window.scrollBy({ top: at - top - 16 });
+  }, [open, from]);
+
   return (
     <Drawer.Root
       open={open}
       onOpenChange={(next) => (next ? openAskAI({ focus: false }) : closeAskAI())}
+      modal={!half}
+      disablePointerDismissal={half}
+      snapPoints={short ? undefined : [SHEET_HALF, SHEET_FULL]}
+      snapPoint={short ? undefined : height}
+      // Null while a swipe closes it.
+      onSnapPointChange={(next) => next && setHeight(next as SheetHeight)}
     >
       <Drawer.Portal>
-        <Drawer.Backdrop className={styles.backdrop} />
-        <Drawer.Viewport className={styles.viewport}>
-          <Drawer.Popup className={styles.sheet} id="ask-ai-panel">
-            <div className={styles.handle} aria-hidden="true" />
+        <Drawer.Backdrop className={styles.backdrop} data-half={half ? "" : undefined} />
+        <Drawer.Viewport className={styles.viewport} data-half={half ? "" : undefined}>
+          <Drawer.Popup
+            className={styles.sheet}
+            id="ask-ai-panel"
+            onFocus={(event) => {
+              if (event.target instanceof HTMLTextAreaElement) setHeight(SHEET_FULL);
+            }}
+          >
+            {short ? (
+              <div className={styles.handle} aria-hidden="true" />
+            ) : (
+              <button
+                type="button"
+                className={clsx(styles.handle, styles.handleButton)}
+                aria-label={half ? `Make ${ASK_AI_NAME} taller` : `Make ${ASK_AI_NAME} shorter`}
+                aria-expanded={!half}
+                onClick={() => setHeight(half ? SHEET_FULL : SHEET_HALF)}
+              />
+            )}
             <Drawer.Content className={styles.sheetContent}>
               <Chat phone />
             </Drawer.Content>
@@ -421,6 +529,7 @@ function Chat({ phone }: { phone: boolean }): React.JSX.Element {
           <AboutAnswers />
         </div>
         <div className={styles.headerActions}>
+          {phone ? null : <SideButton />}
           {available ? (
             <IconButton
               label="New chat"
@@ -521,16 +630,23 @@ function Body({ state, phone }: { state: AskState; phone: boolean }): React.JSX.
 
 /* Suggested questions */
 
-function factsOf(question: QuestionAttachment): PresetFacts {
-  return {
-    question: question.id,
-    calculation: question.calculation ?? false,
-  };
+/** The presets for a question: multiple-choice questions and simulations have
+ *  them, and a simulation's depend on whether the reader has begun it. */
+function presetsOf(question: QuestionAttachment | null): (Preset | SimulationPreset)[] {
+  switch (question?.kind) {
+    case "multiple-choice":
+      return presetsFor({ question: question.id, calculation: question.calculation ?? false });
+    case "simulation":
+      return simulationPresets(hasResponses(question.id));
+    default:
+      return [];
+  }
 }
 
-/** The presets for a question: only multiple-choice questions have them. */
-function presetsOf(question: QuestionAttachment | null): Preset[] {
-  return question?.kind === "multiple-choice" ? presetsFor(factsOf(question)) : [];
+/** Whether only a live answer can answer a question's presets, as with a
+ *  simulation's, so a reader who is not signed in signs in to ask one. */
+function isLiveOnly(question: QuestionAttachment): boolean {
+  return question.kind === "simulation";
 }
 
 /** Whether some of a question's presets are not asked yet. */
@@ -546,7 +662,7 @@ type Suggestion = { key: string; label: string; presetId?: string };
 
 const asPreset =
   (question: QuestionAttachment) =>
-  (preset: Preset): Suggestion => ({
+  (preset: Preset | SimulationPreset): Suggestion => ({
     key: usedKey(question.id, preset.id),
     label: preset.label,
     presetId: preset.id,
@@ -599,10 +715,10 @@ function Suggestions({
                 data-used={done ? "" : undefined}
                 title={done ? "Asked" : undefined}
                 onClick={() =>
-                  item.presetId && question
-                    ? askPreset(item.presetId, question)
-                    : signIn
-                      ? askAfterSignIn(item.label)
+                  signIn
+                    ? askAfterSignIn(item.label)
+                    : item.presetId && question
+                      ? askPreset(item.presetId, question)
                       : void ask({ text: item.label, suggested: true })
                 }
               >
@@ -629,7 +745,7 @@ function Suggestions({
  * returns. On the same question: after a preset, its other presets, with
  * the asked ones marked as done; after the reader's own question, or once
  * every preset is asked, the three follow-ups the model wrote. On another
- * multiple-choice question: that question's presets, under its label.
+ * question with presets: that question's, under its label.
  */
 function FollowUps({
   state,
@@ -657,6 +773,7 @@ function FollowUps({
           used={state.used}
           disabled={state.busy}
           caption={target.label}
+          signIn={guest && isLiveOnly(target)}
         />
       </div>
     );
@@ -672,6 +789,7 @@ function FollowUps({
           question={target}
           used={state.used}
           disabled={state.busy}
+          signIn={guest && isLiveOnly(target)}
         />
       </div>
     );
@@ -694,7 +812,14 @@ function FollowUps({
 
 /** What the reader is most likely looking at (page.ts): a practice
  *  question, a section, or the chapter's opening. */
-type Reading = { kind: "question" | "section"; id: string | null; label: string };
+type Reading = {
+  kind: "question" | "section";
+  id: string | null;
+  label: string;
+  /** On a simulation, the reader's responses, so that the panel follows them:
+   *  its presets depend on them. */
+  responses?: string;
+};
 
 /** What Ask AI will read with the next message, kept up to date as the
  *  reader scrolls, answers questions, and moves between pages. */
@@ -708,12 +833,22 @@ function useReading(): Reading | null {
       cancelAnimationFrame(frame);
       frame = requestAnimationFrame(() => {
         const view = currentView();
-        const next =
+        const responses = view?.focus?.id && workOn(view.focus.id).work?.responses;
+        const next: Reading | null =
           view?.focus && view.focusLabel
-            ? { kind: view.focus.kind, id: view.focus.id, label: view.focusLabel }
+            ? {
+                kind: view.focus.kind,
+                id: view.focus.id,
+                label: view.focusLabel,
+                ...(responses ? { responses: JSON.stringify(responses) } : {}),
+              }
             : null;
         setReading((previous) =>
-          previous?.label === next?.label && previous?.id === next?.id ? previous : next,
+          previous?.label === next?.label &&
+          previous?.id === next?.id &&
+          previous?.responses === next?.responses
+            ? previous
+            : next,
         );
         updateTarget(view);
       });
@@ -749,8 +884,9 @@ function Conversation({
   guest: boolean;
 }): React.JSX.Element {
   const scrollRef = useRef<HTMLDivElement>(null);
-  const stick = useRef(true);
+  const stick = useRef(false);
   const reading = useReading();
+  const exam = useIsAskScreen();
   const count = state.messages.length;
   const target = state.target;
   // A new chat starts with the presets for the question the reader is on,
@@ -767,6 +903,7 @@ function Conversation({
   const onScroll = () => {
     const el = scrollRef.current;
     if (!el) return;
+    if (count === 0) return;
     if (el.scrollHeight - el.scrollTop - el.clientHeight < 48) stick.current = true;
     else if (el.scrollTop < lastTop.current - 1) stick.current = false;
     lastTop.current = el.scrollTop;
@@ -776,7 +913,7 @@ function Conversation({
   // view at the bottom only if the reader has not scrolled up to read.
   const last = state.messages[count - 1];
   useLayoutEffect(() => {
-    stick.current = true;
+    stick.current = count > 0;
   }, [count]);
   useLayoutEffect(() => {
     const el = scrollRef.current;
@@ -803,11 +940,21 @@ function Conversation({
         {count === 0 ? (
           <div className={styles.intro}>
             <p className={styles.lead}>
-              {!guest ? (
+              {!guest && exam ? (
+                <>
+                  Ask about the question on your screen, or anything else in the
+                  book.
+                </>
+              ) : !guest ? (
                 <>
                   Ask about anything in the book. {ASK_AI_NAME} reads what is on
                   your screen, practice questions included, so you can ask about
                   "this table" or "question 3".
+                </>
+              ) : target && isLiveOnly(target) ? (
+                <>
+                  {ASK_AI_NAME} can help you get started on a simulation, check
+                  your responses, and explain its answers.
                 </>
               ) : target ? (
                 <>Pick a question to read {ASK_AI_NAME}'s answer. No account needed.</>
@@ -825,6 +972,7 @@ function Conversation({
                 question={target}
                 disabled={state.busy}
                 caption={target.label}
+                signIn={guest && isLiveOnly(target)}
               />
             ) : null}
             <div className={styles.introArt} aria-hidden="true">
@@ -892,6 +1040,9 @@ function AnswerBlock({
   phone: boolean;
   guest: boolean;
 }): React.JSX.Element {
+  // A link from the exam opens a tab of its own, so that it does not end the
+  // test, as the links in the exam's explanations do.
+  const exam = useIsAskScreen();
   return (
     <div className={styles.answerTurn}>
       {message.state === "thinking" ? (
@@ -901,7 +1052,8 @@ function AnswerBlock({
           text={message.text}
           streaming={message.state === "streaming"}
           marks={message.marks}
-          onNavigate={phone ? () => closeAskAI() : undefined}
+          onNavigate={phone && !exam ? () => closeAskAI() : undefined}
+          newTab={exam}
         />
       ) : null}
       {message.state === "stopped" ? <p className={styles.quiet}>Stopped.</p> : null}

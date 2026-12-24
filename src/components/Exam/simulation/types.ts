@@ -5,7 +5,7 @@
 
 /**
  * Text with light emphasis: `**bold**`, `*italic*` and `__underline__`.
- * A backslash keeps the next character literal. See richtext.ts.
+ * A backslash keeps the next character literal. See markup.ts.
  */
 export type RichText = string;
 

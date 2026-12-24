@@ -2,11 +2,13 @@ import type Anthropic from "@anthropic-ai/sdk";
 import type {
   AskAiPage,
   AskAiQuestion,
+  QuestionRef,
   ReaderView,
+  ReaderWork,
   ViewPart,
   ViewQuestion,
 } from "../src/components/AskAI/protocol";
-import type { Preset } from "../src/components/AskAI/presets";
+import type { Preset, SimulationPreset } from "../src/components/AskAI/presets";
 import {
   ancestry,
   SCREEN_QUESTIONS,
@@ -41,11 +43,11 @@ export type Quote = { text: string; section: string | null };
 
 /** A question to build: chat.ts's request, or a saved answer's. */
 export type TurnRequest = {
-  preset: Preset | undefined;
+  preset: Preset | SimulationPreset | undefined;
   message: string;
   path: string | null;
   section: string | null;
-  question: { id: string; picked: number | null } | null;
+  question: QuestionRef | null;
   quotes: Quote[];
   view: ReaderView | null;
   /** For a saved answer written for every reader who asks: leave out what
@@ -61,29 +63,37 @@ export type BuiltTurn = {
 
 /** Stored with each question: where the reader was, and which pieces of
  *  book text went with it, by reference, with the hash of each (see
- *  refs.json). */
+ *  refs.json). A reader's responses to a simulation are in `answers`, not
+ *  with the question. */
 export type TurnContext = {
   path: string | null;
   page: string | null;
   section: string | null;
-  question: { id: string; picked: number | null } | null;
+  question: QuestionRef | null;
   quotes: Quote[];
   /** What was on the reader's screen (absent before the browser sent it). */
   view?: ReaderView | null;
   /** "chapter:<uid>", "intro:<uid>", "section:<uid>#<id>", "question:<id>" */
   sent: string[];
   hashes: Record<string, string>;
-  /** The reader's answer to the chat's question, as last told to the model
-   *  (answerState), so it is told again only when it changes. */
+  /** The reader's answer to the chat's question, and their responses to a
+   *  simulation, as last told to the model (answerState), so each is told
+   *  again only when it changes. */
   answers?: Record<string, string>;
 };
 
 /* This question */
 
-/** The reader's answer to a question, as a short key, to tell whether it
- *  changed since the model last heard it. */
-function answerState(question: AskAiQuestion, picked: number | null): string {
-  return question.kind === "multiple-choice" ? `picked:${picked ?? "none"}` : "none";
+/** The reader's answer to a question, to tell whether it changed since the
+ *  model last heard it: a short key, or what a simulation's block says. */
+function answerState(question: AskAiQuestion, work: ReaderWork, block: string | null): string {
+  if (question.kind === "multiple-choice") return `picked:${work.picked ?? "none"}`;
+  return question.kind === "simulation" && block ? block : "none";
+}
+
+/** Without the responses to a simulation, for the record. */
+function withoutWork<T extends ReaderWork>({ work: _, ...rest }: T): Omit<T, "work"> {
+  return rest;
 }
 
 function percent(share: number): string {
@@ -125,7 +135,35 @@ function questionDoing(view: ViewQuestion, question: AskAiQuestion | undefined):
   if (question?.kind === "problem") {
     return view.answerShown ? "they have opened the book's answer" : "the book's answer is closed";
   }
+  if (question?.kind === "simulation") {
+    return "a task-based simulation; <reader_responses> says how far they are";
+  }
   return "";
+}
+
+/** Where a message comes from: a chapter, its practice set, or a practice
+ *  session (/practice/session), whose questions come from any chapters. */
+type Place = "chapter" | "set" | "session";
+
+function placeOf(path: string | null): Place {
+  if (!path?.startsWith("/practice/")) return "chapter";
+  return path.replace(/\/+$/, "") === "/practice/session" ? "session" : "set";
+}
+
+const EXAM_SCREEN =
+  "They are in the exam view: a screen laid out like the CPA exam's, with one question at a time, a calculator, and a spreadsheet.";
+
+function placeLine(page: AskAiPage, place: Place): string {
+  switch (place) {
+    case "chapter":
+      return `The reader is in the chapter "${page.title}" (${page.exam}).`;
+    // A practice set (practice/) is a page of questions only, grouped under
+    // its chapter's headings, so its sections are the chapter's.
+    case "set":
+      return `The reader is on the practice set for the chapter "${page.title}" (${page.exam}): a page of practice questions kept apart from the chapter, grouped under the chapter's section titles. The <section> text comes from the chapter itself.`;
+    case "session":
+      return `The reader is in a practice session: questions drawn from one or more chapters. The chapter "${page.title}" (${page.exam}) teaches the question they are on. They do not have it open, so the <section> text is not on their screen.`;
+  }
 }
 
 /**
@@ -138,15 +176,10 @@ function readerViewBlock(
   reading: { title: string } | undefined,
   questions: Map<string, AskAiQuestion>,
   about: { id: string; preset: boolean } | null,
-  practiceSet: boolean,
+  place: Place,
 ): string {
-  // A practice set (practice/) is a page of questions only, grouped under
-  // its chapter's headings, so its sections are the chapter's.
-  const lines = [
-    practiceSet
-      ? `The reader is on the practice set for the chapter "${page.title}" (${page.exam}): a page of practice questions kept apart from the chapter, grouped under the chapter's section titles. The <section> text comes from the chapter itself.`
-      : `The reader is in the chapter "${page.title}" (${page.exam}).`,
-  ];
+  const lines = [placeLine(page, place)];
+  if (view?.exam) lines.push(EXAM_SCREEN);
   // The question attached to the message, which a preset is about.
   const aboutLine = about
     ? (() => {
@@ -160,9 +193,9 @@ function readerViewBlock(
       })()
     : null;
   if (!view || (view.sections.length === 0 && view.questions.length === 0)) {
-    if (reading && !practiceSet) {
+    if (reading && place === "chapter") {
       lines[0] = lines[0].replace(/\.$/, `, in the section "${reading.title}".`);
-    } else if (reading) {
+    } else if (reading && place === "set") {
       lines.push(`They are in its group "${reading.title}".`);
     }
     if (aboutLine) lines.push(aboutLine);
@@ -243,9 +276,30 @@ export async function buildTurn(
     }
   };
 
-  const uid = request.path ? await pageAtPath(env, request.path) : null;
+  /** Tells the model how the reader answered a question, or how far they are
+   *  in a simulation, unless it heard the same before. */
+  const tellAnswer = (id: string, found: AskAiQuestion, work: ReaderWork, firstTime: boolean) => {
+    const block = readerAnswerBlock(id, found, work);
+    const state = answerState(found, work, block);
+    if (block && (firstTime || answersBefore[id] !== state)) blocks.push(block);
+    answers[id] = state;
+  };
+
+  // The page: the chapter, or in a practice session, which is no chapter's,
+  // the chapter of the question the reader is on, or opened Ask AI from.
+  const place = placeOf(request.path);
+  let uid = request.path ? await pageAtPath(env, request.path) : null;
+  if (place === "session") {
+    const focused = request.view?.focus?.kind === "question" ? request.view.focus.id : null;
+    const on = focused ?? request.question?.id;
+    uid = (on && (await loadQuestion(env, on))?.page) || null;
+  }
   const page = uid ? await loadPage(env, uid) : null;
-  const view = page ? request.view : null;
+  // A session's page has none of the chapter's sections on it.
+  const view =
+    page && request.view
+      ? { ...request.view, sections: place === "session" ? [] : request.view.sections }
+      : null;
 
   // The question the reader opened Ask AI from, with its chapter and the
   // section that teaches it. The reader's answer to it is told again only
@@ -270,19 +324,14 @@ export async function buildTurn(
       // A saved answer written for every reader says nothing of the
       // reader's answer, so the question after it tells the model.
       if (!request.withoutPick) {
-        const state = answerState(question, request.question.picked);
-        if (firstTime || answersBefore[request.question.id] !== state) {
-          const answer = readerAnswerBlock(request.question.id, question, request.question.picked);
-          if (answer) blocks.push(answer);
-        }
-        answers[request.question.id] = state;
+        tellAnswer(request.question.id, question, request.question, firstTime);
       }
     }
   }
 
-  // Practice questions on the screen, from this chapter: what the reader is
-  // most likely looking at first, then the ones that fill the most of the
-  // screen.
+  // Practice questions on the screen, from this chapter, or any in a session:
+  // what the reader is most likely looking at first, then the ones that fill
+  // the most of the screen.
   const screenQuestions = new Map<string, AskAiQuestion>();
   if (question && request.question) screenQuestions.set(request.question.id, question);
   if (page && view) {
@@ -293,13 +342,16 @@ export async function buildTurn(
     for (const item of ordered) {
       if (screenQuestions.has(item.id)) continue;
       const found = await loadQuestion(env, item.id);
-      if (!found || found.page !== page.uid) continue;
+      if (!found || (found.page !== page.uid && place !== "session")) continue;
       screenQuestions.set(item.id, found);
-      if (isSent(`question:${item.id}`)) continue;
-      if (added < SCREEN_QUESTIONS || item.id === view.focus?.id) {
+      const firstTime = !isSent(`question:${item.id}`);
+      if (firstTime) {
+        if (added >= SCREEN_QUESTIONS && item.id !== view.focus?.id) continue;
         add(`question:${item.id}`, found.hash, questionBlock(item.id, found));
         added++;
       }
+      // What <reader_view> has no room for.
+      if (found.kind === "simulation") tellAnswer(item.id, found, item, firstTime);
     }
   }
 
@@ -319,7 +371,7 @@ export async function buildTurn(
   if (page) {
     add(`chapter:${page.uid}`, page.hash, chapterBlock(page));
     if (reading && !isQuestionSet(reading)) addSection(page, reading.id);
-    else if ((atOpening || (!reading && !question)) && page.intro) {
+    else if ((atOpening || (!reading && !question && !focusQuestion)) && page.intro) {
       add(`intro:${page.uid}`, page.hash, introBlock(page));
     }
     // Other sections that fill much of the screen, within a budget
@@ -346,9 +398,8 @@ export async function buildTurn(
     question && request.question
       ? { id: request.question.id, preset: Boolean(request.preset) }
       : null;
-  const practiceSet = Boolean(request.path?.startsWith("/practice/"));
   if (page) {
-    blocks.push(readerViewBlock(page, view, reading, screenQuestions, about, practiceSet));
+    blocks.push(readerViewBlock(page, view, reading, screenQuestions, about, place));
   }
 
   const content: Anthropic.TextBlockParam[] = [];
@@ -364,9 +415,9 @@ export async function buildTurn(
       path: request.path,
       page: uid,
       section: reading ? reading.id : null,
-      question: request.question,
+      question: request.question && withoutWork(request.question),
       quotes: request.quotes,
-      view,
+      view: view && { ...view, questions: view.questions.map(withoutWork) },
       sent,
       hashes,
       answers,

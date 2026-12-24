@@ -1000,6 +1000,15 @@ svg[id^="mermaid-svg"] .edgeLabel foreignObject {
   /* The panel's default width. The reader can drag its edge wider or
      narrower, which sets this inline on <html> (AskAI/width.ts). */
   --ask-ai-width: clamp(22rem, 32vw, 28rem);
+  /* The room kept beside the panel, however wide the reader drags it
+     (AskAI/width.ts): for the chapter, and below for the exam. */
+  --ask-ai-room: 36rem;
+  /* The room the open panel takes at each side of the window: its width at
+     the side it is on, on desktop (below). */
+  --ask-ai-left: 0px;
+  --ask-ai-right: 0px;
+  /* And on phones, at the foot of the window (AskAI/sheet.ts sets it). */
+  --ask-ai-bottom: 0px;
   /* Beside the open panel, the docs sidebar folds into a rail this wide
      when the chapter would have too little room
      (src/theme/DocRoot/Layout/Sidebar). */
@@ -1033,22 +1042,32 @@ html[data-ask-ai="off"] [data-ask-ai-control] {
 }
 
 /* Desktop, while the panel is open: the table of contents steps aside, the
-   page leaves room for the panel on the right, and the chapter keeps its
+   page leaves room for the panel, on the right, and the chapter keeps its
    usual column, centered in the space between the sidebar and the panel.
+   With the panel on the left (AskAI/side.ts), the page leaves the room there.
    When the window is too narrow for all three, the docs sidebar folds into a
    rail on the left with a button that slides it out over the page
    (src/theme/DocRoot/Layout/Sidebar). The navbar still hides and returns
    with scrolling, and the panel and the sidebar follow its bottom edge
    (--ask-ai-top, from Panel.tsx). */
 @media (min-width: 997px) {
+  html[data-ask-ai-panel="open"] {
+    --ask-ai-right: var(--ask-ai-width);
+  }
+
+  html[data-ask-ai-panel="open"][data-ask-ai-side="left"] {
+    --ask-ai-left: var(--ask-ai-width);
+    --ask-ai-right: 0px;
+  }
+
   html[data-ask-ai-panel="open"] .main-wrapper {
-    padding-right: var(--ask-ai-width);
+    padding-right: var(--ask-ai-right);
+    padding-left: var(--ask-ai-left);
   }
 
   html[data-ask-ai-panel="open"] .footer {
-    padding-right: calc(
-      var(--ask-ai-width) + var(--ifm-footer-padding-horizontal)
-    );
+    padding-right: calc(var(--ask-ai-right) + var(--ifm-footer-padding-horizontal));
+    padding-left: calc(var(--ask-ai-left) + var(--ifm-footer-padding-horizontal));
   }
 
   html[data-ask-ai-panel="open"] .col:has(> .theme-doc-toc-desktop) {
@@ -1064,7 +1083,7 @@ html[data-ask-ai="off"] [data-ask-ai-control] {
   }
 
   html[data-ask-ai-panel="open"] .theme-back-to-top-button {
-    right: calc(var(--ask-ai-width) + 1.3rem);
+    right: calc(var(--ask-ai-right) + 1.3rem);
     bottom: 1.3rem;
   }
 }
@@ -1115,4 +1134,29 @@ html[data-practice-view="exam"] body {
 
 html[data-practice-view="exam"] #__docusaurus {
   display: none;
+}
+
+/* A chapter can scroll its last lines clear of the sheet. */
+html[data-ask-ai-half] .main-wrapper {
+  padding-bottom: var(--ask-ai-bottom);
+}
+
+/* The exam gives up a side of the window to the open Ask AI panel. Its own
+   stylesheets go by the room left (.exam-frame in exam.css). Where that would
+   be a phone's, Ask AI is a bottom sheet over the exam (AskAI/Panel.tsx), and
+   the exam keeps the window. */
+html[data-practice-view="exam"] {
+  --ask-ai-room: 44rem;
+}
+
+.exam-frame {
+  margin-right: var(--ask-ai-right);
+  margin-left: var(--ask-ai-left);
+}
+
+@media (max-width: 1079px) {
+  html[data-ask-ai-panel="open"][data-practice-view="exam"] {
+    --ask-ai-left: 0px;
+    --ask-ai-right: 0px;
+  }
 }

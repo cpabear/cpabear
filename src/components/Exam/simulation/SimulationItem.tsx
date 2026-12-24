@@ -8,6 +8,7 @@ import {
   useState,
 } from "react";
 
+import { type Area, examArea } from "../screen";
 import { AnswerKey } from "./AnswerKey";
 import { DocBlocks } from "./DocBlocks";
 import { DocumentReview } from "./DocumentReview";
@@ -19,7 +20,7 @@ import { OptionListDialog } from "./OptionListDialog";
 import { ResponseGrid } from "./ResponseGrid";
 import { type Control, SimulationContext, type SimulationContextValue } from "./context";
 import type { Span } from "./highlight";
-import { type Rect, cascadeRect, tileRects } from "./layout";
+import { type Rect, type Viewport, cascadeRect, tileRects } from "./layout";
 import type { DocBlock, ResponseChanges, Responses, TbsBlock, TbsQuestion } from "./types";
 
 import "./simulation.css";
@@ -30,11 +31,11 @@ const ANSWER_KEY = "answer-key";
 const NO_RESPONSES: Responses = {};
 const NO_HIGHLIGHTS: readonly Span[] = [];
 
-const viewport = () => ({ width: window.innerWidth, height: window.innerHeight });
-
 interface OpenWindow {
   id: string;
   rect: Rect;
+  /** The exam's room when the window was put there. */
+  room: Area;
 }
 
 /** Runs of prose are set in one column; a response area between them is on its own. */
@@ -139,16 +140,16 @@ export function SimulationItem(props: SimulationItemProps) {
       const open = now.find((w) => w.id === id);
       if (open) return [...now.filter((w) => w !== open), open];
       // The first step of the cascade that no window is sitting on.
-      const screen = viewport();
-      let rect = cascadeRect(now.length, screen);
+      const room = examArea();
+      let rect = cascadeRect(now.length, room);
       for (let step = 0; step < now.length; step++) {
-        const free = cascadeRect(step, screen);
+        const free = cascadeRect(step, room);
         if (!now.some((w) => w.rect.left === free.left && w.rect.top === free.top)) {
           rect = free;
           break;
         }
       }
-      return [...now, { id, rect }];
+      return [...now, { id, rect, room }];
     });
   };
 
@@ -161,10 +162,11 @@ export function SimulationItem(props: SimulationItemProps) {
     });
   };
 
-  const arrange = (place: (index: number, count: number) => Rect) => {
+  const arrange = (place: (index: number, count: number, room: Viewport) => Rect) => {
     // Every open exhibit comes in front of the tools, in the order they were.
     onRaiseExhibits(windows.map((w) => w.id));
-    setWindows((now) => now.map((w, i) => ({ ...w, rect: place(i, now.length) })));
+    const room = examArea();
+    setWindows((now) => now.map((w, i) => ({ ...w, rect: place(i, now.length, room), room })));
   };
 
   let journals = 0;
@@ -176,8 +178,8 @@ export function SimulationItem(props: SimulationItemProps) {
           links={links}
           open={windows.map((w) => w.id)}
           onOpen={openExhibit}
-          onCascade={() => arrange((i) => cascadeRect(i, viewport()))}
-          onTile={() => arrange((i, count) => tileRects(count, viewport())[i])}
+          onCascade={() => arrange((i, _count, room) => cascadeRect(i, room))}
+          onTile={() => arrange((i, count, room) => tileRects(count, room)[i])}
           onCloseAll={() => setWindows([])}
         />
 
@@ -248,9 +250,10 @@ export function SimulationItem(props: SimulationItemProps) {
               key={link.id}
               title={exhibit ? exhibit.title : "Correct Answer"}
               rect={windows[depth].rect}
+              room={windows[depth].room}
               zIndex={props.exhibitZ(link.id)}
               onChange={(rect) =>
-                setWindows((now) => now.map((w) => (w.id === link.id ? { ...w, rect } : w)))
+                setWindows((now) => now.map((w) => (w.id === link.id ? { ...w, rect, room: examArea() } : w)))
               }
               onActivate={() => raise(link.id)}
               onClose={() => setWindows((now) => now.filter((w) => w.id !== link.id))}

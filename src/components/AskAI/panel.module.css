@@ -1,5 +1,5 @@
 /* The Ask AI panel: the same page as the book, not a card. It sits on the
-   page background, with the spotlight's bar along its left edge on desktop
+   page background, with the spotlight's bar along its inner edge on desktop
    (Spotlight.tsx) in place of a border, and Inter throughout, with the
    reader's messages and the answers at 16px. Fills are kept for
    the few things a reader acts on (the message box, the reader's own
@@ -15,23 +15,54 @@
   color: var(--ifm-font-color-base);
 }
 
-/* Desktop: along the right edge, from the navbar down. custom.css hides the
-   sidebar and the table of contents and leaves room for it. */
+/* Desktop: along the right edge, or the left (side.ts), from the navbar down.
+   custom.css hides the table of contents and leaves room for it. */
 .aside {
   position: fixed;
   top: var(--ask-ai-top, var(--ifm-navbar-height));
   right: 0;
   bottom: 0;
-  z-index: calc(var(--ifm-z-index-fixed) - 1);
+  /* Under the spotlight's bar. */
+  z-index: calc(var(--ifm-z-index-fixed) - 2);
   width: var(--ask-ai-width);
   background: var(--cpab-page-background);
+}
+
+.aside[data-side="left"] {
+  right: auto;
+  left: 0;
 }
 
 .aside[hidden] {
   display: none;
 }
 
-/* The handle along the panel's left edge that drags it wider or narrower
+/* Beside the exam, which is light in both modes, the panel keeps the reader's
+   mode, and its edge is a plain hairline, since there is no spotlight. */
+.aside[data-exam] {
+  color-scheme: light;
+}
+
+[data-theme="dark"] .aside[data-exam] {
+  color-scheme: dark;
+}
+
+.aside[data-exam]::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 1px;
+  background: var(--cpab-hairline);
+}
+
+.aside[data-exam][data-side="left"]::before {
+  right: 0;
+  left: auto;
+}
+
+/* The handle along the panel's inner edge that drags it wider or narrower
    (width.ts). It straddles the spotlight's bar, and shows on hover as a
    soft gray line around the bar, darker while it is dragged. */
 .resizer {
@@ -43,6 +74,11 @@
   width: 10px;
   cursor: col-resize;
   touch-action: none;
+}
+
+.aside[data-side="left"] .resizer {
+  right: -5px;
+  left: auto;
 }
 
 .resizer::after {
@@ -199,8 +235,9 @@
   height: 1.1rem;
 }
 
-/* New chat's pen sits a little smaller than the toggle beside it, whose
-   icon is the navbar toggle's size. */
+/* New chat's pen, and the arrow that moves the panel, sit a little smaller
+   than the toggle beside them, whose icon is the navbar toggle's size. */
+.header .sideButton svg,
 .header .newChat svg {
   width: 1rem;
   height: 1rem;
@@ -253,6 +290,7 @@
   overflow-y: auto;
   overscroll-behavior: contain;
   padding: 0.25rem 1.25rem 1rem;
+  container: chat / size;
 }
 
 .center {
@@ -323,6 +361,14 @@
   justify-content: center;
   padding: 1.5rem 0;
   pointer-events: none;
+}
+
+/* On the half sheet, or a phone on its side, the suggested questions need the
+   room. */
+@container chat (max-height: 21rem) {
+  .introArt {
+    display: none;
+  }
 }
 
 /* The image is 194 by 256 pixels, twice the size it shows at. */
@@ -1143,7 +1189,10 @@
   height: 1.1rem;
 }
 
-/* Phones: a bottom sheet, as the reader settings use. */
+/* Phones: a bottom sheet, with two heights (sheet.ts). The sheet is always as
+   tall as the full one, and at half it is pushed down by
+   --drawer-snap-point-offset, with as much padding at its foot, so the message
+   box stays in view. ::after is what shows under it as it springs. */
 .backdrop {
   position: fixed;
   inset: 0;
@@ -1159,8 +1208,19 @@
 }
 
 .backdrop[data-starting-style],
-.backdrop[data-ending-style] {
+.backdrop[data-ending-style],
+.backdrop[data-half] {
   opacity: 0;
+}
+
+/* At half its height the sheet leaves the page above it in use (sheet.ts). */
+.backdrop[data-half],
+.viewport[data-half] {
+  pointer-events: none;
+}
+
+.viewport[data-half] .sheet {
+  pointer-events: auto;
 }
 
 .backdrop[data-swiping] {
@@ -1178,19 +1238,20 @@
 
 .sheet {
   --bleed: 3rem;
+  --pushed: calc(var(--drawer-snap-point-offset, 0px) + var(--drawer-swipe-movement-y));
+  position: relative;
   box-sizing: border-box;
   display: flex;
   flex-direction: column;
   width: 100%;
-  height: calc(88dvh + var(--bleed));
-  margin-bottom: calc(-1 * var(--bleed));
-  padding: 0.5rem 0 calc(env(safe-area-inset-bottom, 0px) + var(--bleed));
+  height: 90dvh;
+  padding: 0.5rem 0 calc(env(safe-area-inset-bottom, 0px) + max(0px, var(--pushed)));
   border-radius: 1rem 1rem 0 0;
   background: var(--ifm-background-surface-color);
   color: var(--ifm-font-color-base);
   box-shadow: 0 -4px 24px rgb(0 0 0 / 12%);
   outline: 0;
-  transform: translateY(var(--drawer-swipe-movement-y));
+  transform: translateY(var(--pushed));
   transition: transform 450ms cubic-bezier(0.32, 0.72, 0, 1);
   will-change: transform;
 }
@@ -1199,9 +1260,23 @@
   background: var(--cpab-page-background);
 }
 
+.sheet::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  right: 0;
+  left: 0;
+  height: var(--bleed);
+  background: inherit;
+}
+
 .sheet[data-starting-style],
 .sheet[data-ending-style] {
-  transform: translateY(calc(100% - var(--bleed) + 2px));
+  transform: translateY(calc(100% + 2px));
+}
+
+.sheet[data-swiping] {
+  transition-duration: 0ms;
 }
 
 .sheet[data-ending-style] {
@@ -1217,6 +1292,25 @@
   background: var(--ifm-color-emphasis-300);
 }
 
+/* The bar is thin, and the button around it as wide as the sheet's middle and
+   tall enough for a finger. */
+.handleButton {
+  position: relative;
+  border: none;
+  cursor: pointer;
+}
+
+.handleButton::after {
+  content: "";
+  position: absolute;
+  inset: -0.75rem -4rem;
+}
+
+.handleButton:focus-visible {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 3px;
+}
+
 .sheetContent {
   display: flex;
   flex: 1;
@@ -1229,6 +1323,26 @@
 
 .sheet .header {
   padding: 0.25rem 0.75rem 0.25rem 1.25rem;
+}
+
+/* Room for a finger. */
+.sheet .iconButton {
+  width: 2.75rem;
+  height: 2.75rem;
+}
+
+.sheet .suggestion {
+  padding-block: 0.75rem;
+}
+
+.sheet .chipRemove {
+  position: relative;
+}
+
+.sheet .chipRemove::after {
+  content: "";
+  position: absolute;
+  inset: -0.75rem;
 }
 
 /* Bigger text on phones keeps the browser from zooming into the box. */

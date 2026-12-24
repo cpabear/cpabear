@@ -10,6 +10,23 @@
  * the file stays close to the test bank's (github.com/cpabear/testbank).
  */
 
+/*
+ * The room the exam has: the window, less the Ask AI panel beside it
+ * (custom.css). The floating windows are placed in it, and the container
+ * queries and the cqw and cqh units below measure it, as screen.ts does.
+ */
+.exam-frame {
+  position: relative;
+  height: 100dvh;
+  overflow: clip;
+  contain: layout;
+  container: exam / size;
+}
+
+.exam-frame[hidden] {
+  display: none;
+}
+
 .exam {
   --exam-teal: #043a4e;
   --exam-teal-dark: #032b3a;
@@ -25,16 +42,15 @@
 
   display: flex;
   flex-direction: column;
-  height: 100dvh;
+  box-sizing: border-box;
+  height: 100%;
+  /* The room Ask AI's sheet takes on phones, at half its height. */
+  padding-bottom: var(--ask-ai-bottom);
   background: var(--exam-page);
   color: #000;
   font-family: Roboto, Arial, sans-serif;
   font-size: 16px;
   line-height: 1.2;
-}
-
-.exam[hidden] {
-  display: none;
 }
 
 .exam button {
@@ -192,8 +208,8 @@
 .exam-toolbar {
   display: grid;
   flex: none;
-  /* The last column is the exam's Submit button, left empty: it keeps the tools
-     where they are on the exam. */
+  /* The last column is the exam's Submit button's, which Ask AI takes: it keeps
+     the tools where they are on the exam. */
   grid-template-columns: 321px 1fr minmax(0, 349px);
   height: 77px;
   border-bottom: 1px solid var(--exam-orange);
@@ -284,6 +300,20 @@
   padding-right: 12px;
 }
 
+/* Ask AI, at the right end of the toolbar, apart from the exam's own tools. */
+.exam-tools--ask {
+  justify-content: flex-end;
+  padding-right: 12px;
+}
+
+.exam .exam-tool--ask {
+  width: 82px;
+}
+
+.exam .exam-tool.exam-tool--ask {
+  margin-left: 0;
+}
+
 .exam-tool svg {
   flex: none;
   margin-top: 1px;
@@ -302,6 +332,17 @@
 
 .exam-tool--help .exam-tool__label {
   margin-top: -3px;
+}
+
+/* Beside Ask AI in a small window: the clock's face gives up room for it. */
+@container exam (max-width: 800px) {
+  .exam-toolbar {
+    grid-template-columns: 246px 1fr 94px;
+  }
+
+  .exam-timer__digits {
+    margin-left: 20px;
+  }
 }
 
 /* Pointing at a tool lights its picture; the label only gains an underline. */
@@ -384,7 +425,7 @@
   grid-template-columns: repeat(auto-fill, 36px);
   justify-content: center;
   width: 1056px;
-  max-width: calc(100vw - 24px);
+  max-width: calc(100cqw - 24px);
   height: auto;
   padding: 8px 0 7px;
 }
@@ -403,7 +444,7 @@
 /* A session drawn from a whole section: too many for rows, so one that scrolls. */
 .exam-pager--long {
   width: 1056px;
-  max-width: calc(100vw - 24px);
+  max-width: calc(100cqw - 24px);
   height: 40px;
   align-items: center;
   overflow: auto hidden;
@@ -810,15 +851,15 @@
 /* Placed by its left edge, so hiding the tape shrinks the window where it stands. */
 .exam-window--calculator {
   top: 150px;
-  left: calc(100vw - 445px);
+  left: calc(100cqw - 445px);
 }
 
 .exam-window--help {
   top: 150px;
   right: 0;
   width: 1020px;
-  max-width: calc(100vw - 16px);
-  height: min(906px, 100dvh - 158px);
+  max-width: calc(100cqw - 16px);
+  height: min(906px, 100cqh - 158px);
   min-width: 480px;
   min-height: 240px;
   overflow: hidden;
@@ -1226,8 +1267,8 @@
   top: 20px;
   left: max(8px, 50% - 493px);
   width: 987px;
-  max-width: calc(100vw - 16px);
-  max-height: calc(100dvh - 40px);
+  max-width: calc(100cqw - 16px);
+  max-height: calc(100cqh - 40px);
 }
 
 .exam-overview .exam-window__titlebar {
@@ -1347,7 +1388,7 @@
 
 .exam-confirm {
   width: 925px;
-  max-width: calc(100vw - 32px);
+  max-width: calc(100cqw - 32px);
   border-left: 5px solid var(--exam-orange);
   background: #fff;
   box-shadow: 2px 2px 4px #333;
@@ -1495,7 +1536,7 @@
 
 /* Either way up: the calculator without its tape and memory, which the buttons
    in its title bar bring back. Repeated in screen.ts. */
-@media (max-width: 700px), (max-height: 500px) {
+@container exam (max-width: 700px) or (max-height: 500px) {
   .exam-window--calculator .exam-window__titlebar {
     height: 34px;
     cursor: default;
@@ -1543,7 +1584,7 @@
 }
 
 /* Repeated in screen.ts, and in custom.css. */
-@media (max-width: 700px) {
+@container exam (max-width: 700px) {
   .exam-ribbon {
     align-items: center;
     height: 40px;
@@ -1623,7 +1664,8 @@
   .exam .exam-tool,
   .exam .exam-tool--spreadsheet,
   .exam .exam-tool--overview,
-  .exam .exam-tool--help {
+  .exam .exam-tool--help,
+  .exam .exam-tool--ask {
     justify-content: center;
     width: auto;
     min-width: 46px;
@@ -1777,7 +1819,13 @@
     box-shadow: 0 0 6px rgb(0 0 0 / 0.5);
   }
 
-  /* The arrows above the question are enough while it is open. */
+  /* The question and Ask AI's sheet leave no room for it. */
+  html[data-ask-ai-half] .exam-window--calculator {
+    display: none;
+  }
+
+  /* The arrows above the question are enough while either is open. */
+  html[data-ask-ai-half] .exam-card__footer:not(:has(.exam-card__retry)),
   .exam--calculator .exam-card__footer:not(:has(.exam-card__retry)) {
     display: none;
   }
@@ -1823,8 +1871,8 @@
   .exam-window--help {
     top: 8px;
     right: 8px;
-    width: calc(100vw - 16px);
-    height: calc(100dvh - 16px);
+    width: calc(100cqw - 16px);
+    height: calc(100cqh - 16px);
     min-width: 0;
     resize: none;
   }
@@ -1869,7 +1917,7 @@
 
   .exam-overview {
     top: 8px;
-    max-height: calc(100dvh - 16px);
+    max-height: calc(100cqh - 16px);
   }
 
   .exam-overview__head em {
@@ -1892,7 +1940,7 @@
 }
 
 /* The smallest phones. */
-@media (max-width: 359px) {
+@container exam (max-width: 359px) {
   .exam-timer__digits {
     font-size: 32px;
   }
@@ -1904,7 +1952,8 @@
   .exam .exam-tool,
   .exam .exam-tool--spreadsheet,
   .exam .exam-tool--overview,
-  .exam .exam-tool--help {
+  .exam .exam-tool--help,
+  .exam .exam-tool--ask {
     min-width: 40px;
     padding: 0 4px;
   }
@@ -1912,14 +1961,10 @@
 
 /* A phone on its side is too short to hold the toolbar still: the whole screen
    scrolls. Repeated, with the width above, in screen.ts. */
-@media (max-height: 500px) {
+@container exam (max-height: 500px) {
   .exam {
     display: block;
     overflow-y: auto;
-  }
-
-  .exam[hidden] {
-    display: none;
   }
 
   .exam-card {
@@ -1933,12 +1978,12 @@
   }
 
   .exam-window--calculator {
-    max-height: 100dvh;
+    max-height: 100cqh;
   }
 }
 
 /* Beside the question, which keeps to the room at its left. */
-@media (max-height: 500px) and (min-width: 520px) {
+@container exam (max-height: 500px) and (min-width: 520px) {
   .exam-window--calculator {
     position: fixed;
     top: auto;

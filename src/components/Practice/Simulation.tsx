@@ -1,6 +1,9 @@
-import React, { useId, useMemo, useState, type ReactNode } from "react";
+import React, { useEffect, useId, useMemo, useState, type ReactNode } from "react";
 import clsx from "clsx";
 import { Check, ChevronRight, ClipboardList, RotateCcw, X } from "lucide-react";
+import AskAIButton from "@site/src/components/AskAI/AskAIButton";
+import type { SimulationWork } from "@site/src/components/AskAI/protocol";
+import { onLeaveToSignIn, reportWork } from "@site/src/components/AskAI/store";
 import { formatNumber, parseEntry, storeNumber } from "@site/src/components/Exam/simulation/format";
 import { Rich } from "@site/src/components/Exam/simulation/RichText";
 import {
@@ -30,6 +33,7 @@ import type {
   RichText,
   TbsQuestion,
 } from "@site/src/components/Exam/simulation/types";
+import { keepWork, takeWork } from "./keptWork";
 import styles from "./simulation.module.css";
 
 // A task-based simulation in the CPA Bear view: the task the exam view shows
@@ -58,8 +62,18 @@ export default function Simulation({
   badge: string;
   onResult?: (score: { correct: number; total: number }) => void;
 }): React.JSX.Element {
-  const [responses, setResponses] = useState<Responses>({});
-  const [checked, setChecked] = useState(false);
+  const { id } = question;
+  // What the reader had entered, back from signing in to Ask AI.
+  const [kept] = useState(() => takeWork<SimulationWork>(id));
+  const [responses, setResponses] = useState<Responses>(kept?.responses ?? {});
+  const [checked, setChecked] = useState(kept?.checked ?? false);
+  useEffect(() => {
+    const now: SimulationWork = { responses, checked };
+    // So that Ask AI knows how far the reader is.
+    reportWork(id, now);
+    if (Object.keys(responses).length === 0) return;
+    return onLeaveToSignIn(() => keepWork(id, now));
+  }, [id, responses, checked]);
   const respond = (changes: ResponseChanges) =>
     setResponses((before) => {
       const next = { ...before };
@@ -86,15 +100,23 @@ export default function Simulation({
   let area = -1;
   let entries = 0;
   return (
-    <section id={question.id} className={styles.simulation} aria-label={badge} data-pagefind-ignore="all">
+    <section
+      id={id}
+      className={styles.simulation}
+      aria-label={badge}
+      data-question="simulation"
+      data-question-label={badge}
+      data-pagefind-ignore="all"
+    >
       <header className={styles.header}>
         <span className={styles.badge}>
           <ClipboardList aria-hidden />
           {badge}
         </span>
         <span className={styles.rule} aria-hidden />
+        <AskAIButton compact question={{ id, kind: "simulation", label: badge }} />
       </header>
-      <p className={styles.id}>{question.id}</p>
+      <p className={styles.id}>{id}</p>
 
       <p className={styles.exhibitsLabel}>Exhibits</p>
       <div className={styles.exhibits}>

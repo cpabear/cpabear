@@ -1,16 +1,22 @@
 import {
   VIEW_LIMITS,
   type ReaderView,
+  type ReaderWork,
   type ViewPart,
   type ViewQuestion,
   type ViewSection,
 } from "./protocol";
 import { isCalculationChoices } from "./presets";
+import { getAskScreen } from "./screen";
+import { pageBottom } from "./sheet";
+import type { QuestionAttachment } from "./store";
 
 // Where the reader is in the chapter, read from the page itself: the
 // headings in the chapter's text carry the same IDs as the book's sections
 // (see "Stable References" in AGENTS.md), and practice questions carry their
-// question IDs, so the API can find their text from the IDs alone.
+// question IDs, so the API can find their text from the IDs alone. In the exam
+// view, which covers the page and shows one question at a time, it is the
+// question on that screen instead (screen.ts).
 
 const HEADINGS = "article .markdown :is(h2, h3, h4)[id]";
 
@@ -32,12 +38,13 @@ export function headingTitle(id: string): string | null {
 export function readingLine(): number {
   const navbar = document.querySelector(".navbar");
   const top = navbar ? navbar.getBoundingClientRect().bottom : 0;
-  return Math.max(top + 80, window.innerHeight * 0.3);
+  return Math.max(top + 80, pageBottom() * 0.3);
 }
 
 /** The section the reader is reading: the last heading above the reading
  *  line, or null in a chapter's opening. */
 export function currentSection(): string | null {
+  if (getAskScreen()) return null;
   const line = readingLine();
   let current: string | null = null;
   for (const heading of headings()) {
@@ -49,7 +56,7 @@ export function currentSection(): string | null {
 
 /* What is on screen */
 
-const QUESTION_ID = /^(MCQ|PRB)-[A-Z]{3}-\d{5}$/;
+const QUESTION_ID = /^(MCQ|PRB|TBS)-[A-Z]{3}-\d{5}$/;
 /** How long a click or tap in a question marks it as the one the reader is
  *  working on. */
 const TOUCH_MS = 10 * 60 * 1000;
@@ -90,12 +97,12 @@ export function touchQuestion(id: string): void {
 }
 
 /** The part of the window the chapter shows in: below the navbar while it
- *  is in view. */
+ *  is in view, and on phones above Ask AI's sheet at half its height. */
 export function band(): { from: number; to: number } {
   const navbar = document.querySelector(".navbar")?.getBoundingClientRect();
   return {
     from: Math.max(0, navbar && navbar.bottom > 0 ? navbar.bottom : 0),
-    to: window.innerHeight,
+    to: pageBottom(),
   };
 }
 
@@ -107,13 +114,13 @@ function questionRoot(id: string): HTMLElement | null {
 }
 
 /** A practice question's kind and label, as the page shows it. */
-export function questionOnPage(
-  id: string,
-): { kind: "multiple-choice" | "problem"; label: string } | null {
+export function questionOnPage(id: string): QuestionAttachment | null {
+  const screen = getAskScreen();
+  if (screen) return screen.question?.id === id ? screen.question : null;
   const root = questionRoot(id);
   const kind = root?.dataset.question;
-  if (kind !== "multiple-choice" && kind !== "problem") return null;
-  return { kind, label: root!.dataset.questionLabel ?? id };
+  if (kind !== "multiple-choice" && kind !== "problem" && kind !== "simulation") return null;
+  return { id, kind, label: root!.dataset.questionLabel ?? id };
 }
 
 /**
@@ -123,6 +130,8 @@ export function questionOnPage(
  * away, so a small scroll does not take them away.
  */
 export function questionNear(id: string): boolean {
+  const screen = getAskScreen();
+  if (screen) return screen.question?.id === id;
   const root = questionRoot(id);
   if (!root) return false;
   const { from, to } = band();
@@ -144,6 +153,7 @@ const REACHED_SLACK = 48;
  * back up into the text before it does.
  */
 export function questionReached(id: string): boolean {
+  if (getAskScreen()) return questionNear(id);
   const root = questionRoot(id);
   if (!root) return false;
   const { from, to } = band();
@@ -181,11 +191,25 @@ export type View = ReaderView & {
  *    the reading line or fills at least 40% of the screen;
  * 3. else the section at the reading line.
  *
- * `picked` gives a multiple-choice question's picked choice. Null outside a
- * chapter. On phones the Ask AI sheet covers the page, but the page keeps
+ * `workOn` gives what the reader has done with a question. Null outside a
+ * chapter. In the exam view, it is the question on that screen alone. On phones the Ask AI sheet covers the page, but the page keeps
  * its place, so this reads what the reader saw before opening it.
  */
-export function readView(picked: (id: string) => number | null): View | null {
+export function readView(workOn: (id: string) => ReaderWork): View | null {
+  const screen = getAskScreen();
+  if (screen) {
+    const { question, title } = screen;
+    return {
+      sections: [],
+      questions: question
+        ? [{ id: question.id, label: question.label, share: 1, part: "all", ...workOn(question.id) }]
+        : [],
+      focus: question && { kind: "question", id: question.id },
+      focusLabel: question?.label ?? null,
+      chapter: title,
+      exam: true,
+    };
+  }
   const chapter = document.querySelector<HTMLElement>("article .markdown");
   if (!chapter) return null;
   const { from, to } = band();
@@ -230,7 +254,7 @@ export function readView(picked: (id: string) => number | null): View | null {
       label: root.dataset.questionLabel ?? null,
       share: round(visible / height),
       part: partOf(rect.top, rect.bottom, from, to),
-      ...(kind === "multiple-choice" ? { picked: picked(root.id) } : {}),
+      ...(kind === "problem" ? {} : workOn(root.id)),
       ...(kind === "problem"
         ? { answerShown: Boolean(root.querySelector("details")?.open) }
         : {}),

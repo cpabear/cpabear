@@ -35,7 +35,7 @@ function toPixels(value: string, rem: number): number {
 
 /**
  * Whether the sidebar and a chapter column fit beside the open Ask AI panel.
- * custom.css pads the page on the right by the panel's width while it is
+ * custom.css pads the page on the panel's side by its width while it is
  * open, so the room is the page wrapper's clientWidth less its padding. Null
  * until measured, and while Ask AI is closed.
  */
