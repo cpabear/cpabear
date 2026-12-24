@@ -23,7 +23,7 @@ Setting expectations early matters. If a board member believes the auditor guara
 
 ### Planned Scope and Timing {/* #planned-scope-and-timing */}
 
-The auditor gives an overview of the audit: how it plans to address the **significant risks** it has identified, including the risk of fraud; its approach to internal control; the timing of the work; and, where helpful, the materiality it is using and its use of specialists or other auditors. The auditor keeps this overview general enough that it does not undermine the audit. Telling the committee exactly which locations will receive surprise inventory counts, for example, would make the counts predictable.
+The auditor gives an overview of the audit: how it plans to address the **significant risks** it has identified, including the risk of fraud; its approach to internal control; the timing of the work; how it applies the concept of materiality (the factors it considers, not specific amounts); and its use of specialists or other auditors. The auditor keeps this overview general enough that it does not undermine the audit. Telling the committee exactly which locations will receive surprise inventory counts, for example, would make the counts predictable.
 
 **Example.** Polar Inc.'s auditor tells the audit committee that it will take a fully substantive approach to accounts receivable this year, rather than relying on controls, because turnover in the billing department has raised the risk of error.
 
