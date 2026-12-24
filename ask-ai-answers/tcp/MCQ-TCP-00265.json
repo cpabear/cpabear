@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00265.mcq-concept.v1",
+      "id": "MCQ-TCP-00265.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the forms that make and support the consolidated return election.\n\nThe idea: filing a consolidated return is an election the group makes by filing one. Every corporation that was a member during any part of the first consolidated year must consent, and every return must show who is in the group. Two forms do those two jobs.\n\n| Form | What it does | When it is attached |\n|---|---|---|\n| Form 851, Affiliations Schedule | Lists each member, its ownership, and its share of the estimated tax payments | Every consolidated return |\n| Form 1122, Authorization and Consent of Subsidiary Corporation | A subsidiary's consent to be included | First consolidated year only, one per subsidiary |\n\nThe common parent files one Form 1120 for the group and checks the consolidated return box. It does not sign a Form 1122: filing the return is its consent. A subsidiary that joins in a later year needs no Form 1122, because the group filed a consolidated return for the year before.\n\nBear Co.'s group files its first consolidated return for 2026, so it attaches Form 851 and a Form 1122 from each of its two subsidiaries, Cub Supply and Kodiak Realty. See [The Election and What It Commits the Group To](/tcp/entity-tax-compliance/consolidated-returns#the-election-and-what-it-commits-the-group-to).",
+      "text": "Filing a consolidated return is an election. Every member must consent, and each return must show who is in the group.\n\n| Form | What it does | When it is attached |\n|---|---|---|\n| Form 851, Affiliations Schedule | Lists each member, its ownership, and its share of the estimated tax payments | Every consolidated return |\n| Form 1122, Authorization and Consent of Subsidiary Corporation | A subsidiary's consent to be included | First consolidated year only, one per subsidiary |\n\nThe common parent files one Form 1120 and consents by filing. A subsidiary joining later needs no Form 1122, because the group already filed consolidated. So Bear Co. attaches Form 851 and Forms 1122 for Cub Supply and Kodiak Realty. See [The Election and What It Commits the Group To](/tcp/entity-tax-compliance/consolidated-returns#the-election-and-what-it-commits-the-group-to).",
       "followups": [
         "Can the group stop filing consolidated returns after 2026?",
         "When must the group pay estimated tax as one corporation?",
         "Who deals with the IRS for the group?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-TCP-00265.mcq-explain-choices": 1,
-    "MCQ-TCP-00265.mcq-concept": 1,
+    "MCQ-TCP-00265.mcq-concept": 2,
     "MCQ-TCP-00265.mcq-remember": 1
   }
 }

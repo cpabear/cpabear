@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00574.mcq-concept.v1",
+      "id": "MCQ-AUD-00574.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how restrictive language in a confirmation reply affects its reliability.\n\nMany replies, especially from banks, come with a disclaimer. The effect depends on what the words do. Some only protect the respondent: they limit its legal liability or say who may use the reply. Others undercut the information itself, by warning that it may be incomplete, inaccurate, or not to be relied on.\n\n| Wording | What it does | Effect on reliability |\n|---|---|---|\n| \"As a courtesy, without warranty or liability\" | Limits the bank's legal exposure | Not ordinarily a concern |\n| \"Solely for use in connection with your audit\" | Limits who may use the reply | Not ordinarily a concern |\n| \"No responsibility for decisions based on this response\" | Limits the bank's liability | Not ordinarily a concern |\n| \"May not include all accounts\" | Doubts the completeness of the information | Calls for further procedures |\n\nWhen the wording raises doubt, the auditor may ask the respondent to clarify or remove it, or perform other procedures to obtain the evidence the reply was meant to provide. If it concludes the reply is not reliable, it evaluates the effect on its assessment of the related risks of material misstatement, including the risk of fraud, and on its other procedures.\n\nApplied to Grizzly: all four replies agree with the records, and three carry wording that only protects the bank. The statement that the response may not include all accounts goes to completeness, which is much of the reason for confirming with a bank, so that reply needs further procedures before the auditor relies on it. See [Disclaimers and Restrictive Language](/aud/audit-evidence-and-procedures/external-confirmations#disclaimers-and-restrictive-language).",
+      "text": "Some disclaimers only protect the bank by limiting liability or use. Others weaken the information itself, warning it may be incomplete or inaccurate.\n\n| Wording | What it does | Effect on reliability |\n|---|---|---|\n| \"As a courtesy, without warranty or liability\" | Limits the bank's legal exposure | Not ordinarily a concern |\n| \"Solely for use in connection with your audit\" | Limits who may use the reply | Not ordinarily a concern |\n| \"No responsibility for decisions based on this response\" | Limits the bank's liability | Not ordinarily a concern |\n| \"May not include all accounts\" | Doubts the completeness of the information | Calls for further procedures |\n\nThe auditor may ask the bank to clarify or remove doubtful wording, or get evidence another way. An unreliable reply affects assessed risks. See [Disclaimers and Restrictive Language](/aud/audit-evidence-and-procedures/external-confirmations#disclaimers-and-restrictive-language).",
       "followups": [
         "What other wording would cast doubt on accuracy?",
         "What procedures could fill the gap in an incomplete bank reply?",
         "Can restrictive language ever point to a fraud risk?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00574.mcq-explain-choices": 1,
-    "MCQ-AUD-00574.mcq-concept": 1,
+    "MCQ-AUD-00574.mcq-concept": 2,
     "MCQ-AUD-00574.mcq-remember": 1
   }
 }

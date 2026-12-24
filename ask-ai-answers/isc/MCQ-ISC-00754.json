@@ -3,33 +3,33 @@
   "hash": "207b2a8b1ac0",
   "answers": [
     {
-      "id": "MCQ-ISC-00754.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00754.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to ask management to correct the inconsistency. The opinion does not cover management's response, but the service auditor reads it for material inconsistencies with the description and the results, and a response that contradicts a reported exception is one.\n\n**Revise its results so that they agree with management's response.** The results report what the service auditor found: no restore test in 2 of the 4 quarters. Management's statement, which the evidence contradicts, is no reason to change them. The results are the service auditor's facts, and management's words cannot overwrite them.\n\n**Ask management to correct the inconsistency.** This is the answer. Management's responses are its own statements, so they sit in a separate section of other information provided by the service organization, usually the fifth section of the report. The service auditor reads that section for material inconsistencies with the description and its results and asks management to correct any. \"Restore tests were performed every quarter\" squarely contradicts the reported exception.\n\n**Extend its opinion to cover management's response.** The opinion does not cover other information. Extending it would put the service auditor's assurance on management's own statements, which it has not examined, and in this case on a statement the evidence shows is wrong.\n\n**Nothing, since the opinion does not cover other information.** It is true that the opinion does not cover the section, but that does not make it the service auditor's business to ignore. A report that tells users in one place that two restore tests were missed and in another that none were would mislead them, so the service auditor reads the section and acts on material inconsistencies.",
+      "text": "The answer is to ask management to correct the inconsistency. The service auditor reads management's response for material inconsistencies, and this one contradicts a reported exception.\n\n**Revise its results so that they agree with management's response.** The results report what testing found: no restore test in 2 of 4 quarters. Management's words do not change that.\n\n**Ask management to correct the inconsistency.** This is the answer. \"Restore tests were performed every quarter\" squarely contradicts the result.\n\n**Extend its opinion to cover management's response.** That would give assurance on management's own statements, one of which the evidence shows is wrong.\n\n**Nothing, since the opinion does not cover other information.** The opinion does not cover it, but a report that contradicts itself would mislead users.",
       "followups": [
         "What kind of content belongs in management's response?",
         "Does the service auditor check management's fixes?",
         "Where in the report do the test results appear?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00754.mcq-concept.v1",
+      "id": "MCQ-ISC-00754.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the service auditor's responsibility for other information in a SOC 2 report, especially management's responses to exceptions.\n\nThe idea: a SOC 2 report holds both the service auditor's work and management's own statements. Users need to know which is which, so they are kept in separate sections, and the service auditor's opinion covers only its own part. But because both sit in one report, the service auditor cannot let management's section contradict its findings.\n\nThe rule: management's explanations and fixes are its own statements, so they do not go in the results. If included in the report, they go in a separate section of other information provided by the service organization, usually the fifth. The service auditor:\n\n| Does | Does not |\n|---|---|\n| Read the section for material inconsistencies with the description and results | Cover it in the opinion |\n| Ask management to correct any it finds | Change its own results to match management |\n\nApplied to Polar: the service auditor's results say the quarterly restore test was not performed in 2 of the 4 quarters. Management's draft response says restore tests were performed every quarter. The two cannot both be true, and the evidence supports the results. That is a material inconsistency between the other information and the results, so the service auditor asks management to correct the response, for example to explain why the tests were missed and what it has done since.\n\nSo the service auditor asks management to correct the inconsistency. See [Management's Response](/isc/soc-engagements/evaluating-soc-2-controls#managements-response).",
+      "text": "A SOC 2 report holds both the service auditor's work and management's statements. Management's explanations go in a separate section of other information, usually the fifth, which the opinion does not cover.\n\nThe service auditor still reads that section for material inconsistencies with the description and results, and asks management to correct any. It does not change its own results to match.\n\nPolar's draft says restore tests ran every quarter, while the results show 2 of 4 were missed. Management could instead explain why they were missed and what it has done.\n\nSee [Management's Response](/isc/soc-engagements/evaluating-soc-2-controls#managements-response).",
       "followups": [
         "Why can't management's fix go in the results column?",
         "How does a quarterly control's sample handle one miss?",
         "Does an exception like this modify the opinion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00754.mcq-explain-choices": 1,
-    "MCQ-ISC-00754.mcq-concept": 1,
+    "MCQ-ISC-00754.mcq-explain-choices": 2,
+    "MCQ-ISC-00754.mcq-concept": 2,
     "MCQ-ISC-00754.mcq-remember": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00554.mcq-concept.v1",
+      "id": "MCQ-AUD-00554.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a regression model produces an expectation. The idea: a regression finds the relationship between an account and a driver in past data, then uses that relationship to predict the current amount.\n\nPolar's model has two parts:\n\n- **Intercept, $20,000:** the part of monthly freight-out that does not depend on volume\n- **Coefficient, $3.50:** the added cost for each unit shipped\n\nTo use the model, the auditor applies the intercept and coefficient to the period's actual driver. The driver must be the one the model was built on, measured for the period being tested. Here that is units shipped in December, Year 2, 60,000, not units ordered (62,000) and not last December's shipments (50,000).\n\nThe expectation is $20,000 + ($3.50 × 60,000) = $230,000.\n\nOn the facts given, the model meets two of the chapter's three tests for judging a regression. Units shipped come from outside the accounting records, so the driver is independent of the expense, and they come from a shipping system whose controls the auditor tested, so they are reliable. The stem gives no R², so it says nothing about the third test, how well the model fits.\n\nThe auditor compares the $230,000 with recorded expense of $262,000, a $32,000 difference, against the threshold set for the procedure. See [Judging a Regression Model](/aud/audit-evidence-and-procedures/audit-data-analytics#judging-a-regression-model).",
+      "text": "A regression finds the relationship between an account and a driver in past data, then uses it to predict the current amount. Here:\n\n- **Intercept, $20,000:** monthly cost that does not depend on volume\n- **Coefficient, $3.50:** added cost per unit shipped\n\nApply them to the driver the model was built on, measured for the period tested: units shipped in December, Year 2. Units ordered or last December's shipments are the wrong figures.\n\nThe difference between the result and recorded expense is compared with the threshold. The driver is independent and tested, but the question gives no R², so the fit is unknown.\n\nSee [Judging a Regression Model](/aud/audit-evidence-and-procedures/audit-data-analytics#judging-a-regression-model).",
       "followups": [
         "What does R² tell the auditor about this model?",
         "Why must the driver be independent of the expense?",
         "How does a regression compare with a simple trend?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-AUD-00554.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-AUD-00554.mcq-explain-choices": 1,
-    "MCQ-AUD-00554.mcq-concept": 1,
+    "MCQ-AUD-00554.mcq-concept": 2,
     "MCQ-AUD-00554.mcq-steps": 1
   }
 }

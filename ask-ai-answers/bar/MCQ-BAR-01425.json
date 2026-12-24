@@ -3,28 +3,28 @@
   "hash": "4aede402f85e",
   "answers": [
     {
-      "id": "MCQ-BAR-01425.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-01425.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $3,900,000. The money a company has tied up in its operating cycle is receivables plus inventory less payables, and each balance converts from days at its own daily amount.\n\n**$3,300,000.** This multiplies the 55-day cash conversion cycle by cost of goods sold per day: 55 × $60,000. It undervalues the receivables, which are carried at selling price, so their 30 days are worth $80,000 each, not $60,000.\n\n**$3,900,000.** This is the answer. Receivables are 30 × $80,000 = $2,400,000, inventory 50 × $60,000 = $3,000,000, and payables 25 × $60,000 = $1,500,000. Net: $2,400,000 + $3,000,000 - $1,500,000 = $3,900,000.\n\n**$4,400,000.** This multiplies the 55-day cycle by sales per day: 55 × $80,000. Inventory and payables are carried at cost, so their days are worth $60,000 each, and this overvalues them.\n\n**$5,400,000.** This is receivables plus inventory, $2,400,000 + $3,000,000, the investment over the whole 80-day operating cycle. Suppliers finance $1,500,000 of it through accounts payable, so Polar's own money tied up is less.\n\n| Balance | Days | Value of one day | Amount |\n|---|---:|---:|---:|\n| Receivables | 30 | $80,000 | $2,400,000 |\n| Inventory | 50 | $60,000 | $3,000,000 |\n| Payables | (25) | $60,000 | ($1,500,000) |\n| Net | 55 | | $3,900,000 |\n\nThe 55 days of the cycle are real, but they mix days of sales with days of cost, so no single daily figure turns them into dollars.",
+      "text": "The answer is $3,900,000. The money tied up is receivables plus inventory less payables. Each is turned from days into dollars at its own daily amount.\n\n**$3,300,000.** This multiplies the 55-day cycle by cost of goods sold per day, $60,000. Receivables are at selling price, worth $80,000 a day.\n\n**$3,900,000.** This is the answer. Receivables are 30 days × $80,000 of sales = $2,400,000. Inventory is 50 days × $60,000 of cost = $3,000,000. Payables are 25 days × $60,000 = $1,500,000. The net is $3,900,000.\n\n**$4,400,000.** This multiplies 55 days by sales per day. Inventory and payables are at cost.\n\n**$5,400,000.** This is receivables plus inventory. It forgets that suppliers finance $1,500,000 through payables.",
       "followups": [
         "What is Polar's operating cycle in days?",
         "How much cash would cutting inventory by 10 days free?",
         "Why is a day of DSO worth more than a day of DIO?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-01425.mcq-concept.v1",
+      "id": "MCQ-BAR-01425.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests the cash conversion cycle and the dollars it represents: how much of the company's own money is tied up between paying suppliers and collecting from customers.\n\nThe idea: from the day goods arrive to the day the customer pays is the operating cycle, inventory days plus receivable days. Suppliers carry part of that time, because the company does not pay them at once. The rest, the cash conversion cycle, is the time the company's own money is out. In dollars, that money is receivables plus inventory less payables.\n\nThe rule: CCC = DIO + DSO - DPO. To turn days into dollars, convert each days figure at its own daily amount. A day of DSO is a day of sales, because receivables are carried at selling price. A day of DIO or DPO is a day of cost of goods sold, because inventory and payables are carried at cost.\n\nApplied to Polar: sales per day are $29,200,000 ÷ 365 = $80,000, and cost of goods sold per day is $21,900,000 ÷ 365 = $60,000. Receivables are 30 × $80,000 = $2,400,000, inventory 50 × $60,000 = $3,000,000, and payables 25 × $60,000 = $1,500,000, so Polar has $3,900,000 tied up over a cycle of 55 days. The chapter makes the same computation for Panda: 95 days and $8,000,000.\n\nSee [The Cash Conversion Cycle](/bar/business-analysis-prospective/working-capital-management#the-cash-conversion-cycle).",
+      "text": "The cash conversion cycle, DIO + DSO - DPO, is how long the company's own money is tied up. In dollars, that money is receivables + inventory - payables.\n\nA day of DSO is worth a day of sales, since receivables are at selling price. A day of DIO or DPO is worth a day of cost of goods sold. So no single daily figure turns the whole cycle into dollars. See [The Cash Conversion Cycle](/bar/business-analysis-prospective/working-capital-management#the-cash-conversion-cycle).",
       "followups": [
         "How can a cash conversion cycle be negative?",
         "What would paying suppliers sooner do to the cycle?",
         "How does sales growth change the money tied up?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01425.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01425.mcq-explain-choices": 1,
-    "MCQ-BAR-01425.mcq-concept": 1,
+    "MCQ-BAR-01425.mcq-explain-choices": 2,
+    "MCQ-BAR-01425.mcq-concept": 2,
     "MCQ-BAR-01425.mcq-steps": 1
   }
 }

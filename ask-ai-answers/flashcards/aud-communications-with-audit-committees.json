@@ -147,9 +147,9 @@
       "hash": "209e07b1a412",
       "answers": [
         {
-          "id": "aud-communications-with-audit-committees.significant-difficulties.card-plain.v1",
+          "id": "aud-communications-with-audit-committees.significant-difficulties.card-plain.v2",
           "preset": "card-plain",
-          "text": "A difficulty here is not a hard accounting question. It is something that got in the way of doing the audit.\n\nFiles promised for Monday arrive three weeks later. The bank's deadline is moved up so far that the work can barely be done. The auditor asks management how it knows the company can survive the year, and management won't show its thinking.\n\nThe board hears about these because it can clear the path. It can tell the finance department to answer. It also ought to wonder why someone was slow, since delay may be a sign of too few staff, or of something to hide.",
+          "text": "A \"difficulty\" here is not a hard accounting question. It is something that gets in the way of the audit: files arrive weeks late, the deadline is far too short, or management will not explain why the company can survive.\n\nThe committee can remove the obstacle. It should also ask why it happened.",
           "followups": [
             "When does a difficulty become a scope limitation?",
             "What if management causes the delay on purpose?",
@@ -184,7 +184,7 @@
         }
       ],
       "versions": {
-        "aud-communications-with-audit-committees.significant-difficulties.card-plain": 1,
+        "aud-communications-with-audit-committees.significant-difficulties.card-plain": 2,
         "aud-communications-with-audit-committees.significant-difficulties.card-example": 1,
         "aud-communications-with-audit-committees.significant-difficulties.card-matters": 1
       }
@@ -864,9 +864,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-communications-with-audit-committees.issuer-communication-deadline.card-example.v1",
+          "id": "aud-communications-with-audit-committees.issuer-communication-deadline.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc., a public company, plans to issue its annual report, with the auditor's report in it, on February 26.\n\n- **February 20:** the auditor meets the audit committee and goes over critical estimates, uncorrected misstatements, and the draft report. Oral, and in time.\n- **February 20:** it hands over a **letter** describing relationships that bear on its independence and affirming that it is independent. This one has to be written.\n- **March 5:** it remembers a significant unusual transaction and calls the chair. **Too late.** This had to be communicated before February 26.\n\nFor a private company, the standard would ask only that such a finding be communicated on a timely basis.",
+          "text": "Polar Inc., a public company, will issue its audit report on February 26.\n\nOn February 20, the auditor discusses critical estimates with the audit committee orally, which is in time. It also hands over its independence letter, which has to be written. On March 5, it remembers a significant unusual transaction and calls the chair. That is too late, because it had to be communicated before February 26.",
           "followups": [
             "What if Polar had a significant deficiency to report?",
             "Could the auditor hold back its report instead?",
@@ -890,7 +890,7 @@
       ],
       "versions": {
         "aud-communications-with-audit-committees.issuer-communication-deadline.card-plain": 1,
-        "aud-communications-with-audit-committees.issuer-communication-deadline.card-example": 1,
+        "aud-communications-with-audit-committees.issuer-communication-deadline.card-example": 2,
         "aud-communications-with-audit-committees.issuer-communication-deadline.card-matters": 1
       }
     }

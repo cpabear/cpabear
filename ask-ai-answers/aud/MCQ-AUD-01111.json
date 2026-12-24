@@ -3,33 +3,33 @@
   "hash": "241d7ad0554b",
   "answers": [
     {
-      "id": "MCQ-AUD-01111.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01111.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is contractual basis. Kodiak's closing statement follows accounting rules written into its purchase agreement with Polar, a third party that is not a regulator, and that is what a contractual basis is.\n\n**Regulatory basis.** A regulatory basis is one that a regulatory agency requires entities under its jurisdiction to use, such as the statutory accounting an insurer files with its state insurance department. The stem rules it out twice: Polar is a buyer, not a regulator, and no regulator oversees Kodiak's industry.\n\n**Contractual basis.** This is the answer. A contractual basis is the basis an entity uses to comply with an agreement with a third party other than a regulator, and parties to a purchase agreement are among its typical users. Valuing inventory at standard costs fixed in the agreement and leaving out goodwill and deferred taxes are the agreement's own provisions, and the statement means most to the parties who wrote them.\n\n**Other basis.** The other basis is a definite set of logical, reasonable criteria applied to all material items, such as a price-level-adjusted basis. It is for a framework that fits none of the other four. Here the rules come from an agreement with a third party, and that makes the basis contractual, so there is no reason to fall back on the other basis.\n\n**Modified cash basis.** A modified cash basis starts from cash received and paid and adds a few modest accrual items with substantial support in practice, such as depreciating fixed assets. A statement of net assets that values inventory at agreed standard costs is not built on cash transactions at all.",
+      "text": "The answer is contractual basis. The statement follows accounting rules in a purchase agreement with a third party that is not a regulator.\n\n**Regulatory basis.** That is required by a regulatory agency of entities under its jurisdiction. Polar is a buyer, and no regulator oversees Kodiak's industry.\n\n**Contractual basis.** This is the answer. The fixed standard costs and omitted goodwill and deferred taxes are the agreement's own provisions.\n\n**Other basis.** This is a definite set of logical, reasonable criteria for frameworks that fit none of the other four. A contract-based framework already fits.\n\n**Modified cash basis.** This starts from cash and adds a few accrual items. A net asset statement at agreed standard costs is not cash-based.",
       "followups": [
         "Would a loan agreement's provisions also be a contractual basis?",
         "Does a contractual-basis report restrict its use?",
         "What must the auditor understand about the contract's provisions?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01111.mcq-concept.v1",
+      "id": "MCQ-AUD-01111.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how to sort a framework other than GAAP into one of AU-C 800's five special-purpose frameworks. The simplest way is to ask where the accounting rules come from.\n\n| Framework | Where the rules come from |\n|---|---|\n| Cash basis | Cash received and paid, sometimes with modest modifications (a modified cash basis) |\n| Tax basis | The basis the entity uses, or expects to use, to file its income tax return |\n| Regulatory basis | A regulatory agency that requires entities under its jurisdiction to use it |\n| Contractual basis | An agreement with a third party other than a regulator, such as a loan or purchase agreement |\n| Other basis | A definite set of logical, reasonable criteria applied to all material items |\n\nA contractual basis exists because the parties to a deal often want amounts computed their own way. A buyer may want inventory at fixed standard costs, and a lender may want certain gains left out of earnings. Because the provisions are written for the parties to the contract, the statements are meaningful mainly to them.\n\nKodiak's closing statement of net assets follows the provisions of its purchase agreement with Polar: inventory at standard costs fixed in the agreement, and no goodwill or deferred taxes. Polar is a buyer, not a regulator, and no regulator oversees Kodiak's industry, so a regulatory basis is out. The rules are not built on cash, and they are not a free-standing set of criteria; they come from the agreement. So the statement is on a contractual basis. See [The Five Special-Purpose Frameworks](/aud/completing-the-audit-and-reporting/special-purpose-frameworks#the-five-special-purpose-frameworks).",
+      "text": "To sort a non-GAAP framework into AU-C 800's five special-purpose frameworks, ask where the rules come from.\n\n| Framework | Source of rules |\n|---|---|\n| Cash basis (maybe modified) | Cash received and paid |\n| Tax basis | The income tax return |\n| Regulatory basis | A regulatory agency's requirement |\n| Contractual basis | An agreement with a third party other than a regulator |\n| Other basis | Definite, logical, reasonable criteria applied to all material items |\n\nDeal parties often want amounts computed their own way, so contractual statements are meaningful mainly to them. Kodiak's rules come from its agreement with Polar, so it is contractual. See [The Five Special-Purpose Frameworks](/aud/completing-the-audit-and-reporting/special-purpose-frameworks#the-five-special-purpose-frameworks).",
       "followups": [
         "How does a regulatory basis differ from a contractual one?",
         "Why wasn't the contractual basis ever called OCBOA?",
         "What makes a basis count as the other basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01111.mcq-explain-choices": 1,
-    "MCQ-AUD-01111.mcq-concept": 1,
+    "MCQ-AUD-01111.mcq-explain-choices": 2,
+    "MCQ-AUD-01111.mcq-concept": 2,
     "MCQ-AUD-01111.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "fcf573fdffc4",
   "answers": [
     {
-      "id": "MCQ-AUD-00178.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00178.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to revise the strategy and the plan as needed for the acquisition. Planning is iterative: the auditor revises both documents whenever new information changes its view of the engagement or its risks, and an acquisition of a foreign company touches both.\n\n**Leave both unchanged and audit the new subsidiary next year.** The subsidiary's results since October and its year-end balances are part of this year's consolidated statements. Deferring the work would leave part of the statements the auditor is reporting on unaudited.\n\n**Revise the audit plan only, since the strategy is fixed once set.** The premise is wrong: the strategy is not fixed. A new subsidiary in another country changes the scope of the audit, because it adds a component to be covered, and it may change the resources needed, such as a component auditor or more experienced staff. Scope and resources are strategy matters.\n\n**Revise the strategy only, since the detailed plan follows from it.** The plan does follow from the strategy, but it does not update itself. The new component's balances need risk assessment and further audit procedures of their own, and those are written into the audit plan.\n\n**Revise the strategy and the plan as needed for the acquisition.** This is the answer. The strategy is revised for the new scope and resources, and the plan for the procedures the new subsidiary needs. The auditor documents both changes.\n\nThe September dates and the three domestic plants describe the original planning, which was right when it was done. The point is that it no longer fits once the facts change.",
+      "text": "The answer is to revise the strategy and the plan as needed for the acquisition. Planning is iterative, and a new foreign company affects both.\n\n**Leave both unchanged and audit the new subsidiary next year.** Its results since October and year-end balances are in this year's statements. They must be audited now.\n\n**Revise the audit plan only, since the strategy is fixed once set.** The strategy is not fixed. The acquisition changes scope and possibly resources.\n\n**Revise the strategy only, since the detailed plan follows from it.** The plan does not update itself. The new balances need their own procedures.\n\n**Revise the strategy and the plan as needed for the acquisition.** This is the answer. The auditor documents both changes.",
       "followups": [
         "When would a component auditor be needed for the subsidiary?",
         "Does the time budget change along with the plan?",
         "What other changes should make the auditor revise the plan?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00178.mcq-concept.v1",
+      "id": "MCQ-AUD-00178.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the idea that planning is iterative. Planning is not a phase that ends when fieldwork begins: the auditor revises the overall audit strategy and the audit plan whenever new information changes its view of the engagement or its risks, and both changes are documented.\n\nTo see which document a new fact touches, remember what each one holds:\n\n| Document | What it covers | What the acquisition changes |\n|---|---|---|\n| Overall audit strategy | Scope, timing, and direction: components covered, key dates, significant factors, resources | A new foreign component in scope; possibly a component auditor or more experienced staff |\n| Audit plan | Nature, timing, and extent of risk assessment procedures and further audit procedures | Procedures on the new subsidiary's balances and transactions |\n\nPanda's September planning covered three domestic plants, which was right at the time. The October acquisition adds a subsidiary whose results since October and year-end balances will be in this year's consolidated statements, so the audit must cover them now. Because the acquisition changes the scope and may change the resources, the strategy changes. Because it adds balances that need procedures, the plan changes too. A change to one document usually ripples into the other, since the plan carries out the strategy.\n\nSo the auditor revises the strategy and the plan as needed and documents the changes. See [Audit Plan](/aud/audit-planning-and-risk-assessment/planning-the-audit#audit-plan).",
+      "text": "Planning is iterative. The auditor revises the strategy and plan whenever new information changes its view of the engagement or risks, and documents the changes.\n\n- **Strategy** (scope, timing, direction, resources): the foreign subsidiary adds a component, and may need a component auditor or more experienced staff.\n- **Plan** (procedures): the subsidiary's balances and transactions need risk assessment and further procedures.\n\nThe September planning was right then, but the October purchase changes the audit. See [Audit Plan](/aud/audit-planning-and-risk-assessment/planning-the-audit#audit-plan).",
       "followups": [
         "How does a new component affect the audit's scope?",
         "Does the auditor document why the plan changed?",
         "Would a disposal of a plant also change the strategy?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00178.mcq-explain-choices": 1,
-    "MCQ-AUD-00178.mcq-concept": 1,
+    "MCQ-AUD-00178.mcq-explain-choices": 2,
+    "MCQ-AUD-00178.mcq-concept": 2,
     "MCQ-AUD-00178.mcq-remember": 1
   }
 }

@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00044.mcq-concept.v1",
+      "id": "MCQ-AUD-00044.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the four threats the chapter connects to skepticism, and in particular what makes a threat self-review.\n\nThe threats come from the Code of Professional Conduct, where they bear on independence. This chapter's point is that they also erode skepticism: each one gives the auditor a reason, often unnoticed, not to question what it sees.\n\n| Threat | Source | Chapter example |\n|---|---|---|\n| Self-interest | The firm's or the auditor's own financial interest | Heavy fee dependence on a client |\n| Familiarity | A long or close relationship | A long friendship with the CFO |\n| Undue influence | Pressure to back down | The CEO hinting the firm will be replaced |\n| Self-review | Auditing the firm's own earlier work | A model, system, or records the firm prepared |\n\nA self-review threat arises when the firm audits its own earlier work. The reason it matters is psychological: people rarely look hard for their own mistakes. When the firm built the model, a flaw in the model's logic is one the firm already failed to see once, and it is unlikely to see it on the second pass.\n\nKodiak's situation matches each row: the fees are self-interest, the friendship is familiarity, the CEO's hint is undue influence, and the costing model the firm designed and now audits is self-review. So the model is the answer. See [Threats](/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#threats).",
+      "text": "The four threats below come from the Code of Professional Conduct, where they bear on independence. They also erode skepticism, giving the auditor a reason, often unnoticed, not to question what it sees.\n\n| Threat | Source | Chapter example |\n|---|---|---|\n| Self-interest | The firm's or the auditor's own financial interest | Heavy fee dependence on a client |\n| Familiarity | A long or close relationship | A long friendship with the CFO |\n| Undue influence | Pressure to back down | The CEO hinting the firm will be replaced |\n| Self-review | Auditing the firm's own earlier work | A model, system, or records the firm prepared |\n\nA **self-review** threat arises when the firm audits its own earlier work. If it built the model and missed a flaw once, it is likely to miss it again. See [Threats](/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#threats).",
       "followups": [
         "Which bias pairs naturally with a familiarity threat?",
         "Why do people miss their own mistakes?",
         "What incentives besides threats impede skepticism?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00044.mcq-explain-choices": 1,
-    "MCQ-AUD-00044.mcq-concept": 1,
+    "MCQ-AUD-00044.mcq-concept": 2,
     "MCQ-AUD-00044.mcq-remember": 1
   }
 }

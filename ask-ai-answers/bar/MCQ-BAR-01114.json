@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01114.mcq-concept.v1",
+      "id": "MCQ-BAR-01114.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the modified approach for infrastructure under GASB 34.\n\nThe idea: depreciation assumes an asset wears out. A road network that is resurfaced and repaired to stay in the same condition year after year has not been used up. So a government that can show it is preserving the network may skip depreciation and expense the cost of preserving it instead.\n\nThe conditions: the government manages eligible infrastructure with an asset management system (an up-to-date inventory, condition assessments at least every three years, and an annual estimate of what it takes to preserve the assets at the established condition level), and it documents that the assets are preserved approximately at or above that level. Grizzly has done so.\n\nThe treatment:\n\n| Cost | Under the modified approach | Grizzly, Year 2 |\n|---|---|--:|\n| Preservation and maintenance | Expensed when incurred | $1,800,000 + $300,000 = $2,100,000 |\n| Additions and improvements that increase capacity or efficiency | Capitalized | $2,500,000 lane |\n| Depreciation | Not recorded | $0 (would have been $1,200,000) |\n\nSo the road network costs Grizzly $2,100,000 of expense in Year 2, and its infrastructure grows by $2,500,000. If the county later stops meeting the requirements, it begins depreciating the network prospectively, as a change in accounting estimate. See [Infrastructure and the Modified Approach](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#infrastructure-and-the-modified-approach).",
+      "text": "A road network that is kept in the same condition year after year is not being used up. So a government may skip depreciation and expense the cost of preserving it.\n\nTo qualify, it needs an asset management system: an up-to-date inventory, condition assessments at least every three years, and a yearly estimate of the cost to preserve the assets. It must also document that they are preserved approximately at or above the condition level it set. Grizzly has done so.\n\nPreservation and maintenance are then expensed as incurred. Additions and improvements that increase capacity or efficiency are still capitalized.\n\nSee [Infrastructure and the Modified Approach](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#infrastructure-and-the-modified-approach).",
       "followups": [
         "What information does the modified approach require as RSI?",
         "How often must condition assessments be performed?",
         "Can buildings use the modified approach too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01114.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01114.mcq-explain-choices": 1,
-    "MCQ-BAR-01114.mcq-concept": 1,
+    "MCQ-BAR-01114.mcq-concept": 2,
     "MCQ-BAR-01114.mcq-steps": 1
   }
 }

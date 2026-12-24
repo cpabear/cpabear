@@ -3,33 +3,33 @@
   "hash": "03a6882c2879",
   "answers": [
     {
-      "id": "MCQ-BAR-00973.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00973.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"A sales tax increase adopted in Year 2 that takes effect in Year 3.\" It is a decision management knows about when the statements are issued, and it is expected to make next year's results differ from this year's.\n\n**A description of how the government-wide and fund statements differ.** This belongs in the overview of the financial statements, MD&A's first section, which explains what each set of statements shows and how they differ.\n\n**Program expenses of each function for Year 2 and Year 1.** Condensed government-wide amounts for the current and prior years, including program expenses at least by function, belong in the financial summary, the second section.\n\n**A sales tax increase adopted in Year 2 that takes effect in Year 3.** This is the answer. The section on currently known facts, decisions, or conditions describes what management knows when the statements are issued that is expected to significantly affect financial position or make future results differ from this year's. GASB 103's examples include factors used in developing next year's budget, such as tax rate changes. The increase is not a subsequent event, since it was adopted during Year 2, but it still belongs in this section.\n\n**The reasons property tax revenue increased during Year 2.** Explanations of why this year's results changed belong in the detailed analyses, the third section.\n\nEach of the three wrong choices is a proper MD&A item. The question is which section each belongs in.",
+      "text": "The answer is \"A sales tax increase adopted in Year 2 that takes effect in Year 3.\" It is a known decision that is expected to make next year's results differ.\n\n**A description of how the government-wide and fund statements differ.** This belongs in the overview of the financial statements, the first section.\n\n**Program expenses of each function for Year 2 and Year 1.** These condensed government-wide amounts belong in the financial summary, the second section.\n\n**A sales tax increase adopted in Year 2 that takes effect in Year 3.** This is the answer. The last section covers what management knows, when the statements are issued, that is expected to significantly affect financial position or future results. Tax rate changes are one of GASB 103's examples.\n\n**The reasons property tax revenue increased during Year 2.** Why this year's results changed belongs in the detailed analyses, the third section.",
       "followups": [
         "What other examples belong in the currently known facts section?",
         "Why isn't the tax increase a subsequent event?",
         "What if the increase were adopted after year-end?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00973.mcq-concept.v1",
+      "id": "MCQ-BAR-00973.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the five sections GASB 103 sets for MD&A, and what goes in the last one.\n\nThe idea: MD&A moves from describing the statements, to presenting the numbers, to explaining them, to reporting capital and debt activity, and finally to looking ahead. But the look ahead rests only on what management currently knows when the statements are issued. It describes facts and decisions; it does not forecast results.\n\n| Section | Panda City item |\n|---|---|\n| 1. Overview of the financial statements | How the government-wide and fund statements differ |\n| 2. Financial summary | Program expenses by function for Year 2 and Year 1 |\n| 3. Detailed analyses | Why property tax revenue increased in Year 2 |\n| 4. Significant capital asset and long-term financing activity | None of the choices |\n| 5. Currently known facts, decisions, or conditions | Sales tax increase adopted in Year 2, effective in Year 3 |\n\nThe rule for Section 5: it describes facts, decisions, or conditions expected to significantly affect financial position or make future results differ significantly from this year's. GASB 103's examples include economic and demographic trends, factors used in developing next year's budget (such as tax rate or fee changes, labor contracts, and new laws), and actions the government or others have taken. An item can belong here whether or not it is also a subsequent event. The sales tax increase is a decision already made that will change Year 3's revenues, so it is the answer. See [Section 5: Currently Known Facts, Decisions, or Conditions](/bar/governmental-financial-statements/managements-discussion-and-analysis#section-5-currently-known-facts-decisions-or-conditions).",
+      "text": "MD&A's last section looks ahead, but only from what management knows when the statements are issued. It does not forecast.\n\nIt describes facts, decisions, or conditions expected to significantly affect financial position or make future results differ significantly from this year's. GASB 103's examples include:\n\n- Economic and demographic trends\n- Factors used in next year's budget, such as tax rate or fee changes, labor contracts, and new laws\n- Actions the government or others have taken\n\nAn item can belong here whether or not it is also a subsequent event. The adopted sales tax increase will change Year 3 revenue. See [Section 5: Currently Known Facts, Decisions, or Conditions](/bar/governmental-financial-statements/managements-discussion-and-analysis#section-5-currently-known-facts-decisions-or-conditions).",
       "followups": [
         "What is the difference between a known fact and a forecast?",
         "Do economic trends like unemployment belong in Section 5?",
         "Which section covers a new bond issue?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00973.mcq-explain-choices": 1,
-    "MCQ-BAR-00973.mcq-concept": 1,
+    "MCQ-BAR-00973.mcq-explain-choices": 2,
+    "MCQ-BAR-00973.mcq-concept": 2,
     "MCQ-BAR-00973.mcq-remember": 1
   }
 }

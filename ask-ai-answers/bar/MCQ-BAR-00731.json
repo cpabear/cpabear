@@ -3,33 +3,33 @@
   "hash": "db130b03dbb8",
   "answers": [
     {
-      "id": "MCQ-BAR-00731.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00731.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a purchase option Polar is reasonably certain to exercise. It is one of the five sales-type criteria, and a lessor that meets any one of the five has a sales-type lease. The stem already rules out two of the five (no ownership transfer, no specialized asset), so the question is which remaining fact is a criterion on its own.\n\n**A purchase option Polar is reasonably certain to exercise.** This is the answer. If Polar is reasonably certain to buy the equipment, it has in substance bought it, which is exactly what the sales-type criteria look for. No other test is needed.\n\n**A residual value guarantee from an insurer unrelated to Bear.** The sales-type present value test counts the lease payments plus a residual guaranteed by the **lessee** only. A guarantee from an unrelated third party counts only in the direct financing test, which Bear reaches after the five criteria all fail. At most, this guarantee could make the lease direct financing, never sales-type.\n\n**A lease term of 60% of the equipment's remaining economic life.** The lease-term criterion asks for a major part of the remaining economic life, and the common benchmark is 75% or more. A 60% term falls short.\n\n**Probable collection of the payments and any guaranteed residual.** Collectibility plays no part in the five sales-type criteria. Probable collection is the second condition of the direct financing test, so it can never make a lease sales-type by itself.",
+      "text": "The answer is a purchase option Polar is reasonably certain to exercise. It is one of the five sales-type criteria, and meeting any one makes the lease sales-type. The stem already rules out ownership transfer and specialized equipment.\n\n**A purchase option Polar is reasonably certain to exercise.** This is the answer. If Polar is reasonably certain to buy the equipment, it has in substance bought it.\n\n**A residual value guarantee from an insurer unrelated to Bear.** The sales-type present value test counts only a residual guaranteed by the lessee. An insurer's guarantee counts only later, in the direct financing test.\n\n**A lease term of 60% of the equipment's remaining economic life.** The term must be a major part of that life, commonly 75% or more. A 60% term falls short.\n\n**Probable collection of the payments and any guaranteed residual.** Collectibility is not one of the five sales-type criteria. It is a condition of the direct financing test.",
       "followups": [
         "What if Polar were only likely, not reasonably certain, to buy?",
         "How does a 90% present value test work here?",
         "Would the insurer's guarantee make it direct financing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00731.mcq-concept.v1",
+      "id": "MCQ-BAR-00731.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the first step of a lessor's classification: the five sales-type criteria.\n\nThe idea: a lease is sales-type when the lessee has, in substance, bought the asset. The lessor asks whether the lessee gets the asset, is almost sure to buy it, uses it for most of its life, pays for nearly all of its value, or has an asset no one else could use. Any one of those is enough.\n\nThe rule: the lessor applies the same five criteria a lessee uses, and if any one is met, the lease is sales-type.\n\n| Criterion | Met by Bear's lease? |\n|---|---|\n| Ownership transfers by the end of the term | No, the stem says so |\n| Purchase option the lessee is reasonably certain to exercise | Yes, if Polar is reasonably certain |\n| Lease term is a major part (75% or more) of the remaining economic life | No, 60% |\n| PV of payments plus any residual guaranteed by the **lessee** is substantially all (90% or more) of fair value | An insurer's guarantee does not count here |\n| Specialized asset | No, the stem says so |\n\nTwo of the choices belong to the next step, not this one. A residual guaranteed by an unrelated third party and probable collection are the two features of the direct financing test, which Bear applies only after all five criteria fail. That is why the purchase option is the only fact that makes the lease sales-type by itself. See [Step 1: The Five Sales-Type Criteria](/bar/technical-accounting-combinations-and-reporting/leases#step-1-the-five-sales-type-criteria).",
+      "text": "A lease is sales-type when the lessee has, in substance, bought the asset. Meeting any one of five criteria is enough:\n\n- Ownership transfers by the end of the term.\n- The lessee is reasonably certain to exercise a purchase option.\n- The term is a major part (commonly 75% or more) of the remaining economic life.\n- The present value of payments plus any residual guaranteed by the **lessee** is substantially all (commonly 90% or more) of fair value.\n- The asset is specialized.\n\nAn unrelated party's guarantee and probable collection belong to the direct financing test, which applies only after all five fail.\n\nSee [Step 1: The Five Sales-Type Criteria](/bar/technical-accounting-combinations-and-reporting/leases#step-1-the-five-sales-type-criteria).",
       "followups": [
         "Why does the lessee's guarantee count but not an insurer's?",
         "What happens if collection is not probable in a sales-type lease?",
         "Is a lessee's finance lease always the lessor's sales-type lease?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00731.mcq-explain-choices": 1,
-    "MCQ-BAR-00731.mcq-concept": 1,
+    "MCQ-BAR-00731.mcq-explain-choices": 2,
+    "MCQ-BAR-00731.mcq-concept": 2,
     "MCQ-BAR-00731.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "04aa769ae6a5",
   "answers": [
     {
-      "id": "MCQ-AUD-00045.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00045.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to plan each engagement's hours and staffing from the risks it presents. Under SQMS No. 1, the firm's resource needs, including financial resources, must be planned for, and resources assigned, in a way that is consistent with its commitment to quality.\n\n**Remind teams that budgets are targets and quality comes first.** A reminder leaves the budgeting method, and the pressure it creates, exactly where it was. An individual auditor cannot fix an incentive the firm creates, which is why the standards put the responsibility on the firm's system, not on its staff.\n\n**Plan each engagement's hours and staffing from the risks it presents.** This is the answer. The problem is a formula, last year's hours less 5%, that ignores changes in each client's risks. Budgets built from each engagement's assessed risks align the firm's financial priorities with quality, as the chapter's own Honeycomb & Hollow example does.\n\n**Raise each budget by 5% while keeping the same method.** A bigger budget set the same way still ignores what has changed at the client. A team facing a new risk would face the same squeeze, just from a slightly higher starting point.\n\n**Let teams exceed budget only with the client's approval of a higher fee.** This makes doing the necessary work depend on the client agreeing to pay for it. The standards require sufficient appropriate evidence regardless of budget, so the firm's revenue cannot be a condition of the audit work.\n\nThe rise in the firm's realization rate is there to distract. It is not a defense; it is a sign that the budgeting method is serving the firm's financial priorities at the expense of the work.",
+      "text": "The answer is to plan each engagement's hours and staffing from the risks it presents. Under SQMS No. 1, resources, including financial ones, must be planned and assigned consistently with the firm's commitment to quality.\n\n**Remind teams that budgets are targets and quality comes first.** A reminder leaves the formula and its pressure in place.\n\n**Plan each engagement's hours and staffing from the risks it presents.** This is the answer. The problem is a formula that ignores changes in risk. This replaces it.\n\n**Raise each budget by 5% while keeping the same method.** A bigger budget set the same way still ignores what changed at the client.\n\n**Let teams exceed budget only with the client's approval of a higher fee.** Sufficient appropriate evidence is required regardless of budget, so it cannot depend on the client paying more.",
       "followups": [
         "How should partner pay support the firm's commitment to quality?",
         "What other incentives impede skepticism besides budgets?",
         "Does deadline pressure ever excuse cutting procedures?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00045.mcq-concept.v1",
+      "id": "MCQ-AUD-00045.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the AICPA's quality management standard deals with fee pressure.\n\nThe idea is simple: an individual auditor cannot fix incentives that the firm creates. If the firm sets budgets that are too tight, teams feel pressure to cut procedures, and no amount of personal resolve fully offsets that. So the standards put much of the responsibility on the firm.\n\nUnder SQMS No. 1, a firm's system of quality management includes quality objectives for governance and leadership and for resources. One of them speaks directly to budgets:\n\n- The firm's culture must recognize the importance of quality in its strategic decisions and actions, including its **financial and operational priorities**.\n- The firm's resource needs, **including financial resources**, must be planned for, and resources obtained, allocated, or assigned, in a way that is consistent with its commitment to quality.\n\nThe chapter's description of a firm that violates this could have been written about this question: a firm that sets every budget at last year's hours less a discount, whatever has changed at the client, lets its financial priorities drive the work.\n\nMeasured against that objective, a reminder changes nothing, a 5% increase keeps the same blind formula, and tying extra work to the client's approval of a higher fee puts revenue ahead of quality. Planning each engagement's hours and staffing from its risks is the change that makes the firm's resources consistent with its commitment to quality. See [How the Firm Addresses Incentives](/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#how-the-firm-addresses-incentives).",
+      "text": "An individual auditor cannot fix incentives the firm creates. Tight budgets push teams to cut procedures, so the standards put much of the responsibility on the firm.\n\nSQMS No. 1 requires that:\n\n- the firm's culture recognize the importance of quality in strategic decisions, including **financial and operational priorities**; and\n- resource needs, **including financial resources**, be planned, and resources obtained and assigned, consistently with the commitment to quality.\n\nCutting every budget below last year, whatever has changed, lets finances drive the work. Budgets should come from each engagement's risks. See [How the Firm Addresses Incentives](/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#how-the-firm-addresses-incentives).",
       "followups": [
         "What does SQMS No. 1 say about evaluations and compensation?",
         "Why can't individual auditors fix budget pressure themselves?",
         "How does fee pressure lead to judgment-making shortcuts?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00045.mcq-explain-choices": 1,
-    "MCQ-AUD-00045.mcq-concept": 1,
+    "MCQ-AUD-00045.mcq-explain-choices": 2,
+    "MCQ-AUD-00045.mcq-concept": 2,
     "MCQ-AUD-00045.mcq-remember": 1
   }
 }

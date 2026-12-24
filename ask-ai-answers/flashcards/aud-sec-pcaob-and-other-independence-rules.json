@@ -629,9 +629,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-sec-pcaob-and-other-independence-rules.de-minimis-exception.card-steps.v1",
+          "id": "aud-sec-pcaob-and-other-independence-rules.de-minimis-exception.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Check that the exception can apply at all.** The service must be one the auditor is allowed to provide, and nobody recognized it as a nonaudit service when the engagement began. The facts say that is so.\n2. **Find the ceiling.** It is 5% of the fees the client paid the auditor for the year: $2,000,000 × 5% = $100,000.\n3. **Compare.** The service cost $90,000, and $90,000 is less than $100,000, so it fits, with $10,000 to spare.\n4. **Check the timing.** The committee must be told promptly and approve it before the audit is completed.\n\nThe limit covers **all such services together**. If a second one for $15,000 turned up, the total would be $90,000 + $15,000 = $105,000, and the exception would be lost.",
+          "text": "1. **Check eligibility:** the service is permitted and was not recognized as a nonaudit service at the outset.\n2. **Find the ceiling:** $2,000,000 × 5% = $100,000.\n3. **Compare:** $90,000 is within it.\n4. **Meet the timing:** bring it promptly to the audit committee and get approval before the audit is completed.\n\nThe ceiling covers all such services combined.",
           "followups": [
             "What if the CFO approved the service?",
             "Do tax fees count in the $2,000,000?",
@@ -655,7 +655,7 @@
       ],
       "versions": {
         "aud-sec-pcaob-and-other-independence-rules.de-minimis-exception.card-plain": 1,
-        "aud-sec-pcaob-and-other-independence-rules.de-minimis-exception.card-steps": 1,
+        "aud-sec-pcaob-and-other-independence-rules.de-minimis-exception.card-steps": 2,
         "aud-sec-pcaob-and-other-independence-rules.de-minimis-exception.card-matters": 1
       }
     },

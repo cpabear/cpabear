@@ -3,33 +3,33 @@
   "hash": "702020ee7b01",
   "answers": [
     {
-      "id": "MCQ-FAR-00719.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00719.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"An investing inflow from a sale of investments.\" Polar added the donated shares to its portfolio and sold them more than eight months later, so the $86,000 comes from a sale of investments.\n\n**An operating inflow, as for a gift of cash.** Proceeds from donated securities are classified like a gift of cash only when the NFP had no limitations of its own on selling them and converted them to cash nearly immediately after receiving them. Polar did the opposite: its investment committee kept the shares as an investment from March 1 to November 15.\n\n**A financing inflow, as for a gift to an endowment.** Financing classification is for gifts the donor restricts to a long-term purpose, such as an endowment. This gift had no restrictions, and in any case the shares were not converted to cash right away.\n\n**A noncash activity, disclosed in a separate schedule.** The gift of the shares brought in no cash, but their sale on November 15 did. The $86,000 is a cash receipt, so it is reported in the statement itself.\n\n**An investing inflow from a sale of investments.** This is the answer. Once Polar held the shares as investments, selling them is like selling any other investment: an investing inflow of $86,000.\n\nUnder the indirect method, Polar also subtracts the $80,000 noncash contribution and the $6,000 realized gain ($86,000 - $80,000) from the change in net assets, because the whole $86,000 is reported in investing activities.",
+      "text": "The answer is \"An investing inflow from a sale of investments.\" Polar held the donated shares as an investment and sold them more than eight months later.\n\n**An operating inflow, as for a gift of cash.** This applies only if the NFP puts no limits of its own on the sale and sells nearly immediately. Polar held the shares.\n\n**A financing inflow, as for a gift to an endowment.** Financing requires a donor restriction to a long-term purpose. This gift had none.\n\n**A noncash activity, disclosed in a separate schedule.** The gift brought no cash, but the later sale brought $86,000.\n\n**An investing inflow from a sale of investments.** This is the answer. Selling a held investment is investing, however Polar got it.",
       "followups": [
         "What if Polar had sold the shares within a few days?",
         "How does the $6,000 gain affect operating cash flows?",
         "What if the donor restricted the shares to an endowment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00719.mcq-concept.v1",
+      "id": "MCQ-FAR-00719.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how an NFP classifies the cash from selling donated securities. The answer depends on what the NFP did with them.\n\nThe idea: if an NFP turns donated stock into cash right away, the donor has in substance given cash, so the cash is classified like a cash gift. If the NFP instead keeps the stock as an investment, it has made an investment decision, and a later sale is an investing activity like any other.\n\nThe rule: proceeds from donated financial assets are classified as if the donor had given cash only when the NFP had no limitations of its own on selling them and converted them to cash nearly immediately after receiving them. Then the cash is an operating inflow, or a financing inflow if the donor restricted the gift to a long-term purpose. Otherwise, the proceeds are an investing inflow.\n\n| What the NFP does | Classification of proceeds |\n|---|---|\n| Sells nearly immediately, with no limits of its own | Operating, or financing if restricted to a long-term purpose |\n| Holds as an investment and sells later | Investing |\n\nPolar's investment committee added the shares to the portfolio on March 1, and Polar sold them on November 15. That is holding, not an immediate conversion, so the $86,000 is an investing inflow. In the indirect-method reconciliation, the $80,000 contribution and the $6,000 gain come out of the change in net assets, because neither brought in operating cash. See [Noncash Contributions and Investment Gains](/far/specialized-reporting/not-for-profit-accounting#noncash-contributions-and-investment-gains).",
+      "text": "How the proceeds from donated securities are classified depends on whether the NFP kept them.\n\nProceeds are treated like a cash gift only if the NFP put no limitations of its own on the sale and converted the securities to cash nearly immediately. Otherwise, they are an investing inflow.\n\n| What the NFP does | Classification of proceeds |\n|---|---|\n| Sells nearly immediately, with no limits of its own | Operating, or financing if restricted to a long-term purpose |\n| Holds as an investment and sells later | Investing |\n\nPolar's committee added the shares to its portfolio on March 1 and sold them on November 15. That is an investment, so the $86,000 is investing.\n\nSee [Noncash Contributions and Investment Gains](/far/specialized-reporting/not-for-profit-accounting#noncash-contributions-and-investment-gains).",
       "followups": [
         "Why is the $80,000 contribution subtracted in the reconciliation?",
         "How are donated securities measured when received?",
         "How are crypto assets converted right away classified?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-00719.mcq-explain-choices": 1,
-    "MCQ-FAR-00719.mcq-concept": 1,
+    "MCQ-FAR-00719.mcq-explain-choices": 2,
+    "MCQ-FAR-00719.mcq-concept": 2,
     "MCQ-FAR-00719.mcq-remember": 1
   }
 }

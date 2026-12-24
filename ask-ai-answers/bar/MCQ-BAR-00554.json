@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00554.mcq-concept.v1",
+      "id": "MCQ-BAR-00554.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how expense is measured for a liability-classified award, such as cash-settled SARs.\n\nThe idea: Bear will pay cash based on its share price when the SARs are exercised, so the total cost is not known until settlement. In the meantime, Bear keeps the liability at its best current estimate. At each reporting date, it multiplies the current fair value by the number of awards and by the portion of the service period completed. The period's expense is whatever change brings the liability to that amount, which may include a catch-up for service already provided.\n\n| | Year 1 | Year 2 |\n|---|--:|--:|\n| Fair value per SAR | $6 | $7 |\n| Portion of service completed | 1/4 | 2/4 |\n| Liability (9,000 SARs) | $13,500 | $31,500 |\n| Expense for the year | $13,500 | $18,000 |\n\nContrast an equity-classified award: it would be measured once, at the $5 grant-date fair value, and expensed at $11,250 a year whatever happened to the share price. For the SARs, the $5 is never used.\n\nIf the fair value falls later, the cumulative cost falls with it, and Bear records a credit to compensation expense. So Year 2 expense is $18,000: a year of service at the new $7 value, plus the update of Year 1's quarter from $6 to $7. See [Example: Polar Inc. Cash-Settled SARs](/bar/technical-accounting-assets-and-revenue/stock-compensation#example-polar-inc-cash-settled-sars).",
+      "text": "Bear pays cash based on its share price, so the total cost is not known until settlement. Until then, the liability is kept at its current estimate: current fair value × number of awards × share of service completed.\n\nEach period's expense is the change in that liability. This includes a catch-up for earlier service, and if fair value falls, expense can be a credit. An equity-classified award, by contrast, stays at the $5 grant-date value.\n\nSo Year 2 holds a year of service at $7 plus the update of Year 1 from $6 to $7. See [Example: Polar Inc. Cash-Settled SARs](/bar/technical-accounting-assets-and-revenue/stock-compensation#example-polar-inc-cash-settled-sars).",
       "followups": [
         "Why is the grant-date fair value ignored for SARs?",
         "How is the liability settled when employees exercise?",
         "What if Bear settled the SARs in shares instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00554.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00554.mcq-explain-choices": 1,
-    "MCQ-BAR-00554.mcq-concept": 1,
+    "MCQ-BAR-00554.mcq-concept": 2,
     "MCQ-BAR-00554.mcq-steps": 1
   }
 }

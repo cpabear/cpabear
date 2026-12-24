@@ -6,9 +6,9 @@
       "hash": "9d86cf7875f9",
       "answers": [
         {
-          "id": "tcp-personal-financial-planning.traditional-vs-roth-ira.card-plain.v1",
+          "id": "tcp-personal-financial-planning.traditional-vs-roth-ira.card-plain.v2",
           "preset": "card-plain",
-          "text": "Both accounts let savings grow without a tax bill each year. They differ in when the government takes its share. With a **traditional** IRA, you may skip tax on the money going in, and you pay on everything coming out. With a **Roth**, you pay first, and then the money and its growth can come out free.\n\nThat explains the other rows. The government is still waiting for its tax on a traditional IRA, so at a certain age it makes the owner start withdrawing. On a Roth it has already been paid, so the owner may leave the account alone for life. And because tax-free growth is generous, people with high incomes cannot put money straight into a Roth.",
+          "text": "Both let savings grow without yearly tax. They differ in when tax is paid. Traditional: often deduct now, pay on withdrawal, with required withdrawals later. Roth: pay now, withdraw free later if qualified, with no lifetime withdrawals required. High earners cannot contribute to a Roth directly.",
           "followups": [
             "Can I contribute to both in the same year?",
             "When do traditional IRA withdrawals have to start?",
@@ -18,9 +18,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-personal-financial-planning.traditional-vs-roth-ira.card-example.v1",
+          "id": "tcp-personal-financial-planning.traditional-vs-roth-ira.card-example.v2",
           "preset": "card-example",
-          "text": "Suppose the combined limit is $7,000 this year. Ava, who is single, has no plan at work, and is in the 22% bracket, puts $4,000 in a traditional IRA. Only $3,000 of room is left for a Roth, because $7,000 - $4,000 = $3,000.\n\n- **Traditional:** the $4,000 is deductible and saves 22% × $4,000 = $880 now. That money and all its growth will be ordinary income when Ava withdraws it.\n- **Roth:** the $3,000 saves nothing now. If Ava waits for a qualified withdrawal, it and its growth come out tax-free.\n\nAva's income has to be under the Roth limit for the second contribution. The traditional IRA has no such test.",
+          "text": "The combined limit is $7,000. Ava, single, with no work plan, in the 22% bracket, puts $4,000 in a traditional IRA, leaving $3,000 for a Roth.\n\n- **Traditional:** deductible, saving 22% × $4,000 = $880 now. It is taxed when withdrawn.\n- **Roth:** no saving now. A qualified withdrawal is tax-free.\n\nAva's income must be under the Roth limit.",
           "followups": [
             "What if Ava had a 401(k) at work?",
             "Which account should Ava favor in a low bracket?",
@@ -30,9 +30,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-personal-financial-planning.traditional-vs-roth-ira.card-matters.v1",
+          "id": "tcp-personal-financial-planning.traditional-vs-roth-ira.card-matters.v2",
           "preset": "card-matters",
-          "text": "The choice locks in a tax rate. Someone who deducts at 12% while young and withdraws at 24% later has traded a small saving for a bill twice the size. Someone who does the reverse with a Roth pays 24% on money that would have been taxed at 12%.\n\nThe limits cause trouble too. A saver who treats the two accounts as having separate limits, or who puts money in a Roth in a year when income is too high, has made an excess contribution that must be fixed. And an heir may care most of all: a Roth never forced its owner to draw it down, so more may be left.",
+          "text": "The choice locks in a tax rate. Deducting at 12% and withdrawing at 24% doubles the rate. Paying 24% on Roth money that would later face 12% overpays. Treating the limits as separate, or funding a Roth with income too high, creates an excess contribution that must be fixed.",
           "followups": [
             "How do I compare the two in dollars?",
             "Do heirs pay tax on an inherited Roth?",
@@ -43,9 +43,9 @@
         }
       ],
       "versions": {
-        "tcp-personal-financial-planning.traditional-vs-roth-ira.card-plain": 1,
-        "tcp-personal-financial-planning.traditional-vs-roth-ira.card-example": 1,
-        "tcp-personal-financial-planning.traditional-vs-roth-ira.card-matters": 1
+        "tcp-personal-financial-planning.traditional-vs-roth-ira.card-plain": 2,
+        "tcp-personal-financial-planning.traditional-vs-roth-ira.card-example": 2,
+        "tcp-personal-financial-planning.traditional-vs-roth-ira.card-matters": 2
       }
     },
     {
@@ -194,9 +194,9 @@
       "hash": "ae8b278ef145",
       "answers": [
         {
-          "id": "tcp-personal-financial-planning.roth-qualified-distribution.card-plain.v1",
+          "id": "tcp-personal-financial-planning.roth-qualified-distribution.card-plain.v2",
           "preset": "card-plain",
-          "text": "A Roth IRA's earnings come out tax-free only if two locks are both open. One is a clock: at least five years since your **first** Roth IRA was opened. The other is a reason: you have reached 59½, become disabled, or died, or you are buying a first home with up to $10,000.\n\nBeing old enough is not sufficient if the account is too new, and an old account is not sufficient if you have no reason. The law wants the tax-free growth to reward long-term saving, not a quick stop on the way to spending. The two tests matter only for earnings, since your own contributions always come out free.",
+          "text": "Roth earnings come out tax-free only if two tests are met. At least five years have passed since your first Roth IRA opened. And you have reached 59½, become disabled, or died, or are using up to $10,000 for a first home. Your own contributions always come out free.",
           "followups": [
             "Does a second Roth IRA restart the five years?",
             "What happens if only one condition is met?",
@@ -231,7 +231,7 @@
         }
       ],
       "versions": {
-        "tcp-personal-financial-planning.roth-qualified-distribution.card-plain": 1,
+        "tcp-personal-financial-planning.roth-qualified-distribution.card-plain": 2,
         "tcp-personal-financial-planning.roth-qualified-distribution.card-example": 1,
         "tcp-personal-financial-planning.roth-qualified-distribution.card-matters": 1
       }
@@ -335,9 +335,9 @@
       "hash": "0c838031a9a7",
       "answers": [
         {
-          "id": "tcp-personal-financial-planning.lifetime-rmds.card-plain.v1",
+          "id": "tcp-personal-financial-planning.lifetime-rmds.card-plain.v2",
           "preset": "card-plain",
-          "text": "Required withdrawals exist because the government has been waiting for its tax. Money in a traditional account has never been taxed, so at a certain age the owner must start taking it out and paying. Roth money was taxed on the way in, so there is nothing to wait for, and the owner can leave it untouched for life.\n\nPeople still on the job get a small break: the plan of the company they work for now can usually wait until they retire. It covers that one plan. An IRA, or a 401(k) left at an old job, has no link to the current paycheck, so its withdrawals must begin on schedule.",
+          "text": "Required withdrawals exist because traditional money has never been taxed. Roth money was taxed going in, so it can stay for life. Workers who own 5% or less can usually delay until retirement, but only in their current employer's plan. IRAs and old employers' plans start on schedule.",
           "followups": [
             "At what age do required withdrawals begin?",
             "Why are 5% owners left out?",
@@ -372,7 +372,7 @@
         }
       ],
       "versions": {
-        "tcp-personal-financial-planning.lifetime-rmds.card-plain": 1,
+        "tcp-personal-financial-planning.lifetime-rmds.card-plain": 2,
         "tcp-personal-financial-planning.lifetime-rmds.card-example": 1,
         "tcp-personal-financial-planning.lifetime-rmds.card-matters": 1
       }
@@ -570,9 +570,9 @@
       "hash": "621b4ea81177",
       "answers": [
         {
-          "id": "tcp-personal-financial-planning.dc-vs-db-plans.card-plain.v1",
+          "id": "tcp-personal-financial-planning.dc-vs-db-plans.card-plain.v2",
           "preset": "card-plain",
-          "text": "Ask what is being promised. In a **defined contribution** plan such as a 401(k), the employer promises a deposit. What it grows into is the employee's good or bad luck. In a **defined benefit** plan, the old-style pension, the employer promises a monthly check in retirement, and it has to come up with the money however the markets behave.\n\nThe rest follows. A deposit is yours once vested, so you can take it to the next job. A promise worked out from years of service and pay stays with the employer who made it. And a deposit costs the employer a known amount, while a promise may cost far more than anyone guessed.",
+          "text": "A defined contribution plan, like a 401(k), promises a deposit, so the employee bears the investment risk. A defined benefit pension promises a set retirement check, so the employer bears it. Deposits move with you once vested and cost a known amount. Pension promises stay put and can cost more.",
           "followups": [
             "Is a SIMPLE IRA defined contribution or defined benefit?",
             "What does it mean for benefits to vest?",
@@ -607,7 +607,7 @@
         }
       ],
       "versions": {
-        "tcp-personal-financial-planning.dc-vs-db-plans.card-plain": 1,
+        "tcp-personal-financial-planning.dc-vs-db-plans.card-plain": 2,
         "tcp-personal-financial-planning.dc-vs-db-plans.card-example": 1,
         "tcp-personal-financial-planning.dc-vs-db-plans.card-matters": 1
       }
@@ -1087,9 +1087,9 @@
       "hash": "0a5e1cd48a19",
       "answers": [
         {
-          "id": "tcp-personal-financial-planning.529-qualified-expenses.card-plain.v1",
+          "id": "tcp-personal-financial-planning.529-qualified-expenses.card-plain.v2",
           "preset": "card-plain",
-          "text": "A 529 plan is a savings account with a purpose. You put in money that has already been taxed, it grows with no yearly tax, and if it pays for school, the growth is never taxed.\n\nWhat counts is roughly what a student needs in order to study: tuition, fees, books, a computer, and, for someone enrolled at least half-time, a place to live and food. The things around college, such as flights home or a car, do not. Money for grades K-12 counts too, but only up to $20,000 a year. There is no deduction when you contribute, at least not on the federal return.",
+          "text": "A 529 plan grows tax-free if spent on school. That covers tuition, fees, books, computers, and, if enrolled at least half-time, room and board, but not flights or a car. K-12 costs count up to $20,000 a year. Contributions get no federal deduction.",
           "followups": [
             "What happens if I spend it on something else?",
             "Do trade and credential programs count?",
@@ -1124,7 +1124,7 @@
         }
       ],
       "versions": {
-        "tcp-personal-financial-planning.529-qualified-expenses.card-plain": 1,
+        "tcp-personal-financial-planning.529-qualified-expenses.card-plain": 2,
         "tcp-personal-financial-planning.529-qualified-expenses.card-example": 1,
         "tcp-personal-financial-planning.529-qualified-expenses.card-matters": 1
       }
@@ -1181,9 +1181,9 @@
       "hash": "175ab74962b0",
       "answers": [
         {
-          "id": "tcp-personal-financial-planning.leftover-529-money.card-plain.v1",
+          "id": "tcp-personal-financial-planning.leftover-529-money.card-plain.v2",
           "preset": "card-plain",
-          "text": "Money left in a 529 plan is not trapped. The tax charge comes only if you spend it on something that does not qualify, so the idea is to hand it to another good use.\n\nA brother, sister, or cousin can become the student. If the beneficiary has a disability, the money can move to an ABLE account, which pays for living with one. Or some of it can become the student's own retirement money, in a Roth IRA. That last path has limits, so that nobody uses a 529 plan as a back way into a Roth: an old account, a lifetime cap, and only as much each year as a Roth allows.",
+          "text": "Tax is charged only on spending that does not qualify, so redirect the money. A sibling or cousin can become the student. A beneficiary with a disability can get it in an ABLE account. Or some can go to the student's Roth IRA, limited by account age, a lifetime cap, and annual limits.",
           "followups": [
             "Who counts as a family member?",
             "Can the parent become the new beneficiary?",
@@ -1218,7 +1218,7 @@
         }
       ],
       "versions": {
-        "tcp-personal-financial-planning.leftover-529-money.card-plain": 1,
+        "tcp-personal-financial-planning.leftover-529-money.card-plain": 2,
         "tcp-personal-financial-planning.leftover-529-money.card-example": 1,
         "tcp-personal-financial-planning.leftover-529-money.card-matters": 1
       }
@@ -1252,9 +1252,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-personal-financial-planning.trump-account-vs-529.card-matters.v1",
+          "id": "tcp-personal-financial-planning.trump-account-vs-529.card-matters.v2",
           "preset": "card-matters",
-          "text": "A family that puts its college savings in the wrong account hands over part of the growth. On $30,000 of growth, that is $3,600 at a 12% rate and $6,600 at 22%, for exactly the same investments and the same tuition bills. The money is also out of reach before the year the child turns 18, so it cannot pay for private school along the way.\n\nThat does not make the Trump account useless. A child who qualifies for the Treasury's $1,000 deposit gets money the family did not have to save. A sensible order is to take the deposit, save for college in a 529 plan, and leave the Trump account for the long run.",
+          "text": "Saving for college in a Trump account costs tax on the growth: on $30,000, $3,600 at 12% or $6,600 at 22%. The money is also locked until the year the child turns 18. But take the Treasury's $1,000 deposit if eligible, save for college in a 529, and leave the Trump account for later.",
           "followups": [
             "Which children qualify for the pilot deposit?",
             "What is the yearly contribution limit?",
@@ -1267,7 +1267,7 @@
       "versions": {
         "tcp-personal-financial-planning.trump-account-vs-529.card-plain": 1,
         "tcp-personal-financial-planning.trump-account-vs-529.card-example": 1,
-        "tcp-personal-financial-planning.trump-account-vs-529.card-matters": 1
+        "tcp-personal-financial-planning.trump-account-vs-529.card-matters": 2
       }
     },
     {
@@ -1369,9 +1369,9 @@
       "hash": "ff7513ece903",
       "answers": [
         {
-          "id": "tcp-personal-financial-planning.student-loan-interest.card-plain.v1",
+          "id": "tcp-personal-financial-planning.student-loan-interest.card-plain.v2",
           "preset": "card-plain",
-          "text": "Most interest that people pay on their own borrowing, such as a credit card, gets no tax help. Interest on a student loan is an exception, up to $2,500 a year. And it is an easy one to use: \"above the line\" means you subtract it whether or not you itemize.\n\nThe benefit is meant for people of modest income who are paying their own way. So it fades as income rises. It is closed to a student whom a parent can claim, since that person is still being supported, and to married couples who file apart, which keeps them from splitting income to get under the limit.",
+          "text": "Most personal interest gets no tax break, but student loan interest does, up to $2,500 a year. \"Above the line\" means you get it without itemizing. It fades as income rises. It is unavailable to anyone who can be claimed as a dependent, or to married people filing separately.",
           "followups": [
             "What if a parent pays the loan for me?",
             "Does paying principal count too?",
@@ -1406,7 +1406,7 @@
         }
       ],
       "versions": {
-        "tcp-personal-financial-planning.student-loan-interest.card-plain": 1,
+        "tcp-personal-financial-planning.student-loan-interest.card-plain": 2,
         "tcp-personal-financial-planning.student-loan-interest.card-example": 1,
         "tcp-personal-financial-planning.student-loan-interest.card-matters": 1
       }
@@ -1522,9 +1522,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-personal-financial-planning.term-vs-whole-life.card-example.v1",
+          "id": "tcp-personal-financial-planning.term-vs-whole-life.card-example.v2",
           "preset": "card-example",
-          "text": "Jordan, age 35, has two small children, a 20-year mortgage, and $600 a year to spend on life insurance. Suppose the insurer's prices are these:\n\n- **20-year term:** $600 a year buys $750,000 of coverage.\n- **Whole life:** $600 a year buys $60,000.\n\nJordan's need is large and temporary. If Jordan dies while the children are young, $60,000 would not pay off the mortgage, let alone replace a salary. In 20 years, the children will be grown and the house paid for. Term fits, even though Jordan ends with no cash value.\n\nA client who must leave money whenever death comes, such as the parent of a child who will always need care, may need whole life.",
+          "text": "Jordan, 35, has two young children, a 20-year mortgage, and $600 a year for insurance. Suppose that buys $750,000 of 20-year term or $60,000 of whole life.\n\nTerm fits, because the need is large and temporary. A parent of a child who will always need care may need whole life instead.",
           "followups": [
             "What if Jordan could afford both?",
             "Could Jordan borrow against a term policy?",
@@ -1548,7 +1548,7 @@
       ],
       "versions": {
         "tcp-personal-financial-planning.term-vs-whole-life.card-plain": 1,
-        "tcp-personal-financial-planning.term-vs-whole-life.card-example": 1,
+        "tcp-personal-financial-planning.term-vs-whole-life.card-example": 2,
         "tcp-personal-financial-planning.term-vs-whole-life.card-matters": 1
       }
     },
@@ -2192,9 +2192,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-personal-financial-planning.inherited-ira-ten-year.card-matters.v1",
+          "id": "tcp-personal-financial-planning.inherited-ira-ten-year.card-matters.v2",
           "preset": "card-matters",
-          "text": "The deadline is easy to keep in mind and still handle badly. An heir who waits and takes a $300,000 traditional IRA in the last year piles it on top of a salary, and much of it is taxed at rates well above what they usually pay. Roughly $30,000 a year might never have left their normal bracket.\n\nMissing the rule costs more. The penalty for a required amount not taken is 25% of the shortfall, though a prompt correction can lower it. That can reach heirs who heard \"ten years\" and never learned that annual withdrawals were due too, because the owner had already reached the required beginning date.",
+          "text": "An heir who waits and withdraws a $300,000 traditional IRA in year ten stacks it on salary, taxed at much higher rates. Missing a required annual withdrawal, once the owner had reached the required beginning date, costs 25% of the shortfall, though a prompt correction can lower it.",
           "followups": [
             "When is the owner's required beginning date?",
             "Is waiting better for an inherited Roth IRA?",
@@ -2207,7 +2207,7 @@
       "versions": {
         "tcp-personal-financial-planning.inherited-ira-ten-year.card-plain": 1,
         "tcp-personal-financial-planning.inherited-ira-ten-year.card-example": 1,
-        "tcp-personal-financial-planning.inherited-ira-ten-year.card-matters": 1
+        "tcp-personal-financial-planning.inherited-ira-ten-year.card-matters": 2
       }
     },
     {
@@ -2215,9 +2215,9 @@
       "hash": "48cd6327fecb",
       "answers": [
         {
-          "id": "tcp-personal-financial-planning.eligible-designated-beneficiaries.card-plain.v1",
+          "id": "tcp-personal-financial-planning.eligible-designated-beneficiaries.card-plain.v2",
           "preset": "card-plain",
-          "text": "Most heirs get ten years. A few get to spread the withdrawals over their own lifetime instead, for a reason that is easy to see in each case. A husband or wife shared the retirement the money was saved for. Someone disabled or seriously ill may need it to last. A brother, sister, or partner of about the same age will not stretch it for long anyway.\n\nA young child of the owner gets a pause rather than a lifetime. The ten years begin at 21, so the money does not have to come out while the child is growing up. It must be the owner's **own** child: a grandchild gets no pause.",
+          "text": "Most heirs get ten years, but these can spread withdrawals over their own lifetime: a spouse, someone disabled or chronically ill, and someone near the owner's age. The owner's own child gets a pause instead, with the ten years starting at 21. A grandchild gets none.",
           "followups": [
             "What if the beneficiary is a trust?",
             "Does an older beneficiary count too?",
@@ -2252,7 +2252,7 @@
         }
       ],
       "versions": {
-        "tcp-personal-financial-planning.eligible-designated-beneficiaries.card-plain": 1,
+        "tcp-personal-financial-planning.eligible-designated-beneficiaries.card-plain": 2,
         "tcp-personal-financial-planning.eligible-designated-beneficiaries.card-example": 1,
         "tcp-personal-financial-planning.eligible-designated-beneficiaries.card-matters": 1
       }
@@ -2262,9 +2262,9 @@
       "hash": "48bed2e737c7",
       "answers": [
         {
-          "id": "tcp-personal-financial-planning.spouse-inherited-ira-choice.card-plain.v1",
+          "id": "tcp-personal-financial-planning.spouse-inherited-ira-choice.card-plain.v2",
           "preset": "card-plain",
-          "text": "A surviving spouse can hold the account in one of two ways. As an **inherited** IRA, it is still the late owner's money being paid out because of a death, and death is an accepted reason for an early withdrawal. The spouse can take what is needed at any age with no 10% charge.\n\nRoll it into the spouse's own IRA, and that history is erased. It is now simply a younger person's retirement account, with the usual charge before 59½. So a spouse who will need the money soon has a reason to leave it where it is. Income tax on a traditional IRA is due either way.",
+          "text": "An inherited IRA pays out because of a death, so there is no 10% early-withdrawal charge at any age. Roll it into your own IRA, and the usual charge applies before 59½. So a spouse who needs money soon should leave it. Traditional IRA income tax applies either way.",
           "followups": [
             "Can the spouse roll over only part of it?",
             "What required distributions apply while it stays inherited?",
@@ -2299,7 +2299,7 @@
         }
       ],
       "versions": {
-        "tcp-personal-financial-planning.spouse-inherited-ira-choice.card-plain": 1,
+        "tcp-personal-financial-planning.spouse-inherited-ira-choice.card-plain": 2,
         "tcp-personal-financial-planning.spouse-inherited-ira-choice.card-example": 1,
         "tcp-personal-financial-planning.spouse-inherited-ira-choice.card-matters": 1
       }

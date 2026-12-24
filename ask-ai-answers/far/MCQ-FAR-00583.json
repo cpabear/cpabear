@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00583.mcq-concept.v1",
+      "id": "MCQ-FAR-00583.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a tax credit carryforward is measured, and how that differs from an NOL carryforward.\n\nA tax credit, such as the research credit or a general business credit, reduces the tax itself, dollar for dollar, rather than taxable income. A credit used this year simply lowers current tax expense. When a credit cannot all be used this year, because the company owes too little tax or a limitation applies, the unused part carries forward. Like an NOL carryforward, it is a future tax benefit, so it creates a deferred tax asset, subject to the same valuation allowance assessment.\n\nThe difference is in measurement:\n\n| Carryforward | What it reduces later | Deferred tax asset |\n|---|---|---|\n| Net operating loss | Future taxable income | Loss × tax rate |\n| Tax credit | Future tax itself | The credit, no rate applied |\n\nPanda's tax before credits is $300,000 × 21% = $63,000. The limitation lets it use $45,000, so current tax expense is $18,000. The other $80,000 - $45,000 = $35,000 will cut future tax by exactly $35,000, so that is the deferred tax asset. Panda expects to use it, so no allowance is needed:\n\n```journal\nDec 31, Year 2\nDr. Deferred tax asset[a] 35,000\nCr. Income tax expense[x] 35,000\n```\n\nSee [Tax Credit Carryforwards](/far/special-topics-and-transactions/accounting-for-income-taxes#tax-credit-carryforwards).",
+      "text": "A tax credit reduces the tax itself. A credit that cannot be used this year carries forward and creates a deferred tax asset. It is still subject to the valuation allowance test.\n\n| Carryforward | What it reduces later | Deferred tax asset |\n|---|---|---|\n| Net operating loss | Future taxable income | Loss × tax rate |\n| Tax credit | Future tax itself | The credit, no rate applied |\n\nPanda's unused $35,000 will cut future tax by exactly that much. It expects to use it all, so no allowance is needed. See [Tax Credit Carryforwards](/far/special-topics-and-transactions/accounting-for-income-taxes#tax-credit-carryforwards).",
       "followups": [
         "Why doesn't the tax rate apply to a credit carryforward?",
         "What is Panda's total income tax expense for Year 2?",
         "How is a credit different from a deduction?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00583.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00583.mcq-explain-choices": 1,
-    "MCQ-FAR-00583.mcq-concept": 1,
+    "MCQ-FAR-00583.mcq-concept": 2,
     "MCQ-FAR-00583.mcq-steps": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00244.mcq-concept.v1",
+      "id": "MCQ-ISC-00244.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how NULL is treated by two features that both say DISTINCT but do different jobs.\n\n**`SELECT DISTINCT` lists values.** It removes repeated output rows, and for that purpose it treats all NULLs as one value, so NULL appears once in the list, just as `GROUP BY` collects all NULLs into one group. The list shows every value the column holds, including the empty one.\n\n**`COUNT(DISTINCT ...)` is an aggregate.** Every aggregate function except `COUNT(*)` ignores NULLs, and adding `DISTINCT` does not change that. It counts the different values that are present.\n\n| Expression | What it does with NULL | Result for Kodiak's six orders |\n|---|---|---:|\n| `SELECT DISTINCT Status` | Lists it once | 4 rows |\n| `COUNT(DISTINCT Status)` | Skips it | 3 |\n| `COUNT(Status)` | Skips it | 4 |\n| `COUNT(*)` | Counts every row | 6 |\n\nSo the answer is 4; 3: the list is Paid, Open, Disputed, and NULL, and the count covers Paid, Open, and Disputed.\n\nFor a reviewer, the mismatches are useful. A list one row longer than the distinct count means NULLs are present, and `COUNT(*)` minus `COUNT(Status)`, 6 - 4 = 2, says how many. That is also why `SELECT DISTINCT` is a good first look at a column before filtering on it: it shows the NULL that a `WHERE` test would silently drop. See [NULLs in Groups](/isc/data-management/sql-queries#nulls-in-groups).",
+      "text": "The two uses of DISTINCT treat NULL differently:\n\n| Expression | NULL | Result here |\n|---|---|---:|\n| `SELECT DISTINCT Status` | Listed once | 4 rows |\n| `COUNT(DISTINCT Status)` | Skipped | 3 |\n| `COUNT(Status)` | Skipped | 4 |\n| `COUNT(*)` | Counted | 6 |\n\n`SELECT DISTINCT` groups all NULLs as one value. `COUNT`, an aggregate, ignores them. The gap between `COUNT(*)` and `COUNT(Status)`, 6 - 4 = 2, shows how many orders lack a status. See [NULLs in Groups](/isc/data-management/sql-queries#nulls-in-groups).",
       "followups": [
         "Would GROUP BY Status give four groups too?",
         "What does WHERE Status <> 'Paid' do with the NULL orders?",
         "How would I count only the orders with no status?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-ISC-00244.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-ISC-00244.mcq-explain-choices": 1,
-    "MCQ-ISC-00244.mcq-concept": 1,
+    "MCQ-ISC-00244.mcq-concept": 2,
     "MCQ-ISC-00244.mcq-steps": 1
   }
 }

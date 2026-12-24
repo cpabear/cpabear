@@ -3,33 +3,33 @@
   "hash": "878675584264",
   "answers": [
     {
-      "id": "MCQ-AUD-00732.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00732.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the payment for machine repairs completed on December 28. The test is when Bear received the goods or services, not when the invoice arrived or the cash went out.\n\n**Payment for machine repairs completed on December 28.** This is the answer. The repairs were performed before year-end, so Bear owed for them at December 31 even though the invoice came later and was paid in January. The invoice is not on the year-end listing, so the liability was left out.\n\n**Payment for raw materials shipped FOB shipping point on January 3.** FOB shipping point means Bear obtained the materials when they shipped, but they shipped on January 3. The purchase and the liability both belong to Year 2. The shipping terms would matter only if the goods had shipped before year-end.\n\n**Payment of a December supplies invoice that is on the listing.** This liability was recorded at year-end. The January payment supports it, but it reveals nothing that was left out; it is evidence that a recorded payable was real, not that one is missing.\n\n**Payment of a deposit on equipment to be delivered in March.** Bear had received nothing by December 31, so it owed nothing then. The deposit is a prepayment made in Year 2, and the order is at most a purchase commitment, which may need disclosure but is not a year-end payable.",
+      "text": "The answer is the December 28 repairs. What matters is when Bear received goods or services, not invoice or payment dates.\n\n**Payment for machine repairs completed on December 28.** This is the answer. Bear owed for them at year-end, but the invoice is not on the listing.\n\n**Payment for raw materials shipped FOB shipping point on January 3.** They shipped in Year 2, so the liability is Year 2's.\n\n**Payment of a December supplies invoice that is on the listing.** This liability was already recorded, so the payment shows nothing was left out.\n\n**Payment of a deposit on equipment to be delivered in March.** Nothing was received by December 31; it is a prepayment.",
       "followups": [
         "What other sources does the search for unrecorded liabilities use?",
         "How far past year-end does the search usually run?",
         "What entry would the auditor propose for the repairs?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00732.mcq-concept.v1",
+      "id": "MCQ-AUD-00732.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the search for unrecorded liabilities, the most important substantive procedure in the expenditure cycle.\n\nThe idea is that an unrecorded liability is not in the accounting records, so the auditor cannot find it by sampling the records. Instead, the auditor starts with evidence outside the payables ledger and works back to see whether each liability was recorded at year-end. One source is cash disbursements made after year-end: the auditor examines each payment and its invoice, looking for payments that relate to goods or services received before year-end. (The others are unmatched receiving reports, unpaid invoices and vendor statements received after year-end, and inquiry.)\n\nFor each January payment, the auditor asks one question: when did Bear receive the goods or services?\n\n| January payment | Received | Owed at December 31? | On the listing? |\n|---|---|---|---|\n| Machine repairs | Completed December 28 | Yes | No: unrecorded |\n| Raw materials, FOB shipping point | Shipped January 3 | No | Not needed |\n| December supplies | December | Yes | Yes: recorded |\n| Equipment deposit | Delivery in March | No | Not needed |\n\nA liability exists when the service is performed or the goods become the buyer's, whatever the invoice date. Only the repairs were received in Year 1 and missing from the listing, so that payment points to a liability Bear should have recorded. See [The Search for Unrecorded Liabilities](/aud/auditing-specific-accounts-and-transactions/auditing-payables-and-expenses#the-search-for-unrecorded-liabilities).",
+      "text": "An unrecorded liability is not in the records, so sampling the records cannot find it. The auditor starts outside the ledger. One source is January disbursements and their invoices, asking when goods or services were received. Others are unmatched receiving reports, later invoices and statements, and inquiry.\n\nA liability exists when the service is performed or goods become the buyer's, whatever the invoice date.\n\n| January payment | Received | Owed at December 31? | On the listing? |\n|---|---|---|---|\n| Machine repairs | Completed December 28 | Yes | No: unrecorded |\n| Raw materials, FOB shipping point | Shipped January 3 | No | Not needed |\n| December supplies | December | Yes | Yes: recorded |\n| Equipment deposit | Delivery in March | No | Not needed |\n\nOnly the repairs were received in Year 1 and missing. See [The Search for Unrecorded Liabilities](/aud/auditing-specific-accounts-and-transactions/auditing-payables-and-expenses#the-search-for-unrecorded-liabilities).",
       "followups": [
         "Why can't vouching the payables listing find this liability?",
         "Which assertion does the search for unrecorded liabilities test?",
         "How do unmatched receiving reports fit into the search?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00732.mcq-explain-choices": 1,
-    "MCQ-AUD-00732.mcq-concept": 1,
+    "MCQ-AUD-00732.mcq-explain-choices": 2,
+    "MCQ-AUD-00732.mcq-concept": 2,
     "MCQ-AUD-00732.mcq-remember": 1
   }
 }

@@ -3,16 +3,16 @@
   "hash": "30f50e0868ff",
   "answers": [
     {
-      "id": "MCQ-FAR-01324.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-01324.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is all of Polar's assets, with the other shareholders' interest in equity. A parent that controls a subsidiary consolidates all of it, and the share it does not own is the noncontrolling interest, a separate claim within equity.\n\n**All of Polar's assets, with the interest in equity.** This is the answer. Owning 70% of the voting stock gives Bear control under the voting interest model, so Bear combines all of Polar's assets and liabilities with its own. The 30% of Polar's equity held by outside investors is the noncontrolling interest, shown in consolidated equity separately from Bear's own equity.\n\n**All of Polar's assets, with the interest as a liability.** This gets the assets right but misclassifies the noncontrolling interest. The outside investors own part of Polar; Polar owes them nothing it must pay. An ownership claim is equity, not a liability.\n\n**70% of Polar's assets, with no separate interest.** This is proportionate consolidation: it brings in only Bear's share of each asset. Consolidation includes all of a controlled subsidiary's assets and liabilities, however much of it the parent owns, and reports the other owners' share as the noncontrolling interest rather than leaving it out.\n\n**One investment line under the equity method.** The equity method is for an investee the investor can significantly influence but does not control, usually a 20% to 50% holding. Above 50%, control is presumed, and Bear consolidates.\n\nPolar's finance business is a distractor. A parent consolidates every entity it controls, whatever its line of business.",
+      "text": "The answer is all of Polar's assets, with the other shareholders' interest in equity. A parent consolidates all of a subsidiary it controls.\n\n**All of Polar's assets, with the interest in equity.** This is the answer. The outside owners' 30% is the noncontrolling interest, shown within equity, apart from Bear's.\n\n**All of Polar's assets, with the interest as a liability.** The outside investors own part of Polar. Polar does not have to pay them, so their claim is equity.\n\n**70% of Polar's assets, with no separate interest.** This is proportionate consolidation. Consolidation includes all of a controlled subsidiary's assets.\n\n**One investment line under the equity method.** That applies to significant influence without control, usually a 20% to 50% holding.",
       "followups": [
         "When would Bear not consolidate a majority-owned subsidiary?",
         "What if Bear owned only 45% of Polar?",
         "Does consolidated net income include the noncontrolling interest's share?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-01324.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01324.mcq-explain-choices": 1,
+    "MCQ-FAR-01324.mcq-explain-choices": 2,
     "MCQ-FAR-01324.mcq-concept": 1,
     "MCQ-FAR-01324.mcq-remember": 1
   }

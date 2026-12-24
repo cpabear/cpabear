@@ -6,9 +6,9 @@
       "hash": "7a12dcf9d9bf",
       "answers": [
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.three-types-of-misstatements.card-plain.v1",
+          "id": "aud-misstatements-and-internal-control-deficiencies.three-types-of-misstatements.card-plain.v2",
           "preset": "card-plain",
-          "text": "The three types tell you how the auditor knows that something is off.\n\n**Factual:** you can point at it. An invoice is in the books twice. Nobody argues.\n\n**Judgmental:** it is a matter of opinion, and the auditor thinks that management's is out of bounds. Two people can look at the same warranty claims and expect different costs, but one of the guesses is too far from the evidence.\n\n**Projected:** the auditor checked some items, found errors, and worked out what the untested rest probably holds. It is like finding three bad apples in a box of thirty and estimating how many are in the truck.",
+          "text": "The types show how the auditor knows something is wrong.\n\n**Factual:** plainly wrong, such as an invoice booked twice. **Judgmental:** the auditor finds management's estimate or policy unreasonable or inappropriate. **Projected:** errors found in a sample are used to estimate the errors in the whole population.",
           "followups": [
             "Which type is the least certain?",
             "How is a judgmental misstatement measured?",
@@ -43,7 +43,7 @@
         }
       ],
       "versions": {
-        "aud-misstatements-and-internal-control-deficiencies.three-types-of-misstatements.card-plain": 1,
+        "aud-misstatements-and-internal-control-deficiencies.three-types-of-misstatements.card-plain": 2,
         "aud-misstatements-and-internal-control-deficiencies.three-types-of-misstatements.card-example": 1,
         "aud-misstatements-and-internal-control-deficiencies.three-types-of-misstatements.card-matters": 1
       }
@@ -253,9 +253,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.after-management-examines-area.card-example.v1",
+          "id": "aud-misstatements-and-internal-control-deficiencies.after-management-examines-area.card-example.v2",
           "preset": "card-example",
-          "text": "A sample of Panda Industries' accounts payable suggests that about $250,000 of invoices were left out at year-end. At the auditor's request, Panda's staff goes through every January and February payment and records $215,000 of missed invoices.\n\nThe auditor then picks its own set of payments made in those months and looks up when the goods arrived. It finds one more December invoice, for $18,000, which the staff had set aside as unclear.\n\nThat leads to a question: how many others were set aside? The auditor looks at the rest of that pile before it concludes. Had it accepted Panda's $215,000 as the final word, it would never have known that there was a pile.",
+          "text": "A sample suggests Panda Industries left out about $250,000 of payables. Panda's staff reviews January and February payments and records $215,000 of missed invoices.\n\nThe auditor tests its own selection and finds an $18,000 December invoice that staff set aside as unclear. So it checks the other set-aside items before concluding. Management's review alone does not close the matter.",
           "followups": [
             "What happens to the $18,000?",
             "Why ask management instead of testing everything itself?",
@@ -279,7 +279,7 @@
       ],
       "versions": {
         "aud-misstatements-and-internal-control-deficiencies.after-management-examines-area.card-plain": 1,
-        "aud-misstatements-and-internal-control-deficiencies.after-management-examines-area.card-example": 1,
+        "aud-misstatements-and-internal-control-deficiencies.after-management-examines-area.card-example": 2,
         "aud-misstatements-and-internal-control-deficiencies.after-management-examines-area.card-matters": 1
       }
     },
@@ -441,9 +441,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.summary-income-effect.card-steps.v1",
+          "id": "aud-misstatements-and-internal-control-deficiencies.summary-income-effect.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Inventory.** Cost of goods sold is what was available minus ending inventory. Ending inventory is $60,000 too high, so cost of goods sold is $60,000 too low and pretax income is **$60,000 too high**.\n2. **Wages.** The $25,000 was earned by employees but never recorded. Expenses are $25,000 too low, so pretax income is **$25,000 too high**.\n3. **Classification.** The $90,000 was deducted as cost of sales instead of selling expense. Total expenses are right, so the effect is **$0**. The auditor weighs it against cost of sales, gross profit, and selling expense.\n4. **Add the effects.** Both run in the same direction: $60,000 + $25,000 = **$85,000 overstated**.\n\nThe usual slip is to add all three and get $175,000, counting an amount that never touched income. Another is to subtract the wages because a liability is understated.",
+          "text": "1. **Inventory:** overstated ending inventory makes cost of goods sold too low, so income is **$60,000 too high**.\n2. **Wages:** unrecorded expense makes income **$25,000 too high**.\n3. **Classification:** $90,000 sits in the wrong expense line, so the income effect is **$0**. Evaluate it against those lines.\n4. **Total:** $60,000 + $25,000 = **$85,000 overstated**.\n\nThe common slip is adding all three.",
           "followups": [
             "What are the effects on assets and liabilities?",
             "What if beginning inventory had been overstated instead?",
@@ -467,7 +467,7 @@
       ],
       "versions": {
         "aud-misstatements-and-internal-control-deficiencies.summary-income-effect.card-plain": 1,
-        "aud-misstatements-and-internal-control-deficiencies.summary-income-effect.card-steps": 1,
+        "aud-misstatements-and-internal-control-deficiencies.summary-income-effect.card-steps": 2,
         "aud-misstatements-and-internal-control-deficiencies.summary-income-effect.card-matters": 1
       }
     },
@@ -488,9 +488,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.small-misstatement-and-bonus.card-example.v1",
+          "id": "aud-misstatements-and-internal-control-deficiencies.small-misstatement-and-bonus.card-example.v2",
           "preset": "card-example",
-          "text": "Materiality for Panda Industries is $600,000. The auditor finds two uncorrected errors of $50,000 each.\n\n**The first** is freight recorded as office expense, a swap between two large expense lines. It changes nobody's pay, no covenant, and no ratio that readers use. It is immaterial.\n\n**The second** is revenue recorded a week early. It turns a year that would have shown a $20,000 loss into a $30,000 profit. Investors treat a loss very differently from a profit, so this one can be **material**, at a twelfth of the usual limit.\n\nThe amounts are equal, and what each one does is not. The auditor asks for both to be corrected and presses hard on the second.",
+          "text": "Panda Industries' materiality is $600,000, and two $50,000 errors remain.\n\nOne is freight recorded as office expense. It changes no pay, covenant, or key ratio, so it is immaterial. The other records revenue a week early, turning a $20,000 loss into a $30,000 profit. That changes what investors see, so it can be material despite its size.",
           "followups": [
             "What if the second error was intentional?",
             "How would a covenant change the first error?",
@@ -514,7 +514,7 @@
       ],
       "versions": {
         "aud-misstatements-and-internal-control-deficiencies.small-misstatement-and-bonus.card-plain": 1,
-        "aud-misstatements-and-internal-control-deficiencies.small-misstatement-and-bonus.card-example": 1,
+        "aud-misstatements-and-internal-control-deficiencies.small-misstatement-and-bonus.card-example": 2,
         "aud-misstatements-and-internal-control-deficiencies.small-misstatement-and-bonus.card-matters": 1
       }
     },
@@ -629,9 +629,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.classification-covenant-test.card-steps.v1",
+          "id": "aud-misstatements-and-internal-control-deficiencies.classification-covenant-test.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Compute the ratio as reported.** Current assets over current liabilities: $900,000 ÷ $440,000 = 2.05, rounded. That passes the 2.0 test.\n2. **Correct the liabilities.** The $60,000 of debt is due within a year, so it belongs in current liabilities: $440,000 + $60,000 = $500,000.\n3. **Leave current assets alone.** Only the debt's place on the balance sheet was wrong. No cash or other asset changes.\n4. **Compute the corrected ratio.** $900,000 ÷ $500,000 = **1.8**, below 2.0.\n5. **Judge the error by what it does.** It hides a covenant violation, so it is **material**, even though $60,000 is below $100,000.\n\nThe usual slip is to stop at the comparison with $100,000 and never compute the second ratio.",
+          "text": "1. **Ratio as reported:** current assets ÷ current liabilities = $900,000 ÷ $440,000 = 2.05, which passes.\n2. **Correct the liabilities:** add the omitted current debt: $440,000 + $60,000 = $500,000. Current assets do not change.\n3. **Ratio corrected:** $900,000 ÷ $500,000 = **1.8**, below 2.0.\n4. **Judge the effect:** it hides a covenant violation, so it is **material**, even though $60,000 is below the $100,000 materiality.",
           "followups": [
             "How small an error would still break this covenant?",
             "What if current assets were misclassified too?",
@@ -655,7 +655,7 @@
       ],
       "versions": {
         "aud-misstatements-and-internal-control-deficiencies.classification-covenant-test.card-plain": 1,
-        "aud-misstatements-and-internal-control-deficiencies.classification-covenant-test.card-steps": 1,
+        "aud-misstatements-and-internal-control-deficiencies.classification-covenant-test.card-steps": 2,
         "aud-misstatements-and-internal-control-deficiencies.classification-covenant-test.card-matters": 1
       }
     },

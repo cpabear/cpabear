@@ -3,16 +3,16 @@
   "hash": "1df4ea56de62",
   "answers": [
     {
-      "id": "MCQ-BAR-00168.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00168.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is favorable; unfavorable; unfavorable. Cheaper, lower-grade material starts the classic chain of interrelated variances: a saving on price, then extra cost in usage and in labor time.\n\n**Favorable; unfavorable; unfavorable.** This is the answer. The materials price variance compares the price paid with the standard price, and Cub now pays less, so it is favorable. Lower-grade lumber has more knots and defects, so more of it is scrapped, and the quantity variance turns unfavorable. Workers take longer to cut around the defects and redo pieces, so labor efficiency turns unfavorable too.\n\n**Favorable; favorable; unfavorable.** This assumes the lower-grade lumber is used as efficiently as the old grade, or better. Poorer material usually means more waste, which shows up as an unfavorable quantity variance.\n\n**Favorable; unfavorable; favorable.** This assumes the crews work as fast as before, or faster. Poorer material usually takes longer to work, so labor efficiency turns unfavorable.\n\n**Unfavorable; unfavorable; unfavorable.** This gets the price variance backward. The lower grade sells for less than Cub's standard price, so the price variance is favorable, even if the switch costs more overall.\n\nThe fact that Cub applies overhead on direct labor hours is not needed for the three variances asked, but it adds one more link: the extra labor hours also make the variable overhead efficiency variance unfavorable. Management should add up all of these before crediting purchasing with a saving.",
+      "text": "The answer is favorable; unfavorable; unfavorable. Cheaper, lower-grade material saves on price but costs more in usage and labor time.\n\n**Favorable; unfavorable; unfavorable.** This is the answer. Cub pays less than standard. Defects mean more scrap, and workers take longer to work around them.\n\n**Favorable; favorable; unfavorable.** Poorer lumber usually means more waste, so the quantity variance is unfavorable.\n\n**Favorable; unfavorable; favorable.** Poorer lumber usually takes longer to work, so labor efficiency is unfavorable.\n\n**Unfavorable; unfavorable; unfavorable.** The price variance is backward. The lumber costs less than standard.",
       "followups": [
         "Who should answer for the unfavorable quantity variance here?",
         "How should management judge the switch overall?",
         "What other favorable variances can be bad news?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00168.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-00168.mcq-explain-choices": 1,
+    "MCQ-BAR-00168.mcq-explain-choices": 2,
     "MCQ-BAR-00168.mcq-concept": 1,
     "MCQ-BAR-00168.mcq-remember": 1
   }

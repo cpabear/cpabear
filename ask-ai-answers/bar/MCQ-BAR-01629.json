@@ -3,16 +3,16 @@
   "hash": "b9abba041143",
   "answers": [
     {
-      "id": "MCQ-BAR-01629.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-01629.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to discuss it as a known trend reasonably likely to affect results. MD&A is management's view of the company, and it looks forward as well as back, with emphasis on known trends, events, and uncertainties that are reasonably likely to affect the future.\n\n**Discuss it as a known trend.** This is the answer. Management knows the patent expires early in Year 3 and expects competition to reduce the product's revenue materially. That is a known trend or uncertainty reasonably likely to affect future results, so MD&A discusses it even though Year 2's sales grew 8%.\n\n**Discuss it as a critical accounting estimate.** Critical accounting estimates are estimates in the financial statements that involve a significant level of uncertainty and have had or are reasonably likely to have a material effect, such as a warranty liability for a new product. The expected loss of revenue is not an amount Panda estimates in its statements. It is a development MD&A explains as a trend.\n\n**Leave it out, since MD&A explains only results already reported.** This treats MD&A as a backward-looking summary. Its objective is to help investors understand financial condition and results, including what is reasonably likely to change them. A decline that has not happened yet but is expected is exactly what the emphasis on known trends is for.\n\n**Disclose it only among the risk factors.** Risk factors (Item 105) describe what makes an investment speculative or risky, and the patent expiration may well appear there too. But disclosure in one item does not satisfy another: Item 303 requires MD&A to discuss known trends that are reasonably likely to have a material effect.",
+      "text": "The answer is to discuss it as a known trend reasonably likely to affect results. MD&A looks forward as well as back.\n\n**Discuss it as a known trend.** This is the answer. Management knows the patent is expiring and expects revenue to fall materially, even though Year 2 sales grew.\n\n**Discuss it as a critical accounting estimate.** Those are highly uncertain estimates in the financial statements, such as a warranty liability. This is a business trend.\n\n**Leave it out, since MD&A explains only results already reported.** MD&A also covers known events reasonably likely to change future results.\n\n**Disclose it only among the risk factors.** It may appear among the Item 105 risk factors too, but that does not satisfy MD&A's Item 303 requirement.",
       "followups": [
         "What belongs in the liquidity and capital resources discussion?",
         "Is GASB's MD&A the same as SEC MD&A?",
         "What makes an accounting estimate critical?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01629.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01629.mcq-explain-choices": 1,
+    "MCQ-BAR-01629.mcq-explain-choices": 2,
     "MCQ-BAR-01629.mcq-concept": 1
   }
 }

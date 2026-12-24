@@ -911,9 +911,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-subsequent-events.sale-plan-after-year-end.card-example.v1",
+          "id": "far-subsequent-events.sale-plan-after-year-end.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co. owns a plant with a carrying amount of $600,000 at December 31, Year 1. Its fair value less costs to sell is $520,000. On February 12, Year 2, before the statements are issued, Bear commits to a plan to sell, and all of the held-for-sale criteria are met.\n\n- **Year 1:** the plant stays in property, plant, and equipment at **$600,000**. The notes describe the planned sale.\n- **Year 2:** Bear reclassifies the plant, stops depreciating it, and measures it at the lower of the two amounts. That is when any write-down is recorded.\n\nHad the criteria been met on December 20, Year 1, the write-down to $520,000 would belong to Year 1.",
+          "text": "Bear Co.'s plant has a $600,000 carrying amount at December 31, Year 1, and a fair value less costs to sell of $520,000. On February 12, before issuance, Bear meets all held-for-sale criteria.\n\n- **Year 1:** the plant stays in property, plant, and equipment at **$600,000**, with a note.\n- **Year 2:** reclassify it, stop depreciation, and record any write-down.\n\nHad the criteria been met December 20, the write-down would belong to Year 1.",
           "followups": [
             "Why is this a Type II event?",
             "What must the notes say about the sale?",
@@ -937,7 +937,7 @@
       ],
       "versions": {
         "far-subsequent-events.sale-plan-after-year-end.card-plain": 1,
-        "far-subsequent-events.sale-plan-after-year-end.card-example": 1,
+        "far-subsequent-events.sale-plan-after-year-end.card-example": 2,
         "far-subsequent-events.sale-plan-after-year-end.card-matters": 1
       }
     }

@@ -3,33 +3,33 @@
   "hash": "4a6d66561ab5",
   "answers": [
     {
-      "id": "MCQ-AUD-00022.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00022.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that Polar plans to sue the firm over its audit, and a suit is probable. Litigation between a firm and its attest client creates an adverse interest threat, and a threat by present management to sue over the attest work impairs independence once the firm concludes that a claim is probable.\n\n**Polar plans to sue the firm over its audit, and a suit is probable.** This is the answer. Present management has expressed an intention to sue over deficiencies in the attest work, and the firm judges the claim probable. The firm and Polar are now on opposite sides, and an auditor defending itself against the client's claims cannot be expected to judge the client's statements objectively.\n\n**Shareholders sue Polar and the firm together in a class action.** Here the firm and Polar are co-defendants in a suit brought by others, on the same side. That does not by itself impair independence.\n\n**Polar sues the firm over an immaterial bill for tax research work.** This is litigation between the two, but it has nothing to do with the attest work, and the amount is not material to the firm or to Polar. A dispute like that ordinarily does not impair independence.\n\n**Polar sues the predecessor auditor that audited its earlier statements.** The suit is against a different firm. It does not put Honeycomb and Polar on opposite sides, so it creates no adverse interest threat for Honeycomb.\n\nTwo questions sort every choice: are Polar and Honeycomb on opposite sides, and is the dispute about the attest work? Only the planned suit over the audit answers yes to both.",
+      "text": "The answer is that Polar plans to sue the firm over its audit, and a suit is probable. A threat by present management to sue over the attest work impairs independence once a claim is probable.\n\n**Polar plans to sue the firm over its audit, and a suit is probable.** This is the answer. The firm and Polar are now on opposite sides, which is an adverse interest threat.\n\n**Shareholders sue Polar and the firm together in a class action.** Being sued is not enough. The firm and Polar are co-defendants on the same side, so this does not by itself impair independence.\n\n**Polar sues the firm over an immaterial bill for tax research work.** An immaterial dispute unrelated to attest work ordinarily does not impair independence.\n\n**Polar sues the predecessor auditor that audited its earlier statements.** The suit is against a different firm. It does not put Honeycomb and Polar on opposite sides.",
       "followups": [
         "What if Honeycomb sued Polar's management for fraud?",
         "What if Polar's CEO only hinted at a lawsuit?",
         "Which threat does litigation with a client create?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00022.mcq-concept.v1",
+      "id": "MCQ-AUD-00022.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the interpretation on actual or threatened litigation. A lawsuit between a firm and its attest client is the clearest case of an adverse interest threat: an auditor defending itself against the client's claims cannot be expected to judge that client's statements objectively, and management cannot be expected to be candid with it.\n\nThe interpretation addresses the common cases directly:\n\n| Situation | Independence |\n|---|---|\n| Present management starts litigation against the firm alleging deficiencies in its attest work | Impaired |\n| The firm starts litigation against present management alleging fraud or deceit | Impaired |\n| Management expresses an intention to sue over the attest work, and the firm concludes a claim is probable | Impaired |\n| A dispute unrelated to the attest work, for an amount not material to the firm or the client | Ordinarily not impaired |\n| Shareholders bring a class action naming both the client and the firm | Not impaired by itself; they are on the same side |\n\nA threat is enough when it is serious: the firm need not wait for a complaint to be filed once it concludes that a claim is probable.\n\nApplied to Polar, the planned suit over the audit, judged probable, fits the third row. The immaterial dispute over tax research fits the fourth, and the class action the last. A suit against the predecessor auditor involves a different firm, so it puts Honeycomb on no side at all. See [Actual or Threatened Litigation](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#actual-or-threatened-litigation).",
+      "text": "A suit between a firm and its attest client is an adverse interest threat.\n\n- **Impairs:** present management sues over the attest work; the firm sues present management for fraud or deceit; or management intends to sue over attest work and a claim is probable.\n- **Ordinarily does not:** an immaterial dispute unrelated to attest work.\n- **Not by itself:** a class action naming both as defendants.\n\nThe firm need not wait for a filed complaint once a claim is probable. So Polar's planned suit impairs independence. See [Actual or Threatened Litigation](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#actual-or-threatened-litigation).",
       "followups": [
         "Why doesn't a shareholder class action impair independence?",
         "How is a threatened suit different from a filed one?",
         "Does the amount matter in a dispute over the audit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00022.mcq-explain-choices": 1,
-    "MCQ-AUD-00022.mcq-concept": 1,
+    "MCQ-AUD-00022.mcq-explain-choices": 2,
+    "MCQ-AUD-00022.mcq-concept": 2,
     "MCQ-AUD-00022.mcq-remember": 1
   }
 }

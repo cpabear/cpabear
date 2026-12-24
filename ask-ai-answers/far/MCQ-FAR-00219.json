@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00219.mcq-concept.v1",
+      "id": "MCQ-FAR-00219.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests losses on firm purchase commitments. If a company has signed a contract it cannot cancel to buy goods at a fixed price, and the market price falls below that price, the company is already worse off: it will pay more for the goods than they are worth, and nothing can change that. So it recognizes the loss in the period the price falls, rather than waiting for the goods to arrive.\n\nThe rule: at the balance sheet date, the loss is the quantity × (contract price - market price). Debit an estimated loss and credit an estimated liability. When the goods arrive, they go into inventory at market, and the liability absorbs the loss already recognized.\n\nFor Polar, 20,000 × ($6.00 - $5.10) = $18,000 at December 31, Year 2. The drop to $4.80 by February 15 happened after the balance sheet date, so it belongs to Year 3. If the price is still $4.80 when the resin arrives:\n\n```journal\nMar 1, Year 3\nDr. Inventory[a] 96,000\nDr. Estimated liability on purchase commitment[l] 18,000\nDr. Loss on purchase commitment[lo] 6,000\nCr. Cash[a] 120,000\n```\n\nThe resin goes in at 20,000 × $4.80 = $96,000, and the extra $6,000 is a Year 3 loss. At December 31, Year 2, the liability is $18,000. See [Firm Purchase Commitments](/far/assets/inventory#firm-purchase-commitments).",
+      "text": "A noncancelable contract to buy at a fixed price hurts as soon as the market falls below that price. So the loss is recorded then, not at delivery:\n\nquantity × (contract price - market price at the balance sheet date)\n\nDebit an estimated loss and credit an estimated liability. At delivery, the goods go into inventory at market, and the liability is cleared.\n\nPolar measures at $5.10 on December 31. Any later decline belongs to Year 3. See [Firm Purchase Commitments](/far/assets/inventory#firm-purchase-commitments).",
       "followups": [
         "Why isn't the full contract price recorded as a liability?",
         "What if the year-end price had been $5.50?",
         "How is this different from an inventory write-down?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00219.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00219.mcq-explain-choices": 1,
-    "MCQ-FAR-00219.mcq-concept": 1,
+    "MCQ-FAR-00219.mcq-concept": 2,
     "MCQ-FAR-00219.mcq-steps": 1
   }
 }

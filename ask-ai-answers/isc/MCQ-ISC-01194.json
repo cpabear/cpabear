@@ -3,16 +3,16 @@
   "hash": "15f98b0d689b",
   "answers": [
     {
-      "id": "MCQ-ISC-01194.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-01194.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a separate section of other information provided by Polar. Management's explanations and fixes are its own statements, so they stay out of the service auditor's results and opinion.\n\n**In the results, next to the exception.** The results are the service auditor's factual account of what it tested and found. \"Management has since corrected the issue\" is management's claim, and management's account of the cause is its own statement too. Putting either in the results would mix management's voice into the service auditor's.\n\n**In a separate section of other information provided by Polar.** This is the answer. If included in the report, management's responses go in a section of other information, usually the fifth. The service auditor reads it for material inconsistencies with the description and the results and asks management to correct any, but the opinion does not cover it.\n\n**In the opinion, as a matter corrected before the report date.** The opinion does not cover management's statements, and fixing a problem does not erase it: the 3 late removals happened during the period and stay in the results.\n\n**Nowhere, since the service auditor has not tested the new control.** Other information does not have to be tested to appear in the report. That is the point of keeping it separate: readers can see it is management's statement, not something the service auditor's opinion covers.",
+      "text": "The answer is a separate section of other information provided by Polar. Management's explanations and fixes are its own statements.\n\n**In the results, next to the exception.** The results are the service auditor's factual account of what it tested. Management's claims would mix in another voice.\n\n**In a separate section of other information provided by Polar.** This is the answer. It is usually the fifth section of the report. The service auditor reads it for material inconsistencies, and the opinion does not cover it.\n\n**In the opinion, as a matter corrected before the report date.** The opinion does not cover management's statements, and a fix does not erase the 3 late removals.\n\n**Nowhere, since the service auditor has not tested the new control.** Other information need not be tested to appear in the report.",
       "followups": [
         "What if the response contradicted the reported exception?",
         "Can the service auditor's results state the cause?",
         "Does the November reconciliation change the CC6.2 conclusion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-ISC-01194.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-ISC-01194.mcq-explain-choices": 1,
+    "MCQ-ISC-01194.mcq-explain-choices": 2,
     "MCQ-ISC-01194.mcq-concept": 1
   }
 }

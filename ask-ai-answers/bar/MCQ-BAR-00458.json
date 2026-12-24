@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00458.mcq-concept.v1",
+      "id": "MCQ-BAR-00458.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the cap on a goodwill impairment loss, and what happens to a shortfall larger than goodwill.\n\nThe goodwill test asks one question: is the reporting unit, including goodwill, carried at more than it is worth? If so, the loss is the shortfall, but no more than the unit's goodwill. Goodwill absorbs the loss; the unit's other assets do not.\n\n| | Amount |\n|---|---:|\n| Identifiable net assets | $3,200,000 |\n| Goodwill | 500,000 |\n| Carrying amount of the unit | $3,700,000 |\n| Fair value of the unit | 3,000,000 |\n| Shortfall | $700,000 |\n| Loss, capped at goodwill | $500,000 |\n\nUnder the current single-step test, a shortfall larger than goodwill is not pushed onto the unit's other assets; goodwill simply goes to zero, and the other $200,000 goes unrecognized by this test. The other assets are tested under their own rules, the indefinite-lived test or ASC 360 for long-lived assets, and when they are tested at the same time as goodwill, they are tested first. Panda has done that and found nothing, so they stay at $3,200,000.\n\n```journal\nDr. Goodwill Impairment Loss[lo] 500,000\nCr. Goodwill[a] 500,000\n```\n\nAfter the test, the unit's net assets, including goodwill, are carried at $3,200,000. See [Example 2: Shortfall Exceeds Goodwill](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#example-2-shortfall-exceeds-goodwill).",
+      "text": "The goodwill test compares the reporting unit's carrying amount, including goodwill, with its fair value. The loss is the shortfall, but no more than the unit's goodwill.\n\nA larger shortfall is not pushed onto other assets. Goodwill goes to zero, and the rest goes unrecognized by this test. Other assets are tested under their own rules, and first when tested at the same time as goodwill.\n\nHere the shortfall is $700,000 and goodwill is $500,000. The extra $200,000 is dropped, and the unit is left at $3,200,000. See [Example 2: Shortfall Exceeds Goodwill](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#example-2-shortfall-exceeds-goodwill).",
       "followups": [
         "Could a goodwill loss ever exceed the goodwill balance?",
         "Which rules test the unit's long-lived assets?",
         "Is the unrecognized $200,000 ever recognized later?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00458.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00458.mcq-explain-choices": 1,
-    "MCQ-BAR-00458.mcq-concept": 1,
+    "MCQ-BAR-00458.mcq-concept": 2,
     "MCQ-BAR-00458.mcq-steps": 1
   }
 }

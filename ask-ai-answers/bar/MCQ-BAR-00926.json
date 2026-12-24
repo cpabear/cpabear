@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00926.mcq-concept.v1",
+      "id": "MCQ-BAR-00926.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a pension plan measures and reports its net pension liability.\n\nThe idea: a pension plan's statements show what it owns and what it owes now, such as benefits already due. They do not show the larger obligation for benefits members have earned but will be paid in the future. That obligation, the **total pension liability**, is measured actuarially as the present value of projected benefit payments attributable to members' past service. What the plan has set aside to pay it is its **fiduciary net position**.\n\nThe rule:\n\n- Net pension liability = total pension liability - fiduciary net position.\n- Fiduciary net position comes from the statement of fiduciary net position: assets, with investments at fair value, less liabilities.\n- Under GASB 67, a single-employer plan reports the net pension liability in its notes, not on the face of its statements, along with fiduciary net position as a percentage of the total pension liability. Grizzly County, as employer, reports the net pension liability in its government-wide statements.\n\nFor Grizzly's plan:\n\n| | Amount |\n|---|--:|\n| Investments, at fair value | $72,000,000 |\n| Other assets | 4,500,000 |\n| Liabilities | (1,500,000) |\n| Fiduciary net position | $75,000,000 |\n| Total pension liability | $90,000,000 |\n| Net pension liability | $15,000,000 |\n\nFiduciary net position is 83.3% of the total pension liability ($75,000,000 ÷ $90,000,000). See [The Plan's Net Pension Liability](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#the-plans-net-pension-liability).",
+      "text": "A pension plan's statements show what it owns and owes now. They do not show benefits members have earned that will be paid later. The actuary measures that obligation as the **total pension liability**.\n\n- **Net pension liability** = total pension liability - fiduciary net position.\n- **Fiduciary net position** is assets, with investments at fair value, less liabilities.\n- A single-employer plan discloses the net pension liability in its notes (GASB 67), with fiduciary net position as a percentage of the total pension liability. The county, as employer, reports the liability in its government-wide statements.\n\nCovered payroll is not part of the calculation.\n\nSee [The Plan's Net Pension Liability](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#the-plans-net-pension-liability).",
       "followups": [
         "What does the plan's RSI show about covered payroll?",
         "Why isn't the total pension liability on the plan's statements?",
         "What is the money-weighted rate of return schedule?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00926.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00926.mcq-explain-choices": 1,
-    "MCQ-BAR-00926.mcq-concept": 1,
+    "MCQ-BAR-00926.mcq-concept": 2,
     "MCQ-BAR-00926.mcq-steps": 1
   }
 }

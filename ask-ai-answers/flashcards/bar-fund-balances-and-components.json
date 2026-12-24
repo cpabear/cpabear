@@ -100,9 +100,9 @@
       "hash": "f4f7bd60f75d",
       "answers": [
         {
-          "id": "bar-fund-balances-and-components.restricted-sources.card-plain.v1",
+          "id": "bar-fund-balances-and-components.restricted-sources.card-plain.v2",
           "preset": "card-plain",
-          "text": "Restricted money comes with strings that the government cannot cut by itself. Ask who is holding the other end. It may be a lender who required a reserve, a state agency that gave a grant for buses only, or a donor who gave for a playground.\n\nThe government can also tie its own hands, but only in a serious way. If the law that creates a tax also says what the tax must be used for, and outsiders could go to court to enforce it, the money is restricted too.\n\nAn ordinary vote to save money for something is not enough, since the next vote could undo it.",
+          "text": "Restricted money has strings the government cannot cut alone. They may come from a lender requiring a reserve, a state grant for buses, or a donor's playground gift. The constitution can restrict it too, as can a law that creates a revenue and binds its use in a way outsiders could enforce. An ordinary council vote does not.",
           "followups": [
             "How is enabling legislation different from a commitment?",
             "Is restricted money always spent first?",
@@ -137,7 +137,7 @@
         }
       ],
       "versions": {
-        "bar-fund-balances-and-components.restricted-sources.card-plain": 1,
+        "bar-fund-balances-and-components.restricted-sources.card-plain": 2,
         "bar-fund-balances-and-components.restricted-sources.card-example": 1,
         "bar-fund-balances-and-components.restricted-sources.card-matters": 1
       }
@@ -147,9 +147,9 @@
       "hash": "ea1bd9745ecd",
       "answers": [
         {
-          "id": "bar-fund-balances-and-components.committed-requirements.card-plain.v1",
+          "id": "bar-fund-balances-and-components.committed-requirements.card-plain.v2",
           "preset": "card-plain",
-          "text": "A commitment is the strongest promise a government can make to itself. The top body, such as the city council, takes an official vote to set money aside for something. To take it back, the same body has to go through the same kind of vote, in public.\n\nThat makes it firmer than a plan by the finance office and weaker than a grantor's condition, because the council still holds the key.\n\nThe timing matters because the balance sheet is a picture of year-end. A vote in the following month did not bind anything on that date. The exact dollar figure can be worked out later, as long as the decision was made in time.",
+          "text": "The government's top body, such as the city council, formally votes to set money aside. Only a similar vote can undo it. That is firmer than a staff plan. The vote must happen before year-end, because the balance sheet shows that date, though the exact amount can be settled later.",
           "followups": [
             "What if the mayor alone sets money aside?",
             "How can the amount be determined after year-end?",
@@ -184,7 +184,7 @@
         }
       ],
       "versions": {
-        "bar-fund-balances-and-components.committed-requirements.card-plain": 1,
+        "bar-fund-balances-and-components.committed-requirements.card-plain": 2,
         "bar-fund-balances-and-components.committed-requirements.card-example": 1,
         "bar-fund-balances-and-components.committed-requirements.card-matters": 1
       }
@@ -241,9 +241,9 @@
       "hash": "91971885f1fd",
       "answers": [
         {
-          "id": "bar-fund-balances-and-components.unassigned-by-fund.card-plain.v1",
+          "id": "bar-fund-balances-and-components.unassigned-by-fund.card-plain.v2",
           "preset": "card-plain",
-          "text": "The General Fund is where money lives when it has no particular home. So whatever is left after the other labels is simply unassigned, meaning free for any purpose.\n\nEvery other governmental fund was opened for a reason, such as roads or a new school. Money sitting in the road fund is meant for roads just by being there, so its leftovers are assigned to roads. Calling them \"free for anything\" would contradict the fund's existence.\n\nA negative number is different. If the road fund spent more than it had for roads, no plan can be attached to money that is not there, and the shortfall is shown as unassigned.",
+          "text": "In the General Fund, money with no other label is unassigned, free for any purpose. Other governmental funds exist for a purpose, such as roads, so their leftover money is assigned to it. They show unassigned only when negative: the fund overspent, and no plan can attach to money that is not there.",
           "followups": [
             "Can the General Fund's unassigned balance be negative?",
             "What is left in a capital projects fund at year-end?",
@@ -278,7 +278,7 @@
         }
       ],
       "versions": {
-        "bar-fund-balances-and-components.unassigned-by-fund.card-plain": 1,
+        "bar-fund-balances-and-components.unassigned-by-fund.card-plain": 2,
         "bar-fund-balances-and-components.unassigned-by-fund.card-example": 1,
         "bar-fund-balances-and-components.unassigned-by-fund.card-matters": 1
       }
@@ -312,9 +312,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-fund-balances-and-components.spending-order-computation.card-matters.v1",
+          "id": "bar-fund-balances-and-components.spending-order-computation.card-matters.v2",
           "preset": "card-matters",
-          "text": "The order decides what is left at year-end, and that is what readers see. Here $40,000 stays assigned, money the city can redirect easily. Had the city spent its assigned money first, more of what remained would be locked in by a grantor or an ordinance, and the city would look and be less flexible.\n\nIt also protects grants. Many must be used within a certain time, so a city that pays from its own savings while a grant sits unused may have to give the grant back. And without a stated order, two cities with identical spending could report quite different balances for no reason a reader could see.",
+          "text": "Spending order decides what is left at year-end. Here $40,000 stays assigned, which the city can easily redirect. Spending assigned money first would leave more locked up. A city that delays using a time-limited grant may also lose it. A stated order makes balances comparable.",
           "followups": [
             "Does the same policy question arise for net position?",
             "Where is the spending policy disclosed?",
@@ -327,7 +327,7 @@
       "versions": {
         "bar-fund-balances-and-components.spending-order-computation.card-plain": 1,
         "bar-fund-balances-and-components.spending-order-computation.card-steps": 1,
-        "bar-fund-balances-and-components.spending-order-computation.card-matters": 1
+        "bar-fund-balances-and-components.spending-order-computation.card-matters": 2
       }
     },
     {

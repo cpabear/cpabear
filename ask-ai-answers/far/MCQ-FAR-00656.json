@@ -3,16 +3,16 @@
   "hash": "e9db8072588d",
   "answers": [
     {
-      "id": "MCQ-FAR-00656.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00656.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $0; $30,000. Bear still controls Polar after the sale, so selling the shares is a transaction between owners, not a sale of a business. No gain is recognized. The noncontrolling interest increases by 15% × $1,600,000 = $240,000, and the rest of the $270,000, $30,000, goes to additional paid-in capital.\n\n**$0; $30,000.** This is the answer. The new outside owners bought 15% of Polar's net assets as carried in the consolidated balance sheet, $240,000, which takes the noncontrolling interest from $160,000 to $400,000, or 25% of $1,600,000. The $270,000 - $240,000 = $30,000 excess of the price over that adjustment belongs to Bear's stockholders as additional paid-in capital.\n\n**$0; $270,000.** This credits all of the cash to additional paid-in capital. It misses the increase in the noncontrolling interest: the new owners now hold a 15% claim on Polar's net assets, so $240,000 of the price goes to the noncontrolling interest.\n\n**$30,000; $0.** This reports the $30,000 excess as a gain in net income. Because Bear kept control, the sale is an equity transaction, and the excess goes to additional paid-in capital. A gain or loss is recognized only when the parent loses control.\n\n**$120,000; $0.** This is the gain in Bear's own books: $270,000 less the cost of the shares sold, 15/90 × $900,000 = $150,000. In consolidation, a sale that keeps control produces no gain, and the parent's cost of its investment is not what the noncontrolling interest is adjusted by.\n\nBear's $900,000 cost is there to distract. The consolidated adjustment is measured from Polar's net assets as carried in the consolidated balance sheet, $1,600,000, not from Bear's investment account.",
+      "text": "The answer is $0; $30,000. Bear keeps control, so this is a transaction between owners with no gain. The noncontrolling interest rises by 15% × $1,600,000 = $240,000.\n\n**$0; $30,000.** This is the answer. The price above that increase, $270,000 - $240,000 = $30,000, goes to additional paid-in capital.\n\n**$0; $270,000.** This puts all the cash in additional paid-in capital. $240,000 of it belongs to the noncontrolling interest.\n\n**$30,000; $0.** This reports the excess as a gain. A gain arises only when the parent loses control.\n\n**$120,000; $0.** This is the gain on Bear's own books: $270,000 less the cost of the shares sold, 15/90 × $900,000. Consolidation reports no gain.",
       "followups": [
         "What if Bear had sold enough shares to lose control?",
         "How is the $270,000 reported in the statement of cash flows?",
         "What if Bear had bought shares from the noncontrolling interest?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00656.mcq-concept.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00656.mcq-steps.v1",
+      "id": "MCQ-FAR-00656.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Check whether Bear kept control.** Bear went from 90% to 75%, still more than 50%. The sale is an equity transaction, so the gain is $0.\n2. **Adjust the noncontrolling interest.** It gains a 15% share of Polar's net assets as carried in consolidation: 15% × $1,600,000 = $240,000.\n3. **Check the new balance.** $160,000 + $240,000 = $400,000, which is 25% × $1,600,000.\n4. **Find the change in additional paid-in capital.** Cash received less the noncontrolling interest adjustment: $270,000 - $240,000 = $30,000.\n\nBear reports a gain of $0 and an increase in additional paid-in capital of $30,000.\n\nOn the exam, the first question in any change in a parent's ownership is whether control survives. If it does, no gain or loss reaches net income; the difference goes to additional paid-in capital.",
+      "text": "1. **Check control.** Bear still owns 75%, so the gain is $0.\n2. **Adjust the noncontrolling interest.** It takes another 15% of net assets: 15% × $1,600,000 = $240,000.\n3. **Find the increase in additional paid-in capital.** $270,000 - $240,000 = $30,000.\n4. **Answer.** **$0; $30,000**.",
       "followups": [
         "What if the price had been $240,000?",
         "How does Bear record the sale in its own books?",
         "How is the noncontrolling interest presented after the sale?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-00656.mcq-explain-choices": 1,
+    "MCQ-FAR-00656.mcq-explain-choices": 2,
     "MCQ-FAR-00656.mcq-concept": 1,
-    "MCQ-FAR-00656.mcq-steps": 1
+    "MCQ-FAR-00656.mcq-steps": 2
   }
 }

@@ -3,33 +3,33 @@
   "hash": "a2633a65f838",
   "answers": [
     {
-      "id": "MCQ-ISC-00296.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00296.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a document flowchart in department columns. It is built for this job: it traces each document, and each copy of a multipart form, from the department that prepares it to every department that receives it, ending in an offline file marked for its filing order.\n\n**A system flowchart of the receiving system.** A system flowchart shows inputs, computer processing, files, and outputs. It follows data through the computer, not paper copies of a form between departments, so it would not show where each copy of the receiving report goes or how it is filed.\n\n**A level 0 data flow diagram of purchasing.** A DFD shows data moving between processes and data stores. It has no departments, no copies, and no filing, so it cannot show who receives each copy or where it ends up.\n\n**A BPMN diagram with message flows between pools.** Message flows show communication between participants, such as Bear and a vendor. The receiving report moves among departments inside Bear, so message flows would not carry it.\n\n**A document flowchart in department columns.** This is the answer. Each department gets a column, so the auditor sees who prepares the report and which departments receive a copy. Each copy ends in an offline file, an inverted triangle marked A, N, or D, which shows where it is filed and in what order: alphabetical, numerical, or by date. The auditor also sees which department holds each copy as evidence, and whether any copy goes to a department that never uses it, a candidate for elimination.",
+      "text": "The answer is a document flowchart in department columns. It traces each copy of a form from preparer to every receiving department and its file.\n\n**A system flowchart of the receiving system.** It follows data through computer processing, not paper copies between departments.\n\n**A level 0 data flow diagram of purchasing.** It shows data between processes and stores, but no departments, form copies, or filing.\n\n**A BPMN diagram with message flows between pools.** Message flows show communication between participants, but the report stays inside Bear.\n\n**A document flowchart in department columns.** This is the answer. Each copy ends in an offline file marked A, N, or D.",
       "followups": [
         "What does a D in the offline file mean?",
         "How would an unused copy show on the flowchart?",
         "When is a system flowchart the better choice?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00296.mcq-concept.v1",
+      "id": "MCQ-ISC-00296.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests which model follows documents.\n\nThe idea: every one of the auditor's questions is about paper. Who prepares the receiving report, which departments get a copy, and where each copy is filed and in what order. Only one notation is built around documents and departments.\n\nThe rule: a document flowchart follows documents as they move among departments, usually drawn with one column per department. It traces each copy of a multipart form from the department that prepares it to every department that receives it, and ends each copy in an offline file, an inverted triangle marked A, N, or D for alphabetical, numerical, or date order.\n\n| Model | What it follows | Shows copies and filing? |\n|---|---|---|\n| Document flowchart | Documents among departments | Yes |\n| System flowchart | Inputs, computer processing, files, and outputs | No |\n| Level 0 DFD | Data between processes and data stores | No |\n| BPMN message flows | Communication between participants | No |\n\nApplied to Bear Co., the three-part receiving report moves among departments inside Bear, and the auditor wants to see each copy's path and file. A document flowchart in department columns shows that directly. It also helps with improvements: a copy that goes to a department that never uses it is a candidate for elimination. See [Which Notation Answers Which Question](/isc/data-management/business-process-models#which-notation-answers-which-question).",
+      "text": "A **document flowchart** follows documents as they move among departments, usually one column per department. It traces each copy of a multipart form and ends each in an offline file, marked A (alphabetical), N (numerical), or D (date).\n\nSystem flowcharts follow computer processing, DFDs follow data, and BPMN message flows show communication between participants. None shows copies and filing. A document flowchart also helps spot improvements, such as a copy sent to a department that never uses it. See [Which Notation Answers Which Question](/isc/data-management/business-process-models#which-notation-answers-which-question).",
       "followups": [
         "What does each column of a document flowchart represent?",
         "What symbol shows where a copy is filed?",
         "When would a BPMN diagram suit this review better?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00296.mcq-explain-choices": 1,
-    "MCQ-ISC-00296.mcq-concept": 1,
+    "MCQ-ISC-00296.mcq-explain-choices": 2,
+    "MCQ-ISC-00296.mcq-concept": 2,
     "MCQ-ISC-00296.mcq-remember": 1
   }
 }

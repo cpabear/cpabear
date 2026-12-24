@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-01110.mcq-concept.v1",
+      "id": "MCQ-AUD-01110.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the AICPA and PCAOB interim review standards line up. They share almost everything about the work itself and differ mostly in the rules around it.\n\n| Feature | AICPA (AU-C 930) | PCAOB (AS 4105) |\n|---|---|---|\n| Applies to | Nonissuers, when the reviewer audits the annual statements | Issuers' quarterly financial information |\n| Procedures | Analytical procedures and inquiries, based on an understanding of the entity and its internal control | The same |\n| Independence rules | AICPA Code | SEC and PCAOB rules |\n| Report title | Independent Auditor's Review Report | Report of Independent Registered Public Accounting Firm |\n| Communications | Management and those charged with governance | Management and the audit committee |\n| Engagement quality review | When the firm's policies require one | Always required |\n\nRead the question as asking which requirement exists only under PCAOB standards. Independence is required under both, though the rules come from different sources. Both titles include the word independent. Inquiries and analytical procedures are the core of both. The engagement quality review is the one requirement that is universal under PCAOB standards and conditional under AICPA standards.\n\nHoneycomb & Hollow's policies do not call for one on Kodiak's review, so it is required for Grizzly's review only. See [Interim Reviews for Issuers](/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#interim-reviews-for-issuers).",
+      "text": "AICPA and PCAOB interim reviews share the work and differ mostly in the surrounding rules.\n\n| Feature | AU-C 930 | AS 4105 |\n|---|---|---|\n| Procedures | Analytical procedures and inquiries, based on understanding the entity and its controls | The same |\n| Independence rules | AICPA Code | SEC and PCAOB rules |\n| Report title | Independent Auditor's Review Report | Report of Independent Registered Public Accounting Firm |\n| Communications | Management and those charged with governance | Management and the audit committee |\n| Engagement quality review | When firm policy requires it | Always |\n\nIndependence and \"independent\" in the title apply to both. Only the engagement quality review is always required under PCAOB standards but conditional under AICPA ones. See [Interim Reviews for Issuers](/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#interim-reviews-for-issuers).",
       "followups": [
         "Could the firm's policies require one for Kodiak?",
         "Are the procedures really identical under both standards?",
         "Do both reviews require management's written representations?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-01110.mcq-explain-choices": 1,
-    "MCQ-AUD-01110.mcq-concept": 1,
+    "MCQ-AUD-01110.mcq-concept": 2,
     "MCQ-AUD-01110.mcq-remember": 1
   }
 }

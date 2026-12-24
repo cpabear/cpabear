@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00435.mcq-concept.v1",
+      "id": "MCQ-BAR-00435.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests net transaction exposure: why a company that both sells and buys in a currency is exposed only on the difference.\n\nThe idea: when a foreign currency moves, it changes the dollar value of receivables and payables in that currency in the same direction. A stronger pound makes Cub's pound receivables worth more but its pound payables cost more. The two sides partly cancel, and only the net amount is at risk.\n\nThe rule: net exposure = foreign currency assets - foreign currency liabilities. The gain or loss is approximately the net exposure × the change in the exchange rate.\n\n| Net position | Currency strengthens | Currency weakens |\n|---|---|---|\n| Net asset (\"long\") | Gain | Loss |\n| Net liability (\"short\") | Loss | Gain |\n\nCub's net exposure is £400,000 - £650,000 = -£250,000, a net liability position. The pound strengthened by $0.05, so Cub loses £250,000 × $0.05 = $12,500. By side: the receivables gain $20,000, the payables lose $32,500, and the net is the same ($12,500). That is why the answer is a $12,500 loss.\n\nMeasuring the net position also sizes the hedge. Cub would buy £250,000 forward to cover the net liability, not £650,000, just as the chapter's Grizzly example sells €1,200,000 forward rather than its full €3,000,000 of receivables. See [Measuring Net Transaction Exposure](/bar/business-analysis-prospective/economic-and-market-influences#measuring-net-transaction-exposure).",
+      "text": "When a company both sells and buys in one currency, the two sides offset. Only the **net exposure** is at risk:\n\nForeign currency assets - foreign currency liabilities\n\n| Net position | Currency strengthens | Currency weakens |\n|---|---|---|\n| Net asset (\"long\") | Gain | Loss |\n| Net liability (\"short\") | Loss | Gain |\n\nCub has a net liability and the pound strengthened, so it loses. To hedge, it would buy only the £250,000 net forward, not all £650,000. See [Measuring Net Transaction Exposure](/bar/business-analysis-prospective/economic-and-market-influences#measuring-net-transaction-exposure).",
       "followups": [
         "How does a forward contract fix the exchange rate?",
         "What does a \"long\" currency position mean?",
         "Is net exposure measured separately for each currency?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00435.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00435.mcq-explain-choices": 1,
-    "MCQ-BAR-00435.mcq-concept": 1,
+    "MCQ-BAR-00435.mcq-concept": 2,
     "MCQ-BAR-00435.mcq-steps": 1
   }
 }

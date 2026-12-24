@@ -3,33 +3,33 @@
   "hash": "ef65ff98202c",
   "answers": [
     {
-      "id": "MCQ-BAR-01003.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-01003.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"As RSI, with both variance columns and a reconciliation of budgetary amounts to GAAP.\" GASB 103 sets all three parts: the comparison is RSI only, it has two variance columns, and a budgetary basis that differs from GAAP must be reconciled.\n\n**As a basic statement or RSI, at the county's option, with a variance column encouraged.** This is the old GASB 34 rule, which older study materials still repeat. GASB 103 removed both the option to present the comparison as a basic financial statement and the optional variance column.\n\n**As RSI, with a final-to-actual variance column and variances explained in MD&A.** RSI is right, but the rest falls short in two ways. GASB 103 also requires an original-to-final variance column, and significant variances are explained in the notes to RSI, not in MD&A.\n\n**As a basic statement, with actual amounts restated to GAAP so no reconciliation is needed.** The comparison is no longer a basic statement. And the actual column stays on the budgetary basis, so it is measured the same way as the budget it is compared with. Restating it to GAAP would compare unlike amounts; the link to GAAP is the reconciliation.\n\n**As RSI, with both variance columns and a reconciliation of budgetary amounts to GAAP.** This is the answer. Grizzly charges outstanding encumbrances against appropriations, so its budgetary basis differs from GAAP. The schedule shows the original budget, the final budget, actual amounts on the budgetary basis, and the original-to-final and final-to-actual variances, and it is reconciled to the GAAP amounts in the fund statements, on the schedule itself or in the notes to RSI.",
+      "text": "The answer is \"As RSI, with both variance columns and a reconciliation of budgetary amounts to GAAP.\" GASB 103 requires the first two, and a budgetary basis that differs from GAAP requires the third.\n\n**As a basic statement or RSI, at the county's option, with a variance column encouraged.** This is the old GASB 34 rule, which GASB 103 replaced.\n\n**As RSI, with a final-to-actual variance column and variances explained in MD&A.** An original-to-final column is also required, and variances are explained in the notes to RSI.\n\n**As a basic statement, with actual amounts restated to GAAP so no reconciliation is needed.** It is not a basic statement, and actual amounts stay on the budgetary basis.\n\n**As RSI, with both variance columns and a reconciliation of budgetary amounts to GAAP.** This is the answer. Charging encumbrances makes the budgetary basis differ from GAAP.",
       "followups": [
         "Which funds need a budgetary comparison schedule?",
         "Why do encumbrances make the budgetary basis differ from GAAP?",
         "Where is an excess of expenditures over appropriations disclosed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-01003.mcq-concept.v1",
+      "id": "MCQ-BAR-01003.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the GASB 103 rules for the budgetary comparison.\n\nThe idea: a budget is a legal limit on spending, so readers want to see whether the government stayed within it, measured the same way the budget is measured. That is why the actual column is on the budgetary basis, and why a separate reconciliation ties those amounts back to GAAP.\n\nGASB 103 made three changes:\n\n1. **RSI only.** The option to present the comparison as a basic financial statement is gone.\n2. **Two variance columns.** Original to final, and final to actual, both required.\n3. **Explanations.** Significant variances are explained in the notes to RSI.\n\n| Column | Content |\n|---|---|\n| Original budget | The first complete appropriated budget |\n| Final budget | After all legally authorized amendments and transfers |\n| Actual (budgetary basis) | Measured the way the budget is |\n| Variance: original to final | Final minus original |\n| Variance: final to actual | Actual minus final |\n\nWhen the budgetary basis differs from GAAP, the schedule is reconciled to the GAAP amounts in the fund statements, on the schedule or in the notes to RSI.\n\nGrizzly charges outstanding encumbrances against appropriations as if they were expenditures, which GAAP does not, so its two bases differ. Its general fund comparison is RSI with both variance columns and a reconciliation to GAAP. See [Budgetary Comparison Schedules](/bar/governmental-financial-statements/required-supplementary-information#budgetary-comparison-schedules).",
+      "text": "A budget is a legal limit, so the actual column is measured the way the budget is. GASB 103 requires:\n\n- The comparison as **RSI only**.\n- **Two variance columns:** original to final, and final to actual.\n- Significant variances explained in the notes to RSI.\n\nWhen the budgetary basis differs from GAAP, as when encumbrances are charged as expenditures, the schedule is reconciled to the GAAP fund statement amounts, on the schedule or in the notes to RSI. See [Budgetary Comparison Schedules](/bar/governmental-financial-statements/required-supplementary-information#budgetary-comparison-schedules).",
       "followups": [
         "What does a large original-to-final variance tell readers?",
         "Can the reconciliation go in the notes instead?",
         "Does a capital projects fund need this schedule?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-01003.mcq-explain-choices": 1,
-    "MCQ-BAR-01003.mcq-concept": 1,
+    "MCQ-BAR-01003.mcq-explain-choices": 2,
+    "MCQ-BAR-01003.mcq-concept": 2,
     "MCQ-BAR-01003.mcq-remember": 1
   }
 }

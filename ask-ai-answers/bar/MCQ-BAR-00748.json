@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00748.mcq-concept.v1",
+      "id": "MCQ-BAR-00748.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests when a sale and leaseback counts as a sale, and what the seller-lessee recognizes when it does.\n\nThe idea: Grizzly raises cash by selling the equipment and keeps using it by leasing it back. Whether that is really a sale depends on whether Kodiak got control of the equipment. If Grizzly kept control, through a leaseback that is in substance a purchase or a right to buy the asset back at something other than its fair value, nothing was really sold.\n\nThe rule: the transfer is a sale under ASC 606 unless:\n\n- the leaseback is a finance lease for the seller-lessee, or\n- the seller-lessee has an option to repurchase the asset, unless the exercise price is the asset's fair value at the time of exercise **and** substantially similar assets are readily available in the market.\n\nIf it is a sale at fair value, the seller-lessee derecognizes the asset, recognizes the full gain or loss, and accounts for the leaseback like any other lease.\n\nGrizzly's leaseback is operating, and its option is at fair value with similar equipment readily available, so both tests are passed:\n\n```journal\nJan 1, Year 1\nDr. Cash[a] 450,000\nCr. Equipment[a] 300,000\nCr. Gain on Sale of Equipment[g] 150,000\n```\n\n```journal\nJan 1, Year 1\nDr. Right-of-Use Asset[a] 90,000\nCr. Lease Liability[l] 90,000\n```\n\nThe gain is $150,000. See [Sale and Leaseback Transactions](/bar/technical-accounting-combinations-and-reporting/leases#sale-and-leaseback-transactions).",
+      "text": "A sale and leaseback is a sale only if the buyer gets control. The transfer is judged under ASC 606, and it is not a sale if:\n\n- the leaseback is a finance lease for the seller-lessee, or\n- the seller can repurchase the asset, unless the price is fair value at exercise **and** substantially similar assets are readily available.\n\nFor a sale at fair value, the seller removes the asset, recognizes the full gain or loss, and accounts for the leaseback like any other lease.\n\nGrizzly's operating leaseback and fair value option both pass.\n\nSee [Sale and Leaseback Transactions](/bar/technical-accounting-combinations-and-reporting/leases#sale-and-leaseback-transactions).",
       "followups": [
         "Why does a finance leaseback mean control never passed?",
         "What if the sale price were above fair value?",
         "What expense does Grizzly report on the leaseback in Year 1?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00748.mcq-steps.v1",
+      "id": "MCQ-BAR-00748.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Check the leaseback.** It is an operating lease, so it does not block a sale. (Three of eight years is 37.5% of the remaining life, and $90,000 is 20% of fair value.)\n2. **Check the repurchase option.** The price is fair value at exercise, and similar equipment is readily available, so the option does not block a sale either.\n3. **Conclude.** Kodiak obtains control: the transfer is a sale.\n4. **Check the price.** $450,000 is fair value, so there is no off-market adjustment.\n5. **Compute the gain.** $450,000 - $300,000 = $150,000, recognized in full at the sale.\n6. **Record the leaseback.** Right-of-use asset and lease liability of $90,000; this does not change the gain.\n\nThe answer is $150,000.\n\nOn the exam, a repurchase option needs both conditions to pass: a fair value price **and** readily available similar assets. Missing either one makes the transfer a failed sale.",
+      "text": "1. **Check the leaseback.** It is operating, so it does not block a sale.\n2. **Check the repurchase option.** The price is fair value and similar equipment is readily available, so the option does not block a sale either.\n3. **Check the price.** The $450,000 price equals fair value.\n4. **Compute the gain.** $450,000 - $300,000 = **$150,000**, all recognized in Year 1.",
       "followups": [
         "What if similar equipment were not readily available?",
         "How would a failed sale change Grizzly's entries?",
         "Does the leaseback ever change the gain amount?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00748.mcq-explain-choices": 1,
-    "MCQ-BAR-00748.mcq-concept": 1,
-    "MCQ-BAR-00748.mcq-steps": 1
+    "MCQ-BAR-00748.mcq-concept": 2,
+    "MCQ-BAR-00748.mcq-steps": 2
   }
 }

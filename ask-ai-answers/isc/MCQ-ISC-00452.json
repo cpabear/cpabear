@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00452.mcq-concept.v1",
+      "id": "MCQ-ISC-00452.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests STRIDE, a threat modeling method that sorts threats into six types, and in particular the repudiation category.\n\nThreat modeling is a structured way to find threats to a system, ideally while it is being designed. STRIDE gives the team six categories to check, and each is the opposite of a security property, which is the easiest way to tell them apart:\n\n| Category | What the threat is | Property it defeats |\n|---|---|---|\n| Spoofing | Pretending to be another user or system | Authentication |\n| Tampering | Changing data or code without authorization | Integrity |\n| Repudiation | Denying an action when the system cannot prove otherwise | Non-repudiation |\n| Information disclosure | Exposing data to people who should not see it | Confidentiality |\n| Denial of service | Making a system unavailable | Availability |\n| Elevation of privilege | Gaining rights that were never granted | Authorization |\n\nRepudiation is about evidence. A system that cannot show who did something lets anyone deny doing it. Non-repudiation controls supply that evidence: audit logs tied to authenticated users, and digital signatures.\n\nBear's team found that a manager could approve a fraudulent payment and later deny it, because the new system keeps no record of who approved each payment. The manager is using his own identity, so it is not spoofing, and his approval is a real action, not an altered record, so it is not tampering. The weakness is the missing proof of who acted, which is repudiation. The fix is to log each approval against the authenticated user who made it. See [Threat Modeling and the Threat Landscape](/isc/security/threats-and-attacks#threat-modeling-and-the-threat-landscape).",
+      "text": "STRIDE is a threat modeling method with six threat types, each defeating a security property:\n\n| Category | What the threat is | Property it defeats |\n|---|---|---|\n| Spoofing | Pretending to be another user or system | Authentication |\n| Tampering | Changing data or code without authorization | Integrity |\n| Repudiation | Denying an action when the system cannot prove otherwise | Non-repudiation |\n| Information disclosure | Exposing data to people who should not see it | Confidentiality |\n| Denial of service | Making a system unavailable | Availability |\n| Elevation of privilege | Gaining rights that were never granted | Authorization |\n\nWithout proof of who acted, anyone can deny having acted. Audit logs and digital signatures supply that proof.\n\nThe manager uses his own identity and nothing is altered. The missing proof of who approved makes it repudiation.\n\nSee [Threat Modeling and the Threat Landscape](/isc/security/threats-and-attacks#threat-modeling-and-the-threat-landscape).",
       "followups": [
         "What four questions does threat modeling answer?",
         "How do attack trees model threats?",
         "Which STRIDE category fits approving under a coworker's credentials?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-ISC-00452.mcq-remember.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-ISC-00452.mcq-explain-choices": 1,
-    "MCQ-ISC-00452.mcq-concept": 1,
+    "MCQ-ISC-00452.mcq-concept": 2,
     "MCQ-ISC-00452.mcq-remember": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00382.mcq-concept.v1",
+      "id": "MCQ-BAR-00382.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how to value the cash a lockbox frees, and which interest rate to use.\n\nThe idea: a lockbox, a post office box near the customers that the bank empties several times a day, cuts collection float, so less money is in transit at any moment. That frees cash once. Its yearly value depends on what the company does with it:\n\n| Use of the freed cash | Yearly value | Grizzly |\n|---|---|---|\n| Repay borrowing | Interest saved at the borrowing rate | Yes: $2,500,000 drawn at 7.5% |\n| Invest | Interest earned at the investment rate | Only if there were nothing to repay |\n\nGrizzly owes $2,500,000 on its line, more than the $300,000 freed, so all of the cash can go to repaying debt, and paying down 7.5% borrowing beats earning 4% in Treasury bills.\n\nThe rule: a lockbox pays when days saved × daily receipts × the rate exceeds its cost. Here, 2.5 days × $120,000 × 7.5% = $22,500, against $9,000 of fees, for a net benefit of $13,500.\n\nThe break-even float reduction is $9,000 ÷ ($120,000 × 7.5%) = 1 day. At the Treasury bill rate it would be $9,000 ÷ ($120,000 × 4%) = 1.875 days, so the choice of rate changes how good the lockbox looks. That is why the answer is $13,500. See [Float and Lockbox Systems](/bar/business-analysis-prospective/working-capital-management#float-and-lockbox-systems).",
+      "text": "A lockbox cuts collection float, which frees cash once. Float is the time a payment is in transit before the company can use it. Its yearly value depends on what the company does with the cash. If it repays debt, use the borrowing rate. Only with nothing to repay, use the investment rate.\n\nThe lockbox pays when days saved × daily receipts × rate exceeds its cost. Grizzly has $2,500,000 drawn, more than the cash freed, so 7.5% applies. See [Float and Lockbox Systems](/bar/business-analysis-prospective/working-capital-management#float-and-lockbox-systems).",
       "followups": [
         "What if the lockbox cut float by only 1 day?",
         "Why is repaying debt worth more than investing here?",
         "Which parts of float does a lockbox shorten?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00382.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00382.mcq-explain-choices": 1,
-    "MCQ-BAR-00382.mcq-concept": 1,
+    "MCQ-BAR-00382.mcq-concept": 2,
     "MCQ-BAR-00382.mcq-steps": 1
   }
 }

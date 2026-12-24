@@ -15,33 +15,33 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00692.mcq-concept.v1",
+      "id": "MCQ-FAR-00692.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a liability is measured at fair value.\n\nFor a liability, fair value is the price that would be paid to **transfer** it to a market participant at the measurement date, not the amount needed to settle it with the creditor. The transfer assumes the liability stays outstanding and the new obligor must fulfill it, so fair value reflects nonperformance risk, including the entity's own credit risk.\n\nLiabilities are rarely transferred, so a quoted transfer price is seldom available. When someone else holds the identical item as an asset, as investors hold Polar's bonds, the entity measures the liability from the holder's point of view, using in order of preference:\n\n1. The quoted price of the identical item traded as an asset in an active market\n2. Other observable inputs, such as a quoted price in an inactive market\n3. A valuation technique, such as the present value of the payments\n\nPolar's bonds trade actively at 96, so the first source is available: 96% × $5,000,000 = $4,800,000. Used without adjustment, that price is a Level 1 measurement.\n\nThe other amounts in the stem are settlement amounts: the $5,000,000 face due at maturity and the $5,150,000 call price. Neither is a transfer price, so neither is fair value. See [The Fair Value of a Liability](/far/special-topics-and-transactions/fair-value-measurement#the-fair-value-of-a-liability).",
+      "text": "The fair value of a liability is the price to **transfer** it to a market participant, not to settle it with the creditor. It reflects nonperformance risk, including the entity's own credit risk.\n\nA transfer price is rarely quoted. If others hold the identical item as an asset, measure it from their view, in this order:\n\n1. The quoted price of the identical item traded as an asset in an active market\n2. Other observable inputs, such as a quoted price in an inactive market\n3. A valuation technique, such as the present value of the payments\n\nPolar's bonds trade actively, so the first applies. See [The Fair Value of a Liability](/far/special-topics-and-transactions/fair-value-measurement#the-fair-value-of-a-liability).",
       "followups": [
         "Does Polar's own credit risk affect this fair value?",
         "What if no one held the bonds as assets?",
         "Why is the quoted bond price a Level 1 input?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00692.mcq-steps.v1",
+      "id": "MCQ-FAR-00692.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Identify what is measured.** Polar's bonds payable, a liability measured at fair value under the fair value option, at December 31, Year 2.\n2. **Look for a quoted price.** No transfer price is quoted, but investors hold the identical bonds as assets and trade them actively at 96. That quoted price comes first in the order of preference.\n3. **Compute fair value.** Bond prices are quoted as a percentage of face: 96% × $5,000,000 = $4,800,000.\n4. **Set aside the other amounts.** The call price, 103% × $5,000,000 = $5,150,000, and the $5,000,000 face are settlement amounts. The $4,900,000 is last year's fair value, replaced by this year's remeasurement.\n5. **Classify it.** An unadjusted quoted price for the identical item held as an asset is a Level 1 measurement.\n\nThe answer is $4,800,000.\n\nOn the exam, when a question gives a liability's call price or face amount, treat both as settlement amounts. Fair value is what a market participant would charge to take the liability on.",
+      "text": "1. **Find a quoted price.** No transfer price is quoted, but investors trade the identical bonds as assets at 96.\n2. **Compute.** 96% × $5,000,000 = **$4,800,000**.\n3. **Set aside** the call price and face amount, which are settlement amounts, and last year's $4,900,000.",
       "followups": [
         "What if the bonds traded at 104 instead?",
         "Would a change in Polar's credit go to OCI?",
         "How would a present value technique measure these bonds?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-FAR-00692.mcq-explain-choices": 1,
-    "MCQ-FAR-00692.mcq-concept": 1,
-    "MCQ-FAR-00692.mcq-steps": 1
+    "MCQ-FAR-00692.mcq-concept": 2,
+    "MCQ-FAR-00692.mcq-steps": 2
   }
 }

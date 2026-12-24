@@ -65,9 +65,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-not-for-profit-accounting.expenses-by-function-and-nature.card-example.v1",
+          "id": "far-not-for-profit-accounting.expenses-by-function-and-nature.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Haven, an animal shelter, spends $300,000 and shows this in its notes:\n\n| | Program | Management | Fundraising | Total |\n|---|---:|---:|---:|---:|\n| Salaries | $150,000 | $30,000 | $20,000 | $200,000 |\n| Rent | 48,000 | 8,000 | 4,000 | 60,000 |\n| Supplies | 36,000 | 3,000 | 1,000 | 40,000 |\n| Total | $234,000 | $41,000 | $25,000 | $300,000 |\n\nRead across for nature and down for function. The bottom row has to match the functional expenses in its statement of activities. A list of functions on one page and a list of cost types on another would not meet the rule, because the analysis has to be in one location.",
+          "text": "Bear Haven, an animal shelter, shows this in its notes:\n\n| | Program | Management | Fundraising | Total |\n|---|---:|---:|---:|---:|\n| Salaries | $150,000 | $30,000 | $20,000 | $200,000 |\n| Rent | 48,000 | 8,000 | 4,000 | 60,000 |\n| Supplies | 36,000 | 3,000 | 1,000 | 40,000 |\n| Total | $234,000 | $41,000 | $25,000 | $300,000 |\n\nRows give nature and columns give function, all in one place.",
           "followups": [
             "Which locations are allowed for this analysis?",
             "Why do all expenses sit in one net asset column?",
@@ -91,7 +91,7 @@
       ],
       "versions": {
         "far-not-for-profit-accounting.expenses-by-function-and-nature.card-plain": 1,
-        "far-not-for-profit-accounting.expenses-by-function-and-nature.card-example": 1,
+        "far-not-for-profit-accounting.expenses-by-function-and-nature.card-example": 2,
         "far-not-for-profit-accounting.expenses-by-function-and-nature.card-matters": 1
       }
     },
@@ -124,9 +124,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-not-for-profit-accounting.purpose-of-nfp-position.card-matters.v1",
+          "id": "far-not-for-profit-accounting.purpose-of-nfp-position.card-matters.v2",
           "preset": "card-matters",
-          "text": "A lender who looks only at total net assets could approve a loan to an NFP that has no way to repay it. Suppose $500,000 of its cash was given to build a new wing. Listed as ordinary cash, with nothing said about the donor's limit, it makes the NFP look able to pay debts that it cannot pay.\n\nThat is why NFPs also disclose how much of their financial assets they can use for general spending within one year, and how they manage cash to meet those needs. A board uses the same information to decide whether it can start a program or should build a reserve first.",
+          "text": "A lender relying on total net assets could lend to an NFP that cannot repay. If $500,000 of its cash were donor-restricted to a new wing and not shown as such, it would look able to pay debts it cannot.",
           "followups": [
             "What are the two kinds of liquidity information?",
             "How do board designations appear in the statements?",
@@ -139,7 +139,7 @@
       "versions": {
         "far-not-for-profit-accounting.purpose-of-nfp-position.card-plain": 1,
         "far-not-for-profit-accounting.purpose-of-nfp-position.card-example": 1,
-        "far-not-for-profit-accounting.purpose-of-nfp-position.card-matters": 1
+        "far-not-for-profit-accounting.purpose-of-nfp-position.card-matters": 2
       }
     },
     {
@@ -570,9 +570,9 @@
       "hash": "4f05a14ba457",
       "answers": [
         {
-          "id": "far-not-for-profit-accounting.conditional-promise-test.card-plain.v1",
+          "id": "far-not-for-profit-accounting.conditional-promise-test.card-plain.v2",
           "preset": "card-plain",
-          "text": "Could the money still get away? That is what makes a promise conditional.\n\nThere has to be a hurdle, and there has to be a consequence: if the charity does not clear it, the giver gets the money back or no longer has to pay. A hurdle with no consequence is only a hope. \"We'd love to see you grow\" sets nothing the charity must do to keep the gift.\n\n\"Use this for scholarships\" is different in kind. The money is already promised, and the donor is only saying how to spend it. That is a restriction, which changes where the gift is reported but not whether it counts.",
+          "text": "A promise is conditional only if the charity must clear a barrier and, if it fails, the giver gets the money back or need not pay. Saying how to spend a gift, such as for scholarships, is only a restriction.",
           "followups": [
             "What happens when the barrier is overcome?",
             "What is a common example of a barrier?",
@@ -607,7 +607,7 @@
         }
       ],
       "versions": {
-        "far-not-for-profit-accounting.conditional-promise-test.card-plain": 1,
+        "far-not-for-profit-accounting.conditional-promise-test.card-plain": 2,
         "far-not-for-profit-accounting.conditional-promise-test.card-example": 1,
         "far-not-for-profit-accounting.conditional-promise-test.card-matters": 1
       }
@@ -1134,9 +1134,9 @@
       "hash": "16eb95df73b2",
       "answers": [
         {
-          "id": "far-not-for-profit-accounting.restriction-vs-condition.card-plain.v1",
+          "id": "far-not-for-profit-accounting.restriction-vs-condition.card-plain.v2",
           "preset": "card-plain",
-          "text": "Two separate questions apply to any gift. Is the money ours yet? And what may we do with it?\n\nA **condition** is about the first. If the charity still has a hurdle to clear before it is entitled to the money, it waits. A **restriction** is about the second. The money already belongs to the charity, and the donor has only said where it must go, so it counts today, in the column that shows donor limits.\n\nPeople often want to hold back a restricted gift until it is spent. NFPs do not: the gift is revenue when promised, and spending it only moves it from one column to the other.",
+          "text": "A condition asks whether the money is yours yet, so revenue waits until it is met. A restriction only limits how to use money that is already yours. It is revenue now, with donor restrictions, and spending it just moves it between classes.",
           "followups": [
             "How do I spot a condition in the wording?",
             "When does a restriction end?",
@@ -1171,7 +1171,7 @@
         }
       ],
       "versions": {
-        "far-not-for-profit-accounting.restriction-vs-condition.card-plain": 1,
+        "far-not-for-profit-accounting.restriction-vs-condition.card-plain": 2,
         "far-not-for-profit-accounting.restriction-vs-condition.card-example": 1,
         "far-not-for-profit-accounting.restriction-vs-condition.card-matters": 1
       }

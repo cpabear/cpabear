@@ -3,33 +3,33 @@
   "hash": "a1b69a206956",
   "answers": [
     {
-      "id": "MCQ-ISC-00601.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00601.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is medium; investigated within hours, with routine reporting. Unusual outbound transfers with no confirmed compromise are suspicious activity that needs investigation, which is the medium level, and medium incidents stay with the response team.\n\n**Low; logged and monitored.** Low is for minor events that routine operations handle, such as malware caught and quarantined by antivirus. Unexplained transfers of data out of the network have not been handled; they need someone to find out what they are.\n\n**Medium; investigated within hours, with routine reporting.** This is the answer. The chapter's own example of a medium incident is unusual outbound data transfers. Medium covers suspicious activity needing investigation with no confirmed compromise, which describes Kingfisher's server: the analyst has found no compromise, and the transfers might be a misconfigured backup job. The response team investigates within hours and reports routinely, without activating the full team.\n\n**High; executives, legal counsel, and the cyber insurer notified.** High is for a likely compromise or active threat, such as an attacker controlling a privileged account. Nothing yet shows the transfers are an attack, so escalation to executives, counsel, and the insurer would be premature.\n\n**Critical; full response team activated immediately.** Critical is for a confirmed compromise of sensitive data or systems with major business impact, such as ransomware encrypting production databases. No compromise has been confirmed here.\n\nThe customer contracts on the server raise the stakes, and their sensitivity would weigh in a decision to raise the rating. But sensitivity alone does not confirm a compromise. If the investigation finds an attacker moving the data, the team raises the rating, and a high or critical rating brings in the commander, executives, counsel, and the insurer.",
+      "text": "The answer is medium; investigated within hours, with routine reporting. Unusual outbound transfers with no confirmed compromise are suspicious activity that needs investigation.\n\n**Low; logged and monitored.** Low is for minor events that routine operations handle, such as malware quarantined by antivirus. These transfers are still unexplained, so someone must find out what they are.\n\n**Medium; investigated within hours, with routine reporting.** This is the answer. The chapter's own example of a medium incident is unusual outbound data transfers. The response team investigates within hours, without activating the full team.\n\n**High; executives, legal counsel, and the cyber insurer notified.** High is for a likely compromise or active threat, such as an attacker controlling a privileged account. Nothing yet shows an attack, so this escalation is premature.\n\n**Critical; full response team activated immediately.** Critical is for a confirmed compromise of sensitive data or systems with major business impact, such as ransomware on production databases. Nothing is confirmed here.",
       "followups": [
         "What criteria decide whether to escalate an event?",
         "What if the transfers turn out to be an attacker?",
         "How fast is the team activated for a high-severity incident?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00601.mcq-concept.v1",
+      "id": "MCQ-ISC-00601.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a severity scheme turns the facts of an event into the speed and shape of the response.\n\nOrganizations decide whether to escalate an event using defined criteria: its actual or likely impact on confidentiality, integrity, or availability; its scope; the sensitivity of the data; whether it could trigger legal notification duties; and its business impact. They then rate it, and the rating sets the response. The chapter's typical scheme:\n\n| Level | Description | Response |\n|---|---|---|\n| Critical | Confirmed compromise of sensitive data or systems with major business impact | Full response team activated immediately |\n| High | Likely compromise or active threat that could cause major harm | Response team activated within an hour |\n| Medium | Suspicious activity needing investigation, no confirmed compromise | Investigated within hours |\n| Low | Minor events handled by routine operations | Logged and monitored |\n\nThe communication protocol follows the rating: critical and high incidents bring in the incident commander, executives, legal counsel, and the cyber insurer, while medium and low ones stay with the response team, with routine reporting.\n\nThe words that separate the levels are confirmed, likely, suspicious, and minor. Kingfisher's file server is sending far more data out than usual, which is suspicious and needs investigation, but the analyst has found no confirmed compromise, and an innocent cause, a misconfigured backup job, is possible. That is medium. If the investigation finds an attacker behind the transfers, the rating goes up, and the sensitivity of the customer contracts would weigh in how far. See [Security Events and Security Incidents](/isc/confidentiality-privacy-and-incident-response/incident-response#security-events-and-security-incidents).",
+      "text": "A severity scheme rates an event by criteria such as impact, data sensitivity, and business effect. The rating sets the response.\n\n| Level | Meaning | Response |\n|---|---|---|\n| Critical | Confirmed compromise, major impact | Full team immediately |\n| High | Likely compromise or active threat | Team within an hour |\n| Medium | Suspicious, not confirmed | Investigated within hours |\n| Low | Minor, routine | Logged and monitored |\n\nCritical and high incidents bring in executives, counsel, and the insurer. Kingfisher's transfers are suspicious but unconfirmed, so medium. See [Security Events and Security Incidents](/isc/confidentiality-privacy-and-incident-response/incident-response#security-events-and-security-incidents).",
       "followups": [
         "Who is notified when an incident is rated high?",
         "What does a SIEM correlation rule add to severity decisions?",
         "Which plan component sets the severity levels?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00601.mcq-explain-choices": 1,
-    "MCQ-ISC-00601.mcq-concept": 1,
+    "MCQ-ISC-00601.mcq-explain-choices": 2,
+    "MCQ-ISC-00601.mcq-concept": 2,
     "MCQ-ISC-00601.mcq-remember": 1
   }
 }

@@ -3,16 +3,16 @@
   "hash": "9002aa3ea5be",
   "answers": [
     {
-      "id": "MCQ-FAR-00734.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00734.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"As a liability; as an asset, its beneficial interest.\" Bear Haven named itself as the beneficiary of the fund, so it has given nothing away. Bruin holds the $400,000 for Bear Haven and reports a liability, and Bear Haven reports its beneficial interest in the fund as an asset.\n\n**As contribution revenue; as contribution expense.** This treats the transfer as a gift from Bear Haven to the foundation. But Bear Haven receives the fund's investment income every year and has kept the benefit of the assets, so neither side has a contribution.\n\n**As contribution revenue; as an asset, its beneficial interest.** Bear Haven's side is right, but the foundation has received no contribution. It holds the assets for the entity that transferred them, so it reports a liability.\n\n**As a liability; as contribution expense.** The foundation's side is right, but Bear Haven still benefits from the assets. A resource provider that names itself as the beneficiary keeps an asset, not an expense.\n\n**As a liability; as an asset, its beneficial interest.** This is the answer. A transfer in which the resource provider names itself as the beneficiary is not a contribution unless the two entities are financially interrelated and the transfer is an equity transaction. Bruin and Bear Haven are not interrelated, so the foundation records cash and a $400,000 liability to Bear Haven, and Bear Haven exchanges $400,000 of cash for its beneficial interest in the fund.\n\nCommunity foundations often call such funds agency endowments.",
+      "text": "The answer is \"As a liability; as an asset, its beneficial interest.\" Bear Haven named itself as beneficiary, so it has given nothing away.\n\n**As contribution revenue; as contribution expense.** Neither side has a contribution, because Bear Haven keeps the benefit of the money.\n\n**As contribution revenue; as an asset, its beneficial interest.** Bruin received no contribution. It holds the money for Bear Haven, so it has a liability.\n\n**As a liability; as contribution expense.** Bear Haven still benefits, so it has an asset, not an expense.\n\n**As a liability; as an asset, its beneficial interest.** This is the answer. Bruin records $400,000 of cash and a liability. Bear Haven swaps $400,000 of cash for a beneficial interest.",
       "followups": [
         "Would the answer change if the two were financially interrelated?",
         "What other transfers leave the recipient with a liability?",
         "Why doesn't Bear Haven report an expense?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00734.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-00734.mcq-explain-choices": 1,
+    "MCQ-FAR-00734.mcq-explain-choices": 2,
     "MCQ-FAR-00734.mcq-concept": 1,
     "MCQ-FAR-00734.mcq-remember": 1
   }

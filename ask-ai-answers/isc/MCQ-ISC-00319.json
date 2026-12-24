@@ -3,33 +3,33 @@
   "hash": "ef61a5172207",
   "answers": [
     {
-      "id": "MCQ-ISC-00319.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00319.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is copying daily rates from a carrier's site that offers no interface. That task is repetitive, rule-based, and stable, and it moves data between systems that cannot be connected directly, which is exactly the work RPA suits.\n\n**Deciding which disputed customer charges deserve a credit.** Each dispute has its own facts, and deciding whether it deserves a credit takes judgment. An RPA bot follows fixed rules through screens and files; it cannot weigh the facts of a case.\n\n**Matching invoices to purchase orders, which the ERP's own match can do.** The task is rule-based, but the system of record can already do it. The chapter's order of options puts configuring the existing system ahead of RPA: configuring the ERP's match keeps the control in the ERP, with its audit trail, under the same IT general controls as the rest of the system. A bot would duplicate that and add one more thing to maintain and control.\n\n**Keying data from a vendor portal whose screens change every month.** A bot reads screens the way a person does, so it breaks when the screens change. A portal that changes monthly would mean rework every month, and a broken bot can stop the work or enter data wrongly.\n\n**Copying daily rates from a carrier's site that offers no interface.** This is the answer. The work happens every day, follows the same rules each time, and there is no direct connection between the carrier's site and Kodiak's systems, so a bot reading the screen is the practical way to move the data. Stability is assumed here; if the carrier's site changed often, this task would have the same problem as the vendor portal.\n\nEven a well-chosen bot needs controls: its own least-privilege account, change management over its rules, and monitoring of its output and exceptions.",
+      "text": "The answer is copying daily rates from a carrier's site that offers no interface. It is repetitive, rule-based work between systems that cannot be connected directly, which suits RPA.\n\n**Deciding which disputed customer charges deserve a credit.** That takes judgment about each case's facts. A bot follows fixed rules.\n\n**Matching invoices to purchase orders, which the ERP's own match can do.** Configuring the existing system comes first. It keeps the control in the ERP with its audit trail.\n\n**Keying data from a vendor portal whose screens change every month.** A bot reads screens, so it breaks when they change.\n\n**Copying daily rates from a carrier's site that offers no interface.** This is the answer. The work is daily, follows the same rules, and has no direct connection. It assumes the site stays stable.",
       "followups": [
         "Why should a bot have its own user account?",
         "What happens if the carrier redesigns its site?",
         "Why configure the ERP before adding a bot?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00319.mcq-concept.v1",
+      "id": "MCQ-ISC-00319.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests where robotic process automation fits among the ways to improve a process.\n\nIn plain English, an RPA bot is software that works a computer the way a person does: it opens screens, reads fields, types, and moves files, following fixed rules. That makes it good at tedious, predictable work, and bad at anything that takes judgment or that keeps changing. It also repeats a flawed process faithfully, so it is no fix for a bad design.\n\nThe rule from the chapter: RPA suits stable, high-volume work between systems that cannot be connected directly. A bot breaks when the screens it reads change. And the chapter's order of options puts eliminating steps and configuring the existing system ahead of RPA, because configuring the ERP keeps the control in the system of record, with an audit trail.\n\n| Task | Rules or judgment? | Stable? | Could the ERP do it? | Fit for RPA |\n|---|---|---|---|---|\n| Deciding disputed credits | Judgment | n/a | No | Poor |\n| Matching invoices to POs | Rules | Yes | Yes | Poor, configure the ERP |\n| Keying from a changing portal | Rules | No | No | Poor |\n| Copying daily carrier rates | Rules | Yes | No interface | Good |\n\nOnly the daily carrier rates pass every test, so that is the task for the bot. Once in place, the bot needs its own controls: a bot account of its own with least privilege, change management over its rules, and monitoring of its output and exceptions. See [Choosing Improvements](/isc/data-management/reconciling-and-improving-processes#choosing-improvements).",
+      "text": "An RPA bot is software that works a computer as a person does, following fixed rules. It suits stable, high-volume work between systems that cannot be connected directly. It breaks when screens change, and it cannot exercise judgment or fix a flawed process.\n\nEliminating steps or configuring the existing system comes before RPA, because the ERP keeps the control in the system of record with an audit trail.\n\nA bot needs controls too: its own least-privilege account, change management over its rules, and monitoring of output and exceptions.\n\nSee [Choosing Improvements](/isc/data-management/reconciling-and-improving-processes#choosing-improvements).",
       "followups": [
         "What controls does an RPA bot need over its rules?",
         "When is outsourcing better than RPA?",
         "Why does RPA repeat a flawed process faithfully?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00319.mcq-explain-choices": 1,
-    "MCQ-ISC-00319.mcq-concept": 1,
+    "MCQ-ISC-00319.mcq-explain-choices": 2,
+    "MCQ-ISC-00319.mcq-concept": 2,
     "MCQ-ISC-00319.mcq-remember": 1
   }
 }

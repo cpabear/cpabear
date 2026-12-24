@@ -3,16 +3,16 @@
   "hash": "51a9c75f5032",
   "answers": [
     {
-      "id": "MCQ-AUD-00365.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00365.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the price master file that the ERP uses to price every sales order. No entry comes from the price file itself, but every order and invoice takes its price from it, which makes it an indirect data flow.\n\n**The nightly posting of invoices to sales revenue and accounts receivable.** Invoice postings carry data that becomes recorded amounts, so this is a direct flow, the textbook example of one.\n\n**The price master file that the ERP uses to price every sales order.** This is the answer. An indirect flow supplies data that other steps rely on. The price file never produces a journal entry, so it is easy to miss, yet a wrong or stale price in it would misstate thousands of sales. That is why the auditor maps it along with the flows that post.\n\n**The application of lockbox receipts to customers' open invoices.** Applying cash to invoices changes the recorded receivables, customer by customer, so it is a direct flow.\n\n**The month-end entry that records the estimated sales returns.** A journal entry becomes an amount in the statements, so this is a direct flow. The amount is an estimate, which may make it feel less direct, but how the amount is arrived at does not change the fact that the entry itself is recorded. The data behind the estimate, such as a report of past returns, would be the indirect flow.",
+      "text": "The answer is the price master file that the ERP uses to price every sales order. It posts no entry itself, but other steps rely on its data.\n\n**The nightly posting of invoices to sales revenue and accounts receivable.** This data becomes recorded amounts, so it is a direct flow.\n\n**The price master file that the ERP uses to price every sales order.** This is the answer. It is an indirect flow, and one wrong price can misstate many sales.\n\n**The application of lockbox receipts to customers' open invoices.** This changes the recorded receivables customer by customer, so it is a direct flow.\n\n**The month-end entry that records the estimated sales returns.** An entry becomes an amount in the statements, so it is direct, even though the amount is estimated.",
       "followups": [
         "What other master files are indirect flows?",
         "How could a stale price file be caught?",
         "Is the aging report an indirect flow for the allowance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-AUD-00365.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-AUD-00365.mcq-explain-choices": 1,
+    "MCQ-AUD-00365.mcq-explain-choices": 2,
     "MCQ-AUD-00365.mcq-concept": 1,
     "MCQ-AUD-00365.mcq-remember": 1
   }

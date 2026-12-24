@@ -3,33 +3,33 @@
   "hash": "a558fea383c3",
   "answers": [
     {
-      "id": "MCQ-ISC-00724.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00724.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that changes to adjudication rules are authorized, tested, and approved. Most claims are adjudicated by automated rules that change about 40 times a year, so user auditors need assurance that each change was controlled.\n\n**The claims website is available 99.9% of the time each month.** Availability is a trust services category for a SOC 2® report. A SOC 1® objective addresses controls relevant to user entities' financial reporting, and the website's uptime does not change the plan costs employers record.\n\n**Changes to adjudication rules are authorized, tested, and approved.** This is the answer. The automated rules decide how much each plan pays, which flows into the monthly claims reports and the plan costs employers record. An automated control keeps working the same way only if no one changes it without authorization. With 40 updates a year and no objective over changes, nothing in the report would show that the rules stayed reliable through those updates. A program change objective, an IT general control objective, fills that gap.\n\n**Personal information is collected only with the individual's consent.** Consent is a privacy matter for a SOC 2® report that includes privacy. It does not bear on the amounts employers record.\n\n**Employers reconcile the monthly claims reports to their own records.** This is a control the user entities perform, a CUEC. It belongs in the description as a complementary user entity control, not as an objective for Kodiak's own controls.\n\nA logical access objective over the programs and data would also belong in a reasonable set, but of the choices given, the program change objective is the one most needed.",
+      "text": "The answer is that changes to adjudication rules are authorized, tested, and approved. Most claims are decided by automated rules that change about 40 times a year.\n\n**The claims website is available 99.9% of the time each month.** Availability is a SOC 2® category. Uptime does not change the plan costs employers record.\n\n**Changes to adjudication rules are authorized, tested, and approved.** This is the answer. The rules set what each plan pays, which employers record as plan costs. Without a change objective, nothing shows the rules stayed reliable through those updates.\n\n**Personal information is collected only with the individual's consent.** Consent is a privacy matter. It does not affect the amounts employers record.\n\n**Employers reconcile the monthly claims reports to their own records.** Employers perform this, so it is a complementary user entity control (CUEC), not an objective for Kodiak's controls.",
       "followups": [
         "What other IT general control objectives might Kodiak need?",
         "Why can't user auditors rely on the rules without this objective?",
         "How would the service auditor test the program change controls?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00724.mcq-concept.v1",
+      "id": "MCQ-ISC-00724.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests why a SOC 1® description built on automated processing needs control objectives for IT general controls.\n\nThe idea: four of Bear Co.'s six objectives in the chapter follow the transactions themselves: input, master file changes, calculation, and output. The other two, logical access and program changes, follow the IT environment the processing runs in. They are there because automated processing is only as reliable as the program doing it. If someone can change the program without authorization, or reach the programs and data without permission, the automated controls under the business process objectives cannot be relied on.\n\nThe rule: when a SOC 1® description relies on automated processing or automated controls, a set of control objectives that is reasonable in the circumstances usually includes objectives for the IT general controls that support them:\n\n- logical access to programs and data;\n- changes to application programs and the infrastructure they run on; and\n- often computer operations, such as job scheduling, monitoring of processing, and backups.\n\nA draft with only business process objectives for a heavily automated service is incomplete: user auditors would have nothing in the report on whether the programs stayed as they were when tested.\n\nApplied to Kodiak: claims adjudication, payment, and reporting objectives are in the draft. But most claims are decided by automated rules that change about 40 times a year, and those rules set the plan costs employers record. So the objective most needed is one over changes to the adjudication rules: authorized, tested, and approved. See [Control Objectives for IT General Controls](/isc/soc-engagements/evaluating-the-system-description#control-objectives-for-it-general-controls).",
+      "text": "Automated processing is only as reliable as the program that does it. If someone can change the program or reach the data without permission, the automated controls cannot be relied on.\n\nSo a SOC 1® description that relies on automated processing usually includes objectives for supporting IT general controls:\n\n- logical access to programs and data;\n- changes to application programs and the infrastructure they run on; and\n- often computer operations, such as job scheduling, monitoring of processing, and backups.\n\nKodiak's draft covers adjudication, payment, and reporting. Its automated rules change about 40 times a year, so an objective over those changes is the one most needed.\n\nSee [Control Objectives for IT General Controls](/isc/soc-engagements/evaluating-the-system-description#control-objectives-for-it-general-controls).",
       "followups": [
         "How is Bear Co.'s program change objective worded?",
         "What does an IT general control objective give user auditors?",
         "Where would the employers' reconciliation go in the description?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00724.mcq-explain-choices": 1,
-    "MCQ-ISC-00724.mcq-concept": 1,
+    "MCQ-ISC-00724.mcq-explain-choices": 2,
+    "MCQ-ISC-00724.mcq-concept": 2,
     "MCQ-ISC-00724.mcq-remember": 1
   }
 }

@@ -15,20 +15,20 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-01074.mcq-concept.v1",
+      "id": "MCQ-ISC-01074.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests how a risk rating is built from likelihood and impact.\n\nThe idea: a weakness matters to the extent that it is likely to be exploited and harmful if it is. A default password on a server no one can reach, holding nothing important, is a small problem; the same password on an exposed server holding sensitive data is a large one.\n\nThe rule: many organizations score likelihood and impact each on a scale of 1 to 5, multiply them, and map the product to a rating band; others plot the two on a grid called a heat map. Likelihood depends on the facts around the weakness, including other controls. A system anyone on the internet can reach is more likely to be attacked than an isolated one, and a compensating control, such as monitoring that would catch misuse quickly, lowers likelihood. Impact depends on what is at stake: the data, systems, and processes the weakness exposes.\n\nApplied to Bear's default password: internet exposure and a published password raise likelihood, and fast monitoring lowers it. The payroll records of every employee are what an attacker would reach, so that fact sets the impact score. Because a rating measures risk, the same condition can carry different ratings in different places.\n\nSee [Rating Findings by Likelihood and Impact](/isc/security/security-testing#rating-findings-by-likelihood-and-impact).",
+      "text": "A risk rating combines **likelihood**, how likely a weakness is to be exploited, and **impact**, how much harm would follow. Many organizations score each from 1 to 5 and multiply.\n\nLikelihood depends on exposure and other controls. Internet access and a published password raise it, and quick monitoring lowers it. Impact depends on what is at stake: the data, systems, and processes exposed. The payroll records of every employee are what an attacker would reach, so that fact sets impact. See [Rating Findings by Likelihood and Impact](/isc/security/security-testing#rating-findings-by-likelihood-and-impact).",
       "followups": [
         "What rating would likelihood 4 and impact 5 get?",
         "What is a heat map in risk rating?",
         "Should the report state the rating scale it uses?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-ISC-01074.mcq-explain-choices": 1,
-    "MCQ-ISC-01074.mcq-concept": 1
+    "MCQ-ISC-01074.mcq-concept": 2
   }
 }

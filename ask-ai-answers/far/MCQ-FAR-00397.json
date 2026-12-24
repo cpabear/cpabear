@@ -15,33 +15,33 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00397.mcq-concept.v1",
+      "id": "MCQ-FAR-00397.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests two things about measuring a lease signed before it commences: **when** it is measured and **with which rate**.\n\nA lessee recognizes its lease liability and right-of-use asset at the commencement date, the date the lessor makes the asset available. Kodiak signed on October 1, Year 1, but nothing is recorded until January 1, Year 2; at December 31, Year 1, the lease is a commitment. Everything is measured as of commencement, including the discount rate. When the rate implicit in the lease is not readily determinable, the lessee uses its incremental borrowing rate at commencement, here 7%, not the 6% in effect when it signed.\n\nThe lease liability is the present value of the lease payments not yet paid. The first payment is due on the commencement date itself, so the stream is an annuity due: $100,000 × 4.387211 = $438,721.\n\nThe right-of-use asset starts from the liability and adds initial direct costs:\n\n| Item | Amount |\n|---|---:|\n| Lease liability | $438,721 |\n| Initial direct costs | 4,000 |\n| Right-of-use asset | $442,721 |\n\nThe first $100,000 payment, made the same day, then reduces the liability to $338,721. The answer is $438,721. See [Leases Signed but Not Yet Commenced](/far/liabilities/commitments-and-warranties#leases-signed-but-not-yet-commenced).",
+      "text": "A lease signed before it starts is measured at **commencement**, when the asset becomes available. Nothing is recorded at signing.\n\nIf the implicit rate is not readily determinable, use the lessee's incremental borrowing rate at commencement, here 7%.\n\nThe liability is the present value of payments not yet made. The first is due at commencement, so this is an annuity due: $100,000 × 4.387211 = $438,721. The right-of-use asset adds the $4,000 of initial direct costs.\n\nSee [Leases Signed but Not Yet Commenced](/far/liabilities/commitments-and-warranties#leases-signed-but-not-yet-commenced).",
       "followups": [
         "What did Kodiak report about the lease at December 31, Year 1?",
         "Why does an annuity due fit this lease?",
         "How does the first payment change the liability?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00397.mcq-steps.v1",
+      "id": "MCQ-FAR-00397.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the measurement date.** The lease commences January 1, Year 2, when the equipment is available. Measure as of that date, not October 1, Year 1.\n2. **Pick the rate.** The implicit rate is not readily determinable, so use the incremental borrowing rate at commencement: 7%.\n3. **Pick the factor.** Payments are due each January 1, starting at commencement, so they form an annuity due. The 7% annuity due factor for five periods is 4.387211.\n4. **Compute the liability.** $100,000 × 4.387211 = $438,721.\n5. **Leave out the initial direct costs.** The $4,000 goes into the right-of-use asset ($438,721 + $4,000 = $442,721), not the liability.\n\nThe answer is $438,721.\n\nOn the exam, a two-by-two factor table invites two errors at once: the wrong rate and the wrong timing. Settle the date first, then the timing, before you read the table.",
+      "text": "1. **Set the date.** Commencement is January 1, Year 2.\n2. **Pick the rate.** The incremental borrowing rate that day: 7%.\n3. **Pick the factor.** Payments start at commencement, so use the annuity due factor, 4.387211.\n4. **Compute the liability.** $100,000 × 4.387211 = **$438,721**.\n5. **Leave out the $4,000.** It goes into the right-of-use asset.",
       "followups": [
         "What is the liability right after the first payment?",
         "Why use the 7% rate instead of 6%?",
         "How is the right-of-use asset measured here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-FAR-00397.mcq-explain-choices": 1,
-    "MCQ-FAR-00397.mcq-concept": 1,
-    "MCQ-FAR-00397.mcq-steps": 1
+    "MCQ-FAR-00397.mcq-concept": 2,
+    "MCQ-FAR-00397.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00390.mcq-steps.v1",
+      "id": "MCQ-FAR-00390.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Classify the suit.** Panda is the plaintiff seeking damages, so the suit is a gain contingency.\n2. **Check whether the gain is realized.** A gain is realized when a settlement is reached or a judgment is final. Panda rejected the $200,000 offer, and the trial is set for June, Year 2. Nothing is realized.\n3. **Ignore likelihood.** Counsel's view that a $500,000 judgment is probable does not matter; gain contingencies are never accrued.\n4. **Ignore measurement tools.** The offer and the expected judgment do not form a range to accrue from.\n5. **Handle the legal fees.** The $40,000 is a Year 1 expense and has nothing to do with the receivable.\n6. **Answer.** Receivable for the suit: $0.\n\nOn the exam, once a question names the company as the plaintiff, ask only \"Is it settled or final?\" If not, the answer for recognition is $0.",
+      "text": "1. **Classify:** Panda is the plaintiff, so this is a gain contingency.\n2. **Check realization:** the offer was rejected and no judgment exists.\n3. **Record nothing:** the receivable is **$0**.\n\nThe $40,000 of legal fees is a Year 1 expense and does not change this.",
       "followups": [
         "What if the trial ended in December with a final judgment?",
         "What does Panda disclose about the rejected offer?",
         "What if the competitor's offer were accepted in January?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-FAR-00390.mcq-explain-choices": 1,
     "MCQ-FAR-00390.mcq-concept": 1,
-    "MCQ-FAR-00390.mcq-steps": 1
+    "MCQ-FAR-00390.mcq-steps": 2
   }
 }

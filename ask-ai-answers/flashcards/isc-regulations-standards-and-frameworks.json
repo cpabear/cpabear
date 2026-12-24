@@ -18,9 +18,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-regulations-standards-and-frameworks.hipaa-covered-entities.card-example.v1",
+          "id": "isc-regulations-standards-and-frameworks.hipaa-covered-entities.card-example.v2",
           "preset": "card-example",
-          "text": "Follow one prescription. Kodiak Pharmacy fills it and sends the claim electronically: it is a **provider** that uses standard transactions, so it is covered. The claim goes through Den Exchange, which converts the pharmacy's format into the one that insurers use: a **clearinghouse**, so covered. It reaches Polar Health Insurance, which pays: a **health plan**, so covered.\n\nThat evening the patient types the same prescription into a reminder app made by Cub Co. The app now holds the same fact as the other three. But Cub Co. isn't a plan, a clearinghouse, or a provider, and it works for the patient, not for one of them. HIPAA doesn't reach it, although other laws may.",
+          "text": "Kodiak Pharmacy sends a claim electronically: a **provider**, covered. Den Exchange converts it into the insurer's format: a **clearinghouse**, covered. Polar Health Insurance pays it: a **health plan**, covered. A reminder app made by Cub Co., which the patient uses, is none of these, so HIPAA does not reach it.",
           "followups": [
             "When would the app maker fall under HIPAA?",
             "Does an employer's group health plan count?",
@@ -44,7 +44,7 @@
       ],
       "versions": {
         "isc-regulations-standards-and-frameworks.hipaa-covered-entities.card-plain": 1,
-        "isc-regulations-standards-and-frameworks.hipaa-covered-entities.card-example": 1,
+        "isc-regulations-standards-and-frameworks.hipaa-covered-entities.card-example": 2,
         "isc-regulations-standards-and-frameworks.hipaa-covered-entities.card-matters": 1
       }
     },
@@ -65,9 +65,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-regulations-standards-and-frameworks.hipaa-provider-condition.card-example.v1",
+          "id": "isc-regulations-standards-and-frameworks.hipaa-provider-condition.card-example.v2",
           "preset": "card-example",
-          "text": "A counselor in a small town sees patients for cash, writes notes by hand, and gives each patient a paper receipt. Nothing goes to an insurer electronically. The counselor is **not a covered entity**.\n\nIn March, patients ask to use their insurance, and the counselor begins submitting claims to insurers online. From then on the practice is a **covered entity**. The Privacy Rule applies to *all* of its patients' information, including the paper notes and the patients who still pay cash. The new claims software means ePHI, so the Security Rule's safeguards and a risk analysis come with it. One change in how the bills were sent brought in the whole set of duties.",
+          "text": "A counselor takes cash and keeps handwritten notes, sending nothing electronically: **not a covered entity**. Once the counselor submits insurance claims online, the practice is **covered**. The Privacy Rule then applies to all patient information, including paper notes and cash patients, and the Security Rule to electronic records.",
           "followups": [
             "Would the software company be a business associate?",
             "What agreements would the practice now need?",
@@ -91,7 +91,7 @@
       ],
       "versions": {
         "isc-regulations-standards-and-frameworks.hipaa-provider-condition.card-plain": 1,
-        "isc-regulations-standards-and-frameworks.hipaa-provider-condition.card-example": 1,
+        "isc-regulations-standards-and-frameworks.hipaa-provider-condition.card-example": 2,
         "isc-regulations-standards-and-frameworks.hipaa-provider-condition.card-matters": 1
       }
     },
@@ -194,9 +194,9 @@
       "hash": "ad2711daea17",
       "answers": [
         {
-          "id": "isc-regulations-standards-and-frameworks.hipaa-who-is-business-associate.card-plain.v1",
+          "id": "isc-regulations-standards-and-frameworks.hipaa-who-is-business-associate.card-plain.v2",
           "preset": "card-plain",
-          "text": "All three touch patient information, so ask what each one does with it.\n\nThe specialist is treating the patient, just as the clinic is: a colleague, not a hired hand. The courier carries a sealed envelope from one door to another and keeps nothing. The cloud host *keeps* the records, month after month, on the clinic's behalf. That is a service, and it makes the host responsible.\n\n\"But the files are encrypted, and the host can't read them.\" True, and it can still lose them, corrupt them, or let malware lock them. A patient whose allergy record has vanished isn't comforted that no one read it.",
+          "text": "The specialist treats the patient, like the clinic. The courier just carries a sealed envelope. The cloud host keeps the records for the clinic, which makes it a business associate. Encryption does not change that: the host can still lose, damage, or lock the files.",
           "followups": [
             "What makes a company a mere conduit?",
             "Is an internet provider a business associate?",
@@ -231,7 +231,7 @@
         }
       ],
       "versions": {
-        "isc-regulations-standards-and-frameworks.hipaa-who-is-business-associate.card-plain": 1,
+        "isc-regulations-standards-and-frameworks.hipaa-who-is-business-associate.card-plain": 2,
         "isc-regulations-standards-and-frameworks.hipaa-who-is-business-associate.card-example": 1,
         "isc-regulations-standards-and-frameworks.hipaa-who-is-business-associate.card-matters": 1
       }
@@ -441,9 +441,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-regulations-standards-and-frameworks.hipaa-minimum-necessary.card-example.v1",
+          "id": "isc-regulations-standards-and-frameworks.hipaa-minimum-necessary.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Clinic gets three requests about Diaz, who broke a wrist in May.\n\n- **The insurer** wants support for the wrist claim. This is payment, so the limit applies: Cub sends the May visit and the X-ray report, and leaves out Diaz's counseling sessions.\n- **A hand surgeon** who will operate asks for the full history. This is treatment, so the limit doesn't apply, and Cub sends everything.\n- **Diaz** asks for a complete copy. No limit there either, because it is Diaz's own information.\n\nHad the clerk sent the insurer the whole file \"to be on the safe side\", it would have been the *un*safe side: a disclosure of more than payment required.",
+          "text": "Cub Clinic handles three requests about Diaz's broken wrist. For the **insurer's** claim, the standard applies: send the May visit and X-ray report, not counseling notes. A **hand surgeon** treating Diaz may receive the full history, since treatment is exempt. **Diaz** may have a complete copy, also exempt.",
           "followups": [
             "What if the insurer asks for the entire file?",
             "Would a quality review be limited as well?",
@@ -467,7 +467,7 @@
       ],
       "versions": {
         "isc-regulations-standards-and-frameworks.hipaa-minimum-necessary.card-plain": 1,
-        "isc-regulations-standards-and-frameworks.hipaa-minimum-necessary.card-example": 1,
+        "isc-regulations-standards-and-frameworks.hipaa-minimum-necessary.card-example": 2,
         "isc-regulations-standards-and-frameworks.hipaa-minimum-necessary.card-matters": 1
       }
     },
@@ -476,9 +476,9 @@
       "hash": "f0ebd0d4b6ae",
       "answers": [
         {
-          "id": "isc-regulations-standards-and-frameworks.hipaa-limited-vs-deidentified.card-plain.v1",
+          "id": "isc-regulations-standards-and-frameworks.hipaa-limited-vs-deidentified.card-plain.v2",
           "preset": "card-plain",
-          "text": "Researchers often need health data without needing to know whose it is. There are two ways to give it to them, and they differ in how much could still be traced back.\n\nIn a limited data set, the obvious labels are gone (names, street addresses, phone numbers), but useful details stay, such as the date of an operation and the ZIP code. Someone determined might still work out who it was. So the law keeps hold of the data: only three purposes, and a signed promise not to try. De-identified data is scrubbed until there is no reasonable way back to a person. Then the privacy rule lets go of it.",
+          "text": "A limited data set removes obvious labels like names and street addresses but keeps details such as dates and ZIP codes. Someone might still identify a person, so the law limits its uses and requires a signed agreement. De-identified data has no reasonable way back to a person, so HIPAA no longer restricts it.",
           "followups": [
             "How is data de-identified properly?",
             "What does the data use agreement promise?",
@@ -488,9 +488,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-regulations-standards-and-frameworks.hipaa-limited-vs-deidentified.card-example.v1",
+          "id": "isc-regulations-standards-and-frameworks.hipaa-limited-vs-deidentified.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Hospital has records of 5,000 asthma patients. A university wants to see whether attacks rise on smoky days.\n\nIt needs exact dates and ZIP codes, so Polar removes names, street addresses, account numbers, and the other direct identifiers, and keeps the rest: a **limited data set**. Research is one of the three purposes, and the university signs a data use agreement.\n\nThen a drug company asks for the same file to plan its advertising. **No.** The file is still PHI, and advertising isn't one of the purposes.\n\nPolar could offer the company a table of attacks by state and year, with everything on the list of identifiers removed and nothing left that it knows could identify someone. That is **de-identified**, and HIPAA doesn't limit it.",
+          "text": "A university studies whether asthma attacks rise on smoky days. Polar Hospital removes names and other direct identifiers but keeps dates and ZIP codes: a **limited data set**, for research under a data use agreement. A drug company's request for the file to plan advertising is refused. A table by state and year, fully de-identified, would not be restricted by HIPAA.",
           "followups": [
             "What if the university matched the file to voter records?",
             "Does the limited data set need patients' authorization?",
@@ -513,8 +513,8 @@
         }
       ],
       "versions": {
-        "isc-regulations-standards-and-frameworks.hipaa-limited-vs-deidentified.card-plain": 1,
-        "isc-regulations-standards-and-frameworks.hipaa-limited-vs-deidentified.card-example": 1,
+        "isc-regulations-standards-and-frameworks.hipaa-limited-vs-deidentified.card-plain": 2,
+        "isc-regulations-standards-and-frameworks.hipaa-limited-vs-deidentified.card-example": 2,
         "isc-regulations-standards-and-frameworks.hipaa-limited-vs-deidentified.card-matters": 1
       }
     },
@@ -535,9 +535,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-regulations-standards-and-frameworks.hipaa-three-rules.card-example.v1",
+          "id": "isc-regulations-standards-and-frameworks.hipaa-three-rules.card-example.v2",
           "preset": "card-example",
-          "text": "A clerk at Panda Clinic emails a spreadsheet of 900 patients, unencrypted, to a stranger with a similar address.\n\n- **Security Rule:** electronic PHI went over the internet with no protection. Did Panda assess that risk, train its staff, and have safeguards for sending data?\n- **Privacy Rule:** the stranger had no right to the information, so the disclosure wasn't permitted.\n- **Breach Notification Rule:** the PHI was unsecured, so Panda must tell the 900 patients and HHS, unless its risk assessment shows a low probability that the data was compromised.\n\nNow suppose the clerk had handed over a *printed* list. The first bullet falls away, since the Security Rule covers electronic PHI only. The other two remain.",
+          "text": "A Panda Clinic clerk emails an unencrypted list of 900 patients to a stranger. The **Security Rule** concerns the unprotected electronic PHI. The **Privacy Rule** concerns the unpermitted disclosure. The **Breach Notification Rule** requires notice to patients and HHS unless low probability of compromise is shown. A printed list would drop only the Security Rule.",
           "followups": [
             "Would encryption have changed the outcome?",
             "Does the media have to be told?",
@@ -561,7 +561,7 @@
       ],
       "versions": {
         "isc-regulations-standards-and-frameworks.hipaa-three-rules.card-plain": 1,
-        "isc-regulations-standards-and-frameworks.hipaa-three-rules.card-example": 1,
+        "isc-regulations-standards-and-frameworks.hipaa-three-rules.card-example": 2,
         "isc-regulations-standards-and-frameworks.hipaa-three-rules.card-matters": 1
       }
     },
@@ -629,9 +629,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-regulations-standards-and-frameworks.hipaa-safeguard-categories.card-example.v1",
+          "id": "isc-regulations-standards-and-frameworks.hipaa-safeguard-categories.card-example.v2",
           "preset": "card-example",
-          "text": "A nurse's laptop is stolen from a clinic run by Koala Health. All three kinds of safeguard had a part to play.\n\n- **Administrative:** staff are trained to report a loss within the hour, and the nurse does. The risk analysis had named laptops as a danger.\n- **Physical:** laptops are meant to be locked in a cabinet overnight, and a list shows who has which one. That night the cabinet was open, and here the protection failed.\n- **Technical:** the disk is encrypted, and the login locks after a few wrong tries, so the thief has a machine and no patient data.\n\nOne layer broke, and the others held. That is why the rule asks for all three kinds and not just the strongest.",
+          "text": "A nurse's laptop is stolen from Koala Health.\n\n- **Administrative** (policies and training): the nurse was trained to report the loss at once.\n- **Physical** (locks and access to devices): the laptop cabinet was left open.\n- **Technical** (built into systems): disk encryption keeps the thief from the data.",
           "followups": [
             "Would Koala have to send breach notices?",
             "Which category did the open cabinet belong to?",
@@ -655,7 +655,7 @@
       ],
       "versions": {
         "isc-regulations-standards-and-frameworks.hipaa-safeguard-categories.card-plain": 1,
-        "isc-regulations-standards-and-frameworks.hipaa-safeguard-categories.card-example": 1,
+        "isc-regulations-standards-and-frameworks.hipaa-safeguard-categories.card-example": 2,
         "isc-regulations-standards-and-frameworks.hipaa-safeguard-categories.card-matters": 1
       }
     },
@@ -711,9 +711,9 @@
       "hash": "b41ed13a0048",
       "answers": [
         {
-          "id": "isc-regulations-standards-and-frameworks.hipaa-breach-notices.card-plain.v1",
+          "id": "isc-regulations-standards-and-frameworks.hipaa-breach-notices.card-plain.v2",
           "preset": "card-plain",
-          "text": "The people whose data got out always hear about it, and soon: 60 days is the outer limit, not the target. That part doesn't depend on size.\n\nSize decides who *else* hears, and when. A large breach (500 or more people) goes to the government at the same time as to the people. A small one can wait for a yearly list. And if more than 500 of those affected live in one state, the news media there must be told too, since letters may not reach everyone. Watch the two counts: HHS looks at the total, and the media rule looks at each state by itself.",
+          "text": "Affected people are always told without unreasonable delay, with 60 days as the outer limit. Size decides who else hears. For 500 or more people, HHS is told at the same time. A smaller breach can go to HHS on a yearly list. The media are told if more than 500 residents of one state are affected.",
           "followups": [
             "What starts the 60-day clock?",
             "Does encrypted data trigger these notices?",
@@ -748,7 +748,7 @@
         }
       ],
       "versions": {
-        "isc-regulations-standards-and-frameworks.hipaa-breach-notices.card-plain": 1,
+        "isc-regulations-standards-and-frameworks.hipaa-breach-notices.card-plain": 2,
         "isc-regulations-standards-and-frameworks.hipaa-breach-notices.card-example": 1,
         "isc-regulations-standards-and-frameworks.hipaa-breach-notices.card-matters": 1
       }
@@ -770,9 +770,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-regulations-standards-and-frameworks.hipaa-accounting-of-disclosures.card-example.v1",
+          "id": "isc-regulations-standards-and-frameworks.hipaa-accounting-of-disclosures.card-example.v2",
           "preset": "card-example",
-          "text": "Diaz asks Kodiak Clinic for an accounting. In the past six years, the clinic sent Diaz's information to:\n\n- an insurer, to be paid;\n- a physical therapist, for treatment;\n- a researcher, after Diaz signed an authorization;\n- a court, in answer to a court order;\n- a stranger, when a fax went to the wrong number.\n\nThe accounting lists **two**: the court order and the misdirected fax. The first three are left out, because each was for treatment or payment or was authorized by Diaz.\n\nLeaving out the fax because it is embarrassing would defeat the purpose. A disclosure that the rule didn't permit is just what Diaz has no other way of finding out.",
+          "text": "Diaz asks Kodiak Clinic for an accounting. Over six years, the clinic sent Diaz's information to an insurer for payment, a therapist for treatment, a researcher with Diaz's authorization, a court under an order, and a stranger by misdirected fax. Only the **court order and the misdirected fax** are listed.",
           "followups": [
             "Would the fax need a breach notice as well?",
             "What if the court order was ten years ago?",
@@ -796,7 +796,7 @@
       ],
       "versions": {
         "isc-regulations-standards-and-frameworks.hipaa-accounting-of-disclosures.card-plain": 1,
-        "isc-regulations-standards-and-frameworks.hipaa-accounting-of-disclosures.card-example": 1,
+        "isc-regulations-standards-and-frameworks.hipaa-accounting-of-disclosures.card-example": 2,
         "isc-regulations-standards-and-frameworks.hipaa-accounting-of-disclosures.card-matters": 1
       }
     },
@@ -817,9 +817,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-regulations-standards-and-frameworks.hipaa-breach-presumption.card-example.v1",
+          "id": "isc-regulations-standards-and-frameworks.hipaa-breach-presumption.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Clinic has two mishaps.\n\n**A fax** with one patient's lab result goes to the wrong doctor's office. That office is bound by HIPAA itself, calls within minutes, and confirms in writing that the page was shredded. The recipient is trustworthy, and the risk has been dealt with. The clinic may well be able to show a **low probability** of compromise, and it keeps the assessment on file.\n\n**A laptop** with 2,000 names and diagnoses, unencrypted, is stolen from a car. The data is sensitive and identifies people, the recipient is a thief, and nothing has been recovered. Nobody can prove that the thief looked, but that doesn't help. The clinic can't overcome the presumption, so it gives notice.",
+          "text": "A fax with one lab result reaches the wrong doctor's office, which is bound by HIPAA and confirms it shredded the page. Bear Clinic can likely show a **low probability** of compromise. An unencrypted laptop with 2,000 diagnoses is stolen and not recovered. The clinic cannot overcome the presumption, so it gives notice.",
           "followups": [
             "What if the laptop comes back a week later?",
             "Would encryption have changed the second case?",
@@ -843,7 +843,7 @@
       ],
       "versions": {
         "isc-regulations-standards-and-frameworks.hipaa-breach-presumption.card-plain": 1,
-        "isc-regulations-standards-and-frameworks.hipaa-breach-presumption.card-example": 1,
+        "isc-regulations-standards-and-frameworks.hipaa-breach-presumption.card-example": 2,
         "isc-regulations-standards-and-frameworks.hipaa-breach-presumption.card-matters": 1
       }
     },
@@ -864,9 +864,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-regulations-standards-and-frameworks.hipaa-breach-exceptions.card-example.v1",
+          "id": "isc-regulations-standards-and-frameworks.hipaa-breach-exceptions.card-example.v2",
           "preset": "card-example",
-          "text": "Three people at Polar Clinic open a record that they didn't need.\n\n- **A billing clerk** types one digit wrong, sees the wrong patient, and closes the page at once. An honest slip on the job that goes no further: **not a breach**.\n- **A nurse** sends a patient's chart to a doctor in the clinic who treats someone with the same name. The doctor is authorized to see such records, tells the nurse, and deletes it: **not a breach**.\n- **A receptionist** looks up a neighbor out of curiosity and tells nobody. This was deliberate and had nothing to do with the job. **No exception applies**, so it is presumed to be a breach.\n\n\"It went no further\" is true of all three. Only the first two were innocent.",
+          "text": "At Polar Clinic, a billing clerk opens the wrong patient by mistake and closes it: **not a breach**. A nurse sends a chart to the wrong doctor in the clinic, who is authorized and deletes it: **not a breach**. A receptionist snoops on a neighbor out of curiosity: no exception, so it is **presumed a breach**.",
           "followups": [
             "What must the clinic do about the receptionist?",
             "What if the billing clerk mentioned it at dinner?",
@@ -890,7 +890,7 @@
       ],
       "versions": {
         "isc-regulations-standards-and-frameworks.hipaa-breach-exceptions.card-plain": 1,
-        "isc-regulations-standards-and-frameworks.hipaa-breach-exceptions.card-example": 1,
+        "isc-regulations-standards-and-frameworks.hipaa-breach-exceptions.card-example": 2,
         "isc-regulations-standards-and-frameworks.hipaa-breach-exceptions.card-matters": 1
       }
     },
@@ -911,9 +911,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-regulations-standards-and-frameworks.hipaa-cloud-provider-breach.card-example.v1",
+          "id": "isc-regulations-standards-and-frameworks.hipaa-cloud-provider-breach.card-example.v2",
           "preset": "card-example",
-          "text": "Den Cloud stores records for Polar Health Plan. On August 1, Den discovers that a file on 700 members was copied.\n\n- **Den** must tell **Polar** without unreasonable delay, and by September 30 at the latest, 60 days after August 1.\n- **Polar** then tells the 700 members and, since 500 or more are affected, HHS at the same time. If more than 500 of them live in one state, it tells the media there as well.\n\nDen doesn't write to the members or to HHS on its own account. And it can't sit on the news until the last day because the letter of the rule seems to allow it: \"without unreasonable delay\" comes first, and 60 days is only the outer limit.",
+          "text": "On August 1, Den Cloud discovers that files on 700 Polar Health Plan members were copied. **Den** must tell **Polar** without unreasonable delay, and within 60 days of August 1. **Polar** then tells the members and, as 500 or more are affected, HHS. It also tells the media if more than 500 live in one state.",
           "followups": [
             "What information should Den give Polar?",
             "What if Den had never signed an agreement?",
@@ -937,7 +937,7 @@
       ],
       "versions": {
         "isc-regulations-standards-and-frameworks.hipaa-cloud-provider-breach.card-plain": 1,
-        "isc-regulations-standards-and-frameworks.hipaa-cloud-provider-breach.card-example": 1,
+        "isc-regulations-standards-and-frameworks.hipaa-cloud-provider-breach.card-example": 2,
         "isc-regulations-standards-and-frameworks.hipaa-cloud-provider-breach.card-matters": 1
       }
     },
@@ -958,9 +958,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-regulations-standards-and-frameworks.gdpr-scope.card-example.v1",
+          "id": "isc-regulations-standards-and-frameworks.gdpr-scope.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Toys sells from Ohio. Its site is in English, shows prices in dollars, and ships only within the United States. Someone in Berlin browses it one evening. The GDPR **doesn't apply**: the site can be seen from Germany, but it offers nothing there.\n\nThe next year Cub adds a German version, prices in euros, and delivery to German addresses. Now it is offering goods to people in the EU, and the GDPR **applies** to its handling of those customers' data, though it still has no office outside Ohio.\n\nA design studio in Dublin that keeps all its files on servers in Canada is covered as well, through the other door: it is established in the EU.",
+          "text": "Cub Toys in Ohio sells in dollars and ships only in the United States. A Berlin visitor browsing does **not** bring in the GDPR. If Cub adds a German version, euro prices, and German delivery, it offers goods to people in the EU, so the GDPR **applies**, with no EU office needed.",
           "followups": [
             "Would Cub need a representative in the EU?",
             "Does the law cover Cub's Ohio customers too?",
@@ -984,7 +984,7 @@
       ],
       "versions": {
         "isc-regulations-standards-and-frameworks.gdpr-scope.card-plain": 1,
-        "isc-regulations-standards-and-frameworks.gdpr-scope.card-example": 1,
+        "isc-regulations-standards-and-frameworks.gdpr-scope.card-example": 2,
         "isc-regulations-standards-and-frameworks.gdpr-scope.card-matters": 1
       }
     },
@@ -1099,9 +1099,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-regulations-standards-and-frameworks.gdpr-special-categories.card-example.v1",
+          "id": "isc-regulations-standards-and-frameworks.gdpr-special-categories.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co. runs a warehouse in Ireland, and its HR team lists what it holds on workers.\n\n- Names, home addresses, and pay: **ordinary** personal data. It still has to be protected, but there is nothing special about it in this sense.\n- Fingerprint scans that identify workers at the time clock: **biometric**, so a special category.\n- A note that a worker is off for a week in order to observe a religious festival: it reveals **religious belief**, so a special category, though it looks like a calendar entry.\n\nPay feels like the most private item on the list, and it isn't a special category. The calendar note is. Kodiak could avoid the fingerprints altogether by using badges.",
+          "text": "Kodiak Co.'s Irish HR team holds names, addresses, and pay: **ordinary** personal data, still protected. Fingerprint scans at the time clock are **biometric**, a special category. A note that a worker is off for a religious festival reveals **religious belief**, also special. Pay is not, however private it feels.",
           "followups": [
             "How should Kodiak record the absence instead?",
             "Which principle favors badges over fingerprints?",
@@ -1125,7 +1125,7 @@
       ],
       "versions": {
         "isc-regulations-standards-and-frameworks.gdpr-special-categories.card-plain": 1,
-        "isc-regulations-standards-and-frameworks.gdpr-special-categories.card-example": 1,
+        "isc-regulations-standards-and-frameworks.gdpr-special-categories.card-example": 2,
         "isc-regulations-standards-and-frameworks.gdpr-special-categories.card-matters": 1
       }
     },
@@ -1146,9 +1146,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-regulations-standards-and-frameworks.gdpr-six-principles.card-example.v1",
+          "id": "isc-regulations-standards-and-frameworks.gdpr-six-principles.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc.'s Dublin shop runs a prize draw. The form asks for an email address, a date of birth, and household income, \"to contact the winner\".\n\n- An email address is enough to contact a winner. The birth date and income break **data minimization**.\n- After the draw, marketing adds all the entrants to its newsletter. They gave their details for a prize, so this breaks **purpose limitation**.\n- Two years later the entries are still on file, with nobody left to contact: **storage limitation**.\n\nThe list was never hacked, and only four trusted people can open it. So **integrity and confidentiality** is in good order, and Polar has broken three principles all the same.",
+          "text": "Polar Inc.'s Dublin prize draw asks for email, birth date, and income \"to contact the winner\".\n\n- Email is enough, so the rest breaks **data minimization**.\n- Adding entrants to a newsletter breaks **purpose limitation**.\n- Keeping entries two years later breaks **storage limitation**.\n\nGood security does not fix any of these.",
           "followups": [
             "What should the form have asked for?",
             "How could Polar have built a newsletter list properly?",
@@ -1172,7 +1172,7 @@
       ],
       "versions": {
         "isc-regulations-standards-and-frameworks.gdpr-six-principles.card-plain": 1,
-        "isc-regulations-standards-and-frameworks.gdpr-six-principles.card-example": 1,
+        "isc-regulations-standards-and-frameworks.gdpr-six-principles.card-example": 2,
         "isc-regulations-standards-and-frameworks.gdpr-six-principles.card-matters": 1
       }
     },
@@ -1193,9 +1193,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-regulations-standards-and-frameworks.gdpr-principle-scenarios.card-example.v1",
+          "id": "isc-regulations-standards-and-frameworks.gdpr-principle-scenarios.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Hotels in Lisbon has three habits.\n\n- Its booking page won't let guests finish until they give their employer's name. A room can be booked without that: **data minimization**.\n- Guests give a mobile number so that the hotel can reach them about their stay. The hotel passes the numbers to a car rental firm for its offers: **purpose limitation**.\n- It keeps former guests' passport details for years after the last reason for holding them has passed: **storage limitation**.\n\nNow a harder one: the hotel deletes nothing, and a guest's old address is used for a bill. The address is *wrong*, so this time it is **accuracy**, although a tidy deletion policy would have helped as well.",
+          "text": "Cub Hotels in Lisbon has three habits.\n\n- Its booking form requires an employer's name, which a booking doesn't need: **data minimization**.\n- It gives guests' phone numbers, collected for stay updates, to a car rental firm: **purpose limitation**.\n- It keeps passport details years after they are needed: **storage limitation**.",
           "followups": [
             "How long may the hotel keep a guest's bill?",
             "What would make sharing the numbers lawful?",
@@ -1219,7 +1219,7 @@
       ],
       "versions": {
         "isc-regulations-standards-and-frameworks.gdpr-principle-scenarios.card-plain": 1,
-        "isc-regulations-standards-and-frameworks.gdpr-principle-scenarios.card-example": 1,
+        "isc-regulations-standards-and-frameworks.gdpr-principle-scenarios.card-example": 2,
         "isc-regulations-standards-and-frameworks.gdpr-principle-scenarios.card-matters": 1
       }
     },
@@ -1334,9 +1334,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-regulations-standards-and-frameworks.gdpr-controller-vs-processor.card-example.v1",
+          "id": "isc-regulations-standards-and-frameworks.gdpr-controller-vs-processor.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co.'s Dublin office sends its staff records to Den Payroll, which calculates the pay each month.\n\nKodiak decided to hold the data and what it is for, so it is the **controller**. Den follows its instructions: a **processor**. Den's servers, software, and staff do all the actual work, and that changes nothing.\n\nThen Den notices that it holds salary data for 300 employers, and uses it to build and sell a pay survey. No client asked for that. For the survey, Den has chosen its own purpose, so it is treated as a **controller** and needs its own lawful basis. Kodiak has a complaint as well, because Den went beyond its instructions.",
+          "text": "Kodiak Co. sends staff records to Den Payroll to calculate pay. Kodiak decides why the data is held, so it is the **controller**, and Den, which follows instructions, is the **processor**. If Den uses salary data to build and sell a pay survey, it chose its own purpose, so it is a **controller** for that.",
           "followups": [
             "What should Kodiak do about the survey?",
             "What is Den for its own employees' records?",
@@ -1360,7 +1360,7 @@
       ],
       "versions": {
         "isc-regulations-standards-and-frameworks.gdpr-controller-vs-processor.card-plain": 1,
-        "isc-regulations-standards-and-frameworks.gdpr-controller-vs-processor.card-example": 1,
+        "isc-regulations-standards-and-frameworks.gdpr-controller-vs-processor.card-example": 2,
         "isc-regulations-standards-and-frameworks.gdpr-controller-vs-processor.card-matters": 1
       }
     },
@@ -1381,9 +1381,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-regulations-standards-and-frameworks.gdpr-pseudonymized-data.card-example.v1",
+          "id": "isc-regulations-standards-and-frameworks.gdpr-pseudonymized-data.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Research in Brussels studies sleep. Each volunteer's file is labeled P-001, P-002, and so on, and the list that links codes to names is on a separate, locked system.\n\nA manager says, \"These files are anonymous, so we can keep them forever and send them to anyone.\" **Not so.** P-014 can be turned back into Lee by looking at the list. The files are still personal data, and since they concern health, they are a special category as well.\n\nSo Lee can still ask to see the data, Panda still needs a reason to keep it, and a leak must still be assessed. What the coding does buy is that a stolen file, without the list, tells the thief very little about Lee.",
+          "text": "Panda Research labels sleep-study files P-001 and so on, and keeps the list of names on a separate locked system. A manager calls the files anonymous. **Not so:** the list turns P-014 back into Lee. The files remain personal data, and since they concern health, a special category.",
           "followups": [
             "What if the thief got the list too?",
             "How does this compare with HIPAA's de-identified data?",
@@ -1407,7 +1407,7 @@
       ],
       "versions": {
         "isc-regulations-standards-and-frameworks.gdpr-pseudonymized-data.card-plain": 1,
-        "isc-regulations-standards-and-frameworks.gdpr-pseudonymized-data.card-example": 1,
+        "isc-regulations-standards-and-frameworks.gdpr-pseudonymized-data.card-example": 2,
         "isc-regulations-standards-and-frameworks.gdpr-pseudonymized-data.card-matters": 1
       }
     },
@@ -1428,9 +1428,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-regulations-standards-and-frameworks.gdpr-by-design-and-default.card-example.v1",
+          "id": "isc-regulations-standards-and-frameworks.gdpr-by-design-and-default.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co. builds a cycling app for users in the Netherlands.\n\n**By design:** before any code is written, the team decides that routes will be stored under a code instead of a name, and deleted after a year. Deletion is part of the system, not something to be added when somebody complains.\n\n**By default:** a new user's rides are visible only to that user. Sharing them with friends or with everyone is possible, but the user has to switch it on.\n\nSuppose Cub kept the first and dropped the second, so that every ride was public until the user changed it. The app would be well built, and it would still tell the whole world where each new user lives.",
+          "text": "Cub Co. builds a cycling app for Dutch users. **By design:** before coding, the team decides to store routes under a code instead of a name and delete them after a year. **By default:** new users' rides are visible only to them. Sharing is a setting they must switch on.",
           "followups": [
             "Which principle does the one-year deletion serve?",
             "What if most users want to share?",
@@ -1454,7 +1454,7 @@
       ],
       "versions": {
         "isc-regulations-standards-and-frameworks.gdpr-by-design-and-default.card-plain": 1,
-        "isc-regulations-standards-and-frameworks.gdpr-by-design-and-default.card-example": 1,
+        "isc-regulations-standards-and-frameworks.gdpr-by-design-and-default.card-example": 2,
         "isc-regulations-standards-and-frameworks.gdpr-by-design-and-default.card-matters": 1
       }
     },
@@ -1522,9 +1522,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-regulations-standards-and-frameworks.gdpr-second-processor.card-example.v1",
+          "id": "isc-regulations-standards-and-frameworks.gdpr-second-processor.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Inc., in Lyon, hires Ursa Mail to send its customer letters. The contract gives Ursa *general* written permission to use other processors.\n\nIn May, Ursa plans to have the letters printed by Cub Print. It must tell Panda **before** the change, so that Panda can object, and it must hold Cub to the same data protection duties by contract. Panda has no objection.\n\nIn June, Cub loses a disk with 4,000 addresses. Panda looks to **Ursa**, which is fully liable to it for Cub's failure, and Ursa can take it up with Cub.\n\nIf Ursa's contract had given no permission at all, using Cub would have been a violation even if nothing was ever lost.",
+          "text": "Panda Inc. gives Ursa Mail *general* written authorization to use other processors. Ursa plans to use Cub Print, so it first tells Panda, which may object, and binds Cub by contract to the same duties. When Cub later loses a disk of addresses, **Ursa** remains fully liable to Panda.",
           "followups": [
             "Who tells the authority about the lost disk?",
             "What would specific permission look like?",
@@ -1548,7 +1548,7 @@
       ],
       "versions": {
         "isc-regulations-standards-and-frameworks.gdpr-second-processor.card-plain": 1,
-        "isc-regulations-standards-and-frameworks.gdpr-second-processor.card-example": 1,
+        "isc-regulations-standards-and-frameworks.gdpr-second-processor.card-example": 2,
         "isc-regulations-standards-and-frameworks.gdpr-second-processor.card-matters": 1
       }
     },
@@ -1698,9 +1698,9 @@
       "hash": "af6a70333de4",
       "answers": [
         {
-          "id": "isc-regulations-standards-and-frameworks.pci-who-must-comply.card-plain.v1",
+          "id": "isc-regulations-standards-and-frameworks.pci-who-must-comply.card-plain.v2",
           "preset": "card-plain",
-          "text": "Two circles. The first is everyone who *touches* card data: the shop that takes it, the company that passes it on, and the bank that issued the card. Size makes no difference. A flower stall with a card reader is inside.\n\nThe second circle surprises people. It takes in systems that never see a card number but could *open the way* to one. If the office printer sits on the same network as the cash register, a burglar who gets into the printer is already in the building. So the question about any system isn't only \"Does it hold card data?\" but \"Could it be used to get there?\"",
+          "text": "Anyone who stores, processes, or transmits card data is in, whatever their size, including a flower stall with a card reader. So are systems that never hold a card number but could open a way to one. A printer on the cash register's network is an example.",
           "followups": [
             "How can a company shrink the second circle?",
             "What exactly is account data?",
@@ -1735,7 +1735,7 @@
         }
       ],
       "versions": {
-        "isc-regulations-standards-and-frameworks.pci-who-must-comply.card-plain": 1,
+        "isc-regulations-standards-and-frameworks.pci-who-must-comply.card-plain": 2,
         "isc-regulations-standards-and-frameworks.pci-who-must-comply.card-example": 1,
         "isc-regulations-standards-and-frameworks.pci-who-must-comply.card-matters": 1
       }
@@ -1804,9 +1804,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-regulations-standards-and-frameworks.pci-network-segmentation.card-example.v1",
+          "id": "isc-regulations-standards-and-frameworks.pci-network-segmentation.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries' store has 3 card terminals, 1 payment server, 60 office computers, and a guest Wi-Fi network, all on one flat network. **Everything is in scope**: all 64 machines, and the Wi-Fi as well.\n\nPanda installs a firewall and moves the 3 terminals and the payment server into a segment of their own that nothing else can reach. Now 4 machines are in scope, along with the firewall that keeps the others out.\n\nThen somebody opens a path \"just for a day\", so that an office computer can print a payment report, and forgets to close it. That computer is back in scope, and so is whatever can get at the card systems through it.",
+          "text": "Panda Industries' store has 3 terminals, 1 payment server, 60 office computers, and guest Wi-Fi on one flat network, so **everything is in scope**. Firewalling the terminals and server into their own segment puts only those 4 machines, plus the firewall, in scope. A forgotten path to an office computer brings it back in.",
           "followups": [
             "How would Panda notice the forgotten path?",
             "Does segmentation reduce the 12 requirements?",
@@ -1830,7 +1830,7 @@
       ],
       "versions": {
         "isc-regulations-standards-and-frameworks.pci-network-segmentation.card-plain": 1,
-        "isc-regulations-standards-and-frameworks.pci-network-segmentation.card-example": 1,
+        "isc-regulations-standards-and-frameworks.pci-network-segmentation.card-example": 2,
         "isc-regulations-standards-and-frameworks.pci-network-segmentation.card-matters": 1
       }
     },
@@ -1851,9 +1851,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-regulations-standards-and-frameworks.pci-six-goals.card-example.v1",
+          "id": "isc-regulations-standards-and-frameworks.pci-six-goals.card-example.v2",
           "preset": "card-example",
-          "text": "Follow a thief through Grizzly Inc.'s web shop, and see which goal should have stopped each step.\n\n1. The router still has the password it was sold with: **secure network and systems**.\n2. A server hasn't been patched for a year, and the thief gets in: **vulnerability management**.\n3. An ordinary clerk's account can open everything: **access control**.\n4. The card file is stored in readable form: **protect account data**.\n5. The copying goes on for three weeks, and no one looks at the logs: **monitor and test**.\n6. When it is noticed, nobody knows whom to call: **security policy**, which includes the plan for an incident.\n\nAny one of the first four might have ended it. The fifth would have shortened it.",
+          "text": "A thief attacks Grizzly Inc.'s web shop. A default router password breaks **secure network and systems**. An unpatched server breaks **vulnerability management**. A clerk's account that opens everything breaks **access control**. Readable card files break **protect account data**. Unread logs break **monitor and test**, and no one to call breaks the **security policy**.",
           "followups": [
             "Which specific requirement matches each step?",
             "What should the incident plan include?",
@@ -1877,7 +1877,7 @@
       ],
       "versions": {
         "isc-regulations-standards-and-frameworks.pci-six-goals.card-plain": 1,
-        "isc-regulations-standards-and-frameworks.pci-six-goals.card-example": 1,
+        "isc-regulations-standards-and-frameworks.pci-six-goals.card-example": 2,
         "isc-regulations-standards-and-frameworks.pci-six-goals.card-matters": 1
       }
     },
@@ -1898,9 +1898,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-regulations-standards-and-frameworks.pci-requirements-1-to-6.card-example.v1",
+          "id": "isc-regulations-standards-and-frameworks.pci-requirements-1-to-6.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Outfitters' assessor finds four things in the web shop.\n\n- Card numbers are encrypted in the database, but the shop sends them to the processor over the internet with weak, outdated encryption: **Requirement 4**. The stored data is fine, so it isn't 3.\n- The shop's software has a known flaw, and the repair has been available for eight months: **Requirement 6**.\n- Two servers have no protection against malware: **Requirement 5**.\n- A firewall rule lets any computer on the internet reach the database: **Requirement 1**.\n\nA common mistake is to file the missing repair under 5, since both concern attacks. Requirement 5 is about harmful software getting in. Requirement 6 is about flaws in your own.",
+          "text": "Kodiak Outfitters' web shop sends card numbers over the internet with weak encryption: **Requirement 4**. A software flaw with an available patch goes unfixed: **Requirement 6**, which covers flaws in your own systems. Two servers lack malware protection: **Requirement 5**. A firewall rule exposes the database to the internet: **Requirement 1**.",
           "followups": [
             "What would break Requirement 2?",
             "What if the database held verification codes?",
@@ -1924,7 +1924,7 @@
       ],
       "versions": {
         "isc-regulations-standards-and-frameworks.pci-requirements-1-to-6.card-plain": 1,
-        "isc-regulations-standards-and-frameworks.pci-requirements-1-to-6.card-example": 1,
+        "isc-regulations-standards-and-frameworks.pci-requirements-1-to-6.card-example": 2,
         "isc-regulations-standards-and-frameworks.pci-requirements-1-to-6.card-matters": 1
       }
     },
@@ -1945,9 +1945,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-regulations-standards-and-frameworks.pci-requirements-7-to-12.card-example.v1",
+          "id": "isc-regulations-standards-and-frameworks.pci-requirements-7-to-12.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co.'s assessor visits a store and writes four notes.\n\n- A delivery driver waits alone in the room where the payment server stands: **Requirement 9**, physical access.\n- The system records every login, but the last review of the records was in March: **Requirement 10**, which means monitoring as well as logging.\n- Nobody has checked the network for weaknesses since the store opened: **Requirement 11**.\n- Asked what to do if a terminal has been tampered with, the manager says, \"Call someone, I suppose\": **Requirement 12**, because there is no plan that staff know.\n\nThe second is the subtle one. Bear Co. has the logs, and so thought that it had met the requirement.",
+          "text": "At Bear Co.'s store, a driver waits alone beside the payment server: **Requirement 9**, physical access. Logins are recorded but unreviewed since March: **Requirement 10**, since logs must also be monitored. Nobody has tested the network since opening: **Requirement 11**. Staff have no plan for a tampered terminal: **Requirement 12**.",
           "followups": [
             "How often should logs be reviewed?",
             "What if the driver had been escorted?",
@@ -1971,7 +1971,7 @@
       ],
       "versions": {
         "isc-regulations-standards-and-frameworks.pci-requirements-7-to-12.card-plain": 1,
-        "isc-regulations-standards-and-frameworks.pci-requirements-7-to-12.card-example": 1,
+        "isc-regulations-standards-and-frameworks.pci-requirements-7-to-12.card-example": 2,
         "isc-regulations-standards-and-frameworks.pci-requirements-7-to-12.card-matters": 1
       }
     },
@@ -1992,9 +1992,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-regulations-standards-and-frameworks.pci-access-requirements.card-example.v1",
+          "id": "isc-regulations-standards-and-frameworks.pci-access-requirements.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co. has a call center with 50 agents.\n\n- Each agent has a personal login with a second factor. **Requirement 8 is met.**\n- The screen shows all 50 of them each customer's full card number, though they need only the last four digits to confirm an order. **Requirement 7 is broken.**\n- Old order forms with card numbers written on them are kept in an open closet next to the kitchen. **Requirement 9 is broken.**\n\nKoala's manager protests that the logins are excellent. They are, and they answer a different question. A thief among the agents wouldn't need to fool the login at all: the number is on the screen, and the form is by the coffee machine.",
+          "text": "Koala Co.'s call center gives each agent a personal login with a second factor, so **Requirement 8** is met. All 50 screens show full card numbers, though agents need only the last four digits, which breaks **Requirement 7**. Old order forms with card numbers sit in an open closet, which breaks **Requirement 9**.",
           "followups": [
             "How should Koala fix the screen?",
             "What should happen to the old forms?",
@@ -2018,7 +2018,7 @@
       ],
       "versions": {
         "isc-regulations-standards-and-frameworks.pci-access-requirements.card-plain": 1,
-        "isc-regulations-standards-and-frameworks.pci-access-requirements.card-example": 1,
+        "isc-regulations-standards-and-frameworks.pci-access-requirements.card-example": 2,
         "isc-regulations-standards-and-frameworks.pci-access-requirements.card-matters": 1
       }
     },
@@ -2039,9 +2039,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-regulations-standards-and-frameworks.pci-customized-vs-compensating.card-example.v1",
+          "id": "isc-regulations-standards-and-frameworks.pci-customized-vs-compensating.card-example.v2",
           "preset": "card-example",
-          "text": "**Polar Inc.** has a strong security team. For one requirement, it designs its own control, shows that it meets the stated objective, and performs a targeted risk analysis. The assessor works out how to test it. Nothing stopped Polar from doing it the standard way: this is the **customized approach**.\n\n**Cub Co.** has an old warehouse terminal that can't run anti-malware software. The vendor confirms this in writing. Cub documents the constraint, isolates the terminal, lets only approved programs run on it, and checks its activity every day. This is a **compensating control**, recorded on a worksheet.\n\nIf Cub's reason had been \"we didn't get around to it\", there would be no constraint, and so no compensating control.",
+          "text": "**Polar Inc.** designs its own control to meet a requirement's objective, with a targeted risk analysis: the **customized approach**, by choice. **Cub Co.** has an old terminal that cannot run anti-malware, confirmed by the vendor. It documents the constraint, isolates the terminal, and monitors it daily: a **compensating control**.",
           "followups": [
             "Why must the control go beyond other requirements?",
             "What is a targeted risk analysis?",
@@ -2065,7 +2065,7 @@
       ],
       "versions": {
         "isc-regulations-standards-and-frameworks.pci-customized-vs-compensating.card-plain": 1,
-        "isc-regulations-standards-and-frameworks.pci-customized-vs-compensating.card-example": 1,
+        "isc-regulations-standards-and-frameworks.pci-customized-vs-compensating.card-example": 2,
         "isc-regulations-standards-and-frameworks.pci-customized-vs-compensating.card-matters": 1
       }
     },
@@ -2086,9 +2086,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-regulations-standards-and-frameworks.pci-service-providers.card-example.v1",
+          "id": "isc-regulations-standards-and-frameworks.pci-service-providers.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co. moves its online checkout to Den Pay, which shows a clean compliance report. \"That's PCI taken care of,\" says the owner.\n\nEighteen months later the bank asks some questions.\n\n- *Is Den still compliant?* Nobody has looked since the contract was signed. The check is due at least every 12 months.\n- *Who patches the web page that leads to the checkout?* Den thought that Cub did. Cub thought that Den did. Nothing says which.\n- *What about the card terminals in Cub's store?* Den has nothing to do with them, and nobody has assessed them.\n\nDen did its part well. **Cub isn't compliant**, on account of the three things that were Cub's to do.",
+          "text": "Cub Co. moves checkout to Den Pay, which shows a clean compliance report, and assumes PCI is handled. Cub never rechecks Den's status (due at least every 12 months), never says who patches the page leading to checkout, and never assesses its store terminals. Den may comply, but **Cub does not**.",
           "followups": [
             "What should the written agreement say?",
             "How would Cub divide up the requirements?",
@@ -2112,7 +2112,7 @@
       ],
       "versions": {
         "isc-regulations-standards-and-frameworks.pci-service-providers.card-plain": 1,
-        "isc-regulations-standards-and-frameworks.pci-service-providers.card-example": 1,
+        "isc-regulations-standards-and-frameworks.pci-service-providers.card-example": 2,
         "isc-regulations-standards-and-frameworks.pci-service-providers.card-matters": 1
       }
     },
@@ -2133,9 +2133,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-regulations-standards-and-frameworks.pci-findings-by-requirement.card-example.v1",
+          "id": "isc-regulations-standards-and-frameworks.pci-findings-by-requirement.card-example.v2",
           "preset": "card-example",
-          "text": "Three more findings, this time at Grizzly Inc.:\n\n- The payment server was delivered with a file-sharing service switched on. No one uses it, and no one turned it off: **Requirement 2**. A secure setup removes what isn't needed.\n- Ten people have access to the card database, and for six of them nobody can say why: **Requirement 7**, need to know.\n- An employee who left in April can still log in with a personal account: **Requirement 8**, because managing accounts includes closing them.\n\nThe last two are both about access, and they are easy to swap. Ask whether the person *should* have the access as a matter of their job (7), or whether the *account* is being handled properly (8).",
+          "text": "At Grizzly Inc., a server arrives with an unused file-sharing service left on: **Requirement 2**, secure configuration. Six people have card database access nobody can explain: **Requirement 7**, business need to know. A departed employee's account still works: **Requirement 8**, since managing accounts includes closing them.",
           "followups": [
             "What would make one of these Requirement 9?",
             "How would Grizzly find other unused services?",
@@ -2159,7 +2159,7 @@
       ],
       "versions": {
         "isc-regulations-standards-and-frameworks.pci-findings-by-requirement.card-plain": 1,
-        "isc-regulations-standards-and-frameworks.pci-findings-by-requirement.card-example": 1,
+        "isc-regulations-standards-and-frameworks.pci-findings-by-requirement.card-example": 2,
         "isc-regulations-standards-and-frameworks.pci-findings-by-requirement.card-matters": 1
       }
     },
@@ -2180,9 +2180,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-regulations-standards-and-frameworks.one-vendor-three-labels.card-example.v1",
+          "id": "isc-regulations-standards-and-frameworks.one-vendor-three-labels.card-example.v2",
           "preset": "card-example",
-          "text": "Not every vendor wears all three labels. Panda Dental, in Ohio, bills insurers electronically, takes credit cards, and has no patients in Europe. Den Cloud hosts its patient records and its payment page.\n\n- **HIPAA:** Den stores patient records for a covered provider, so it is a **business associate**.\n- **PCI DSS:** Den handles card payments for a merchant, so it is a **service provider**.\n- **GDPR:** it doesn't apply to Panda, so Den isn't a **processor** here.\n\nNext year Panda starts online consultations for people in France, priced in euros. Now the third label applies as well, along with a third set of contract terms, although Den's servers and work are exactly what they were.",
+          "text": "Panda Dental in Ohio bills insurers electronically and takes cards, and Den Cloud hosts its records and payment page. Den is a HIPAA **business associate** and a PCI DSS **service provider**. GDPR does not apply yet. If Panda offers online consultations to people in France, Den also becomes a **processor**.",
           "followups": [
             "What would Panda be called under each source?",
             "What must the third contract contain?",
@@ -2206,7 +2206,7 @@
       ],
       "versions": {
         "isc-regulations-standards-and-frameworks.one-vendor-three-labels.card-plain": 1,
-        "isc-regulations-standards-and-frameworks.one-vendor-three-labels.card-example": 1,
+        "isc-regulations-standards-and-frameworks.one-vendor-three-labels.card-example": 2,
         "isc-regulations-standards-and-frameworks.one-vendor-three-labels.card-matters": 1
       }
     },
@@ -2227,9 +2227,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-regulations-standards-and-frameworks.breach-deadlines-compared.card-example.v1",
+          "id": "isc-regulations-standards-and-frameworks.breach-deadlines-compared.card-example.v2",
           "preset": "card-example",
-          "text": "On June 1 at 9:00 a.m., Koala Health discovers that a thief has copied 1,800 unencrypted patient records, 90 of them from its online patients in Ireland, along with card numbers.\n\n- **By June 4 at 9:00 a.m.:** the supervisory authority in Ireland, for the 90. Health data means high risk, so those 90 people are told as well, without undue delay.\n- **Straight away, under its incident plan:** the payment brands and the bank that processes its cards.\n- **By July 31 at the latest:** all 1,800 patients, because July 31 is 60 days after June 1. HHS is told at the same time (500 or more affected).\n\nIf Koala had planned around the 60 days alone, it would have missed the Irish deadline by eight weeks.",
+          "text": "On June 1, Koala Health finds that a thief copied 1,800 unencrypted patient records and card numbers. Ninety patients are in Ireland.\n\n- **GDPR:** tell the Irish authority by June 4, within 72 hours.\n- **PCI DSS:** notify the card brands and acquiring bank under the incident plan.\n- **HIPAA:** tell all patients, and HHS (500 or more), by July 31, 60 days later.",
           "followups": [
             "Would the media have to be told?",
             "What if the records had been encrypted?",
@@ -2253,7 +2253,7 @@
       ],
       "versions": {
         "isc-regulations-standards-and-frameworks.breach-deadlines-compared.card-plain": 1,
-        "isc-regulations-standards-and-frameworks.breach-deadlines-compared.card-example": 1,
+        "isc-regulations-standards-and-frameworks.breach-deadlines-compared.card-example": 2,
         "isc-regulations-standards-and-frameworks.breach-deadlines-compared.card-matters": 1
       }
     }

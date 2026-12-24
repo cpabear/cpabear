@@ -3,33 +3,33 @@
   "hash": "cc53a4280144",
   "answers": [
     {
-      "id": "MCQ-BAR-00704.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00704.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"A 90-day forward contract to sell euros at a fixed exchange rate.\" It is the only one of the four with all three characteristics of a derivative.\n\n**A 90-day forward contract to sell euros at a fixed exchange rate.** This is the answer. Its underlying is the euro exchange rate, applied to a notional amount of euros. It costs nothing to enter, and it can be settled net in cash or by delivering euros, a currency readily convertible to cash. Bear carries it at fair value, and unless Bear designates it as a hedge, every change goes to earnings.\n\n**A note receivable whose interest resets each quarter to SOFR.** Bear lends the full principal, which is a full initial investment, so the note itself is not a derivative. Nor does it hold an embedded derivative to separate: a variable interest rate is clearly and closely related to a debt host.\n\n**A purchase of 10,000 shares of Polar Co. common stock for cash.** The shares' value moves with a price, which makes them look like a derivative. But buying them outright means paying their full price, which fails the test of no or little initial net investment.\n\n**A contract to buy an office building at a fixed price in six months.** This fails the net settlement test. The contract cannot be settled net, and a building is not an asset readily convertible to cash, so settling by delivering the building does not count.\n\nEach wrong choice fails a test: the note and the shares fail the initial investment test, and the building contract fails net settlement.",
+      "text": "The answer is \"A 90-day forward contract to sell euros at a fixed exchange rate.\" Only it has all three features of a derivative.\n\n**A 90-day forward contract to sell euros at a fixed exchange rate.** This is the answer. It costs nothing to enter and can be settled net or by delivering euros.\n\n**A note receivable whose interest resets each quarter to SOFR.** Bear lends the full principal, so the note is not a derivative. The variable rate is clearly and closely related to the debt, so nothing is separated.\n\n**A purchase of 10,000 shares of Polar Co. common stock for cash.** Paying the full price fails the small initial investment test.\n\n**A contract to buy an office building at a fixed price in six months.** It fails net settlement: a building is not readily convertible to cash.",
       "followups": [
         "Would a futures contract on euros also be a derivative?",
         "When must an embedded derivative be separated from a note?",
         "What if the building contract allowed net cash settlement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00704.mcq-concept.v1",
+      "id": "MCQ-BAR-00704.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the definition of a derivative. A derivative is a contract whose value comes from something else, and ASC 815 pins that down with three characteristics. A contract is a derivative only if it has all three:\n\n1. **An underlying and a notional amount** (or a payment provision): the settlement depends on a rate, price, or index applied to a number of units or a dollar principal.\n2. **No or little initial net investment**: it costs nothing, or much less than buying the underlying itself would.\n3. **Net settlement**: it can be settled net in cash, through a market mechanism, or by delivering an asset readily convertible to cash.\n\nThe second test is what separates a derivative from simply owning the thing. A derivative gives exposure to a price without paying for the asset up front.\n\n| Contract | Test it fails |\n|---|---|\n| Euro forward | None: it is a derivative |\n| Note receivable at SOFR | No or little initial net investment: the principal is lent |\n| 10,000 Polar shares bought for cash | No or little initial net investment: the full price is paid |\n| Contract to buy a building | Net settlement: a building is not readily convertible to cash |\n\nOnly the forward is a derivative, so only it must be measured at fair value. Its changes go to earnings unless Bear designates it as a hedge. The note also clears the embedded derivative rules without separating anything, because a variable interest rate is clearly and closely related to a debt host. See [What Is a Derivative?](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#what-is-a-derivative).",
+      "text": "A derivative must have all three:\n\n1. **An underlying and a notional amount** (or payment provision), such as a rate or price applied to a number of units.\n2. **No or little initial net investment**, much less than buying the underlying.\n3. **Net settlement**: in cash, through a market, or by delivering an asset readily convertible to cash.\n\nThe second test separates a derivative from simply owning the thing. A derivative is carried at fair value, with changes in earnings unless it is designated as a hedge. See [What Is a Derivative?](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#what-is-a-derivative).",
       "followups": [
         "How would Bear account for the forward as a hedge?",
         "Why is a variable rate clearly and closely related to debt?",
         "What scope exceptions keep derivatives out of ASC 815?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00704.mcq-explain-choices": 1,
-    "MCQ-BAR-00704.mcq-concept": 1,
+    "MCQ-BAR-00704.mcq-explain-choices": 2,
+    "MCQ-BAR-00704.mcq-concept": 2,
     "MCQ-BAR-00704.mcq-remember": 1
   }
 }

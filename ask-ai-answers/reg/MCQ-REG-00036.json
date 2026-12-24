@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00036.mcq-concept.v1",
+      "id": "MCQ-REG-00036.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests which services the UAA reserves for licensees.\n\nIn plain English, the law does not reserve accounting work. It reserves the reports on a company's financial statements, along with the CPA title, to protect the public that relies on them.\n\nThe rule: only a licensee may issue a report on another entity's financial statements, such as an audit, review, or compilation report, and only a licensee (or a CPA practicing under the mobility privilege) may use the CPA title. Work that ends without such a report is open to anyone who avoids the title and any wording that suggests an audit, review, or compilation.\n\n| Taylor's project | Ends in a report on Panda's statements? | May Taylor do it? |\n|---|---|---|\n| Review, with a review report | Yes | No |\n| Audit for the bank | Yes | No |\n| Compilation, with a compilation report | Yes | No |\n| Bookkeeping and payroll records | No | Yes |\n\nA board can enforce these limits even against people it never licensed, such as Taylor, for example by asking a court for an injunction.\n\nSo of the four projects, Taylor may perform only the bookkeeping and payroll work. See [Who May Use the CPA Title](/reg/ethics-and-federal-tax-procedures/licensing-and-disciplinary-systems#who-may-use-the-cpa-title).",
+      "text": "The law does not reserve accounting work itself. It reserves the CPA title and reports on another entity's financial statements, because the public relies on them.\n\nOnly a licensee may issue an audit, review, or compilation report. Work without such a report is open to anyone who avoids the title and any wording that suggests an audit, review, or compilation.\n\nThree of Taylor's projects end in a report on Panda's financial statements. Bookkeeping and payroll do not. Taylor could even prepare the financial statements, as long as no report on them is issued. See [Who May Use the CPA Title](/reg/ethics-and-federal-tax-procedures/licensing-and-disciplinary-systems#who-may-use-the-cpa-title).",
       "followups": [
         "Can Taylor prepare financial statements without issuing a report?",
         "Is unlicensed use of the CPA title a crime?",
         "Are compilation services treated the same as attest services?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-REG-00036.mcq-explain-choices": 1,
-    "MCQ-REG-00036.mcq-concept": 1,
+    "MCQ-REG-00036.mcq-concept": 2,
     "MCQ-REG-00036.mcq-remember": 1
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00115.mcq-steps.v1",
+      "id": "MCQ-REG-00115.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Check for an agreed fee.** Bear and Dana never discussed one. Dana's request for 10% came after the sale, and Bear never agreed to it, so there is no agreed compensation.\n2. **Decide whether Dana worked for free.** She is a professional broker who earns her living on commissions, so she expected to be paid.\n3. **Measure the reasonable value of her services.** Brokers in the area customarily charge 6% on such sales: 6% × $200,000 = $12,000.\n4. **Add authorized expenses.** Bear authorized the advertising, so it must reimburse the $800.\n5. **Total.** $12,000 + $800 = $12,800.\n\nThe answer is $12,800.\n\nOn the exam, when a question gives both a customary rate and a rate one party asks for later, the customary rate usually measures reasonable value. Then check for expenses the principal authorized, which are owed on top.",
+      "text": "1. **Check for an agreed fee.** There was none. The 10% was only a later request.\n2. **Confirm she expected pay.** Dana is a professional broker.\n3. **Value her services.** The customary rate is 6% × $200,000 = $12,000.\n4. **Add authorized expenses.** The advertising was $800.\n5. **Total.** $12,000 + $800 = **$12,800**.",
       "followups": [
         "What if the customary commission had been 5%?",
         "What if the press had sold for $250,000?",
         "What if Bear had agreed to 10% before the sale?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-REG-00115.mcq-explain-choices": 1,
     "MCQ-REG-00115.mcq-concept": 1,
-    "MCQ-REG-00115.mcq-steps": 1
+    "MCQ-REG-00115.mcq-steps": 2
   }
 }

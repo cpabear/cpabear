@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00339.mcq-concept.v1",
+      "id": "MCQ-REG-00339.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the transition rule for domestic research costs paid in 2022 through 2024.\n\nIn those years, the law required domestic research and experimental expenditures to be capitalized and amortized over 5 years, starting at the midpoint of the year paid. Starting with tax years beginning after 2024, new §174A lets domestic research costs be deducted currently again. To bring the old costs in line, a taxpayer may deduct their unamortized balance in its first tax year beginning after 2024, or spread it over that year and the next.\n\nFor Bear:\n\n| Year | Computation | Deduction |\n|---|---|---:|\n| 2024 | $400,000 ÷ 5 × 1/2 | $40,000 |\n| 2025 | ($400,000 - $40,000) ÷ 2 | 180,000 |\n| 2026 | ($400,000 - $40,000) ÷ 2 | 180,000 |\n| Total | | $400,000 |\n\nThe midpoint start in 2024 is what makes the balance $360,000 rather than $320,000. And the two-year election is what makes the 2026 deduction $180,000 rather than $0.\n\nThe $250,000 of research Bear pays in 2026 falls under the new rule and is deducted currently, apart from this computation. Foreign research is different: it still must be amortized over 15 years from the midpoint of the year. See [Research and Experimental Expenditures](/reg/property-transactions/cost-recovery-depreciation-and-amortization#research-and-experimental-expenditures).",
+      "text": "Domestic research costs paid in 2022 through 2024 had to be amortized over 5 years, starting at the midpoint of the year. For tax years beginning after 2024, §174A allows current deduction. A taxpayer may deduct the old unamortized balance in its first such year, or spread it over that year and the next.\n\nBear deducted $400,000 ÷ 5 × 1/2 = $40,000 in 2024, leaving $360,000. It chose two years, so 2025 and 2026 each get $180,000. The new 2026 research is deducted separately.\n\nSee [Research and Experimental Expenditures](/reg/property-transactions/cost-recovery-depreciation-and-amortization#research-and-experimental-expenditures).",
       "followups": [
         "Can Bear elect to amortize its 2026 domestic costs?",
         "What will Bear deduct in 2027 for the 2024 costs?",
         "Does software development fall under these research rules?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00339.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00339.mcq-explain-choices": 1,
-    "MCQ-REG-00339.mcq-concept": 1,
+    "MCQ-REG-00339.mcq-concept": 2,
     "MCQ-REG-00339.mcq-steps": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "40bea867f6f3",
   "answers": [
     {
-      "id": "MCQ-AUD-01077.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01077.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that it is an annual report, so the letter and statistics are other information. A document is an annual report because of what it does, not what it is called or why it is issued: it is prepared each year to tell owners or similar stakeholders about the entity's operations and its financial results and position, and it contains, accompanies, or incorporates by reference the audited financial statements and the auditor's report.\n\n**It is not an annual report, because it is not titled as one.** The title does not decide the question. \"Our Year in Review\" is published every year, reports to donors on Bruin's programs and finances, and contains the audited statements and the auditor's report, so it meets the description whatever it is called.\n\n**It is not an annual report, because no law requires Bruin to issue it.** An annual report may be prepared because of law, regulation, or custom. A document Bruin publishes by its own choice qualifies just the same.\n\n**It is an annual report, so the letter and statistics are other information.** This is the answer. The board chair's letter and the program statistics are information other than the financial statements and the auditor's report, included in the annual report. The auditor reads them and considers whether they are materially inconsistent with the statements or with its knowledge from the audit.\n\n**It is an annual report, so the auditor must also audit the program statistics.** This gets the classification right and the consequence wrong. The auditor reads and considers other information. It does not audit it and gives no assurance on it.\n\nThat Bruin is a not-for-profit reporting to donors does not change the answer. The chapter's own example of an annual report is a not-for-profit's \"Year in Review\" that includes the audited statements.",
+      "text": "The answer is that it is an annual report, so the letter and statistics are other information. It is prepared yearly to inform stakeholders about operations and finances, and includes the audited statements and auditor's report.\n\n**It is not an annual report, because it is not titled as one.** The title does not decide. \"Our Year in Review\" meets the description whatever it is called.\n\n**It is not an annual report, because no law requires Bruin to issue it.** Law is not required; choice or custom is enough.\n\n**It is an annual report, so the letter and statistics are other information.** This is the answer. The auditor reads them for material conflicts with the statements or its audit knowledge.\n\n**It is an annual report, so the auditor must also audit the program statistics.** The first half is right. But the auditor only reads and considers other information. It does not audit it or give assurance on it.",
       "followups": [
         "Would a fundraising brochure mailed on its own count?",
         "Can several documents together make up the annual report?",
         "What must the auditor do with the board chair's letter?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01077.mcq-concept.v1",
+      "id": "MCQ-AUD-01077.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the auditor decides whether a document is an annual report, which in turn decides whether anything in it is other information.\n\nThe idea is that the label on the cover does not matter. What matters is the document's job and its link to the audited statements. Under AU-C 720, a document, or a combination of documents, is an annual report when it:\n\n- is prepared each year, usually by management or those charged with governance;\n- tells owners or similar stakeholders about the entity's operations and its financial results and position; and\n- contains, accompanies, or incorporates by reference the audited financial statements and the auditor's report.\n\nWhether a law requires the document is beside the point, since an annual report can come from law, regulation, or custom.\n\nBruin's \"Our Year in Review\" meets each part. It is published every year, it reports to donors on Bruin's programs and finances, and it contains the audited statements and the auditor's report. So it is an annual report, and the board chair's letter and the program statistics are other information. The auditor reads them and considers them against the statements and its knowledge from the audit, but it does not audit them.\n\nCompare a fundraising brochure mailed on its own, with no link to the statements. It is not an annual report, so nothing in it is other information. See [Identifying the Annual Report](/aud/completing-the-audit-and-reporting/other-information-in-audited-documents#identifying-the-annual-report).",
+      "text": "A document's title does not matter. What matters is its job and its link to the audited statements. A document, or combination of documents, is an annual report when it:\n\n- is prepared each year, usually by management or those charged with governance;\n- tells owners or similar stakeholders about operations and financial results and position; and\n- contains, accompanies, or incorporates by reference the audited financial statements and the auditor's report.\n\nIt does not matter whether law, regulation, or custom leads the entity to issue it.\n\nBruin's \"Our Year in Review\" meets all three. So the board chair's letter and program statistics are other information. The auditor reads and considers them but does not audit them. See [Identifying the Annual Report](/aud/completing-the-audit-and-reporting/other-information-in-audited-documents#identifying-the-annual-report).",
       "followups": [
         "Who usually prepares the annual report?",
         "Does the auditor's report name the letter and the statistics?",
         "What if Bruin's annual report arrives after the report date?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01077.mcq-explain-choices": 1,
-    "MCQ-AUD-01077.mcq-concept": 1,
+    "MCQ-AUD-01077.mcq-explain-choices": 2,
+    "MCQ-AUD-01077.mcq-concept": 2,
     "MCQ-AUD-01077.mcq-remember": 1
   }
 }

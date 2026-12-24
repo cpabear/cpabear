@@ -3,33 +3,33 @@
   "hash": "7daedd4fad61",
   "answers": [
     {
-      "id": "MCQ-BAR-00732.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00732.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that collection of the payments and any guaranteed residual must be probable. Once none of the five sales-type criteria is met, a lease is direct financing only if two conditions both hold: the present value test, counting a residual guaranteed by the lessee or an unrelated third party, and probable collection.\n\n**The lease term is at least 75% of the equipment's economic life.** A term that long would meet the lease-term criterion and make the lease sales-type, which the stem rules out. The direct financing test does not look at the lease term at all.\n\n**The residual value is guaranteed by the lessee rather than a third party.** The direct financing test counts a residual guaranteed by the lessee **or** by any third party unrelated to the lessor. Neither source is required. In fact, a third-party guarantee is what most often lifts a lease into direct financing, because it counts here but not in the sales-type present value test.\n\n**The equipment's fair value equals its carrying amount.** This reflects the former lease standard, under which a direct financing lease could not produce a dealer's profit. Under ASC 842, a direct financing lease can have a selling profit; the lessor simply defers it into the net investment instead of recognizing it at commencement.\n\n**Collection of the payments and any guaranteed residual is probable.** This is the answer. It is the second of the two conditions. If collection is not probable, the lease cannot be direct financing, and it becomes an operating lease.",
+      "text": "The answer is that collection of the payments and any guaranteed residual must be probable. A direct financing lease needs two things: probable collection, and a present value of the payments that is substantially all of fair value, counting residuals guaranteed by the lessee or an unrelated third party.\n\n**The lease term is at least 75% of the equipment's economic life.** A term that long would make the lease sales-type, which is already ruled out. The direct financing test ignores the term.\n\n**The residual value is guaranteed by the lessee rather than a third party.** A guarantee from the lessee or an unrelated third party counts. Neither source is required.\n\n**The equipment's fair value equals its carrying amount.** This comes from the former lease standard. Now a direct financing lease can have a selling profit, which the lessor defers.\n\n**Collection of the payments and any guaranteed residual is probable.** This is the answer. If collection is not probable, the lease is operating.",
       "followups": [
         "What happens to the selling profit in a direct financing lease?",
         "Why does an insurer's guarantee count only in this test?",
         "What if collection becomes probable later?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00732.mcq-concept.v1",
+      "id": "MCQ-BAR-00732.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests Step 2 of a lessor's classification, the direct financing test.\n\nThe idea: a lease that fails all five sales-type criteria may still leave the lessor in the position of a lender. If the lessor will recover substantially all of the asset's value, partly from the lessee and partly from an outside guarantor, and it expects to be paid, it is financing the asset rather than renting it out.\n\nThe rule: when none of the five criteria is met, the lease is direct financing if **both** of these are true:\n\n1. The present value of the lease payments plus any residual value guaranteed by the lessee or any third party unrelated to the lessor is substantially all of the asset's fair value.\n2. It is probable that the lessor will collect the lease payments plus any amount needed to satisfy a residual value guarantee.\n\nIf either fails, the lease is operating.\n\n| Test | Residual guarantees counted | Collectibility |\n|---|---|---|\n| Sales-type present value test | Lessee only | Not a condition |\n| Direct financing test | Lessee or unrelated third party | Must be probable |\n\nApplied here, Grizzly's lease has already failed every sales-type criterion. Of the four choices, only probable collection is one of the two conditions it now needs, so it is the answer. See [Step 2: The Direct Financing Test](/bar/technical-accounting-combinations-and-reporting/leases#step-2-the-direct-financing-test).",
+      "text": "A lease that fails all five sales-type criteria may still be a financing: the lessor recovers nearly all the asset's value, partly through an outside guarantor, and expects to be paid.\n\nIt is direct financing only if **both** are true:\n\n1. The present value of the lease payments, plus any residual guaranteed by the lessee or an unrelated third party, is substantially all of fair value.\n2. Collection of the payments and any amount needed to satisfy a residual guarantee is probable.\n\nOtherwise it is operating. Of the four choices, only probable collection is one of these conditions.\n\nSee [Step 2: The Direct Financing Test](/bar/technical-accounting-combinations-and-reporting/leases#step-2-the-direct-financing-test).",
       "followups": [
         "How is a direct financing lease's net investment measured?",
         "Can a direct financing lease have a selling loss?",
         "What if the insurer guarantee brought the total to only 80%?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00732.mcq-explain-choices": 1,
-    "MCQ-BAR-00732.mcq-concept": 1,
+    "MCQ-BAR-00732.mcq-explain-choices": 2,
+    "MCQ-BAR-00732.mcq-concept": 2,
     "MCQ-BAR-00732.mcq-remember": 1
   }
 }

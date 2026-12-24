@@ -3,33 +3,33 @@
   "hash": "8b07756095c1",
   "answers": [
     {
-      "id": "MCQ-FAR-00139.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00139.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"A change from weighted-average cost to FIFO for inventory.\" Only two kinds of change adjust an opening balance of retained earnings: correcting an error and changing to a new accounting principle, which is generally applied retrospectively. This is the only change in principle among the four.\n\n**A change in the estimated useful lives of its equipment.** This is a change in accounting estimate. It is accounted for prospectively, in current and future net income, never as an adjustment to an opening balance.\n\n**A change from weighted-average cost to FIFO for inventory.** This is the answer. A change in inventory cost flow method is a change in accounting principle, applied retrospectively: the prior years presented are restated, and the cumulative effect on the years before them adjusts the opening balance of retained earnings of the earliest period presented.\n\n**A change from straight-line to declining-balance depreciation.** This looks like a change in principle, but a change in depreciation method is treated as a change in estimate effected by a change in principle, so it is applied prospectively.\n\n**A lawsuit settled for more than the amount accrued last year.** This looks like correcting last year's number, but the accrual was a good-faith estimate. A settlement that differs from it reflects new information, a change in estimate, so the difference goes in current-year net income. It is not an error.",
+      "text": "The answer is \"A change from weighted-average cost to FIFO for inventory.\" Opening retained earnings is adjusted for error corrections and for changes in accounting principle, which are generally applied retrospectively.\n\n**A change in the estimated useful lives of its equipment.** This is a change in estimate. It affects current and future income, not the opening balance.\n\n**A change from weighted-average cost to FIFO for inventory.** This is the answer. It is a change in principle, so prior years are restated and the earlier cumulative effect adjusts opening retained earnings.\n\n**A change from straight-line to declining-balance depreciation.** A depreciation method change is treated as a change in estimate, so it is prospective.\n\n**A lawsuit settled for more than the amount accrued last year.** The accrual was a good-faith estimate, not an error. The difference goes in this year's income.",
       "followups": [
         "What would make the lawsuit difference an error instead?",
         "Which periods are restated for the FIFO change?",
         "Is a new warranty rate a change in estimate too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00139.mcq-concept.v1",
+      "id": "MCQ-FAR-00139.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests which changes reach back into opening retained earnings. A change goes back only when the earlier numbers were wrong, or when a new accounting principle is applied to earlier periods as well. A new estimate based on new information does not make the old numbers wrong, so it goes forward.\n\n| Change | Type | Treatment | Adjusts opening retained earnings? |\n|---|---|---|---|\n| Error in statements already issued | Error correction | Restatement | Yes |\n| Weighted-average cost to FIFO | Change in principle | Retrospective | Yes |\n| New useful life, or a settlement that differs from an accrual | Change in estimate | Prospective | No |\n| New depreciation method | Change in estimate effected by a change in principle | Prospective | No |\n\nThe FIFO change is applied retrospectively: the prior years presented are restated, and the cumulative effect on the years before them adjusts the opening balance of the earliest period presented. The other three changes affect only current and future net income.\n\nThat is why the inventory method change is the one Bear reports as an adjustment to opening retained earnings. See [Opening Balance Adjustments in Comparative Statements](/far/financial-statement-presentation/statement-of-changes-in-stockholders-equity#opening-balance-adjustments-in-comparative-statements).",
+      "text": "Earlier numbers are revised only if they were wrong or a new principle applies to them too. A new estimate based on new information goes forward.\n\n| Change | Adjusts opening retained earnings? |\n|---|---|\n| Error in issued statements | Yes, by restatement |\n| Weighted-average to FIFO (principle) | Yes, retrospectively |\n| Useful life, or settlement differing from accrual (estimate) | No |\n| Depreciation method (treated as estimate) | No |\n\nSee [Opening Balance Adjustments in Comparative Statements](/far/financial-statement-presentation/statement-of-changes-in-stockholders-equity#opening-balance-adjustments-in-comparative-statements).",
       "followups": [
         "How does the statement show the cumulative effect?",
         "What makes a change an error rather than an estimate?",
         "Is a revised warranty rate handled like a useful life?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-00139.mcq-explain-choices": 1,
-    "MCQ-FAR-00139.mcq-concept": 1,
+    "MCQ-FAR-00139.mcq-explain-choices": 2,
+    "MCQ-FAR-00139.mcq-concept": 2,
     "MCQ-FAR-00139.mcq-remember": 1
   }
 }

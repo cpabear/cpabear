@@ -3,33 +3,33 @@
   "hash": "b73c01fe3619",
   "answers": [
     {
-      "id": "MCQ-AUD-00462.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00462.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"As less reliable, because the source is not independent of Bear.\" Evidence from outside the entity is generally more reliable because the outside party is independent of management. A customer owned by Bear's CEO is not independent, so its reply carries less weight.\n\n**As highly reliable, because it reached the auditor directly.** A direct reply rules out interception or alteration by Bear's staff, which is one reliability factor. It does not make the source independent. A customer the CEO owns can reply however the CEO wishes, and the reply will still arrive directly.\n\n**As reliable, because written evidence is better than oral evidence.** Documentary evidence is generally more reliable than oral evidence, but form is only one factor. A written reply cannot make up for a source that is not independent of the entity.\n\n**As unusable, so the auditor must disclaim an opinion.** This overreacts. The confirmation still has some value, and a disclaimer follows only if sufficient appropriate evidence cannot be obtained. The auditor can seek other evidence about the $600,000 balance, such as the shipping documents for the underlying sales and the customer's payments after year-end traced to Bear's bank statements.\n\n**As less reliable, because the source is not independent of Bear.** This is the answer. Each general rule about reliability has exceptions, and one is that information from an outside source is less reliable when the source is not independent of the entity. The auditor gives the reply less weight, seeks corroboration the CEO is less able to shape, and considers the related party relationship in its other procedures.",
+      "text": "The answer is \"As less reliable, because the source is not independent of Bear.\" A customer owned by Bear's CEO is not independent.\n\n**As highly reliable, because it reached the auditor directly.** A direct reply stops Bear's staff from altering it. But the CEO's company can still say whatever the CEO wishes.\n\n**As reliable, because written evidence is better than oral evidence.** Form is only one factor. Writing cannot make up for a source that is not independent.\n\n**As unusable, so the auditor must disclaim an opinion.** The reply still has some value. The auditor can seek other evidence, such as shipping documents and later payments.\n\n**As less reliable, because the source is not independent of Bear.** This is the answer. Outside evidence loses weight when the source is not independent, so the auditor seeks corroboration.",
       "followups": [
         "What other evidence could support the $600,000 balance?",
         "Does a direct reply rule out every tampering risk?",
         "When else is an outside source less reliable?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00462.mcq-concept.v1",
+      "id": "MCQ-AUD-00462.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the exceptions to the general rules about **reliability** of evidence, and it combines two of them that point in different directions.\n\nThe general guidance says evidence is more reliable when it comes from an **independent source outside the entity**, when the auditor obtains it **directly**, and when it is **documentary** rather than oral. Each of these generalizations is subject to exceptions. In particular, information from an outside source is less reliable if the source is not knowledgeable or is **not independent** of the entity.\n\nThe reason outside evidence earns extra weight is independence: a third party with no stake in management's numbers has no reason to agree with them unless they are true. Remove that independence and the extra weight goes with it.\n\n| Reliability factor | Bear's confirmation |\n|---|---|\n| Obtained directly by the auditor | Yes |\n| Documentary | Yes |\n| Independent source | No, the customer is owned by Bear's CEO |\n\nThe direct route and the written form protect the reply from tampering on its way to the auditor. They cannot protect it from a source that answers to Bear's CEO.\n\nSo the auditor regards the confirmation as less reliable. It is not useless, and there is no scope limitation, since the auditor can seek corroborating evidence such as shipping documents and payments after year-end. See [Appropriateness: Relevance and Reliability](/aud/audit-evidence-and-procedures/audit-evidence#appropriateness-relevance-and-reliability).",
+      "text": "Evidence is generally more reliable when it comes from an **independent outside source**, reaches the auditor **directly**, and is **written**. Each rule has exceptions. An outside source is less reliable if it is not knowledgeable or **not independent** of the entity.\n\nBear's reply is direct and written, but the CEO owns the customer. So it carries less weight, though it is not useless. The auditor gathers other evidence, such as shipping documents and payments after year-end. See [Appropriateness: Relevance and Reliability](/aud/audit-evidence-and-procedures/audit-evidence#appropriateness-relevance-and-reliability).",
       "followups": [
         "What does \"knowledgeable\" add to a source's reliability?",
         "Why do subsequent cash receipts make good evidence here?",
         "Does a bank confirmation have the same weakness?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00462.mcq-explain-choices": 1,
-    "MCQ-AUD-00462.mcq-concept": 1,
+    "MCQ-AUD-00462.mcq-explain-choices": 2,
+    "MCQ-AUD-00462.mcq-concept": 2,
     "MCQ-AUD-00462.mcq-remember": 1
   }
 }

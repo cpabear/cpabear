@@ -3,16 +3,16 @@
   "hash": "2a00568a95f1",
   "answers": [
     {
-      "id": "MCQ-FAR-01446.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-01446.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $40,000; $320,000. Common stock records only the par value of the shares issued, and additional paid-in capital records everything received above par.\n\n**$40,000; $320,000.** Bear received 20,000 × $18 = $360,000. Common stock gets the par value, 20,000 × $2 = $40,000, and additional paid-in capital gets the remaining $320,000. The two credits add up to the cash received, so the entry balances.\n\n**$40,000; $380,000.** This uses the $21 market price at December 31 instead of the $18 a share Bear received: 20,000 × $21 = $420,000, less $40,000 of par. The entry records what Bear got for the shares on the day it issued them. Later changes in the stock's price are not recorded in Bear's equity accounts, and these credits would not even match the $360,000 of cash.\n\n**$320,000; $40,000.** The amounts are right, but the accounts are swapped. Common stock is the par value piece, $2 a share; the $16 a share above par is additional paid-in capital.\n\n**$360,000; $0.** This credits all of the proceeds to common stock. Bear's stock has a $2 par value, so only $40,000 goes to common stock, and the rest belongs in additional paid-in capital.\n\nThe entry:\n\n```journal\nDr. Cash[a] 360,000\n    Cr. Common Stock[e] 40,000\n    Cr. Additional Paid-in Capital[e] 320,000\n```\n\nThe 500,000 authorized shares and the $21 year-end price are extra facts. Authorization only limits how many shares Bear may issue, and the market price does not change the amounts recorded.",
+      "text": "The answer is $40,000; $320,000. Common stock records par value, and additional paid-in capital records the excess over par.\n\n**$40,000; $320,000.** This is the answer. Common stock is 20,000 × $2 = $40,000. The rest of the 20,000 × $18 = $360,000 received is $320,000.\n\n**$40,000; $380,000.** This uses the $21 year-end price. Record the $18 a share actually received; later price changes are not recorded.\n\n**$320,000; $40,000.** The amounts are right but swapped. Par goes to common stock, and the excess goes to additional paid-in capital.\n\n**$360,000; $0.** This credits all the proceeds to common stock. With a $2 par value, only $40,000 goes there.",
       "followups": [
         "What if Bear issued the shares for exactly par?",
         "Is the $360,000 part of Bear's Year 2 income?",
         "How is retained earnings different from paid-in capital?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-01446.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01446.mcq-explain-choices": 1,
+    "MCQ-FAR-01446.mcq-explain-choices": 2,
     "MCQ-FAR-01446.mcq-concept": 1,
     "MCQ-FAR-01446.mcq-steps": 1
   }

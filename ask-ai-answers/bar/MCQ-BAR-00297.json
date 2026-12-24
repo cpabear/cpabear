@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00297.mcq-concept.v1",
+      "id": "MCQ-BAR-00297.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests compounding: how a single amount invested today grows over time.\n\nThe idea is that interest earns interest. Each year, the bank adds 8% to the balance, and the next year's 8% is figured on that larger balance. Bear's account earns $24,000 in Year 1, $25,920 in Year 2, and a little more every year after, so the growth speeds up.\n\nThe rule connects today's amount with a future one:\n\n$$FV = PV \\times (1 + r)^n$$\n\nHere r is the rate per period and n is the number of periods. The future value factor, (1.08)^5 = 1.469328, does the compounding for you. The present value factor runs the other way, PV = FV ÷ (1 + r)^n, and 0.680583 is simply 1 ÷ 1.469328.\n\n| Question being asked | Factor to use |\n|---|---|\n| What will today's deposit grow to? | Future value of $1 |\n| What is a future amount worth today? | Present value of $1 |\n\nBear deposits $300,000 now and wants the balance in five years, so it needs the future value factor for five periods: $300,000 × 1.469328 = $440,798. That beats simple interest ($420,000) because of compounding, and it is more than the four-period result ($408,147) because the money stays in the account a fifth year. See [Present Value and Future Value](/bar/business-analysis-prospective/investment-alternatives#present-value-and-future-value).",
+      "text": "With compounding, interest earns interest. Each year's 8% applies to a larger balance, so growth speeds up.\n\n$$FV = PV \\times (1 + r)^n$$\n\nThe future value factor does this for you: (1.08)^5 = 1.469328. To grow money forward, use it. To bring a future amount back to today, use the present value factor. Bear deposits now and wants the balance in five years, so use the future value. See [Present Value and Future Value](/bar/business-analysis-prospective/investment-alternatives#present-value-and-future-value).",
       "followups": [
         "Why is the present value factor the inverse of this one?",
         "What would the account hold after three years?",
         "How do present value and future value tie to NPV?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00297.mcq-steps.v1",
+      "id": "MCQ-BAR-00297.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Name the problem.** One amount deposited today, valued at a future date: the future value of a single sum.\n2. **Count the periods.** Interest compounds annually for five years, so n = 5 at 8%.\n3. **Pick the factor.** Future value of $1, five periods: 1.469328. The present value row and the four-period column do not fit.\n4. **Multiply.** $300,000 × 1.469328 = $440,798.\n5. **Check it.** Simple interest would give $300,000 + $300,000 × 8% × 5 = $420,000. Compounding must give a little more, and $440,798 does: $140,798 of interest in all.\n\nThe answer is $440,798.\n\nOn the exam, a future value factor is always above 1 and a present value factor below 1. If growing money forward leaves you with less than the deposit, you used the wrong row.",
+      "text": "1. **Set the periods.** One deposit, five years at 8%.\n2. **Pick the factor.** Future value of $1, five periods: 1.469328.\n3. **Multiply.** $300,000 × 1.469328 = **$440,798**.\n\nA future value factor is above 1. If your money shrinks, you used the wrong row.",
       "followups": [
         "What deposit today would grow to $440,798 in four years?",
         "How is the 1.469328 factor computed?",
         "When would a question want the present value row instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00297.mcq-explain-choices": 1,
-    "MCQ-BAR-00297.mcq-concept": 1,
-    "MCQ-BAR-00297.mcq-steps": 1
+    "MCQ-BAR-00297.mcq-concept": 2,
+    "MCQ-BAR-00297.mcq-steps": 2
   }
 }

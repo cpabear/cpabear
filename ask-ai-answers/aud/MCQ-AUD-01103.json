@@ -3,33 +3,33 @@
   "hash": "231340d075ed",
   "answers": [
     {
-      "id": "MCQ-AUD-01103.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01103.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that they inform the risk assessment but do not replace year-end evidence. What the auditor learns in the quarterly reviews goes into its risk assessment for the annual audit, but a review provides only limited assurance, so it does not reduce the evidence the auditor needs at year-end, except to the extent it helps plan the audit.\n\n**They reduce the audit evidence needed for the first nine months.** A review is not a partial audit. Its analytical procedures and inquiries give limited assurance, not audit evidence, so the auditor still needs sufficient appropriate evidence for the whole year.\n\n**They allow the auditor to limit its audit procedures to the fourth quarter.** The audit opinion covers the whole year, and the reviews did not provide audit evidence for the first three quarters. Limiting the audit to the fourth quarter would leave nine months unaudited.\n\n**They have no effect, because a review and an audit are separate engagements.** The engagements are separate, but they feed each other. Misstatements, control deficiencies, unusual transactions, and changes in accounting found in a review shape the year-end risk assessment.\n\n**They inform the risk assessment but do not replace year-end evidence.** This is the answer. Even reviews that found no material modifications give the auditor current knowledge of Polar for planning, but the year-end audit must still obtain its own evidence.",
+      "text": "The answer is that they inform the risk assessment but do not replace year-end evidence. Quarterly review findings feed the annual audit, but a review gives only limited assurance.\n\n**They reduce the audit evidence needed for the first nine months.** A review is not a partial audit. The auditor still needs sufficient appropriate evidence for the whole year.\n\n**They allow the auditor to limit its audit procedures to the fourth quarter.** The opinion covers the whole year, so this would leave nine months unaudited.\n\n**They have no effect, because a review and an audit are separate engagements.** They are separate, but review findings shape the year-end risk assessment.\n\n**They inform the risk assessment but do not replace year-end evidence.** This is the answer. Clean reviews give current knowledge for planning, not audit evidence.",
       "followups": [
         "What kinds of review findings feed the risk assessment?",
         "How does the audit shape the quarterly reviews?",
         "Would a review finding change the year-end procedures?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01103.mcq-concept.v1",
+      "id": "MCQ-AUD-01103.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how quarterly reviews relate to the annual audit. In plain English, the auditor of a company that is reviewed every quarter knows a lot about the year by December, but knowing about something is not the same as having audit evidence for it.\n\nThe rule: the review and the annual audit feed each other. The auditor's knowledge from the audit shapes the review procedures, and what it learns in each quarterly review, such as misstatements found, control deficiencies, unusual transactions, changes in accounting, or worsening going concern conditions, goes into the risk assessment for the year-end audit. The review is not a partial audit, though. Quarterly reviews do not reduce the evidence the auditor needs at year-end, except to the extent the auditor uses what it learned to plan the audit.\n\n| What the reviews give the audit | What they do not give |\n|---|---|\n| Current knowledge for the risk assessment and audit plan | Audit evidence for the months reviewed |\n| Early warning of problems, such as an undisclosed accounting change | A basis to limit the audit to the fourth quarter |\n\nHoneycomb & Hollow reviewed Polar's first three quarters and found no material modifications. That knowledge helps it plan the Year 2 audit, but the opinion covers the whole year and requires reasonable assurance, which the reviews' limited assurance cannot supply. So the reviews inform the risk assessment without replacing year-end evidence. See [Relationship to the Annual Audit](/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#relationship-to-the-annual-audit).",
+      "text": "A reviewing auditor knows a lot about the year by December, but knowing is not the same as having audit evidence.\n\nThe auditor's audit knowledge shapes the reviews. What the reviews reveal, such as misstatements, control deficiencies, unusual transactions, accounting changes, or going concern trouble, goes into the year-end risk assessment. Reviews do not reduce the evidence needed at year-end, except to the extent the auditor uses them to plan.\n\nSo Polar's three clean reviews help plan the Year 2 audit, but cannot stand in for evidence. See [Relationship to the Annual Audit](/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#relationship-to-the-annual-audit).",
       "followups": [
         "What if a quarterly review found an undisclosed accounting change?",
         "Why can't limited assurance count as audit evidence?",
         "Does the auditor reuse its audit knowledge in each review?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01103.mcq-explain-choices": 1,
-    "MCQ-AUD-01103.mcq-concept": 1,
+    "MCQ-AUD-01103.mcq-explain-choices": 2,
+    "MCQ-AUD-01103.mcq-concept": 2,
     "MCQ-AUD-01103.mcq-remember": 1
   }
 }

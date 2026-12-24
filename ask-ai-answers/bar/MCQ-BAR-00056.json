@@ -3,33 +3,33 @@
   "hash": "bb07ce989c5c",
   "answers": [
     {
-      "id": "MCQ-BAR-00056.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00056.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Recurring charges suggest adjusted EBITDA overstates performance.\" The charges Polar calls non-recurring appear in all three years and grow each year, so excluding them hides a real, ongoing cost.\n\nPutting the charges back shows what adjusted EBITDA hides:\n\n| | Year 1 | Year 2 | Year 3 |\n|---|---:|---:|---:|\n| Adjusted EBITDA | $1,500,000 | $1,560,000 | $1,620,000 |\n| Less restructuring charges | (80,000) | (160,000) | (260,000) |\n| With the charges put back | $1,420,000 | $1,400,000 | $1,360,000 |\n| GAAP net income | $900,000 | $820,000 | $700,000 |\n\n**Core operations improved each year, as adjusted EBITDA shows.** Adjusted EBITDA rose only because ever-larger charges were left out. With the charges put back, it fell from $1,420,000 to $1,360,000, and GAAP net income fell every year.\n\n**GAAP net income is distorted by one-time charges and can be set aside.** The charges are not one-time: Polar recorded one in every year, each larger than the last. A charge that keeps coming back is part of the cost of running the business, and GAAP net income, which includes it, is the better guide here.\n\n**The charges were disclosed each year, so excluding them is reliable.** Disclosure lets a reader see the adjustments, but it does not change their nature. A measure can be fully reconciled and still be misleading; the pattern of the charges is what matters. In an SEC filing, Polar could not even describe the Year 3 charge as non-recurring, because similar charges occurred within the prior two years.\n\n**Recurring charges suggest adjusted EBITDA overstates performance.** This is the answer. When GAAP net income falls while adjusted EBITDA rises, the excluded items deserve a close look, and here they behave like an ordinary operating cost.",
+      "text": "The answer is \"Recurring charges suggest adjusted EBITDA overstates performance.\" Charges called non-recurring appeared all three years and grew from $80,000 to $260,000.\n\n**Core operations improved each year, as adjusted EBITDA shows.** It rose only because bigger charges were excluded. With them put back, it fell from $1,420,000 to $1,400,000 to $1,360,000.\n\n**GAAP net income is distorted by one-time charges and can be set aside.** A charge recorded every year is not one-time. It is a cost of running Polar.\n\n**The charges were disclosed each year, so excluding them is reliable.** Disclosure shows the adjustment, but it does not turn a recurring cost into an unusual one.\n\n**Recurring charges suggest adjusted EBITDA overstates performance.** This is the answer. GAAP net income fell each year while adjusted EBITDA rose.",
       "followups": [
         "Could Polar still exclude the charges without the non-recurring label?",
         "Which other exclusions should an analyst question?",
         "How would lenders use adjusted EBITDA in covenants?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00056.mcq-concept.v2",
+      "id": "MCQ-BAR-00056.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests how to judge the adjustments behind a non-GAAP measure.\n\nThe idea: adjusted EBITDA starts from a GAAP amount and removes items management considers unrepresentative of ongoing operations. Management chooses what to exclude, so the measure is only as good as those choices. An analyst reads the reconciliation and asks of each excluded item: is it truly unusual, or an ongoing cost relabeled as a one-time event?\n\nThe rule of thumb in the chapter: if GAAP net income is falling while adjusted EBITDA is rising, look closely at the nature and frequency of the excluded items. \"Non-recurring\" charges that appear every year are a red flag that the adjustments may be hiding weaker fundamentals. The SEC backs this up for filings: a performance measure may not describe an item as non-recurring, infrequent, or unusual if a similar item is reasonably likely to recur within two years or occurred within the prior two years.\n\nPolar fits the warning exactly. GAAP net income fell from $900,000 to $820,000 to $700,000, while adjusted EBITDA rose from $1,500,000 to $1,620,000. The gap came from restructuring charges of $80,000, $160,000, and $260,000, one every year and each larger. Put back, adjusted EBITDA falls from $1,420,000 to $1,400,000 to $1,360,000, in step with net income. So the best-supported conclusion is that the recurring charges make adjusted EBITDA overstate Polar's performance. See [Limitations of Non-GAAP Measures](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#limitations-of-non-gaap-measures).",
+      "text": "Management chooses what adjusted EBITDA excludes, so read the reconciliation. For each item, ask: is it truly unusual, or an ongoing cost relabeled as a one-time event?\n\nTwo warning signs:\n\n- GAAP net income falls while adjusted EBITDA rises.\n- \"Non-recurring\" charges appear every year.\n\nPolar shows both. In an SEC filing, it could not even call the Year 3 charge non-recurring, because similar charges occurred within the prior two years.\n\nSee [Limitations of Non-GAAP Measures](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#limitations-of-non-gaap-measures).",
       "followups": [
         "Is stock-based compensation a fair item to exclude?",
         "What does Regulation G require for a measure like this?",
         "Why does EBITDA flatter capital-intensive companies?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00056.mcq-explain-choices": 2,
-    "MCQ-BAR-00056.mcq-concept": 2,
+    "MCQ-BAR-00056.mcq-explain-choices": 3,
+    "MCQ-BAR-00056.mcq-concept": 3,
     "MCQ-BAR-00056.mcq-remember": 2
   }
 }

@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00472.mcq-concept.v1",
+      "id": "MCQ-BAR-00472.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how far the private company alternative reaches.\n\nThe alternative is a simpler model for goodwill only. A private company that elects it amortizes goodwill over 10 years, or less, and tests it for impairment only when a triggering event occurs. Nothing in it touches other indefinite-lived intangibles, so they follow the general rules: no amortization, and an impairment test at least annually at the individual asset level, plus between annual dates when events suggest impairment.\n\n| | Goodwill (alternative elected) | Trade name (indefinite-lived) |\n|---|---|---|\n| Amortized? | Yes, over 10 years | No |\n| Annual impairment test? | No | Yes |\n| Test on a triggering event? | Yes | Yes |\n| Level | Entity or reporting unit, by election | Individual asset |\n\nWith no triggering event in Year 3, Grizzly's goodwill needs no test, and its trade name still gets the annual test.\n\nA related election also stops at goodwill's edge. A company that elects the goodwill alternative may also subsume certain intangibles into goodwill, but only customer-related intangibles that cannot be sold or licensed separately and noncompetition agreements. A trade name is recognized separately either way. See [The Private Company Alternative for Goodwill](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#the-private-company-alternative-for-goodwill).",
+      "text": "The private company alternative covers goodwill only. Such goodwill is amortized and tested only when a triggering event occurs.\n\nOther indefinite-lived intangibles follow the general rules: no amortization, a test at least annually, and interim tests when events suggest impairment. So Grizzly tests only the trade name in Year 3.\n\nA related election can fold some intangibles into goodwill, but only customer-related ones that cannot be sold or licensed separately, and noncompetition agreements. A trade name stays separate. See [The Private Company Alternative for Goodwill](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#the-private-company-alternative-for-goodwill).",
       "followups": [
         "What would make Grizzly test its goodwill in Year 3?",
         "Can the trade name's test start with a qualitative assessment?",
         "Can a not-for-profit entity elect the goodwill alternative?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00472.mcq-explain-choices": 1,
-    "MCQ-BAR-00472.mcq-concept": 1,
+    "MCQ-BAR-00472.mcq-concept": 2,
     "MCQ-BAR-00472.mcq-remember": 1
   }
 }

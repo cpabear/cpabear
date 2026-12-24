@@ -3,33 +3,33 @@
   "hash": "b3f7d4184fb2",
   "answers": [
     {
-      "id": "MCQ-BAR-01027.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-01027.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is as a discretely presented component unit. Bear City appoints a majority of the board and is entitled to the authority's surplus, a financial benefit, so it is financially accountable. The authority meets no blending criterion.\n\n**As a related organization, with note disclosure only.** This would be right if the city were not financially accountable. The stem rules out imposing will: removal only for cause, and no say over rates or the budget. But state law sends the authority's surplus to the city's general fund, and a legal entitlement to an organization's resources is a financial benefit. Majority appointment plus a benefit makes the authority a component unit.\n\n**As a blended component unit.** Being a component unit does not make it blended. Its board is not the city council, it serves the public rather than the city, and it repays its own bonds from convention center revenues, so it meets no blending criterion.\n\n**As a discretely presented component unit.** This is the answer. Four of seven seats is a voting majority, and the right to the surplus is the second half of the test. The authority is reported in the government-wide statements, apart from the primary government, and left out of the fund statements.\n\n**Outside the reporting entity, with no disclosure.** Even if the city were not financially accountable, appointing a voting majority of the board would make the authority a related organization, disclosed in the notes. Some reporting is required either way.\n\nThe $400,000 paid last year shows the benefit in action, but the test rests on the legal entitlement to the surplus, not on the size of last year's payment.",
+      "text": "The answer is as a discretely presented component unit. The city appoints a majority of the board and is entitled to the surplus, a financial benefit. No blending criterion is met.\n\n**As a related organization, with note disclosure only.** This would fit if the city were not financially accountable. It cannot impose its will, but its right to the surplus is a financial benefit.\n\n**As a blended component unit.** The authority has its own board, serves the public, and repays its own bonds.\n\n**As a discretely presented component unit.** This is the answer. Four of seven is a voting majority, and the right to the surplus completes the test.\n\n**Outside the reporting entity, with no disclosure.** A voting majority alone would at least require note disclosure as a related organization.",
       "followups": [
         "What if the city could also approve the authority's rates?",
         "Would a duty to fund deficits work the same way?",
         "When would a component unit like this be major?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-01027.mcq-concept.v1",
+      "id": "MCQ-BAR-01027.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the two halves of the appointment test, and the point that either version of the second half is enough.\n\nThe idea: a government that appoints a board majority is financially accountable if it can either steer the organization (impose its will) or has money at stake in it (a financial benefit or burden). Control and money are alternatives; one is enough.\n\n| Test | Bear City Convention Center Authority |\n|---|---|\n| Voting majority appointed? | Yes: 4 of 7 |\n| Can impose will? | No: removal only for cause, no approval of rates or budget |\n| Financial benefit or burden? | Yes: state law entitles the city to the surplus |\n| Component unit? | Yes |\n| Any blending criterion? | No: its own board, serves the public, repays its own debt |\n| Presentation | Discretely presented |\n\nThe rule: a financial benefit or burden relationship exists if the primary government is legally entitled to or can otherwise access the organization's resources, is obligated to finance its deficits or provide support, or is obligated in some manner for its debt. The right to the authority's surplus is the first kind.\n\nThe chapter's Bear City Parking Authority example follows the same pattern: no power to impose will, but a right to the surplus, so the city is financially accountable. See [Imposing Will and Financial Benefit or Burden](/bar/governmental-financial-statements/financial-reporting-entity#imposing-will-and-financial-benefit-or-burden).",
+      "text": "A government that appoints a board majority is financially accountable if it can **either** impose its will **or** has a financial benefit or burden relationship. One is enough.\n\nA benefit or burden exists if the government:\n\n- is legally entitled to or can otherwise access the organization's resources,\n- must finance its deficits or support it, or\n- is obligated in some manner for its debt.\n\nHere the city cannot impose its will, but state law gives it the surplus. The test rests on that legal right, not on the size of last year's $400,000.\n\nSee [Imposing Will and Financial Benefit or Burden](/bar/governmental-financial-statements/financial-reporting-entity#imposing-will-and-financial-benefit-or-burden).",
       "followups": [
         "What are the three kinds of financial burden?",
         "How does a related organization differ from this authority?",
         "Where would the authority appear in the statement of activities?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-01027.mcq-explain-choices": 1,
-    "MCQ-BAR-01027.mcq-concept": 1,
+    "MCQ-BAR-01027.mcq-explain-choices": 2,
+    "MCQ-BAR-01027.mcq-concept": 2,
     "MCQ-BAR-01027.mcq-remember": 1
   }
 }

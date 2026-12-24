@@ -3,33 +3,33 @@
   "hash": "413c5bf77c15",
   "answers": [
     {
-      "id": "MCQ-AUD-00636.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00636.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is larger, because the acceptable detection risk is now lower. Reliance on the three-way match was what allowed a smaller substantive sample. With an upper deviation rate of 9% against a 5% tolerable rate, the auditor cannot rely on the control, so control risk is assessed higher, and the substantive work has to make up the difference.\n\n**Smaller, because the failures were found.** Finding deviations shows that the control did not work; it does not find the misstatements the control was meant to prevent. Substantive procedures still have to find those, now with no help from the control.\n\n**Larger, because the acceptable detection risk is lower.** This is the answer. A higher risk of material misstatement leaves less room for detection risk, so the auditor accepts a lower risk of incorrect acceptance in its substantive tests of accounts payable, and a lower risk of incorrect acceptance calls for a larger sample.\n\n**Unchanged, because the tests are independent.** The two tests are linked through the audit risk model. Reliance on the control is what allowed the smaller substantive sample, so losing the reliance changes the plan.\n\n**Larger, because deviations are added to the misstatements.** The direction is right, but the reason is wrong. A deviation means the three-way match was not performed, not that an amount is wrong. The sample grows because the assessed risk is higher; the deviations themselves are evaluated as a control deficiency.",
+      "text": "The answer is larger, because the acceptable detection risk is now lower. The smaller substantive sample depended on relying on the three-way match. A 9% upper deviation rate against a 5% tolerable rate ends that reliance.\n\n**Smaller, because the failures were found.** Deviations show the control failed. They do not find the misstatements it was meant to prevent.\n\n**Larger, because the acceptable detection risk is lower.** This is the answer. Higher control risk means less detection risk is acceptable, so less risk of incorrect acceptance and a larger sample.\n\n**Unchanged, because the tests are independent.** They are not. The audit risk model links them, so losing reliance on the control changes the substantive plan.\n\n**Larger, because deviations are added to the misstatements.** The sample does grow, but a deviation is not a wrong amount. Deviations are evaluated as a control deficiency.",
       "followups": [
         "How does the risk of incorrect acceptance set sample size?",
         "What else should the auditor do with the deviations?",
         "Could another control restore the planned reliance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00636.mcq-concept.v1",
+      "id": "MCQ-AUD-00636.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This review question links the test of controls to the substantive tests through the audit risk model.\n\nThe auditor keeps audit risk at an acceptably low level. Audit risk depends on the risk of material misstatement, which includes control risk, and on detection risk, the risk that the auditor's own procedures miss a misstatement. When one rises, the other must fall. Reliance on an effective control lowers control risk, which lets the auditor accept more detection risk and use smaller substantive samples.\n\nWhen the control fails, the chain runs backward:\n\n1. The upper deviation rate exceeds the tolerable rate, so the auditor cannot rely on the control.\n2. Control risk is assessed higher, so the risk of material misstatement is higher.\n3. The acceptable detection risk is lower.\n4. In a substantive sample, that means a lower acceptable risk of incorrect acceptance.\n5. A lower risk of incorrect acceptance requires a larger sample.\n\nPolar's three-way match gave an upper deviation rate of 9% against a 5% tolerable rate. The planned reliance is gone, so the substantive sample of accounts payable must be larger than planned. The deviations do not add to the misstatements; they are evaluated separately, as a control deficiency. See [When the Control Fails](/aud/audit-sampling/sampling-for-tests-of-controls#when-the-control-fails).",
+      "text": "Audit risk depends on the risk of material misstatement, which includes control risk, and on detection risk, the risk that the auditor's procedures miss a misstatement. To keep audit risk low, when one rises, the other must fall.\n\nWhen a relied-on control fails:\n\n1. Control risk is assessed higher.\n2. The acceptable detection risk is lower.\n3. The acceptable risk of incorrect acceptance in the substantive sample is lower.\n4. The sample must be larger.\n\nThat is Polar's case. The deviations are not added to the misstatements. See [When the Control Fails](/aud/audit-sampling/sampling-for-tests-of-controls#when-the-control-fails).",
       "followups": [
         "What is detection risk, exactly?",
         "What if the upper rate had been 4%?",
         "Should the failed control be reported to management?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00636.mcq-explain-choices": 1,
-    "MCQ-AUD-00636.mcq-concept": 1,
+    "MCQ-AUD-00636.mcq-explain-choices": 2,
+    "MCQ-AUD-00636.mcq-concept": 2,
     "MCQ-AUD-00636.mcq-remember": 1
   }
 }

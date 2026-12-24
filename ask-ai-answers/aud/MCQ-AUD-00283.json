@@ -3,33 +3,33 @@
   "hash": "732761863b1d",
   "answers": [
     {
-      "id": "MCQ-AUD-00283.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00283.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the audit is a single audit performed under Government Auditing Standards. The auditor's duty of confidentiality ordinarily prevents reporting noncompliance outside the entity, and the exceptions come from law, regulation, or the type of engagement. A GAGAS or single audit is one of them: government auditing requirements may require reporting to the funding agency or other outside parties.\n\n**Bruin's board decides not to repay the grant funds.** The board's refusal makes the matter worse, but it does not by itself lift the duty of confidentiality. Without a legal or regulatory requirement, the auditor still cannot go outside. Section 10A, the escalation process that turns on whether the client acts, applies to issuers, and Bruin is a not-for-profit.\n\n**A major donor asks the auditor about grant compliance.** An outside party's question is not an exception, and answering it would breach confidentiality. The one inquiry the auditor answers is a successor auditor's, and then only with the client's permission.\n\n**The audit is a single audit under Government Auditing Standards.** This is the answer. The type of engagement brings its own reporting requirements, which may require the auditor to report noncompliance with the grant's terms to the funding agency.\n\n**The auditor concludes that management acted intentionally.** Intent changes the timing inside the entity: intentional and material noncompliance goes to those charged with governance as soon as practicable. It does not create a duty to report outside.",
+      "text": "The answer is that the audit is a single audit performed under Government Auditing Standards. That type of engagement may require reporting noncompliance outside the entity.\n\n**Bruin's board decides not to repay the grant funds.** This does not lift confidentiality. Section 10A applies only to issuers.\n\n**A major donor asks the auditor about grant compliance.** An outsider's question is no exception. Only a successor auditor's inquiry is, with client permission.\n\n**The audit is a single audit under Government Auditing Standards.** This is the answer. It may require reporting to the funding agency.\n\n**The auditor concludes that management acted intentionally.** Intent affects timing inside the entity, not reporting outside.",
       "followups": [
         "What does Section 10A require of an issuer's auditor instead?",
         "Can a subpoena force the auditor to disclose noncompliance?",
         "Does confidentiality apply the same way to a not-for-profit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00283.mcq-concept.v1",
+      "id": "MCQ-AUD-00283.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests when an auditor may, or must, report noncompliance outside the entity.\n\nThe starting point is confidentiality. The auditor learns a great deal about its client, and the duty of confidentiality ordinarily prevents it from passing noncompliance to outside parties, however serious the matter. The auditor's normal channel is inside the entity, to those charged with governance.\n\nThe exceptions arise from law, regulation, or the type of engagement:\n\n| Situation | Reporting obligation |\n|---|---|\n| Successor auditor inquiries | The predecessor responds about fraud and NOCLAR, with the client's permission |\n| Subpoena or legal proceedings | The auditor may be compelled to provide information |\n| GAGAS and single audits | Government auditing requirements may require reporting to the funding agency or other outside parties |\n| Issuer audits (Section 10A) | A specific escalation process under the Securities Exchange Act |\n\nNotice what is not on the list: how serious the matter is, whether it was intentional, whether the client fixes it, or whether an outsider is curious.\n\nBruin is a nongovernmental, not-for-profit entity with material noncompliance with the terms of a federal grant. Of the four circumstances, only one is a type of engagement that carries its own reporting rules: a single audit under Government Auditing Standards, which may require reporting to the funding agency. The board's refusal to repay, a donor's question, and management's intent are facts about the matter, not sources of a reporting duty. So the answer is the single audit. See [Outside the Entity](/aud/audit-planning-and-risk-assessment/compliance-with-laws-and-regulations#outside-the-entity).",
+      "text": "Confidentiality ordinarily prevents the auditor from telling outsiders about noncompliance. Exceptions come from law, regulation, or the type of engagement:\n\n| Situation | Obligation |\n|---|---|\n| Successor auditor inquiries | Predecessor responds, with client permission |\n| Subpoena or legal proceedings | May be compelled to provide information |\n| GAGAS and single audits | May require reporting to the funding agency or others |\n| Issuer audits (Section 10A) | Specific escalation process |\n\nSeriousness or intent does not create an exception. Bruin's single audit is the one that may require reporting.\n\nSee [Outside the Entity](/aud/audit-planning-and-risk-assessment/compliance-with-laws-and-regulations#outside-the-entity).",
       "followups": [
         "Who should hear about the noncompliance first inside Bruin?",
         "Who might a single audit's findings be reported to?",
         "Are grant terms a direct-effect law for Bruin?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00283.mcq-explain-choices": 1,
-    "MCQ-AUD-00283.mcq-concept": 1,
+    "MCQ-AUD-00283.mcq-explain-choices": 2,
+    "MCQ-AUD-00283.mcq-concept": 2,
     "MCQ-AUD-00283.mcq-remember": 1
   }
 }

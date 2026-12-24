@@ -3,16 +3,16 @@
   "hash": "83597eac6a59",
   "answers": [
     {
-      "id": "MCQ-REG-00452.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00452.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $1,200; $240. The $1,800 paid to the dentist is a qualified medical expense and comes out tax free. The $1,200 spent on the vacation is included in gross income, and because Owen is under 65 it carries a 20% additional tax: $1,200 × 20% = $240.\n\n**$0; $0.** This treats any HSA withdrawal as a tax-free return of what was put in, the way withdrawals of Roth IRA contributions work. An HSA distribution is tax free only to the extent it pays qualified medical expenses.\n\n**$1,200; $0.** This includes the vacation money in income but stops there. A nonmedical distribution before age 65 also carries a 20% additional tax. The tax is waived at 65 or older, on disability, or at death, and none of those applies to Owen.\n\n**$1,200; $120.** This uses a 10% rate: $1,200 × 10% = $120. Ten percent is the additional tax on early IRA distributions, and on failing the HSA testing period. A nonmedical HSA distribution before 65 carries 20%.\n\n**$1,200; $240.** This is the answer. Only the $1,200 used for the vacation is taxable, and the additional tax is 20% of that amount.\n\nOwen's $12,000 balance before the withdrawal is there to distract. The tax turns on how the money was spent, not on how much was left in the account.",
+      "text": "The answer is $1,200; $240. The dentist's $1,800 is a qualified medical expense and comes out tax free. The vacation's $1,200 is income, plus a 20% additional tax because Owen is under 65.\n\n**$0; $0.** An HSA withdrawal is tax free only if it pays qualified medical expenses.\n\n**$1,200; $0.** This skips the 20% additional tax. It is waived only at 65 or older, on disability, or at death.\n\n**$1,200; $120.** This uses 10%, the rate for early IRA withdrawals and HSA testing period failures. Nonmedical HSA withdrawals carry 20%.\n\n**$1,200; $240.** This is the answer: 20% × $1,200 = $240.",
       "followups": [
         "What if Owen were 66 when he took the money?",
         "Are HSA contributions themselves deductible?",
         "How does the 10% HSA testing-period tax differ?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00452.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-00452.mcq-explain-choices": 1,
+    "MCQ-REG-00452.mcq-explain-choices": 2,
     "MCQ-REG-00452.mcq-concept": 1,
     "MCQ-REG-00452.mcq-steps": 1
   }

@@ -3,33 +3,33 @@
   "hash": "9e02cbae367c",
   "answers": [
     {
-      "id": "MCQ-AUD-00101.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00101.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is U.S. GAAP issued by the GASB. The GASB writes standards for state and local governments, and a recognized framework is presumed acceptable for the kinds of entities it was designed for. A privately held manufacturer is not one of them.\n\n**U.S. GAAP issued by the FASB.** The FASB's standards are designed for nongovernmental entities such as Grizzly, so they are presumed acceptable for its general purpose statements.\n\n**IFRS issued by the IASB.** The IASB is a recognized standard setter that writes IFRS for profit-oriented entities. IFRS is presumed acceptable for the general purpose statements of a company like Grizzly.\n\n**U.S. GAAP issued by the GASB.** This is the answer. The \"U.S. GAAP\" label is what makes it tempting, since GASB standards are U.S. GAAP for governments. But the presumption of acceptability runs only to the kinds of entities a standard setter writes for, and the GASB's standards fit a county, not a manufacturer.\n\n**The income tax basis of accounting.** The tax basis is a special purpose framework. It can be acceptable when it suits the purpose of the statements and their intended users, and Grizzly's statements go to its owners and its bank. If Grizzly used it, the audit would also follow AU-C 800.\n\nThe question asks for the **least likely** framework, so three choices are acceptable and the one that does not fit the entity is the answer. Management's willingness to acknowledge its responsibilities settles the other precondition; it does not bear on this one.",
+      "text": "The answer is U.S. GAAP issued by the GASB. The GASB writes standards for state and local governments. A framework is presumed acceptable only for the kinds of entities it was designed for.\n\n**U.S. GAAP issued by the FASB.** The FASB writes standards for nongovernmental entities such as Grizzly, so this framework is presumed acceptable.\n\n**IFRS issued by the IASB.** A recognized standard setter writes it for profit-oriented entities like Grizzly.\n\n**U.S. GAAP issued by the GASB.** This is the answer. It is U.S. GAAP, but for governments, not a manufacturer.\n\n**The income tax basis of accounting.** This special purpose framework can be acceptable when it suits the statements' purpose and users, here owners and a bank. The audit would then also follow AU-C 800.",
       "followups": [
         "What does AU-C 800 add when a special purpose framework is used?",
         "Is a regulatory basis a special purpose framework?",
         "What factors does the auditor weigh in judging a framework?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00101.mcq-concept.v1",
+      "id": "MCQ-AUD-00101.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the first precondition for an audit: an acceptable financial reporting framework. Without one, management has no proper basis for preparing the statements, and the auditor has no suitable criteria for evaluating them. The auditor settles this before acceptance.\n\nAU-C 210 points to several factors:\n\n- the **nature of the entity**: a business, a not-for-profit, or a government;\n- the **purpose of the statements**: the common needs of a wide range of users, or the needs of specific users;\n- the **nature of the statements**: a complete set or a single statement; and\n- whether **law or regulation prescribes** a framework.\n\nFor general purpose statements, frameworks established by recognized standard setters, the FASB, the GASB, the FASAB, and the IASB, are presumed acceptable for the kinds of entities they were written for. A special purpose framework, such as the cash basis, the tax basis, a regulatory basis, or a contractual basis, can also be acceptable when it suits the statements' purpose and their intended users.\n\n| Framework | Written for | Fits Grizzly? |\n|---|---|---|\n| FASB U.S. GAAP | Nongovernmental entities | Yes |\n| IASB IFRS | Profit-oriented entities | Yes |\n| GASB U.S. GAAP | State and local governments | No |\n| Income tax basis | Special purpose, when it suits users | Can, for owners and a bank |\n\nGrizzly is a privately held manufacturer, a business. The nature of the entity rules out the GASB's standards, so they are the framework the firm would be least likely to accept. See [Determining Whether the Framework Is Acceptable](/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#determining-whether-the-framework-is-acceptable).",
+      "text": "The first precondition for an audit is an acceptable financial reporting framework. It gives the criteria for preparing and judging the statements.\n\nAU-C 210 looks at:\n\n- the **nature of the entity** (business, not-for-profit, or government);\n- the **purpose of the statements** (many users' common needs, or specific users' needs);\n- the **nature of the statements** (a complete set or a single statement); and\n- whether **law or regulation** prescribes a framework.\n\nFor general purpose statements, frameworks of recognized standard setters (FASB, GASB, FASAB, IASB) are presumed acceptable for the entities they were written for. Special purpose frameworks, such as cash, tax, regulatory, or contractual basis, can also be acceptable when they suit the statements' purpose and users.\n\nGrizzly is a business, so GASB standards do not fit.\n\nSee [Determining Whether the Framework Is Acceptable](/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#determining-whether-the-framework-is-acceptable).",
       "followups": [
         "When is a special purpose framework acceptable?",
         "Can a single financial statement be audited?",
         "What happens if no acceptable framework exists?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00101.mcq-explain-choices": 1,
-    "MCQ-AUD-00101.mcq-concept": 1,
+    "MCQ-AUD-00101.mcq-explain-choices": 2,
+    "MCQ-AUD-00101.mcq-concept": 2,
     "MCQ-AUD-00101.mcq-remember": 1
   }
 }

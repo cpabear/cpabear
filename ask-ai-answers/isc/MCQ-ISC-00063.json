@@ -3,33 +3,33 @@
   "hash": "279c529e4a7f",
   "answers": [
     {
-      "id": "MCQ-ISC-00063.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00063.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is asynchronous replication; the latest changes can be lost. Two clues decide it: each change goes to the secondary shortly after it is saved, and transactions do not wait for confirmation.\n\n**Synchronous replication; each transaction waits for the distant site.** Synchronous replication confirms each change at the secondary before the transaction completes. Kodiak's transactions do not wait, so its replication is not synchronous. The drawback named is synchronous replication's own, which is exactly what Kodiak avoided over 1,500 miles.\n\n**Asynchronous replication; the latest changes can be lost.** This is the answer. Copying changes shortly after they occur, without waiting, keeps order entry fast and suits long distances. The price is that changes saved at the primary but not yet copied when it fails are lost.\n\n**Asynchronous replication; each transaction waits for the distant site.** The technique is right, but the drawback belongs to synchronous replication. Avoiding the wait is the point of asynchronous replication.\n\n**Mirroring; a mistaken deletion is copied to the second site.** Mirroring writes every change to both copies at the same moment. Kodiak's copies are made shortly after each change, so this is replication, not mirroring. The drawback named is real, but it applies to all three techniques, so it does not describe what sets Kodiak's choice apart.\n\nOn a \"respectively\" question, settle the first part, then check that the second part belongs to that same technique.",
+      "text": "The answer is asynchronous replication; the latest changes can be lost. Each change is copied shortly after it is saved, and transactions do not wait for the secondary site.\n\n**Synchronous replication; each transaction waits for the distant site.** Synchronous replication confirms each change at the secondary before the transaction completes. Kodiak's transactions do not wait.\n\n**Asynchronous replication; the latest changes can be lost.** This is the answer. Not waiting keeps order entry fast, even over long distances. But changes not yet copied when the primary fails are lost.\n\n**Asynchronous replication; each transaction waits for the distant site.** The technique is right, but the drawback belongs to synchronous replication. Asynchronous replication exists to avoid that wait.\n\n**Mirroring; a mistaken deletion is copied to the second site.** Mirroring writes both copies at the same moment, and Kodiak's copy comes afterward. Copying deletions is a weakness of replication too, so it does not set Kodiak's technique apart.",
       "followups": [
         "When would synchronous replication be the better choice?",
         "How many orders could Kodiak lose in an outage?",
         "Can the secondary copy also handle read requests?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00063.mcq-concept.v1",
+      "id": "MCQ-ISC-00063.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the three ways to keep a live copy of data, and what each one costs.\n\nAll three copy data to a second disk or system, so operations can continue, or resume quickly, if the primary fails. They differ in when the copy is made:\n\n| Technique | When the copy is made | Effect |\n|---|---|---|\n| Mirroring | At the same moment: every write goes to both copies | Near-instant failover, essentially no data loss |\n| Synchronous replication | Before the transaction completes: the secondary confirms each change | No data loss, but every transaction waits, so it suits shorter distances |\n| Asynchronous replication | Shortly after the change, without waiting | Fast and suits long distances, but the latest changes can be lost if the primary fails |\n\nThe trade-off is wait or risk. Synchronous replication waits for the distant site and loses nothing; asynchronous replication does not wait and accepts a small window of loss.\n\nKodiak's facts fit the third row: the secondary is 1,500 miles away, each change is sent shortly after it is saved, and transactions do not wait for confirmation. If the primary site lost power, the secondary could take over within minutes, missing only the orders saved in the moments before the outage. So the answer is asynchronous replication, with the latest changes at risk.\n\nAll three techniques copy mistakes too, which is why none replaces backups. See [Mirroring and Replication](/isc/information-systems/availability#mirroring-and-replication).",
+      "text": "Mirroring and replication keep a current copy in case the primary fails. They differ in timing.\n\n| Technique | When the copy is made | Effect |\n|---|---|---|\n| Mirroring | At the same moment: every write goes to both copies | Near-instant failover, essentially no data loss |\n| Synchronous replication | Before the transaction completes: the secondary confirms each change | No data loss, but every transaction waits, so it suits shorter distances |\n| Asynchronous replication | Shortly after the change, without waiting | Fast and suits long distances, but the latest changes can be lost if the primary fails |\n\nKodiak's transactions do not wait, so it risks losing the latest changes.\n\nAll of these copy mistakes too, so none replaces backups. See [Mirroring and Replication](/isc/information-systems/availability#mirroring-and-replication).",
       "followups": [
         "Can asynchronous replication meet a recovery point objective of zero?",
         "Why does distance matter for synchronous replication?",
         "Why doesn't replication replace backups?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00063.mcq-explain-choices": 1,
-    "MCQ-ISC-00063.mcq-concept": 1,
+    "MCQ-ISC-00063.mcq-explain-choices": 2,
+    "MCQ-ISC-00063.mcq-concept": 2,
     "MCQ-ISC-00063.mcq-remember": 1
   }
 }

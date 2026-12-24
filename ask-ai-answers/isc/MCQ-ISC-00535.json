@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00535.mcq-concept.v1",
+      "id": "MCQ-ISC-00535.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests where an entity's own technical testing fits in the Trust Services Criteria.\n\nThe idea: an entity needs to know whether its controls keep working, and it finds out in two ways. Some checks run all the time as part of normal operations. Others are done from time to time, standing apart from the daily routine, to take a fresh look. COSO calls the first ongoing evaluations and the second separate evaluations, and both are monitoring.\n\nThe rule: CC4, monitoring activities, covers ongoing and separate evaluations of whether controls are present and functioning, and the communication of the deficiencies they find. The Trust Services Criteria point to both kinds of technical testing:\n\n| Testing | Criterion | Role |\n|---|---|---|\n| Vulnerability scans | CC7.1 | A point of focus has the entity scan periodically and after significant changes, and fix findings on a timely basis |\n| Penetration tests | CC4.1 | A point of focus names penetration testing as one kind of separate evaluation |\n\nKingfisher hires an outside firm once a year to test the in-scope systems, and management reviews the results. That is a periodic evaluation, apart from day-to-day operations, of whether security controls work. It is not ongoing, because it does not run continuously; it is not risk assessment, because it evaluates controls rather than identifying risks; and it has nothing to do with changes.\n\nSo the penetration test is a separate evaluation under CC4. See [Using Vulnerability Scans and Penetration Tests](/isc/security/security-testing#using-vulnerability-scans-and-penetration-tests).",
+      "text": "CC4, monitoring activities, covers evaluations of whether controls are present and functioning. **Ongoing evaluations** run as part of normal operations. **Separate evaluations** are periodic, fresh looks apart from the daily routine. The Trust Services Criteria name penetration testing as one kind of separate evaluation.\n\n| Testing | Criterion | Role |\n|---|---|---|\n| Vulnerability scans | CC7.1 | A point of focus has the entity scan periodically and after significant changes, and fix findings on a timely basis |\n| Penetration tests | CC4.1 | A point of focus names penetration testing as one kind of separate evaluation |\n\nKingfisher's yearly test, reviewed by management, checks whether controls work. It is not continuous, evaluates controls rather than identifying risks as CC3 does, and involves no changes. See [Using Vulnerability Scans and Penetration Tests](/isc/security/security-testing#using-vulnerability-scans-and-penetration-tests).",
       "followups": [
         "Why must penetration testers be independent?",
         "What do CC1 through CC5 restate?",
         "How should the CPA use the test report as evidence?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-ISC-00535.mcq-explain-choices": 1,
-    "MCQ-ISC-00535.mcq-concept": 1,
+    "MCQ-ISC-00535.mcq-concept": 2,
     "MCQ-ISC-00535.mcq-remember": 1
   }
 }

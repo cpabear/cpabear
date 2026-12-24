@@ -15,20 +15,20 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-01070.mcq-concept.v1",
+      "id": "MCQ-ISC-01070.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests the common deficiencies in security awareness programs and how to recognize each one from the facts.\n\nThe chapter lists five:\n\n| Deficiency | Why it matters |\n|---|---|\n| Not all personnel complete training | Untrained people are easier targets for social engineering |\n| Content is not updated | People do not recognize new tactics |\n| One-size-fits-all content | Role-specific risks, such as payment fraud, go unaddressed |\n| No follow-up on repeated simulation failures | Repeat clickers keep putting the entity at risk |\n| No tracking of completion or results | The entity cannot show that the program operates |\n\nThe idea behind the follow-up deficiency is that a program's averages can look good while a few people remain the weak point. An attacker needs only one click. A program that simulates phishing but does nothing when the same people fail again and again has found its risk and left it in place.\n\nIllini's facts rule out the other deficiencies one by one: everyone completed the course, recent attack examples are added every year, and results are tracked by employee. The overall click rate fell from 11% to 6%, but the same 14 employees clicked in every simulation, and clicking has no consequence. That is the follow-up gap.\n\nSee [Common Deficiencies](/isc/security/security-testing#common-deficiencies).",
+      "text": "Security awareness programs have five common deficiencies:\n\n| Deficiency | Why it matters |\n|---|---|\n| Not all personnel complete training | Untrained people are easier targets for social engineering |\n| Content is not updated | People do not recognize new tactics |\n| One-size-fits-all content | Role-specific risks, such as payment fraud, go unaddressed |\n| No follow-up on repeated simulation failures | Repeat clickers keep putting the entity at risk |\n| No tracking of completion or results | The entity cannot show that the program operates |\n\nA program's averages can look good while a few people remain the weak point, and an attacker needs only one click.\n\nIllini's staff all finished, the course adds recent examples, and results are tracked by employee. But the same 14 people clicked in all four simulations with no consequence. That is the follow-up gap. See [Common Deficiencies](/isc/security/security-testing#common-deficiencies).",
       "followups": [
         "What evidence shows that training actually changes behavior?",
         "How should Illini follow up with its repeat clickers?",
         "Why is one-size-fits-all content a deficiency?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-ISC-01070.mcq-explain-choices": 1,
-    "MCQ-ISC-01070.mcq-concept": 1
+    "MCQ-ISC-01070.mcq-concept": 2
   }
 }

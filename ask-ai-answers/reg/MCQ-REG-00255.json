@@ -3,33 +3,33 @@
   "hash": "93cf4a6d251f",
   "answers": [
     {
-      "id": "MCQ-REG-00255.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00255.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the UCC's implied warranty of merchantability covers the cabinets. Services predominate, so this is a hybrid transaction, and under the 2022 amendments the Article 2 rules that relate mainly to the goods still apply to the goods part of the deal.\n\n**The UCC's implied warranty of merchantability covers the cabinets.** This is the answer. Design and labor make up $30,000 of the $36,000 price, so services predominate. Under the amendments, goods-related rules such as the implied warranties still reach the $6,000 of cabinets. Cub sells cabinets, so it is a merchant for them, and cabinet doors that warp in normal use are not fit for their ordinary purpose.\n\n**Common law governs the contract, so no implied warranty covers the cabinets.** This is the all-or-nothing result of the predominant purpose test before the 2022 amendments. Cub's state has adopted the amendments, so the goods-related rules still reach the cabinets.\n\n**Article 2 governs the whole contract, including the design and labor.** Article 2 governs an entire mixed contract only when the goods predominate. Here the cabinets are $6,000 of a $36,000 job.\n\n**No warranty of merchantability arises, because Cub is mainly a contractor.** A merchant is a party that deals in goods of the kind sold. Cub regularly sells cabinets, so it is a merchant for this sale, even though most of its price is for labor.\n\nThe contract's silence about warranties does not matter. Implied warranties arise by law unless they are disclaimed.",
+      "text": "The answer is The UCC's implied warranty of merchantability covers the cabinets. The job is mainly services, but under the 2022 amendments, goods rules such as this warranty still apply to the goods.\n\n**The UCC's implied warranty of merchantability covers the cabinets.** This is the answer. Cub sells cabinets, so it is a merchant, and warped doors are unfit for ordinary use.\n\n**Common law governs the contract, so no implied warranty covers the cabinets.** This was the result before the amendments, which Cub's state has adopted.\n\n**The UCC governs the whole contract, including the design and labor.** That happens only when goods predominate. Cabinets are $6,000 of $36,000.\n\n**No warranty of merchantability arises, because Cub is mainly a contractor.** A merchant deals in goods of that kind. Cub sells cabinets, even if labor is most of its price.",
       "followups": [
         "What governs a dispute about Cub's design work?",
         "What if Cub did not usually sell cabinets?",
         "What if the cabinets had cost $30,000 of the price?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00255.mcq-concept.v2",
+      "id": "MCQ-REG-00255.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question combines two rules from the chapter: which law governs a contract that mixes goods and services, and when a seller gives the warranty of merchantability.\n\nThe first rule is the predominant purpose test. If the main purpose of a mixed contract is goods, Article 2 governs the whole contract; if it is services, common law governs. The 2022 amendments, now adopted by most states, soften the services side for these hybrid transactions:\n\n| Main purpose | Before the 2022 amendments | Under the 2022 amendments |\n|---|---|---|\n| Goods | Article 2 governs everything | Article 2 governs everything |\n| Services | Common law governs everything | Common law governs, but Article 2 rules that relate mainly to the goods still apply to the goods part |\n\nThe second rule is the warranty itself. Every sale by a merchant who deals in goods of the kind includes a warranty that the goods are merchantable, which includes being fit for their ordinary purposes.\n\nCub's job is $30,000 of design and labor and $6,000 of cabinets, so services predominate. Cub's state has adopted the amendments, so the implied warranties, which relate mainly to the goods, still cover the cabinets. Cub sells cabinets from its stock, so it is a merchant for them, and doors that warp in normal use breach the warranty. The design and labor stay under common law. See [Overview](/reg/business-law/sales-article-of-the-ucc#overview).",
+      "text": "For a contract mixing goods and services, the predominant purpose test asks which is the main point. If goods, Article 2 governs everything. If services, common law governs. The 2022 amendments add one change for services deals: Article 2 rules that relate mainly to the goods still apply to the goods part.\n\nOne such rule is the implied warranty of merchantability. A merchant who deals in goods of the kind warrants that they are fit for their ordinary purposes.\n\nHere design and labor are $30,000 of $36,000, so services predominate. The warranty still covers Cub's cabinets. See [Overview](/reg/business-law/sales-article-of-the-ucc#overview).",
       "followups": [
         "What other Article 2 rules relate mainly to the goods?",
         "Would the result differ in a state without the amendments?",
         "Could an \"as is\" clause have removed this warranty?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00255.mcq-explain-choices": 2,
-    "MCQ-REG-00255.mcq-concept": 2,
+    "MCQ-REG-00255.mcq-explain-choices": 3,
+    "MCQ-REG-00255.mcq-concept": 3,
     "MCQ-REG-00255.mcq-remember": 1
   }
 }

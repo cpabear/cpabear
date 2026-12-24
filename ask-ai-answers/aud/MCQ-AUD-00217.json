@@ -3,33 +3,33 @@
   "hash": "9a190ec8f580",
   "answers": [
     {
-      "id": "MCQ-AUD-00217.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00217.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a walkthrough of one payment and its documents. Following one payment through the process with Bear's own documents and systems lets the auditor evaluate how the three-way match is designed and see that it is actually performed, which covers both design and implementation.\n\n**An inquiry of the accounts payable clerk who performs the match.** Inquiry is useful, and a walkthrough usually includes it, but inquiry alone is not enough to evaluate design and determine implementation. The auditor must also observe, inspect, or follow a transaction through the process.\n\n**A reading of Bear's written policy that requires the match.** A written policy describes how the control is supposed to work, which bears on design. It does not show that the control is actually in use. A policy can sit in a manual while clerks pay invoices without matching them.\n\n**A review of last year's documentation of the match.** Last year's documentation can be a starting point, but the auditor must evaluate whether it remains relevant and reliable this year. On its own, it does not show that the control is in place now.\n\n**A walkthrough of one payment and its documents.** This is the answer. Following a payment back through the vendor invoice, the receiving report, and the purchase order, and seeing evidence that they were matched before payment, shows both how the control is built and that it operated on a real transaction.\n\nThe fact that the policy has been in place for many years is there to make the written policy look sufficient. Age does not show that a control is in use today.",
+      "text": "The answer is a walkthrough of one payment and its documents. It lets the auditor evaluate how the three-way match is designed and see that it is actually performed.\n\n**An inquiry of the accounts payable clerk who performs the match.** Asking is useful, but inquiry alone is not enough. The auditor must also observe, inspect, or follow a transaction.\n\n**A reading of Bear's written policy that requires the match.** A policy shows how the control should work. It does not show that anyone follows it, however old it is.\n\n**A review of last year's documentation of the match.** This can be a starting point only after checking it is still relevant and reliable. It does not show the control is in place now.\n\n**A walkthrough of one payment and its documents.** This is the answer. Tracing one payment to the invoice, receiving report, and purchase order shows the design and that it works on a real transaction.",
       "followups": [
         "Would the walkthrough show the match worked all year?",
         "What documents does a three-way match compare?",
         "Can observation alone determine implementation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00217.mcq-concept.v1",
+      "id": "MCQ-AUD-00217.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what evidence the auditor needs to evaluate a control's design and determine whether it has been implemented. For each identified control, the auditor does both, on every audit, and that takes more than inquiry.\n\nThe two parts ask different questions:\n\n- **Design:** could the control, as described, prevent or detect a misstatement?\n- **Implementation:** does the control actually exist and is it being used?\n\nA procedure has to answer both to do the job:\n\n| Procedure | Design | Implementation |\n|---|---|---|\n| Inquiry of the clerk | Partly, but inquiry alone is not enough | No |\n| Reading the written policy | Yes, how it is supposed to work | No |\n| Last year's documentation | Only after evaluating whether it is still relevant and reliable | No, not for this year |\n| Walkthrough of one payment | Yes | Yes |\n\nA walkthrough follows a transaction from initiation to the ledger using the entity's own documents and systems, so the auditor sees the control as it is built and as it is used. That is why the chapter describes walkthroughs as a way to confirm the understanding and evaluate the design and implementation of controls along the way.\n\nBear's auditor needs to accomplish both for the three-way match. The policy, the clerk's description, and last year's file each fall short on implementation; a walkthrough of one payment covers both. Testing whether the match operated effectively all year would be a separate step, needed only if the auditor plans to rely on it. See [Internal Control and the IT Environment](/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#internal-control-and-the-it-environment).",
+      "text": "For each identified control, the auditor must answer two questions, and it takes more than inquiry:\n\n- **Design:** could the control, as described, prevent or detect a misstatement?\n- **Implementation:** does it exist and is it being used?\n\n| Procedure | Design | Implementation |\n|---|---|---|\n| Inquiry of the clerk | Partly | No |\n| Reading the policy | How it should work | No |\n| Last year's documentation | Only if still relevant | No |\n| Walkthrough | Yes | Yes |\n\nOnly the walkthrough answers both. Testing effectiveness all year would be a separate step, needed if the auditor plans to rely on the match. See [Internal Control and the IT Environment](/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#internal-control-and-the-it-environment).",
       "followups": [
         "What other procedures besides a walkthrough can evaluate design?",
         "Is the three-way match an entity-level control?",
         "When would the auditor test the match's operating effectiveness?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00217.mcq-explain-choices": 1,
-    "MCQ-AUD-00217.mcq-concept": 1,
+    "MCQ-AUD-00217.mcq-explain-choices": 2,
+    "MCQ-AUD-00217.mcq-concept": 2,
     "MCQ-AUD-00217.mcq-remember": 1
   }
 }

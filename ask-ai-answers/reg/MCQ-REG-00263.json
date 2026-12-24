@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00263.mcq-concept.v1",
+      "id": "MCQ-REG-00263.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question combines two rules: how an express warranty arises, and how a buyer that keeps defective goods measures its damages.\n\n**The warranty.** A description of the goods that is part of the basis of the bargain creates an express warranty. The seller need not say \"warrant\" or \"guarantee,\" and the buyer need not prove reliance. \"Solid oak\" is a description, and oak veneer over particleboard breaches it.\n\n**The remedy.** A buyer that discovers a defect can reject the goods, revoke its acceptance in narrow cases, or keep them and recover damages for accepted goods. Bear kept the desks and promptly notified Polar, so it takes the last route. Those damages are the loss resulting in the ordinary course from the breach, measured here as the difference between the goods' value as warranted and their value as delivered.\n\nThe measure aims to put Bear where it would have been had the warranty been true. Had the desks been solid oak, Bear would own desks worth $22,000. It owns desks worth $19,000 instead.\n\n| Item | Amount |\n|---|---|\n| Value as warranted | $22,000 |\n| Value as delivered | $19,000 |\n| Damages | $3,000 |\n\nThe $20,000 price does not appear. Bear struck a good bargain, and the damages give it the full benefit of that bargain. See [Buyer's Remedies](/reg/business-law/sales-article-of-the-ucc#buyers-remedies).",
+      "text": "A description that is part of the basis of the bargain, such as \"solid oak,\" is an express warranty. The seller need not say \"warranty,\" and the buyer need not prove reliance.\n\nA buyer that keeps defective goods can recover damages for accepted goods: their value as warranted minus their value as delivered. This gives the buyer what the warranty promised. The price does not enter, so a good bargain is preserved.\n\nHere the desks should have been worth $22,000 and are worth $19,000. See [Buyer's Remedies](/reg/business-law/sales-article-of-the-ucc#buyers-remedies).",
       "followups": [
         "How do damages for accepted goods differ from cover?",
         "What makes a description part of the basis of the bargain?",
         "Would an \"as is\" clause have changed the result?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00263.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00263.mcq-explain-choices": 1,
-    "MCQ-REG-00263.mcq-concept": 1,
+    "MCQ-REG-00263.mcq-concept": 2,
     "MCQ-REG-00263.mcq-steps": 1
   }
 }

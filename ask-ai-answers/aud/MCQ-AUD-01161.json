@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-01161.mcq-concept.v1",
+      "id": "MCQ-AUD-01161.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the wording that marks each level of assurance, and the review report's place among them. A review under AR-C 90 gives limited assurance, built mainly from inquiry and analytical procedures. That is more than a compilation and much less than an audit, and each report's key sentence says exactly that much:\n\n| Engagement | Assurance | Key wording |\n|---|---|---|\n| Audit | Reasonable | An opinion that the statements present fairly, in all material respects |\n| Review | Limited | \"We are not aware of any material modifications that should be made\" |\n| Compilation | None | No opinion, conclusion, or any assurance |\n\nThe review report is titled with the word \"independent,\" describes management's and the accountant's responsibilities, states that a review is substantially less in scope than an audit and that no opinion is expressed, states that the accountant is required to be independent and to meet other ethical requirements, and gives the negative-assurance conclusion. It is dated no earlier than the date the accountant obtained sufficient review evidence.\n\nPolar's review found no material departures, and management signed the representation letter, so the review is complete and the conclusion is unmodified. The report includes the statement that the accountant is not aware of any material modifications that should be made. See [The Review Report](/aud/attestation-and-review-engagements/accounting-and-review-services#the-review-report).",
+      "text": "A review under AR-C 90 gives limited assurance, mainly through inquiry and analytical procedures. Each level of service has its own key wording:\n\n| Engagement | Assurance | Key wording |\n|---|---|---|\n| Audit | Reasonable | An opinion that the statements present fairly, in all material respects |\n| Review | Limited | \"We are not aware of any material modifications that should be made\" |\n| Compilation | None | No opinion, conclusion, or any assurance |\n\nThe review report has \"independent\" in its title and states that a review is substantially less in scope than an audit, that no opinion is expressed, and that the accountant must be independent. It is dated no earlier than when sufficient review evidence was obtained.\n\nPolar's review found no departures, so the report gives the unmodified negative-assurance conclusion. See [The Review Report](/aud/attestation-and-review-engagements/accounting-and-review-services#the-review-report).",
       "followups": [
         "What happens if the accountant is not independent of Polar?",
         "How does a review report handle going concern doubt?",
         "Does a review report ever include a disclaimer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-01161.mcq-explain-choices": 1,
-    "MCQ-AUD-01161.mcq-concept": 1,
+    "MCQ-AUD-01161.mcq-concept": 2,
     "MCQ-AUD-01161.mcq-remember": 1
   }
 }

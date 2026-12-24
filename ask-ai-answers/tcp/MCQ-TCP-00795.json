@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00795.mcq-concept.v1",
+      "id": "MCQ-TCP-00795.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests §1239 when control comes partly through family attribution.\n\nIn plain English, §1239 turns the whole gain on a sale of depreciable property to a controlled entity into ordinary income, so an owner cannot cash in appreciation at capital gain rates while her company depreciates the higher basis. Whether the buyer is \"controlled\" counts the shares the seller owns through family, the same way §267 does.\n\nThe rules:\n\n- A controlled entity includes a corporation in which the seller owns more than 50% of the value of the stock, counting constructive ownership.\n- Control is measured with the §267(c) attribution rules other than the partner rule. Family attribution counts.\n- The property must be depreciable in the buyer's hands.\n\n| Test | Harper's facts | Met? |\n|---|---|---|\n| Control | 20% directly + 35% through her son = 55% | Yes |\n| Depreciable by the buyer | Kodiak will use the building in its business | Yes |\n| Gain | $330,000 - $210,000 = $120,000 | Yes |\n\nSo the entire $120,000 gain on the building is ordinary income, not §1231 gain. Without §1239, an individual's straight-line building has no recapture: $90,000 of the gain would be unrecaptured §1250 gain and all of it §1231 gain. The land is not depreciable and was sold at its basis, so it adds nothing. See [Related Persons Under §1239](/tcp/property-transactions/related-party-transactions#related-persons-under-1239).",
+      "text": "§1239 makes the whole gain ordinary on depreciable property sold to a controlled entity. A corporation is controlled when the seller owns more than 50% of its stock, counting constructive ownership under §267(c) (but not the partner rule).\n\nHarper owns 20% directly plus 35% through her son, 55%. Kodiak will use the building, so it is depreciable to the buyer. The whole $330,000 - $210,000 = $120,000 is ordinary.\n\nWithout §1239, an individual's straight-line building has no recapture: it would be §1231 gain, with $90,000 unrecaptured §1250 gain. The land, sold at basis, adds nothing. See [Related Persons Under §1239](/tcp/property-transactions/related-party-transactions#related-persons-under-1239).",
       "followups": [
         "Does the partner rule count for §1239 control?",
         "What if Harper sold the building directly to her son?",
         "Would a trust for Harper's benefit be related under §1239?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00795.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00795.mcq-explain-choices": 1,
-    "MCQ-TCP-00795.mcq-concept": 1,
+    "MCQ-TCP-00795.mcq-concept": 2,
     "MCQ-TCP-00795.mcq-steps": 1
   }
 }

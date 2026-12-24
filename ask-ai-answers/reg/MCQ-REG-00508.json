@@ -15,33 +15,33 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-00508.mcq-concept.v2",
+      "id": "MCQ-REG-00508.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests which pass-through income is self-employment income. The idea is that SE tax falls on earnings from a business the taxpayer carries on, not on investment returns, and the answer depends on the kind of owner:\n\n| Owner | What is self-employment income |\n|---|---|\n| Sole proprietor or owner of a disregarded entity | All net profit on Schedule C |\n| General partner | Distributive share of ordinary business income plus guaranteed payments |\n| Limited partner | Only guaranteed payments for services, unless the partner plays a significant role in running the business |\n| S corporation shareholder | None; a shareholder who works for the corporation gets W-2 wages instead |\n\nAcross every row, some items never count: interest, dividends, and gains from selling property, including §1231 gains. Distributions are not income at all; they reduce basis.\n\nJordan is a general partner, so both the $50,000 distributive share and the $18,000 of guaranteed payments are self-employment income: $68,000. The $2,000 of interest and the $5,000 net §1231 gain are taxable but excluded from SE income, and the $30,000 of distributions only reduces basis. Schedule SE then applies the 92.35% factor to the $68,000. See [Self-Employment Tax by Entity](/reg/taxation-of-individuals/pass-through-entity-reporting#self-employment-tax-by-entity).",
+      "text": "SE tax falls on earnings from a business, not investment returns.\n\n| Owner | What is self-employment income |\n|---|---|\n| Sole proprietor or owner of a disregarded entity | All net profit on Schedule C |\n| General partner | Distributive share of ordinary business income plus guaranteed payments |\n| Limited partner | Only guaranteed payments for services, unless the partner plays a significant role in running the business |\n| S corporation shareholder | None; a shareholder who works for the corporation gets W-2 wages instead |\n\nInterest, dividends, and property gains, including §1231, never count. Distributions only reduce basis.\n\nSo Jordan, a general partner, has $50,000 plus $18,000, or $68,000, before the 92.35% factor. See [Self-Employment Tax by Entity](/reg/taxation-of-individuals/pass-through-entity-reporting#self-employment-tax-by-entity).",
       "followups": [
         "When is a limited partner's share SE income?",
         "How does reasonable compensation work for S corporation owners?",
         "Is all of a sole proprietor's profit SE income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00508.mcq-steps.v2",
+      "id": "MCQ-REG-00508.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Identify the kind of owner.** Jordan is a general partner who works full time in the business.\n2. **Include the distributive share of ordinary business income.** For a general partner, it is self-employment income: $50,000.\n3. **Include the guaranteed payments for services.** They are self-employment income for every partner: $18,000.\n4. **Exclude the investment and property items.** The $2,000 of interest and the $5,000 net §1231 gain are not self-employment income.\n5. **Exclude the distributions.** The $30,000 is not income; it reduces Jordan's basis.\n6. **Add.** $50,000 + $18,000 = $68,000.\n\nThe answer is $68,000. The question stops before Schedule SE, where the 92.35% factor gives $68,000 × 92.35% = $62,798.\n\nOn the exam, read \"before the 92.35% factor\" carefully. A choice that applies the factor, or one that skips it when the question asks for the amount after it, is a common distractor.",
+      "text": "1. **Identify the owner:** a general partner.\n2. **Include ordinary income:** $50,000.\n3. **Include guaranteed payments:** $18,000.\n4. **Exclude** the $2,000 interest and $5,000 §1231 gain.\n5. **Exclude** the $30,000 distribution.\n6. **Add:** $50,000 + $18,000 = **$68,000**.",
       "followups": [
         "What if the K-1 showed an ordinary loss instead?",
         "What if Jordan also had $10,000 of dividends?",
         "What if the guaranteed payments were $30,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-REG-00508.mcq-explain-choices": 2,
-    "MCQ-REG-00508.mcq-concept": 2,
-    "MCQ-REG-00508.mcq-steps": 2
+    "MCQ-REG-00508.mcq-concept": 3,
+    "MCQ-REG-00508.mcq-steps": 3
   }
 }

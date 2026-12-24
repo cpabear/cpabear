@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00075.mcq-concept.v1",
+      "id": "MCQ-TCP-00075.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the senior deduction's phase-out raises the effective marginal rate. For 2025 through 2028, each taxpayer 65 or older gets a $6,000 deduction, allowed whether or not they itemize. On a joint return, each spouse's deduction shrinks by 6% of MAGI above $150,000. When both spouses qualify, both deductions shrink, so each extra dollar of income costs 12 cents of deduction in all and adds $1.12 of taxable income.\n\n| | Without conversion | With conversion |\n|---|---:|---:|\n| MAGI | $170,000 | $180,000 |\n| MAGI over $150,000 | $20,000 | $30,000 |\n| Each spouse's senior deduction | $4,800 | $4,200 |\n| Both senior deductions | $9,600 | $8,400 |\n\nThe conversion adds $10,000 of income and removes $1,200 of deductions, so taxable income rises by $11,200. In the 22% bracket that is $2,464 of tax, an effective rate of 22% × 1.12, about 24.6%.\n\nThis is one of the interactions to check before pricing any move, because the bracket rate alone understates the cost. Since the senior deduction applies only through 2028, income deferred past 2028 no longer costs part of it, which is worth weighing when a conversion can wait. See [The Marginal Rate That Matters](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#the-marginal-rate-that-matters).",
+      "text": "For 2025 through 2028, each taxpayer 65 or older gets a $6,000 deduction, even without itemizing. On a joint return, each one shrinks by 6% of MAGI over $150,000.\n\nWhen both spouses qualify, each extra dollar removes 12 cents of deductions and adds $1.12 of taxable income. The effective rate here is 22% × 1.12, about 24.6%.\n\nIncome deferred past 2028 no longer costs this deduction, which matters if a conversion can wait.\n\nSee [The Marginal Rate That Matters](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#the-marginal-rate-that-matters).",
       "followups": [
         "How does this differ from the extra standard deduction at 65?",
         "What if only Lennox were 65 or older?",
         "Would a larger conversion ever trigger the NIIT?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00075.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00075.mcq-explain-choices": 1,
-    "MCQ-TCP-00075.mcq-concept": 1,
+    "MCQ-TCP-00075.mcq-concept": 2,
     "MCQ-TCP-00075.mcq-steps": 1
   }
 }

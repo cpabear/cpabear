@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01049.mcq-concept.v1",
+      "id": "MCQ-BAR-01049.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the balance sheet reconciliation when it includes pension amounts and an internal service fund.\n\nThe logic is one rule: items that make fund balance smaller than net position are added, and items that make it larger are subtracted. Governmental funds report only current financial resources, so they leave out capital assets, long-term debt, and the net pension liability with its deferrals. Each item left out moves fund balance toward net position by its own effect:\n\n| Item | What it is government-wide | Reconciliation |\n|---|---|---|\n| Capital assets, net, $40,000,000 | Asset | Add |\n| Deferred outflows related to pensions, $1,500,000 | Deferred outflow, which raises net position like an asset | Add |\n| Internal service fund net position, $800,000 | Its assets less its liabilities | Add |\n| Bonds, $15,000,000, and premium, $600,000 | Liability | Subtract |\n| Net pension liability, $7,000,000 | Liability | Subtract |\n| Deferred inflows related to pensions, $2,000,000 | Deferred inflow, which lowers net position like a liability | Subtract |\n\nThe internal service fund is a proprietary fund, but because it serves only governmental departments, it is reported with governmental activities, so its net position joins theirs. Its $1,200,000 of billings to departments is eliminated in the statement of activities and does not enter this reconciliation.\n\n$6,500,000 + $40,000,000 + $1,500,000 + $800,000 - $15,000,000 - $600,000 - $7,000,000 - $2,000,000 = $24,200,000. See [Example: Balance Sheet Reconciliation](/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#example-balance-sheet-reconciliation).",
+      "text": "Governmental funds report only current financial resources. So the reconciliation adds what would raise net position and subtracts what would lower it.\n\n| Item | Reconciliation |\n|---|---|\n| Capital assets, net | Add |\n| Deferred outflows for pensions | Add (raise net position like an asset) |\n| Internal service fund net position | Add |\n| Bonds and premium | Subtract |\n| Net pension liability | Subtract |\n| Deferred inflows for pensions | Subtract |\n\nAn internal service fund serving only governmental departments is reported with governmental activities. Its billings are eliminated in the statement of activities and do not enter here.\n\nSee [Example: Balance Sheet Reconciliation](/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#example-balance-sheet-reconciliation).",
       "followups": [
         "Does the general fund report any pension liability?",
         "Is the internal service fund's net position ever subtracted?",
         "How will premium amortization change next year's reconciliation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01049.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01049.mcq-explain-choices": 1,
-    "MCQ-BAR-01049.mcq-concept": 1,
+    "MCQ-BAR-01049.mcq-concept": 2,
     "MCQ-BAR-01049.mcq-steps": 1
   }
 }

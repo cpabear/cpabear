@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00620.mcq-concept.v1",
+      "id": "MCQ-BAR-00620.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests measurement period adjustments: how provisional amounts are refined and how the income effects are recorded.\n\nThe idea: valuations of an acquired business often are not finished by the first reporting date, so the acquirer records provisional amounts and refines them later. When the refinement arrives, the acquirer does not go back and reissue the earlier statements. It records the whole effect now.\n\nThe rules:\n\n- **What qualifies.** New information about facts and circumstances that existed at the acquisition date, learned within the measurement period, which ends when the acquirer has the information it was seeking and never lasts more than one year.\n- **Balance sheet.** The provisional asset or liability is adjusted, and goodwill takes the other side.\n- **No restatement.** The adjustment is recognized in the reporting period in which it is determined.\n- **Income effects.** If it changes depreciation, the acquirer records in current-period earnings the full amount, calculated as if the accounting had been completed on the acquisition date, and discloses (or presents) the portion that relates to earlier periods.\n\nFor Bear, the March 31, Year 2, appraisal raises equipment by $40,000 and lowers goodwill by $40,000:\n\n```journal\nMar 31, Year 2\nDr. Equipment[a] 40,000\nCr. Goodwill[a] 40,000\n```\n\nThe extra depreciation is $40,000 / 5 = $8,000 a year. Year 2 earnings carry $2,000 for the three months of Year 1 plus $8,000 for Year 2: $10,000. See [Measurement Period Adjustments](/bar/technical-accounting-combinations-and-reporting/business-combinations#measurement-period-adjustments).",
+      "text": "Valuations often are not finished by the first reporting date, so the acquirer records provisional amounts and refines them later.\n\n- **What qualifies:** new information about facts that existed at the acquisition date, within the measurement period (up to one year).\n- **Balance sheet:** adjust the asset or liability, with the other side to goodwill.\n- **No restatement:** record it in the period it is determined.\n- **Income effects:** record the full effect now, as if accounting were complete on the acquisition date, and disclose (or present) the earlier periods' portion.\n\nSo goodwill falls $40,000, and Year 2 takes $10,000 of extra depreciation.\n\nSee [Measurement Period Adjustments](/bar/technical-accounting-combinations-and-reporting/business-combinations#measurement-period-adjustments).",
       "followups": [
         "What if a fire had damaged the equipment instead?",
         "How long can the measurement period last?",
         "What is the equipment's carrying amount at the end of Year 2?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00620.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00620.mcq-explain-choices": 1,
-    "MCQ-BAR-00620.mcq-concept": 1,
+    "MCQ-BAR-00620.mcq-concept": 2,
     "MCQ-BAR-00620.mcq-steps": 1
   }
 }

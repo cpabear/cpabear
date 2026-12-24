@@ -3,33 +3,33 @@
   "hash": "bebe7841b464",
   "answers": [
     {
-      "id": "MCQ-ISC-00531.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00531.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to state in the scope section that it was not tested. The scope and objectives section sets out the systems, controls, and criteria evaluated, so it is where readers learn what the work covered and what it left out.\n\n**Report the untested HR system as a finding rated high.** A finding reports an issue observed in testing, with its condition, criteria, cause, and effect. The CPA observed nothing about the HR system, so there is no condition to report and nothing to rate. An untested system is not a weak system; its state is simply unknown.\n\n**Leave the HR system out of the report entirely.** Silence would let readers assume that the work covered every system, or that the HR system has no issues. The exclusion has to be stated.\n\n**Mention it only in a recommendation to test it later.** Recommendations suggest fixes for issues found. Readers learn what the work covered from the statement of scope, so a note tucked into a recommendation does not define the report's boundaries.\n\n**State in the scope section that it was not tested.** This is the answer. Saying plainly in the scope that the HR system was not tested tells readers not to take the absence of HR findings as evidence that its access controls work.\n\nThat management asked for the exclusion does not change where it belongs. Whatever the reason, the scope is where the report draws its boundaries.",
+      "text": "The answer is to state in the scope section that it was not tested. The scope tells readers what the work covered and left out.\n\n**Report the untested HR system as a finding rated high.** A finding needs an observed issue. Nothing was observed, so there is nothing to rate.\n\n**Leave the HR system out of the report entirely.** Readers could assume it was tested and had no issues.\n\n**Mention it only in a recommendation to test it later.** Recommendations fix issues found. They do not define the report's boundaries.\n\n**State in the scope section that it was not tested.** This is the answer. Readers then know that no HR findings does not mean its controls work, whatever the reason for excluding it.",
       "followups": [
         "What goes in the executive summary of the report?",
         "Could the CPA recommend testing the HR system next time?",
         "How does the report link findings to criteria?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00531.mcq-concept.v1",
+      "id": "MCQ-ISC-00531.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the structure of a security assessment report, and the job of its scope section.\n\nThe idea: readers of a report draw conclusions from what it says and from what it does not say. If a report lists findings for some systems and is silent about another, a reader will naturally assume the silent system was tested and came out clean. The report has to prevent that by saying where the work stopped.\n\nThe chapter's structure for a security assessment report:\n\n| Section | Purpose |\n|---|---|\n| Executive summary | A short overview of scope, approach, and key findings for management |\n| Scope and objectives | The systems, controls, and criteria evaluated |\n| Findings | Each issue observed, linked to the control or criterion it relates to |\n| Risk rating | The severity of each finding, based on impact and likelihood |\n| Recommendations | Suggested actions to fix each issue |\n\nKodiak's testing covered the general ledger and treasury systems against its access control policy. The HR system was excluded at management's request. That exclusion is a fact about what was evaluated, which is exactly what the scope and objectives section records. It is not a finding, because nothing was observed, and it is not a recommendation, because there is no issue to fix.\n\nSo the report should state in the scope section that the HR system was not tested. See [Security Assessment Reports](/isc/security/security-testing#security-assessment-reports).",
+      "text": "A security assessment report has an executive summary, scope and objectives, findings, risk ratings, and recommendations. The **scope** section lists the systems, controls, and criteria evaluated.\n\nSilence about a system invites readers to assume it was tested and came out clean. The exclusion of the HR system is not a finding, because nothing was observed, and not a recommendation, because there is no issue to fix. It belongs in the scope. See [Security Assessment Reports](/isc/security/security-testing#security-assessment-reports).",
       "followups": [
         "What five questions should each finding answer?",
         "How is a finding's risk rating determined?",
         "Should the executive summary mention the exclusion too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00531.mcq-explain-choices": 1,
-    "MCQ-ISC-00531.mcq-concept": 1,
+    "MCQ-ISC-00531.mcq-explain-choices": 2,
+    "MCQ-ISC-00531.mcq-concept": 2,
     "MCQ-ISC-00531.mcq-remember": 1
   }
 }

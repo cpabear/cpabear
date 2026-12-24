@@ -15,21 +15,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00790.mcq-concept.v1",
+      "id": "MCQ-FAR-00790.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a government reports money it holds for someone else.\n\nStart with ownership. If the resources belong to the government, they go in a governmental or proprietary fund. If the government only holds them for others, they go in a **fiduciary fund**, and they are excluded from the government-wide statements, because they cannot be used for the government's own programs.\n\nThen ask whether a qualifying trust holds them. Each trust fund type covers a particular kind of trust arrangement: pension and other employee benefit trusts, the external portion of investment pools, and private-purpose trusts that benefit individuals, private organizations, or other governments. Resources held for others **outside** a qualifying trust go in a **custodial fund**.\n\n| Question | Grizzly County's facts | Result |\n|---|---|---|\n| Whose money is it? | The school district's | Fiduciary fund |\n| Is it held in a qualifying trust? | No trust agreement | Custodial fund |\n\nTaxes a county collects for a school district, holds briefly, and remits each month are the chapter's standard example of a custodial fund. The county never reports them as its own revenue, so they belong in none of its governmental funds, and they stay out of its government-wide statements. See [Choosing the Right Fund](/far/specialized-reporting/governmental-accounting#choosing-the-right-fund).",
+      "text": "If a government only holds money for others, it goes in a **fiduciary fund**, left out of the government-wide statements.\n\nThen ask whether a qualifying trust holds it. Pension, investment, and private-purpose trusts use trust funds. Resources held **outside** a qualifying trust go in a **custodial fund**.\n\nThe school district's taxes are the standard example: held briefly, then remitted, never county revenue. See [Choosing the Right Fund](/far/specialized-reporting/governmental-accounting#choosing-the-right-fund).",
       "followups": [
         "Why are fiduciary funds excluded from government-wide statements?",
         "When would special assessment debt go in a custodial fund?",
         "Is a pension trust also a fiduciary fund?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-FAR-00790.mcq-explain-choices": 1,
-    "MCQ-FAR-00790.mcq-concept": 1,
+    "MCQ-FAR-00790.mcq-concept": 2,
     "MCQ-FAR-00790.mcq-remember": 1
   }
 }

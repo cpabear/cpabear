@@ -3,33 +3,33 @@
   "hash": "b9e3efe464a2",
   "answers": [
     {
-      "id": "MCQ-ISC-00381.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00381.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a business associate agreement; a service provider agreement. Ursa maintains PHI for a covered entity, which makes it a business associate under HIPAA, and it hosts the payment page, which makes it a third-party service provider that must acknowledge its responsibility for the account data in a written agreement under Requirement 12.8.\n\n**A business associate agreement; none, since Ursa is compliant.** The HIPAA half is right. The PCI DSS half is not: Ursa's Attestation of Compliance does not remove the need for a written agreement under Requirement 12.8. Using a compliant service provider never relieves an entity of managing it.\n\n**A business associate agreement; a service provider agreement.** This is the answer. Under HIPAA, Ursa hosts the patient portal and so maintains PHI on Grizzly Health's behalf; Grizzly Health must have a business associate agreement with it. Under PCI DSS, Ursa hosts the page where patients pay copays by card, so Grizzly Health must keep a written agreement in which Ursa acknowledges that it is responsible for the security of the account data it handles, or to the extent it could affect the security of Grizzly Health's cardholder data environment.\n\n**A data use agreement; a service provider agreement.** A data use agreement governs the disclosure of a limited data set, for research, public health, or health care operations. A vendor that maintains PHI for a covered entity needs a business associate agreement instead.\n\n**A GDPR processor contract; a business associate agreement.** A processor contract under Article 28 is the GDPR's agreement between a controller and a processor, and a business associate agreement is HIPAA's. The question asks about HIPAA and PCI DSS, and neither of these is the written agreement PCI DSS calls for with a service provider.\n\nThe Attestation of Compliance is evidence Grizzly Health uses to monitor Ursa's compliance each year, not a substitute for the agreement.",
+      "text": "The answer is a business associate agreement; a service provider agreement. Ursa hosts both patient records and a card payment page.\n\n**A business associate agreement; none, since Ursa is compliant.** The HIPAA half is right. But an Attestation of Compliance does not replace the written agreement required by PCI DSS Requirement 12.8.\n\n**A business associate agreement; a service provider agreement.** This is the answer. Ursa maintains protected health information (PHI) for the hospital, so HIPAA requires a business associate agreement. It also hosts the payment page, so Requirement 12.8 requires a written agreement acknowledging its responsibility for account data security.\n\n**A data use agreement; a service provider agreement.** It covers disclosing a limited data set for research, public health, or health care operations, not a vendor holding PHI.\n\n**A GDPR processor contract; a business associate agreement.** A processor contract belongs to the GDPR, not HIPAA, and this omits the PCI DSS agreement.",
       "followups": [
         "What else must Grizzly Health do under Requirement 12.8?",
         "Would Ursa need a GDPR contract for Irish patients?",
         "Is Ursa a covered entity under HIPAA?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00381.mcq-concept.v1",
+      "id": "MCQ-ISC-00381.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the agreement each source requires when an organization hands data to a vendor. Each source protects a different kind of data and names its own contract.\n\n| Source | Relationship | Required agreement | What it does |\n|---|---|---|---|\n| HIPAA | Covered entity and business associate | Business associate agreement | Binds a vendor that creates, receives, maintains, or transmits PHI for the covered entity |\n| HIPAA | Covered entity and recipient of a limited data set | Data use agreement | Lets a limited data set be disclosed for research, public health, or health care operations; the recipient promises not to identify or contact the individuals |\n| GDPR | Controller and processor | Contract under Article 28 | Binds the processor to act only on the controller's documented instructions, among other duties |\n| PCI DSS | Entity and third-party service provider | Written agreement under Requirement 12.8 | The provider acknowledges its responsibility for the security of the account data it handles |\n\nOne vendor can need more than one of these at once, because it can hold more than one role.\n\nUrsa hosts Grizzly Health's patient portal, which holds patients' records, so it maintains PHI and is a business associate: Grizzly Health needs a business associate agreement. Ursa also hosts the payment page where patients pay by card, so it is a third-party service provider: Requirement 12.8 calls for a written agreement acknowledging its responsibility for the account data. Ursa's current Attestation of Compliance helps Grizzly Health monitor it, but it replaces neither agreement. See [One Organization Under All Three](/isc/regulations-standards-and-frameworks/#one-organization-under-all-three).",
+      "text": "Each source names its own contract for handing data to a vendor. One vendor can need more than one.\n\n| Source | Agreement | Covers |\n|---|---|---|\n| HIPAA | Business associate agreement | Vendor that creates, receives, maintains, or transmits PHI |\n| HIPAA | Data use agreement | Disclosure of a limited data set for research, public health, or health care operations |\n| GDPR | Article 28 contract | Processor acting on a controller's instructions |\n| PCI DSS | Requirement 12.8 written agreement | Provider acknowledges responsibility for account data security |\n\nUrsa maintains PHI and hosts card payments, so both HIPAA and PCI DSS agreements apply, compliant or not. See [One Organization Under All Three](/isc/regulations-standards-and-frameworks/#one-organization-under-all-three).",
       "followups": [
         "What does Requirement 12.8 require besides a written agreement?",
         "Does Ursa need its own agreements with its subcontractors?",
         "When does a covered entity need a data use agreement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00381.mcq-explain-choices": 1,
-    "MCQ-ISC-00381.mcq-concept": 1,
+    "MCQ-ISC-00381.mcq-explain-choices": 2,
+    "MCQ-ISC-00381.mcq-concept": 2,
     "MCQ-ISC-00381.mcq-remember": 1
   }
 }

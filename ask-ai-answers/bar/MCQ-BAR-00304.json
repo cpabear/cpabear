@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00304.mcq-concept.v1",
+      "id": "MCQ-BAR-00304.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what to do when NPV and IRR point to different projects.\n\nFor a single, independent project, the two methods agree: a positive NPV at the required return means the IRR is above it. The trouble comes with **mutually exclusive** projects, where choosing one rules out the other. Then the question is not \"is each project acceptable?\" but \"which one is better?\", and the two methods can give different answers.\n\nThey disagree here because of two weaknesses of IRR:\n\n- **Scale.** IRR is a rate, so it ignores the size of the investment. A small project can earn a high rate on a few dollars while a larger one adds more dollars at a lower rate.\n- **Reinvestment.** IRR assumes cash flows are reinvested at the IRR itself. NPV assumes reinvestment at the required return, which is more realistic.\n\n| Project | Investment | IRR | NPV at 12% |\n|---|---:|---:|---:|\n| North | $100,000 | 25% | $34,042 |\n| South | $400,000 | 18% | $61,091 |\n\nBoth clear 12%, so both are acceptable on their own. But the goal is to add as much value as possible, and NPV measures value in dollars. South adds $27,049 more, and Bear has the capital to fund it, so Bear should choose South. See [Internal Rate of Return (IRR)](/bar/business-analysis-prospective/investment-alternatives#internal-rate-of-return-irr).",
+      "text": "For one independent project, NPV and IRR agree on whether to accept it. For **mutually exclusive** projects, where choosing one rules out the other, they can rank the projects differently. IRR has two weaknesses:\n\n- **Scale.** It is a rate, so it ignores the size of the investment.\n- **Reinvestment.** It assumes cash flows are reinvested at the IRR itself. NPV assumes the required return, which is more realistic.\n\nSo follow NPV, which measures value in dollars. South adds more, and Bear can afford it. See [Internal Rate of Return (IRR)](/bar/business-analysis-prospective/investment-alternatives#internal-rate-of-return-irr).",
       "followups": [
         "How does timing of cash flows make IRR and NPV disagree?",
         "What are the other limitations of IRR?",
         "How would the profitability index rank these projects?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00304.mcq-explain-choices": 1,
-    "MCQ-BAR-00304.mcq-concept": 1,
+    "MCQ-BAR-00304.mcq-concept": 2,
     "MCQ-BAR-00304.mcq-remember": 1
   }
 }

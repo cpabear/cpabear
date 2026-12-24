@@ -3,33 +3,33 @@
   "hash": "51f1f1a653a7",
   "answers": [
     {
-      "id": "MCQ-ISC-00661.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00661.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that management prepares it, and the service auditor's opinion covers it. The description is Polar's own account of its system, and in a SOC 2® report it is also one of the subject matters the service auditor reports on.\n\n**The service auditor prepares it as part of its examination report.** Service organization management is the responsible party, so the description is management's. The service auditor may answer management's questions, such as whether a vendor is a subservice organization, but should not draft it. A service auditor that wrote the description would be assuming a management responsibility and then evaluating its own work, which threatens independence.\n\n**Management prepares it, and the service auditor's opinion covers it.** This is the answer. Management writes the description, and the service auditor gives an opinion on whether it is presented in accordance with the description criteria in DC section 200. In a Type 2 report, that opinion sits alongside the opinions on the design and operating effectiveness of the controls.\n\n**It is other information that the opinion does not cover.** Other information, such as management's responses to exceptions, goes in an optional separate section that the opinion does not address. The description has its own section of the report and is a subject matter of the opinion in its own right.\n\n**It is limited to the controls that the service auditor chose to test.** This turns the relationship around. The description sets out the whole system: the services, the commitments, the components, incidents, controls, CUECs, and subservice organizations. The opinions on controls cover the controls the description states, so the description sets what the service auditor tests, not the other way around.\n\nThat this is Polar's first examination changes nothing. A first-time service organization may lean on its service auditor with questions, but the drafting stays with management.",
+      "text": "The answer is that management prepares it, and the service auditor's opinion covers it. It is Polar's account of its system.\n\n**The service auditor prepares it as part of its examination report.** Management is the responsible party. Drafting it would have the service auditor evaluating its own work.\n\n**Management prepares it, and the service auditor's opinion covers it.** This is the answer. The service auditor gives an opinion on whether it is presented in accordance with the description criteria in DC section 200.\n\n**It is other information that the opinion does not cover.** Other information, such as management's responses to exceptions, goes in a separate section. The description is a subject of the opinion.\n\n**It is limited to the controls that the service auditor chose to test.** It is the reverse. The description sets out the whole system, and the opinions cover the controls it states.",
       "followups": [
         "Why can't the service auditor help draft the description?",
         "What does other information in a SOC report include?",
         "Does an unmodified description opinion mean the controls work?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00661.mcq-concept.v1",
+      "id": "MCQ-ISC-00661.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests who owns the system description and what the opinion says about it.\n\nThe idea: the description is management's account of its system, written for the people who rely on the report. It does three jobs at once:\n\n| Job | What it means |\n|---|---|\n| Informs users | Tells user entities what the service is, the risks it creates, and the CUECs they must perform |\n| Sets the scope | The opinions on design and operating effectiveness cover the controls the description states |\n| Is a subject matter itself | The service auditor reports on whether it is presented in accordance with the description criteria |\n\nThe rule on roles follows from the attestation model. Service organization management prepares the description as the responsible party, and the service auditor evaluates it against the criteria, which for SOC 2® are DC section 200. The service auditor may answer questions but should not draft the description, because it would then be giving an opinion on its own work.\n\nFor Polar's first SOC 2® Type 2 report, management writes the description, and the service auditor's report includes an opinion on whether it is presented in accordance with the description criteria, alongside the opinions on the controls. That is why the answer is that management prepares it, and the service auditor's opinion covers it. See [What the Description Is and Who Relies on It](/isc/soc-engagements/the-system-description#what-the-description-is-and-who-relies-on-it).",
+      "text": "The system description is management's account of its system, written for the people who rely on the report. It does three jobs:\n\n- **Informs users** of the service, the risks, and the CUECs they must perform.\n- **Sets the scope,** since the opinions on design and operating effectiveness cover the controls it states.\n- **Is a subject matter itself,** which the service auditor evaluates against the description criteria.\n\nManagement prepares it as the responsible party. The service auditor evaluates it, using DC section 200 for SOC 2®, and should not draft it because it would be judging its own work.\n\nSee [What the Description Is and Who Relies on It](/isc/soc-engagements/the-system-description#what-the-description-is-and-who-relies-on-it).",
       "followups": [
         "How does the SOC 1® description opinion wording differ?",
         "Who are the other specified parties of a SOC 2® report?",
         "What do user auditors use the description for?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00661.mcq-explain-choices": 1,
-    "MCQ-ISC-00661.mcq-concept": 1,
+    "MCQ-ISC-00661.mcq-explain-choices": 2,
+    "MCQ-ISC-00661.mcq-concept": 2,
     "MCQ-ISC-00661.mcq-remember": 1
   }
 }

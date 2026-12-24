@@ -15,16 +15,16 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00433.mcq-concept.v2",
+      "id": "MCQ-TCP-00433.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests what happens to an excess business loss after the year it arises.\n\nIn plain English, §461(l) caps how much net business loss an individual can use in one year against nonbusiness income, such as wages, interest, and capital gains. It does not take the loss away. The excess becomes a net operating loss and is used in later years, under the NOL rules.\n\nThe rules:\n\n1. In the year the loss arises, business deductions minus business income, above the threshold ($256,000 for a single filer in 2026), is the excess business loss. It is added back on Form 461.\n2. The excess becomes part of the NOL carried to the next year, where it is an ordinary NOL and does not meet §461(l) again.\n3. An NOL arising after 2017 can be deducted only up to 80% of taxable income computed without the NOL and QBI deductions. Any remainder carries forward with no time limit.\n\n| Riley | Amount |\n|---|---:|\n| NOL carried into 2027 | $44,000 |\n| Taxable income before the NOL and QBI deductions | 50,000 |\n| Limit: 80% × $50,000 | 40,000 |\n| NOL deducted in 2027 (lesser of $44,000 and $40,000) | 40,000 |\n| Carried to 2028 | $4,000 |\n\nRiley deducts the lesser of his $44,000 NOL and the $40,000 limit, so $40,000. [Exercise 3's solution](/tcp/entity-tax-compliance/reviewing-basis-schedules#solution-2) shows how the $44,000 arose.",
+      "text": "§461(l) limits how much net business loss an individual can use against nonbusiness income in one year, but the excess is not lost. It becomes a net operating loss carried to the next year, where it does not face §461(l) again.\n\nA post-2017 NOL can offset only 80% of taxable income figured without the NOL and QBI deductions. The remainder carries forward indefinitely.\n\nSo Riley deducts the lesser of his $44,000 NOL and 80% of $50,000, which is $40,000. See [Exercise 3's solution](/tcp/entity-tax-compliance/reviewing-basis-schedules#solution-2).",
       "followups": [
         "What counts as business income for §461(l)?",
         "How did the passive rules feed Riley's §461(l) computation?",
         "What threshold applies to a joint return?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00433.mcq-steps.v2",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00433.mcq-explain-choices": 2,
-    "MCQ-TCP-00433.mcq-concept": 2,
+    "MCQ-TCP-00433.mcq-concept": 3,
     "MCQ-TCP-00433.mcq-steps": 2
   }
 }

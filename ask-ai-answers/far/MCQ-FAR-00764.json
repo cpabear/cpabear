@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00764.mcq-concept.v1",
+      "id": "MCQ-FAR-00764.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what belongs in net assets with donor restrictions, and what only looks as if it does.\n\nIn plain English, the restricted class holds resources a donor has limited, by purpose or by time, that the NFP has recognized but not yet used as the donor asked. The board cannot add to it, and promises that are still conditional are not recognized at all.\n\nThe rules the question combines:\n\n| Item | Rule | Effect at December 31, Year 1 |\n|---|---|---:|\n| Literacy gift, $75,000 | Released as spent for its purpose | $50,000 restricted |\n| Pledge payable in Year 2, $30,000 | Implied time restriction until collected | 30,000 restricted |\n| Matching promise, $50,000 | Barrier plus right of release: conditional, not recognized | 0 |\n| Quasi-endowment, $120,000 | Board designation: without donor restrictions | 0 |\n| Net assets with donor restrictions | | $80,000 |\n\nThe decisive idea is the chapter's rule for board designations: only a donor, or a law, can impose a restriction. A board's reserve stays in net assets without donor restrictions, and the NFP may show it on the face as board-designated, as Grizzly does with its land reserve. See [Board Designation](/far/specialized-reporting/nfp-statement-of-financial-position#8-board-designation).",
+      "text": "Net assets with donor restrictions hold recognized resources that donors limited by purpose or time and that are not yet released.\n\n- Spending for the purpose releases that amount.\n- An unconditional pledge due later has an implied time restriction.\n- A conditional promise is not recognized.\n- A board designation stays without donor restrictions.\n\nSo only the unspent gift and the pledge count.\n\nSee [Board Designation](/far/specialized-reporting/nfp-statement-of-financial-position#8-board-designation).",
       "followups": [
         "What entry fixed Grizzly's board designation error?",
         "Why does a pledge with no purpose carry a restriction?",
         "What would make the matching promise revenue?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00764.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00764.mcq-explain-choices": 1,
-    "MCQ-FAR-00764.mcq-concept": 1,
+    "MCQ-FAR-00764.mcq-concept": 2,
     "MCQ-FAR-00764.mcq-steps": 1
   }
 }

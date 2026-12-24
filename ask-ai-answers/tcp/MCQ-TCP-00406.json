@@ -3,28 +3,28 @@
   "hash": "3ddfbca51a44",
   "answers": [
     {
-      "id": "MCQ-TCP-00406.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00406.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $110,000. Sam's guarantee, with no right to be repaid by Pat, makes him bear the economic risk of loss on the line of credit, so all of it is his. The mortgage is nonrecourse and shared equally.\n\n**$0.** This applies the S corporation rule, under which a guarantee adds nothing to basis until the shareholder pays. A partner's outside basis includes a share of partnership debt, and in an LLC a guarantee decides whose share it is.\n\n**$70,000.** This shares the line of credit by the profit ratio, as if it were still nonrecourse: 50% × $80,000 = $40,000, plus $30,000 of the mortgage. Sam's guarantee makes him bear its economic risk of loss, so the whole $80,000 is allocated to him.\n\n**$80,000.** This gives Sam the guaranteed line but leaves out his half of the mortgage. Nonrecourse debt is shared by profits and included in outside basis, even though it does not count as at risk.\n\n**$110,000.** This is the answer. The guaranteed line of credit is a recourse liability allocated entirely to Sam, $80,000, and he has half of the $60,000 nonrecourse mortgage, $30,000: $80,000 + $30,000 = $110,000. Pat's share is the other $30,000 of the mortgage.\n\nNo member of an LLC is personally liable for its debts under state law, so every LLC debt starts as nonrecourse. A member who takes on the risk, as Sam did with the guarantee, turns that debt into his own recourse liability.",
+      "text": "The answer is $110,000. Sam's guarantee, with no right to repayment from Pat, gives him the economic risk of loss on the whole line of credit. The mortgage is nonrecourse and split equally.\n\n**$0.** This uses the S corporation rule, where a guarantee adds nothing until paid. A partner's basis includes partnership debt, and a guarantee decides whose share it is.\n\n**$70,000.** This splits the line of credit 50/50 and adds half the mortgage. The guarantee puts all $80,000 on Sam.\n\n**$80,000.** This leaves out Sam's half of the mortgage. Nonrecourse debt is still part of outside basis.\n\n**$110,000.** This is the answer: the $80,000 line plus $30,000, half of the $60,000 mortgage.",
       "followups": [
         "What if Sam could recover half from Pat?",
         "Does the guarantee also increase Sam's amount at risk?",
         "What would Sam's debt basis be in an S corporation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00406.mcq-concept.v1",
+      "id": "MCQ-TCP-00406.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how an LLC's debts are shared when one member guarantees a loan, and why the answer is the reverse of the S corporation rule.\n\nUnder state law, no member of an LLC is personally liable for its debts, so its debts are nonrecourse unless a member takes on the risk. A member who personally guarantees an LLC loan, with no right to be repaid by the other members, would have to pay if the LLC could not. That member bears the economic risk of loss, so the loan is a recourse liability allocated to that member alone. Debts no member has to pay stay nonrecourse and are shared by profits.\n\n| Cub Ventures' debt | Total | Sam | Pat |\n|---|---:|---:|---:|\n| Line of credit, guaranteed by Sam | $80,000 | $80,000 | $0 |\n| Nonrecourse mortgage | 60,000 | 30,000 | 30,000 |\n| Total | $140,000 | $110,000 | $30,000 |\n\nContrast the S corporation rule. A shareholder who guarantees the corporation's loan gets no debt basis until he pays the bank, because only a loan the shareholder makes directly to the corporation creates debt basis. For a partner, the guarantee works at once, because partnership debt is in outside basis to begin with, and the guarantee decides who bears it.\n\nSo Sam's share of the LLC's liabilities is $110,000. See [Partnership Liabilities (§752)](/tcp/entity-tax-compliance/how-to-review-basis-schedules#partnership-liabilities-752).",
+      "text": "LLC members are not personally liable for the LLC's debts under state law, so those debts start as nonrecourse and are shared by profits.\n\nA member who personally guarantees a loan, with no right to reimbursement from the others, bears its economic risk of loss. It becomes recourse debt allocated to him alone.\n\nThis differs from an S corporation, where a guarantee creates no debt basis until the shareholder pays. So Sam's share includes all of the line and half the mortgage. See [Partnership Liabilities (§752)](/tcp/entity-tax-compliance/how-to-review-basis-schedules#partnership-liabilities-752).",
       "followups": [
         "How is recourse debt shared when loss shares differ?",
         "Why is a guarantee useless for S corporation basis?",
         "What if neither member guaranteed the line?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00406.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00406.mcq-explain-choices": 1,
-    "MCQ-TCP-00406.mcq-concept": 1,
+    "MCQ-TCP-00406.mcq-explain-choices": 2,
+    "MCQ-TCP-00406.mcq-concept": 2,
     "MCQ-TCP-00406.mcq-steps": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-01179.mcq-concept.v1",
+      "id": "MCQ-TCP-01179.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests completeness: finding dispositions that never reach the book fixed-asset system's disposal report, and then measuring them correctly.\n\nThe idea is that a casualty or theft takes an asset out of the business just as a sale does. The insurance company, not a buyer, pays for it, but the tax result works the same way: the proceeds are the amount realized, and the gain or loss is measured from the asset's adjusted basis. Because no sale was recorded, the fixed-asset system often keeps listing the asset, so the reviewer finds the disposition in the insurance file.\n\nThe rule: insurance proceeds above adjusted basis are a gain unless the client elects §1033 deferral and reinvests in replacement property. The basis comes from the tax fixed-asset records, and a gain on depreciable equipment is §1245 recapture up to the depreciation.\n\nApplied to Polar: the truck's tax basis is $60,000 - $44,000 = $16,000. The $34,000 of proceeds produce an $18,000 gain. Polar did not replace the truck, so §1033 cannot defer it. The gain is less than the $44,000 of depreciation, so all $18,000 is ordinary income, computed in Form 4797, Part III.\n\nSee [Completeness: Find Every Disposition](/tcp/property-transactions/how-to-review-asset-disposition-schedules#completeness-find-every-disposition) for the documents to check.",
+      "text": "A theft or casualty takes an asset out of the business just as a sale does. The insurance proceeds are the amount realized. Since nothing was recorded as a sale, the book system may still list the asset, so the insurance file reveals it.\n\nProceeds above adjusted **tax** basis are a gain, unless the client elects §1033 and reinvests. On equipment, the gain is §1245 recapture up to the depreciation.\n\nPolar's basis is $60,000 - $44,000 = $16,000, so the gain is $34,000 - $16,000 = $18,000, all ordinary since Polar did not replace the truck. See [Completeness: Find Every Disposition](/tcp/property-transactions/how-to-review-asset-disposition-schedules#completeness-find-every-disposition).",
       "followups": [
         "Is a casualty loss on business equipment deductible?",
         "How does a condemnation award differ from an insurance payment?",
         "Would the answer change if the gain exceeded the depreciation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-01179.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-01179.mcq-explain-choices": 1,
-    "MCQ-TCP-01179.mcq-concept": 1,
+    "MCQ-TCP-01179.mcq-concept": 2,
     "MCQ-TCP-01179.mcq-steps": 1
   }
 }

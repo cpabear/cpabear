@@ -3,33 +3,33 @@
   "hash": "b30429a410c7",
   "answers": [
     {
-      "id": "MCQ-ISC-00803.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00803.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the section on the inherent limitations of controls. It warns that projecting any conclusions about the controls to future periods is subject to the risk that controls become inadequate because conditions change, or that compliance with policies or procedures deteriorates.\n\n**The restricted use paragraph naming the specified parties.** This paragraph limits who may use the report, and Grizzly, as a Polar customer, may well be one of them. It says nothing about relying on the report's conclusions for a later period.\n\n**The section on the inherent limitations of controls.** This is the answer. Every SOC 2® service auditor's report includes it. It notes that any system of internal control has inherent limitations, such as human error and the circumvention of controls, and that conclusions about the controls should not be projected to future periods. Polar's Type 2 opinion covers the year ended December 31, Year 1. By September, Year 2, at least eight months have passed that the report does not cover, and the controller's conclusion is exactly the projection the section warns against.\n\n**The statement of the service organization's responsibilities.** That section sets out Polar management's responsibility for the description, the assertion, the controls, and the service commitments. It describes who is responsible for what, not how long the conclusions hold.\n\n**The description of the tests of controls and their results.** The tests show what the service auditor did during Year 1 and what it found. They are evidence about the period examined, and they carry no warning about later periods.\n\nSo Grizzly needs other evidence about Polar's controls since December 31, Year 1, such as a more recent report.",
+      "text": "The answer is the section on the inherent limitations of controls. It warns that projecting conclusions about the controls to future periods is risky: conditions may change or compliance may deteriorate.\n\n**The restricted use paragraph naming the specified parties.** It limits who may use the report. It says nothing about later periods.\n\n**The section on the inherent limitations of controls.** This is the answer. Polar's opinion covers Year 1. Assuming in September, Year 2, that controls still work is exactly the projection this section warns against.\n\n**The statement of the service organization's responsibilities.** It sets out what Polar's management is responsible for, not how long the conclusions hold.\n\n**The description of the tests of controls and their results.** These show what was done during Year 1. They carry no warning about later periods.",
       "followups": [
         "What else does the inherent limitations section say?",
         "What evidence could cover Polar's controls since Year 1?",
         "Does a Type 1 report carry the same warning?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00803.mcq-concept.v1",
+      "id": "MCQ-ISC-00803.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what a Type 2 opinion covers in time, and where the report says so.\n\nThe idea in plain English: a SOC 2® Type 2 report looks back. It tells users how Polar's controls were designed and how they operated during a specific period that has already ended. It cannot tell anyone how the controls are working today. Systems change, staff turn over, and people get careless, so a control that worked all through Year 1 might not be working in September, Year 2.\n\nThe rule: every SOC 2® service auditor's report has a section on inherent limitations. It notes that:\n\n- The description serves the common needs of a broad range of users.\n- Any system of internal control has inherent limitations, including the possibility of human error and the circumvention of controls.\n- Projecting any conclusions about the controls to future periods is subject to the risk that controls may become inadequate because of changes in conditions, or that the degree of compliance with policies or procedures may deteriorate.\n\nThe last point is the one that answers Grizzly's controller. Polar's report covers the year ended December 31, Year 1, and its unmodified opinions speak to that year only. Concluding in September, Year 2, that the controls \"must be operating effectively now\" projects the Year 1 conclusion forward, which is what the section on inherent limitations warns against. See [The Service Auditor's Report](/isc/soc-engagements/reporting-on-soc-engagements#the-service-auditors-report).",
+      "text": "A Type 2 report looks back over a past period. It cannot say how controls work today.\n\nEvery SOC 2® service auditor's report has a section on inherent limitations. It notes that:\n\n- the description serves the common needs of many users,\n- internal control has limits, such as human error and circumvention, and\n- projecting conclusions to future periods is risky: controls may become inadequate as conditions change, or compliance may deteriorate.\n\nThe last point answers Grizzly's controller. Grizzly needs other evidence about Polar's controls after December 31, Year 1.\n\nSee [The Service Auditor's Report](/isc/soc-engagements/reporting-on-soc-engagements#the-service-auditors-report).",
       "followups": [
         "How does a Type 2 period differ from a Type 1 date?",
         "Which other sections does a SOC 2® auditor's report contain?",
         "Can human error undermine controls that tested clean?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00803.mcq-explain-choices": 1,
-    "MCQ-ISC-00803.mcq-concept": 1,
+    "MCQ-ISC-00803.mcq-explain-choices": 2,
+    "MCQ-ISC-00803.mcq-concept": 2,
     "MCQ-ISC-00803.mcq-remember": 1
   }
 }

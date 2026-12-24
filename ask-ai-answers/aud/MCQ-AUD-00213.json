@@ -3,33 +3,33 @@
   "hash": "b76a630437f9",
   "answers": [
     {
-      "id": "MCQ-AUD-00213.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00213.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to use it after evaluating whether it remains relevant and reliable. AU-C 315 allows the auditor to use information from previous audits and its previous experience with the entity, once it has evaluated whether that information remains relevant and reliable as audit evidence for the current audit.\n\n**Carry it forward unchanged, since the controller says nothing changed.** Inquiry alone does not show that last year's understanding still holds. The controller may be right, but systems, people, and controls do change, and the auditor usually confirms the statement with inquiry combined with other procedures, such as a walkthrough of this year's sales process.\n\n**Use it after evaluating whether it remains relevant and reliable.** This is the answer. Last year's narrative and conclusions are a good starting point for a third-year audit. The auditor checks whether they still describe the process this year, then builds on them.\n\n**Set it aside, since evidence from a prior audit can never be used.** This goes too far the other way. Information from previous audits can be used, and on a recurring engagement much of what the auditor knows comes from earlier work. The requirement is to evaluate it, not discard it.\n\n**Use it only if the sales controls are tested for operating effectiveness.** Testing operating effectiveness is a separate step, required only if the auditor plans to rely on the controls or substantive procedures alone cannot provide sufficient evidence. It is not a condition for using last year's understanding.\n\nThe controller's assurance is the fact meant to tempt. It is a reasonable start, but on its own it does not complete the evaluation.",
+      "text": "The answer is to use it after evaluating whether it remains relevant and reliable. AU-C 315 allows this for information from previous audits.\n\n**Carry it forward unchanged, since the controller says nothing changed.** Inquiry alone does not show it still holds. The auditor usually adds other procedures, such as a walkthrough.\n\n**Use it after evaluating whether it remains relevant and reliable.** This is the answer. Last year's narrative is a starting point to confirm and build on.\n\n**Set it aside, since evidence from a prior audit can never be used.** Prior information can be used. It just has to be evaluated.\n\n**Use it only if the sales controls are tested for operating effectiveness.** That testing is needed only for reliance, or when substantive procedures alone are not enough.",
       "followups": [
         "How would a walkthrough confirm nothing changed?",
         "What if the auditor learns the sales system was replaced?",
         "What information from continuance procedures should the auditor consider?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00213.mcq-concept.v1",
+      "id": "MCQ-AUD-00213.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the auditor may use information from earlier work on a recurring audit. Much of what the auditor knows about a returning client comes from prior-year documentation, the results of last year's procedures, the misstatements found and whether they were corrected, and the firm's own client continuance procedures. AU-C 315 lets the auditor draw on this information, with three requirements:\n\n1. Consider whether information from the firm's **acceptance or continuance** procedures is relevant to identifying and assessing risks.\n2. If the engagement partner has performed **other engagements** for the entity, such as a tax engagement, consider whether information from that work is relevant.\n3. When using information from **previous audits**, evaluate whether it **remains relevant and reliable** as audit evidence for the current audit.\n\nThe chapter calls the third the one candidates miss. Last year's narrative of a process is a good starting point, but it is evidence about this year only if the process has not changed. The auditor usually confirms that with inquiry combined with other procedures, such as a walkthrough. The chapter's Kodiak payroll example shows why: a process that moved to an outside service during the year made last year's understanding out of date.\n\nPolar's auditor has a detailed narrative of the sales process from last year, a conclusion that the controls were suitably designed and implemented, and the controller's word that nothing changed. It may use that understanding, but only after evaluating whether it remains relevant and reliable this year, which takes more than the controller's say-so. See [Information From Prior Audits and Other Engagements](/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#information-from-prior-audits-and-other-engagements).",
+      "text": "On a returning client, AU-C 315 lets the auditor use earlier knowledge, with three requirements:\n\n1. Consider whether information from **acceptance or continuance** procedures is relevant to assessing risks.\n2. If the engagement partner did **other engagements** for the entity, consider whether that information is relevant.\n3. For information from **previous audits**, evaluate whether it is **still relevant and reliable**.\n\nA process may have changed, for example if payroll moved to an outside service. So Polar's auditor should not rely on the controller's word alone, but confirm it, usually with a walkthrough. See [Information From Prior Audits and Other Engagements](/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#information-from-prior-audits-and-other-engagements).",
       "followups": [
         "How did Kodiak's move to a payroll service change the audit?",
         "Does information from a tax engagement count?",
         "Must design and implementation be evaluated again this year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00213.mcq-explain-choices": 1,
-    "MCQ-AUD-00213.mcq-concept": 1,
+    "MCQ-AUD-00213.mcq-explain-choices": 2,
+    "MCQ-AUD-00213.mcq-concept": 2,
     "MCQ-AUD-00213.mcq-remember": 1
   }
 }

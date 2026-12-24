@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00604.mcq-concept.v1",
+      "id": "MCQ-BAR-00604.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a business combination recognizes an acquiree's contingencies, which differs from ASC 450.\n\nThe idea: under ASC 450, a company accrues a loss contingency only when the loss is probable and can be reasonably estimated. An acquirer, though, is measuring what it bought at fair value, and a pending lawsuit is part of what it took on even if losing is only reasonably possible. Fair value captures that by reflecting the chance of losing as well as the amount.\n\nThe rule:\n\n1. If the acquisition-date fair value of the contingency can be determined during the measurement period, recognize it at that fair value.\n2. If it cannot, recognize it only if it is probable that the liability had been incurred at the acquisition date and the amount can be reasonably estimated.\n3. Otherwise, recognize nothing at the acquisition date, and account for the contingency afterward under ASC 450.\n\n| | Cub on its own (ASC 450) | Grizzly's acquisition accounting |\n|---|---|---|\n| Test | Probable and reasonably estimable | Fair value can be determined |\n| Lawsuit liability | $0, only reasonably possible | $150,000 |\n\nGrizzly can determine the fair value from recent settlements of similar suits, so the first rule applies. Identifiable net assets are $2,500,000 - $150,000 = $2,350,000, and goodwill is $3,000,000 - $2,350,000 = $650,000. See [Contingencies and Indemnification Assets](/bar/technical-accounting-combinations-and-reporting/business-combinations#contingencies-and-indemnification-assets).",
+      "text": "Under ASC 450, a loss is accrued only if probable and reasonably estimable. An acquirer instead measures what it took on at fair value, which reflects the chance of losing and the amount.\n\nFor a contingency at the acquisition date:\n\n1. If its fair value can be determined during the measurement period, record it at fair value.\n2. If not, record it only if a loss is probable and reasonably estimable.\n3. Otherwise, record nothing and follow ASC 450 later.\n\nGrizzly can determine the $150,000 fair value from similar settlements, so it records it.\n\nSee [Contingencies and Indemnification Assets](/bar/technical-accounting-combinations-and-reporting/business-combinations#contingencies-and-indemnification-assets).",
       "followups": [
         "Why can fair value put a reasonably possible loss on the books?",
         "What happens if the fair value appears later in the measurement period?",
         "How does an indemnification asset follow this liability?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00604.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00604.mcq-explain-choices": 1,
-    "MCQ-BAR-00604.mcq-concept": 1,
+    "MCQ-BAR-00604.mcq-concept": 2,
     "MCQ-BAR-00604.mcq-steps": 1
   }
 }

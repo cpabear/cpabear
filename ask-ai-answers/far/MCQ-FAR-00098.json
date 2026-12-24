@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00098.mcq-concept.v1",
+      "id": "MCQ-FAR-00098.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what belongs in the equity section, especially in a consolidated balance sheet.\n\nEquity is the residual interest in assets after deducting liabilities. So the test for each balance is simple: does it oblige the company to transfer assets? If it does, it is a liability. If it does not, it belongs in equity, as an addition or, for a contra account, a deduction.\n\n| Balance | Where it goes | Amount in equity |\n|---|---|---:|\n| Common stock | Equity | $100,000 |\n| Additional paid-in capital | Equity | 400,000 |\n| Retained earnings | Equity | 350,000 |\n| AOCI (credit balance) | Equity | 20,000 |\n| Stock dividend distributable | Equity: settled in shares | 10,000 |\n| Treasury stock | Deducted from equity | (60,000) |\n| **Equity attributable to Grizzly** | | **$820,000** |\n| Noncontrolling interest | Equity, shown separately from the parent's | 90,000 |\n| **Total equity** | | **$910,000** |\n| Cash dividends payable | Current liability: settled in cash | |\n\nThe noncontrolling interest is the equity in consolidated subsidiaries that the parent does not own. It is still equity of the consolidated entity, so it is part of total equity, presented on its own line apart from the parent's equity. See [Stockholders' Equity](/far/financial-statement-presentation/balance-sheet#stockholders-equity).",
+      "text": "Ask of each of these balances: must the company give up assets to settle it? If so, it is a liability. If not, it is equity, or a deduction from equity.\n\nSo the stock dividend distributable (settled in shares) is equity, and treasury stock is deducted. Cash dividends payable is a current liability.\n\nThe **noncontrolling interest**, the part of subsidiaries the parent does not own, is part of total equity, shown on its own line. See [Stockholders' Equity](/far/financial-statement-presentation/balance-sheet#stockholders-equity).",
       "followups": [
         "How does declaring a cash dividend change total equity?",
         "Why is treasury stock subtracted rather than shown as an asset?",
         "Is noncontrolling interest ever reported as a liability?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00098.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00098.mcq-explain-choices": 1,
-    "MCQ-FAR-00098.mcq-concept": 1,
+    "MCQ-FAR-00098.mcq-concept": 2,
     "MCQ-FAR-00098.mcq-steps": 1
   }
 }

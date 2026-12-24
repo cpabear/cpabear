@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00552.mcq-concept.v1",
+      "id": "MCQ-REG-00552.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the lower rates on net capital gain fit with the ordinary rate schedule. Net capital gain and qualified dividends are not taxed in a separate box. They are stacked on top of ordinary income, so ordinary income fills the lower brackets first, and the gain takes whatever room is left in each rate range.\n\nFor a single filer in 2027, the gain is taxed at:\n\n- 0% on the part that falls below taxable income of $51,050,\n- 15% on the part between $51,050 and $563,200, and\n- 20% on any part above $563,200.\n\nApply it to Hal's $59,050 of taxable income:\n\n| Layer | Range of taxable income | Amount | Rate | Tax |\n|---|---|---:|---:|---:|\n| Ordinary income | $0 to $44,050 | $44,050 | Regular schedule | Computed separately |\n| Gain in the 0% range | $44,050 to $51,050 | 7,000 | 0% | $0 |\n| Gain in the 15% range | $51,050 to $59,050 | 8,000 | 15% | 1,200 |\n\nThe tax on the gain is $1,200, and the ordinary income is taxed under the regular schedule apart from it. The more ordinary income Hal has, the less of the 0% range is left for his gain. See [Net Capital Gain and Qualified Dividends](/reg/taxation-of-individuals/tax-computation-and-credits#net-capital-gain-and-qualified-dividends).",
+      "text": "Net capital gain and qualified dividends are stacked on top of ordinary income. Ordinary income fills the lower brackets first, and the gain takes whatever room is left.\n\nFor a single filer in 2027, gain is taxed at 0% up to $51,050 of taxable income, 15% from there to $563,200, and 20% above that.\n\nHal's ordinary income is $59,050 - $15,000 = $44,050. So $7,000 of gain falls in the 0% range and $8,000 is taxed at 15%. See [Net Capital Gain and Qualified Dividends](/reg/taxation-of-individuals/tax-computation-and-credits#net-capital-gain-and-qualified-dividends).",
       "followups": [
         "What if the stock had been held only ten months?",
         "Where does unrecaptured §1250 gain fit in the stack?",
         "What is net capital gain, exactly?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00552.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00552.mcq-explain-choices": 1,
-    "MCQ-REG-00552.mcq-concept": 1,
+    "MCQ-REG-00552.mcq-concept": 2,
     "MCQ-REG-00552.mcq-steps": 1
   }
 }

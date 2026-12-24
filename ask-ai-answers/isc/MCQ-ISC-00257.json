@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00257.mcq-steps.v1",
+      "id": "MCQ-ISC-00257.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Identify what is counted.** The outer query reads Customers, so `COUNT(*)` counts customers, at most 5.\n2. **Read the subquery.** For each customer, it looks for an invoice with the same CustomerID and a status of Open.\n3. **Test each customer.** Polar (101): 5003, yes. Grizzly (102): 5002 and 5005, yes. Panda (103): 5008, yes (its disputed 5004 is not needed). Kodiak (104): 5006, yes. Sun Bear (105): no invoices, no.\n4. **Count once per customer.** `EXISTS` is simply true or false, so Grizzly counts once: 1 + 1 + 1 + 1 = 4.\n5. **Check for orphans.** Invoice 5007 (customer 199) is open, but there is no customer 199 to count.\n\nOn the exam, for `EXISTS`, count the outer rows that pass, not the inner rows that match.",
+      "text": "1. **Note what is counted.** `COUNT(*)` counts customers, at most 5.\n2. **Read the subquery.** For each customer, it looks for an open invoice.\n3. **Test each one.** Polar, Grizzly, Panda, and Kodiak have open invoices. Sun Bear has no invoices.\n4. **Count once per customer.** Grizzly's two count once, giving **4**.\n5. **Ignore the orphan.** Invoice 5007 is open, but there is no customer 199 to count.",
       "followups": [
         "What if the subquery dropped the Open status test?",
         "How many rows would the inner join return?",
         "Would Sun Bear count if it had a paid invoice?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-ISC-00257.mcq-explain-choices": 1,
     "MCQ-ISC-00257.mcq-concept": 1,
-    "MCQ-ISC-00257.mcq-steps": 1
+    "MCQ-ISC-00257.mcq-steps": 2
   }
 }

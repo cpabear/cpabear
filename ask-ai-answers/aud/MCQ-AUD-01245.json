@@ -3,33 +3,33 @@
   "hash": "83172134e666",
   "answers": [
     {
-      "id": "MCQ-AUD-01245.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01245.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to communicate it in writing to officials of the county. Under GAGAS, noncompliance that is less than material but warrants the attention of those charged with governance is communicated in writing to officials of the audited entity, not included in the examination report.\n\n**Qualify the opinion on compliance because of the noncompliance.** A qualified opinion answers material noncompliance. The $8,000 of fuel for nongrant vehicles is not material to the county's compliance with the grant requirements, and the county otherwise complied in all material respects, so the opinion stays unmodified.\n\n**Communicate it in writing to officials of the county.** This is the answer. The noncompliance falls in the middle group: below material, but serious enough that the auditor believes it warrants the attention of those charged with governance. GAGAS sends that group to a written communication to officials.\n\n**Describe it in the examination report alongside the opinion.** The GAGAS examination report includes identified or suspected noncompliance that has a material effect on the subject matter, and material fraud. Less serious matters are communicated separately.\n\n**Mention it orally to management, since it is not material.** Because the matter warrants the attention of those charged with governance, GAGAS requires a written communication, not just an oral one. Only matters that do not warrant that attention are communicated as the auditor judges best.",
+      "text": "The answer is to communicate it in writing to officials of the county. GAGAS does this for noncompliance that is less than material but warrants the attention of those charged with governance.\n\n**Qualify the opinion on compliance because of the noncompliance.** Qualification is for material noncompliance. This $8,000 is not material, so the opinion stays unmodified.\n\n**Communicate it in writing to officials of the county.** This is the answer. It falls in the middle group: below material but worth governance's attention.\n\n**Describe it in the examination report alongside the opinion.** The report includes material noncompliance and fraud. This is neither.\n\n**Mention it orally to management, since it is not material.** Not being material is not enough. Because it warrants governance's attention, GAGAS requires it in writing.",
       "followups": [
         "What if the $8,000 were material to the grant?",
         "Do significant deficiencies go in writing to officials too?",
         "How are smaller matters communicated?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01245.mcq-concept.v1",
+      "id": "MCQ-AUD-01245.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how Government Auditing Standards sort noncompliance found in a compliance examination. GAGAS incorporates AT-C 315 and adds reporting requirements, and one of them is a three-way sort by how serious the noncompliance or fraud is:\n\n| Seriousness | Where it goes |\n|---|---|\n| Noncompliance with a material effect on the subject matter, or material fraud | The GAGAS examination report |\n| Less than material, but warrants the attention of those charged with governance | A written communication to officials of the audited entity |\n| Does not warrant that attention | Communicated as the auditor judges best |\n\nSeparately, the opinion on compliance turns on whether the noncompliance is material: immaterial exceptions leave the opinion unmodified.\n\nAt Grizzly County, $8,000 of fuel for nongrant vehicles was charged to the transportation grant. The auditor judges it not material to the county's compliance with the grant requirements but believes it warrants the attention of those charged with governance. That is the middle row, so the auditor communicates it in writing to the county's officials, and since the county otherwise complied in all material respects, the opinion on compliance is unmodified. The chapter's Sloth Security example handles its two unencrypted emails the same way.\n\nSo the auditor communicates the noncompliance in writing to officials of the county. See [Compliance Examinations Under Government Auditing Standards](/aud/attestation-and-review-engagements/reporting-on-compliance#compliance-examinations-under-government-auditing-standards).",
+      "text": "GAGAS sorts noncompliance and fraud found in a compliance examination three ways:\n\n| Seriousness | Where it goes |\n|---|---|\n| Material effect on the subject matter, or material fraud | The GAGAS examination report |\n| Less than material, but warrants the attention of those charged with governance | Written communication to officials |\n| Does not warrant that attention | As the auditor judges best |\n\nThe opinion turns only on whether noncompliance is material. Grizzly County's $8,000 is in the middle row, so it goes in writing to county officials, and the opinion stays unmodified. See [Compliance Examinations Under Government Auditing Standards](/aud/attestation-and-review-engagements/reporting-on-compliance#compliance-examinations-under-government-auditing-standards).",
       "followups": [
         "Which control matters must the GAGAS report include?",
         "What does the report state about GAGAS itself?",
         "What does GAGAS add to an AUP engagement on compliance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01245.mcq-explain-choices": 1,
-    "MCQ-AUD-01245.mcq-concept": 1,
+    "MCQ-AUD-01245.mcq-explain-choices": 2,
+    "MCQ-AUD-01245.mcq-concept": 2,
     "MCQ-AUD-01245.mcq-remember": 1
   }
 }

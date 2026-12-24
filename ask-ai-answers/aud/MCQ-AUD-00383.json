@@ -3,33 +3,33 @@
   "hash": "07edb19ce2b8",
   "answers": [
     {
-      "id": "MCQ-AUD-00383.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00383.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the CFO's review of the sale agreement and the entry before posting. The building sale is a nonroutine transaction recorded by a manual journal entry, so it never passes through Grizzly's routine process controls.\n\n**The ERP's three-way match of invoices, receipts, and purchase orders.** The match works on vendor invoices in the purchasing process. A building sale has no purchase order, receiving report, or vendor invoice, so it never passes through the match.\n\n**The credit check the ERP applies to every sales order.** The credit check applies to customer orders for goods in the order-to-cash process. A property sale recorded by journal entry never becomes a sales order, so the check never sees it.\n\n**The monthly reconciliation of the receivables subledger to the ledger.** The reconciliation compares two records of receivables. It says nothing about whether the sale price, the building's carrying amount, and the gain were computed and recorded correctly.\n\n**The CFO's review of the sale agreement and the entry before posting.** This is the answer. Nonroutine transactions involve more management judgment about the accounting, more manual handling of the data, and often more complex calculations, which makes them more likely to be misstated. The control that addresses that risk is a review of the supporting agreement and the proposed entry, before it posts, by someone with the expertise and independence to challenge it. That review is part of the financial close and the controls over journal entries.\n\nAll three routine controls are real and may work well; they are simply on a road the building sale never takes.",
+      "text": "The answer is the CFO's review of the sale agreement and the entry before posting. The sale is nonroutine and recorded by manual entry, so routine controls never touch it.\n\n**The ERP's three-way match of invoices, receipts, and purchase orders.** A building sale has no purchase order or vendor invoice.\n\n**The credit check the ERP applies to every sales order.** This covers customer orders. A sale by journal entry never becomes one.\n\n**The monthly reconciliation of the receivables subledger to the ledger.** This compares receivables records, not the sale price, carrying amount, or gain.\n\n**The CFO's review of the sale agreement and the entry before posting.** This is the answer. A knowledgeable, independent reviewer can challenge the accounting before it posts.",
       "followups": [
         "What makes a transaction nonroutine?",
         "What questions does the auditor ask about nonroutine transactions?",
         "Why are journal entry controls always evaluated?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00383.mcq-concept.v1",
+      "id": "MCQ-AUD-00383.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests where the controls over nonroutine transactions sit.\n\nBusiness processes are built for **routine** transactions: thousands of sales, purchases, and payroll runs that pass through the same steps and controls every day. **Nonroutine** transactions are unusual in size or nature, so they occur infrequently: the sale of a building, the settlement of a lawsuit, a business acquisition, a contract with unusual terms. They often happen at management's initiative and are usually recorded by a manual journal entry outside the systems that process routine transactions.\n\nThat makes them more likely to be misstated. They involve more management intervention in choosing the accounting, more manual handling of the data, and more complex calculations or accounting principles, and their nature can make effective controls hard to build. The routine controls the walkthrough examined never touch them.\n\nSo for each kind of nonroutine transaction during the year, the auditor asks how it is identified, who decides the accounting, how the entry is prepared, and who reviews it. Most of the controls that answer those questions belong to the financial close and the controls over journal entries, such as review of the supporting agreement and the proposed entry by someone with the expertise and independence to challenge it.\n\nGrizzly's building sale is its first in a decade, recorded by the controller's manual entry. The three-way match, the credit check, and the receivables reconciliation all work on routine flows. The CFO's review of the agreement and the entry before posting is the control that actually touches the sale. See [Nonroutine Transactions](/aud/internal-control/business-processes-and-walkthroughs#nonroutine-transactions).",
+      "text": "Processes and their controls are built for **routine** transactions. **Nonroutine** ones, such as a building sale or lawsuit settlement, are unusual in size or nature and often recorded by manual journal entry.\n\nThey are more likely to be misstated because of more management judgment, more manual data handling, and more complex calculations. So the auditor asks how each is identified, who decides the accounting, and who prepares and reviews the entry. Those controls mostly sit in the financial close and journal entry process. See [Nonroutine Transactions](/aud/internal-control/business-processes-and-walkthroughs#nonroutine-transactions).",
       "followups": [
         "Who should review a nonroutine entry?",
         "How does the financial close cover nonroutine transactions?",
         "Is a lawsuit settlement handled the same way?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00383.mcq-explain-choices": 1,
-    "MCQ-AUD-00383.mcq-concept": 1,
+    "MCQ-AUD-00383.mcq-explain-choices": 2,
+    "MCQ-AUD-00383.mcq-concept": 2,
     "MCQ-AUD-00383.mcq-remember": 1
   }
 }

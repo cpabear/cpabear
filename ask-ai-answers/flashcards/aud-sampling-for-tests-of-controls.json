@@ -382,9 +382,9 @@
       "hash": "6e913dda7419",
       "answers": [
         {
-          "id": "aud-sampling-for-tests-of-controls.upper-deviation-rate.card-plain.v1",
+          "id": "aud-sampling-for-tests-of-controls.upper-deviation-rate.card-plain.v2",
           "preset": "card-plain",
-          "text": "A sample gives a best guess, and a best guess can be too low. The upper deviation rate is the cautious version: \"We saw failures 2% of the time, but we looked at only some of the items, so the real rate might be as high as 6%.\"\n\nThe extra piece is a cushion for the chance that the sample was a lucky one. The auditor then asks whether the control would be good enough even in that bad case. If yes, the auditor leans on it. If the bad case is over the limit, the auditor does not, even though the best guess looks fine.",
+          "text": "A sample shows the failure rate only in the items tested. The true rate could be higher.\n\nThe upper deviation rate adds a cushion for that risk. If even that higher rate is within the tolerable rate, the auditor can rely on the control. If it is over, the auditor cannot, even when the sample rate looks fine.",
           "followups": [
             "Where does the allowance for sampling risk come from?",
             "What makes the cushion smaller?",
@@ -419,7 +419,7 @@
         }
       ],
       "versions": {
-        "aud-sampling-for-tests-of-controls.upper-deviation-rate.card-plain": 1,
+        "aud-sampling-for-tests-of-controls.upper-deviation-rate.card-plain": 2,
         "aud-sampling-for-tests-of-controls.upper-deviation-rate.card-example": 1,
         "aud-sampling-for-tests-of-controls.upper-deviation-rate.card-matters": 1
       }
@@ -441,9 +441,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-sampling-for-tests-of-controls.allowance-computation.card-steps.v1",
+          "id": "aud-sampling-for-tests-of-controls.allowance-computation.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Find what the sample showed.** Divide deviations by items tested: 3 ÷ 150 = **2%**.\n2. **Take the upper deviation rate as given.** The 5.1% comes from a table or software. It is not something you compute from the 3 and the 150 by hand.\n3. **Subtract to get the allowance.** The upper rate is the sample rate plus the allowance, so the allowance is 5.1% - 2% = **3.1 percentage points**.\n4. **Check it.** 2% + 3.1% = 5.1%.\n\nThe usual slip comes one step later: comparing the 2%, or the 3.1 points, with the tolerable rate. Only the **5.1%** is compared. With a tolerable rate of 6%, the auditor relies on the control. With 5%, the auditor does not.",
+          "text": "1. **Sample deviation rate:** 3 ÷ 150 = **2%**.\n2. **Upper deviation rate:** 5.1%, taken from a table or software.\n3. **Allowance for sampling risk:** 5.1% - 2% = **3.1 percentage points**.\n\nTo decide on reliance, compare only the 5.1% upper rate with the tolerable rate, not the 2% or the 3.1 points.",
           "followups": [
             "What changes if four deviations are found?",
             "How does the confidence level affect the 5.1%?",
@@ -467,7 +467,7 @@
       ],
       "versions": {
         "aud-sampling-for-tests-of-controls.allowance-computation.card-plain": 1,
-        "aud-sampling-for-tests-of-controls.allowance-computation.card-steps": 1,
+        "aud-sampling-for-tests-of-controls.allowance-computation.card-steps": 2,
         "aud-sampling-for-tests-of-controls.allowance-computation.card-matters": 1
       }
     },
@@ -594,9 +594,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-sampling-for-tests-of-controls.nature-of-deviations.card-matters.v1",
+          "id": "aud-sampling-for-tests-of-controls.nature-of-deviations.card-matters.v2",
           "preset": "card-matters",
-          "text": "Fraud is rare in number, and so it hides well inside an acceptable rate. One forged approval in 150 barely moves the percentage, yet it may be the visible end of a scheme that has cost the company hundreds of thousands of dollars.\n\nAn auditor who files the result as \"within limits\" had the evidence in hand and let it go. That is difficult to explain to owners who later learn how long it went on. Even innocent clusters are useful: if every failure falls in the two weeks when a supervisor was away, the problem lies in the backup plan, and the auditor knows which weeks to test further.",
+          "text": "An acceptable rate can hide fraud. One forged approval in 150 hardly moves the percentage but could point to a large scheme. Clusters matter too: failures all during a supervisor's absence reveal a weak backup plan and show which period needs more testing.",
           "followups": [
             "Must every deviation be investigated?",
             "Who has to be told about suspected fraud?",
@@ -609,7 +609,7 @@
       "versions": {
         "aud-sampling-for-tests-of-controls.nature-of-deviations.card-plain": 1,
         "aud-sampling-for-tests-of-controls.nature-of-deviations.card-example": 1,
-        "aud-sampling-for-tests-of-controls.nature-of-deviations.card-matters": 1
+        "aud-sampling-for-tests-of-controls.nature-of-deviations.card-matters": 2
       }
     },
     {
@@ -629,9 +629,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-sampling-for-tests-of-controls.nonstatistical-decision.card-steps.v1",
+          "id": "aud-sampling-for-tests-of-controls.nonstatistical-decision.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Compute the sample rate.** 2 ÷ 50 = **4%**.\n2. **Compare it with the tolerable rate.** 4% is below 8%. That is necessary, but it settles nothing, because the true rate could be higher than the sample shows and a nonstatistical sample has no computed allowance for that.\n3. **Compare it with the expected rate.** Planning assumed 2%, which on 50 items is 2% × 50 = 1 deviation. The auditor found 2, so 4% exceeds 2%.\n4. **Conclude.** The risk that the true rate is above 8% is unacceptably high, so the auditor generally does **not rely on the control as planned**.\n\nThe slip is to stop at step 2. In a nonstatistical sample, the **expected** rate is the yardstick.",
+          "text": "1. **Sample rate:** 2 ÷ 50 = **4%**, below the 8% tolerable rate.\n2. **Compare with expected:** 4% exceeds the 2% planned, which was 1 deviation in 50.\n3. **Conclude:** with no computed allowance, a sample rate above the expected rate means the risk that the true rate tops 8% is unacceptably high. Generally, **do not rely** on the control as planned.",
           "followups": [
             "What would a single deviation have meant here?",
             "What are the auditor's options after this result?",
@@ -655,7 +655,7 @@
       ],
       "versions": {
         "aud-sampling-for-tests-of-controls.nonstatistical-decision.card-plain": 1,
-        "aud-sampling-for-tests-of-controls.nonstatistical-decision.card-steps": 1,
+        "aud-sampling-for-tests-of-controls.nonstatistical-decision.card-steps": 2,
         "aud-sampling-for-tests-of-controls.nonstatistical-decision.card-matters": 1
       }
     },
@@ -676,9 +676,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-sampling-for-tests-of-controls.control-fails-response.card-example.v1",
+          "id": "aud-sampling-for-tests-of-controls.control-fails-response.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co. requires a manager to approve customer credit. The upper deviation rate comes out at 9%, and the tolerable rate is 5%. The auditor:\n\n- raises **control risk** for the valuation of receivables\n- **expands substantive work**, examining more cash received after year-end and reviewing more overdue accounts for the allowance\n- learns that the controller reviews all balances over 60 days past due each month, a **different control** over the same risk, and decides to test it\n- evaluates the missing approvals as a **deficiency** and considers how serious it is, since uncreditworthy customers could owe large amounts\n\nIf the monthly review proves effective, part of the planned reliance may be restored.",
+          "text": "Cub Co.'s credit approval control has a 9% upper deviation rate against a 5% tolerable rate.\n\nThe auditor raises control risk for receivables and adds substantive work, such as checking later cash receipts. It finds that the controller reviews overdue balances monthly, and tests that control instead. It also evaluates the missing approvals as a deficiency.",
           "followups": [
             "What if the monthly review fails too?",
             "How does the auditor judge a deficiency's severity?",
@@ -702,7 +702,7 @@
       ],
       "versions": {
         "aud-sampling-for-tests-of-controls.control-fails-response.card-plain": 1,
-        "aud-sampling-for-tests-of-controls.control-fails-response.card-example": 1,
+        "aud-sampling-for-tests-of-controls.control-fails-response.card-example": 2,
         "aud-sampling-for-tests-of-controls.control-fails-response.card-matters": 1
       }
     },

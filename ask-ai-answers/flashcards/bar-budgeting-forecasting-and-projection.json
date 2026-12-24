@@ -100,9 +100,9 @@
       "hash": "f3f9bc5b43d2",
       "answers": [
         {
-          "id": "bar-budgeting-forecasting-and-projection.operating-financial-capital-budgets.card-plain.v1",
+          "id": "bar-budgeting-forecasting-and-projection.operating-financial-capital-budgets.card-plain.v2",
           "preset": "card-plain",
-          "text": "Each answers a different question about the same plan.\n\nThe operating budget asks what the business will do this period: how much it will sell, make, and spend to run. The financial budget asks what that activity does to the company's money: whether there is cash to pay the bills, and what the balance sheet will look like at the end. The capital budget asks what to buy that will last for years, such as a plant or a fleet of trucks.\n\nA household does the same. There is the monthly spending plan, the check on whether the bank account can cover it, and the separate decision to replace the roof.",
+          "text": "The operating budget plans sales, production, and running expenses. The financial budget shows what that does to cash and the balance sheet. The capital budget chooses long-term assets, such as a plant or trucks.\n\nA household similarly plans monthly spending, checks the bank account, and separately decides on a new roof.",
           "followups": [
             "Which of the three does the sales budget belong to?",
             "How does a capital purchase reach the cash budget?",
@@ -124,9 +124,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-budgeting-forecasting-and-projection.operating-financial-capital-budgets.card-matters.v1",
+          "id": "bar-budgeting-forecasting-and-projection.operating-financial-capital-budgets.card-matters.v2",
           "preset": "card-matters",
-          "text": "A company can have a healthy operating budget and still run out of money. Profit is planned in one place, cash in another, and long-lived spending in a third, so a manager who looks at only one sees part of the picture.\n\nThe common failure is approving equipment because it promises good returns, without carrying the payment into the cash budget. The company then borrows in a hurry on poor terms, or misses payroll while reporting a profit. The three budgets are also judged on different time scales: a year's supplies are used up within the year, but a badly chosen plant is a mistake the owners live with for decades.",
+          "text": "A company can look profitable and still run out of cash. For example, approving equipment for its returns without putting the payments into the cash budget can force expensive borrowing or missed payroll. Looking at all three budgets catches that early.",
           "followups": [
             "What are the four jobs a budget does?",
             "How is the cash budget used day to day?",
@@ -137,9 +137,9 @@
         }
       ],
       "versions": {
-        "bar-budgeting-forecasting-and-projection.operating-financial-capital-budgets.card-plain": 1,
+        "bar-budgeting-forecasting-and-projection.operating-financial-capital-budgets.card-plain": 2,
         "bar-budgeting-forecasting-and-projection.operating-financial-capital-budgets.card-example": 1,
-        "bar-budgeting-forecasting-and-projection.operating-financial-capital-budgets.card-matters": 1
+        "bar-budgeting-forecasting-and-projection.operating-financial-capital-budgets.card-matters": 2
       }
     },
     {
@@ -159,9 +159,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-budgeting-forecasting-and-projection.master-budget-sequence.card-example.v1",
+          "id": "bar-budgeting-forecasting-and-projection.master-budget-sequence.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co. budgets sales of 6,000 units at $30, or $180,000. It wants inventory to end 500 units higher than it began, so production is 6,500 units.\n\nEach unit takes 2 pounds of material and 1 hour of labor, so production calls for 13,000 pounds and 6,500 hours. Those costs, along with overhead and selling expenses, go to the cash budget, and the pro forma statements finish the plan.\n\nNow suppose sales are cut to 5,000 units. Production drops to 5,500, material to 11,000 pounds, and labor to 5,500 hours. **One change at the top moved every number below it.** A change lower down, such as a new wage rate, would leave the sales forecast where it was.",
+          "text": "Bear Co. budgets sales of 6,000 units and wants inventory 500 units higher, so it produces 6,500. At 2 pounds and 1 labor hour each, that is 13,000 pounds and 6,500 hours.\n\nCut sales to 5,000 units, and production becomes 5,500, material 11,000 pounds, and labor 5,500 hours.",
           "followups": [
             "How is required production computed from sales?",
             "What if materials inventory also has to grow?",
@@ -171,9 +171,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-budgeting-forecasting-and-projection.master-budget-sequence.card-matters.v1",
+          "id": "bar-budgeting-forecasting-and-projection.master-budget-sequence.card-matters.v2",
           "preset": "card-matters",
-          "text": "An error in the sales forecast does not stay in the sales budget. If it is 20% too high, the company makes too many units, buys too much material, schedules too many hours, and arranges cash for all of it. The stock then sits in a warehouse and may have to be marked down.\n\nThat is why managers spend more effort testing the sales figure than any other. The order also keeps departments working together: purchasing buys for the units production will make, and production makes the units sales expects to sell. When each department budgets alone, the plans do not fit, and the company finds out only when a line stops for lack of parts.",
+          "text": "A sales forecast error flows everywhere. If it is 20% too high, the company overproduces, overbuys materials, and schedules extra labor, leaving stock that may need markdowns. Starting with sales also keeps purchasing and production working from the same plan.",
           "followups": [
             "How can a company test its sales forecast?",
             "What does the coordination role of a budget mean?",
@@ -185,8 +185,8 @@
       ],
       "versions": {
         "bar-budgeting-forecasting-and-projection.master-budget-sequence.card-plain": 1,
-        "bar-budgeting-forecasting-and-projection.master-budget-sequence.card-example": 1,
-        "bar-budgeting-forecasting-and-projection.master-budget-sequence.card-matters": 1
+        "bar-budgeting-forecasting-and-projection.master-budget-sequence.card-example": 2,
+        "bar-budgeting-forecasting-and-projection.master-budget-sequence.card-matters": 2
       }
     },
     {
@@ -218,9 +218,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-budgeting-forecasting-and-projection.required-production.card-matters.v1",
+          "id": "bar-budgeting-forecasting-and-projection.required-production.card-matters.v2",
           "preset": "card-matters",
-          "text": "This one number sets the size of nearly every manufacturing cost in the plan. Swap the inventories and the company budgets 7,700 units instead of 8,300. Purchasing then buys too little material, the plant schedules too few hours, and the period ends with 600 fewer units than planned: only 600 on the shelf rather than 1,200.\n\nIf next period starts with a rush, those are orders the company cannot fill, and some customers will go elsewhere. An error the other way has its own cost, since cash gets tied up in goods nobody has ordered. Neither mistake shows up in the sales budget, which was right all along.",
+          "text": "Production drives materials and labor. Swapping the inventories gives 7,700 units instead of 8,300, so the company underbuys, understaffs, and ends with only 600 units instead of 1,200. A rush next period could mean lost orders and customers.",
           "followups": [
             "How does a production error affect the cash budget?",
             "Why hold ending inventory at all?",
@@ -233,7 +233,7 @@
       "versions": {
         "bar-budgeting-forecasting-and-projection.required-production.card-plain": 1,
         "bar-budgeting-forecasting-and-projection.required-production.card-steps": 1,
-        "bar-budgeting-forecasting-and-projection.required-production.card-matters": 1
+        "bar-budgeting-forecasting-and-projection.required-production.card-matters": 2
       }
     },
     {
@@ -758,9 +758,9 @@
       "hash": "2e7b9eda009c",
       "answers": [
         {
-          "id": "bar-budgeting-forecasting-and-projection.r-vs-r-squared.card-plain.v1",
+          "id": "bar-budgeting-forecasting-and-projection.r-vs-r-squared.card-plain.v2",
           "preset": "card-plain",
-          "text": "Both describe how closely two things move together, but they answer different questions.\n\nThe correlation coefficient, r, says which way and how tightly. Near +1, one rises as the other rises. Near -1, one falls as the other rises. Near 0, there is no straight-line pattern.\n\nR-squared drops the direction and asks how much of the movement is accounted for. If ice cream sales jump around from day to day and temperature explains 64% of that movement, the other 36% comes from things like weekends, prices, and rain. In a regression with one variable, it is simply r multiplied by itself, which is why the sign disappears.",
+          "text": "The correlation r shows direction and strength. Near +1, both rise together. Near -1, one rises as the other falls. Near 0, there is no straight-line pattern.\n\nR-squared shows the share of variation explained, such as temperature explaining 64% of the swings in ice cream sales. With one predictor, it is r squared.",
           "followups": [
             "How do I find r from R-squared?",
             "Can R-squared be high and the forecast still wrong?",
@@ -795,7 +795,7 @@
         }
       ],
       "versions": {
-        "bar-budgeting-forecasting-and-projection.r-vs-r-squared.card-plain": 1,
+        "bar-budgeting-forecasting-and-projection.r-vs-r-squared.card-plain": 2,
         "bar-budgeting-forecasting-and-projection.r-vs-r-squared.card-example": 1,
         "bar-budgeting-forecasting-and-projection.r-vs-r-squared.card-matters": 1
       }
@@ -1346,9 +1346,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-budgeting-forecasting-and-projection.judging-projected-ratios.card-matters.v1",
+          "id": "bar-budgeting-forecasting-and-projection.judging-projected-ratios.card-matters.v2",
           "preset": "card-matters",
-          "text": "Each comparison catches a different kind of bad plan. History catches wishful thinking about the company itself. Industry figures catch a plan that would be unusual for anyone. Covenant limits catch one that looks fine to the owners but would let the bank demand its money back.\n\nThe third is the easiest to forget and the most urgent. A company that plans a large purchase and finds out in December that it broke a debt ratio is negotiating with a lender who holds the cards. Had it checked the projected balance sheet in January, it could have asked for a waiver, raised equity, or put the purchase off.",
+          "text": "Each comparison catches a different problem: history exposes wishful thinking about the company, industry figures show an unusual plan, and covenant limits warn that a lender could demand repayment. Checking early lets the company seek a waiver, raise equity, or delay a purchase.",
           "followups": [
             "What is a debt covenant?",
             "How do I build the projected balance sheet?",
@@ -1361,7 +1361,7 @@
       "versions": {
         "bar-budgeting-forecasting-and-projection.judging-projected-ratios.card-plain": 1,
         "bar-budgeting-forecasting-and-projection.judging-projected-ratios.card-example": 1,
-        "bar-budgeting-forecasting-and-projection.judging-projected-ratios.card-matters": 1
+        "bar-budgeting-forecasting-and-projection.judging-projected-ratios.card-matters": 2
       }
     },
     {

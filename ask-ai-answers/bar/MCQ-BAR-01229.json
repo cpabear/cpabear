@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01229.mcq-concept.v1",
+      "id": "MCQ-BAR-01229.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a partial delivery is handled: the encumbrance comes off for the estimated cost of the part received, and the rest stays open.\n\nThe idea: an encumbrance holds back part of the appropriation for an order. When some of the goods arrive, that part of the promise has been kept, so its hold comes off. The hold was placed at the estimate, so it comes off at the estimate. The goods actually received are recorded as an expenditure at what they cost. The goods still on order keep their hold, still at the estimate.\n\nThe rule: when only part of an order is received, reverse the encumbrance for the **estimated cost of the part received** and leave the rest open. The expenditure is the **actual invoice** for what arrived.\n\nFor Grizzly's 120 laptops:\n\n```journal\nDr. Budgetary Fund Balance (Reserve for Encumbrances)[bud] 132,000\nCr. Encumbrances[bud] 132,000\n```\n\n```journal\nDr. Expenditures[xp] 129,600\nCr. Vouchers Payable[l] 129,600\n```\n\n| | Laptops | At $1,100 estimate |\n|---|--:|--:|\n| Encumbered | 200 | $220,000 |\n| Reversed on receipt | 120 | (132,000) |\n| Still encumbered | 80 | $88,000 |\n\nOutstanding encumbrances for the order are $88,000. See [Partial Deliveries and Canceled Orders](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#partial-deliveries-and-canceled-orders).",
+      "text": "When part of an order arrives, reverse the encumbrance for the **estimated cost of the part received**. Leave the rest open at the estimate.\n\nThe expenditure is the **actual invoice** for what arrived. It does not change the open encumbrance.\n\nGrizzly is still waiting for 80 laptops, so they stay encumbered at $1,100 each. See [Partial Deliveries and Canceled Orders](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#partial-deliveries-and-canceled-orders).",
       "followups": [
         "Is the $88,000 a liability at year-end?",
         "What if the last 80 laptops cost $1,150 each?",
         "How is the open order reported if appropriations lapse?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01229.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01229.mcq-explain-choices": 1,
-    "MCQ-BAR-01229.mcq-concept": 1,
+    "MCQ-BAR-01229.mcq-concept": 2,
     "MCQ-BAR-01229.mcq-steps": 1
   }
 }

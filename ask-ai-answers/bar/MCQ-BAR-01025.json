@@ -3,33 +3,33 @@
   "hash": "d0540083981d",
   "answers": [
     {
-      "id": "MCQ-BAR-01025.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-01025.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is an authority whose board majority the city appoints and whose budget the city may modify. A legally separate organization is a component unit when the primary government appoints a voting majority and either can impose its will or has a financial benefit or burden relationship; when the organization is fiscally dependent and there is a benefit or burden; or when leaving it out would be misleading.\n\n**An authority whose board majority the city appoints and whose budget the city may modify.** This is the answer. Modifying or approving the budget is one of the ways a primary government can impose its will. Majority appointment plus the power to impose will makes the city financially accountable, even with no financial benefit or burden.\n\n**An authority whose board majority the city appoints, with no other ties to the city.** Appointment alone is only half the test. Without the power to impose its will or a financial benefit or burden, the city is not financially accountable, and the authority is a related organization, disclosed in the notes.\n\n**A district that needs the city's approval to issue debt but has no financial ties to it.** Needing approval to issue debt makes the district fiscally dependent, but fiscal dependency makes an organization a component unit only together with a financial benefit or burden relationship, which this district lacks.\n\n**An agency with two of its seven board members appointed by the city, which guarantees its bonds.** The guarantee is a financial burden, since the city is obligated in some manner for the agency's debt. But a burden counts only together with majority appointment or fiscal dependency, and two of seven seats is not a majority.\n\nEach wrong choice has one half of a two-part test. Only the first authority has both halves.",
+      "text": "The answer is the authority with a city-appointed majority and a budget the city may modify. A majority appointment plus the power to impose will makes the city financially accountable.\n\n**An authority whose board majority the city appoints and whose budget the city may modify.** This is the answer. Modifying the budget is a way to impose will. No financial tie is needed.\n\n**An authority whose board majority the city appoints, with no other ties to the city.** Appointment alone is not enough. This is a related organization, disclosed in the notes.\n\n**A district that needs the city's approval to issue debt but has no financial ties to it.** It is fiscally dependent, but that counts only with a financial benefit or burden.\n\n**An agency with two of its seven board members appointed by the city, which guarantees its bonds.** The guarantee is a burden, but two of seven is not a majority. Nothing says it is fiscally dependent.",
       "followups": [
         "What other powers show the ability to impose will?",
         "Would four of seven seats change the agency's answer?",
         "How would the city disclose the related organization?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-01025.mcq-concept.v1",
+      "id": "MCQ-BAR-01025.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the core of GASB 14: when a primary government is **financially accountable** for a legally separate organization.\n\nThe idea: a government is accountable for an organization when it controls the organization's board and either directs the organization in practice or stands to gain or lose money from it. Controlling the board is not enough by itself, and neither is money alone.\n\nThe rule: an organization is a component unit if any one of these applies:\n\n1. The primary government appoints a voting majority of the board, and either it can **impose its will** or there is a potential **financial benefit or burden** relationship.\n2. The organization is **fiscally dependent** on the primary government, and there is a potential financial benefit or burden relationship.\n3. Leaving the organization out would be **misleading**.\n\nApplied to the four organizations:\n\n| Organization | Majority appointed or fiscally dependent? | Impose will or benefit or burden? | Component unit? |\n|---|---|---|---|\n| Authority whose budget the city may modify | Majority appointed | Impose will (budget) | Yes |\n| Authority with no other ties | Majority appointed | Neither | No: related organization |\n| District needing approval for debt | Fiscally dependent | Neither | No |\n| Agency, 2 of 7 seats, bonds guaranteed | Neither | Burden (guarantee) | No |\n\nOnly the first has both halves of a test, so it is the component unit. See [Component Unit Criteria](/bar/governmental-financial-statements/financial-reporting-entity#component-unit-criteria).",
+      "text": "A government is **financially accountable** for a legally separate organization, making it a component unit, if any one applies:\n\n1. It appoints a voting majority of the board, and can either impose its will or has a potential financial benefit or burden.\n2. The organization is fiscally dependent on it, with a potential financial benefit or burden.\n3. Leaving the organization out would be misleading.\n\nSo appointment alone is not enough, and neither is money alone. Each wrong choice has only one half of a test.\n\nSee [Component Unit Criteria](/bar/governmental-financial-statements/financial-reporting-entity#component-unit-criteria).",
       "followups": [
         "Is removing board members at will also imposing will?",
         "What makes an organization fiscally dependent?",
         "When is a component unit blended instead of discrete?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-01025.mcq-explain-choices": 1,
-    "MCQ-BAR-01025.mcq-concept": 1,
+    "MCQ-BAR-01025.mcq-explain-choices": 2,
+    "MCQ-BAR-01025.mcq-concept": 2,
     "MCQ-BAR-01025.mcq-remember": 1
   }
 }

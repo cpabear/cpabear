@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00819.mcq-concept.v1",
+      "id": "MCQ-BAR-00819.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests forfeitures in a defined contribution plan.\n\nThe idea: participants are always fully vested in their own contributions, but employer contributions often vest over several years of service. A participant who leaves before becoming fully vested **forfeits** the nonvested part of the account. That money does not go to the participant, and it does not go back to the employer either: it stays in the plan, to be used as the plan document says.\n\nThe rule: the departing participant's benefit paid is only the vested balance. A forfeiture is neither an addition nor a deduction, because no money enters or leaves the plan. Forfeitures not yet used at year-end remain in net assets, and the plan discloses the amount and how it will use them.\n\n| Part of the $400,000 | Treatment | Effect on net assets |\n|---|---|---|\n| Participants' own contributions and earnings, $250,000 | Paid out as benefits | Decrease |\n| Vested employer contributions and earnings, $110,000 | Paid out as benefits | Decrease |\n| Nonvested employer contributions and earnings, $40,000 | Forfeited, stays in the plan | None |\n\nSo net assets fall by $250,000 + $110,000 = $360,000. The $40,000 stays in the plan until it reduces Grizzly's future contributions. See [Forfeitures](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#forfeitures).",
+      "text": "Participants are always fully vested in their own contributions, but employer contributions often vest over several years. A participant who leaves early **forfeits** the nonvested part.\n\nForfeited money stays in the plan, to be used as the plan document says. It is neither an addition nor a deduction. Only the vested balance is a benefit paid. The plan discloses unused forfeitures and how they will be used.\n\nSee [Forfeitures](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#forfeitures).",
       "followups": [
         "How does the plan report contributions reduced by forfeitures?",
         "Can forfeitures pay plan administrative expenses?",
         "Why doesn't a defined benefit plan have forfeitures?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00819.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00819.mcq-explain-choices": 1,
-    "MCQ-BAR-00819.mcq-concept": 1,
+    "MCQ-BAR-00819.mcq-concept": 2,
     "MCQ-BAR-00819.mcq-steps": 1
   }
 }

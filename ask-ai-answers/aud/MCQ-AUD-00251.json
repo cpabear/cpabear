@@ -3,33 +3,33 @@
   "hash": "c7ca696bf21d",
   "answers": [
     {
-      "id": "MCQ-AUD-00251.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00251.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to perform substantive procedures, because the balance is material. Two rules combine: risk assessment procedures do not, on their own, provide sufficient appropriate evidence for the opinion, and every material class of transactions, account balance, and disclosure needs substantive procedures, whether or not it was assessed as significant.\n\n**Accept the proposal, since the risk assessment work supports the balance.** Risk assessment procedures, such as inquiries and preliminary analytical procedures, tell the auditor where to look. They do not, on their own, provide sufficient appropriate evidence for the opinion, so they cannot be the only evidence for a material balance.\n\n**Perform substantive procedures, because the balance is material.** This is the answer. Prepaid insurance is material, so it needs substantive procedures even though no risk of material misstatement was identified and the account is not significant. The low assessed risk means the procedures can be less extensive, not that they can be skipped.\n\n**Test the controls over prepaid insurance before deciding on any work.** Testing controls is required only when the auditor plans to rely on them or when substantive procedures alone cannot provide sufficient evidence. Even when controls are tested, they do not replace the substantive work a material balance requires.\n\n**Reclassify prepaid insurance as a significant account and test it fully.** The stand-back evaluation confirmed that the account is not significant, and nothing in the stem changes that. The account needs substantive procedures because it is material, not because it is significant.",
+      "text": "The answer is to perform substantive procedures, because the balance is material. Every material account balance needs substantive procedures, even one that is not significant.\n\n**Accept the proposal, since the risk assessment work supports the balance.** Risk assessment procedures do not, on their own, give sufficient appropriate evidence.\n\n**Perform substantive procedures, because the balance is material.** This is the answer. With no identified risk, the procedures can be less extensive, but they cannot be skipped.\n\n**Test the controls over prepaid insurance before deciding on any work.** Controls must be tested only if the auditor relies on them or substantive procedures alone are not enough.\n\n**Reclassify prepaid insurance as a significant account and test it fully.** The stand-back evaluation confirmed it is not significant. Materiality is why it needs testing.",
       "followups": [
         "What does the stand-back evaluation actually check?",
         "Could a substantive analytical procedure be enough here?",
         "What if prepaid insurance were not material?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00251.mcq-concept.v1",
+      "id": "MCQ-AUD-00251.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question combines two rules from different parts of the chapter.\n\n**Risk assessment procedures find risks; they do not prove balances.** Inquiries, analytical procedures, and observation and inspection, with the team discussion, tell the auditor where to look. On their own, they do not provide sufficient appropriate evidence for the opinion.\n\n**Every material item gets substantive procedures.** After identifying the significant classes of transactions, account balances, and disclosures, the auditor stands back and evaluates whether its conclusion is still appropriate for each material item not identified as significant. That guards against an overlooked risk. Separately, the auditor must perform substantive procedures for every material class of transactions, account balance, and disclosure, whether or not it was assessed as significant.\n\nThe second rule is a safeguard. The risk assessment is a judgment and could miss a risk, so no material balance reaches the opinion with no substantive evidence behind it.\n\n| Prepaid insurance | What follows |\n|---|---|\n| Material | Substantive procedures are required |\n| No identified risk, not significant | Those procedures can be less extensive |\n\nBear's senior proposes to rely on the risk assessment work alone. That fails both rules: risk assessment work is not sufficient evidence, and the material balance still needs substantive procedures, though the low assessed risk lets them be less extensive. So the auditor should perform substantive procedures, because the balance is material. See [The Stand-Back Requirement](/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#the-stand-back-requirement).",
+      "text": "Two rules apply:\n\n- **Risk assessment procedures find risks; they do not prove balances.** On their own, they are not sufficient appropriate evidence for the opinion.\n- **Every material class of transactions, balance, and disclosure needs substantive procedures,** whether or not it is significant. The assessment is a judgment and could miss a risk.\n\nSeparately, the auditor \"stands back\" to check that each material item not identified as significant was rightly left out.\n\nSo Bear's prepaid insurance needs some substantive work, though it can be less extensive.\n\nSee [The Stand-Back Requirement](/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#the-stand-back-requirement).",
       "followups": [
         "How does a low assessed risk change the extent of testing?",
         "Why aren't inquiries alone enough to support a balance?",
         "What happens if the stand-back finds an overlooked risk?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00251.mcq-explain-choices": 1,
-    "MCQ-AUD-00251.mcq-concept": 1,
+    "MCQ-AUD-00251.mcq-explain-choices": 2,
+    "MCQ-AUD-00251.mcq-concept": 2,
     "MCQ-AUD-00251.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "1b0ebd3c833e",
   "answers": [
     {
-      "id": "MCQ-AUD-00063.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00063.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the concurring partner, who worked 6 hours on the audit, hired as Kodiak's CFO. The 10-hour exclusion from the cooling-off rule does not apply to the lead partner or the concurring partner, and a CFO holds a financial reporting oversight role.\n\n**A staff auditor who worked 8 hours on the audit, hired as Kodiak's controller.** Controller is a financial reporting oversight role, but team members who provided 10 or fewer hours of audit, review, or attest services during the one-year period are excluded from the rule. Eight hours is within the exclusion, and a staff auditor is not the lead or concurring partner.\n\n**A senior who worked 300 hours on the audit, hired as Kodiak's plant manager.** The hours are well over 10, but the rule covers only hires into a financial reporting oversight role, one with influence over the financial statements. A plant manager has none.\n\n**A manager whose last work on the audit was three years ago, hired as Kodiak's CFO.** CFO is an oversight role, but the cooling-off period is one year. The manager did not participate in the audit during the one-year period before audit procedures began for the period that includes the hiring date, so the rule is satisfied.\n\n**The concurring partner, who worked 6 hours on the audit, hired as Kodiak's CFO.** This is the answer. Six hours would fall within the 10-hour exclusion for most team members, but the lead partner and the concurring partner are covered no matter how few hours they worked. The concurring partner participated in the audit during the one-year period and is joining Kodiak as CFO, so the firm's independence is impaired.\n\nEach wrong choice fails exactly one condition of the rule: the hours, the role, or the timing. Only the concurring partner meets all of them.",
+      "text": "The answer is the concurring partner hired as CFO. A CFO holds a financial reporting oversight role, and the 10-hour exclusion does not apply to the lead or concurring partner.\n\n**A staff auditor who worked 8 hours on the audit, hired as Kodiak's controller.** Controller is an oversight role, but team members with 10 or fewer hours in the one-year period are excluded.\n\n**A senior who worked 300 hours on the audit, hired as Kodiak's plant manager.** A plant manager has no financial reporting oversight role.\n\n**A manager whose last work on the audit was three years ago, hired as Kodiak's CFO.** The manager did no audit work in the one-year cooling-off period.\n\n**The concurring partner, who worked 6 hours on the audit, hired as Kodiak's CFO.** This is the answer. The concurring partner is covered however few the hours, having worked on the audit during the one-year period.",
       "followups": [
         "Who counts as a financial reporting oversight role?",
         "How does the AICPA treat a team member joining a client?",
         "What if the lead partner worked only 5 hours?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00063.mcq-concept.v1",
+      "id": "MCQ-AUD-00063.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the SEC's one-year employment cooling-off rule for issuer audits.\n\nThe idea: an auditor who leaves the firm to run the client's financial reporting could use inside knowledge of the audit to get around it, and former colleagues may find it hard to challenge someone they recently worked with. So the SEC requires a waiting period before a former team member can take an oversight role at the client.\n\nThe rule: when a member of the audit engagement team joins an issuer audit client in a **financial reporting oversight role** (such as CEO, CFO, controller, chief accounting officer, or any role with influence over the financial statements), the firm's independence is impaired unless the person did not participate in the audit during the **one-year period** before audit procedures began for the fiscal period that includes the hiring date. Team members who provided **10 or fewer hours** of audit, review, or attest services during that year are excluded, **except the lead partner and the concurring partner**.\n\n| Hire | Oversight role? | Participated in the one-year period? | 10-hour exclusion? | Impairs? |\n|---|---|---|---|---|\n| Staff auditor, 8 hours, controller | Yes | Yes | Yes | No |\n| Senior, 300 hours, plant manager | No | Yes | No | No |\n| Manager, three years ago, CFO | Yes | No | Not needed | No |\n| Concurring partner, 6 hours, CFO | Yes | Yes | Not available | Yes |\n\nThe concurring partner's 6 hours would be excluded for anyone else. Because the exclusion does not reach the concurring partner, that hire impairs the firm's independence. See [Employment Cooling-Off](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#employment-cooling-off).",
+      "text": "An auditor who moves to the client's financial reporting could use inside knowledge to get around the audit, and former colleagues may hesitate to challenge that person. So the SEC requires a cooling-off period.\n\nIf an audit team member joins an issuer client in a **financial reporting oversight role** (such as CEO, CFO, controller, or chief accounting officer), independence is impaired unless the person did not participate in the audit during the **one-year period** before audit procedures began for the fiscal period that includes the hiring date.\n\nTeam members with **10 or fewer hours** of audit, review, or attest services that year are excluded, **except the lead and concurring partners**.\n\nSee [Employment Cooling-Off](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#employment-cooling-off).",
       "followups": [
         "What could Kodiak do about the concurring partner's hire?",
         "Does the cooling-off rule apply to nonissuer audits?",
         "What if the manager had worked on last year's audit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00063.mcq-explain-choices": 1,
-    "MCQ-AUD-00063.mcq-concept": 1,
+    "MCQ-AUD-00063.mcq-explain-choices": 2,
+    "MCQ-AUD-00063.mcq-concept": 2,
     "MCQ-AUD-00063.mcq-remember": 1
   }
 }

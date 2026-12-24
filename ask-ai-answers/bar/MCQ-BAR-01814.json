@@ -3,16 +3,16 @@
   "hash": "d037d5f6f984",
   "answers": [
     {
-      "id": "MCQ-BAR-01814.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-01814.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $1,280,000. Pension expense takes the current-period items in full and the deferred items only as they are recognized: here, an experience gain over three years and an earnings excess over five.\n\n**$1,280,000.** This is the answer: $1,800,000 + $2,600,000 - $2,200,000 - $500,000 + $80,000 = $1,780,000, less $300,000 of the experience gain and $200,000 of the Year 1 earnings excess.\n\n**$1,480,000.** This leaves out the Year 1 earnings excess. Differences between projected and actual earnings are recognized over a closed five-year period, which began in Year 1, so Year 2 takes the second $200,000 fifth, which reduces expense.\n\n**$1,580,000.** This leaves out the experience gain. A difference between expected and actual experience is recognized over the average expected remaining service life of all employees in the plan, three years, beginning in the year it arises. One-third, $300,000, reduces Year 2 expense.\n\n**$1,680,000.** This adds $200,000 for the Year 1 earnings instead of subtracting it, as if the earnings had fallen short of projections. Earnings above projections are a deferred inflow of resources, and recognizing a deferred inflow reduces pension expense.\n\nEmployer contributions of $2,100,000 play no part: they reduce the net pension liability, not pension expense. At the end of Year 2, deferred inflows of resources remain for $600,000 of the experience gain and $600,000 of the earnings excess.",
+      "text": "The answer is $1,280,000. Current items are expensed in full. The experience gain is spread over three years and the earnings excess over five.\n\n**$1,280,000.** This is the answer. Current items are $1,800,000 + $2,600,000 - $2,200,000 - $500,000 + $80,000 = $1,780,000. The experience gain is $900,000 ÷ 3 = $300,000, and the earnings excess is $1,000,000 ÷ 5 = $200,000. Both reduce expense.\n\n**$1,480,000.** This leaves out the Year 1 earnings excess. Year 2 takes another fifth, $200,000.\n\n**$1,580,000.** This leaves out the experience gain. One-third, $300,000, reduces Year 2 expense.\n\n**$1,680,000.** This adds the $200,000 earnings excess. Earnings above projections reduce expense.",
       "followups": [
         "How do employer contributions affect the net pension liability?",
         "What if the experience difference had increased the liability?",
         "How would a change of benefit terms affect expense?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01814.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01814.mcq-explain-choices": 1,
+    "MCQ-BAR-01814.mcq-explain-choices": 2,
     "MCQ-BAR-01814.mcq-concept": 1,
     "MCQ-BAR-01814.mcq-steps": 1
   }

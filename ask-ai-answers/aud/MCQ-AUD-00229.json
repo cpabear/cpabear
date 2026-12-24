@@ -3,33 +3,33 @@
   "hash": "4ceee828ba47",
   "answers": [
     {
-      "id": "MCQ-AUD-00229.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00229.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that Panda sells a division and its pretax income turns out far below the estimate. The auditor revises materiality whenever information comes to light that would have led to a different amount had it been known at the start.\n\n**The CFO asks for a higher amount.** A client's request is not information about what would influence users. Materiality reflects users' needs, not the client's schedule, and it is the auditor's judgment, not management's.\n\n**More control deviations than expected.** Deviations change the auditor's assessment of control risk and the substantive procedures it needs. They do not change the amount of misstatement that would influence users' decisions, so overall materiality stays where it is.\n\n**Panda sells a division, and pretax income is far below the estimate.** This is the answer. It combines two of the chapter's reasons to revise: changed circumstances, here a major disposal, and actual results that differ significantly from the estimate used in planning. Had Honeycomb known either at the start, 5% of Panda's pretax income would have given a different amount. So it revises materiality, and because the amount falls, it also reconsiders performance materiality and its further procedures.\n\n**A small misstatement in prepaid expenses, corrected.** A misstatement found during the audit is accumulated and evaluated with the others, but it says nothing about the amount that should have been set at the start.",
+      "text": "The answer is that Panda sells a division and pretax income turns out far below the estimate. The auditor revises materiality when new facts would have led to a different amount at the start.\n\n**The CFO asks for a higher amount.** Materiality reflects users' needs and the auditor's judgment, not the client's schedule.\n\n**More control deviations than expected.** This changes assessed control risk and procedures, not what users find material.\n\n**Panda sells a division, and pretax income is far below the estimate.** This is the answer. It combines a major disposal with actual results far from the estimate.\n\n**A small misstatement in prepaid expenses, corrected.** It is accumulated and evaluated, but says nothing about the right starting amount.",
       "followups": [
         "What if pretax income came in far above the estimate?",
         "Who decides the materiality amount, management or the auditor?",
         "Does revising materiality mean more audit procedures?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00229.mcq-concept.v1",
+      "id": "MCQ-AUD-00229.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests when the auditor revises overall materiality. Materiality is set during planning, often from estimated or interim figures, so it rests on a forecast. When the facts behind that forecast change, the amount should change too.\n\nThe rule is a single test: revise materiality whenever information comes to light that would have led to a different amount had it been known at the start. The chapter's common reasons:\n\n- **Actual results** differ significantly from the estimates used in planning\n- **New information** emerges, such as previously unknown related party transactions\n- **Circumstances change**, such as a major acquisition, disposal, or restructuring\n\nHoneycomb based materiality on 5% of Panda's estimated pretax income for Year 2. The sale of a division is a changed circumstance, and the result, pretax income far below the estimate, means 5% of the planning figure is now too high. Honeycomb revises materiality and, because it is lowered, also reconsiders performance materiality and whether its further procedures are still adequate.\n\nThe other events fail the test. The CFO's request is about the client's convenience, not users' decisions. More control deviations change the assessed risk and the procedures, not what users would consider material. And a small corrected misstatement is evaluated with the others but says nothing about the right starting amount.\n\nSo the division sale, with income far below the estimate, is the event that calls for revision. See [Revising Materiality During the Audit](/aud/audit-planning-and-risk-assessment/materiality#revising-materiality-during-the-audit).",
+      "text": "Materiality is often based on a forecast. When the facts behind it change, it may need to change too. The test: would the new information have led to a different amount had it been known at the start? Common reasons:\n\n- **Actual results** differ significantly from estimates\n- **New information**, such as unknown related party transactions\n- **Changed circumstances**, such as a major acquisition, disposal, or restructuring\n\nA lower amount also means reconsidering performance materiality and further procedures. See [Revising Materiality During the Audit](/aud/audit-planning-and-risk-assessment/materiality#revising-materiality-during-the-audit).",
       "followups": [
         "Would newly found related party transactions require a revision?",
         "What happens to performance materiality after a revision?",
         "How is a revision shown in the audit documentation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00229.mcq-explain-choices": 1,
-    "MCQ-AUD-00229.mcq-concept": 1,
+    "MCQ-AUD-00229.mcq-explain-choices": 2,
+    "MCQ-AUD-00229.mcq-concept": 2,
     "MCQ-AUD-00229.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "dbe56cca4872",
   "answers": [
     {
-      "id": "MCQ-AUD-00367.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00367.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is controls over journal entries, including nonstandard entries. AU-C 315 always includes them among the controls the auditor identifies and evaluates for design and implementation, whatever the audit approach, because management override usually works through entries made outside the normal flow.\n\n**Controls over journal entries, including nonstandard entries.** This is the answer. Nonstandard entries record nonrecurring or unusual transactions or adjustments, and they are where management can most easily push the numbers. Ursa's plan to rely on no controls changes nothing here: the auditor still identifies these controls, evaluates their design, and determines whether they are implemented.\n\n**Controls over every relevant assertion for each significant account.** Evaluating and testing controls over every relevant assertion is the scope of an integrated audit of an issuer under AS 2201. Ursa is a nonissuer, and AU-C 315 requires the auditor to evaluate only the controls it identifies, not every control over every assertion.\n\n**Controls over the safeguarding of the entity's physical assets.** Safeguarding controls matter when they affect the financial statements, but AU-C 315 does not single them out for evaluation on every audit.\n\n**None, because design and implementation matter only when relying on controls.** This confuses two different pieces of work. Testing operating effectiveness depends on the auditor's plan to rely on controls. Evaluating the design and implementation of identified controls is required in every audit, because it informs the risk assessment.",
+      "text": "The answer is controls over journal entries, including nonstandard entries. AU-C 315 always includes them, whatever the audit approach.\n\n**Controls over journal entries, including nonstandard entries.** This is the answer. Management override usually works through entries outside the normal flow.\n\n**Controls over every relevant assertion for each significant account.** That is the scope of an issuer's integrated audit under AS 2201. Ursa is a nonissuer.\n\n**Controls over the safeguarding of the entity's physical assets.** AU-C 315 does not single these out for every audit.\n\n**None, because design and implementation matter only when relying on controls.** Reliance drives operating effectiveness testing only. Design and implementation are evaluated in every audit.",
       "followups": [
         "What makes a journal entry nonstandard?",
         "Which other controls are always identified under AU-C 315?",
         "How does management override work through journal entries?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00367.mcq-concept.v1",
+      "id": "MCQ-AUD-00367.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests which controls the auditor must identify and evaluate even when it plans to rely on none of them.\n\nUnder AU-C 315, within the control activities component, the auditor identifies the controls that address risks of material misstatement at the assertion level. The list has four parts, and only one depends on the auditor's plan to rely:\n\n| Identified controls | Depends on planned reliance? |\n|---|---|\n| Controls over significant risks | No |\n| Controls over journal entries and other adjustments, including nonstandard entries | No |\n| Controls whose operating effectiveness the auditor plans to test | Yes |\n| Others the auditor judges appropriate | Auditor's judgment |\n\nFor each identified control, the auditor evaluates whether it is designed effectively and determines whether it has been implemented, by performing procedures in addition to inquiry. That work informs the risk assessment, so it is required in every audit.\n\nJournal entry controls are on the list in every audit because management override usually works through entries made outside the normal flow, such as nonstandard entries for nonrecurring or unusual transactions. The financial close is significant in every audit for the same reason.\n\nUrsa's substantive approach empties the third row, since it plans no tests of operating effectiveness. The journal entry row stays. See [The Financial Close and Journal Entry Process](/aud/internal-control/business-processes-and-walkthroughs#the-financial-close-and-journal-entry-process).",
+      "text": "Under AU-C 315, the auditor identifies controls that address assertion-level risks, namely:\n\n- controls over significant risks;\n- controls over journal entries, including nonstandard entries;\n- controls whose operating effectiveness it plans to test; and\n- others it judges appropriate.\n\nFor each, it evaluates design and determines implementation, using more than inquiry. This informs risk assessment, so it applies even with no planned reliance. So even with Ursa's substantive plan, journal entry controls stay on the list. See [The Financial Close and Journal Entry Process](/aud/internal-control/business-processes-and-walkthroughs#the-financial-close-and-journal-entry-process).",
       "followups": [
         "Does an issuer audit have the same journal entry requirement?",
         "Is a walkthrough needed to evaluate journal entry controls?",
         "Are nonroutine transactions recorded through journal entries?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00367.mcq-explain-choices": 1,
-    "MCQ-AUD-00367.mcq-concept": 1,
+    "MCQ-AUD-00367.mcq-explain-choices": 2,
+    "MCQ-AUD-00367.mcq-concept": 2,
     "MCQ-AUD-00367.mcq-remember": 1
   }
 }

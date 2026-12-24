@@ -3,33 +3,33 @@
   "hash": "087f0f392ca7",
   "answers": [
     {
-      "id": "MCQ-ISC-00540.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00540.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is hash each password together with its own random salt. The concern is precomputed tables, and a unique salt for each user is what makes precomputed tables useless.\n\n**Encrypt each password with AES instead of hashing it.** This makes things worse. Encryption can be reversed by anyone who obtains the key, so an attacker who steals the table and the key recovers every password at once. A sign-in system needs only to check passwords, never to read them, so passwords should be hashed.\n\n**Hash each password twice with SHA-256 before storing it.** Double hashing is still unsalted. The same password still produces the same stored value for every user, so identical entries still reveal shared passwords, and an attacker can build tables of double hashes just as easily as tables of single ones.\n\n**Hash each password together with its own random salt.** This is the answer. The salt is a random value, different for each user, combined with the password before hashing and stored beside the hash. Two users with the same password now have different stored hashes, a rainbow table built from plain hashes matches nothing, and the attacker has to guess each password separately. The salt does not need to be secret to do this.\n\n**Lock each account after five failed sign-in attempts.** A lockout stops guessing at the sign-in page. The concern here is an attacker who has copied the password table and guesses offline, where Bear's lockout never runs.\n\nThe 80,000 accounts are there to suggest scale; they do not change the answer. Bear should also move to a slow function built for passwords, such as bcrypt or Argon2, so that each guess against a salted hash costs the attacker real time.",
+      "text": "The answer is Hash each password together with its own random salt. A unique salt for each user makes precomputed tables useless.\n\n**Encrypt each password with AES instead of hashing it.** This is worse. Anyone who steals the table and the key recovers every password at once. Sign-in only needs to check passwords, not read them.\n\n**Hash each password twice with SHA-256 before storing it.** This is still unsalted. Users with the same password still share a stored value, and attackers can precompute double hashes too.\n\n**Hash each password together with its own random salt.** This is the answer. The salt is a random value for each user, stored beside the hash. Precomputed tables no longer match, so each password must be guessed separately.\n\n**Lock each account after five failed sign-in attempts.** A lockout stops guessing at the sign-in page. An attacker with a copied table guesses offline, where no lockout applies.",
       "followups": [
         "Why doesn't the salt need to be kept secret?",
         "What makes bcrypt or Argon2 better than SHA-256 here?",
         "How can identical hashes reveal shared passwords?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00540.mcq-concept.v1",
+      "id": "MCQ-ISC-00540.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests why stored passwords are hashed, and why a plain hash is not enough.\n\nA system should not keep passwords in plaintext, and it should not keep them encrypted either, because whoever gets the key gets every password. Instead it stores a hash of each one. At sign-in, it hashes what the user typed and compares the result with the stored hash, so it can check a password without ever keeping it.\n\nThe weakness of a plain hash is that it is predictable: the same password always produces the same hash. An attacker who steals the table can therefore:\n\n- Look up common passwords in **rainbow tables**, precomputed lists of the hashes of millions of likely passwords, and recover them in bulk.\n- Spot users who share a password, since their hashes are identical.\n\nThe defense is a **salt**, a random value unique to each user, combined with the password before hashing and stored beside the hash. It is not secret. Its job is to make every stored hash unique, so a precomputed table matches nothing and every password has to be attacked on its own. Slow functions built for passwords, such as bcrypt, scrypt, Argon2, and PBKDF2, then make each of those individual guesses expensive.\n\nBear's concern is exactly the rainbow table attack: recovering thousands of passwords at once from a copied table. Hashing each password with its own random salt defeats it. See [Storing Passwords as Salted Hashes](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#storing-passwords-as-salted-hashes).",
+      "text": "A system stores a hash of each password, not the password. At sign-in, it hashes what the user typed and compares the two.\n\nA plain hash is predictable, since the same password always gives the same hash. An attacker who copies the table can use **rainbow tables**, precomputed hashes of likely passwords, to recover them in bulk. Shared passwords also show as identical hashes.\n\nA **salt** is a random value unique to each user, combined with the password before hashing and stored beside the hash. It need not be secret. It makes precomputed tables useless, so each password must be attacked separately. Slow password functions such as bcrypt or Argon2 make each guess costly.\n\nSee [Storing Passwords as Salted Hashes](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#storing-passwords-as-salted-hashes).",
       "followups": [
         "Where is each user's salt stored?",
         "Does salting stop an attacker from guessing one password?",
         "Why is MD5 a poor choice for password hashes?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00540.mcq-explain-choices": 1,
-    "MCQ-ISC-00540.mcq-concept": 1,
+    "MCQ-ISC-00540.mcq-explain-choices": 2,
+    "MCQ-ISC-00540.mcq-concept": 2,
     "MCQ-ISC-00540.mcq-remember": 1
   }
 }

@@ -15,33 +15,33 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00481.mcq-concept.v2",
+      "id": "MCQ-TCP-00481.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests the rule for a lease that covers both real and personal property, such as a furnished building (§512(b)(3)).\n\nRent from real property is passive income, excluded from UBTI, but rent from personal property is not excluded. When one lease covers both, the Code splits the rent by the share attributable to the personal property:\n\n| Personal property share of the rent | Result |\n|---|---|\n| 10% or less | Incidental: all of the rent is excluded as rent from real property |\n| More than 10%, up to 50% | The personal property rent is unrelated business income; the rest stays excluded |\n| More than 50% | All of the rent is unrelated business income |\n| Rent based on the tenant's income or profits | All of the rent is unrelated business income, whatever the share |\n\nGrizzly's share is $40,000 / $200,000 = 20%, in the middle band. So the $40,000 attributable to the furniture and equipment is gross unrelated business income, and the $160,000 attributable to the building remains excluded. The rent is a fixed amount, so the profits-based rule does not apply, and Grizzly has no debt, so the building is not debt-financed property. In computing UBTI, Grizzly deducts the expenses directly connected with the furniture and equipment, such as their depreciation, and the $1,000 specific deduction. See [Types of Unrelated Business Income](/tcp/entity-tax-compliance/tax-exempt-organizations#types-of-unrelated-business-income).",
+      "text": "When one lease covers real and personal property, §512(b)(3) looks at the personal property share of the rent:\n\n| Personal property share of the rent | Result |\n|---|---|\n| 10% or less | Incidental: all of the rent is excluded as rent from real property |\n| More than 10%, up to 50% | The personal property rent is unrelated business income; the rest stays excluded |\n| More than 50% | All of the rent is unrelated business income |\n| Rent based on the tenant's income or profits | All of the rent is unrelated business income, whatever the share |\n\nHere the share is $40,000 / $200,000 = 20%. So only the $40,000 for furniture and equipment is unrelated business income. The fixed rent is not based on profits. See [Types of Unrelated Business Income](/tcp/entity-tax-compliance/tax-exempt-organizations#types-of-unrelated-business-income).",
       "followups": [
         "What if the building had been bought with a mortgage?",
         "Why is rent from real property excluded?",
         "What if the furniture were 60% of the rent?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00481.mcq-steps.v2",
+      "id": "MCQ-TCP-00481.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Find the personal property share.** $40,000 / $200,000 = 20%.\n2. **Place it in a band.** 20% is more than 10% and not more than 50%.\n3. **Check the override.** The rent is a fixed amount, not based on the tenant's income or profits, so the all-of-the-rent rule does not apply.\n4. **Apply the middle-band rule.** All of the rent attributable to the personal property is unrelated business income: $40,000.\n5. **Exclude the rest.** $200,000 - $40,000 = $160,000 of building rent is excluded rent from real property.\n\nAnswer: $40,000 of gross unrelated business income.\n\nOn the exam, treat 10% and 50% as tests of the share, not amounts to subtract. Find the share, pick the band, and then take none of the rent, the whole personal property rent, or all of the rent.",
+      "text": "1. **Find the personal property share.** $40,000 / $200,000 = 20%.\n2. **Check the rent basis.** The rent is fixed, not based on the tenant's income or profits, so the rule taxing all of it does not apply.\n3. **Pick the band.** A share over 10% and up to 50% taxes only the personal property rent: **$40,000**.\n4. **Exclude the rest.** $200,000 - $40,000 = $160,000 of building rent.\n\nThe 10% and 50% figures are tests of the share, not amounts to subtract.",
       "followups": [
         "What if the personal property rent were exactly $20,000?",
         "Does Grizzly need to file Form 990-T for this rent?",
         "Would leasing a parking lot produce unrelated business income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-TCP-00481.mcq-explain-choices": 2,
-    "MCQ-TCP-00481.mcq-concept": 2,
-    "MCQ-TCP-00481.mcq-steps": 2
+    "MCQ-TCP-00481.mcq-concept": 3,
+    "MCQ-TCP-00481.mcq-steps": 3
   }
 }

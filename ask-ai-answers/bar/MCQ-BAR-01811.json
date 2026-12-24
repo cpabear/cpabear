@@ -3,16 +3,16 @@
   "hash": "2f0dbe4b2a8b",
   "answers": [
     {
-      "id": "MCQ-BAR-01811.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-01811.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $15,900,000. The amount due in more than one year is each long-term liability less its current portion, and the current portion counts only principal, or the amount expected to be paid, in the coming year.\n\n**$15,840,000.** This treats the full $260,000 of Year 3 lease payments as due within one year. The $60,000 of interest in those payments is not yet owed at year-end, so only the $200,000 principal portion of the lease liability is current.\n\n**$15,900,000.** This is the answer: $18,000,000 of long-term liabilities less $2,100,000 due within one year ($1,600,000 of bonds, $300,000 of claims, and $200,000 of lease principal).\n\n**$16,020,000.** This adds the $120,000 of accrued interest to the long-term liabilities. Interest accrued at year-end is reported separately, as accrued interest payable, and is not part of the bonds' balance.\n\n**$16,200,000.** This reports all $800,000 of claims as due in more than one year. For claims and compensated absences, the amount due within one year is the amount expected to be paid during the next year, here $300,000.\n\n| Liability | Total | Within one year | More than one year |\n|---|--:|--:|--:|\n| Bonds | $16,000,000 | $1,600,000 | $14,400,000 |\n| Claims | 800,000 | 300,000 | 500,000 |\n| Lease | 1,200,000 | 200,000 | 1,000,000 |\n| **Total** | **$18,000,000** | **$2,100,000** | **$15,900,000** |",
+      "text": "The answer is $15,900,000. Subtract each liability's current portion, principal or expected payments only, from the $18,000,000 total.\n\n**$15,840,000.** This treats all $260,000 of lease payments as current. The $60,000 of interest is not yet owed.\n\n**$15,900,000.** This is the answer. The current part is $1,600,000 of bonds, $300,000 of claims, and $200,000 of lease principal, or $2,100,000. So $18,000,000 - $2,100,000 = $15,900,000.\n\n**$16,020,000.** This adds the $120,000 of accrued interest. It is reported separately as interest payable.\n\n**$16,200,000.** This treats all $800,000 of claims as long-term. The $300,000 expected in Year 3 is current.",
       "followups": [
         "Where is the $120,000 of accrued interest reported?",
         "How is the current portion of compensated absences estimated?",
         "Does the general fund report the bonds maturing in Year 3?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01811.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01811.mcq-explain-choices": 1,
+    "MCQ-BAR-01811.mcq-explain-choices": 2,
     "MCQ-BAR-01811.mcq-concept": 1,
     "MCQ-BAR-01811.mcq-steps": 1
   }

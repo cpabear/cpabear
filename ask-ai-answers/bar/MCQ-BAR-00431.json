@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00431.mcq-concept.v1",
+      "id": "MCQ-BAR-00431.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests interest rate risk and how duration measures it.\n\nThe idea: a bond's payments are fixed. When market rates fall, new bonds pay less, so existing bonds with their higher fixed payments become worth more; when rates rise, the reverse happens. Bond prices move inversely to interest rates, and duration measures how strongly.\n\nThe rule: approximate price change = -duration × change in interest rate × bond price. Duration is the weighted-average time to receive a bond's cash flows. Strictly, the formula uses **modified duration**, which is that weighted-average time (the Macaulay duration) divided by one plus the bond's yield.\n\nKodiak's portfolio:\n\n| Step | Computation | Result |\n|---|---|---:|\n| Modified duration | 6.3 ÷ (1 + 0.05) | 6.0 |\n| Price change | -6.0 × (-0.005) × $4,000,000 | +$120,000 |\n| New value | $4,000,000 + $120,000 | $4,120,000 |\n\nThe two negative signs matter: rates fell, so the change in rate is negative, and the price change comes out positive. That is why the answer is $4,120,000, above the starting value.\n\nDuration gives an estimate, not an exact price. The longer the duration, the larger the change in value for a given change in rates. An entity can reduce that risk by shifting to shorter-maturity bonds or by hedging with derivatives such as interest rate swaps. See [Interest Rate Risk](/bar/business-analysis-prospective/economic-and-market-influences#interest-rate-risk).",
+      "text": "Bond prices move opposite to interest rates. **Duration**, the weighted-average time to receive a bond's cash flows, measures how strongly:\n\nPrice change ≈ -modified duration × change in rate × value\n\n**Modified duration** is Macaulay duration ÷ (1 + yield). The longer the duration, the bigger the price swing. The result is an estimate. Here the rate falls, so the value rises. See [Interest Rate Risk](/bar/business-analysis-prospective/economic-and-market-influences#interest-rate-risk).",
       "followups": [
         "What makes one bond's duration longer than another's?",
         "Why divide Macaulay duration by one plus the yield?",
         "Is the duration estimate exact for large rate changes?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00431.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00431.mcq-explain-choices": 1,
-    "MCQ-BAR-00431.mcq-concept": 1,
+    "MCQ-BAR-00431.mcq-concept": 2,
     "MCQ-BAR-00431.mcq-steps": 1
   }
 }

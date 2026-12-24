@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00861.mcq-concept.v1",
+      "id": "MCQ-AUD-00861.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the fraud representations, and in particular what management must disclose about allegations.\n\nManagement makes several representations about fraud. It acknowledges its responsibility for internal control to prevent and detect fraud, discloses the results of its assessment of the risk of fraud, and discloses its knowledge of any fraud or suspected fraud involving management, employees with significant roles in internal control, or others when the fraud could have a material effect. Separately, it represents that it has disclosed any allegations of fraud or suspected fraud communicated by employees, former employees, regulators, or others.\n\nThe allegation representation is about what management was told, not what management concluded. Management cannot screen allegations through its own investigation and pass along only the ones it believes. The auditor wants to see them all, so that it can decide for itself what procedures an allegation calls for.\n\nUrsa's CFO received a former payroll clerk's letter alleging that the controller inflated inventory, looked into it, found nothing, and kept it from the auditor. The other representations in the choices, about uncorrected misstatements, estimates, and related parties, are not contradicted by those facts. The one management could not truthfully sign is that it has disclosed all fraud allegations it received. See [Representations the Auditor Must Request](/aud/completing-the-audit-and-reporting/written-representations#representations-the-auditor-must-request).",
+      "text": "Management must represent that it has disclosed any allegations of fraud or suspected fraud communicated by employees, former employees, regulators, or others.\n\nThis is about what management was told, not what it concluded. Management may not screen claims through its own investigation and pass along only the ones it believes. The auditor wants every allegation so it can decide what procedures each one needs.\n\nUrsa's CFO kept the former clerk's letter from the auditor after finding nothing. That makes the allegation representation untrue. Nothing in the facts contradicts the others, on misstatements, estimates, or related parties. See [Representations the Auditor Must Request](/aud/completing-the-audit-and-reporting/written-representations#representations-the-auditor-must-request).",
       "followups": [
         "Why disclose an allegation management found baseless?",
         "How does this differ from the knowledge-of-fraud representation?",
         "What does management disclose about its fraud risk assessment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00861.mcq-explain-choices": 1,
-    "MCQ-AUD-00861.mcq-concept": 1,
+    "MCQ-AUD-00861.mcq-concept": 2,
     "MCQ-AUD-00861.mcq-remember": 1
   }
 }

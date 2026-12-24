@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00206.mcq-concept.v1",
+      "id": "MCQ-FAR-00206.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the cost of purchased inventory. Inventory carries what it took to get the goods into position to sell: the purchase price, net of purchase discounts, plus the costs of bringing them to a saleable condition and location. Anything spent to sell the goods is an expense of the period.\n\n| Cost | Treatment |\n|---|---|\n| Invoice price, net of a discount taken | Inventory |\n| Freight and insurance in transit, when the buyer owns the goods in transit | Inventory |\n| Freight-out to customers | Selling expense |\n| Sales commissions | Selling expense |\n\nTwo details decide this question. First, the shipping term: under FOB shipping point, title passes to Kodiak when the supplier hands the goods to the carrier, so the freight and insurance in transit are costs Kodiak pays on its own goods to bring them to its warehouse. Second, the discount: Kodiak paid within the 10-day period, so the goods really cost 98% of the invoice price.\n\nCost is $80,000 × 98% + $3,000 + $1,200 = $82,600. The $4,500 of delivery freight and the $2,000 of commissions arise only when Kodiak sells the goods, so they are expensed then and never touch inventory. See [What Counts as Inventory](/far/assets/inventory#what-counts-as-inventory).",
+      "text": "Inventory cost is the purchase price, net of discounts taken, plus the costs of bringing the goods to a saleable condition and location. Costs of selling them are expenses.\n\nUnder FOB shipping point, title passes when the supplier hands the goods to the carrier. So Kodiak's freight and insurance in transit are inventory costs. Freight to customers and commissions are not. See [What Counts as Inventory](/far/assets/inventory#what-counts-as-inventory).",
       "followups": [
         "How do the gross and net methods record this discount?",
         "Who pays freight under FOB destination terms?",
         "Are storage costs after arrival part of inventory?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00206.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00206.mcq-explain-choices": 1,
-    "MCQ-FAR-00206.mcq-concept": 1,
+    "MCQ-FAR-00206.mcq-concept": 2,
     "MCQ-FAR-00206.mcq-steps": 1
   }
 }

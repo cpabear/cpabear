@@ -3,33 +3,33 @@
   "hash": "b39ddf14b805",
   "answers": [
     {
-      "id": "MCQ-AUD-00235.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00235.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to reconsider performance materiality and the adequacy of its procedures. When materiality is lowered, the auditor also reconsiders performance materiality and whether the nature, timing, and extent of further procedures are still adequate.\n\n**Keep performance materiality as planned.** Performance materiality is set below overall materiality, as a cushion within it. If Honeycomb lowers overall materiality to $180,000 and leaves performance materiality where it was set against $300,000, the cushion shrinks or disappears. Had performance materiality been set at 70%, for instance, it would be $210,000 (70% × $300,000), more than the new overall materiality itself.\n\n**Reconsider performance materiality and the adequacy of its procedures.** This is the answer. Procedures designed around amounts based on $300,000 may not be enough at $180,000. Honeycomb reconsiders performance materiality, usually lowering it, and then asks whether the nature, timing, and extent of its further procedures still do the job, usually expanding them.\n\n**Reduce the remaining procedures.** This gets the direction backward. A lower materiality means the auditor must detect smaller misstatements, which means more audit work, not less, however much is already done.\n\n**Return to the original $300,000 at the end.** The revised amount replaces the original because it reflects information that would have led to a different amount at the start. The uncorrected misstatements are evaluated against $180,000. The file keeps both amounts, but only the revised one is used to evaluate.",
+      "text": "The answer is to reconsider performance materiality and the adequacy of its procedures. Both depend on overall materiality, which has dropped.\n\n**Keep performance materiality as planned.** Performance materiality was set against $300,000. At 70%, for instance, it would be $210,000, more than the new $180,000.\n\n**Reconsider performance materiality and the adequacy of its procedures.** This is the answer. Procedures designed for $300,000 may not be enough at $180,000, so testing usually expands.\n\n**Reduce the remaining procedures.** A lower materiality means smaller errors must be found, so more work.\n\n**Return to the original $300,000 at the end.** The revised $180,000 reflects facts that would have changed the amount at the start. Uncorrected misstatements are judged against it, not the old figure.",
       "followups": [
         "How far should performance materiality drop after the revision?",
         "Do completed procedures need to be redone?",
         "What if materiality were revised upward instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00235.mcq-concept.v1",
+      "id": "MCQ-AUD-00235.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what follows a revision of materiality. Overall materiality, performance materiality, and the extent of procedures are linked: procedures are designed around performance materiality, and performance materiality is set below overall materiality to leave a cushion for undetected misstatements. Change the top amount, and everything beneath it has to be checked.\n\nThe rule: the auditor revises materiality whenever information comes to light that would have led to a different amount had it been known at the start, such as actual results well below the planning estimate. When materiality is lowered, the auditor also reconsiders performance materiality and whether the nature, timing, and extent of further procedures are still adequate. A lower materiality means more audit work, not less.\n\nHoneycomb has taken the first step, lowering overall materiality from $300,000 to $180,000, a 40% cut. Next it reconsiders performance materiality, which was set against $300,000, and asks whether procedures designed around that amount can still catch misstatements that matter at $180,000. Usually they cannot, and testing expands. At the end, the uncorrected misstatements are evaluated against the revised $180,000, not the original amount.\n\nThe chapter's Sloth Security example follows the same path: materiality falls from $250,000 to $100,000, performance materiality is lowered to $70,000, and substantive testing expands to match.\n\nSo the next step is to reconsider performance materiality and the adequacy of the procedures. See [Revising Materiality During the Audit](/aud/audit-planning-and-risk-assessment/materiality#revising-materiality-during-the-audit).",
+      "text": "Procedures are designed around performance materiality, which sits below overall materiality. So when overall materiality changes, the rest must be checked.\n\nThe auditor revises materiality when information would have led to a different amount at the start. When it falls, the auditor reconsiders performance materiality and whether the further procedures are still adequate. Lower materiality means more work. Uncorrected misstatements are then judged against the revised amount, here $180,000. See [Revising Materiality During the Audit](/aud/audit-planning-and-risk-assessment/materiality#revising-materiality-during-the-audit).",
       "followups": [
         "Why does lower materiality mean more audit work?",
         "What kinds of information lead to revising materiality?",
         "How is the revision recorded in the working papers?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00235.mcq-explain-choices": 1,
-    "MCQ-AUD-00235.mcq-concept": 1,
+    "MCQ-AUD-00235.mcq-explain-choices": 2,
+    "MCQ-AUD-00235.mcq-concept": 2,
     "MCQ-AUD-00235.mcq-remember": 1
   }
 }

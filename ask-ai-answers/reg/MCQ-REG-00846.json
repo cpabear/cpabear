@@ -3,33 +3,33 @@
   "hash": "a216be41da52",
   "answers": [
     {
-      "id": "MCQ-REG-00846.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00846.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is endorsing a candidate for mayor in a newsletter to the public. A §501(c)(3) organization may not participate in any political campaign for or against a candidate, and the ban has no threshold: a single endorsement can cost Bruin its exemption.\n\n**Lobbying for a state literacy bill as a small part of its work.** Lobbying tries to influence legislation, not an election, and a §501(c)(3) organization may lobby as long as lobbying is not a substantial part of its activities. A small part of its work stays inside that limit.\n\n**Earning a small amount of unrelated income from a gift shop.** Unrelated business income is taxed and reported on Form 990-T, but it threatens exemption only if the business grows so large that the organization is no longer operated primarily for its exempt purpose. A small gift shop is nowhere near that.\n\n**Paying its director a salary in line with similar charities.** The private inurement rule bars net earnings from benefiting an insider, but reasonable pay for services is not inurement. Inurement arises only when an insider receives more than the fair value of what the insider provides, and pay in line with similar charities is fair value.\n\n**Endorsing a candidate for mayor in a newsletter to the public.** This is the answer. The campaign ban is absolute: endorsing or opposing a candidate, even once, can cost the exemption, and the political spending is also subject to an excise tax (§4955).\n\nThe word \"small\" in two of the wrong choices is the clue. Lobbying and unrelated business are limited by how large they grow; the campaign ban has no size at all.",
+      "text": "The answer is endorsing a candidate for mayor in a newsletter to the public. A §501(c)(3) organization may not join any political campaign. Even one endorsement can cost the exemption.\n\n**Lobbying for a state literacy bill as a small part of its work.** Lobbying targets legislation, not an election. It is allowed if it is not a substantial part of the organization's activities.\n\n**Earning a small amount of unrelated income from a gift shop.** This income is taxed and reported on Form 990-T. It threatens exemption only if the business grows so large that the exempt purpose is no longer primary.\n\n**Paying its director a salary in line with similar charities.** Reasonable pay for services is not private inurement. Inurement means an insider receives more than fair value.\n\n**Endorsing a candidate for mayor in a newsletter to the public.** This is the answer. The campaign ban has no size limit, and political spending also draws an excise tax (§4955).",
       "followups": [
         "What makes lobbying a substantial part of activities?",
         "How is a charity's gift shop income taxed?",
         "Can a §501(c)(4) organization endorse candidates?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00846.mcq-concept.v2",
+      "id": "MCQ-REG-00846.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests how strictly each limit on a §501(c)(3) organization applies. Exemption comes with conditions, but they differ in force: most are measured by size or by value, and one has no threshold at all.\n\nIn plain English, a charity may talk to lawmakers about issues in moderation, run a small side business, and pay its people fairly. It may never take sides in an election.\n\n| Activity | Rule | When it threatens exemption |\n|---|---|---|\n| Political campaigns | Prohibited | Always, even one endorsement |\n| Lobbying | Allowed if not a substantial part of activities | Only when it becomes substantial |\n| Unrelated business | Income taxed on Form 990-T | Only when the business is so large the organization is no longer operated primarily for its exempt purpose |\n| Pay to insiders | No private inurement | Only when pay exceeds the fair value of the services |\n\nCampaign activity also triggers the §4955 excise tax on the political spending, on top of the risk to exemption.\n\nApply it to Bruin. Lobbying for a literacy bill as a small part of its work, a small gift shop, and a salary in line with similar charities each stay inside a limit. Endorsing a candidate for mayor crosses the one line that has no threshold, so it is the activity most likely to cost Bruin its exemption. See [Key characteristics](/reg/taxation-of-entities/tax-exempt-organizations#key-characteristics).",
+      "text": "The limits on a §501(c)(3) organization differ in strength. Most depend on size or value, but the campaign ban has no threshold.\n\n| Activity | Rule | Threatens exemption |\n|---|---|---|\n| Political campaigns | Prohibited | Even with one endorsement |\n| Lobbying | Allowed if not substantial | When substantial |\n| Unrelated business | Income taxed on Form 990-T | When the exempt purpose is no longer primary |\n| Pay to insiders | No private inurement | When pay exceeds fair value |\n\nSo a charity may lobby moderately, run a small side business, and pay staff fairly. It may never back a candidate.\n\nSee [Key characteristics](/reg/taxation-of-entities/tax-exempt-organizations#key-characteristics).",
       "followups": [
         "What is private inurement, exactly?",
         "Does a public charity file Form 990-T for gift shop income?",
         "Is lobbying ever a taxable expenditure for a foundation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00846.mcq-explain-choices": 2,
-    "MCQ-REG-00846.mcq-concept": 2,
+    "MCQ-REG-00846.mcq-explain-choices": 3,
+    "MCQ-REG-00846.mcq-concept": 3,
     "MCQ-REG-00846.mcq-remember": 1
   }
 }

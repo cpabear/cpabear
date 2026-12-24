@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01209.mcq-concept.v1",
+      "id": "MCQ-BAR-01209.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests when a construction contract becomes an expenditure in a capital projects fund.\n\nThe idea: the fund owes the contractor only for work actually done. So the expenditure follows the work, not the contract and not the cash.\n\nThe rules:\n\n- **Signing the contract** creates no expenditure. The fund records an encumbrance, a budgetary commitment, for the contract amount.\n- **Progress billings** for work performed are capital outlay expenditures, because that is when the fund liability is incurred. The matching amount of the encumbrance is reversed.\n- **Retainage** withheld from a billing is part of the cost of work already done. The fund records the full billing as an expenditure and reports the amount withheld as contracts payable (retained percentage), which it will pay from current resources once the work is accepted.\n\nPolar's position at December 31, Year 2:\n\n| Part of the $3,000,000 contract | Reported as |\n|---|---|\n| $1,200,000 billed and paid | Expenditure |\n| $150,000 billed, due, and paid in January | Expenditure; contracts payable |\n| $150,000 billed and retained | Expenditure; contracts payable (retained percentage) |\n| $1,500,000 not yet performed | Encumbrance only |\n\nCapital outlay expenditures are $1,200,000 + $150,000 + $150,000 = $1,500,000. Government-wide, the same $1,500,000 is construction in progress, a capital asset, not an expense. See [Construction Contracts and Retained Percentages](/bar/governmental-transactions-and-items/expenditures-and-expenses#construction-contracts-and-retained-percentages).",
+      "text": "A capital projects fund owes the contractor only for work actually done, so the expenditure follows the work, not the contract or the cash.\n\n- **Signing the contract:** only an encumbrance, a budgetary commitment.\n- **Billing for work done:** a capital outlay expenditure, and the matching encumbrance is reversed.\n- **Retainage:** still part of the expenditure, reported as contracts payable (retained percentage).\n\nPolar was billed $1,500,000 for work done, so that is the expenditure. Government-wide, it is construction in progress, a capital asset. See [Construction Contracts and Retained Percentages](/bar/governmental-transactions-and-items/expenditures-and-expenses#construction-contracts-and-retained-percentages).",
       "followups": [
         "Why isn't the retainage deducted from the expenditure?",
         "What happens to the open encumbrance at year-end?",
         "Does signing the contract create a liability?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01209.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01209.mcq-explain-choices": 1,
-    "MCQ-BAR-01209.mcq-concept": 1,
+    "MCQ-BAR-01209.mcq-concept": 2,
     "MCQ-BAR-01209.mcq-steps": 1
   }
 }

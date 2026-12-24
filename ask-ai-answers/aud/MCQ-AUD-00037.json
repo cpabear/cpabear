@@ -3,33 +3,33 @@
   "hash": "10a2c89fc33a",
   "answers": [
     {
-      "id": "MCQ-AUD-00037.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00037.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to assume neither honesty nor dishonesty and let the evidence decide. Professional skepticism is a questioning mind and a critical assessment of evidence, and it is neutral about management's character.\n\n**Rely on them, given management's honesty in prior audits.** This understates skepticism. Eight clean years are a reason for confidence in the relationship, not evidence for this year's financial statements. Each year's representations still need the evidence the audit calls for, and a long, comfortable history is exactly when an auditor is most tempted to skip it.\n\n**Assume management may be dishonest and doubt every statement.** This overstates skepticism. A skeptical auditor does not start from the premise that management is lying. Treating every statement as suspect is not what the standards ask for, and it would not make the audit better.\n\n**Assume neither honesty nor dishonesty; let evidence decide.** This is the answer. The auditor assumes neither that management is dishonest nor that it is unquestionably honest. It probes explanations, looks for evidence that contradicts management's assertions as well as evidence that supports them, and holds off on conclusions until the evidence is sufficient.\n\n**Apply skepticism only once a fraud risk factor is identified.** Skepticism does not wait for a red flag. It applies from planning, when the team asks how the financial statements could be misstated, through the final review, when the auditor asks whether the evidence really supports the opinion.\n\nThe stable revenue and margins are there to distract. They make a clean audit seem likely, but they do not change the attitude the auditor brings to it.",
+      "text": "The answer is to assume neither honesty nor dishonesty and let the evidence decide. Skepticism is a questioning mind that takes no position in advance on management's honesty.\n\n**Rely on them, given management's honesty in prior audits.** This is too little skepticism. Eight clean years are not evidence about this year's statements.\n\n**Assume management may be dishonest and doubt every statement.** This is too much. The standards do not ask the auditor to start from the idea that management is dishonest.\n\n**Assume neither honesty nor dishonesty; let evidence decide.** This is the answer. The auditor tests explanations and concludes only on sufficient evidence.\n\n**Apply skepticism only once a fraud risk factor is identified.** This waits for a warning sign. Skepticism applies throughout the audit, from planning through the final review.",
       "followups": [
         "Does a long client history create a familiarity threat?",
         "How does skepticism apply during planning?",
         "What should a skeptical auditor do with management's explanations?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00037.mcq-concept.v1",
+      "id": "MCQ-AUD-00037.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the neutral stance at the heart of professional skepticism.\n\nIn plain English, a skeptical auditor keeps an open but questioning mind. It does not take management's word as proof, and it does not treat management as a suspect either. The evidence settles each question.\n\nThe precise definition: professional skepticism is an attitude that includes a questioning mind, alertness to conditions that may indicate misstatement due to error or fraud, and a critical assessment of audit evidence. The auditor assumes neither that management is dishonest nor that it is unquestionably honest. In practice, that means:\n\n- probing explanations rather than accepting them at face value;\n- looking for evidence that contradicts management's assertions, not only evidence that supports them;\n- questioning whether documents are authentic and information is reliable; and\n- holding off on a conclusion until the evidence is sufficient.\n\nIt applies throughout the audit, from planning through the final review, not only after something looks wrong.\n\nPanda's eight clean years and stable margins push toward the first error: relying on management because it has been honest before. The chapter's exam tip names that framing as understating skepticism, and it names \"assume management may be dishonest\" as overstating it. Waiting for a fraud risk factor gets the timing wrong. That leaves the neutral, evidence-driven attitude as the answer. See [Professional Skepticism](/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#professional-skepticism).",
+      "text": "A skeptical auditor keeps an open but questioning mind: management's word is not proof, and management is not a suspect.\n\nProfessional skepticism includes a questioning mind, alertness to conditions that may indicate misstatement from error or fraud, and a critical assessment of audit evidence. In practice:\n\n- probe explanations;\n- look for evidence that contradicts management, not only evidence that supports it;\n- question whether documents are authentic and information reliable;\n- hold off concluding until the evidence is sufficient.\n\nIt applies throughout the audit. Panda's eight clean years are a reason not to relax it. See [Professional Skepticism](/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#professional-skepticism).",
       "followups": [
         "Which standards require professional skepticism for issuers and nonissuers?",
         "What are signs the auditor understated skepticism?",
         "How does skepticism differ from professional judgment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00037.mcq-explain-choices": 1,
-    "MCQ-AUD-00037.mcq-concept": 1,
+    "MCQ-AUD-00037.mcq-explain-choices": 2,
+    "MCQ-AUD-00037.mcq-concept": 2,
     "MCQ-AUD-00037.mcq-remember": 1
   }
 }

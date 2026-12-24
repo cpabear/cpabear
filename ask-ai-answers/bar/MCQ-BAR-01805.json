@@ -3,16 +3,16 @@
   "hash": "c2d603d79995",
   "answers": [
     {
-      "id": "MCQ-BAR-01805.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-01805.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $560,000. A proprietary fund reports its whole claims liability: every claim that is probable and reasonably estimable, including claims incurred but not reported.\n\n**$70,000.** This reports only the settled claims that are due and unpaid. That limit, claims that have matured, applies to governmental funds, which use the current financial resources measurement focus. The bus system is an enterprise fund, so like the government-wide statements it reports the full liability.\n\n**$450,000.** This includes the settled and other reported claims but leaves out the $110,000 of claims incurred but not reported. The accidents behind those claims happened before year-end, so a liability exists at the statement date even though no one has filed yet. Self-insured governments usually estimate these claims from experience.\n\n**$560,000.** This is the answer: $70,000 + $380,000 + $110,000. Each part is probable and reasonably estimable at December 31, Year 2.\n\n**$760,000.** This adds the passenger's $200,000 lawsuit. A loss that is only reasonably possible fails the probable test, so it is disclosed in the notes rather than recognized.\n\n| Item | Recognized by the bus system? |\n|---|---|\n| Settled claims due | Yes |\n| Other reported claims, probable | Yes |\n| Incurred but not reported | Yes |\n| Reasonably possible lawsuit | No, disclosed |\n\nIf the same claims belonged to the general fund, the fund would report only the $70,000 that has matured, and the government-wide statements would report the full $560,000.",
+      "text": "The answer is $560,000. An enterprise fund reports every probable, estimable claim, including claims incurred but not reported.\n\n**$70,000.** This reports only the settled claims that are due. That limit applies to governmental funds, not to an enterprise fund like the bus system.\n\n**$450,000.** This leaves out the $110,000 of unreported claims. Those accidents already happened, so the liability exists.\n\n**$560,000.** This is the answer: $70,000 settled + $380,000 reported + $110,000 unreported.\n\n**$760,000.** This adds the $200,000 lawsuit. A loss that is only reasonably possible is disclosed, not recorded.",
       "followups": [
         "How would the general fund report these same claims?",
         "What if the passenger's loss were probable within a range?",
         "Are claim adjustment expenses part of the liability?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01805.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01805.mcq-explain-choices": 1,
+    "MCQ-BAR-01805.mcq-explain-choices": 2,
     "MCQ-BAR-01805.mcq-concept": 1,
     "MCQ-BAR-01805.mcq-steps": 1
   }

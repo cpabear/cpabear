@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00861.mcq-concept.v1",
+      "id": "MCQ-REG-00861.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the self-dealing rules for private foundations (§4941).\n\nIn plain English, a private foundation is controlled by a small group, so there is a risk that its insiders will use its money for themselves. Rather than judge each deal's fairness, the Code prohibits most transactions between the foundation and its insiders outright.\n\nThe rule: most transactions between a private foundation and a disqualified person are prohibited. Disqualified persons include substantial contributors, foundation managers, and members of their families. Transactions with anyone else are outside the rules.\n\n| Transaction | Other party | Self-dealing? |\n|---|---|---|\n| Buying publicly traded stock through a broker | Unrelated sellers | No |\n| Grant to Ursa University | A public charity | No |\n| Renting from an unrelated landlord | Unrelated landlord | No |\n| Buying land from Marcus's daughter | Family member of a substantial contributor | Yes |\n\nThe price does not matter. A purchase at full value from a disqualified person is still self-dealing, which is why buying land from Marcus's daughter is the act of self-dealing. The self-dealing rules are one of the excise taxes that surround a private foundation; public charities are not subject to them. See [Private foundations](/reg/taxation-of-entities/tax-exempt-organizations#private-foundations).",
+      "text": "A private foundation is controlled by a small group, which could use its money for themselves. So the self-dealing rules (§4941) prohibit most transactions between the foundation and a disqualified person, without judging whether the deal is fair.\n\nDisqualified persons include substantial contributors, foundation managers, and their family members. Dealings with unrelated people fall outside the rules.\n\nMarcus is the largest contributor, so his daughter is a disqualified person. Buying her land is self-dealing even at full value. The other transactions involve unrelated parties or a public charity.\n\nSee [Private foundations](/reg/taxation-of-entities/tax-exempt-organizations#private-foundations).",
       "followups": [
         "Is a foundation manager also a disqualified person?",
         "Do the self-dealing rules apply to operating foundations too?",
         "What other excise taxes police a private foundation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-REG-00861.mcq-explain-choices": 1,
-    "MCQ-REG-00861.mcq-concept": 1,
+    "MCQ-REG-00861.mcq-concept": 2,
     "MCQ-REG-00861.mcq-remember": 1
   }
 }

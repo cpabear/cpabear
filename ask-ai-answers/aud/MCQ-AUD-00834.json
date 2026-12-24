@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00834.mcq-concept.v1",
+      "id": "MCQ-AUD-00834.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the look-ahead period depends on the financial reporting framework.\n\nAU-C 570 does not set its own period. It uses the period the applicable financial reporting framework requires, and if the framework sets none, one year after the date the statements are issued or available to be issued. So the first thing to identify is the framework:\n\n| Framework or standard | Look-ahead period | Starting point |\n|---|---|---|\n| U.S. GAAP for a nongovernmental entity (ASC 205-40) | One year | Date the statements are issued (or available to be issued) |\n| GASB, for a governmental entity | Twelve months, plus information already known about conditions shortly after | Financial statement date |\n| PCAOB AS 2415, for an issuer's auditor | A reasonable period, not to exceed one year | Balance sheet date |\n\nNotice that GASB and the PCAOB both start from the financial statement date, while ASC 205-40 starts from issuance. None starts from the auditor's report date.\n\nBear City reports under GASB standards with a fiscal year ended June 30, Year 1. Twelve months beyond that date is June 30, Year 2, and the evaluation also takes into account what is already known about conditions shortly after. The December 15 issue date and the November 30 report date do not set the period. See [The Look-Ahead Period](/aud/completing-the-audit-and-reporting/going-concern#the-look-ahead-period).",
+      "text": "AU-C 570 sets no period of its own. It uses the framework's period, or if there is none, one year after the statements are issued or available to be issued.\n\n- **U.S. GAAP, nongovernmental (ASC 205-40):** one year after issuance or availability.\n- **GASB, governmental:** twelve months beyond the financial statement date, plus information already known about conditions shortly after.\n- **PCAOB AS 2415:** a reasonable period, not to exceed one year beyond the balance sheet date.\n\nNone starts from the report date. Bear City reports under GASB with a June 30, Year 1, year-end. So the period runs to June 30, Year 2, and the issue and report dates do not set it.\n\nSee [The Look-Ahead Period](/aud/completing-the-audit-and-reporting/going-concern#the-look-ahead-period).",
       "followups": [
         "What if a framework sets no look-ahead period?",
         "Why doesn't the issue date matter for a government?",
         "What conditions might raise doubt for a city?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00834.mcq-explain-choices": 1,
-    "MCQ-AUD-00834.mcq-concept": 1,
+    "MCQ-AUD-00834.mcq-concept": 2,
     "MCQ-AUD-00834.mcq-remember": 1
   }
 }

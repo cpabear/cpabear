@@ -3,33 +3,33 @@
   "hash": "2c6b9dfc3cad",
   "answers": [
     {
-      "id": "MCQ-AUD-01173.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01173.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a statement that the accountant is not independent. A compilation gives no assurance, so AR-C 80 lets an accountant who is not independent perform one, but the report must disclose the lack of independence in a final paragraph, such as \"We are not independent with respect to Panda Industries.\"\n\n**A statement that the accountant is not independent.** This is the answer. The engagement team member's purchase of Panda shares impairs the firm's independence. That does not bar the compilation, but readers must be told.\n\n**A description of each reason the accountant is not independent.** Giving reasons is optional. Birch & Burrow could add that a member of the engagement team had a direct financial interest in Panda, but nothing requires it. The rule that makes this choice sound familiar applies only once the accountant decides to explain: if it gives any reasons, it must describe all of them.\n\n**A title such as \"Independent Accountant's Compilation Report.\"** A compilation report needs no title at all. And this title would call the accountant independent, which contradicts the paragraph the report must contain.\n\n**A description of the inquiries and analytical procedures performed.** Inquiry and analytical procedures are the work of a review. A compilation report describes no procedures; it states that the accountant did not audit or review the statements and was not required to verify the information management provided.\n\nBecause Panda's statements include all the disclosures GAAP requires, the report needs no paragraph on omitted disclosures either. The independence statement is the only addition.",
+      "text": "The answer is a statement that the accountant is not independent. AR-C 80 lets such an accountant compile, but the report must disclose it.\n\n**A statement that the accountant is not independent.** This is the answer. The team member's share purchase impairs independence, so a final paragraph says \"We are not independent with respect to Panda Industries.\"\n\n**A description of each reason the accountant is not independent.** Reasons are optional. If any are given, all must be.\n\n**A title such as \"Independent Accountant's Compilation Report.\"** No title is required, and this one would wrongly claim independence.\n\n**A description of the inquiries and analytical procedures performed.** Those are review work. A compilation report describes no procedures.",
       "followups": [
         "What if the firm wanted to review Panda's statements instead?",
         "Where in the report does the independence statement go?",
         "Does a preparation engagement require independence?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01173.mcq-concept.v1",
+      "id": "MCQ-AUD-01173.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how independence works in a compilation. Independence matters because it supports assurance: a reader relies on an opinion or a conclusion only if the CPA has no stake in the client. A compilation gives no assurance, so AR-C 80 lets an accountant who is not independent perform one, as long as the report tells readers.\n\nThe rule has three parts:\n\n- The report adds a final paragraph stating that the accountant is not independent, such as \"We are not independent with respect to Panda Industries.\"\n- The accountant may describe the reasons, such as a team member's direct financial interest. If it describes any, it must describe all of them.\n- Nothing else changes: the report still has no title, no addressee, and no description of procedures.\n\nThe engagements on either side of a compilation treat independence differently:\n\n| Engagement | Independence required? | If the accountant is not independent |\n|---|---|---|\n| Preparation (AR-C 70) | No | No report, nothing to disclose |\n| Compilation (AR-C 80) | No | The report must say so |\n| Review (AR-C 90) or audit | Yes | The engagement is not possible |\n\nBirch & Burrow lost its independence when a member of the engagement team bought Panda shares. It may still compile the statements, and the one thing its report must add is the statement that it is not independent. See [Omitted Disclosures and Lack of Independence](/aud/attestation-and-review-engagements/sample-accountant-reports#omitted-disclosures-and-lack-of-independence).",
+      "text": "Independence supports assurance, and a compilation gives none. So AR-C 80 lets an accountant who is not independent compile, if the report says so.\n\n- Add a final paragraph such as \"We are not independent with respect to Panda Industries.\"\n- Reasons are optional, but if any are described, all must be.\n- Nothing else changes.\n\nA preparation has no report, so nothing is disclosed. A review or audit requires independence. See [Omitted Disclosures and Lack of Independence](/aud/attestation-and-review-engagements/sample-accountant-reports#omitted-disclosures-and-lack-of-independence).",
       "followups": [
         "Why does a review require independence but a compilation does not?",
         "What would the reasons paragraph say if the firm included one?",
         "Could the firm perform agreed-upon procedures for Panda instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01173.mcq-explain-choices": 1,
-    "MCQ-AUD-01173.mcq-concept": 1,
+    "MCQ-AUD-01173.mcq-explain-choices": 2,
+    "MCQ-AUD-01173.mcq-concept": 2,
     "MCQ-AUD-01173.mcq-remember": 1
   }
 }

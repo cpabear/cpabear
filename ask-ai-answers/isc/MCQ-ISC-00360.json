@@ -3,33 +3,33 @@
   "hash": "003f7b71d4e8",
   "answers": [
     {
-      "id": "MCQ-ISC-00360.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00360.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that Sun Bear may keep the records it needs to defend the lawsuit. The right to erasure does not apply to the extent processing is necessary to establish, exercise, or defend legal claims, so Sun Bear keeps those records, erases the rest, and explains its reasons to him.\n\n**Sun Bear must erase all of his data within one month of the request.** He does have a ground for erasure: Sun Bear no longer needs his data for the service he bought. But the right has limits, and one of them is data needed to defend legal claims. Sun Bear need not erase the account records its lawyers need for the billing suit. One month is the deadline to respond, not a deadline to erase everything.\n\n**Sun Bear may keep the records it needs to defend the lawsuit.** This is the answer. The legal claims exception covers only what the defense requires. Sun Bear erases the data it no longer needs, keeps the account records the lawsuit calls for, and tells him within one month which data it is keeping and why.\n\n**Sun Bear may refuse because the request is manifestly unfounded.** A controller may refuse or charge a fee only for a request that is manifestly unfounded or excessive, for example because it is repetitive, and it must be able to show that. This is his first request of any kind, and it rests on a valid ground, so it is neither.\n\n**Sun Bear may refuse because erasure rights end when an account closes.** This gets the effect of closing the account backward. Closing the account is what ended Sun Bear's need for most of his data, and \"no longer needed for its purpose\" is a ground for erasure. The closure supports his request rather than defeating it.",
+      "text": "The answer is that Sun Bear may keep the records it needs to defend the lawsuit. Erasure does not apply to the extent data is needed for legal claims.\n\n**Sun Bear must erase all of his data within one month of the request.** He has a ground for erasure, but the legal claims exception covers the records needed for the suit. One month is the deadline to respond.\n\n**Sun Bear may keep the records it needs to defend the lawsuit.** This is the answer. It erases the rest and tells him within one month what it keeps and why.\n\n**Sun Bear may refuse because the request is manifestly unfounded.** This is his first request, with a valid ground, so it is neither unfounded nor excessive.\n\n**Sun Bear may refuse because erasure rights end when an account closes.** Closing the account ended Sun Bear's need for most data, which supports erasure.",
       "followups": [
         "What other grounds let a person demand erasure?",
         "What if Irish tax law required keeping his invoices?",
         "When may Sun Bear charge a fee for a request?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00360.mcq-concept.v1",
+      "id": "MCQ-ISC-00360.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the right to erasure, often called the right to be forgotten, and the limits on it.\n\nThe idea: a person can make a controller delete personal data that it has no good reason to keep. But some reasons to keep data outweigh the person's wish to have it gone, and the GDPR names them.\n\n| Erasure is required when, for example | But the right does not apply to the extent processing is necessary for, among other things |\n|---|---|\n| The data is no longer needed for the purpose it was collected for | Complying with a legal obligation |\n| The data subject has withdrawn consent | Public health |\n| The data was processed unlawfully | Establishing, exercising, or defending legal claims |\n\nThe limits work \"to the extent\" needed, so the result is often partial: erase what has no reason to stay, keep what a limit covers.\n\nThe former customer's account closed last year, and Sun Bear no longer needs his data for the service, so he has a ground for erasure. But he has sued Sun Bear over a billing dispute, and its lawyers need his account records to defend the suit. Those records fall under the legal claims limit; the rest does not. Sun Bear should erase what it no longer needs, keep the records the defense requires, and tell him within one month which data it is keeping and why. His first request with a valid ground is neither manifestly unfounded nor excessive.\n\nSo Sun Bear may keep the records it needs to defend the lawsuit. See [Responding to Data Subject Requests](/isc/regulations-standards-and-frameworks/#responding-to-data-subject-requests).",
+      "text": "A person can have a controller delete data it has no good reason to keep:\n\n| Erasure is required when, for example | But the right does not apply to the extent processing is necessary for, among other things |\n|---|---|\n| The data is no longer needed for the purpose it was collected for | Complying with a legal obligation |\n| The data subject has withdrawn consent | Public health |\n| The data was processed unlawfully | Establishing, exercising, or defending legal claims |\n\nThe limits apply only \"to the extent\" needed, so erasure is often partial.\n\nSun Bear no longer needs the closed account's data, but its lawyers need the account records for the billing suit. So it erases the rest and keeps those, telling him within one month.\n\nSee [Responding to Data Subject Requests](/isc/regulations-standards-and-frameworks/#responding-to-data-subject-requests).",
       "followups": [
         "Must Sun Bear erase the litigation records after the suit ends?",
         "Can Sun Bear extend the one-month deadline here?",
         "Which principle requires deleting data that is no longer needed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00360.mcq-explain-choices": 1,
-    "MCQ-ISC-00360.mcq-concept": 1,
+    "MCQ-ISC-00360.mcq-explain-choices": 2,
+    "MCQ-ISC-00360.mcq-concept": 2,
     "MCQ-ISC-00360.mcq-remember": 1
   }
 }

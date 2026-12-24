@@ -3,33 +3,33 @@
   "hash": "d26f082b9a3f",
   "answers": [
     {
-      "id": "MCQ-AUD-00466.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00466.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to compare a selection of prices with prices obtained directly from the service. Under the amended AS 1105, when external information reaches the auditor through the company, the auditor either tests the company's controls over it or tests the information to determine whether the company modified it. Polar's auditor chose not to test controls, so it tests the prices.\n\n**Agree the prices in the file to those in Polar's investment subledger.** This shows that Polar's file and Polar's subledger agree. Both come from the same downloaded prices, so both could carry the same altered price. Two of Polar's own records cannot test whether Polar changed the source.\n\n**Recompute each investment's fair value by multiplying the prices by quantities held.** Recomputation tests the arithmetic of the valuation and takes the prices as given. It cannot show whether they were changed.\n\n**Obtain management's written representation that the price file was not altered.** A representation from the party whose information is being tested does not determine whether the information was modified.\n\n**Compare a selection of prices with prices obtained directly from the service.** This is the answer. The auditor goes back to the original, independent source and gets the same information without passing through Polar. Any difference points to a price that Polar's staff changed, or that changed while Polar received, stored, or processed it.\n\nThe facts that Polar is an issuer and that the auditor will not test controls both matter: the first brings in the PCAOB's rule, and the second leaves testing the information itself as the route.",
+      "text": "The answer is to compare a selection of prices with prices obtained directly from the service. Under PCAOB AS 1105, if external information comes through the company, the auditor tests the company's controls over it or tests whether it was modified. Here controls are not tested.\n\n**Agree the prices in the file to those in Polar's investment subledger.** Both records come from the same download, so both could carry an altered price.\n\n**Recompute each investment's fair value by multiplying the prices by quantities held.** Recomputing tests only the arithmetic. It takes the prices as given, so it cannot show a change.\n\n**Obtain management's written representation that the price file was not altered.** Management's word about its own file cannot determine whether it was changed.\n\n**Compare a selection of prices with prices obtained directly from the service.** This is the answer. Going to the source bypasses Polar, so differences reveal changes.",
       "followups": [
         "What would testing Polar's controls over the price data involve?",
         "What counts as external information received through the company?",
         "When did the AS 1105 amendments take effect?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00466.mcq-concept.v1",
+      "id": "MCQ-AUD-00466.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests external information that **reaches the auditor through the company**, a middle case between internal and external evidence.\n\nInformation from an independent outside source is generally more reliable because management did not produce it. But a price file that treasury staff download, store in Polar's own investment system, and then hand to the auditor has passed through Polar's hands. It started out independent; along the way, it could have been altered.\n\nPCAOB amendments to AS 1105, effective for fiscal years beginning on or after December 15, 2025, set out the auditor's responsibilities for issuer audits:\n\n1. **Understand** where the information came from and how the company received, maintained, and processed it.\n2. Then **either** test the company's controls over that information, **or** test the information to determine whether the company modified it, for example by comparing it with the same information obtained directly from the source.\n\n| Route | What the auditor does for Polar's prices |\n|---|---|\n| Test controls | Test Polar's controls over downloading, storing, and changing the price data |\n| Test the information | Compare a selection of Polar's prices with prices the auditor obtains directly from the pricing service |\n\nPolar's auditor has decided not to test controls, so the second route is the one left. Agreeing the file to Polar's subledger, recomputing fair values, and a representation all stay inside Polar's own records.\n\nSo the auditor compares a selection of prices with prices obtained directly from the service. See [Internal vs. External Sources](/aud/audit-evidence-and-procedures/reliability-of-data-and-information#internal-vs-external-sources).",
+      "text": "Outside information is usually more reliable, but a price file that treasury staff download, store, and hand over has passed through the company. It could have been changed.\n\nUnder the PCAOB amendments to AS 1105, effective for fiscal years beginning on or after December 15, 2025, the auditor first understands how the company received, kept, and processed the information. Then it either tests the company's controls over it or tests whether the company modified it, such as by comparing with the source.\n\nPolar's auditor skips controls, so it compares prices with ones from the service. See [Internal vs. External Sources](/aud/audit-evidence-and-procedures/reliability-of-data-and-information#internal-vs-external-sources).",
       "followups": [
         "Why is external data received through the company riskier?",
         "Is this case closer to internal or external evidence?",
         "What if the service's prices were model outputs?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00466.mcq-explain-choices": 1,
-    "MCQ-AUD-00466.mcq-concept": 1,
+    "MCQ-AUD-00466.mcq-explain-choices": 2,
+    "MCQ-AUD-00466.mcq-concept": 2,
     "MCQ-AUD-00466.mcq-remember": 1
   }
 }

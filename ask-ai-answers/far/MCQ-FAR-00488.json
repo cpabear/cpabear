@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00488.mcq-concept.v1",
+      "id": "MCQ-FAR-00488.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what salary and interest allowances really are. A partnership's partners are owners, not employees or lenders. The \"salary\" and \"interest\" in a partnership agreement are ways of dividing net income fairly: salary allowances reward the partners' work, and interest on capital rewards the money each has invested.\n\nThe rule: salary and interest allowances are **not expenses** of the partnership. Net income is computed first, from revenues and expenses, and then divided in steps:\n\n1. Salary allowances\n2. Interest on capital balances\n3. The remainder, in the residual ratio\n\nFor Kodiak, net income is $600,000 - $400,000 = $200,000, divided this way:\n\n| Step | Bear | Polar | Total |\n|---|---:|---:|---:|\n| Salary allowances | $50,000 | $40,000 | $90,000 |\n| Interest (10% of beginning capital) | 25,000 | 20,000 | 45,000 |\n| Remainder, equally | 32,500 | 32,500 | 65,000 |\n| Share of net income | $107,500 | $92,500 | $200,000 |\n\nThe allowances change how the $200,000 is split, not how large it is, so net income is $200,000. Contrast interest on a loan from a partner, which is a real interest expense that does reduce net income. See [Dividing Profits and Losses](/far/equity/partnerships#dividing-profits-and-losses).",
+      "text": "Partners are owners, not employees or lenders. Their \"salary\" and \"interest\" allowances are **not expenses**. They are steps for dividing net income:\n\n1. Salary allowances\n2. Interest on capital balances\n3. The remainder, in the residual ratio\n\nSo the allowances change who gets Kodiak's $200,000, not how large it is. Interest on a partner's loan is different: it is a real expense.\n\nSee [Dividing Profits and Losses](/far/equity/partnerships#dividing-profits-and-losses).",
       "followups": [
         "What if Kodiak earned only $120,000?",
         "What entry closes net income to the capital accounts?",
         "How does interest on a partner's loan differ?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00488.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00488.mcq-explain-choices": 1,
-    "MCQ-FAR-00488.mcq-concept": 1,
+    "MCQ-FAR-00488.mcq-concept": 2,
     "MCQ-FAR-00488.mcq-steps": 1
   }
 }

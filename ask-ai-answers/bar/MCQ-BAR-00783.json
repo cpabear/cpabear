@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00783.mcq-concept.v1",
+      "id": "MCQ-BAR-00783.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the criteria for aggregating operating segments under ASC 280.\n\nThe idea: the management approach can produce many operating segments, and some of them are really the same business run in two places. Aggregation lets a company report such segments as one, so readers get a clearer picture without losing anything meaningful. Because combining can also hide real differences, the bar is high.\n\nThe rule: two or more operating segments may be aggregated if aggregation is consistent with the objective of ASC 280, the segments have similar economic characteristics (such as similar long-term gross margins), and they are similar in **each** of five areas:\n\n| Area | Northern and Southern |\n|---|---|\n| Nature of products and services | Same frozen foods |\n| Nature of production processes | Similar plants |\n| Type or class of customer | Grocery chains versus school districts |\n| Distribution methods | Same independent distributors |\n| Regulatory environment | Same food safety regulations |\n\nAggregation is decided before the 10% tests, and size, separate managers, and the results of those tests play no part in it.\n\nNorthern and Southern match on economics and four of the five areas, but \"each\" means all five. Different classes of customer break the match, which is why that fact prevents aggregation. See [Aggregation](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#aggregation).",
+      "text": "Aggregation lets a company report two or more operating segments as one when they are essentially the same business. Because combining can hide differences, the bar is high.\n\nSegments may be aggregated only if this fits the objective of ASC 280, their economic characteristics are similar (such as long-term gross margins), and they are similar in **each** of these:\n\n1. Products and services\n2. Production processes\n3. Type or class of customer\n4. Distribution methods\n5. Regulatory environment\n\nNorthern and Southern match on all but customers, so they cannot be combined.\n\nSee [Aggregation](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#aggregation).",
       "followups": [
         "What would Panda report if it cannot aggregate the two?",
         "Could Northern and Southern fall into all other instead?",
         "Do the 10% tests apply to the aggregated segment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00783.mcq-explain-choices": 1,
-    "MCQ-BAR-00783.mcq-concept": 1,
+    "MCQ-BAR-00783.mcq-concept": 2,
     "MCQ-BAR-00783.mcq-remember": 1
   }
 }

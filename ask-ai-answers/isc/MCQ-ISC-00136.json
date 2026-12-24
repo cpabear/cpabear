@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00136.mcq-concept.v1",
+      "id": "MCQ-ISC-00136.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how data extraction methods differ in the way they reach the data.\n\nThe idea: before choosing a method, ask two questions. Can the extraction reach the database itself, or only the application? And must it run without a person?\n\n| Method | Reaches the data through | Runs without a person? |\n|---|---|---|\n| Manual export | The application's reporting or export features | No |\n| Query-based extraction | The database, usually with SQL | Yes, once scheduled |\n| Change data capture | The database's own log of changes | Yes, once scheduled |\n| API-based extraction | An application programming interface | Yes, once scheduled |\n\nThe chapter's example of API-based extraction is this very situation: pulling transactions from a SaaS application through its API.\n\nPolar's vendor runs the application and does not let customers reach its database, which rules out query-based extraction and change data capture. Polar wants the load every night with no one logging in, which rules out a manual export. The vendor does publish an interface through which a customer's programs can request records, so a scheduled job can use it to pull each day's transactions into the warehouse. That is why the answer is API-based extraction. The usual check still applies: agree each extract's record count and totals to figures produced by the application. See [Data Extraction Methods and Techniques](/isc/data-management/#data-extraction-methods-and-techniques).",
+      "text": "Ask two questions before choosing a method. Can the extraction reach the database, or only the application? And must it run without a person?\n\n| Method | Reaches the data through | Runs without a person? |\n|---|---|---|\n| Manual export | The application's reporting or export features | No |\n| Query-based extraction | The database, usually with SQL | Yes, once scheduled |\n| Change data capture | The database's own log of changes | Yes, once scheduled |\n| API-based extraction | An application programming interface | Yes, once scheduled |\n\nPolar has no database access and needs an unattended run, so only the API fits. See [Data Extraction Methods and Techniques](/isc/data-management/#data-extraction-methods-and-techniques).",
       "followups": [
         "How does ETL use an API as its extract step?",
         "What makes a manual export risky for regular loads?",
         "What should the nightly job's totals be compared with?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-ISC-00136.mcq-explain-choices": 1,
-    "MCQ-ISC-00136.mcq-concept": 1,
+    "MCQ-ISC-00136.mcq-concept": 2,
     "MCQ-ISC-00136.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "ec1985f6c57f",
   "answers": [
     {
-      "id": "MCQ-ISC-00398.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00398.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is as a hybrid control. The security operations center's policy, team, and tools are provided once and inherited by every system, and each system owner adds a procedure of its own, so the control is partly common and partly system-specific.\n\n**As a common control.** A common control is provided once and inherited in full by the systems that rely on it, like a data center's physical security. Most of Polar's incident response capability is common in this sense. But each system adds a written procedure of its own, so no system inherits the whole control.\n\n**As a system-specific control.** A system-specific control is implemented entirely for one system. Here most of the capability, the policy, the trained team, and the monitoring tools, is provided centrally and inherited, so the control is not entirely the system's own.\n\n**As a control enhancement.** A control enhancement is an optional addition that strengthens a base control. It describes what the control does, not how it is implemented across systems. Nothing in the facts adds strength or function to the control; the facts describe who provides which part.\n\n**As a hybrid control.** This is the answer. A hybrid control is implemented partly as a common control and partly as a system-specific control. The shared policy, team, and tools are the common part, and each owner's procedure for handling incidents on that system is the system-specific part.",
+      "text": "The answer is as a hybrid control. The central policy, team, and tools are inherited by every system, and each owner adds a system-specific procedure.\n\n**As a common control.** A common control is inherited in full. Here each system still adds its own procedure.\n\n**As a system-specific control.** This is implemented entirely for one system. Much of the capability here is provided centrally.\n\n**As a control enhancement.** An enhancement is an optional addition that strengthens a control. It does not describe how a control is shared across systems.\n\n**As a hybrid control.** This is the answer. It is partly common (the policy, team, and tools) and partly system-specific (each owner's procedure).",
       "followups": [
         "Why is data center physical security a common control?",
         "What is a control enhancement for?",
         "Which SP 800-53 family covers incident response?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00398.mcq-concept.v1",
+      "id": "MCQ-ISC-00398.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how SP 800-53 describes the ways a control can be implemented across an organization's systems.\n\nThe idea: many controls do not need to be built separately for every system. Some can be provided once by a central function and inherited by every system that relies on it; others have to be built system by system; and many are a mix.\n\n| Implementation | What it means | Example |\n|---|---|---|\n| **Common control** | Provided once and inherited by many systems | A data center's physical security |\n| **System-specific control** | Implemented for one system alone | A procedure that only one system has |\n| **Hybrid control** | Partly common and partly system-specific | A central incident response capability plus each system's own procedure |\n\nA separate idea, often confused with these, is the **control enhancement**: an optional addition, listed with a control's base statement, that strengthens it. Enhancements describe what a control does, not who provides it.\n\nPolar's security operations center provides one incident response capability for every system: the policy, a trained team, and monitoring tools. That part is common. Each system owner then adds a written procedure for handling incidents on that particular system. That part is system-specific. A control that is partly each is a hybrid control. See [How the Catalog Is Organized](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#how-the-catalog-is-organized).",
+      "text": "Controls can be shared or built system by system:\n\n| Implementation | Meaning | Example |\n|---|---|---|\n| **Common control** | Provided once, inherited by many systems | A data center's physical security |\n| **System-specific control** | Implemented for one system | A procedure only one system has |\n| **Hybrid control** | Partly each | Central incident response plus each system's procedure |\n\nDon't confuse these with **control enhancements**, which strengthen a control rather than say who provides it. Polar's setup is hybrid. See [How the Catalog Is Organized](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#how-the-catalog-is-organized).",
       "followups": [
         "What parts does each SP 800-53 control have?",
         "How many control families are in the catalog?",
         "Could Kodiak's shared data center security be a common control?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00398.mcq-explain-choices": 1,
-    "MCQ-ISC-00398.mcq-concept": 1,
+    "MCQ-ISC-00398.mcq-explain-choices": 2,
+    "MCQ-ISC-00398.mcq-concept": 2,
     "MCQ-ISC-00398.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "138c7af92dc7",
   "answers": [
     {
-      "id": "MCQ-AUD-01020.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01020.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to decline, because the audit does not assure that all lesser deficiencies were found. An audit of ICFR does not give the auditor assurance that it has identified every deficiency less severe than a material weakness, so AS 2201 does not allow a report stating that no such deficiencies were noted.\n\n**Decline, because the audit does not assure that all lesser deficiencies were found.** This is the answer. The audit is designed to find material weaknesses. A letter saying no other lesser deficiencies were noted would suggest a search the auditor never performed, and readers would take it as assurance the audit did not provide.\n\n**Issue the letter, because the significant deficiencies were already communicated.** Communicating the two significant deficiencies is required, and the auditor has done it, but that does not make the requested statement supportable. The problem is not what the auditor found; it is what the audit was never designed to find.\n\n**Issue the letter, with an alert restricting its use.** Restricting the letter to the audit committee and management does not cure the problem. AS 2201 does not allow the statement at all, whoever reads it.\n\n**Issue the letter, since the opinion on ICFR will be unqualified anyway.** An unqualified ICFR opinion means no material weakness existed as of year-end. It says nothing about whether every lesser deficiency was found, so it cannot support the letter.\n\nThe auditor's written communications and its unqualified opinion stand on their own.",
+      "text": "The answer is to decline, because the audit does not assure that all lesser deficiencies were found. AS 2201 does not allow a report saying none were noted.\n\n**Decline, because the audit does not assure that all lesser deficiencies were found.** This is the answer. The audit is designed to find material weaknesses, not every lesser one.\n\n**Issue the letter, because the significant deficiencies were already communicated.** That was required, but it does not support a statement that there are no others.\n\n**Issue the letter, with an alert restricting its use.** Restricting use does not fix it. The statement is not allowed for any reader.\n\n**Issue the letter, since the opinion on ICFR will be unqualified anyway.** An unqualified opinion means no material weakness. It says nothing about lesser deficiencies.",
       "followups": [
         "What must the auditor communicate to Panda's management?",
         "Do significant deficiencies appear in the auditor's public report?",
         "Why is the ICFR opinion still unqualified here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01020.mcq-concept.v1",
+      "id": "MCQ-AUD-01020.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests a limit on what the auditor may say after an audit of ICFR.\n\nThe idea is that an audit can only vouch for what it was designed to find. An audit of ICFR is built to determine whether material weaknesses exist as of year-end. Along the way the auditor will notice lesser deficiencies, and it must communicate them, but it does not search for every one. So it cannot say that none remain.\n\nThe rules in AS 2201:\n\n| What the auditor finds | What it must do |\n|---|---|\n| Material weaknesses | Communicate in writing to management and the audit committee, before the ICFR report is issued |\n| Significant deficiencies | Communicate in writing to the audit committee |\n| All deficiencies | Communicate in writing to management, informing the audit committee |\n| A request to confirm that no lesser deficiencies exist | Decline: no report may state that none were noted |\n\nPanda's auditor found two significant deficiencies and communicated them to the audit committee in writing, as required. The committee now asks for a letter that no other lesser deficiencies were noted. Because the audit gives no assurance that every lesser deficiency was found, such a statement could mislead, and AS 2201 does not allow it, however the letter's use is limited. The auditor declines. See [Communicating Deficiencies](/aud/completing-the-audit-and-reporting/reporting-on-internal-control#communicating-deficiencies).",
+      "text": "An audit can vouch only for what it was designed to find. An ICFR audit determines whether material weaknesses exist at year-end. It communicates lesser deficiencies it notices but does not search for all of them.\n\n| What the auditor finds | What it must do |\n|---|---|\n| Material weaknesses | Communicate in writing to management and the audit committee, before the ICFR report is issued |\n| Significant deficiencies | Communicate in writing to the audit committee |\n| All deficiencies | Communicate in writing to management, informing the audit committee |\n| A request to confirm that no lesser deficiencies exist | Decline: no report may state that none were noted |\n\nSo AS 2201 does not allow a statement that no other deficiencies were noted, however its use is limited.\n\nSee [Communicating Deficiencies](/aud/completing-the-audit-and-reporting/reporting-on-internal-control#communicating-deficiencies).",
       "followups": [
         "What is a significant deficiency, exactly?",
         "Must the significant deficiencies also go to management?",
         "What does an unqualified ICFR opinion actually assure?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01020.mcq-explain-choices": 1,
-    "MCQ-AUD-01020.mcq-concept": 1,
+    "MCQ-AUD-01020.mcq-explain-choices": 2,
+    "MCQ-AUD-01020.mcq-concept": 2,
     "MCQ-AUD-01020.mcq-remember": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00561.mcq-concept.v1",
+      "id": "MCQ-REG-00561.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the exception to the earned income limit for a spouse who is a student or disabled.\n\nOn a joint return, eligible care expenses cannot exceed the earned income of the lower-earning spouse. The credit pays for care that lets both spouses work, so a spouse with no earnings would normally mean no credit. A spouse who is in full-time school, or who cannot care for himself or herself, is not available to watch the children either, so the law fills in deemed earned income for that spouse:\n\n| Qualifying individuals | Deemed earned income per month |\n|---|---:|\n| One | $250 |\n| Two or more | $500 |\n\nThese amounts are fixed by statute. A spouse counts as a student only if enrolled full time during at least five calendar months of the year. The deemed income only sets the earned income limit; the $3,000 or $6,000 limit and the credit rate apply as usual.\n\nFor Ruth and Cal, Cal is deemed to earn $500 × 10 = $5,000. Eligible expenses are the smallest of $7,500 paid, $6,000, and $5,000, so $5,000. At $96,000 of joint AGI the rate is 35%, and the credit is $1,750. See [A Spouse Who Is a Student or Disabled](/reg/taxation-of-individuals/tax-computation-and-credits#a-spouse-who-is-a-student-or-disabled).",
+      "text": "On a joint return, care expenses cannot exceed the lower-earning spouse's earned income. A spouse who is a full-time student for at least five months, or who cannot care for himself or herself, is deemed to earn $250 a month with one qualifying child, or $500 with two or more.\n\nCal's ten months give $5,000 of deemed income. That is less than the $6,000 dollar limit and the $7,500 paid, so it sets the eligible amount. The rate at their AGI is 35%. See [A Spouse Who Is a Student or Disabled](/reg/taxation-of-individuals/tax-computation-and-credits#a-spouse-who-is-a-student-or-disabled).",
       "followups": [
         "How does deemed income work for a disabled spouse?",
         "What if both spouses were students in the same month?",
         "Does Cal's deemed income count toward their AGI?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00561.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00561.mcq-explain-choices": 1,
-    "MCQ-REG-00561.mcq-concept": 1,
+    "MCQ-REG-00561.mcq-concept": 2,
     "MCQ-REG-00561.mcq-steps": 1
   }
 }

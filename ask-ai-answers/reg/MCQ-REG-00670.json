@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00670.mcq-concept.v1",
+      "id": "MCQ-REG-00670.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests a temporary difference in its reversing year, reported on Schedule M-3.\n\nWarranty costs are accrued on the books when products are sold and deducted for tax when paid. In years when accruals exceed payments, the book expense is larger, and the difference is added back. When payments exceed accruals, as here, the return deducts more than the books, and the earlier difference reverses.\n\nSchedule M-3 reports each line in four columns, with (a) + (b) + (c) = (d). Expenses are entered as positive amounts, so a difference that makes the tax deduction larger than the book expense is positive.\n\n| Column | Polar's warranty line |\n|---|---:|\n| (a) Income statement expense | $40,000 |\n| (b) Temporary difference | 15,000 |\n| (c) Permanent difference | 0 |\n| (d) Tax deduction (claims paid) | 55,000 |\n\nThe $15,000 belongs in column (b) because it is a reversal: those payments settled accruals the books had already expensed in earlier years, when the return could not deduct them. Over the life of the warranties, the books and the return deduct the same total cost.\n\nSo column (b) is $15,000 and column (d) is $55,000. See [Schedule M-3 Format](/reg/taxation-of-entities/book-tax-differences#schedule-m-3-format).",
+      "text": "Warranty costs are expensed on the books when products are sold, but deducted for tax when paid. When payments exceed the expense, as here, an earlier difference reverses.\n\nSchedule M-3 shows each line so that (a) + (b) + (c) = (d). Column (a) is the book expense, (b) the temporary difference, (c) the permanent difference, and (d) the tax deduction. A difference that makes the deduction larger than the book expense is positive.\n\nPolar's line is $40,000 + $15,000 + $0 = $55,000. The $15,000 is temporary because it settles accruals expensed in earlier years. So column (b) is $15,000 and column (d) is $55,000. See [Schedule M-3 Format](/reg/taxation-of-entities/book-tax-differences#schedule-m-3-format).",
       "followups": [
         "How would this reversal appear on Schedule M-1?",
         "What did Polar's warranty liability do during 2026?",
         "How is bad debt expense different on Schedule M-3?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00670.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00670.mcq-explain-choices": 1,
-    "MCQ-REG-00670.mcq-concept": 1,
+    "MCQ-REG-00670.mcq-concept": 2,
     "MCQ-REG-00670.mcq-steps": 1
   }
 }

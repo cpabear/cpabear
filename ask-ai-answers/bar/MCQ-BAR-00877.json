@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00877.mcq-concept.v1",
+      "id": "MCQ-BAR-00877.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the reconciliation of total governmental fund balances to the net position of governmental activities.\n\nThe idea: both numbers describe the same governmental activities, but the funds measure only current financial resources, while the government-wide statements measure all economic resources. The reconciliation adds back what the funds leave out on the asset side and subtracts what they leave out on the liability side.\n\n| Item | Why | Amount |\n|---|---|--:|\n| Total fund balances | Starting point | $6,000,000 |\n| Capital assets, net | Not reported in the funds | 30,000,000 |\n| General obligation bonds | Long-term, not in the funds | (18,000,000) |\n| Compensated absences not already in the funds, $900,000 - $100,000 | Long-term, not in the funds | (800,000) |\n| Net pension liability | Long-term, not in the funds | (7,000,000) |\n| Unavailable revenue | Revenue under full accrual | 400,000 |\n| Internal service fund net position | Part of governmental activities | 600,000 |\n| Net position of governmental activities | | $11,200,000 |\n\nTwo items need care. Only the part of a liability that the funds have not already recorded is reconciled, so the matured $100,000 of compensated absences is not subtracted again. And unavailable revenue moves the opposite way from how it looks: removing a deferred inflow adds to net position. See [Fund Balance to Net Position](/bar/governmental-financial-statements/governmental-funds-financial-statements#fund-balance-to-net-position).",
+      "text": "Fund balances measure only current financial resources. Government-wide net position measures all economic resources. The reconciliation moves from one to the other:\n\n- **Add** capital assets, which the funds leave out.\n- **Subtract** long-term liabilities the funds have not recorded.\n- **Add** unavailable revenue, because full accrual already counts it as revenue.\n- **Add** the net position of an internal service fund that mainly serves governmental departments.\n\nHere the matured $100,000 of compensated absences is already a general fund liability, so only $800,000 is subtracted. See [Fund Balance to Net Position](/bar/governmental-financial-statements/governmental-funds-financial-statements#fund-balance-to-net-position).",
       "followups": [
         "How does accrued interest on bonds affect the reconciliation?",
         "What if the internal service fund mainly served enterprise funds?",
         "Why are deferred inflows for pensions subtracted?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00877.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00877.mcq-explain-choices": 1,
-    "MCQ-BAR-00877.mcq-concept": 1,
+    "MCQ-BAR-00877.mcq-concept": 2,
     "MCQ-BAR-00877.mcq-steps": 1
   }
 }

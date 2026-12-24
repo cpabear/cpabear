@@ -3,33 +3,33 @@
   "hash": "31f2d70828bb",
   "answers": [
     {
-      "id": "MCQ-AUD-00188.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00188.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Kodiak's long-term debt agreement and its covenants. The permanent file holds information of continuing significance carried from year to year, and a debt agreement that runs for years is exactly that: Honeycomb will consult it each year, for example to test whether Kodiak complies with its covenants.\n\n**Kodiak's long-term debt agreement and its covenants.** This is the answer. The agreement does not change from one audit to the next, so it is filed once in the permanent file, alongside items such as the articles of incorporation, bylaws, organizational charts, and other long-term contracts.\n\n**The lead schedule for year-end accounts receivable.** A lead schedule summarizes this year's balance and the audit work on it. Next year's audit will have a new balance and a new lead schedule, so it belongs in the current file.\n\n**Management's signed representation letter for Year 2.** The representation letter covers the year being audited and is evidence for this year's report. It belongs in the current file with the rest of this year's evidence, and a new letter is obtained each year.\n\n**Customer confirmation replies received for Year 2.** Confirmations are evidence about this year's receivable balances. They belong in the current file.\n\nThe test for every item is the same: does it describe only this year's audit, or will the auditor need it again next year?",
+      "text": "The answer is Kodiak's long-term debt agreement and its covenants. The permanent file holds information that matters year after year.\n\n**Kodiak's long-term debt agreement and its covenants.** This is the answer. The agreement lasts for years, and covenant compliance is checked each audit.\n\n**The lead schedule for year-end accounts receivable.** It summarizes this year's balance, so it goes in the current file.\n\n**Management's signed representation letter for Year 2.** It covers only this year's audit, and a new one is obtained each year.\n\n**Customer confirmation replies received for Year 2.** They are evidence about this year's receivable balances, so they go in the current file.",
       "followups": [
         "Does prior internal control documentation go in the permanent file?",
         "What standard must all audit documentation meet?",
         "How would covenant testing use the permanent file?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00188.mcq-concept.v1",
+      "id": "MCQ-AUD-00188.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how audit documentation is organized. Audit documentation, or working papers, is the record of the procedures performed, the evidence obtained, and the conclusions reached. It is traditionally organized into two files:\n\n| File | Contents | Examples |\n|---|---|---|\n| Current file | Documentation for this year's audit | Trial balance, lead schedules, audit programs, confirmations, analytical procedures, adjusting entries, the representation letter |\n| Permanent file | Information of continuing significance carried from year to year | Articles of incorporation, bylaws, organizational charts, long-term contracts and debt agreements, prior internal control documentation |\n\nThe idea behind the split is efficiency on a recurring engagement. Documents that stay relevant for years are kept in one place and consulted each year, while each year's evidence and conclusions go into a new current file.\n\nApplied to Kodiak, the long-term debt agreement runs for years and its covenants must be checked at every year-end, so it is of continuing significance and goes in the permanent file. The receivables lead schedule, the Year 2 representation letter, and the Year 2 confirmation replies all relate to this year's balances and this year's report, so they belong in the current file. See [Audit Documentation Basics](/aud/audit-planning-and-risk-assessment/planning-the-audit#audit-documentation-basics).",
+      "text": "Audit documentation records procedures, evidence, and conclusions, usually in two files:\n\n| File | Holds | Examples |\n|---|---|---|\n| Current | This year's audit work | Trial balance, lead schedules, confirmations, representation letter |\n| Permanent | Information of continuing significance | Articles of incorporation, bylaws, long-term contracts and debt agreements |\n\nThis saves repeating work on a recurring engagement. The test: will the auditor need it again next year? See [Audit Documentation Basics](/aud/audit-planning-and-risk-assessment/planning-the-audit#audit-documentation-basics).",
       "followups": [
         "Is the trial balance ever kept in the permanent file?",
         "How soon after release must the file be assembled?",
         "What must an experienced auditor be able to understand?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00188.mcq-explain-choices": 1,
-    "MCQ-AUD-00188.mcq-concept": 1,
+    "MCQ-AUD-00188.mcq-explain-choices": 2,
+    "MCQ-AUD-00188.mcq-concept": 2,
     "MCQ-AUD-00188.mcq-remember": 1
   }
 }

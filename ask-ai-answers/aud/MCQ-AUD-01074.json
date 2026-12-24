@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-01074.mcq-concept.v1",
+      "id": "MCQ-AUD-01074.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how an auditor supports opening balances in an initial audit when the prior year was not audited.\n\nOpening balances carry into the current year. If January 1 receivables are overstated, for example, Year 2 collections, write-offs, and the allowance all build on a wrong starting point. So in the first year a firm audits an entity, it must obtain sufficient appropriate evidence that the opening balances do not contain misstatements that materially affect the current period.\n\nWhere that evidence comes from depends on what happened in the prior year:\n\n| Prior year | Main sources of evidence about opening balances |\n|---|---|\n| Audited by a predecessor | Review of the predecessor's working papers, supplemented by current-year procedures |\n| Not audited (compiled, as for Cub) | Current-year procedures, such as testing the collection of opening receivables |\n\nCub's Year 1 statements were compiled and not audited or reviewed, so there are no audit working papers to review, and the compilation report provides no assurance. The auditor's best evidence comes from Year 2 itself: collections during Year 2 of the receivables outstanding at January 1. A December 31, Year 2, confirmation addresses a different date, and management's representation can only support other evidence.\n\nSeparately, the Year 2 report includes an other-matter paragraph stating that the Year 1 statements were compiled, the date of the compilation report, and that the accountant did not provide any assurance on them. See [Initial Audits and Opening Balances](/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#initial-audits-and-opening-balances).",
+      "text": "Opening balances carry into the current year. So in a first audit, the auditor needs sufficient appropriate evidence that they contain no misstatements that materially affect the current period.\n\nThe source depends on the prior year:\n\n| Prior year | Main sources of evidence about opening balances |\n|---|---|\n| Audited by a predecessor | Review of the predecessor's working papers, supplemented by current-year procedures |\n| Not audited (compiled, as for Cub) | Current-year procedures, such as testing the collection of opening receivables |\n\nCub's Year 1 was only compiled, so there are no audit working papers, and the compilation report gives no assurance. Year 2 collections of the opening receivables are the best evidence. December 31 confirmations test another date. See [Initial Audits and Opening Balances](/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#initial-audits-and-opening-balances).",
       "followups": [
         "How do opening balance problems affect the opinion?",
         "What if a predecessor had audited Year 1?",
         "Does the auditor's opinion cover the compiled Year 1?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-01074.mcq-explain-choices": 1,
-    "MCQ-AUD-01074.mcq-concept": 1,
+    "MCQ-AUD-01074.mcq-concept": 2,
     "MCQ-AUD-01074.mcq-remember": 1
   }
 }

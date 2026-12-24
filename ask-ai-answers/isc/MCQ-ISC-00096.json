@@ -3,33 +3,33 @@
   "hash": "134e530ad8f1",
   "answers": [
     {
-      "id": "MCQ-ISC-00096.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00096.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to isolate the computer under an approved, time-limited exception. When a patch cannot be applied, the risk still has to be managed: management approves a documented exception that expires, and compensating controls such as network isolation reduce the exposure until the system is replaced.\n\n**Leave the computer as it is, since there is no patch to test or deploy.** The patch process cannot finish, but the vulnerability is still there. Doing nothing leaves a known critical vulnerability open for a year, with no one accountable for it. The chapter is direct: leaving the system exposed and saying nothing is not an acceptable answer.\n\n**Install a fix published on an independent security website.** An unofficial fix comes from an untrusted source and has not been tested with the packaging line's software. It could carry malware or stop the line, trading one risk for two.\n\n**Shut down the packaging line until the replacement system is installed.** Stopping production for a year is far out of proportion to the risk when compensating controls can reduce the exposure enough to keep running.\n\n**Isolate the computer under an approved, time-limited exception.** This is the answer. Polar should document the vulnerability and why it cannot be patched, have the business owner (or another manager with authority to accept the risk) approve an exception that expires when the replacement is due, and add compensating controls: put the computer on its own network segment, block the vulnerable services, limit who can reach it, and monitor it closely. The replacement already in next year's budget is the exception's plan, and the exception is reviewed again when it expires.\n\nThe best answer sits between doing nothing and shutting down: accept a reduced risk, formally, for a limited time.",
+      "text": "The answer is to isolate the computer under an approved, time-limited exception. When no patch exists, the risk must still be managed until the system is replaced.\n\n**Leave the computer as it is, since there is no patch to test or deploy.** The known vulnerability stays open for a year with nobody accepting the risk.\n\n**Install a fix published on an independent security website.** An unofficial, untested fix could carry malware or stop the line.\n\n**Shut down the packaging line until the replacement system is installed.** A year's shutdown is out of proportion when other controls can reduce the risk.\n\n**Isolate the computer under an approved, time-limited exception.** This is the answer. Document it, have an authorized manager approve it with an expiry date, and isolate and monitor the computer.",
       "followups": [
         "Who has the authority to approve a patch exception?",
         "What is a virtual patch?",
         "What happens when the exception expires?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00096.mcq-concept.v1",
+      "id": "MCQ-ISC-00096.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what to do when the normal patch process cannot finish.\n\nThe idea in plain English: sometimes there will be no patch. The vendor has stopped supporting the software, the patch would break a critical application, or a device is certified only in its current configuration. The vulnerability does not go away because the fix is unavailable, so the organization has to manage the risk another way, openly and for a limited time.\n\nThe rule: the accepted response is a documented **exception** with **compensating controls**.\n\n- IT records the vulnerability, why the patch cannot be applied, and the risk that remains.\n- The system's business owner, or another manager with authority to accept the risk, approves the exception for a limited time.\n- Compensating controls reduce the exposure: isolating the system on its own network segment, blocking the ports or services the vulnerability uses, limiting who can reach it, adding an intrusion prevention rule against known attacks (sometimes called a virtual patch), and closer monitoring.\n- The exception carries an expiration date and a plan to patch, upgrade, or replace the system, and it is reviewed again when it expires.\n\nApplied to Polar, the vendor will not patch the packaging line's operating system, and a replacement is about a year away. Isolating the control computer under an approved, time-limited exception fits every part of the rule, with the budgeted replacement as the plan. Doing nothing leaves the risk unmanaged, an unofficial fix adds new risk, and shutting the line for a year is out of proportion. See [When a Patch Cannot Be Applied](/isc/information-systems/change-management#when-a-patch-cannot-be-applied).",
+      "text": "Sometimes a patch cannot be applied, for example when the vendor no longer supports the software. The answer is a documented **exception** with **compensating controls**:\n\n- Record the vulnerability, why it cannot be patched, and the remaining risk.\n- Have the business owner or another authorized manager approve it for a limited time.\n- Reduce exposure: network isolation, blocked services, limited access, intrusion prevention rules, closer monitoring.\n- Set an expiration date and a plan to patch, upgrade, or replace, and review it then.\n\nPolar's budgeted replacement is that plan.\n\nSee [When a Patch Cannot Be Applied](/isc/information-systems/change-management#when-a-patch-cannot-be-applied).",
       "followups": [
         "Why should an exception have an expiration date?",
         "How does network segmentation reduce the exposure?",
         "What if a patch breaks an application the business needs?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00096.mcq-explain-choices": 1,
-    "MCQ-ISC-00096.mcq-concept": 1,
+    "MCQ-ISC-00096.mcq-explain-choices": 2,
+    "MCQ-ISC-00096.mcq-concept": 2,
     "MCQ-ISC-00096.mcq-remember": 1
   }
 }

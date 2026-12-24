@@ -3,33 +3,33 @@
   "hash": "21e0746d2c49",
   "answers": [
     {
-      "id": "MCQ-ISC-00092.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00092.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is pilot conversion. Panda put the complete new system into use at one plant first, fixed the problems found there, and then rolled it out to the other four. A pilot limits where the new system goes live.\n\n**Direct cutover.** A direct cutover turns the old system off and switches every location to the new one at once. Panda limited the first rollout to one plant out of five, so it did not switch everything at once. (At the first plant itself the old system was shut down, but that alone does not make the whole project a cutover.)\n\n**Parallel conversion.** In a parallel conversion, the old and new systems run side by side on the same work for a period, and their results are compared. At the first plant, Panda shut the old system down, so nothing ran alongside the new one and there were no results to compare.\n\n**Phased conversion.** A phased conversion introduces the new system in stages by function, such as one module at a time. Panda installed every module at once. The rollout happened in stages, but the stages were locations, not parts of the system.\n\n**Pilot conversion.** This is the answer. A pilot conversion puts the new system into use for one group or location first, then everywhere. The first plant was Panda's pilot: problems surfaced there, where they could be fixed before the other four plants depended on the system. The chapter rates its risk as moderate, since problems are contained, though some may surface only at full rollout.\n\nThe distinction to hold onto: a pilot limits where the system goes live; a phased conversion limits which parts go live.",
+      "text": "The answer is pilot conversion. Panda put the whole new system into use at one plant first, then at the others.\n\n**Direct cutover.** This switches everyone to the new system at once. Panda started with one of five plants.\n\n**Parallel conversion.** Old and new run side by side and their results are compared. At the first plant, the old system was shut down.\n\n**Phased conversion.** This adds the system in stages by function, such as one module at a time. Panda installed all modules at once.\n\n**Pilot conversion.** This is the answer. One location goes first, problems are fixed, and then the rest follow.",
       "followups": [
         "Which conversion approach is safest for payroll?",
         "What problems can a pilot miss until full rollout?",
         "What data conversion controls apply at each plant?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00092.mcq-concept.v1",
+      "id": "MCQ-ISC-00092.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the four system conversion approaches, which differ in how much of the business is exposed to the new system at once. They trade risk against cost:\n\n| Approach | How it works | Risk | Cost |\n|---|---|---|---|\n| Direct (cutover) | Old system off, new one live at once | Highest | Lowest |\n| Parallel | Both run side by side; results compared | Lowest | Highest |\n| Pilot | New system live for one group or location first, then everywhere | Moderate | Moderate |\n| Phased | New system introduced in stages, such as one module at a time | Moderate | Moderate |\n\nPilot and phased are the two that get confused, because both roll the system out gradually. The difference is what gets limited. A pilot limits **where** the new system goes live: one plant, one office, one department gets the whole system. A phased conversion limits **which parts** go live: everyone gets one module, then the next.\n\nApplied to Panda, the full system, with all of its modules, went live at one plant where the old system was shut down. After two months and fixes, it went to the other four plants. Every module went in at once, which rules out phased, and the old system did not run alongside it, which rules out parallel. Only one of five plants went first, which rules out a direct cutover. That pattern, the whole system at one location first, is a pilot conversion. See [System Conversion Approaches](/isc/information-systems/change-management#system-conversion-approaches).",
+      "text": "Four ways to convert to a new system differ in how much of the business is exposed at once.\n\n| Approach | How it works | Risk |\n|---|---|---|\n| Direct cutover | Old off, new on for everyone at once | Highest |\n| Parallel | Both run side by side | Lowest |\n| Pilot | One group or location goes first | Moderate |\n| Phased | Added in stages, such as by module | Moderate |\n\nPilot limits **where** the system goes live. Phased limits **which parts** go live. Parallel costs the most and cutover the least.\n\nSee [System Conversion Approaches](/isc/information-systems/change-management#system-conversion-approaches).",
       "followups": [
         "Why is a direct cutover the riskiest approach?",
         "Why does a pilot carry only moderate risk?",
         "What does a post-implementation review add after rollout?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00092.mcq-explain-choices": 1,
-    "MCQ-ISC-00092.mcq-concept": 1,
+    "MCQ-ISC-00092.mcq-explain-choices": 2,
+    "MCQ-ISC-00092.mcq-concept": 2,
     "MCQ-ISC-00092.mcq-remember": 1
   }
 }

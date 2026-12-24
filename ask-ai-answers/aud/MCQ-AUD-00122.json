@@ -3,33 +3,33 @@
   "hash": "d69fa474932a",
   "answers": [
     {
-      "id": "MCQ-AUD-00122.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00122.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is May 8, Year 2. For a nonissuer, AU-C 230 sets the documentation completion date no later than 60 days after the report release date, the date the auditor grants the entity permission to use the report. That was March 9, Year 2.\n\n**March 23, Year 2.** This is 14 days after March 9, the PCAOB's documentation completion period for audits of issuers. Honey Entertainment is a nonissuer, so the 60-day AICPA rule applies.\n\n**April 23, Year 2.** This is 45 days after March 9, the PCAOB's former deadline for issuer audits, which AS 1000 shortened to 14 days. It never applied to nonissuers.\n\n**May 1, Year 2.** This counts 60 days from the report date, March 2. The report date is when the auditor has enough evidence to support the opinion; the assembly clock starts later, at the report release date.\n\n**May 8, Year 2.** This is the answer. Counting 60 days from March 9: 22 days remain in March (March 10 through 31), then 30 days in April, which makes 52, and 8 more days in May, which makes 60. So the file must be complete by May 8, Year 2.\n\nThe March 20 date, when Honey Entertainment sent its statements to its lenders, is there to distract. What the client does with the report after it has permission to use it does not start or move the clock.",
+      "text": "The answer is May 8, Year 2. For a nonissuer, AU-C 230 requires the file to be assembled within 60 days after the report release date, March 9, when permission to use the report was given.\n\n**March 23, Year 2.** This uses the PCAOB's 14-day period for issuers. Honey Entertainment is a nonissuer.\n\n**April 23, Year 2.** This uses the PCAOB's former 45-day period for issuers.\n\n**May 1, Year 2.** This counts 60 days from the report date, March 2, not the release date.\n\n**May 8, Year 2.** This is the answer. 60 days from March 9 is 22 days in March, 30 in April, and 8 in May.",
       "followups": [
         "How long must Honey Entertainment's file be retained?",
         "What work is allowed during the 60-day assembly period?",
         "Can the firm still change the file after May 8?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00122.mcq-concept.v1",
+      "id": "MCQ-AUD-00122.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the deadline for assembling the final audit file. In plain English, once the auditor lets the client use the report, the team has a limited window to finish organizing the file, and after that the file is locked.\n\nTwo dates in the stem matter, and they are easy to confuse:\n\n- The **report date** is the date on the auditor's report, when the auditor has enough evidence to support the opinion.\n- The **report release date** is the date the auditor grants the entity permission to use the report. The documentation completion date is counted from this date.\n\nThe deadline depends on the kind of entity:\n\n| | Nonissuer (AU-C 230) | Issuer (AS 1215) |\n|---|---|---|\n| Documentation completion date | No later than 60 days after release | No later than 14 days after release |\n| Minimum retention | 5 years from release | 7 years from release |\n\nThe assembly period is for administrative work, such as organizing and cross-referencing the file and discarding superseded drafts, not for new procedures or new conclusions.\n\nHoney Entertainment is a nonissuer, and the firm granted permission to use the report on March 9, Year 2. Sixty days later is May 8, Year 2: 22 days left in March, 30 in April, and 8 in May. The report date of March 2 and the client's mailing to its lenders on March 20 do not start the clock. See [Assembly and Retention](/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#assembly-and-retention).",
+      "text": "Two dates are easy to confuse:\n\n- The **report date** is when the auditor has enough evidence to support the opinion.\n- The **report release date** is when the entity gets permission to use the report. The deadline counts from this date.\n\n| | Nonissuer (AU-C 230) | Issuer (AS 1215) |\n|---|---|---|\n| Documentation completion date | No later than 60 days after release | No later than 14 days after release |\n| Minimum retention | 5 years from release | 7 years from release |\n\nAssembly is for administrative work, such as organizing files and discarding superseded drafts, not new procedures or conclusions.\n\nHoney Entertainment is a nonissuer, and its report was released on March 9, so the deadline is May 8, Year 2.\n\nSee [Assembly and Retention](/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#assembly-and-retention).",
       "followups": [
         "When did the PCAOB's 14-day window take effect?",
         "What may the team not do during assembly?",
         "Does the release date also start the retention period?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00122.mcq-explain-choices": 1,
-    "MCQ-AUD-00122.mcq-concept": 1,
+    "MCQ-AUD-00122.mcq-explain-choices": 2,
+    "MCQ-AUD-00122.mcq-concept": 2,
     "MCQ-AUD-00122.mcq-remember": 1
   }
 }

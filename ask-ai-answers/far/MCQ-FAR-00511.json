@@ -15,33 +15,33 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00511.mcq-concept.v1",
+      "id": "MCQ-FAR-00511.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "When payment and delivery are far apart, one party is effectively lending to the other, and ASC 606 separates that financing from the sale. If the timing gives either party a **significant financing benefit**, the transaction price is adjusted for the time value of money. As a **practical expedient**, no adjustment is needed when payment and transfer are expected to be one year or less apart.\n\nThe adjustment runs in both directions:\n\n| Who pays first | Who is financing | Effect on revenue |\n|---|---|---|\n| Entity delivers, customer pays later | Entity lends to the customer | Revenue is the cash selling price; the rest is interest income |\n| Customer pays well in advance | Customer lends to the entity | Entity accrues interest expense on the contract liability; revenue includes the interest |\n\nPanda received $100,000 two years before delivery, and the customer accepted a lower price for paying early. Panda is the borrower, so it records a $100,000 contract liability and accrues interest at the 6% rate it would pay to borrow from the customer:\n\n```journal\nDec 31, Year 1\nDr. Interest expense[x] 6,000\nCr. Contract liability[l] 6,000\n```\n\nYear 2 interest is $106,000 × 6% = $6,360, bringing the liability to $112,360. When control of the machine transfers on December 31, Year 2, that balance becomes revenue. See [Significant Financing Component](/far/special-topics-and-transactions/revenue-recognition#significant-financing-component).",
+      "text": "When timing gives either party a **significant financing benefit**, the price is adjusted for the time value of money. A practical expedient skips this when payment and transfer are one year or less apart.\n\n| Who pays first | Effect |\n|---|---|\n| Seller delivers, customer pays later | Revenue is the cash price; the rest is interest income |\n| Customer pays well in advance | Seller records interest expense; revenue includes it |\n\nPanda was paid two years early, so it is borrowing from its customer.\n\nSee [Significant Financing Component](/far/special-topics-and-transactions/revenue-recognition#significant-financing-component).",
       "followups": [
         "Why is revenue larger than the cash Panda received?",
         "Where is the interest expense reported?",
         "What if payment were due two years after delivery?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00511.mcq-steps.v1",
+      "id": "MCQ-FAR-00511.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Check whether the expedient applies.** Payment is January 1, Year 1, and delivery December 31, Year 2: two years apart. The expedient covers one year or less, so Panda must account for the financing.\n2. **Identify the borrower.** The customer paid first, so Panda is borrowing from the customer. The $100,000 is a contract liability that grows with interest.\n3. **Accrue Year 1 interest.** $100,000 × 6% = $6,000. Liability: $106,000.\n4. **Accrue Year 2 interest.** $106,000 × 6% = $6,360. Liability: $112,360.\n5. **Recognize revenue at delivery.** Control transfers on December 31, Year 2, so the $112,360 liability becomes revenue.\n\nTotal interest expense over the two years is $6,000 + $6,360 = $12,360, and revenue exceeds the cash received by the same amount.\n\nOn the exam, ask who paid first. A customer that pays well in advance makes revenue larger than the cash; a customer that pays well after delivery makes it smaller.",
+      "text": "1. **Check the shortcut.** The gap is two years, so it does not apply.\n2. **Record the advance.** Contract liability of $100,000.\n3. **Accrue Year 1.** $100,000 × 6% = $6,000, for $106,000.\n4. **Accrue Year 2.** $106,000 × 6% = $6,360, for $112,360.\n5. **Recognize revenue at delivery.** **$112,360**.",
       "followups": [
         "What if the contract had no significant financing component?",
         "Would one year of prepayment need any adjustment?",
         "What if the borrowing rate were 5%?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-FAR-00511.mcq-explain-choices": 1,
-    "MCQ-FAR-00511.mcq-concept": 1,
-    "MCQ-FAR-00511.mcq-steps": 1
+    "MCQ-FAR-00511.mcq-concept": 2,
+    "MCQ-FAR-00511.mcq-steps": 2
   }
 }

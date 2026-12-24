@@ -3,45 +3,45 @@
   "hash": "5b25304bda37",
   "answers": [
     {
-      "id": "MCQ-TCP-01149.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-01149.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $45,000. Because Riley's realized gains from involuntary conversions for the year total more than $100,000, she cannot defer gain on replacement property bought from a related person, but the rule touches only that property.\n\nRiley's gains total $45,000 + $70,000 = $115,000.\n\n**$0.** This tests each conversion against $100,000 on its own: $45,000 and $70,000 are each under the limit. The limit applies to the total of the year's realized gains from all involuntary conversions, and $115,000 is over it.\n\n**$15,000.** This treats $100,000 as an amount of gain that can still be deferred and taxes only the $15,000 above it. The limit is a test, not a cap. Once Riley's total is over $100,000, the related party rule reaches her, and the whole gain on the related party purchase loses deferral.\n\n**$45,000.** This is the answer. The duplex came from Riley's brother, a related person who had owned it for ten years, so the exception for property the related person bought from an unrelated person during the replacement period does not apply. The $45,000 gain is recognized. The land came from an unrelated seller, and Riley reinvested all of the award, so its $70,000 gain stays deferred.\n\n**$115,000.** This denies deferral on both conversions. The rule applies only when the replacement property is bought from a related person. Buying the land from an unrelated seller is an ordinary §1033 replacement.\n\n| Conversion | Gain | Replacement bought from | Recognized |\n|---|--:|---|--:|\n| Rental duplex | $45,000 | Brother (related) | $45,000 |\n| Investment land | $70,000 | Unrelated seller | $0 |",
+      "text": "The answer is $45,000. Riley's conversion gains for the year are $45,000 + $70,000 = $115,000. Over $100,000, gain cannot be deferred by buying from a related person.\n\n**$0.** This tests each gain against $100,000 separately. The limit applies to the year's total.\n\n**$15,000.** This taxes only the excess over $100,000. The limit is a test, not a cap. Once it is exceeded, the whole gain on the related party purchase loses deferral.\n\n**$45,000.** This is the answer. The duplex came from Riley's brother, who had owned it for ten years, so no exception applies. The land came from an unrelated seller with the whole award reinvested, so its gain stays deferred.\n\n**$115,000.** This denies deferral on both. Only the replacement bought from a related person is affected.",
       "followups": [
         "What if Riley's brother had bought the duplex recently?",
         "Would a C corporation face the same rule?",
         "Who counts as a related person for this rule?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-01149.mcq-concept.v2",
+      "id": "MCQ-TCP-01149.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests the related party rule for involuntary conversions in §1033(i).\n\nThe idea: an owner with a large deferred gain could buy its replacement from a relative or a related company. The family would then have turned the relative's property into cash while the owner's gain stayed deferred. The rule stops this for the taxpayers best placed to arrange it.\n\nThe rule: deferral is denied when replacement property is bought from a related person by a C corporation, by a partnership in which C corporations own more than 50% of the capital or profits interests, or by any other taxpayer, including an individual, whose realized gains from involuntary conversions for the year total more than $100,000. It does not apply to the extent the related person itself bought the property from an unrelated person during the replacement period, because then new property really has entered the family.\n\nApplied to Riley: she is an individual, so the $100,000 test decides. Her two conversions produced $45,000 + $70,000 = $115,000 of realized gain, so she is over the limit. The duplex she bought from her brother, who had owned it for ten years, cannot carry deferral, so its $45,000 gain is recognized. The land came from an unrelated seller, so that conversion is unaffected, and its $70,000 gain is deferred because she reinvested the whole award. Had her total been $100,000 or less, she could have deferred both.\n\nThe chapter covers this in [Replacement Property from a Related Party](/tcp/property-transactions/nontaxable-disposition-of-assets#replacement-property-from-a-related-party).",
+      "text": "An owner could buy the replacement from a relative or related company, turning the relative's property into cash while the gain stays deferred. Section 1033(i) stops this.\n\nDeferral is denied when the replacement comes from a related person and the buyer is a C corporation, a partnership more than 50% owned by C corporations (capital or profits), or any other taxpayer, including an individual, whose conversion gains for the year total more than $100,000.\n\nIt does not apply to the extent the related person bought the property from an unrelated person during the replacement period.\n\nRiley's total is $115,000, so the duplex bought from a brother loses deferral. See [Replacement Property from a Related Party](/tcp/property-transactions/nontaxable-disposition-of-assets#replacement-property-from-a-related-party).",
       "followups": [
         "What if Riley's gains had totaled exactly $100,000?",
         "Is a sibling always a related person here?",
         "How does this differ from the §1031 related party rule?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-01149.mcq-steps.v2",
+      "id": "MCQ-TCP-01149.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Total the year's realized gains from involuntary conversions.** $45,000 + $70,000 = $115,000.\n2. **Apply the $100,000 test.** Riley is an individual, and $115,000 is more than $100,000, so the related party rule applies to her.\n3. **Check each replacement's seller.** The duplex came from her brother, a related person; the land came from an unrelated seller.\n4. **Check the exception.** Her brother owned the duplex for ten years, so he did not buy it from an unrelated person during the replacement period. No exception applies.\n5. **Compute the recognized gain on each.** Duplex: $45,000, because deferral is denied. Land: $0, because the whole award was reinvested.\n6. **Total.** $45,000 + $0 = $45,000.\n\nRiley recognizes $45,000. On the exam, test the taxpayer first (C corporation, partnership, or the $100,000 total), then each replacement's seller.",
+      "text": "1. **Total the year's conversion gains.** $45,000 + $70,000 = $115,000.\n2. **Apply the test.** It is over $100,000, so the related party rule applies to Riley.\n3. **Check the sellers.** The duplex came from Riley's brother, who had owned it ten years, so no exception applies. The land came from an unrelated seller.\n4. **Compute the recognized gain.** $45,000 for the duplex and $0 for the fully reinvested land.\n\nAnswer: **$45,000**.",
       "followups": [
         "What is Riley's basis in the duplex she bought?",
         "What if Riley were a C corporation with smaller gains?",
         "What if her brother bought the duplex last month?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-TCP-01149.mcq-explain-choices": 2,
-    "MCQ-TCP-01149.mcq-concept": 2,
-    "MCQ-TCP-01149.mcq-steps": 2
+    "MCQ-TCP-01149.mcq-explain-choices": 3,
+    "MCQ-TCP-01149.mcq-concept": 3,
+    "MCQ-TCP-01149.mcq-steps": 3
   }
 }

@@ -3,33 +3,33 @@
   "hash": "57cc29f72767",
   "answers": [
     {
-      "id": "MCQ-ISC-00118.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00118.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is data lake; when the data is read. A lake keeps raw data of every type in its native format and applies structure only when someone uses it, which is what Polar's team needs for logs, scans, and recordings whose structure it has not decided.\n\n**Data warehouse; before the data is loaded.** The timing is right for a warehouse, which cleans and structures data before loading it so that reports are consistent. But a warehouse is the wrong fit here: it needs the structure decided before the data goes in, and the team does not yet know how the logs, contracts, and recordings should be structured.\n\n**Data mart; before the data is loaded.** A data mart is a subset of a warehouse for one function, such as finance. It holds structured data drawn from the warehouse, not raw web logs and recordings.\n\n**Data lake; before the data is loaded.** The storage type is right, but the timing is a warehouse's. A lake stores data first, in its native format, and imposes structure only when the data is read.\n\n**Data lake; when the data is read.** This is the answer. A lake holds structured tables, semi-structured files such as web server logs, and unstructured documents and recordings, all as they arrive. Structure is applied when someone reads the data, which gives exploration and machine learning the flexibility they need, at the cost of less control.\n\nThe \"several years\" of data is not the deciding fact, since warehouses hold years of history too. What decides it is raw, varied data with no structure chosen yet.",
+      "text": "The answer is data lake; when the data is read. A lake keeps raw data of every type in its native format and applies structure only when someone uses it.\n\n**Data warehouse; before the data is loaded.** The timing fits a warehouse, but a warehouse needs the structure decided up front. Polar has not decided.\n\n**Data mart; before the data is loaded.** A mart is a subset of a warehouse for one function, such as finance. It does not hold raw logs and recordings.\n\n**Data lake; before the data is loaded.** The store is right, but the timing belongs to a warehouse. A lake structures data when it is read.\n\n**Data lake; when the data is read.** This is the answer. It can hold logs, scanned contracts, and recordings as they arrive. That gives flexibility for exploration and machine learning, with less control.",
       "followups": [
         "Which kind of data is a web server log?",
         "Why is a lake less controlled than a warehouse?",
         "Could the finance team report straight from the lake?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00118.mcq-concept.v1",
+      "id": "MCQ-ISC-00118.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the key contrast between storage types: when structure is imposed on the data.\n\nA **data warehouse** applies structure before data is loaded. Data is cleaned, made consistent, and fitted to a design as it comes in, which makes it reliable for reporting. A **data mart** is a subset of a warehouse for one function, so it is structured the same way. A **data lake** works the other way round: it stores raw data in its native format as it arrives and applies structure only when someone reads it. That is flexible, but less controlled.\n\n| | Warehouse (and its marts) | Lake |\n|---|---|---|\n| Structure applied | Before loading | When the data is read |\n| What it holds | Structured, integrated data | Raw structured, semi-structured, and unstructured data |\n| Typical use | Reporting and analytics on historical data | Exploration and machine learning |\n\nPolar's data is a mix: web server logs are semi-structured, and scanned contracts and call recordings are unstructured. The team wants to keep it for later exploration without deciding now how each will be structured. A warehouse would force that decision before loading; a lake does not. So the storage type is a data lake, and structure is applied when the data is read. See [Data Storage Types](/isc/data-management/#data-storage-types).",
+      "text": "The key difference between storage types is when structure is applied. A **warehouse** cleans and structures data before loading, so reporting is reliable. A **data mart** is a subset of a warehouse. A **lake** stores raw data as it arrives and structures it only when read, which is flexible but less controlled.\n\n| | Warehouse (and its marts) | Lake |\n|---|---|---|\n| Structure applied | Before loading | When the data is read |\n| What it holds | Structured, integrated data | Raw structured, semi-structured, and unstructured data |\n| Typical use | Reporting and analytics on historical data | Exploration and machine learning |\n\nPolar has mixed, raw data and no chosen structure, so it needs a lake. See [Data Storage Types](/isc/data-management/#data-storage-types).",
       "followups": [
         "How does ELT relate to the way a lake works?",
         "What would a warehouse need decided before loading these files?",
         "Why does a data mart hold only structured data?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00118.mcq-explain-choices": 1,
-    "MCQ-ISC-00118.mcq-concept": 1,
+    "MCQ-ISC-00118.mcq-explain-choices": 2,
+    "MCQ-ISC-00118.mcq-concept": 2,
     "MCQ-ISC-00118.mcq-remember": 1
   }
 }

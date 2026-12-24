@@ -3,33 +3,33 @@
   "hash": "cb439cb197aa",
   "answers": [
     {
-      "id": "MCQ-ISC-00384.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00384.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Govern. CSF 2.0 places cybersecurity supply chain risk management in the Govern Function: setting the cybersecurity requirements suppliers must meet, assessing suppliers before entering into a relationship, and monitoring them for as long as it lasts.\n\n**Govern.** This is the answer. Govern is the Function new in CSF 2.0, and it gathers the activities that set direction for the cybersecurity program: organizational context, risk management strategy, roles and responsibilities, policy, oversight, and supply chain risk management. Polar's board setting supplier requirements and management's program to assess and monitor suppliers fit that last Category exactly.\n\n**Identify.** This is the answer under the old framework. CSF 1.1 put supply chain risk management under Identify, and CSF 2.0 moved it, along with risk management strategy, into Govern. Identify still covers asset management, risk assessment, and improvement, but not supplier risk.\n\n**Protect.** Protect covers the safeguards themselves, such as identity management, authentication, and access control; awareness and training; and data security. Deciding what suppliers must do and overseeing their risk is a governance activity, not a safeguard Polar operates.\n\n**Detect.** The word \"monitors\" in the stem points here, which is the trap. Detect is about finding and analyzing possible attacks and compromises, as through continuous monitoring of networks and systems. Monitoring a supplier's cybersecurity over a contract is part of managing the supplier relationship, which CSF 2.0 places in Govern.",
+      "text": "The answer is Govern. CSF 2.0 places cybersecurity supply chain risk management in the Govern Function.\n\n**Govern.** This is the answer. Govern sets direction: strategy, roles, policy, oversight, and supply chain risk management, which covers setting supplier requirements and assessing and monitoring suppliers.\n\n**Identify.** CSF 1.1 put supply chain risk here, but 2.0 moved it to Govern. Identify still covers assets, risk assessment, and improvement.\n\n**Protect.** Protect holds safeguards such as access control and data security. Overseeing supplier risk is governance, not a safeguard.\n\n**Detect.** \"Monitors\" points here, but Detect is about finding possible attacks. Monitoring a supplier is part of managing that relationship.",
       "followups": [
         "What else moved from Identify to Govern in CSF 2.0?",
         "What Categories remain in Identify under CSF 2.0?",
         "How do the Tiers describe handling supplier risk?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00384.mcq-concept.v1",
+      "id": "MCQ-ISC-00384.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what the Govern Function covers, and in particular where CSF 2.0 put cybersecurity supply chain risk management.\n\nThe idea: an organization's cybersecurity risk does not stop at its own walls. Suppliers, cloud hosts, and the products it buys can all expose it to attack. Deciding how much of that risk to accept, what suppliers must do, and who oversees them is a matter of direction and oversight, so CSF 2.0 treats it as governance.\n\nThe rule: Govern's outcome is that the organization's cybersecurity risk management strategy, expectations, and policy are established, communicated, and monitored. Its Categories include organizational context, risk management strategy, roles and responsibilities, policy, oversight, and supply chain risk management. That last Category covers the whole supplier relationship:\n\n1. Setting the cybersecurity requirements suppliers must meet.\n2. Assessing suppliers before entering into a relationship.\n3. Monitoring them for as long as the relationship lasts.\n\nCSF 1.1 had placed supply chain risk management under Identify. CSF 2.0 added Govern as a sixth Function and moved it there, together with risk management strategy.\n\nPolar's board sets the supplier requirements, and management assesses each supplier before contracting and monitors it during the contract. All three steps of supply chain risk management are present, so the Function is Govern. See [The Core: Six Functions](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#the-core-six-functions).",
+      "text": "Cybersecurity risk reaches beyond your walls to suppliers and cloud hosts. Deciding what they must do is a matter of direction and oversight, so CSF 2.0 puts it under **Govern**, the new sixth Function.\n\nIts supply chain risk management Category covers three steps: set supplier requirements, assess suppliers before engaging them, and monitor them throughout. CSF 1.1 had this under Identify. See [The Core: Six Functions](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#the-core-six-functions).",
       "followups": [
         "Why does Govern sit at the center of the Functions?",
         "Which CIS Control deals with service providers?",
         "What does the Improvement Category in Identify cover?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00384.mcq-explain-choices": 1,
-    "MCQ-ISC-00384.mcq-concept": 1,
+    "MCQ-ISC-00384.mcq-explain-choices": 2,
+    "MCQ-ISC-00384.mcq-concept": 2,
     "MCQ-ISC-00384.mcq-remember": 1
   }
 }

@@ -3,28 +3,28 @@
   "hash": "7dcd0a03fc00",
   "answers": [
     {
-      "id": "MCQ-FAR-00243.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00243.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $33,600. Double-declining balance (DDB) applies twice the straight-line rate to the beginning book value, ignoring salvage value, and the first year is prorated for the months in service.\n\nThe DDB rate is 2 × 1/5 = 40%. The machine was in service for nine months of Year 1, April through December.\n\n**$21,600.** This is straight-line depreciation: ($120,000 - $12,000) / 5 = $21,600. Kodiak uses DDB, which charges more in the early years.\n\n**$28,800.** This takes a full year of DDB in Year 1: $120,000 × 40% = $48,000, leaving $72,000, and $72,000 × 40% = $28,800. The machine was in service for only nine months of Year 1, so Year 1 depreciation is $36,000, and Year 2 starts from a higher book value.\n\n**$30,240.** This subtracts salvage value before applying the rate. Year 1 becomes $108,000 × 40% × 9/12 = $32,400, and Year 2 becomes ($108,000 - $32,400) × 40% = $30,240. The declining balance rate applies to the full book value; salvage value only sets the floor the book value cannot go below.\n\n**$33,600.** This is the answer. Year 1: $120,000 × 40% × 9/12 = $36,000. Book value at January 1, Year 2: $120,000 - $36,000 = $84,000. Year 2: $84,000 × 40% = $33,600.\n\nBook value at the end of Year 2 is $84,000 - $33,600 = $50,400, well above the $12,000 salvage value, so the floor does not limit the charge yet.",
+      "text": "The answer is $33,600. The double-declining rate is twice 1/5, or 40%, applied to book value. Year 1 has only nine months: $120,000 × 40% × 9/12 = $36,000.\n\n**$21,600.** This is straight-line depreciation: cost less the $12,000 salvage, $108,000, divided by 5. Kodiak uses double-declining balance.\n\n**$28,800.** This charges a full year, $48,000, in Year 1, which lowers the Year 2 book value too far. The machine was in service only nine months.\n\n**$30,240.** This subtracts salvage before applying the rate. Salvage is only the floor that book value cannot go below.\n\n**$33,600.** This is the answer. Year 2 book value starts at $120,000 - $36,000 = $84,000, and $84,000 × 40% = $33,600.",
       "followups": [
         "When does the salvage value floor start to matter?",
         "What is Year 3 depreciation under DDB?",
         "Why does DDB ignore salvage value in each year's charge?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00243.mcq-concept.v1",
+      "id": "MCQ-FAR-00243.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests **double-declining-balance (DDB)** depreciation with a partial first year.\n\nThe idea: DDB is an accelerated method. It applies a constant rate to a shrinking balance, so the charge falls each year. The rate is double the straight-line rate: 2 × 1 / useful life.\n\nThe rules from the chapter:\n\n- The rate applies to **beginning book value**, cost less accumulated depreciation, not to cost less salvage value. Salvage value is ignored in computing each year's charge, but the asset is never depreciated below it.\n- When an asset is placed in service during the year, the first year gets a full year's charge times the fraction of the year it was in service. Every later year applies the full rate to the book value at the start of that year.\n\nFor Kodiak's machine, the rate is 2 × 1/5 = 40%:\n\n| Year | Beginning book value | Computation | Depreciation |\n|---|---:|---|---:|\n| 1 (9 months) | $120,000 | $120,000 × 40% × 9/12 | $36,000 |\n| 2 | $84,000 | $84,000 × 40% | $33,600 |\n\nBook value at the end of Year 2 is $50,400, still well above the $12,000 salvage value, so no limit applies. Year 2 depreciation is $33,600. See [Comparing the Methods](/far/assets/property-plant-and-equipment#comparing-the-methods).",
+      "text": "**Double-declining balance** charges twice the straight-line rate on the book value at the start of each year. Book value shrinks, so the charge falls each year. This puts more expense in the early years.\n\nSalvage value is left out of the computation, but the asset is never depreciated below it. A partial first year is prorated, and later years take the full rate.\n\nKodiak's book value after Year 2 is $50,400, still above the $12,000 salvage value. See [Comparing the Methods](/far/assets/property-plant-and-equipment#comparing-the-methods).",
       "followups": [
         "Why isn't Year 2 also prorated?",
         "How does the salvage floor limit the final year's charge?",
         "Do all methods depreciate the same total amount?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00243.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-00243.mcq-explain-choices": 1,
-    "MCQ-FAR-00243.mcq-concept": 1,
+    "MCQ-FAR-00243.mcq-explain-choices": 2,
+    "MCQ-FAR-00243.mcq-concept": 2,
     "MCQ-FAR-00243.mcq-steps": 1
   }
 }

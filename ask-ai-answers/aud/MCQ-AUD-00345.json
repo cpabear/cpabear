@@ -3,33 +3,33 @@
   "hash": "37a423ae8d80",
   "answers": [
     {
-      "id": "MCQ-AUD-00345.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00345.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is testing and approving each change soon after it is made. Ursa already gives temporary access and records each fix. What its emergency path skips is the testing and approval every other change gets, and the most important control is to send each emergency change back through them promptly.\n\n**Recording how long each fix took.** Timing information says nothing about whether the change was appropriate. The risk is an untested, unapproved change running in the live billing system, and a time stamp does not address it.\n\n**A second programmer watching each fix.** A colleague's observation is not testing, and another programmer is not the business owner. It leaves no tested, approved record of what went into production, and the IT manager and the controller still never see the change.\n\n**Testing and approving each change soon after it is made.** This is the answer. The emergency path is meant to skip testing and approval only temporarily. Promptly afterward, often by the next business day, the change is tested and the IT manager and the business owner review and approve it, so an inappropriate change is caught and reversed. That keeps the shortcut from becoming a back door around the normal process.\n\n**Limiting emergency changes to nights and weekends.** When a change is made does not matter. Emergencies happen when they happen, and a fix made on a Saturday night is no safer than one made on a Tuesday unless it is tested and approved afterward.\n\nThe stem's word \"additional\" is the clue: temporary access and documentation are in place, so the missing piece is the after-the-fact review.",
+      "text": "The answer is testing and approving each change soon after it is made. The emergency path skips both, and they must be done afterward.\n\n**Recording how long each fix took.** Timing says nothing about whether the change was correct or authorized.\n\n**A second programmer watching each fix.** Watching is not testing, and a programmer is not the business owner. The IT manager and controller still never approve.\n\n**Testing and approving each change soon after it is made.** This is the answer. A wrong or improper change gets caught and reversed, so the shortcut does not become a way around the normal process.\n\n**Limiting emergency changes to nights and weekends.** The time of day does not make a fix safer. Emergencies happen when they happen.",
       "followups": [
         "What happens to the programmer's temporary access afterward?",
         "Why does management track the number of emergency changes?",
         "Who should approve an emergency change after the fact?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00345.mcq-concept.v1",
+      "id": "MCQ-AUD-00345.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests emergency changes, a common weak spot in change management. Some problems in production cannot wait for the normal process: if the billing system stops producing invoices at midnight, someone has to fix it before morning, without days of testing and sign-offs. Most entities allow a faster path for these changes. The danger is that a route around the usual controls can become the way changes are routinely made.\n\nA well-controlled emergency process keeps the shortcut **temporary and visible**:\n\n| Element | What it does |\n|---|---|\n| Access only for the fix | Often a special account, logged and disabled as soon as the fix is in place |\n| Documentation when the change is made | Records what was changed |\n| Prompt testing and approval afterward | The change goes back through the normal controls, often by the next business day, and the IT manager and the business owner approve it |\n| Monitoring the count | Management watches how many changes use the emergency path, since a rising count suggests people are avoiding the normal process |\n\nUrsa has the first two: the programmer gets temporary access and records the fix in the change log. Without the third, an emergency change is never tested or approved by anyone, so an inappropriate or mistaken change could stay in production indefinitely. Testing and approving each change soon after it is made is the most important addition. See [Emergency Changes](/aud/internal-control/information-technology-controls#emergency-changes).",
+      "text": "Some production problems cannot wait for the normal change process. A faster path is acceptable if the shortcut stays temporary and visible:\n\n- access is granted only for the fix, then removed;\n- the change is documented when made;\n- it is tested and approved promptly afterward, often by the next business day; and\n- management watches how many changes use the path, since a rising count suggests people are dodging the normal process.\n\nUrsa has the access and the record. Without after-the-fact testing and approval, a bad change could stay live indefinitely. See [Emergency Changes](/aud/internal-control/information-technology-controls#emergency-changes).",
       "followups": [
         "How quickly should an emergency change be reviewed?",
         "What if an emergency change fails its later testing?",
         "How does the normal change process differ?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00345.mcq-explain-choices": 1,
-    "MCQ-AUD-00345.mcq-concept": 1,
+    "MCQ-AUD-00345.mcq-explain-choices": 2,
+    "MCQ-AUD-00345.mcq-concept": 2,
     "MCQ-AUD-00345.mcq-remember": 1
   }
 }

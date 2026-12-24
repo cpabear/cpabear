@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00456.mcq-concept.v1",
+      "id": "MCQ-REG-00456.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests two alimony rules that work together: the date rule, and the rule that recasts part of a payment as child support.\n\n**The date rule.** Whether alimony is deductible depends on when the divorce or separation instrument was executed.\n\n| Instrument executed | Payor | Payee |\n|---|---|---|\n| Before January 1, 2019 | Deductible (adjustment to income) | Included in gross income |\n| After December 31, 2018 | Not deductible | Not included in gross income |\n\n**The child support rule.** Child support is never deductible by the payor and never taxable to the payee, whenever the agreement was signed. The decree's label does not control: if a payment drops when a child-related event occurs, such as a child turning 18, the amount of the drop is treated as child support.\n\nSam's decree was entered in 2017, and his payments meet the other requirements: cash, former spouses living apart, and an obligation that ends at the payee's death. So the date rule allows a deduction for the alimony. The child support rule then splits each $3,000 payment. It falls to $2,000 when the daughter turns 18, so the $1,000 drop is child support, and the $2,000 that continues is alimony. Sam deducts $2,000 × 12 = $24,000, and his former spouse includes the same $24,000 in income. See [Alimony](/reg/taxation-of-individuals/adjustments-and-deductions#alimony).",
+      "text": "Alimony is deductible by the payor, and income to the payee, only under an instrument executed before 2019.\n\nChild support is never deductible or taxable. The decree's label does not control: if a payment drops when a child-related event happens, such as turning 18, the drop is child support.\n\nSam's 2017 decree passes the date test and other requirements. The $3,000 falls to $2,000 when the daughter turns 18, so $1,000 is child support. He deducts $2,000 × 12 = $24,000. See [Alimony](/reg/taxation-of-individuals/adjustments-and-deductions#alimony).",
       "followups": [
         "Can alimony be paid in property instead of cash?",
         "What if the decree said $1,000 was child support?",
         "Is child support ever taxable to the recipient?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00456.mcq-steps.v1",
+      "id": "MCQ-REG-00456.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Check the date of the decree.** It was entered in 2017, before 2019, so qualifying alimony is deductible.\n2. **Check the other requirements.** Cash payments, former spouses living apart, and an obligation that ends at the former spouse's death: all met.\n3. **Find the child-related drop.** The payment falls from $3,000 to $2,000 a month when the daughter turns 18, so $3,000 - $2,000 = $1,000 a month is treated as child support, even though the decree does not call it that.\n4. **Find the monthly alimony.** $3,000 - $1,000 = $2,000.\n5. **Annualize.** $2,000 × 12 = $24,000.\n\nThe answer is $24,000. On the exam, when a payment changes on an event tied to a child, the amount of the change is child support, and the amount that keeps going is the alimony.",
+      "text": "1. **Check the date.** 2017 is before 2019, so qualifying alimony is deductible.\n2. **Check the other requirements:** cash, living apart, and ending at death. All met.\n3. **Find the child-related drop:** $3,000 - $2,000 = $1,000 a month, treated as child support.\n4. **Find the alimony:** $2,000 a month.\n5. **Annualize:** $2,000 × 12 = **$24,000**.",
       "followups": [
         "What if the payment dropped to $2,500 at age 18?",
         "Why does a 2029 change affect the 2026 payments?",
         "Is the child support part deductible by anyone?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-REG-00456.mcq-explain-choices": 1,
-    "MCQ-REG-00456.mcq-concept": 1,
-    "MCQ-REG-00456.mcq-steps": 1
+    "MCQ-REG-00456.mcq-concept": 2,
+    "MCQ-REG-00456.mcq-steps": 2
   }
 }

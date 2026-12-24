@@ -3,16 +3,16 @@
   "hash": "cb2918933326",
   "answers": [
     {
-      "id": "MCQ-FAR-01370.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-01370.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $5,000,000; $300,000. Tuition is an exchange transaction, recognized as Polar satisfies its performance obligation, while an unconditional contribution is recognized when received, whatever its restrictions.\n\n**$5,000,000; $0.** The tuition is right, but this defers the $300,000 gift until the lecture series is held in Year 2. A restriction affects classification, not timing: the gift is revenue with donor restrictions when received, released when Polar holds the lectures.\n\n**$5,000,000; $300,000.** This is the answer. The fall semester's $5,000,000 is earned in Year 1 because Polar taught it. The spring tuition is collected but not yet earned. The lecture gift is unconditional, so it is revenue in Year 1, with donor restrictions.\n\n**$7,000,000; $0.** This swaps the two rules. It recognizes the spring tuition when collected, as if it were a gift, and defers the gift until the lectures, as if Polar had to earn it by performing. Exchange revenue waits for performance; contributions do not.\n\n**$7,000,000; $300,000.** The contribution is right, but this recognizes the $2,000,000 of spring tuition when collected. Tuition follows ASC 606, so cash received before the semester is a liability (deferred revenue) at December 31, Year 1, recognized as Polar teaches in Year 2.\n\n| Item | Kind | Year 1 revenue |\n|---|---|---|\n| Fall tuition | Exchange | $5,000,000, without donor restrictions |\n| Spring tuition | Exchange | None; deferred revenue |\n| Lecture gift | Contribution | $300,000, with donor restrictions |",
+      "text": "The answer is $5,000,000; $300,000. Tuition is an exchange, so it is revenue when Polar teaches. An unconditional gift is revenue when received.\n\n**$5,000,000; $0.** This holds back the gift until the lectures. A restriction sets the gift's class, not when it is recorded.\n\n**$5,000,000; $300,000.** This is the answer. The fall semester is finished, and the gift is recorded as restricted revenue.\n\n**$7,000,000; $0.** This records the spring tuition early and also delays the gift. It swaps the two rules.\n\n**$7,000,000; $300,000.** This adds the $2,000,000 of spring tuition. It was collected but not earned, so it is a liability.",
       "followups": [
         "How would merit scholarships change Polar's tuition revenue?",
         "Are membership dues exchange transactions or contributions?",
         "When is the lecture gift released from restriction?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-01370.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01370.mcq-explain-choices": 1,
+    "MCQ-FAR-01370.mcq-explain-choices": 2,
     "MCQ-FAR-01370.mcq-concept": 1,
     "MCQ-FAR-01370.mcq-steps": 1
   }

@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01152.mcq-steps.v1",
+      "id": "MCQ-BAR-01152.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Bonds at carrying amount.** A discount is subtracted from face: $20,000,000 - $400,000 = $19,600,000.\n2. **Landfill for capacity used.** The closure and postclosure liability builds up as the landfill fills. With 25% of capacity used and nothing paid: $6,000,000 × 25% = $1,500,000. It belongs to the enterprise fund, and it counts, because total indebtedness of the primary government includes business-type activities.\n3. **Lawsuit.** The loss is probable and reasonably estimable, so the best estimate is recognized: $250,000.\n4. **Net OPEB liability.** The trust qualifies, so the plan's fiduciary net position is subtracted: $7,000,000 - $3,500,000 = $3,500,000.\n5. **Add.** $19,600,000 + $1,500,000 + $250,000 + $3,500,000 = $24,850,000.\n\nThe answer is $24,850,000.\n\nOn the exam, treat a total indebtedness question as several small questions, one per liability. Here each wrong choice misses exactly one of them.",
+      "text": "1. **Bonds.** $20,000,000 - $400,000 = $19,600,000.\n2. **Landfill.** $6,000,000 × 25% used = $1,500,000.\n3. **Lawsuit.** The loss is probable, so record the best estimate: $250,000.\n4. **Net OPEB.** $7,000,000 - $3,500,000 = $3,500,000.\n5. **Add.** $19,600,000 + $1,500,000 + $250,000 + $3,500,000 = $24,850,000.\n\nThe answer is $24,850,000.",
       "followups": [
         "What would the landfill liability be at 40% capacity used?",
         "Where does the governmental fund report the lawsuit?",
         "How does a cost-sharing pension plan affect total indebtedness?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-01152.mcq-explain-choices": 1,
     "MCQ-BAR-01152.mcq-concept": 1,
-    "MCQ-BAR-01152.mcq-steps": 1
+    "MCQ-BAR-01152.mcq-steps": 2
   }
 }

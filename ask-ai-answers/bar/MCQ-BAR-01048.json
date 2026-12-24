@@ -3,28 +3,28 @@
   "hash": "59c7b6ddaedf",
   "answers": [
     {
-      "id": "MCQ-BAR-01048.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-01048.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $23,700,000. Starting from fund balances, add what the funds leave out that raises net position and subtract what they leave out that lowers it. The $250,000 owed between two governmental funds is eliminated and changes nothing.\n\n**$22,300,000.** This subtracts the $700,000 of unavailable property taxes instead of adding it: $23,700,000 - $1,400,000. The funds offset that receivable with a deferred inflow because the taxes will not be collected within 60 days. Government-wide there is no availability test, so the amount is revenue already earned, and it raises net position above fund balance.\n\n**$23,700,000.** This is the answer: $8,500,000 + $36,000,000 capital assets, net + $700,000 unavailable property taxes - $20,000,000 bonds - $300,000 accrued interest - $1,200,000 compensated absences = $23,700,000.\n\n**$24,000,000.** This leaves out the $300,000 of accrued interest. The funds record interest only when it is due, on August 1, but the accrual basis records it as it is incurred, so it is a liability at June 30.\n\n**$37,700,000.** This adds the capital assets at their $50,000,000 cost. Net position includes them net of accumulated depreciation: $50,000,000 - $14,000,000 = $36,000,000, which is $14,000,000 less.\n\nThe $250,000 the general fund owes a capital projects fund is a payable in one governmental fund and a receivable in another. Both sides sit inside governmental activities, so the worksheet eliminates them, and net position does not change.",
+      "text": "The answer is $23,700,000. Start with fund balances, add what the funds leave out that raises net position, and subtract what lowers it. Capital assets net of depreciation are $50,000,000 - $14,000,000 = $36,000,000.\n\n**$22,300,000.** This subtracts the $700,000 of unavailable taxes. Government-wide, they are revenue already earned, so add them.\n\n**$23,700,000.** This is the answer: $8,500,000 + $36,000,000 + $700,000 - $20,000,000 - $300,000 - $1,200,000.\n\n**$24,000,000.** This leaves out the $300,000 of accrued interest, which is a liability at June 30.\n\n**$37,700,000.** This uses the $50,000,000 cost without subtracting the accumulated depreciation.",
       "followups": [
         "Why aren't unmatured compensated absences reported in the funds?",
         "What if the property taxes were levied for next year?",
         "How would an internal service fund change this reconciliation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-01048.mcq-concept.v1",
+      "id": "MCQ-BAR-01048.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the reconciliation of total governmental fund balances to net position of governmental activities, which GASB 34 requires.\n\nFund balance measures current financial resources: spendable assets less the liabilities they will pay soon. Net position measures all economic resources. So the reconciliation adds what the funds leave out that would raise net position (assets and deferred outflows) and subtracts what they leave out that would lower it (liabilities and deferred inflows). Revenue earned but not yet available is added too: the funds held it in a deferred inflow, while the accrual basis already reports it as revenue.\n\n| Item | How the funds report it | Reconciliation |\n|---|---|---|\n| Capital assets, net, $36,000,000 | Not reported; charged as expenditures when bought | Add |\n| Unavailable property taxes, $700,000 | Receivable offset by a deferred inflow | Add |\n| Bonds, $20,000,000 | Not reported | Subtract |\n| Accrued interest, $300,000 | Not reported until due on August 1 | Subtract |\n| Compensated absences, $1,200,000 | Not reported, because none has matured | Subtract |\n| Interfund balance, $250,000 | Payable in one fund, receivable in another | Eliminated; no effect |\n\n$8,500,000 + $36,000,000 + $700,000 - $20,000,000 - $300,000 - $1,200,000 = $23,700,000. See [Example: Balance Sheet Reconciliation](/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#example-balance-sheet-reconciliation).",
+      "text": "Fund balance counts current financial resources. Net position counts all economic resources. The reconciliation adds assets and deferred outflows the funds leave out, and subtracts liabilities and deferred inflows they leave out. Revenue earned but not available is also added, because the accrual basis counts it.\n\n| Item | Reconciliation |\n|---|---|\n| Capital assets, net | Add |\n| Unavailable property taxes | Add |\n| Bonds, accrued interest, compensated absences | Subtract |\n| Interfund balance | Eliminated, no effect |\n\nSee [Example: Balance Sheet Reconciliation](/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#example-balance-sheet-reconciliation).",
       "followups": [
         "What if some compensated absences had matured at year-end?",
         "Where do deferred outflows for pensions fit in?",
         "How does the change in net position reconciliation differ?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01048.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01048.mcq-explain-choices": 1,
-    "MCQ-BAR-01048.mcq-concept": 1,
+    "MCQ-BAR-01048.mcq-explain-choices": 2,
+    "MCQ-BAR-01048.mcq-concept": 2,
     "MCQ-BAR-01048.mcq-steps": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "e5478b90d191",
   "answers": [
     {
-      "id": "MCQ-AUD-00106.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00106.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a statement that an audit has inherent limitations. AU-C 210 requires the engagement letter to state that, because of the inherent limitations of an audit and of internal control, there is an unavoidable risk that some material misstatements may not be detected, even though the audit is properly planned and performed. Polar's draft has every other required element but leaves this one out.\n\n**A statement that an audit has inherent limitations.** This is the answer. Without it, the letter could leave management thinking the audit guarantees that every material misstatement will be found, which is the kind of misunderstanding the letter exists to prevent.\n\n**The planned materiality amount for the financial statements as a whole.** Materiality amounts are not a required element of the engagement letter. Auditors generally do not share them, to keep their procedures from becoming predictable.\n\n**The names and roles of the members of the engagement team.** Staffing is something a letter may describe as an additional term, but AU-C 210 does not require it.\n\n**An estimate of the hours each staff level will spend on the audit.** Fee and staffing details are optional terms. The draft's fee schedule is already more than AU-C 210 requires, so adding hours by staff level is not needed either.\n\nThe fee schedule and fieldwork dates in the stem are there to distract: they make the draft look complete, but they are optional terms, and the missing item is a required one.",
+      "text": "The answer is a statement that an audit has inherent limitations. AU-C 210 requires the letter to say that some material misstatements may not be detected, even in a properly planned and performed audit, because of the limitations of an audit and of internal control.\n\n**A statement that an audit has inherent limitations.** This is the answer. It is the one required element the draft lacks.\n\n**The planned materiality amount for the financial statements as a whole.** The letter need not state it. Auditors generally keep it private so procedures stay unpredictable.\n\n**The names and roles of the members of the engagement team.** A letter may cover staffing, but AU-C 210 does not require it.\n\n**An estimate of the hours each staff level will spend on the audit.** Staffing and fee details are optional terms, so the letter does not need them.",
       "followups": [
         "What does the letter say about the expected report?",
         "Who signs the engagement letter?",
         "Must the letter name the financial reporting framework?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00106.mcq-concept.v1",
+      "id": "MCQ-AUD-00106.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the required contents of the engagement letter. The auditor and management (or those charged with governance, as appropriate) must agree on the terms of the engagement and document them in an engagement letter or other suitable written agreement. The letter's job is to prevent misunderstandings about what the auditor will and will not do.\n\nAU-C 210 requires six elements:\n\n| Element | Polar's draft |\n|---|---|\n| Objective and scope of the audit | Included |\n| The auditor's responsibilities under GAAS | Included |\n| Management's responsibilities | Included |\n| The inherent limitations of an audit and of internal control | Missing |\n| The applicable financial reporting framework | Included: U.S. GAAP |\n| The expected form and content of the report, and that it may differ | Included |\n\nThe inherent limitations statement says that there is an unavoidable risk that some material misstatements may not be detected, even though the audit is properly planned and performed. It sets expectations: the audit gives reasonable, not absolute, assurance.\n\nLetters commonly include other terms too, such as fees and billing, the timing of fieldwork, the involvement of specialists or internal auditors, and arrangements with a predecessor auditor. Those are optional. Materiality amounts are neither required nor usually shared.\n\nSo the one thing Honeycomb must add is the statement about inherent limitations. See [The Engagement Letter](/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#the-engagement-letter).",
+      "text": "The engagement letter records the agreed terms so no one misunderstands what the auditor will do.\n\nAU-C 210 requires six elements:\n\n| Element | Polar's draft |\n|---|---|\n| Objective and scope of the audit | Included |\n| The auditor's responsibilities under GAAS | Included |\n| Management's responsibilities | Included |\n| The inherent limitations of an audit and of internal control | Missing |\n| The applicable financial reporting framework | Included: U.S. GAAP |\n| The expected form and content of the report, and that it may differ | Included |\n\nThe missing statement says some material misstatements may not be detected, even in a properly planned and performed audit. It shows the assurance is reasonable, not absolute.\n\nFees, fieldwork dates, specialists, and predecessor arrangements are common but optional.\n\nSee [The Engagement Letter](/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#the-engagement-letter).",
       "followups": [
         "Which management responsibilities does the letter list?",
         "Does a recurring client need a new letter every year?",
         "Why don't auditors share materiality amounts with clients?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00106.mcq-explain-choices": 1,
-    "MCQ-AUD-00106.mcq-concept": 1,
+    "MCQ-AUD-00106.mcq-explain-choices": 2,
+    "MCQ-AUD-00106.mcq-concept": 2,
     "MCQ-AUD-00106.mcq-remember": 1
   }
 }

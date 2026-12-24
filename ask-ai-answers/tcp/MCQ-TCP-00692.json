@@ -15,33 +15,33 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00692.mcq-concept.v2",
+      "id": "MCQ-TCP-00692.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests how bonus depreciation on qualified improvement property (QIP) brings §1250 recapture back for modern buildings.\n\nIn plain English, §1250 recaptures only depreciation taken faster than straight-line. Buildings placed in service after 1986 must use straight-line, so their recapture is usually zero. But QIP, the 15-year interior improvements to a nonresidential building, is §1250 property that can take bonus depreciation, and bonus depreciation is about as fast as depreciation gets.\n\nThe rules:\n\n1. §1250 ordinary income is the lesser of the gain or the **excess depreciation**, depreciation taken minus straight-line.\n2. The regulations treat **bonus depreciation as not straight-line**, so on a sale, QIP's bonus depreciation in excess of straight-line through the date of sale is §1250 ordinary income.\n3. The rest of the depreciation-related gain is unrecaptured §1250 gain, taxed at up to 25%.\n\nRiley's $330,000 gain, layer by layer:\n\n| Layer | Computation | Amount |\n|---|---|---:|\n| §1250 recapture (ordinary) | $90,000 - $12,000 | $78,000 |\n| Unrecaptured §1250 gain | $230,000 + $12,000 | 242,000 |\n| Remaining gain (0%, 15%, or 20%) | $330,000 - $320,000 | 10,000 |\n| Total gain | | $330,000 |\n\nThe building's own straight-line depreciation adds nothing to the ordinary layer; only the improvements' excess does. That is why the answer is $78,000. See [Bonus Depreciation and §179 on Real Property](/tcp/property-transactions/gains-and-losses-on-asset-disposition#bonus-depreciation-and-179-on-real-property).",
+      "text": "Section 1250 recaptures only depreciation taken faster than straight-line, so buildings placed in service after 1986 usually have none. But qualified improvement property (15-year interior improvements to a nonresidential building) can take bonus depreciation, which is much faster.\n\n- §1250 ordinary income is the lesser of the gain or the excess of depreciation over straight-line.\n- Bonus depreciation is not straight-line, so its excess through the sale date is ordinary.\n- The rest of the depreciation-related gain is unrecaptured §1250 gain, taxed at up to 25%.\n\nHere only the improvements have excess: $90,000 less the $12,000 straight-line amount. The building's own depreciation adds none. See [Bonus Depreciation and §179 on Real Property](/tcp/property-transactions/gains-and-losses-on-asset-disposition#bonus-depreciation-and-179-on-real-property).",
       "followups": [
         "Why is QIP §1250 property rather than §1245 property?",
         "What if the gain were smaller than the excess depreciation?",
         "Is the $78,000 deferred under an installment sale?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00692.mcq-steps.v2",
+      "id": "MCQ-TCP-00692.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Compute the adjusted basis.** Building: $600,000 - $230,000 = $370,000. Improvements: $90,000 - $90,000 of bonus depreciation = $0. Total: $370,000.\n2. **Compute the gain.** $700,000 - $370,000 = $330,000.\n3. **Check the building for excess depreciation.** Straight-line, so none.\n4. **Check the improvements.** Bonus depreciation counts as not straight-line: $90,000 taken - $12,000 straight-line = $78,000 of excess depreciation.\n5. **Apply §1250.** The lesser of the $330,000 gain or the $78,000 of excess depreciation: $78,000 of ordinary income.\n6. **Split the rest.** $330,000 - $78,000 = $252,000 of §1231 gain. Unrecaptured §1250 gain is the lesser of the gain or total depreciation, $320,000, minus the recapture: $320,000 - $78,000 = $242,000. The other $10,000 is regular-rate gain.\n\nAnswer: $78,000.\n\nWhen a building question mentions improvements with bonus depreciation, look for the straight-line figure the question gives. The difference between the two is the ordinary income.",
+      "text": "1. **Compute the basis.** Building: $600,000 - $230,000 = $370,000. Improvements: $90,000 - $90,000 bonus = $0.\n2. **Compute the gain.** $700,000 - $370,000 = $330,000.\n3. **Find excess depreciation.** The building has none. The improvements have $90,000 - $12,000 straight-line = $78,000.\n4. **Apply §1250.** The lesser of the $330,000 gain or $78,000 is ordinary income.\n5. **Classify the rest.** $330,000 - $78,000 = $252,000 of §1231 gain.\n\nAnswer: **$78,000**.",
       "followups": [
         "What if straight-line on the improvements were $30,000?",
         "How would a $350,000 sale price change the answer?",
         "Does Riley's 2012 placed-in-service date matter here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-TCP-00692.mcq-explain-choices": 2,
-    "MCQ-TCP-00692.mcq-concept": 2,
-    "MCQ-TCP-00692.mcq-steps": 2
+    "MCQ-TCP-00692.mcq-concept": 3,
+    "MCQ-TCP-00692.mcq-steps": 3
   }
 }

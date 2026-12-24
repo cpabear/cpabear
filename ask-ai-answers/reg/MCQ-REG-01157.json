@@ -3,16 +3,16 @@
   "hash": "bf137bbf3e25",
   "answers": [
     {
-      "id": "MCQ-REG-01157.mcq-explain-choices.v1",
+      "id": "MCQ-REG-01157.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $10,000. A rental loss first offsets passive income, and an owner who actively participates may then deduct up to $25,000 more against nonpassive income, an allowance that phases out between $100,000 and $150,000 of modified AGI.\n\n**$4,000.** This lets only the passive income absorb the loss, as if Lena's allowance were gone. The allowance shrinks by 50% of modified AGI over $100,000, so at $138,000 it falls by $19,000, not by all $25,000. She still has $6,000.\n\n**$6,000.** This is the allowance alone. It forgets that passive losses can always offset passive income, and Lena has $4,000 of it from the limited partnership. That income absorbs the first $4,000 of the rental loss before the allowance is needed.\n\n**$10,000.** This is the answer: $4,000 against passive income plus the $6,000 allowance against nonpassive income.\n\n**$18,000.** This applies the full $25,000 allowance with no phase-out, which would cover the whole loss. At $138,000 of modified AGI, the allowance is $25,000 - 50% × ($138,000 - $100,000) = $6,000.\n\n| Step | Amount |\n|---|---:|\n| Rental loss | $18,000 |\n| Absorbed by passive income | (4,000) |\n| Remaining passive loss | 14,000 |\n| Allowance after phase-out | (6,000) |\n| Suspended | $8,000 |\n\nThe $8,000 suspended loss carries forward until Lena has more passive income or sells the house.",
+      "text": "The answer is $10,000. A rental loss first offsets passive income. An active participant may then deduct up to $25,000 more, phased out above $100,000 of modified AGI.\n\n**$4,000.** This lets only the passive income absorb the loss. At $138,000 of modified AGI, the allowance falls by $19,000, not all $25,000.\n\n**$6,000.** This is the allowance alone. It misses the $4,000 of passive income.\n\n**$10,000.** This is the answer: $25,000 - 50% × ($138,000 - $100,000) = $6,000 of allowance, plus $4,000 of passive income.\n\n**$18,000.** This applies the full $25,000 allowance with no phase-out, which would cover the whole loss.",
       "followups": [
         "At what modified AGI would Lena's allowance disappear?",
         "What if Lena owned only 5% of the house?",
         "What happens to the $8,000 if she sells the house?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-01157.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-01157.mcq-explain-choices": 1,
+    "MCQ-REG-01157.mcq-explain-choices": 2,
     "MCQ-REG-01157.mcq-concept": 1,
     "MCQ-REG-01157.mcq-steps": 1
   }

@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00617.mcq-concept.v1",
+      "id": "MCQ-REG-00617.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the basis and holding period of gifted shares, set against the rule for inherited shares, the one it is most often mixed up with.\n\n| How the shares were acquired | Basis | Holding period |\n|---|---|---|\n| Gift | Generally the donor's basis | The donor's, tacked on |\n| Inherited | Fair market value at the date of death | Always long-term |\n\nThe logic of the gift rule: the gain that built up while the mother held the shares was never taxed, so it moves to Bea along with the shares. And because Bea's basis is the mother's, the mother's holding period comes with it.\n\nFor Bea, basis is $10,000 and the holding period runs from 2009. Her gain is $16,000 - $10,000 = $6,000, long-term, even though she herself held the shares only from June to August 2026. The shares were worth more than the mother's basis at the date of the gift, so no special loss rule applies, and the $14,000 value does not enter the computation.\n\nThe broker marked the shares noncovered and left the basis blank, and the draft treated the blank as zero, reporting $16,000 of short-term gain. Bea reports the sale on Form 8949 as a long-term sale with basis not reported to the IRS, entering the $10,000 basis herself. The correction cuts the gain by $10,000 and changes its character. See [Sales Reported on Form 1099-B](/reg/taxation-of-individuals/how-to-review-form-1040#sales-reported-on-form-1099-b).",
+      "text": "A gift generally keeps the donor's basis, and the donor's holding period tacks on. Inherited property instead takes its date-of-death value and is always long-term.\n\nThe gain that built up with the mother was never taxed, so it passes to Bea with the shares. The shares were worth more than the mother's basis at the gift, so no special loss rule applies, and the $14,000 value does not matter.\n\nThe broker left basis blank on these noncovered shares, so Bea enters it on Form 8949. See [Sales Reported on Form 1099-B](/reg/taxation-of-individuals/how-to-review-form-1040#sales-reported-on-form-1099-b).",
       "followups": [
         "What if the broker had reported a $14,000 basis?",
         "What if Bea had sold the shares for $9,000?",
         "Why is a blank basis never treated as zero?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00617.mcq-steps.v1",
+      "id": "MCQ-REG-00617.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Identify how Bea acquired the shares.** A gift from her mother in June 2026, with no gift tax paid.\n2. **Compare the gift-date value with the donor's basis.** $14,000 exceeds $10,000, so no special loss rule applies, and the general rule governs.\n3. **Find the basis.** The donor's basis: $10,000.\n4. **Compute the gain.** $16,000 - $10,000 = $6,000.\n5. **Find the holding period.** The mother's, from 2009, tacks on, so the gain is long-term.\n6. **Answer in the order asked.** $6,000; long-term.\n\nBea reports the sale on Form 8949 as long-term with basis not reported to the IRS, entering the $10,000 basis.\n\nOn the exam, compare the value at the date of the gift with the donor's basis first. When the value is higher, as here, the donor's basis and holding period carry over and the gift-date value drops out.",
+      "text": "1. **Identify the source.** A gift from her mother.\n2. **Check the gift-date value.** $14,000 exceeds the $10,000 basis, so the general rule applies.\n3. **Find the basis.** The donor's $10,000.\n4. **Compute the gain.** $16,000 - $10,000 = $6,000.\n5. **Set the holding period.** The mother's, from 2009, tacks on: long-term.\n\nThe answer is **$6,000; long-term**, reported on Form 8949.",
       "followups": [
         "How much does the correction reduce Bea's gain?",
         "What if the mother had owned the shares only since March 2026?",
         "Which Form 8949 box does Bea use?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-REG-00617.mcq-explain-choices": 1,
-    "MCQ-REG-00617.mcq-concept": 1,
-    "MCQ-REG-00617.mcq-steps": 1
+    "MCQ-REG-00617.mcq-concept": 2,
+    "MCQ-REG-00617.mcq-steps": 2
   }
 }

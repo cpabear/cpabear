@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00867.mcq-concept.v1",
+      "id": "MCQ-TCP-00867.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests the projected tax savings from a payroll contribution to an HSA, one of the blueprint's application tasks.\n\n**The idea.** Money that goes into an HSA or health FSA through the employer's cafeteria plan never shows up as taxable wages. It escapes income tax and the payroll taxes on wages. But payroll taxes have their own limits, so the saving depends on where the employee's wages sit.\n\n**The rule.** A cafeteria plan contribution is excluded from wages for income tax and FICA. Below the Social Security wage base ($184,500 for 2026), the payroll saving is the full 7.65%. Once wages exceed the wage base even after the reduction, the Social Security saving disappears, and a payroll reduction saves only the 1.45% Medicare tax, plus the 0.9% Additional Medicare Tax if wages are over its threshold ($200,000 for a single filer). A direct HSA contribution is deductible for AGI but saves no FICA.\n\n**Applied here.** Bailey's $4,000 saves 32% income tax, or $1,280. Wages of $246,000 after the reduction stay above both the wage base and the $200,000 threshold, so the payroll saving is 1.45% + 0.9% = 2.35%, or $94. The total is $1,374.\n\nSee [Retirement and Health Accounts](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#retirement-and-health-accounts).",
+      "text": "An HSA contribution made by salary reduction through a cafeteria plan is excluded from wages for income tax and FICA. A direct HSA contribution is deductible but saves no FICA.\n\nHow much payroll tax is saved depends on the wage level:\n\n- Social Security tax (6.2%) is saved only on wages below the $184,500 wage base.\n- Medicare tax (1.45%) is saved on all wages.\n- The 0.9% Additional Medicare Tax is saved on wages over $200,000 for a single filer.\n\nBailey's wages stay above both figures, so only the two Medicare taxes are saved. See [Retirement and Health Accounts](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#retirement-and-health-accounts).",
       "followups": [
         "What if Bailey's salary were $150,000 instead?",
         "Does a direct HSA contribution avoid FICA?",
         "Do employer HSA contributions count toward Bailey's limit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00867.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00867.mcq-explain-choices": 1,
-    "MCQ-TCP-00867.mcq-concept": 1,
+    "MCQ-TCP-00867.mcq-concept": 2,
     "MCQ-TCP-00867.mcq-steps": 1
   }
 }

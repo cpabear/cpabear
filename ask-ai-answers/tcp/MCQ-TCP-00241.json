@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00241.mcq-concept.v1",
+      "id": "MCQ-TCP-00241.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the United States taxes a foreign corporation with U.S. income. The method depends on how the income is connected to the United States.\n\n| Income | Base | Rate |\n|---|---|---|\n| Effectively connected income (ECI) from a U.S. trade or business | Net taxable income | 21% |\n| Branch profits tax | Dividend equivalent amount: effectively connected E&P after U.S. tax, minus any increase in U.S. net equity | 30%, unless a treaty reduces it |\n| FDAP income not connected with the business, such as dividends, interest, rents, and royalties | Gross amount, withheld by the U.S. payer | 30%, unless a treaty reduces it |\n\nThe branch profits tax is the idea worth understanding. A foreign parent with a U.S. subsidiary pays 30% withholding when the subsidiary pays it a dividend. A branch pays no dividends, so the branch profits tax treats the earnings the branch does not keep invested in the United States as if they had been sent home. Earnings it reinvests, shown as an increase in U.S. net equity, are not taxed yet.\n\nFor Kodiak AG:\n\n- ECI: 21% × $500,000 = $105,000.\n- Branch profits tax: 30% × ($395,000 - $195,000) = $60,000.\n- Dividends: 30% × $100,000 = $30,000.\n\nNo treaty reduces either 30% rate, so the total is $195,000. See [A Foreign Corporation With U.S. Operations](/tcp/entity-tax-compliance/c-corporations#a-foreign-corporation-with-us-operations).",
+      "text": "How a foreign corporation's U.S. income is taxed depends on its connection to a U.S. business:\n\n- **Effectively connected income** from a U.S. business: taxed at 21% on net income.\n- **Branch profits tax:** 30% of effectively connected E&P after tax, less any increase in U.S. net equity.\n- **Unconnected FDAP income,** such as dividends: 30% of the gross amount.\n\nA foreign parent with a U.S. subsidiary pays 30% withholding when the subsidiary pays a dividend. A branch pays none, so the branch profits tax treats earnings not left invested in the United States as sent home. Reinvested earnings, shown by higher U.S. net equity, are not taxed yet.\n\nKodiak has all three kinds of tax, with no treaty to lower the 30% rates. See [A Foreign Corporation With U.S. Operations](/tcp/entity-tax-compliance/c-corporations#a-foreign-corporation-with-us-operations).",
       "followups": [
         "How would a U.S. subsidiary's dividend be taxed instead?",
         "What makes income effectively connected?",
         "Can a treaty keep business profits from U.S. tax?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00241.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00241.mcq-explain-choices": 1,
-    "MCQ-TCP-00241.mcq-concept": 1,
+    "MCQ-TCP-00241.mcq-concept": 2,
     "MCQ-TCP-00241.mcq-steps": 1
   }
 }

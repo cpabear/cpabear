@@ -3,33 +3,33 @@
   "hash": "a8bbaee251f3",
   "answers": [
     {
-      "id": "MCQ-AUD-00813.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00813.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to obtain an updated response from counsel dated close to March 8. The inquiry of legal counsel is timed to support the subsequent events period, so its response should be dated close to the report date.\n\n**Obtain an updated response from counsel dated close to March 8.** This is the answer. Counsel's letter speaks only through January 25, Year 2. From January 25 to March 8 is about six weeks, in which either of the two pending lawsuits could settle, be decided, or change in ways that affect the Year 1 statements. An update dated close to March 8 closes that gap.\n\n**Rely on the January 25 letter, since it covers the year-end balances.** The search for subsequent events runs to the report date, not just to the year-end balances. A settlement of either lawsuit in February, for example, could be a recognized subsequent event that changes the year-end accrual, and the January letter would not show it.\n\n**Ask counsel to make its response effective as of December 31, Year 1.** This moves the response in the wrong direction. A year-end response would miss everything after the balance sheet date, which is exactly the period the auditor is searching.\n\n**Use management's representation on litigation in place of an update.** Written representations support other evidence but do not replace it. Counsel's response is separate, independent evidence about the lawsuits, and it needs to be current. Management's representation letter, which is dated as of the report date, does not stand in for it.",
+      "text": "The answer is to obtain an updated response from counsel dated close to March 8. Counsel's response should be dated close to the report date.\n\n**Obtain an updated response from counsel dated close to March 8.** This is the answer. The January 25 letter stops about six weeks short. Either lawsuit could have changed in that time.\n\n**Rely on the January 25 letter, since it covers the year-end balances.** The search for subsequent events runs to the report date. A February settlement could change the year-end accrual.\n\n**Ask counsel to make its response effective as of December 31, Year 1.** This moves the wrong way. It would miss everything after year-end, the period being searched.\n\n**Use management's representation on litigation in place of an update.** Representations support other evidence but do not replace it. Counsel's response is separate, independent evidence that must be current.",
       "followups": [
         "What if a lawsuit settled between January 25 and March 8?",
         "How is the representation letter dated?",
         "What if the report is later redated to a new date?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00813.mcq-concept.v1",
+      "id": "MCQ-AUD-00813.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how two procedures outside the core subsequent events list are timed. The auditor's search for subsequent events covers the period from the balance sheet date through the report date. Most of the procedures for that search are inquiries and reading: asking management what has happened, reading minutes, and reading the latest interim statements. Two other procedures are timed to support the same period:\n\n| Procedure | Dated |\n|---|---|\n| Inquiry of the entity's legal counsel about litigation, claims, and assessments | Close to the report date |\n| Management's written representations, including that all subsequent events requiring adjustment or disclosure have been reflected | As of the report date |\n\nThe reason is the same for both. Lawsuits develop: a case can settle or be decided after year-end, and a settlement of a lawsuit over an event before year-end is a recognized subsequent event that changes the year-end accrual. A legal letter that stops weeks before the report date leaves those developments uncovered.\n\nFor Polar, counsel's letter is dated January 25, Year 2, and the report will be dated March 8, about six weeks later. The two pending lawsuits could have moved in that time. Management's representation letter covers litigation, but representations support other evidence rather than replace it. So the auditor obtains an updated response from counsel dated close to March 8.",
+      "text": "The search for subsequent events covers the period from the balance sheet date to the report date. Two related procedures are timed to support it:\n\n| Procedure | Dated |\n|---|---|\n| Inquiry of the entity's legal counsel about litigation, claims, and assessments | Close to the report date |\n| Management's written representations, including that all subsequent events requiring adjustment or disclosure have been reflected | As of the report date |\n\nLawsuits develop. A settlement after year-end over an earlier event is a recognized subsequent event that changes the year-end accrual. A legal letter that stops weeks early misses such developments.\n\nCounsel's January 25 letter is about six weeks before the March 8 report date. Management's representations cannot fill the gap, so the auditor obtains an update.",
       "followups": [
         "Why doesn't the representation letter replace counsel's update?",
         "Which procedures are on the core subsequent events list?",
         "Can a lawsuit settlement change the year-end accrual?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00813.mcq-explain-choices": 1,
-    "MCQ-AUD-00813.mcq-concept": 1,
+    "MCQ-AUD-00813.mcq-explain-choices": 2,
+    "MCQ-AUD-00813.mcq-concept": 2,
     "MCQ-AUD-00813.mcq-remember": 1
   }
 }

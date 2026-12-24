@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01238.mcq-concept.v1",
+      "id": "MCQ-BAR-01238.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This review question combines two rules: how a budget with transfers is recorded, and how an amendment is recorded for its net change.\n\nThe idea: Budgetary Fund Balance always holds the planned surplus or deficit. The original budget sets it, and each amendment adjusts it by the change in the plan. So the balance after the amendment equals the planned surplus of the final budget.\n\nThe rule: expected inflows (estimated revenues and estimated other financing sources) are debits, authorized outflows (appropriations and estimated other financing uses) are credits, and Budgetary Fund Balance is the balancing figure:\n\n$$\\text{Budgetary Fund Balance} = (\\text{Estimated Revenues} + \\text{Estimated OFS}) - (\\text{Appropriations} + \\text{Estimated OFU})$$\n\nEach amendment is recorded for its net change only.\n\n| | Original | Amendment | Final |\n|---|--:|--:|--:|\n| Estimated revenues | $9,000,000 | $300,000 | $9,300,000 |\n| Estimated transfer in | 0 | 100,000 | 100,000 |\n| Appropriations | 8,600,000 | 450,000 | 9,050,000 |\n| Estimated transfer out | 200,000 | 0 | 200,000 |\n| Planned surplus (Budgetary Fund Balance) | $200,000 | ($50,000) | $150,000 |\n\nCheck with the final budget: ($9,300,000 + $100,000) - ($9,050,000 + $200,000) = $150,000. The balance is a $150,000 credit. See [Budget Amendments and the Final Budget](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#budget-amendments-and-the-final-budget).",
+      "text": "Budgetary Fund Balance holds the planned surplus or deficit. Expected inflows (estimated revenues and other financing sources) are debits. Authorized outflows (appropriations and other financing uses) are credits.\n\nAn amendment records only the net change. So the balance always equals the planned result of the final budget.\n\nFor Polar, the final plan has a $150,000 surplus. See [Budget Amendments and the Final Budget](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#budget-amendments-and-the-final-budget).",
       "followups": [
         "Where are the original and final budgets reported?",
         "What if the amendment had cut estimated revenues?",
         "Does the planned surplus change reported fund balance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01238.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01238.mcq-explain-choices": 1,
-    "MCQ-BAR-01238.mcq-concept": 1,
+    "MCQ-BAR-01238.mcq-concept": 2,
     "MCQ-BAR-01238.mcq-steps": 1
   }
 }

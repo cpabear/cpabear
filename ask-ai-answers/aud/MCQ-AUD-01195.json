@@ -3,33 +3,33 @@
   "hash": "e29191e6f705",
   "answers": [
     {
-      "id": "MCQ-AUD-01195.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01195.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to decline the review and offer an examination or agreed-upon procedures. A forecast may be examined, compiled, or the subject of agreed-upon procedures, but it may not be reviewed, so no report on a forecast can give the negative assurance Bear asks for.\n\n**Perform the review under the SSAEs and give the requested conclusion.** The SSAEs permit reviews of many subject matters under AT-C 210, but not of prospective financial information such as a forecast. The \"not aware of any material modifications\" wording is not available for a forecast.\n\n**Perform a review under the SSARSs, since the forecast contains financial statements.** The SSARS review section, AR-C 90, governs reviews of historical financial statements. A forecast is prospective, and the standards permit no review of it under either set.\n\n**Perform the review, adding the caveat that results usually differ.** The caveat, \"There will usually be differences between the forecasted and actual results ...,\" belongs in an examination report on a forecast. Adding it to a review report cannot make a review of a forecast permissible.\n\n**Decline the review and offer an examination or agreed-upon procedures.** This is the answer. Honeycomb & Hollow can examine the forecast and give an opinion that it is presented in accordance with the AICPA's guidelines and that its assumptions provide a reasonable basis, with the caveat. Or it can perform agreed-upon procedures and report findings, which give no assurance. A compilation of the forecast is also possible, again with no assurance.\n\nBear's wish to pay less than an examination costs explains why it asked for a review. Cost does not change which engagements the standards permit.",
+      "text": "The answer is to decline the review and offer an examination or agreed-upon procedures. A forecast may be examined, compiled, or have agreed-upon procedures applied, but not reviewed.\n\n**Perform the review under the SSAEs and give the requested conclusion.** AT-C 210 allows reviews of many subjects, but not of a forecast.\n\n**Perform a review under the SSARSs, since the forecast contains financial statements.** AR-C 90 covers historical financial statements only, and a forecast is prospective.\n\n**Perform the review, adding the caveat that results usually differ.** That caveat belongs in an examination report. It cannot make a review allowed.\n\n**Decline the review and offer an examination or agreed-upon procedures.** This is the answer. An examination gives an opinion. Agreed-upon procedures give findings without assurance.",
       "followups": [
         "What would an examination opinion on the forecast say?",
         "Can a projection be examined like a forecast?",
         "What other subject matters can't be reviewed under the SSAEs?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01195.mcq-concept.v1",
+      "id": "MCQ-AUD-01195.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests which engagements are allowed on a forecast. A forecast is a set of management's expectations about events that have not happened yet. The standards allow several engagements on one, but not a review.\n\nThe rule, as the chapter states it: a forecast may be examined, compiled, or the subject of agreed-upon procedures, but it may not be reviewed, so no report on a forecast ever says \"we are not aware of any material modifications.\"\n\n| Engagement on a forecast | Allowed? | What the report gives |\n|---|---|---|\n| Examination (AT-C 305 with AT-C 205) | Yes | An opinion on the presentation and on whether the assumptions provide a reasonable basis, with a caveat that results usually differ |\n| Agreed-upon procedures | Yes | Findings, no assurance |\n| Compilation | Yes | No assurance |\n| Review | No | Not available |\n\nBear wants limited assurance in the review's words. That engagement does not exist for a forecast, under the SSAEs or the SSARSs. So Honeycomb & Hollow declines the review and offers what is available: an examination if Bear wants assurance, or agreed-upon procedures if findings will do. See [Examination Report on a Forecast](/aud/attestation-and-review-engagements/sample-accountant-reports#examination-report-on-a-forecast).",
+      "text": "A forecast is management's expectation about events that have not happened. The standards allow several engagements on it, but not a review.\n\n| Engagement on a forecast | Allowed? | What the report gives |\n|---|---|---|\n| Examination (AT-C 305 with AT-C 205) | Yes | An opinion on the presentation and on whether the assumptions provide a reasonable basis, with a caveat that results usually differ |\n| Agreed-upon procedures | Yes | Findings, no assurance |\n| Compilation | Yes | No assurance |\n| Review | No | Not available |\n\nBear wants limited assurance in a review's words, which does not exist for a forecast. So the firm offers an examination for assurance, or agreed-upon procedures if findings will do. See [Examination Report on a Forecast](/aud/attestation-and-review-engagements/sample-accountant-reports#examination-report-on-a-forecast).",
       "followups": [
         "What caveat does a forecast examination report include?",
         "Can the firm update a forecast report for later events?",
         "Who may use a projection rather than a forecast?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01195.mcq-explain-choices": 1,
-    "MCQ-AUD-01195.mcq-concept": 1,
+    "MCQ-AUD-01195.mcq-explain-choices": 2,
+    "MCQ-AUD-01195.mcq-concept": 2,
     "MCQ-AUD-01195.mcq-remember": 1
   }
 }

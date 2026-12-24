@@ -3,33 +3,33 @@
   "hash": "9a08a4444194",
   "answers": [
     {
-      "id": "MCQ-REG-00377.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00377.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the half-year convention for both assets. Once the warehouse is left out and the computers count net of the $60,000 Section 179 expense, the fourth quarter holds $80,000 of $230,000 of basis, about 35%, which is not more than 40%.\n\n**The mid-month convention for both assets.** The mid-month convention is only for residential rental and nonresidential real property. The warehouse uses it. Machinery and computers are personal property, which uses the half-year or the mid-quarter convention.\n\n**The mid-quarter convention for both assets.** This is the result if either item that belongs outside the test is counted. Counting the computers at their full $140,000, ignoring the Section 179 expense, gives $140,000 ÷ $290,000 = 48%. Counting the warehouse gives ($800,000 + $80,000) ÷ $1,030,000 = 85%. Both are wrong: amounts expensed under Section 179 are left out of the test, and so is nonresidential real property.\n\n**The mid-quarter convention for the computers only.** The mid-quarter convention is not chosen asset by asset. When it applies, it applies to all property placed in service during the year other than residential rental and nonresidential real property, including the first-quarter machinery. In any case, the 40% test is not met here.\n\n**The half-year convention for both assets.** This is the answer. The test counts the machinery at $150,000 and the computers at $140,000 - $60,000 = $80,000, for a total of $230,000. The fourth quarter holds $80,000 ÷ $230,000 = 34.8%, which is not more than 40%, so the half-year convention applies to both. Grizzly's election out of bonus depreciation does not affect the test, which measures basis before bonus depreciation anyway.\n\nThe Section 179 election is what decides the convention here. Expensing part of the fourth-quarter computers, rather than the first-quarter machinery, kept the fourth quarter under 40%.",
+      "text": "The answer is the half-year convention for both assets. Without the warehouse, and with computers net of Section 179, the fourth quarter holds $80,000 of $230,000, about 35%.\n\n**The mid-month convention for both assets.** Mid-month is only for buildings, not machinery and computers.\n\n**The mid-quarter convention for both assets.** This counts something that stays out: the $60,000 expensed under Section 179 (48%), or the warehouse (85%).\n\n**The mid-quarter convention for the computers only.** The convention is not chosen asset by asset. When mid-quarter applies, it covers all personal property.\n\n**The half-year convention for both assets.** This is the answer: $80,000 ÷ $230,000 = 34.8%, not over 40%. The election out of bonus does not affect the test.",
       "followups": [
         "What if Grizzly had expensed $60,000 of the machinery instead?",
         "How is the warehouse depreciated in its first year?",
         "Does exactly 40% in the fourth quarter trigger mid-quarter?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00377.mcq-concept.v2",
+      "id": "MCQ-REG-00377.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests the 40% test for the mid-quarter convention, and in particular which property is left out of it and how basis is measured.\n\nPersonal property normally uses the half-year convention. The mid-quarter convention replaces it if more than 40% of the year's depreciable basis was placed in service in the fourth quarter, and when it applies, it covers all property placed in service that year other than residential rental and nonresidential real property. Buildings never enter the test; they always use the mid-month convention.\n\nHow the test measures basis:\n\n- **Leave out** residential rental and nonresidential real property, land, intangibles, and assets from earlier years.\n- **Subtract** any Section 179 expense and any personal-use portion.\n- **Do not subtract** bonus depreciation.\n\n| Grizzly's additions | Quarter | Counts in the test at |\n|---|---|---:|\n| Machinery (7-year) | First | $150,000 |\n| Computers (5-year), after $60,000 of Section 179 | Fourth | $80,000 |\n| Warehouse building | Fourth | Left out |\n| **Total** | | **$230,000** |\n\nThe fourth quarter holds $80,000 ÷ $230,000 = 34.8%. That is not more than 40%, so the machinery and the computers both use the half-year convention, and the warehouse uses the mid-month convention. The answer is the half-year convention for both assets. See [Solution](/reg/property-transactions/reviewing-a-depreciation-schedule#solution).",
+      "text": "The mid-quarter convention replaces half-year if more than 40% of the year's depreciable basis was placed in service in the fourth quarter. It then covers all property except residential rental and nonresidential real property, which always use mid-month.\n\nTo measure basis, leave out those buildings, land, intangibles, and earlier years' assets. Subtract Section 179 and personal use, but not bonus.\n\nSo Grizzly counts $150,000 of machinery and $80,000 of computers, for 34.8% in the fourth quarter.\n\nSee [Solution](/reg/property-transactions/reviewing-a-depreciation-schedule#solution).",
       "followups": [
         "Why does the warehouse use the mid-month convention?",
         "Can Section 179 be elected for part of an asset's cost?",
         "How would 50% personal use of the computers change things?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00377.mcq-explain-choices": 2,
-    "MCQ-REG-00377.mcq-concept": 2,
+    "MCQ-REG-00377.mcq-explain-choices": 3,
+    "MCQ-REG-00377.mcq-concept": 3,
     "MCQ-REG-00377.mcq-remember": 2
   }
 }

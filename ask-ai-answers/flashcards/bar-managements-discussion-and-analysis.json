@@ -265,9 +265,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-managements-discussion-and-analysis.currently-known-fact-vs-forecast.card-matters.v1",
+          "id": "bar-managements-discussion-and-analysis.currently-known-fact-vs-forecast.card-matters.v2",
           "preset": "card-matters",
-          "text": "Officials have every reason to be hopeful in print, often in the year before an election. If MD&A allowed forecasts, \"we expect strong growth\" could cover up a budget that does not balance, and bond buyers would be lending on the strength of a guess.\n\nThe rule cuts the other way as well. A city that already knows about a large blow, such as the closing of its biggest employer, cannot stay silent by saying that the future is uncertain. The closing has been announced, so it is a fact, and lenders and residents are entitled to hear what it is expected to do to the tax base.",
+          "text": "If forecasts were allowed, hopeful talk about growth could cover a weak budget and mislead bond buyers. But a government cannot hide behind uncertainty either. If its biggest employer has announced a closing, that is a known fact, and MD&A should describe the expected effect on the tax base.",
           "followups": [
             "What other limits apply to MD&A content?",
             "As of what date must management know the fact?",
@@ -280,7 +280,7 @@
       "versions": {
         "bar-managements-discussion-and-analysis.currently-known-fact-vs-forecast.card-plain": 1,
         "bar-managements-discussion-and-analysis.currently-known-fact-vs-forecast.card-example": 1,
-        "bar-managements-discussion-and-analysis.currently-known-fact-vs-forecast.card-matters": 1
+        "bar-managements-discussion-and-analysis.currently-known-fact-vs-forecast.card-matters": 2
       }
     }
   ]

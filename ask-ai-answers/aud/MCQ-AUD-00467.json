@@ -3,33 +3,33 @@
   "hash": "dc8c256c379c",
   "answers": [
     {
-      "id": "MCQ-AUD-00467.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00467.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the schedule of accrued liabilities that Grizzly's staff prepared from its ERP system. It is the only item that management produced, so it has low independence from management and is reliable only to the extent the auditor tests it or relies on effective controls.\n\n**A schedule of accrued liabilities that Grizzly's staff prepared from its ERP system.** This is the answer. Management controls the system and prepared the schedule, so the auditor tests it: for example, by reconciling it to the ledger, agreeing items to source documents, and relying on tested IT general controls over the ERP system.\n\n**A bank confirmation that the auditor sent and received directly.** The bank is independent of Grizzly, and the response came straight to the auditor without passing through Grizzly's hands. It needs much less testing.\n\n**A credit report on a major customer that the auditor obtained from a credit agency.** A credit agency is independent of Grizzly, and the auditor obtained the report directly. Management did not produce it, so it needs much less testing than Grizzly's own information.\n\n**Closing prices for Grizzly's equity securities that the auditor obtained from the exchange.** An exchange is an authoritative, independent source, the closing price is an observed fact rather than a model's output, and the auditor got it directly. Little testing is needed.\n\nThe three wrong choices share two features: an independent source, and a route straight to the auditor. The schedule has neither.",
+      "text": "The answer is the schedule of accrued liabilities that Grizzly's staff prepared from its ERP system. It is the only item management produced, so it has the least independence.\n\n**A schedule of accrued liabilities that Grizzly's staff prepared from its ERP system.** This is the answer. The auditor tests it, for example by reconciling it to the ledger, agreeing items to documents, and testing IT general controls.\n\n**A bank confirmation that the auditor sent and received directly.** The bank is independent, and the reply came straight to the auditor.\n\n**A credit report on a major customer that the auditor obtained from a credit agency.** An independent agency supplied it directly to the auditor.\n\n**Closing prices for Grizzly's equity securities that the auditor obtained from the exchange.** An exchange is authoritative, its prices are observed, and the auditor got them directly.",
       "followups": [
         "How do effective ITGCs reduce testing of the schedule?",
         "When does external information need more evaluation?",
         "What if Grizzly had handed over the bank statement instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00467.mcq-concept.v1",
+      "id": "MCQ-AUD-00467.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the **source** of data affects how much testing it needs.\n\nThe idea in plain English: data that management produces from its own systems could be wrong, or shaped, without anyone outside noticing, so the auditor has to test it. Data that an independent party produces and sends straight to the auditor has no such exposure, so it needs much less.\n\n| Factor | Internal source | External source |\n|---|---|---|\n| Examples | General ledger extracts, subledger reports, management-prepared schedules | Bank statements, confirmations, market price feeds, credit agency reports |\n| Independence from management | Low | High |\n| General reliability | Lower, unless supported by effective controls | Higher |\n| Typical procedures | Test IT general controls, reconcile to control totals, agree samples to source documents | Consider the source's reputation, check for interception or alteration, obtain it directly where possible |\n\nApplied to Grizzly's four items:\n\n- The accrued liabilities schedule is internal: Grizzly's staff prepared it from Grizzly's ERP system.\n- The bank confirmation, the credit report, and the exchange's closing prices are external, and the auditor obtained each one directly.\n\nSo the schedule of accrued liabilities needs the most testing before the auditor relies on it. See [Internal vs. External Sources](/aud/audit-evidence-and-procedures/reliability-of-data-and-information#internal-vs-external-sources).",
+      "text": "The source of data affects how much testing it needs. Management could get internal data wrong or shape it without outsiders noticing. So it is less reliable unless effective controls support it. Data an independent party sends straight to the auditor carries much less risk.\n\nTypical work on internal data includes testing IT general controls, reconciling to control totals, and agreeing samples to source documents. For external data, the auditor considers the source's reputation and checks for interception or alteration.\n\nGrizzly's schedule is internal. The confirmation, credit report, and exchange prices are external. See [Internal vs. External Sources](/aud/audit-evidence-and-procedures/reliability-of-data-and-information#internal-vs-external-sources).",
       "followups": [
         "Is all external information reliable just because it is external?",
         "How would the auditor reconcile the schedule to control totals?",
         "Why does obtaining evidence directly matter so much?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00467.mcq-explain-choices": 1,
-    "MCQ-AUD-00467.mcq-concept": 1,
+    "MCQ-AUD-00467.mcq-explain-choices": 2,
+    "MCQ-AUD-00467.mcq-concept": 2,
     "MCQ-AUD-00467.mcq-remember": 1
   }
 }

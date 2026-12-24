@@ -3,33 +3,33 @@
   "hash": "78e472aaf13e",
   "answers": [
     {
-      "id": "MCQ-ISC-00374.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00374.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is accuracy; rectification. Sun Bear knew her address had changed and did not update its records, which fails the accuracy principle, and the right to rectification is her tool to make it correct the record.\n\n**Accuracy; rectification.** This is the answer. The accuracy principle in Article 5(1) requires personal data to be accurate and kept up to date, with inaccurate data corrected or erased without delay. Three months after she told Sun Bear her new address, its records still show the old one. The right to rectification lets her require Sun Bear to correct inaccurate personal data about her.\n\n**Accuracy; erasure.** The principle is right, but erasure would delete her data. She still wants to receive invoices; she wants her address corrected, which is rectification.\n\n**Data minimization; rectification.** The right is right, but the principle is not. Data minimization limits collection to what is adequate, relevant, and limited to the purpose. Sun Bear collected only the address it needs to send invoices. The problem is that the address is out of date, not that too much was collected.\n\n**Storage limitation; restriction of processing.** Both halves miss. Sun Bear's rule of deleting customer records two years after an account closes is a sound storage limitation practice, and her account is open anyway. Restriction pauses processing, for example while accuracy is disputed; it does not correct the record.\n\nThe facts that Sun Bear collected the address only for invoices and deletes records two years after closure are there to distract. They show that minimization and storage limitation are met, which leaves accuracy as the failure.",
+      "text": "The answer is accuracy; rectification. Sun Bear knew her address had changed but did not update it, and rectification lets her require the correction.\n\n**Accuracy; rectification.** This is the answer. Article 5(1) requires personal data to be accurate and kept up to date. The right to rectification lets her make Sun Bear correct inaccurate data about her.\n\n**Accuracy; erasure.** The principle is right, but erasure would delete her data. She wants her address corrected, not removed.\n\n**Data minimization; rectification.** The right is correct, but minimization limits how much is collected. Sun Bear collected only the address it needs for invoices.\n\n**Storage limitation; restriction of processing.** Deleting records two years after an account closes is sound storage limitation. Restriction only pauses processing; it does not correct anything.",
       "followups": [
         "How quickly must Sun Bear correct her address?",
         "When would the right to restriction help her?",
         "Does the accuracy principle apply without her asking?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00374.mcq-concept.v1",
+      "id": "MCQ-ISC-00374.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the difference between a GDPR principle, which is a duty the controller always carries, and a data subject right, which is a tool the individual can use to enforce it.\n\nThe **accuracy** principle in Article 5(1) requires personal data to be accurate and kept up to date, and inaccurate data to be corrected or erased without delay. The controller owes this whether or not anyone complains. The **right to rectification** gives the data subject a way to require the correction herself.\n\nTwo pairs show the pattern:\n\n| Principle (the controller's duty) | Right (the data subject's tool) |\n|---|---|\n| Accuracy: keep data correct and up to date | Rectification: require correction of inaccurate data |\n| Storage limitation: keep identifiable data no longer than needed | Erasure: require deletion, for example when data is no longer needed |\n\nSun Bear collected the address only to send invoices, which satisfies data minimization, and it deletes records two years after an account closes, which satisfies storage limitation. But it kept mailing invoices to an address the customer had told it was out of date. That is a failure of accuracy, and the right that lets her require the fix is rectification. Erasure would delete data she wants kept, and restriction would only pause processing.\n\nSo the answer is accuracy; rectification. See [Principles of Processing](/isc/regulations-standards-and-frameworks/#principles-of-processing).",
+      "text": "A GDPR **principle** is a duty the controller always carries. A **right** is a tool the individual uses to enforce it. Accuracy requires data to be accurate and up to date, with inaccurate data corrected or erased without delay.\n\n| Principle (controller's duty) | Right (individual's tool) |\n|---|---|\n| Accuracy: keep data correct | Rectification: require correction |\n| Storage limitation: keep data no longer than needed | Erasure: require deletion |\n\nSun Bear kept mailing invoices to an outdated address, which fails accuracy. The matching right is rectification. See [Principles of Processing](/isc/regulations-standards-and-frameworks/#principles-of-processing).",
       "followups": [
         "What does the right to restriction do?",
         "How long does Sun Bear have to answer her request?",
         "Which principle does Sun Bear's two-year deletion rule serve?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00374.mcq-explain-choices": 1,
-    "MCQ-ISC-00374.mcq-concept": 1,
+    "MCQ-ISC-00374.mcq-explain-choices": 2,
+    "MCQ-ISC-00374.mcq-concept": 2,
     "MCQ-ISC-00374.mcq-remember": 1
   }
 }

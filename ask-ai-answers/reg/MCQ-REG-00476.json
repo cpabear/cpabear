@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00476.mcq-concept.v1",
+      "id": "MCQ-REG-00476.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the limit on qualified residence interest. Interest on personal borrowing is generally not deductible, but the Code makes an exception for debt that buys a home. The exception is capped, and it covers only debt that buys or improves the home securing it.\n\nThe rule has two parts:\n\n- **What qualifies.** Acquisition indebtedness: debt secured by a qualified residence (the main home and one other home) and incurred to buy, build, or substantially improve that residence. A home equity loan qualifies only if its proceeds are used that way.\n- **How much.** Interest on up to $750,000 of acquisition debt ($375,000 MFS) incurred after December 15, 2017. Debt incurred on or before that date keeps the $1,000,000 limit. When the debt exceeds the limit, the deductible interest is interest × ($750,000 ÷ average balance of the debt).\n\n| Debt | Acquisition debt? | Deductible interest |\n|---|---|---:|\n| 2022 mortgage, $1,200,000 average balance | Yes, but over the limit | $60,000 × 750/1,200 = $37,500 |\n| $50,000 home equity loan used for a car | No | $0 |\n\nBeing secured by the home is not enough for the home equity loan: its proceeds bought a car, so its $3,000 is nondeductible personal interest. That leaves $37,500. See [Qualified Residence Interest](/reg/taxation-of-individuals/adjustments-and-deductions#qualified-residence-interest).",
+      "text": "Interest on personal debt is generally not deductible. The exception is acquisition debt: debt secured by a main or second home and used to buy, build, or substantially improve that home.\n\nInterest counts on up to $750,000 of such debt ($375,000 MFS) incurred after December 15, 2017; older debt has a $1,000,000 limit. Over the limit, multiply interest by $750,000 ÷ average balance.\n\nThe mortgage qualifies: $60,000 × $750,000 ÷ $1,200,000 = $37,500. The home equity loan bought a car, so its interest does not count. See [Qualified Residence Interest](/reg/taxation-of-individuals/adjustments-and-deductions#qualified-residence-interest).",
       "followups": [
         "How are points on the mortgage deducted?",
         "Are mortgage insurance premiums deductible as interest?",
         "What makes a car loan eligible for its own deduction?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00476.mcq-steps.v1",
+      "id": "MCQ-REG-00476.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Classify each debt.** The 2022 mortgage bought the main home and is secured by it: acquisition debt. The home equity loan bought a car: not acquisition debt, so its $3,000 of interest is personal interest and drops out.\n2. **Find the limit.** The mortgage was incurred after December 15, 2017, so the limit is $750,000 of debt.\n3. **Compare the balance with the limit.** The average balance of $1,200,000 exceeds $750,000, so only part of the interest is deductible.\n4. **Compute the deductible fraction.** $750,000 ÷ $1,200,000 = 62.5%.\n5. **Apply it to the interest.** $60,000 × 62.5% = $37,500.\n\nThe answer is $37,500. On the exam, check the date the debt was incurred before choosing between the $750,000 and $1,000,000 limits, and put the average balance of the debt in the fraction.",
+      "text": "1. **Classify each debt.** The mortgage is acquisition debt. The home equity loan bought a car, so it is not, and its $3,000 drops out.\n2. **Find the limit:** $750,000, since the mortgage is after December 15, 2017.\n3. **Compare:** $1,200,000 exceeds it.\n4. **Find the fraction:** $750,000 ÷ $1,200,000 = 62.5%.\n5. **Apply it:** $60,000 × 62.5% = **$37,500**.",
       "followups": [
         "What if the average balance were $900,000?",
         "Would interest on a vacation home mortgage count too?",
         "What would the limit be if they filed separately?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-REG-00476.mcq-explain-choices": 1,
-    "MCQ-REG-00476.mcq-concept": 1,
-    "MCQ-REG-00476.mcq-steps": 1
+    "MCQ-REG-00476.mcq-concept": 2,
+    "MCQ-REG-00476.mcq-steps": 2
   }
 }

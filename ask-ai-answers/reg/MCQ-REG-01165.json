@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-01165.mcq-concept.v1",
+      "id": "MCQ-REG-01165.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests how an individual uses a net operating loss carryforward, and where one can come from. The idea is that a business loss too large to use in one year is not wasted; it moves to later years. For losses arising after 2017, though, the law spreads its use out, so it can never wipe out a later year's income entirely.\n\nThe rule: an individual has an NOL when business deductions exceed income, and a loss disallowed by the excess business loss limit also becomes part of the NOL carryforward. For losses arising in tax years beginning after 2017, there is generally no carryback (farming losses are a limited exception), the carryforward is indefinite, and the NOL deduction cannot exceed 80% of taxable income computed before the NOL deduction. NOLs from tax years beginning before 2018 are not subject to the 80% limit and are used first.\n\nApplied to Lu: the $40,000 disallowed in 2025 is an NOL carryforward to 2026. Lu's taxable income before the NOL deduction is $45,000, so the deduction is limited to 80% × $45,000 = $36,000. Lu's 2026 taxable income is $9,000, and the other $4,000 carries forward to 2027.\n\nThe chapter's table of NOL rules is in [Net Operating Losses for Individuals](/reg/taxation-of-individuals/loss-limitations#net-operating-losses-for-individuals).",
+      "text": "A disallowed excess business loss becomes part of the taxpayer's NOL carryforward. For losses arising after 2017, there is generally no carryback (farming losses are an exception), the carryforward is indefinite, and the deduction is limited to 80% of taxable income before it. Older NOLs have no such limit and are used first.\n\nLu's disallowed loss carries into 2026 and is capped at 80% of taxable income. The rest carries forward. See [Net Operating Losses for Individuals](/reg/taxation-of-individuals/loss-limitations#net-operating-losses-for-individuals).",
       "followups": [
         "Why can't Lu deduct the whole $40,000 in 2026?",
         "Does the standard deduction create an NOL?",
         "How are older NOLs combined with newer ones?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-01165.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-01165.mcq-explain-choices": 1,
-    "MCQ-REG-01165.mcq-concept": 1,
+    "MCQ-REG-01165.mcq-concept": 2,
     "MCQ-REG-01165.mcq-steps": 1
   }
 }

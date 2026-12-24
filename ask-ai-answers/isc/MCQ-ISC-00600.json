@@ -3,33 +3,33 @@
   "hash": "005b41f85527",
   "answers": [
     {
-      "id": "MCQ-ISC-00600.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00600.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is incident commander; response team lead. The first person decides on escalation and resources, which is the incident commander's authority, and the second directs the analysts' hands-on work, which is the response team lead's job.\n\n**Executive management; incident commander.** Executives receive briefings and make major business decisions, such as shutting down a business system. Raising severity and calling in more staff or a forensic firm are decisions about escalation and resources, which belong to the incident commander. And the commander holds overall authority rather than directing the technical work.\n\n**Response team lead; incident commander.** This reverses the two roles. The incident commander holds overall authority and decides on escalation and resources; the response team lead directs the technical work.\n\n**Incident commander; response team lead.** This is the answer. The commander decides whether to raise the severity and whether to bring in more staff and an outside forensic firm. The team lead directs the analysts as they isolate the affected servers.\n\n**Incident commander; security and IT analysts.** The first half is right. But the analysts are the ones doing the hands-on work of investigating, containing, eradicating, and recovering; the stem describes someone who directs that work. That person is the response team lead.\n\nThe stem's verbs sort the roles: \"decides\" on severity and resources points to the commander, and \"directs\" the hands-on work points to the team lead.",
+      "text": "The answer is incident commander; response team lead. The commander decides on escalation and resources, and the team lead directs the technical work.\n\n**Executive management; incident commander.** Executives receive briefings and make major business decisions, such as shutting down a business system. Raising severity and bringing in staff or a forensic firm belong to the incident commander. The commander does not direct the hands-on work.\n\n**Response team lead; incident commander.** This reverses the two roles. The commander holds overall authority, and the team lead directs the technical work.\n\n**Incident commander; response team lead.** This is the answer. The commander decides whether to raise the severity and bring in more staff and an outside firm. The team lead directs the analysts as they isolate the servers.\n\n**Incident commander; security and IT analysts.** The first half is right. But analysts do the hands-on work of investigating, containing, eradicating, and recovering. The person who directs that work is the response team lead.",
       "followups": [
         "Which role would decide to shut down the servers?",
         "When does legal counsel join a ransomware response?",
         "What do the security and IT analysts do?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00600.mcq-concept.v1",
+      "id": "MCQ-ISC-00600.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a typical incident response plan separates authority from technical direction.\n\nDuring an incident, two kinds of decisions are needed at once: how big the response should be, and how the technical work should be done. A typical plan gives them to different people, so the person managing the whole incident is not also running every keyboard:\n\n| Role | Responsibilities |\n|---|---|\n| Incident commander | Overall authority; decides on escalation and resources |\n| Response team lead | Directs the hands-on technical response |\n| Security and IT analysts | Investigate, contain, eradicate, and recover |\n| Executive management | Receives briefings; makes major business decisions, such as shutting down a business system |\n\nLegal counsel, communications, human resources, and outside specialists join as the incident requires.\n\nAt Kingfisher, one person decides whether to raise the incident's severity and whether to bring in more staff and an outside forensic firm. Those are escalation and resource decisions, so that person is the incident commander. Another directs the analysts' hands-on work of isolating the affected servers. Directing technical work is the response team lead's role; the analysts carry it out. Executives would be briefed and might be asked for a major business decision, but neither person in the stem is doing that. So the two roles are incident commander and response team lead. See [Roles and Responsibilities](/isc/confidentiality-privacy-and-incident-response/incident-response#roles-and-responsibilities).",
+      "text": "A typical incident response plan separates overall authority from technical direction. That way, the person managing the whole incident is not also directing every technical step.\n\n| Role | Responsibilities |\n|---|---|\n| Incident commander | Overall authority; decides on escalation and resources |\n| Response team lead | Directs the hands-on technical response |\n| Security and IT analysts | Investigate, contain, eradicate, and recover |\n| Executive management | Receives briefings; makes major business decisions, such as shutting down a business system |\n\nLegal counsel, communications, human resources, and outside specialists join as needed.\n\nDeciding on severity, staff, and a forensic firm is escalation and resources, so that person is the incident commander. Directing the analysts' work is the response team lead's job. See [Roles and Responsibilities](/isc/confidentiality-privacy-and-incident-response/incident-response#roles-and-responsibilities).",
       "followups": [
         "Which role advises on notification duties?",
         "Why assign roles before an incident occurs?",
         "Who is told when an incident is rated critical?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00600.mcq-explain-choices": 1,
-    "MCQ-ISC-00600.mcq-concept": 1,
+    "MCQ-ISC-00600.mcq-explain-choices": 2,
+    "MCQ-ISC-00600.mcq-concept": 2,
     "MCQ-ISC-00600.mcq-remember": 1
   }
 }

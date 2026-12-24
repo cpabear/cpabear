@@ -3,16 +3,16 @@
   "hash": "45f8c33dc2a6",
   "answers": [
     {
-      "id": "MCQ-TCP-00316.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00316.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $658,000. The adjustments start at the bottom of the chain. Salmon Logistics' basis in Sloth Security rises by $120,000 - $25,200 = $94,800, and that adjustment tiers up into Grizzly's basis in Salmon Logistics along with Salmon Logistics' own $80,000 - $16,800 = $63,200.\n\n**$563,200.** This adjusts only for Salmon Logistics' own income and tax: $500,000 + $63,200. It leaves out Sloth Security entirely. Salmon Logistics owns Sloth Security, so the increase in Salmon Logistics' basis in the Sloth Security stock makes Salmon Logistics itself more valuable, and that adjustment carries up to Grizzly.\n\n**$658,000.** This is the answer: $500,000 + $63,200 + $94,800. Grizzly's basis in its middle-tier subsidiary reflects the results of every member below it, each net of the tax allocated to it.\n\n**$683,200.** This leaves out the $25,200 of tax allocated to Sloth Security: $500,000 + $63,200 + $120,000. That tax reduces Salmon Logistics' basis in the Sloth Security stock, and the reduction tiers up just as the income does.\n\n**$700,000.** This adds both subsidiaries' taxable income, $500,000 + $80,000 + $120,000, but subtracts none of the tax. Federal income tax allocated to a member is a noncapital, nondeductible expense that reduces basis, at each level.\n\nSalmon Logistics' $200,000 starting basis in Sloth Security is there to distract. Only the change in that basis tiers up, so the starting figure does not enter Grizzly's computation.",
+      "text": "The answer is $658,000. Adjustments start at the bottom tier and carry up. Each member's income counts net of its allocated tax.\n\n**$563,200.** This adjusts only for Salmon Logistics' own $80,000 - $16,800 = $63,200. Sloth Security's results also tier up.\n\n**$658,000.** This is the answer. Sloth Security adds $120,000 - $25,200 = $94,800, so basis is $500,000 + $63,200 + $94,800.\n\n**$683,200.** This omits Sloth Security's $25,200 of tax, which reduces basis and tiers up too.\n\n**$700,000.** This adds both incomes but subtracts no tax. Allocated tax reduces basis at each level.",
       "followups": [
         "What is Salmon Logistics' ending basis in Sloth Security?",
         "What if Sloth Security paid Salmon Logistics a dividend?",
         "Why are adjustments made from the lowest tier up?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00316.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00316.mcq-explain-choices": 1,
+    "MCQ-TCP-00316.mcq-explain-choices": 2,
     "MCQ-TCP-00316.mcq-concept": 1,
     "MCQ-TCP-00316.mcq-steps": 1
   }

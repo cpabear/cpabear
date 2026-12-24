@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00113.mcq-concept.v1",
+      "id": "MCQ-TCP-00113.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests two 2026 rules that meet in a December 401(k) deferral.\n\nThe idea: a pretax deferral does more than exclude its own amount. Lowering AGI can restore deductions that phase out with MAGI, so the deferral shelters more than the dollars put in. But starting in 2026, not every deferral is pretax: an employee whose prior-year FICA wages from the employer exceeded $150,000 must make catch-up contributions as Roth contributions, which do not reduce taxable income.\n\nApplied to Kit:\n\n- The $15,000 left under the $24,500 limit can go in pretax.\n- The $8,000 age-50 catch-up must be Roth, because Kit's 2025 FICA wages from Bear Co. were $160,000.\n- The tips deduction is reduced by $100 for each $1,000 of MAGI over $150,000.\n\n| | Before the deferral | After $15,000 pretax |\n|---|---:|---:|\n| MAGI | $170,000 | $155,000 |\n| Reduction of the tips deduction | $2,000 | $500 |\n| Tips deduction on $20,000 of tips | 18,000 | 19,500 |\n\nTaxable income falls by the $15,000 excluded plus the $1,500 of deduction restored: $16,500. The chapter's example of Jamie and the overtime deduction works the same way, where a $10,000 contribution shelters $11,000 of income in all. See [Retirement and Health Accounts](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#retirement-and-health-accounts).",
+      "text": "A pretax deferral excludes its own amount from income. By lowering MAGI, it can also restore a deduction that phases out, such as the tips deduction.\n\nNot every deferral is pretax in 2026. If prior-year FICA wages from the employer exceeded $150,000, catch-up contributions must be Roth, which does not reduce taxable income.\n\nSo only Kit's $15,000 counts, and it brings back $1,500 of tips deduction. See [Retirement and Health Accounts](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#retirement-and-health-accounts).",
       "followups": [
         "Does the overtime deduction phase out the same way?",
         "What if Kit's MAGI were $200,000 before deferring?",
         "Would a Roth catch-up ever lower taxable income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00113.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00113.mcq-explain-choices": 1,
-    "MCQ-TCP-00113.mcq-concept": 1,
+    "MCQ-TCP-00113.mcq-concept": 2,
     "MCQ-TCP-00113.mcq-steps": 1
   }
 }

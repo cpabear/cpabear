@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00087.mcq-concept.v1",
+      "id": "MCQ-BAR-00087.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the step-down (sequential) method of allocating service department costs.\n\nService departments serve one another as well as production. The direct method ignores that. The step-down method recognizes it in one direction: it allocates the service departments one at a time, in a set order. The first department's costs go to the remaining service departments as well as to production. Once a department's costs are allocated, nothing comes back to it, so later departments allocate only to the departments still waiting and to production.\n\nFor Cub, with Personnel first:\n\n| Step | Cost allocated | Base | Hull's share | To Hull |\n|---|---:|---|---:|---:|\n| 1. Personnel | $40,000 | 100 employees outside Personnel | 30% | $12,000 |\n| 2. Maintenance | $152,000 + $8,000 = $160,000 | 5,000 hours for Hull and Rigging | 60% | 96,000 |\n| **Total** | | | | **$108,000** |\n\nTwo details decide the answer. In step 1, Maintenance receives 20% of Personnel's cost, $8,000, and must pass it on with its own $152,000. In step 2, Personnel's 1,000 maintenance hours drop out of the base, because Personnel is already closed.\n\nRigging receives $20,000 + $64,000 = $84,000, and $108,000 + $84,000 = $192,000, every dollar of service cost. The methods differ only in how that total is split. See [Allocating Service Department Costs](/bar/business-analysis-historical/costing-methods#allocating-service-department-costs).",
+      "text": "The **step-down method** allocates service departments one at a time, in a set order:\n\n1. The first one allocates to the remaining service departments and to production.\n2. Later ones allocate only to departments still waiting and to production.\n\nOnce a department is allocated, nothing comes back to it.\n\nSo Maintenance receives 20% of Personnel's $40,000 and passes it on with its own costs. Personnel's 1,000 maintenance hours drop out.\n\nSee [Allocating Service Department Costs](/bar/business-analysis-historical/costing-methods#allocating-service-department-costs).",
       "followups": [
         "How does the reciprocal method treat these services?",
         "What would Hull get under the direct method?",
         "How does Hull use this cost in its overhead rate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00087.mcq-steps.v1",
+      "id": "MCQ-BAR-00087.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Allocate Personnel first.** Its base is the employees outside Personnel: 20 + 30 + 50 = 100. Maintenance gets 20% × $40,000 = $8,000, Hull 30% = $12,000, and Rigging 50% = $20,000.\n2. **Total what Maintenance now holds.** $152,000 + $8,000 = $160,000.\n3. **Allocate Maintenance to production only.** Personnel is closed, so its 1,000 hours drop out. The base is 3,000 + 2,000 = 5,000 hours. Hull gets 3,000 ÷ 5,000 = 60% × $160,000 = $96,000, and Rigging 40% = $64,000.\n4. **Add Hull's two allocations.** $12,000 + $96,000 = $108,000.\n5. **Check.** Rigging gets $20,000 + $64,000 = $84,000, and $108,000 + $84,000 = $192,000 = $40,000 + $152,000.\n\nThe answer is $108,000.\n\nOn the exam, cross out each department's row in the usage table as soon as it is allocated. That keeps its hours out of every later base.",
+      "text": "1. **Allocate Personnel over its 100 employees elsewhere.** Maintenance gets $8,000, Hull $12,000, and Rigging $20,000.\n2. **Total what Maintenance holds.** $152,000 + $8,000 = $160,000.\n3. **Allocate it to production only.** Hull has 3,000 of the 3,000 + 2,000 = 5,000 hours, or 60%, which is $96,000.\n4. **Add Hull's two amounts.** $12,000 + $96,000 = **$108,000**.",
       "followups": [
         "What does Hull do with the $108,000 next?",
         "Would starting with Maintenance change Hull's total?",
         "Why does Maintenance pass on the $8,000 it received?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00087.mcq-explain-choices": 1,
-    "MCQ-BAR-00087.mcq-concept": 1,
-    "MCQ-BAR-00087.mcq-steps": 1
+    "MCQ-BAR-00087.mcq-concept": 2,
+    "MCQ-BAR-00087.mcq-steps": 2
   }
 }

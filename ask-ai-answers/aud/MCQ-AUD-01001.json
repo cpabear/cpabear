@@ -3,33 +3,33 @@
   "hash": "9975c74ab8d6",
   "answers": [
     {
-      "id": "MCQ-AUD-01001.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01001.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the notes omit a debt disclosure that GASB requires. The notes are an integral part of the basic financial statements, so a material omitted disclosure is a misstatement of the statements, and the opinion on them is modified. Each of the other problems lands in a category outside the basic statements.\n\n**The report leaves out the MD&A that GASB requires.** MD&A is required supplementary information, not part of the basic statements. Its omission is described in the RSI paragraph, and the opinion on the statements is not affected.\n\n**A combining statement puts revenue in the wrong nonmajor governmental fund.** The basic statements show the nonmajor governmental funds together in one column, so moving revenue between two of them does not change the basic statements. It misstates the combining statement, so the firm modifies its \"in relation to\" opinion on that statement instead.\n\n**The letter of transmittal overstates the growth in tax revenue.** The letter sits in the introductory section, which is other information. An uncorrected material misstatement of it is dealt with under AU-C 720, not by modifying the opinion on the statements.\n\n**The notes omit a debt disclosure that GASB requires.** This is the answer. Because the notes are part of the basic financial statements, the omission misstates them and leads to a qualified or adverse opinion on the statements, depending on whether its effect is pervasive.\n\nEvery problem is material and uncorrected, so the deciding fact is where each one sits, not its size.",
+      "text": "The answer is the notes omit a debt disclosure that GASB requires. The notes are part of the basic financial statements, so a material omission misstates them.\n\n**The report leaves out the MD&A that GASB requires.** MD&A is RSI. The omission goes in the RSI paragraph, not the opinion.\n\n**A combining statement puts revenue in the wrong nonmajor governmental fund.** The basic statements show nonmajor funds in one column, so they do not change. The firm modifies its opinion on the combining statement instead.\n\n**The letter of transmittal overstates the growth in tax revenue.** The letter is other information, dealt with under AU-C 720.\n\n**The notes omit a debt disclosure that GASB requires.** This is the answer. The opinion is qualified or adverse, depending on pervasiveness.",
       "followups": [
         "Would the omitted disclosure call for qualified or adverse?",
         "How would the RSI paragraph describe the missing MD&A?",
         "What happens to the misstated letter of transmittal?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01001.mcq-concept.v1",
+      "id": "MCQ-AUD-01001.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This review question asks where four material, uncorrected problems land, and which of them reaches the opinion on the basic financial statements. The idea: that opinion covers only the basic statements, including their notes. A problem anywhere else in the report is handled by the rules for its own category.\n\n| Problem | Category | Consequence |\n|---|---|---|\n| Notes omit a required debt disclosure | Basic financial statements | A misstatement: qualified or adverse opinion on the statements |\n| MD&A left out | RSI | Described in the RSI other-matter paragraph; opinion not affected |\n| Revenue in the wrong nonmajor fund on a combining statement | Supplementary information | Modified \"in relation to\" opinion on the combining statement |\n| Letter of transmittal overstates tax revenue growth | Other information | Dealt with under AU-C 720 |\n\nThe combining statement is the subtle one. The basic fund statements show all nonmajor governmental funds together in one column, so moving revenue between two of them leaves that column, and the basic statements, unchanged. The error lives only in the combining statement, which breaks the column out fund by fund.\n\nSo only the omitted note disclosure modifies the opinion on Panda City's basic financial statements. See [Comparing the Three Categories](/aud/completing-the-audit-and-reporting/supplementary-information#comparing-the-three-categories).",
+      "text": "The opinion on the basic financial statements covers only those statements and their notes. A problem elsewhere follows the rules for its own category.\n\n| Problem | Category | Consequence |\n|---|---|---|\n| Notes omit a required debt disclosure | Basic financial statements | A misstatement: qualified or adverse opinion on the statements |\n| MD&A left out | RSI | Described in the RSI other-matter paragraph; opinion not affected |\n| Revenue in the wrong nonmajor fund on a combining statement | Supplementary information | Modified \"in relation to\" opinion on the combining statement |\n| Letter of transmittal overstates tax revenue growth | Other information | Dealt with under AU-C 720 |\n\nThe combining statement is the subtle case: moving revenue between two nonmajor funds leaves the single nonmajor column in the basic statements unchanged.\n\nSee [Comparing the Three Categories](/aud/completing-the-audit-and-reporting/supplementary-information#comparing-the-three-categories).",
       "followups": [
         "What if the revenue error changed a major fund's column?",
         "Where in the report is the letter of transmittal addressed?",
         "Why are the notes part of the basic statements?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01001.mcq-explain-choices": 1,
-    "MCQ-AUD-01001.mcq-concept": 1,
+    "MCQ-AUD-01001.mcq-explain-choices": 2,
+    "MCQ-AUD-01001.mcq-concept": 2,
     "MCQ-AUD-01001.mcq-remember": 1
   }
 }

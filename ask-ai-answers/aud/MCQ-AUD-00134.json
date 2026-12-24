@@ -3,33 +3,33 @@
   "hash": "4309a512d197",
   "answers": [
     {
-      "id": "MCQ-AUD-00134.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00134.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the sample sizes and dollar thresholds for its tests of journal entries. The question asks what the partner would be least likely to share, and detailed procedures like these are usually left out of the planned scope and timing communication, because predictable procedures are easier for anyone intent on fraud to get around.\n\n**The sample sizes and dollar thresholds for its tests of journal entries.** This is the answer. Journal entry testing is aimed squarely at management override. If the audit committee knew that entries below a certain amount would not be examined, that information could reach someone who would keep fraudulent entries below it. The same reasoning keeps specific materiality amounts out of the overview.\n\n**How the audit will respond to the significant risk of improper revenue recognition.** This is a core part of the overview. The auditor communicates how it plans to address the significant risks of material misstatement, whether due to fraud or error. Describing the response in general terms does not reveal the specific tests.\n\n**The planned use of Panda's internal audit function and of a valuation specialist.** The planned use of specialists, the internal audit function, and, in a group audit, component auditors is among the matters the auditor typically communicates.\n\n**The expected timing of interim work, the inventory observation, and the report.** The overview covers timing, including interim work, year-end fieldwork, and the report.\n\nBecause the stem asks what is least likely to be shared, the three items the partner would discuss are the wrong answers, and the detailed procedure is the right one.",
+      "text": "The answer is the sample sizes and dollar thresholds for its tests of journal entries. Detailed procedures are usually left out, because predictable procedures are easier to get around.\n\n**The sample sizes and dollar thresholds for its tests of journal entries.** This is the answer. Knowing the threshold, someone could keep fraudulent entries below it.\n\n**How the audit will respond to the significant risk of improper revenue recognition.** This is a core part of the overview, described in general terms.\n\n**The planned use of Panda's internal audit function and of a valuation specialist.** The auditor typically shares who else will do or support the work.\n\n**The expected timing of interim work, the inventory observation, and the report.** Timing is part of the overview, so the committee can coordinate with the audit.",
       "followups": [
         "How does the auditor explain materiality without giving amounts?",
         "What should the partner ask the audit committee in return?",
         "Would an issuer's audit committee hear about other firms?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00134.mcq-concept.v1",
+      "id": "MCQ-AUD-00134.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what goes into the communication of the planned scope and timing of the audit. In plain English, the auditor gives the audit committee enough of the plan to coordinate with it and to oversee the audit, but not so much that someone could predict and dodge the procedures.\n\nUnder AU-C 260, early in the engagement the auditor communicates an overview that typically covers:\n\n- how the auditor plans to address the **significant risks** of material misstatement, whether due to fraud or error;\n- the auditor's general approach to **internal control** relevant to the audit;\n- how the auditor applies the **concept of materiality**, focusing on the factors considered rather than specific amounts;\n- the planned use of **specialists**, the **internal audit function**, or, in a group audit, component auditors; and\n- the expected **timing** of interim work, year-end fieldwork, and the report.\n\nThe goal is coordination, not a detailed audit program. The auditor is careful not to say so much that the procedures become predictable, because predictable procedures are easier to circumvent. That is why specific materiality amounts, detailed sample sizes, and testing thresholds are usually not shared.\n\nFor Panda, the response to the revenue recognition risk, the use of internal audit and a valuation specialist, and the timing of interim work, the inventory observation, and the report all belong in the overview. The sample sizes and dollar thresholds for journal entry tests are exactly the kind of detail that would make the procedures predictable, so the partner is least likely to share them. See [Planned Scope and Timing](/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#planned-scope-and-timing).",
+      "text": "The auditor shares enough of the plan for the committee to coordinate and oversee, but not so much that procedures become predictable.\n\nUnder AU-C 260, the overview typically covers:\n\n- the response to **significant risks** from fraud or error;\n- the approach to relevant **internal control**;\n- how **materiality** is applied, not specific amounts;\n- planned use of **specialists**, **internal audit**, or component auditors; and\n- the **timing** of interim work, fieldwork, and the report.\n\nMateriality amounts, sample sizes, and testing thresholds are usually not shared. So the journal entry details are the least likely item.\n\nSee [Planned Scope and Timing](/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#planned-scope-and-timing).",
       "followups": [
         "Who receives the PBC list, management or the committee?",
         "What extra items does AS 1301 add for issuers?",
         "Who counts as those charged with governance at Panda?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00134.mcq-explain-choices": 1,
-    "MCQ-AUD-00134.mcq-concept": 1,
+    "MCQ-AUD-00134.mcq-explain-choices": 2,
+    "MCQ-AUD-00134.mcq-concept": 2,
     "MCQ-AUD-00134.mcq-remember": 1
   }
 }

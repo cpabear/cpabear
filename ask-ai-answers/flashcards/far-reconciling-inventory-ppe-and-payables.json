@@ -582,9 +582,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-reconciling-inventory-ppe-and-payables.testing-additions-both-ways.card-example.v1",
+          "id": "far-reconciling-inventory-ppe-and-payables.testing-additions-both-ways.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co. tests its equipment for the year.\n\n**Additions to invoices.** One \"addition\" of $4,000 turns out to be belts and an oil service for an old lathe. It keeps the lathe running as before, so it moves to repairs expense, and the depreciation taken on it is reversed.\n\n**Repairs expense for large items.** One charge of $7,000 is for delivering and installing a new press. The press could not be used without it, so it moves into the cost of the press and is depreciated from the date the press went into service.\n\nBefore depreciation, income rises by $7,000 - $4,000 = $3,000. Testing only the additions would have cut it by $4,000 and stopped there.",
+          "text": "Bear Co. vouches additions and finds $4,000 of routine belts and oil service capitalized. It moves them to expense and reverses any depreciation.\n\nScanning repair expense, it finds $7,000 to deliver and install a new press. That goes into the press's cost and is depreciated.\n\nBefore depreciation, income rises $7,000 - $4,000 = $3,000.",
           "followups": [
             "What entries does Bear record?",
             "What if the lathe work had extended its life?",
@@ -608,16 +608,16 @@
       ],
       "versions": {
         "far-reconciling-inventory-ppe-and-payables.testing-additions-both-ways.card-plain": 1,
-        "far-reconciling-inventory-ppe-and-payables.testing-additions-both-ways.card-example": 1,
+        "far-reconciling-inventory-ppe-and-payables.testing-additions-both-ways.card-example": 2,
         "far-reconciling-inventory-ppe-and-payables.testing-additions-both-ways.card-matters": 1
       }
     },
     {
       "question": "far-reconciling-inventory-ppe-and-payables.repair-capitalized-in-error",
-      "hash": "5223e41f6237",
+      "hash": "ac397bc3a2e5",
       "answers": [
         {
-          "id": "far-reconciling-inventory-ppe-and-payables.repair-capitalized-in-error.card-plain.v1",
+          "id": "far-reconciling-inventory-ppe-and-payables.repair-capitalized-in-error.card-plain.v2",
           "preset": "card-plain",
           "text": "The company paid $10,000 to keep its machines running and filed it as if it had bought something new. So this year was charged only for a slice of \"wear\" on it, $1,500, when it should have been charged for the whole $10,000.\n\nPutting it right means charging the full $10,000 now and taking back the $1,500 already charged. Profit goes down by the difference, $8,500.",
           "followups": [
@@ -629,7 +629,7 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-reconciling-inventory-ppe-and-payables.repair-capitalized-in-error.card-steps.v1",
+          "id": "far-reconciling-inventory-ppe-and-payables.repair-capitalized-in-error.card-steps.v2",
           "preset": "card-steps",
           "text": "1. **Move the cost to expense.** This lowers income by $10,000.\n2. **Find the depreciation already taken.** $10,000 ÷ 5 = $2,000 a year. April 1 to December 31 is 9 months: $2,000 × 9/12 = $1,500.\n3. **Reverse it.** This raises income by $1,500.\n4. **Net effect.** $10,000 - $1,500 = a **$8,500 decrease**.\n\n```journal\nDr. Repairs and maintenance expense[x] 10,000\nCr. Equipment[a] 10,000\n```\n\n```journal\nDr. Accumulated depreciation[ca] 1,500\nCr. Depreciation expense[x] 1,500\n```\n\nStopping after the first entry gives $10,000 and leaves depreciation on an asset that does not exist.",
           "followups": [
@@ -641,7 +641,7 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-reconciling-inventory-ppe-and-payables.repair-capitalized-in-error.card-matters.v1",
+          "id": "far-reconciling-inventory-ppe-and-payables.repair-capitalized-in-error.card-matters.v2",
           "preset": "card-matters",
           "text": "Until it is corrected, income and equipment are both $8,500 too high. The company reports a better year than it had, and the next few years pay for it, with depreciation on servicing that was used up long ago.\n\nA bank reading these statements sees two false signs: higher profit and money apparently invested in new equipment. In the statement of cash flows, the $10,000 looks like an investment instead of a cost of daily operations, so operating cash flow is overstated too.",
           "followups": [
@@ -654,9 +654,9 @@
         }
       ],
       "versions": {
-        "far-reconciling-inventory-ppe-and-payables.repair-capitalized-in-error.card-plain": 1,
-        "far-reconciling-inventory-ppe-and-payables.repair-capitalized-in-error.card-steps": 1,
-        "far-reconciling-inventory-ppe-and-payables.repair-capitalized-in-error.card-matters": 1
+        "far-reconciling-inventory-ppe-and-payables.repair-capitalized-in-error.card-plain": 2,
+        "far-reconciling-inventory-ppe-and-payables.repair-capitalized-in-error.card-steps": 2,
+        "far-reconciling-inventory-ppe-and-payables.repair-capitalized-in-error.card-matters": 2
       }
     },
     {
@@ -1099,9 +1099,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-reconciling-inventory-ppe-and-payables.accrual-vs-actual-invoice.card-example.v1",
+          "id": "far-reconciling-inventory-ppe-and-payables.accrual-vs-actual-invoice.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co. accrues $4,000 for December repairs, based on the mechanic's estimate. The invoice is $4,600. Kodiak issues its statements on February 15.\n\n- **Invoice arrives January 20.** The statements are not out, so Kodiak raises the accrual to $4,600. The extra $600 is an expense of the year just ended.\n- **Invoice arrives March 10.** The statements are out, and the estimate was reasonable. The $600 is an expense of the new year.\n- **After issuance, Kodiak finds that the $4,600 invoice had been in its files since December.** The accrual ignored information it had, so this is an error, and the year just ended is restated if the amount is material.",
+          "text": "Kodiak Co. accrues $4,000 for December repairs. The invoice is $4,600, and statements are issued February 15.\n\n- **Arrives January 20:** raise the accrual to $4,600.\n- **Arrives March 10:** the estimate was reasonable, so the extra $600 is a new-year expense.\n- **Found after issuance to have been in the files since December:** that is an error, so restate if material.",
           "followups": [
             "What if the invoice arrives on February 15 itself?",
             "What entry does Kodiak make in January?",
@@ -1125,7 +1125,7 @@
       ],
       "versions": {
         "far-reconciling-inventory-ppe-and-payables.accrual-vs-actual-invoice.card-plain": 1,
-        "far-reconciling-inventory-ppe-and-payables.accrual-vs-actual-invoice.card-example": 1,
+        "far-reconciling-inventory-ppe-and-payables.accrual-vs-actual-invoice.card-example": 2,
         "far-reconciling-inventory-ppe-and-payables.accrual-vs-actual-invoice.card-matters": 1
       }
     }

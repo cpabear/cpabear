@@ -3,28 +3,28 @@
   "hash": "1101118d4861",
   "answers": [
     {
-      "id": "MCQ-TCP-00523.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00523.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $15,750. Bear Co.'s LIFO recapture amount is income for its last C year, and the tax it adds is paid in four equal installments, the first by the original due date of the 2026 return.\n\n**$0.** This treats the conversion as free of immediate tax. A C corporation that elects S status generally owes no tax on converting, but a LIFO corporation must include its LIFO recapture amount in income for its last C year, and the first installment of the tax on it is due with that year's return.\n\n**$15,750.** This is the answer. The recapture amount is the FIFO value less the LIFO value: $1,100,000 - $800,000 = $300,000. It adds 21% × $300,000 = $63,000 of tax, payable in four equal installments of $63,000 / 4 = $15,750. The first is due by the original due date of the 2026 return.\n\n**$63,000.** This pays all of the tax on the recapture at once. It is payable in four equal installments: the first with the 2026 return and the others by the due dates of the returns for 2027, 2028, and 2029.\n\n**$75,000.** This divides the $300,000 recapture amount, not the tax, by four: $300,000 / 4 = $75,000. The installments are of the $63,000 of tax.\n\nThe $500,000 of other taxable income is there to distract. The tax on it is due in full with the 2026 return as usual, and at a flat 21% it does not change the tax on the recapture.",
+      "text": "The answer is $15,750. The LIFO recapture amount is income in the last C year, and the tax on it is paid in four equal installments.\n\n**$0.** Electing S status is usually not taxed, but a LIFO corporation must include its recapture amount in its last C year's income. The first installment is due with that return.\n\n**$15,750.** This is the answer. The recapture amount is FIFO value less LIFO value: $1,100,000 - $800,000 = $300,000. The tax is 21% × $300,000 = $63,000, and one installment is $63,000 / 4 = $15,750, due by the original due date of the 2026 return.\n\n**$63,000.** This pays all the tax at once. Only one quarter is due now; the rest is due with the returns for 2027, 2028, and 2029.\n\n**$75,000.** This divides the recapture amount, not the tax, by four: $300,000 / 4 = $75,000.",
       "followups": [
         "Is interest charged on the deferred installments?",
         "What happens to Bear's inventory basis after the recapture?",
         "What if Bear Co. used FIFO instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00523.mcq-concept.v1",
+      "id": "MCQ-TCP-00523.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the one immediate tax cost of converting a C corporation that uses LIFO into an S corporation.\n\nThe idea: LIFO lets a C corporation keep older, cheaper costs on its balance sheet, so its inventory carries untaxed appreciation, the LIFO reserve. The built-in gains tax would reach that appreciation only if the inventory left within the recognition period, and under LIFO the old layers might never leave. So the law taxes the reserve up front, in the last C year (§1363(d)), and softens the blow by letting the corporation pay the extra tax over four years.\n\nThe rules:\n\n1. The LIFO recapture amount is the excess of the inventory's FIFO value over its LIFO value at the end of the last C year. It is income for that year.\n2. The tax it adds is paid in four equal installments, without interest: the first by the original due date of the last C corporation return, and the other three by the due dates of the next three returns, filed as an S corporation.\n3. The corporation increases its inventory basis by the amount included in income.\n\n| Bear Co. | Amount |\n|---|---:|\n| FIFO value | $1,100,000 |\n| LIFO value | (800,000) |\n| LIFO recapture amount | $300,000 |\n| Tax added at 21% | $63,000 |\n| Each of four installments | $15,750 |\n\nSo $15,750 is due by the original due date of the 2026 return, along with the full tax on Bear's other $500,000 of income. See [Converting Between Entities](/tcp/entity-tax-planning/formation-and-liquidation#converting-between-entities).",
+      "text": "LIFO leaves untaxed appreciation in a C corporation's inventory, called the LIFO reserve. The built-in gains tax might never reach it, because old LIFO layers may never be sold. So the law taxes it in the last C year (§1363(d)):\n\n- The **LIFO recapture amount**, FIFO value less LIFO value at the end of that year, is added to income.\n- The added tax is paid in four equal installments, without interest: the first by the original due date of the last C return, the other three with the next three returns.\n- Inventory basis rises by the recapture amount.\n\nFor Bear, only the first of the four installments is due with the 2026 return. See [Converting Between Entities](/tcp/entity-tax-planning/formation-and-liquidation#converting-between-entities).",
       "followups": [
         "Does the built-in gains tax also apply after converting?",
         "When are the other three installments due?",
         "How does an S to C conversion work instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00523.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00523.mcq-explain-choices": 1,
-    "MCQ-TCP-00523.mcq-concept": 1,
+    "MCQ-TCP-00523.mcq-explain-choices": 2,
+    "MCQ-TCP-00523.mcq-concept": 2,
     "MCQ-TCP-00523.mcq-steps": 1
   }
 }

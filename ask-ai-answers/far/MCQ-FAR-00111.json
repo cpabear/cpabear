@@ -15,33 +15,33 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00111.mcq-concept.v1",
+      "id": "MCQ-FAR-00111.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what investing activities include and what they leave out. Investing activities are acquiring and disposing of long-term assets and of investments that are not cash equivalents, including making loans to others and collecting their principal.\n\nA useful habit: the cash side of a journal entry gives the amount, and the other account gives the classification.\n\n| Transaction | Section | Investing amount |\n|---|---|---:|\n| Purchase of equipment | Investing | (150,000) |\n| Sale of land | Investing, at the cash received | 55,000 |\n| Loan to a supplier | Investing | (30,000) |\n| Principal collected on a note receivable | Investing | 20,000 |\n| Interest collected on that note | Operating | None |\n| 60-day Treasury bill | Not a cash flow (cash equivalent) | None |\n| Dividends paid | Financing | None |\n\nThree rules decide the tricky lines. Interest received is operating, even when the principal of the same note is investing. A sale is reported at the cash received, $55,000, not the $40,000 carrying amount, and the $15,000 gain is removed from net income in operating activities. And a Treasury bill bought with 60 days to maturity is a cash equivalent, so buying it is not reported at all.\n\nNet cash used in investing activities is $180,000 - $75,000 = $105,000. See [Classifications That Are Easy to Get Wrong](/far/financial-statement-presentation/statement-of-cash-flows#classifications-that-are-easy-to-get-wrong).",
+      "text": "**Investing activities** cover buying and selling long-term assets and investments that are not cash equivalents, including making loans and collecting their principal. Watch for:\n\n- Interest received is operating, even on an investing loan.\n- A sale is reported at the cash received, not the carrying amount. The indirect method removes the gain from operating activities.\n- Buying a cash equivalent is not a cash flow.\n\nDividends paid are financing.\n\nSee [Classifications That Are Easy to Get Wrong](/far/financial-statement-presentation/statement-of-cash-flows#classifications-that-are-easy-to-get-wrong).",
       "followups": [
         "Is a note from a customer for a sale also investing?",
         "Can equipment purchases and sales be reported net?",
         "Are dividends received operating or investing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00111.mcq-steps.v1",
+      "id": "MCQ-FAR-00111.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Sort each transaction.** The equipment purchase, the land sale, the supplier loan, and the principal collected are investing. The interest collected is operating. The dividends paid are financing. The 60-day Treasury bill is a cash equivalent, so buying it is not a cash flow.\n2. **Total the investing outflows.** $150,000 + $30,000 = $180,000.\n3. **Total the investing inflows.** Use the cash received for the land, not its carrying amount: $55,000 + $20,000 = $75,000. The $15,000 gain ($55,000 - $40,000) is handled in operating activities, where the indirect method subtracts it from net income.\n4. **Net them.** $180,000 - $75,000 = $105,000 of net cash used in investing activities.\n\nOn the exam, cross off cash equivalents and interest first. They are the items most often put in investing by mistake.",
+      "text": "1. **Sort.** Equipment, land, loan, and principal collected are investing. Interest is operating, dividends are financing, and the 60-day bill is a cash equivalent.\n2. **Total outflows.** $150,000 + $30,000 = $180,000.\n3. **Total inflows.** $55,000 (cash received for the land) + $20,000 = $75,000.\n4. **Net them.** $180,000 - $75,000 = **$105,000** used.",
       "followups": [
         "What if Polar had sold the land at a loss?",
         "Where do the dividends paid appear in the statement?",
         "Would a six-month certificate of deposit change the answer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-FAR-00111.mcq-explain-choices": 1,
-    "MCQ-FAR-00111.mcq-concept": 1,
-    "MCQ-FAR-00111.mcq-steps": 1
+    "MCQ-FAR-00111.mcq-concept": 2,
+    "MCQ-FAR-00111.mcq-steps": 2
   }
 }

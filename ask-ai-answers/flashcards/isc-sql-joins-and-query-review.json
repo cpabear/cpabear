@@ -18,9 +18,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-sql-joins-and-query-review.inner-join.card-example.v1",
+          "id": "isc-sql-joins-and-query-review.inner-join.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co. has three payments and three vendors.\n\n| PaymentID | VendorID | Amount |\n|---:|---:|---:|\n| 1 | 10 | 500 |\n| 2 | 11 | 800 |\n| 3 | 99 | 2000 |\n\nThe vendor list holds vendors 10, 11, and 12.\n\n```sql\nSELECT p.PaymentID, p.Amount\nFROM Payments AS p\nINNER JOIN Vendors AS v\n  ON p.VendorID = v.VendorID;\n```\n\nPayments 1 and 2 come back, for a total of $1,300. Payment 3 is gone, because no vendor 99 exists. Vendor 12 is gone too, because nobody has paid it. The $2,000 sent to an unknown vendor is the payment an auditor most wants to see, and it is the one the query hides.",
+          "text": "Kodiak Co.'s vendor table holds vendors 10, 11, and 12. It has paid vendor 10 $500, vendor 11 $800, and vendor 99 $2,000. An inner join returns only the first two payments, totaling $1,300. The $2,000 to an unknown vendor, which an auditor most wants to see, disappears.",
           "followups": [
             "How would I rewrite this to list payment 3?",
             "What would a left join from Payments return here?",
@@ -44,7 +44,7 @@
       ],
       "versions": {
         "isc-sql-joins-and-query-review.inner-join.card-plain": 1,
-        "isc-sql-joins-and-query-review.inner-join.card-example": 1,
+        "isc-sql-joins-and-query-review.inner-join.card-example": 2,
         "isc-sql-joins-and-query-review.inner-join.card-matters": 1
       }
     },
@@ -65,9 +65,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-sql-joins-and-query-review.reconciling-a-joined-result.card-steps.v1",
+          "id": "isc-sql-joins-and-query-review.reconciling-a-joined-result.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Take the total from the source.** Invoices alone shows $96,000 open. That table is the full population, so this is the number to trust.\n2. **Take the total from the joined result.** It shows $91,500.\n3. **Find the gap.** $96,000 - $91,500 = $4,500.\n4. **Read its direction.** The joined total is lower, so rows were lost, not repeated. An inner join loses an invoice when its customer number has no match, which leaves **$4,500 of open invoices with no matching customer**.\n\nNext, find them: a left join from Invoices, keeping the rows where the customer is NULL, lists them one by one. The slip to avoid is accepting $91,500 because the query ran without an error.",
+          "text": "1. **Trust the source:** Invoices alone shows $96,000 open.\n2. **Compare the join:** it shows $91,500.\n3. **Find the gap:** $96,000 - $91,500 = **$4,500**.\n4. **Read the direction:** the join is lower, so rows were lost. An inner join drops invoices with no matching customer.\n\nTo list them, use a left join from Invoices and keep the rows where the customer is NULL.",
           "followups": [
             "What does that left join look like in SQL?",
             "What would a joined total above $96,000 mean?",
@@ -91,7 +91,7 @@
       ],
       "versions": {
         "isc-sql-joins-and-query-review.reconciling-a-joined-result.card-plain": 1,
-        "isc-sql-joins-and-query-review.reconciling-a-joined-result.card-steps": 1,
+        "isc-sql-joins-and-query-review.reconciling-a-joined-result.card-steps": 2,
         "isc-sql-joins-and-query-review.reconciling-a-joined-result.card-matters": 1
       }
     },
@@ -159,9 +159,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-sql-joins-and-query-review.cartesian-product.card-steps.v1",
+          "id": "isc-sql-joins-and-query-review.cartesian-product.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Count the rows.** Every invoice is paired with every customer: 10 × 4 = **40 rows**.\n2. **See how often each invoice appears.** Once for each customer, so 4 times.\n3. **Total the amounts.** Each invoice's amount is counted 4 times: $80,000 × 4 = **$320,000**.\n4. **Name it.** All possible pairings of two tables make a **Cartesian product**.\n\nA quick test on a strange total is to divide it by the true one: $320,000 ÷ $80,000 = 4, which is exactly the number of customers. A clean multiple like that points to a missing join condition. The common slip is multiplying the total by 10, the number of invoices, instead of by the rows in the *other* table.",
+          "text": "1. **Count rows:** every invoice pairs with every customer, 10 × 4 = **40**.\n2. **Total amounts:** each invoice counts 4 times, $80,000 × 4 = **$320,000**.\n3. **Name it:** all possible pairings form a **Cartesian product**.\n\nA total that is a clean multiple of the true one points to a missing join condition. The multiplier is the other table's row count.",
           "followups": [
             "What happens with three tables and one missing condition?",
             "How do I write the missing condition?",
@@ -185,7 +185,7 @@
       ],
       "versions": {
         "isc-sql-joins-and-query-review.cartesian-product.card-plain": 1,
-        "isc-sql-joins-and-query-review.cartesian-product.card-steps": 1,
+        "isc-sql-joins-and-query-review.cartesian-product.card-steps": 2,
         "isc-sql-joins-and-query-review.cartesian-product.card-matters": 1
       }
     },
@@ -206,9 +206,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-sql-joins-and-query-review.left-join.card-example.v1",
+          "id": "isc-sql-joins-and-query-review.left-join.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co. wants every product with any order placed for it.\n\n| ProductID | Name |\n|---:|---|\n| 1 | Tent |\n| 2 | Lantern |\n| 3 | Canoe |\n\nThe Orders table holds order 70 for product 1 and order 71 for product 3.\n\n```sql\nSELECT p.Name, o.OrderID\nFROM Products AS p\nLEFT JOIN Orders AS o\n  ON p.ProductID = o.ProductID;\n```\n\n| Name | OrderID |\n|---|---:|\n| Tent | 70 |\n| Lantern | NULL |\n| Canoe | 71 |\n\nThe lantern stays on the list with a NULL order, so Cub Co. can see that nobody is buying it. An inner join would have returned two rows, and the slow seller would have been invisible.",
+          "text": "Cub Co. wants every product, with any orders for it.\n\n| Name | OrderID |\n|---|---:|\n| Tent | 70 |\n| Lantern | NULL |\n| Canoe | 71 |\n\nA left join from Products keeps every product, so the lantern stays, with NULL for its order. An inner join would hide that nobody ordered it.",
           "followups": [
             "How do I list only the products without orders?",
             "What if one product had two orders?",
@@ -232,7 +232,7 @@
       ],
       "versions": {
         "isc-sql-joins-and-query-review.left-join.card-plain": 1,
-        "isc-sql-joins-and-query-review.left-join.card-example": 1,
+        "isc-sql-joins-and-query-review.left-join.card-example": 2,
         "isc-sql-joins-and-query-review.left-join.card-matters": 1
       }
     },
@@ -347,9 +347,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-sql-joins-and-query-review.on-vs-where.card-example.v1",
+          "id": "isc-sql-joins-and-query-review.on-vs-where.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co. wants every employee, with any Year 2 security training beside the name. Lee trained in Year 2, Kim only in Year 1, and Diaz never.\n\n```sql\nSELECT e.Name, t.TrainYear\nFROM Employees AS e\nLEFT JOIN Training AS t\n  ON e.EmpID = t.EmpID\nWHERE t.TrainYear = 2;\n```\n\nThis returns **Lee alone**. Kim's row says Year 1 and Diaz's is NULL, so `WHERE` drops both. Change `WHERE` to `AND`, which moves the test into the join:\n\n| Name | TrainYear |\n|---|---:|\n| Lee | 2 |\n| Kim | NULL |\n| Diaz | NULL |\n\nNow the two people who still need training are on the list, which was the reason for running it.",
+          "text": "Kodiak Co. lists every employee with any Year 2 training. Lee trained in Year 2, Kim only in Year 1, and Diaz never. With `WHERE t.TrainYear = 2`, only **Lee** shows. Change `WHERE` to `AND` so the test sits in the join, and Kim and Diaz appear with NULL.",
           "followups": [
             "How do I list only those who missed training?",
             "Which join does the first version behave like?",
@@ -373,7 +373,7 @@
       ],
       "versions": {
         "isc-sql-joins-and-query-review.on-vs-where.card-plain": 1,
-        "isc-sql-joins-and-query-review.on-vs-where.card-example": 1,
+        "isc-sql-joins-and-query-review.on-vs-where.card-example": 2,
         "isc-sql-joins-and-query-review.on-vs-where.card-matters": 1
       }
     },
@@ -394,9 +394,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-sql-joins-and-query-review.full-outer-join.card-example.v1",
+          "id": "isc-sql-joins-and-query-review.full-outer-join.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. compares its stock records with a warehouse count. The records list items A, B, and C. The count sheet lists A, B, and D.\n\n```sql\nSELECT r.Item AS OnBooks,\n       c.Item AS Counted\nFROM StockRecords AS r\nFULL OUTER JOIN CountSheet AS c\n  ON r.Item = c.Item;\n```\n\n| OnBooks | Counted |\n|---|---|\n| A | A |\n| B | B |\n| C | NULL |\n| NULL | D |\n\nItem C is on the books, but nobody found it: perhaps lost, sold, or stolen. Item D is on the shelf, but nobody recorded it: perhaps a delivery that was never entered. A left join from the records would have caught C and missed D.",
+          "text": "Grizzly Inc.'s records list items A, B, and C. The count sheet lists A, B, and D. A full outer join on item returns A and B matched, C with a NULL count (on the books, not found), and D with a NULL record (found, never recorded). A left join would miss D.",
           "followups": [
             "How do I filter out the matched rows?",
             "What would an inner join show here?",
@@ -420,7 +420,7 @@
       ],
       "versions": {
         "isc-sql-joins-and-query-review.full-outer-join.card-plain": 1,
-        "isc-sql-joins-and-query-review.full-outer-join.card-example": 1,
+        "isc-sql-joins-and-query-review.full-outer-join.card-example": 2,
         "isc-sql-joins-and-query-review.full-outer-join.card-matters": 1
       }
     },
@@ -535,9 +535,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-sql-joins-and-query-review.subquery-benchmark.card-example.v1",
+          "id": "isc-sql-joins-and-query-review.subquery-benchmark.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co. wants travel claims that are above the average *travel* claim.\n\n| ID | Type | Amount |\n|---:|---|---:|\n| 1 | Travel | 400 |\n| 2 | Travel | 600 |\n| 3 | Travel | 500 |\n| 4 | Meals | 60 |\n| 5 | Meals | 40 |\n\n```sql\nSELECT ID FROM Claims\nWHERE Type = 'Travel'\n  AND Amount >\n  (SELECT AVG(Amount) FROM Claims);\n```\n\nThe benchmark covers all five claims: 1,600 ÷ 5 = 320. Every travel claim beats it, so claims 1, 2, and 3 all come back. With `WHERE Type = 'Travel'` inside the subquery too, the benchmark is 1,500 ÷ 3 = 500, and only **claim 2** qualifies. Cheap meals had dragged the bar down.",
+          "text": "Travel claims are 400, 600, and 500; meals are 60 and 40. A query for travel claims above `AVG(Amount)` averages all five: 1,600 ÷ 5 = 320, so all three travel claims return. Filtering the subquery to travel gives 1,500 ÷ 3 = 500, so only **the 600 claim** qualifies.",
           "followups": [
             "Why is claim 3 left out of the corrected result?",
             "Can the subquery use a different table?",
@@ -561,7 +561,7 @@
       ],
       "versions": {
         "isc-sql-joins-and-query-review.subquery-benchmark.card-plain": 1,
-        "isc-sql-joins-and-query-review.subquery-benchmark.card-example": 1,
+        "isc-sql-joins-and-query-review.subquery-benchmark.card-example": 2,
         "isc-sql-joins-and-query-review.subquery-benchmark.card-matters": 1
       }
     },
@@ -1005,9 +1005,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-sql-joins-and-query-review.commit-vs-rollback.card-example.v1",
+          "id": "isc-sql-joins-and-query-review.commit-vs-rollback.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co. moves 40 tents from warehouse A (100 on hand) to warehouse B (20 on hand).\n\n```sql\nBEGIN TRANSACTION;\nUPDATE Stock SET Qty = Qty - 40\nWHERE Warehouse = 'A';\nUPDATE Stock SET Qty = Qty + 40\nWHERE Warehouse = 'B';\nCOMMIT;\n```\n\nThe power fails right after the first `UPDATE`. Without a transaction, A would show 60 and B still 20, so 40 tents would have vanished from the records: 100 + 20 = 120 before, and 60 + 20 = 80 after.\n\nWith one, `COMMIT` was never reached. The database rolls back by itself when it restarts, and the records show 100 and 20 again. Someone can then simply run the transfer a second time.",
+          "text": "Bear Co. moves 40 tents from warehouse A (100 on hand) to B (20), using one transaction with two updates. Power fails after A is reduced but before `COMMIT`. The database rolls back on restart, so A shows 100 and B 20. Without a transaction, 40 tents would vanish from the records.",
           "followups": [
             "What if the power failed right after COMMIT?",
             "Can other users see the 60 before the commit?",
@@ -1031,7 +1031,7 @@
       ],
       "versions": {
         "isc-sql-joins-and-query-review.commit-vs-rollback.card-plain": 1,
-        "isc-sql-joins-and-query-review.commit-vs-rollback.card-example": 1,
+        "isc-sql-joins-and-query-review.commit-vs-rollback.card-example": 2,
         "isc-sql-joins-and-query-review.commit-vs-rollback.card-matters": 1
       }
     },
@@ -1052,9 +1052,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-sql-joins-and-query-review.relevant-vs-complete.card-example.v1",
+          "id": "isc-sql-joins-and-query-review.relevant-vs-complete.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc.'s auditor wants every Year 2 purchase order over $5,000, for all three plants. Two queries are offered.\n\n- **Query 1** returns Year 2 orders over $5,000 for the main plant. Everything in it belongs, so it is relevant. The other two plants are missing, so it is **not complete**.\n- **Query 2** returns every order for all three plants, for both Year 1 and Year 2. Nothing is missing, but it is **not relevant** as it stands: the Year 1 orders don't belong in the test.\n\nQuery 2 can be repaired from its own output, by filtering out Year 1. Query 1 cannot, because no filter brings back rows that were never pulled.",
+          "text": "Grizzly Inc.'s auditor wants every Year 2 purchase order over $5,000 for all three plants. A query for the main plant only is relevant but **not complete**. A query returning every order for all plants in Years 1 and 2 is complete but **not relevant** until Year 1 is filtered out.",
           "followups": [
             "What condition would fix query 2?",
             "What might have limited query 1 to one plant?",
@@ -1078,7 +1078,7 @@
       ],
       "versions": {
         "isc-sql-joins-and-query-review.relevant-vs-complete.card-plain": 1,
-        "isc-sql-joins-and-query-review.relevant-vs-complete.card-example": 1,
+        "isc-sql-joins-and-query-review.relevant-vs-complete.card-example": 2,
         "isc-sql-joins-and-query-review.relevant-vs-complete.card-matters": 1
       }
     },
@@ -1193,9 +1193,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-sql-joins-and-query-review.duplicate-payments-query.card-example.v1",
+          "id": "isc-sql-joins-and-query-review.duplicate-payments-query.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co. has four payments:\n\n| Vendor | InvoiceNo | Amount |\n|---:|---|---:|\n| 20 | A-15 | 900 |\n| 20 | `a-15 ` | 900 |\n| 20 | A15 | 900 |\n| 35 | 118 | 250 |\n\n```sql\nSELECT Vendor, Amount, COUNT(*)\nFROM Payments\nGROUP BY Vendor,\n  UPPER(TRIM(InvoiceNo)), Amount\nHAVING COUNT(*) > 1;\n```\n\nThe first two rows become A-15 and form a group of 2, so vendor 20 is reported with a count of **2**. The third row stays apart as A15, although it is almost certainly the same invoice paid a third time. Removing the hyphen as well, with `REPLACE`, would raise the count to 3.",
+          "text": "| Vendor | InvoiceNo | Amount |\n|---:|---|---:|\n| 20 | A-15 | 900 |\n| 20 | `a-15 ` | 900 |\n| 20 | A15 | 900 |\n\n`TRIM` removes the trailing space and `UPPER` ignores case, so the first two form one group with a count of **2**. A15 stays separate, though it is likely the same invoice. Removing hyphens with `REPLACE` would make it 3.",
           "followups": [
             "What would the query return without UPPER and TRIM?",
             "How do I write the version with REPLACE?",
@@ -1219,7 +1219,7 @@
       ],
       "versions": {
         "isc-sql-joins-and-query-review.duplicate-payments-query.card-plain": 1,
-        "isc-sql-joins-and-query-review.duplicate-payments-query.card-example": 1,
+        "isc-sql-joins-and-query-review.duplicate-payments-query.card-example": 2,
         "isc-sql-joins-and-query-review.duplicate-payments-query.card-matters": 1
       }
     },
@@ -1287,9 +1287,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-sql-joins-and-query-review.credit-limit-report-gaps.card-example.v1",
+          "id": "isc-sql-joins-and-query-review.credit-limit-report-gaps.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co. runs the report on these open balances:\n\n| Customer | CreditLimit | Balance |\n|---|---:|---:|\n| Polar Inc. | 50000 | 65000 |\n| Cub Co. | 30000 | 12000 |\n| Koala Co. | NULL | 80000 |\n| ID 412, not on file | none | 9000 |\n\nOnly **Polar Inc.** is reported, for being $15,000 over. Cub Co. is rightly left off. Koala Co. owes more than anyone and is left off because its limit is NULL. Customer 412 never makes it through the inner join.\n\nSo the report shows one problem customer out of three. The two it omits, together owing $89,000, are the ones to whom nobody ever decided to give credit.",
+          "text": "| Customer | CreditLimit | Balance |\n|---|---:|---:|\n| Polar Inc. | 50000 | 65000 |\n| Koala Co. | NULL | 80000 |\n| ID 412, not on file | none | 9000 |\n\nOnly **Polar Inc.** is reported. Koala owes even more, but a total compared with a NULL limit is never true. Customer 412 has no match, so the inner join drops the invoice.",
           "followups": [
             "What would a complete exception report add?",
             "How did customer 412 get an invoice?",
@@ -1313,7 +1313,7 @@
       ],
       "versions": {
         "isc-sql-joins-and-query-review.credit-limit-report-gaps.card-plain": 1,
-        "isc-sql-joins-and-query-review.credit-limit-report-gaps.card-example": 1,
+        "isc-sql-joins-and-query-review.credit-limit-report-gaps.card-example": 2,
         "isc-sql-joins-and-query-review.credit-limit-report-gaps.card-matters": 1
       }
     },
@@ -1334,9 +1334,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-sql-joins-and-query-review.unrecorded-termination.card-example.v1",
+          "id": "isc-sql-joins-and-query-review.unrecorded-termination.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co. compares termination dates with paychecks dated November 15.\n\n| Employee | TerminationDate | Actually left |\n|---|---|---|\n| Lee | June 30 | June 30 |\n| Kim | NULL | Still employed |\n| Diaz | NULL | August 31 |\n\nAll three were paid on November 15. `TerminationDate < PayDate` returns **Lee only**. Kim's blank is correct. Diaz's is not: a manager never told HR, and the paychecks have gone on for more than two months.\n\nIn the database Kim and Diaz look the same. To tell them apart you need evidence from outside it, such as badge records, timesheets, or a list of staff confirmed by each manager.",
+          "text": "On November 15, Koala Co. pays Lee (left June 30, recorded), Kim (still employed, NULL), and Diaz (left August 31, never recorded, NULL). `TerminationDate < PayDate` returns **only Lee**, because a NULL date never passes the test. Diaz looks like Kim, so you need outside evidence, such as badge records.",
           "followups": [
             "How would I spot Diaz with a second query?",
             "Which control should have caught this?",
@@ -1360,7 +1360,7 @@
       ],
       "versions": {
         "isc-sql-joins-and-query-review.unrecorded-termination.card-plain": 1,
-        "isc-sql-joins-and-query-review.unrecorded-termination.card-example": 1,
+        "isc-sql-joins-and-query-review.unrecorded-termination.card-example": 2,
         "isc-sql-joins-and-query-review.unrecorded-termination.card-matters": 1
       }
     },

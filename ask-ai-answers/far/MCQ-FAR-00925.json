@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00925.mcq-concept.v1",
+      "id": "MCQ-FAR-00925.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question combines three of the chapter's ideas: classify each difference, correct the ledger where it is wrong, and carry the corrections downstream into the allowance.\n\nEach error is in the general ledger, so each needs an entry:\n\n| Item | Kind of difference | Effect on receivables |\n|---|---|---|\n| Approved credit memo that failed to post | Ledger error | -$5,000 |\n| Manual entry with no support | Ledger error, reversed | -$8,000 |\n| Sale shipped FOB shipping point December 30, recorded in January | Timing difference, cutoff wrong | +$21,000 |\n\nThe credit memo was approved, so the customer is entitled to it. The manual entry has no invoice behind it, so the receivable and the revenue it created are reversed. The sale shipped FOB shipping point, so control passed in Year 2, and the receivable belongs at December 31.\n\nCorrected gross receivables are $412,000 - $5,000 - $8,000 + $21,000 = $420,000.\n\nThen comes the downstream step. The required allowance is computed on the corrected balance: 2% × $420,000 = $8,400. The allowance's $3,000 credit balance before adjustment only tells Panda how much expense to record, $8,400 - $3,000 = $5,400. The reported allowance is the required $8,400, so net receivables are $420,000 - $8,400 = $411,600. See [Corrected Schedules and Entries](/far/accounting-basics/reconciliations-and-rollforwards#corrected-schedules-and-entries).",
+      "text": "Correct the ledger first, then carry the corrections into the allowance. All three errors are in the ledger:\n\n| Item | Kind of difference | Effect on receivables |\n|---|---|---|\n| Approved credit memo that failed to post | Ledger error | -$5,000 |\n| Manual entry with no support | Ledger error, reversed | -$8,000 |\n| Sale shipped FOB shipping point December 30, recorded in January | Timing difference, cutoff wrong | +$21,000 |\n\nThe required allowance is computed on corrected receivables: 2% × $420,000 = $8,400. That is the allowance reported, so net receivables are $411,600.\n\nThe $3,000 balance before adjustment affects only the expense: $8,400 - $3,000 = $5,400.\n\nSee [Corrected Schedules and Entries](/far/accounting-basics/reconciliations-and-rollforwards#corrected-schedules-and-entries).",
       "followups": [
         "Why does the credit memo go to sales returns and allowances?",
         "Would the subledger need any of these corrections?",
         "How did the reviewer find the unrecorded sale?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00925.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00925.mcq-explain-choices": 1,
-    "MCQ-FAR-00925.mcq-concept": 1,
+    "MCQ-FAR-00925.mcq-concept": 2,
     "MCQ-FAR-00925.mcq-steps": 1
   }
 }

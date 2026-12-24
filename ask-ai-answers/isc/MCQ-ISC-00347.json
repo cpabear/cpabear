@@ -3,33 +3,33 @@
   "hash": "be6ba4c160c7",
   "answers": [
     {
-      "id": "MCQ-ISC-00347.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00347.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the Privacy Rule applies, because it requires safeguards for PHI in any form. The files are paper only, so the Security Rule does not reach them, but the Privacy Rule does.\n\n**The Security Rule applies, because its physical safeguards include facility access controls.** Facility access controls really are a Security Rule physical safeguard, which is what makes this choice tempting. But the Security Rule protects only electronic PHI. These claim files have never been scanned or stored electronically.\n\n**The Breach Notification Rule applies, because the files were exposed to visitors.** Notice is required after a breach, which is an acquisition, access, use, or disclosure of PHI that the Privacy Rule does not permit. Exposure alone is a weakness, not yet a breach: no one is known to have looked at the files without permission, so there is nothing to report yet. If someone did view them, the rule could then apply.\n\n**No HIPAA rule applies, because the files hold no electronic PHI.** HIPAA is not limited to electronic records. Only the Security Rule is.\n\n**The Privacy Rule applies, because it requires safeguards for PHI in any form.** This is the answer. The Privacy Rule covers PHI on paper and spoken as well as electronic, and it carries its own, more general requirement that a covered entity keep appropriate administrative, technical, and physical safeguards to protect the privacy of that information. An unlocked room that any employee or visitor can walk into falls short.",
+      "text": "The answer is that the Privacy Rule applies, because it requires safeguards for PHI in any form. The paper files are outside the Security Rule.\n\n**The Security Rule applies, because its physical safeguards include facility access controls.** It covers only electronic PHI, and these files were never electronic.\n\n**The Breach Notification Rule applies, because the files were exposed to visitors.** Exposure is not yet a breach, since no one is known to have viewed them.\n\n**No HIPAA rule applies, because the files hold no electronic PHI.** Only the Security Rule is limited to electronic information.\n\n**The Privacy Rule applies, because it requires safeguards for PHI in any form.** This is the answer. An unlocked room open to any employee or visitor falls short of reasonable safeguards.",
       "followups": [
         "What would make this a breach under HIPAA?",
         "What safeguards would fix the storage room?",
         "Do spoken conversations count as PHI?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00347.mcq-concept.v1",
+      "id": "MCQ-ISC-00347.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what information each HIPAA rule reaches. The three rules overlap, but they do not cover the same ground.\n\n| Rule | Information it covers | What it requires |\n|---|---|---|\n| Privacy Rule | PHI in every form: paper, spoken, and electronic | Limits on use and disclosure, individual rights, and appropriate administrative, technical, and physical safeguards to protect privacy |\n| Security Rule | Electronic PHI (ePHI) only | Administrative, physical, and technical safeguards for the confidentiality, integrity, and availability of ePHI |\n| Breach Notification Rule | Unsecured PHI, in any form | Notices after a breach: an impermissible use or disclosure |\n\nThe Security Rule is the detailed one, with named safeguards like facility access controls and workstation security, so it is easy to reach for it whenever a question mentions locks and rooms. But its scope stops at electronic information. Paper records are protected by the Privacy Rule's own, more general safeguard requirement.\n\nBear's claim files exist only on paper and sit in a room that anyone can enter. That is a failure to keep reasonable safeguards for PHI, which the Privacy Rule requires. No one is known to have viewed them, so there is no breach yet to report. So the Privacy Rule is the one that applies. See [The Three HIPAA Rules](/isc/regulations-standards-and-frameworks/#the-three-hipaa-rules).",
+      "text": "The three HIPAA rules reach different information:\n\n| Rule | Information it covers | What it requires |\n|---|---|---|\n| Privacy Rule | PHI in every form: paper, spoken, and electronic | Limits on use and disclosure, individual rights, and appropriate administrative, technical, and physical safeguards to protect privacy |\n| Security Rule | Electronic PHI (ePHI) only | Administrative, physical, and technical safeguards for the confidentiality, integrity, and availability of ePHI |\n| Breach Notification Rule | Unsecured PHI, in any form | Notices after a breach: an impermissible use or disclosure |\n\nThe Security Rule's named safeguards, such as facility access controls, make it tempting whenever locks come up. But it stops at electronic information.\n\nBear's paper files sit in a room anyone can enter, which fails the Privacy Rule's safeguard requirement. No one is known to have viewed them, so there is no breach to report.\n\nSee [The Three HIPAA Rules](/isc/regulations-standards-and-frameworks/#the-three-hipaa-rules).",
       "followups": [
         "What are the Security Rule's three safeguard categories?",
         "If Bear scanned the files, which rules would apply?",
         "Who enforces the Privacy Rule?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00347.mcq-explain-choices": 1,
-    "MCQ-ISC-00347.mcq-concept": 1,
+    "MCQ-ISC-00347.mcq-explain-choices": 2,
+    "MCQ-ISC-00347.mcq-concept": 2,
     "MCQ-ISC-00347.mcq-remember": 1
   }
 }

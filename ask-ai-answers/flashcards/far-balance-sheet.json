@@ -6,9 +6,9 @@
       "hash": "f41da1c044af",
       "answers": [
         {
-          "id": "far-balance-sheet.current-noncurrent-line.card-plain.v1",
+          "id": "far-balance-sheet.current-noncurrent-line.card-plain.v2",
           "preset": "card-plain",
-          "text": "\"Current\" means soon, and this rule says how soon. For most companies it is a year. If something will turn into cash, be used up, or have to be paid within that time, it goes in the current group.\n\nBut a year is an odd yardstick for a business that works slowly. A winery may wait two years before a barrel is ready to sell. By a strict one-year test, almost none of its wine would count as current, though selling wine is all it does. So a slow business measures by its own rhythm: the time it takes to turn cash into goods and back into cash.",
+          "text": "\"Current\" means turned into cash, used up, or due soon. Soon usually means one year. A business that takes longer to turn cash into goods and back, such as a winery, uses its longer cycle instead.",
           "followups": [
             "What exactly is the operating cycle?",
             "Does the same line apply to liabilities?",
@@ -43,7 +43,7 @@
         }
       ],
       "versions": {
-        "far-balance-sheet.current-noncurrent-line.card-plain": 1,
+        "far-balance-sheet.current-noncurrent-line.card-plain": 2,
         "far-balance-sheet.current-noncurrent-line.card-example": 1,
         "far-balance-sheet.current-noncurrent-line.card-matters": 1
       }
@@ -711,9 +711,9 @@
       "hash": "62a6f5255f74",
       "answers": [
         {
-          "id": "far-balance-sheet.right-of-setoff.card-plain.v1",
+          "id": "far-balance-sheet.right-of-setoff.card-plain.v2",
           "preset": "card-plain",
-          "text": "You owe a friend $20, and the friend owes you $50. It is natural to say \"just give me $30\". A company may show only the $30 on its balance sheet, but the bar is higher than between friends.\n\nIt has to be the same two parties, each owing a known amount. The company must be allowed to net, must really plan to, and must be able to make it stick in court, even if the other side goes bankrupt. Miss one and both amounts are shown in full, because the company may have to pay all it owes and collect less than it is due.",
+          "text": "You may show one net amount only if the same two parties owe each other known amounts, and you have the right and the plan to net them, enforceable in court. Otherwise show both in full.",
           "followups": [
             "What if one of the amounts is only an estimate?",
             "How does this apply to bank overdrafts?",
@@ -748,7 +748,7 @@
         }
       ],
       "versions": {
-        "far-balance-sheet.right-of-setoff.card-plain": 1,
+        "far-balance-sheet.right-of-setoff.card-plain": 2,
         "far-balance-sheet.right-of-setoff.card-example": 1,
         "far-balance-sheet.right-of-setoff.card-matters": 1
       }

@@ -3,28 +3,28 @@
   "hash": "1f73ab561db9",
   "answers": [
     {
-      "id": "MCQ-TCP-00621.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00621.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $55,000. The amount realized includes the liabilities the buyer takes over, and §751 then carves the receivables and the recapture out of the gain as ordinary income.\n\n**$55,000.** This is the answer. Riley's amount realized is $170,000 of cash + $40,000 of liabilities assumed = $210,000. Her gain is $210,000 - $110,000 = $100,000. If Grizzly sold its hot assets at FMV, Riley would have $30,000 of ordinary income from the cash-method receivables and $15,000 from the §1245 recapture, $45,000 in all. The capital gain is $100,000 - $45,000 = $55,000.\n\n**$70,000.** This carves out the receivables but treats the $15,000 of §1245 recapture as capital gain: $100,000 - $30,000 = $70,000. For §751, depreciation recapture is an unrealized receivable, so it is ordinary income.\n\n**$85,000.** This carves out the recapture but treats the $30,000 of receivables as capital gain: $100,000 - $15,000 = $85,000. A cash-method partnership has not taxed its receivables yet, so they are unrealized receivables, a hot asset.\n\n**$100,000.** This treats the whole gain as capital gain. The gain is right, because it counts the liabilities, but §751 makes the part attributable to hot assets ordinary income.\n\nThe common trap of leaving out the $40,000 of liabilities does not appear among the choices, but it is the first thing to check. Riley's outside basis includes her share of the liabilities, so the amount realized must include her relief from them too.",
+      "text": "The answer is $55,000. The amount realized includes the debt the buyer takes over, and §751 carves the receivables and recapture out as ordinary income.\n\n**$55,000.** This is the answer. Amount realized is $170,000 + $40,000 = $210,000, so gain is $210,000 - $110,000 = $100,000. Ordinary income is $30,000 of receivables plus $15,000 of recapture, $45,000. Capital gain is $100,000 - $45,000 = $55,000.\n\n**$70,000.** This treats the $15,000 of §1245 recapture as capital. Recapture counts as an unrealized receivable, so it is ordinary.\n\n**$85,000.** This treats the $30,000 of receivables as capital. A cash-method partnership has not taxed them, so they are a hot asset.\n\n**$100,000.** This treats all the gain as capital. §751 makes the hot asset part ordinary.",
       "followups": [
         "Can Riley report the gain on the installment method?",
         "Why does relief from liabilities count as amount realized?",
         "What if Grizzly used the accrual method?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00621.mcq-concept.v2",
+      "id": "MCQ-TCP-00621.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests the seller's tax on a **sale of a partnership interest**: the amount realized, the gain, and its character.\n\nIn plain English, the seller's share of partnership debt counts on both sides. It was added to her outside basis when the partnership borrowed, so when the buyer takes it over, she is treated as receiving that much more. A seller whose basis was used up by debt-financed losses can owe tax while receiving little cash.\n\nThe rules:\n\n| Component | Riley's sale |\n|---|---:|\n| Cash received | $170,000 |\n| Plus liabilities the buyer takes over | 40,000 |\n| Amount realized | 210,000 |\n| Less outside basis, including the liabilities | (110,000) |\n| Gain | 100,000 |\n| Ordinary under §751: receivables $30,000 + recapture $15,000 | (45,000) |\n| Capital gain | $55,000 |\n\nThe character step is §751: the part of the gain attributable to hot assets (unrealized receivables, which include a cash-method partnership's receivables and depreciation recapture, and inventory) is ordinary income. Grizzly's other assets, cash and land held for investment, produce no ordinary income, so the rest is capital.\n\nThe planning table adds one more point: if part of the price were deferred, the installment method could defer only the capital gain. The §751 ordinary income from receivables and recapture is taxed in the year of sale. See [Planning a Sale](/tcp/entity-tax-planning/tax-planning-for-partnerships#planning-a-sale).",
+      "text": "A partner's share of partnership debt counts on both sides. It was added to outside basis, so when a buyer takes it over, it adds to the amount realized.\n\nGain is the amount realized (cash plus liabilities relieved) less outside basis. Then **§751** makes the part tied to hot assets ordinary: unrealized receivables (including cash-method receivables and depreciation recapture) and inventory. The rest is capital.\n\nGrizzly's cash and investment land produce no ordinary income. If part of the price were deferred, installment reporting could defer only the capital gain. See [Planning a Sale](/tcp/entity-tax-planning/tax-planning-for-partnerships#planning-a-sale).",
       "followups": [
         "Would collecting the receivables before selling reduce ordinary income?",
         "How does a §754 election help Riley's buyer?",
         "What if Riley's outside basis were $230,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00621.mcq-steps.v2",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00621.mcq-explain-choices": 2,
-    "MCQ-TCP-00621.mcq-concept": 2,
+    "MCQ-TCP-00621.mcq-explain-choices": 3,
+    "MCQ-TCP-00621.mcq-concept": 3,
     "MCQ-TCP-00621.mcq-steps": 2
   }
 }

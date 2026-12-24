@@ -3,33 +3,33 @@
   "hash": "db8a45696375",
   "answers": [
     {
-      "id": "MCQ-AUD-00170.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00170.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is except for matters related to the deficiency, the system provides reasonable assurance. SQMS 1 provides this conclusion for identified deficiencies that have a severe but not pervasive effect on the system and have not been remediated, which is exactly how the firm judged this one.\n\n**The system provides reasonable assurance that its objectives are being achieved.** This conclusion fits a system without severe unremediated deficiencies, or one whose severe deficiencies were remediated, with their effects corrected, by the time of the evaluation. This deficiency is still open at the evaluation date.\n\n**The system does not provide reasonable assurance that its objectives are being achieved.** This conclusion is for deficiencies that are severe and pervasive. The firm judged this one not pervasive, because it is confined to one small group, the employee benefit plan audit group.\n\n**Except for matters related to the deficiency, the system provides reasonable assurance.** This is the answer. The firm judged the deficiency severe, and it touches independence confirmations, one of the specified responses every firm must have. But it is confined to one small group, and it has not been fixed. After this conclusion, the firm must take prompt and appropriate action and communicate the conclusion to engagement teams and others whose responsibilities it affects, and to outside parties as its policies require.\n\n**No conclusion is possible until the deficiency has been remediated.** The evaluation is made as of a point in time and must reach one of the three conclusions. Unremediated deficiencies are reflected in the conclusion, not used as a reason to withhold one.",
+      "text": "The answer is except for matters related to the deficiency, the system provides reasonable assurance. SQMS 1 uses this when a deficiency is severe but not pervasive and is not yet fixed.\n\n**The system provides reasonable assurance that its objectives are being achieved.** This fits only if no severe deficiency is left unfixed. This one is still open.\n\n**The system does not provide reasonable assurance that its objectives are being achieved.** This is for severe and pervasive deficiencies. This one is confined to one small group.\n\n**Except for matters related to the deficiency, the system provides reasonable assurance.** This is the answer. The firm then acts promptly and communicates the conclusion to those affected.\n\n**No conclusion is possible until the deficiency has been remediated.** The evaluation must reach a conclusion at its date, even with open deficiencies.",
       "followups": [
         "How do these conclusions mirror audit opinions?",
         "Could remediation before the evaluation date change the conclusion?",
         "Which specified responses must every firm have?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00170.mcq-concept.v1",
+      "id": "MCQ-AUD-00170.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the annual evaluation under SQMS 1, and how a deficiency's severity and pervasiveness decide its conclusion.\n\nThe idea: at least once a year, the firm steps back and asks whether its system of quality management works. Like an auditor forming an opinion, the individual with ultimate responsibility, here the managing partner, evaluates the system as of a point in time and reaches one of three conclusions, which mirror the unmodified, qualified, and adverse opinions:\n\n| Deficiencies at the evaluation date | Conclusion | Mirrors |\n|---|---|---|\n| No severe deficiency left unremediated | The system provides reasonable assurance that its objectives are being achieved | Unmodified |\n| Severe but not pervasive, not remediated | Except for matters related to those deficiencies, the system provides reasonable assurance | Qualified |\n| Severe and pervasive | The system does not provide reasonable assurance | Adverse |\n\nA deficiency is pervasive when, for example, it affects several components of the system, several offices, or a substantial share of a type of engagement, or when the part of the firm it affects is fundamental to the firm as a whole. A severe deficiency that has been remediated, with its effects corrected by the time of the evaluation, need not stand in the way of the first conclusion.\n\nApplied here, the benefit plan group's failure to obtain independence confirmations is severe in the firm's judgment, but confined to one small group, so it is not pervasive, and it is still open. That is the middle row. After that conclusion, the firm takes prompt and appropriate action and communicates the conclusion to those it affects. See [The Annual Evaluation](/aud/ethics-professional-responsibilities-and-general-principles/quality-management#the-annual-evaluation).",
+      "text": "At least annually, the person with ultimate responsibility, here the managing partner, evaluates the system as of a point in time. The three conclusions resemble unmodified, qualified, and adverse opinions:\n\n| Deficiencies at the evaluation date | Conclusion |\n|---|---|\n| No severe one left unremediated | Reasonable assurance |\n| Severe but not pervasive, unremediated | Reasonable assurance **except for** related matters |\n| Severe and pervasive | No reasonable assurance |\n\nA deficiency is pervasive if, for example, it affects several components or offices. Here it is severe, confined to one group, and open. See [The Annual Evaluation](/aud/ethics-professional-responsibilities-and-general-principles/quality-management#the-annual-evaluation).",
       "followups": [
         "When would this deficiency count as pervasive?",
         "What does the PCAOB require after its annual evaluation?",
         "Does the conclusion go to anyone outside the firm?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00170.mcq-explain-choices": 1,
-    "MCQ-AUD-00170.mcq-concept": 1,
+    "MCQ-AUD-00170.mcq-explain-choices": 2,
+    "MCQ-AUD-00170.mcq-concept": 2,
     "MCQ-AUD-00170.mcq-remember": 1
   }
 }

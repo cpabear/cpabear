@@ -3,33 +3,33 @@
   "hash": "b06860a19a91",
   "answers": [
     {
-      "id": "MCQ-REG-00123.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00123.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the situation in which Bear, which agrees it owes $12,000, pays $9,000 in cash on June 1. A creditor's promise to accept less than a liquidated debt binds it only if the debtor gives something new, and here Bear gave only part of what it already owed.\n\n**Bear honestly disputes the repairs, and the parties settle for $9,000.** A good-faith dispute makes the debt unliquidated. Each side gives something up: Bear its claim that it owes less, and Polar its claim that it is owed more. That exchange is consideration, so paying $9,000 discharges the whole claim.\n\n**At Polar's request, Bear pays $11,000 on May 1, a month early.** Bear had no duty to pay before June 1. Paying early is a new detriment to Bear, so it is consideration for Polar's promise to accept less, and the remaining $1,000 is discharged.\n\n**Bear gives Polar a used pickup truck worth $9,000.** Bear owed cash, not a truck. Delivering property instead is a different performance from the one owed, so it is consideration, and the debt is discharged even though the truck is worth less than $12,000.\n\n**Bear, which agrees it owes $12,000, pays $9,000 in cash on June 1.** This is the answer. The debt is liquidated: due, certain in amount, and undisputed. Paying $9,000 of it on the due date, in the form owed, is only part of Bear's preexisting duty, so Polar's promise to forgive the rest lacks consideration. Polar may recover the remaining $12,000 - $9,000 = $3,000.\n\nPolar's agreement was in writing in every situation, so the writing cannot be what separates them. Consideration is.",
+      "text": "The answer is the situation in which Bear, which agrees it owes $12,000, pays $9,000 in cash on June 1. A promise to accept less on an undisputed debt needs something new from the debtor.\n\n**Bear honestly disputes the repairs, and the parties settle for $9,000.** The good-faith dispute makes the debt unliquidated. Each side gives up a claim, so the settlement binds.\n\n**At Polar's request, Bear pays $11,000 on May 1, a month early.** Paying early is new consideration, so the other $1,000 is discharged.\n\n**Bear gives Polar a used pickup truck worth $9,000.** A different performance is consideration, even if the truck is worth less.\n\n**Bear, which agrees it owes $12,000, pays $9,000 in cash on June 1.** This is the answer. Bear gave only part of what it already owed, so Polar may recover $12,000 - $9,000 = $3,000.",
       "followups": [
         "What makes a debt liquidated rather than unliquidated?",
         "What if Bear had paid the $9,000 a week early?",
         "Does the truck have to be worth the full $12,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00123.mcq-concept.v1",
+      "id": "MCQ-REG-00123.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question applies the preexisting duty rule to a creditor who agrees to take less than it is owed. The question is always the same: what did the debtor give in exchange for the creditor's promise to forgive the rest?\n\nThe answer depends on the kind of debt:\n\n| Debt | Meaning | Paying the agreed lesser amount discharges the rest? |\n|---|---|---|\n| Liquidated | Due, certain in amount, and not disputed | No, unless the debtor also gives something new |\n| Unliquidated | Existence or amount honestly disputed in good faith | Yes |\n\nFor a liquidated debt, paying part of it is only part of what the debtor already owed, so it is not consideration. Something new changes that: paying before the due date, or paying in a different form, such as property instead of cash. For an unliquidated debt, the settlement itself is the bargain, because each side gives up its claim.\n\nApply it to Bear's four situations. The honest dispute makes the debt unliquidated, and the early payment and the truck are something new, so in those three Polar's promise binds it. Only when Bear admits the $12,000 debt and pays $9,000 in cash on the due date has it given nothing beyond its existing duty. Polar may keep the $9,000 and still recover $3,000. See [Settling a Debt for Less](/reg/business-law/contracts#settling-a-debt-for-less).",
+      "text": "Whether the rest of a debt is forgiven depends on what the debtor gives for the creditor's promise.\n\n| Debt | Meaning | Paying the agreed lesser amount discharges the rest? |\n|---|---|---|\n| Liquidated | Due, certain in amount, and not disputed | No, unless the debtor also gives something new |\n| Unliquidated | Existence or amount honestly disputed in good faith | Yes |\n\nSomething new supplies consideration, such as paying early or giving property instead of cash. In an honest dispute, the settlement is the bargain.\n\nOnly Bear's plain part payment of an admitted debt gives Polar nothing new, so Polar can still collect the balance.\n\nSee [Settling a Debt for Less](/reg/business-law/contracts#settling-a-debt-for-less).",
       "followups": [
         "Why does an honest dispute count as consideration?",
         "How is this different from an accord and satisfaction?",
         "What if Bear's dispute were not in good faith?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00123.mcq-explain-choices": 1,
-    "MCQ-REG-00123.mcq-concept": 1,
+    "MCQ-REG-00123.mcq-explain-choices": 2,
+    "MCQ-REG-00123.mcq-concept": 2,
     "MCQ-REG-00123.mcq-remember": 1
   }
 }

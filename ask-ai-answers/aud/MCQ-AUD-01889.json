@@ -15,16 +15,16 @@
       "written": "2026-12-22"
     },
     {
-      "id": "MCQ-AUD-01889.mcq-concept.v1",
+      "id": "MCQ-AUD-01889.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests how to project misstatements from a nonstatistical sample when one of them looks like a one-off.\n\nThe idea: the auditor picks a sample to represent the population, so what goes wrong in the sample is evidence of what goes wrong in the rest. Leaving out the errors with unusual explanations would bias the estimate downward.\n\nThe rule: AU-C 530 has the auditor investigate the nature and cause of the misstatements and project them to the population. It has no exception for a misstatement that looks isolated. ISA 530, the international standard, does have one, for a proven anomaly in extremely rare circumstances. The Auditing Standards Board left it out because its terms could be read inconsistently and misused.\n\n| Misstatement | Projected? |\n|---|---|\n| Found in the sample, usual cause | Yes |\n| Found in the sample, cause looks isolated | Yes |\n| Found in items tested in full | No; added as found |\n\nApplied to Kodiak: the $400,000 sample holds $2,000 of pricing errors and a $6,000 duplicate invoice, a rate of 2%. Applied to $3,600,000, that is $72,000 of projected misstatement, which the auditor compares with tolerable misstatement.\n\nSee [Misstatements That Look Isolated](/aud/audit-sampling/sampling-for-substantive-tests#misstatements-that-look-isolated).",
+      "text": "A sample represents the population, so errors in it are evidence about the rest. Leaving out errors with unusual explanations would bias the estimate downward.\n\nAU-C 530 has the auditor investigate the nature and cause of misstatements and project them to the population, with no exception for one that looks isolated. The international standard, ISA 530, excludes a proven anomaly in extremely rare circumstances. U.S. standards left that out. Items tested in full are added as found, not projected.\n\nSo Kodiak's duplicate invoice is projected with its pricing errors: ($2,000 + $6,000) ÷ $400,000 = 2%, and 2% × $3,600,000 = $72,000. See [Misstatements That Look Isolated](/aud/audit-sampling/sampling-for-substantive-tests#misstatements-that-look-isolated).",
       "followups": [
         "Why are items tested in full treated differently?",
         "How does the auditor use the cause of a misstatement?",
         "What if projected misstatement is close to tolerable misstatement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-22"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-AUD-01889.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-AUD-01889.mcq-explain-choices": 1,
-    "MCQ-AUD-01889.mcq-concept": 1,
+    "MCQ-AUD-01889.mcq-concept": 2,
     "MCQ-AUD-01889.mcq-steps": 1
   }
 }

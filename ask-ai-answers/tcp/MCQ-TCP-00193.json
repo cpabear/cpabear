@@ -15,16 +15,16 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00193.mcq-concept.v2",
+      "id": "MCQ-TCP-00193.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests the annual contribution limit on a Trump account, the new children's account that OBBBA created.\n\nIn plain English, a Trump account is a traditional IRA set up for a child under 18. Families, employers, and others can put money in, but the account has one yearly cap, $5,000 per child, shared by everyone. A few kinds of deposits sit outside the cap, mainly money from the government and from charities.\n\nThe rules from the chapter:\n\n| Contribution | Counts toward the $5,000 limit? |\n|---|---|\n| Parents, grandparents, other individuals | Yes |\n| Employer under §128 (up to $2,500 per employee, excluded from the employee's income) | Yes |\n| Treasury's $1,000 pilot deposit (U.S.-citizen children with an SSN born in 2025 through 2028) | No |\n| Qualified general contributions from governments or charities | No |\n| Rollovers | No |\n\nFor Robin's daughter in 2027:\n\n| Source | Amount | Counted |\n|---|---:|---:|\n| Treasury pilot | $1,000 | $0 |\n| Bear Co. under §128 | 2,500 | 2,500 |\n| Robin | 1,000 | 1,000 |\n| Used of the $5,000 limit | | $3,500 |\n\nThat leaves $5,000 - $3,500 = $1,500 for Robin's parents. See [Trump Accounts](/tcp/personal-financial-planning/#trump-accounts).",
+      "text": "A **Trump account** is a traditional IRA for a child under 18, with one yearly limit of $5,000 per child shared by all contributors. Some deposits fall outside it:\n\n| Contribution | Counts toward $5,000? |\n|---|---|\n| Parents, grandparents, other individuals | Yes |\n| Employer under §128 (up to $2,500 per employee, excluded from income) | Yes |\n| Treasury's $1,000 pilot deposit (U.S.-citizen children with an SSN born 2025 through 2028) | No |\n| Qualified general contributions from governments or charities | No |\n| Rollovers | No |\n\nSo Bear's and Robin's contributions use up room, but the Treasury deposit does not.\n\nSee [Trump Accounts](/tcp/personal-financial-planning/#trump-accounts).",
       "followups": [
         "How are Trump account withdrawals taxed after 18?",
         "Is a Trump account or a 529 better for college?",
         "What investments can a Trump account hold?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00193.mcq-steps.v2",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00193.mcq-explain-choices": 2,
-    "MCQ-TCP-00193.mcq-concept": 2,
+    "MCQ-TCP-00193.mcq-concept": 3,
     "MCQ-TCP-00193.mcq-steps": 2
   }
 }

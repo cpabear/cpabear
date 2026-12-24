@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01690.mcq-concept.v1",
+      "id": "MCQ-BAR-01690.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests how a refunding's deferred amount enters net investment in capital assets.\n\nThe idea: net investment in capital assets shows how much of the fund's capital assets is owned outright rather than financed with debt. When the debt that financed those assets has been refunded, the deferred amount from the refunding is part of the cost of that debt, so it belongs in the same component.\n\nThe rule: net investment in capital assets equals capital assets net of accumulated depreciation, less the outstanding debt attributable to acquiring, building, or improving them, with the deferred outflows and inflows of resources attributable to that debt included as well. A deferred outflow adds to net position (net position = assets + deferred outflows - liabilities - deferred inflows), so it raises this component. As the chapter notes for its own refunding, because the refunded bonds financed capital assets, the deferred outflow is part of net investment in capital assets.\n\nApplied to Bear City's electric fund: $24,000,000 of net capital assets, less all $9,000,000 of capital-related revenue bonds, plus the $270,000 deferred outflow, gives $15,270,000. The operating note and the pension deferred inflows are not related to capital assets and fall into unrestricted net position.\n\nSee [Deferred Amounts From Debt Refundings](/bar/governmental-financial-statements/proprietary-funds-financial-statements#deferred-amounts-from-debt-refundings) and [Statement of Net Position](/bar/governmental-financial-statements/proprietary-funds-financial-statements#statement-of-net-position).",
+      "text": "Net investment in capital assets shows how much of the capital assets is not financed by debt.\n\nIt is capital assets net of depreciation, **less** debt attributable to acquiring, building, or improving them, **adjusted** for the deferred outflows and inflows tied to that debt. A refunding's deferred outflow adds to the amount.\n\nThe operating note and pension deferred inflows are not tied to capital assets, so they fall into unrestricted net position. See [Deferred Amounts From Debt Refundings](/bar/governmental-financial-statements/proprietary-funds-financial-statements#deferred-amounts-from-debt-refundings) and [Statement of Net Position](/bar/governmental-financial-statements/proprietary-funds-financial-statements#statement-of-net-position).",
       "followups": [
         "How is the $270,000 deferred outflow reduced each year?",
         "Would a board designation for new equipment change this?",
         "What goes into restricted net position for this fund?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01690.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01690.mcq-explain-choices": 1,
-    "MCQ-BAR-01690.mcq-concept": 1,
+    "MCQ-BAR-01690.mcq-concept": 2,
     "MCQ-BAR-01690.mcq-steps": 1
   }
 }

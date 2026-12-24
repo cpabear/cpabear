@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00348.mcq-concept.v1",
+      "id": "MCQ-BAR-00348.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what happens to EPS when a company borrows to buy back its own shares. The transaction pulls EPS in two directions: net income falls by the after-tax interest on the new debt, and the shares outstanding fall by the shares bought. Which effect wins depends on one comparison.\n\nThe rule: EPS rises when the after-tax interest rate is below the **earnings yield** on the shares bought (EPS divided by the price paid, the inverse of the price-earnings ratio), and falls when it is above.\n\nFor Grizzly:\n\n- **Earnings yield:** EPS before is $1,200,000 ÷ 400,000 = $3.00, and $3.00 ÷ $40 = 7.5%.\n- **After-tax cost of the bonds:** 8% × (1 - 25%) = 6%.\n\nSince 6% is below 7.5%, EPS should rise, and the numbers confirm it:\n\n| | Before | After |\n|---|---:|---:|\n| Net income | $1,200,000 | $1,080,000 |\n| Shares outstanding | 400,000 | 350,000 |\n| EPS | $3.00 | $3.09 |\n\nHigher EPS does not by itself make shareholders better off: the added leverage makes each share riskier. And because the bonds are issued at the start of the year, the 50,000 retired shares are out of the count for the whole year. See [Earnings per Share After a Debt-Financed Buyback](/bar/business-analysis-prospective/risk-management#earnings-per-share-after-a-debt-financed-buyback).",
+      "text": "A debt-financed buyback lowers both net income (by after-tax interest) and shares. EPS rises if the after-tax interest rate is below the **earnings yield** (EPS ÷ share price), and falls if it is above.\n\nHere the bonds cost 8% × 75% = 6%, below the yield of $3.00 ÷ $40 = 7.5%. So EPS rises, from $3.00 to $3.09.\n\nHigher EPS alone does not make shareholders better off, because the added debt raises risk. See [Earnings per Share After a Debt-Financed Buyback](/bar/business-analysis-prospective/risk-management#earnings-per-share-after-a-debt-financed-buyback).",
       "followups": [
         "Does higher EPS mean shareholders are better off?",
         "What happens to debt-to-equity after the buyback?",
         "At what share price would EPS stay at $3.00?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00348.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00348.mcq-explain-choices": 1,
-    "MCQ-BAR-00348.mcq-concept": 1,
+    "MCQ-BAR-00348.mcq-concept": 2,
     "MCQ-BAR-00348.mcq-steps": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "9e29d626937b",
   "answers": [
     {
-      "id": "MCQ-AUD-00799.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00799.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a qualified opinion because of a departure from GAAP. ASC 850 lets a disclosure say that related party transactions were made on terms equivalent to arm's-length transactions only if management can substantiate the claim. Bear's management cannot, and it will not remove the statement, so Note 11 misstates the disclosures. The effect is material but not pervasive, so the opinion is qualified.\n\n**Unmodified with an emphasis-of-matter paragraph.** An emphasis-of-matter paragraph can point only to a matter that is appropriately disclosed. A note that makes an unsupported arm's-length claim is not, so a paragraph cannot cure it.\n\n**Qualified because of a departure from GAAP.** This is the answer. The unsupported claim is a misstatement in the disclosures, and a material but not pervasive misstatement calls for a qualified opinion.\n\n**Adverse because of a departure from GAAP.** The kind of problem is right, but the degree is wrong. An adverse opinion is for misstatements that are material and pervasive. The claim affects one disclosure, and the auditor judged it not pervasive.\n\n**Disclaimer because of a scope limitation.** Management's lack of evidence sounds like a scope limitation, but the problem is not missing evidence about the amounts in the statements. GAAP forbids the claim unless it is substantiated, so leaving it in is a departure from the framework: a misstatement, not a scope limitation.",
+      "text": "The answer is a qualified opinion because of a departure from GAAP. A note may say related party terms were equivalent to arm's length only if management can substantiate it. Bear cannot, and the effect is material but not pervasive.\n\n**Unmodified with an emphasis-of-matter paragraph.** Such a paragraph can point only to a matter that is properly disclosed. It cannot cure an unsupported claim.\n\n**Qualified because of a departure from GAAP.** This is the answer. The unsupported claim misstates the disclosures, and a material but not pervasive misstatement calls for a qualified opinion.\n\n**Adverse because of a departure from GAAP.** The kind of problem is right, but an adverse opinion needs a pervasive effect. The claim affects one disclosure, and the auditor judged it not pervasive.\n\n**Disclaimer because of a scope limitation.** Management's lack of evidence may look like a scope limitation. But GAAP forbids the claim unless it is substantiated, so keeping it in is a misstatement.",
       "followups": [
         "What if management removed the arm's-length sentence?",
         "When would the auditor express an adverse opinion here?",
         "Why can't the auditor confirm arm's-length terms itself?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00799.mcq-concept.v1",
+      "id": "MCQ-AUD-00799.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the auditor treats an unsupported claim that related party transactions were made at arm's length.\n\nThe idea: related party transactions often are not negotiated at arm's length, which is part of why they are disclosed. A sentence saying they were on arm's-length terms reassures readers, so ASC 850 allows it only when management can substantiate it. The auditor generally cannot confirm such terms on its own, so it needs evidence that supports management's claim.\n\nWhat happens next depends on management:\n\n| Situation | Result |\n|---|---|\n| Management supports the claim | The disclosure stands |\n| Management removes or revises the claim | The disclosure is fixed |\n| No support, and management keeps the claim | Departure from GAAP: qualified if material but not pervasive, adverse if pervasive |\n\nThe key classification is in the last row. The missing support might look like a scope limitation, but the problem is that GAAP prohibits the sentence without it. Keeping the sentence is a misstatement in the notes, so the modification is for a departure from the framework.\n\nFor Bear, the relationship and the purchases are disclosed, but Note 11 keeps an arm's-length claim management cannot support, and the auditor judged the effect material but not pervasive. The opinion is qualified because of a departure from GAAP. See [Responding to Related Party Transactions](/aud/auditing-specific-accounts-and-transactions/auditing-related-parties#responding-to-related-party-transactions).",
+      "text": "Related party deals often are not negotiated at arm's length. A note saying they were reassures readers, so ASC 850 allows that statement only when management can substantiate it.\n\n| Situation | Result |\n|---|---|\n| Management supports the claim | The disclosure stands |\n| Management removes or revises the claim | The disclosure is fixed |\n| No support, and management keeps the claim | Departure from GAAP: qualified if material but not pervasive, adverse if pervasive |\n\nThe missing support may look like a scope limitation. It is not, because GAAP prohibits the sentence without support, so keeping it misstates the notes. Bear keeps the claim, with an effect that is material but not pervasive, so the opinion is qualified.\n\nSee [Responding to Related Party Transactions](/aud/auditing-specific-accounts-and-transactions/auditing-related-parties#responding-to-related-party-transactions).",
       "followups": [
         "When is an emphasis-of-matter paragraph right for related parties?",
         "What must Bear's note say about the purchases?",
         "What if the auditor couldn't get the purchase records?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00799.mcq-explain-choices": 1,
-    "MCQ-AUD-00799.mcq-concept": 1,
+    "MCQ-AUD-00799.mcq-explain-choices": 2,
+    "MCQ-AUD-00799.mcq-concept": 2,
     "MCQ-AUD-00799.mcq-remember": 1
   }
 }

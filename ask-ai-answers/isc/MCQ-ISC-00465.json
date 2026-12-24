@@ -3,33 +3,33 @@
   "hash": "d8682065bc50",
   "answers": [
     {
-      "id": "MCQ-ISC-00465.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00465.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is elevation of privilege. An employee who was never granted administrator rights can open the administration page and create user accounts, so he gains rights he was never given.\n\n**Spoofing.** Spoofing is pretending to be another user or system, and it defeats authentication. The employee acts under his own user ID; he is not pretending to be anyone.\n\n**Elevation of privilege.** This is the answer. Elevation of privilege is gaining rights that were never granted, and it defeats authorization. The system checks that the user is signed in but not whether the user may open the administration page, so any employee who types its address gets an administrator's power to create accounts.\n\n**Information disclosure.** Information disclosure is exposing data to people who should not see it, and it defeats confidentiality. The threat here is not that the employee can see something, but that an ordinary user can take administrator actions.\n\n**Repudiation.** Repudiation is denying an action when the system cannot prove otherwise. Every action here is logged under the employee's own user ID, so the system can prove who did what.\n\nThe logging detail rules out two choices at once: with every action tied to the employee's own ID, he is neither posing as someone else nor able to deny what he did. The fix is to check the user's rights on every administrative request, not just that the user is signed in.",
+      "text": "The answer is elevation of privilege. An employee never granted administrator rights can open the administration page and create accounts.\n\n**Spoofing.** Spoofing is pretending to be another user or system. The employee acts under his or her own user ID.\n\n**Elevation of privilege.** This is the answer. It is gaining rights never granted, which defeats authorization. The system confirms who is signed in but not what that user may do.\n\n**Information disclosure.** This exposes data to people who should not see it. The problem here is taking administrator actions.\n\n**Repudiation.** This is denying an action the system cannot prove. Every action is logged under the employee's ID.",
       "followups": [
         "How do authentication and authorization differ in STRIDE?",
         "What would make this a spoofing threat instead?",
         "When in a system's life should threat modeling happen?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00465.mcq-concept.v1",
+      "id": "MCQ-ISC-00465.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This review question tests STRIDE again, this time the elevation of privilege category and how it differs from spoofing.\n\nSTRIDE sorts threats into six types, each the opposite of a security property. Two of them are easy to confuse because both involve access:\n\n| Category | What happens | Property defeated |\n|---|---|---|\n| Spoofing | Someone pretends to be another user or system | Authentication: who the user is |\n| Elevation of privilege | Someone gains rights that were never granted | Authorization: what the user may do |\n\nAuthentication and authorization are separate checks. A system can correctly know who a user is and still fail to check what that user is allowed to do. That second failure is elevation of privilege.\n\nPolar's team found that an employee who types the address of the administration page can open it and create new user accounts, even though he was never granted administrator rights. The system knows exactly who he is: every action is logged under his own ID. So it is not spoofing, and since the system can prove who acted, it is not repudiation. Nothing is exposed for him to read, so it is not information disclosure. What he gains is the administrator's power to create accounts, a right never granted, which is elevation of privilege.\n\nThe fix follows from the property: check the user's rights on every administrative request, not just whether the user is signed in. Finding this while the system is being designed is exactly what threat modeling is for. See [Threat Modeling and the Threat Landscape](/isc/security/threats-and-attacks#threat-modeling-and-the-threat-landscape).",
+      "text": "STRIDE's six categories each defeat a security property. Two involve access:\n\n| Category | What happens | Property defeated |\n|---|---|---|\n| Spoofing | Someone pretends to be another user or system | Authentication: who the user is |\n| Elevation of privilege | Someone gains rights that were never granted | Authorization: what the user may do |\n\nA system can know who a user is and still fail to check what the user may do. Polar logs every action under the employee's ID, so this is not spoofing or repudiation. The employee gains the power to create accounts, which was never granted.\n\nThe fix is to check rights on every administrative request.\n\nSee [Threat Modeling and the Threat Landscape](/isc/security/threats-and-attacks#threat-modeling-and-the-threat-landscape).",
       "followups": [
         "What four questions guide a threat modeling session?",
         "How does PASTA tie threats to business risk?",
         "What makes repudiation different from spoofing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00465.mcq-explain-choices": 1,
-    "MCQ-ISC-00465.mcq-concept": 1,
+    "MCQ-ISC-00465.mcq-explain-choices": 2,
+    "MCQ-ISC-00465.mcq-concept": 2,
     "MCQ-ISC-00465.mcq-remember": 1
   }
 }

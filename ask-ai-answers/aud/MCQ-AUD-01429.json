@@ -3,16 +3,16 @@
   "hash": "742e353aa823",
   "answers": [
     {
-      "id": "MCQ-AUD-01429.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01429.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is periodically restoring data from a backup and checking it. Backup and recovery procedures work only if they are tested, and Ursa has never tested its recovery.\n\n**Storing a second copy at the headquarters.** Ursa already stores its backups in another city, so it has off-site copies. Another copy does nothing to show that any copy can actually be restored. This choice mistakes more backups for tested backups.\n\n**Periodically restoring data from a backup and checking it.** This is the answer. IT operations controls include backup and recovery procedures that are periodically tested. Restoring data and checking it shows whether the backup files are usable and whether the recovery steps work, before Ursa needs them after a real failure.\n\n**Requiring IT management to approve changes to the backup job.** This is a change management control. It keeps the backup job from being altered without approval, but the job could run exactly as designed and still produce files that cannot be restored.\n\n**Restricting access to the backup files.** This is an access control. It protects the backups from misuse or tampering, but it does not show that they can be used to recover data.\n\nThe other facts (automatic scheduling, failure alerts, and storage in another city) show that most of Ursa's operations controls are sound. They narrow the gap to the one step that has never been done.",
+      "text": "The answer is periodically restoring data from a backup and checking it. Backups and recovery need testing, and Ursa has never tried a restore.\n\n**Storing a second copy at the headquarters.** Ursa already has copies in another city. More copies do not show any can be restored.\n\n**Periodically restoring data from a backup and checking it.** This is the answer. It shows the files are usable and the recovery steps work before a real failure.\n\n**Requiring IT management to approve changes to the backup job.** This controls changes. An unchanged job can still produce unusable files.\n\n**Restricting access to the backup files.** This protects the files from misuse. It does not show they can be restored.",
       "followups": [
         "What does incident management cover?",
         "How does job monitoring protect the completeness of the ledger?",
         "Are backups a general IT control or an application control?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-AUD-01429.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-AUD-01429.mcq-explain-choices": 1,
+    "MCQ-AUD-01429.mcq-explain-choices": 2,
     "MCQ-AUD-01429.mcq-concept": 1
   }
 }

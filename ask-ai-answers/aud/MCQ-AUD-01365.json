@@ -3,16 +3,16 @@
   "hash": "244dd4633afc",
   "answers": [
     {
-      "id": "MCQ-AUD-01365.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01365.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Material, because it hides a decline in pretax income.\" A misstatement well below overall materiality can still be material because of what it does, and hiding a change in earnings or another trend is one of the standard examples.\n\n**Immaterial, one-fourth of overall materiality.** The arithmetic is right ($50,000 ÷ $200,000 = 25%), but size is only half of the test. Materiality looks at nature as well as size, and this misstatement changes the story the statements tell.\n\n**Material, hides a decline in pretax income.** This is the answer. Corrected pretax income is $4,030,000 - $50,000 = $3,980,000, which is $20,000 below Year 1's $4,000,000. The draft statements show a ninth straight year of growth; the correct figures show a decline. Polar's shareholders and lenders follow that trend closely, so the misstatement would influence their judgment.\n\n**Immaterial, below performance materiality.** Performance materiality ($140,000) is used to plan and perform procedures, not to evaluate the misstatements the auditor finds. And a misstatement that reverses a trend users watch can be material at any size.\n\n**Material, revenue misstatements presumed material.** This borrows a rule from a neighboring topic. Auditors presume a risk of fraud in revenue recognition, but no rule makes every revenue misstatement material. This one is material because of the trend it hides, not because it is in revenue.",
+      "text": "The answer is that it is material because it hides a decline in pretax income. Corrected income is $4,030,000 - $50,000 = $3,980,000, below Year 1's $4,000,000.\n\n**Immaterial, one-fourth of overall materiality.** The math is right, but nature counts as well as size.\n\n**Material, hides a decline in pretax income.** This is the answer. Users follow the eight-year growth trend, and the draft wrongly extends it.\n\n**Immaterial, below performance materiality.** Performance materiality is for planning procedures, not judging misstatements found.\n\n**Material, revenue misstatements presumed material.** There is no such rule. Auditors presume a fraud risk in revenue recognition, which is different.",
       "followups": [
         "What if corrected income still exceeded Year 1's?",
         "Can a misstatement that raises management's bonus be material?",
         "How does a debt covenant make a small misstatement material?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-AUD-01365.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-AUD-01365.mcq-explain-choices": 1,
+    "MCQ-AUD-01365.mcq-explain-choices": 2,
     "MCQ-AUD-01365.mcq-concept": 1
   }
 }

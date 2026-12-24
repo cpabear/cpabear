@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-01004.mcq-concept.v1",
+      "id": "MCQ-AUD-01004.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the difference between entity-level and process-level controls in the top-down approach of AS 2201.\n\nThe auditor of ICFR does not test every control. It starts at the top, with the financial statements and the overall risks to ICFR, then evaluates entity-level controls, then identifies significant accounts and disclosures and their relevant assertions, understands the likely sources of misstatement, and only then selects process-level controls to test. Entity-level controls come early because they can change how much testing is needed below them.\n\n**Entity-level controls** reach across the company. The chapter lists:\n\n- the control environment and controls over management override;\n- the company's risk assessment process;\n- centralized processing and controls, including shared service centers;\n- controls that monitor results of operations, and controls that monitor other controls (internal audit, the audit committee, self-assessment programs);\n- controls over the period-end financial reporting process; and\n- policies on significant business control and risk management practices.\n\n**Process-level controls** sit inside one cycle and address particular assertions about particular accounts.\n\nOf the choices, only the controls over the period-end financial reporting process appear on the entity-level list. The three-way match, credit approval, and the comparison of counts with perpetual records each belong to one cycle (expenditure, revenue, and inventory). See [The Top-Down, Risk-Based Approach](/aud/completing-the-audit-and-reporting/reporting-on-internal-control#the-top-down-risk-based-approach).",
+      "text": "Under the top-down approach of AS 2201, the auditor does not test every control. It starts with the financial statements and overall risks, evaluates entity-level controls, then identifies significant accounts and assertions, understands likely sources of misstatement, and selects process-level controls.\n\n**Entity-level controls** reach across the company, such as:\n\n- the control environment and controls over management override;\n- the risk assessment process;\n- centralized processing, including shared service centers;\n- monitoring of results and of other controls;\n- the period-end financial reporting process; and\n- policies on significant business control and risk management.\n\n**Process-level controls** sit inside one cycle. The match, credit approval, and count comparison are each process-level.\n\nSee [The Top-Down, Risk-Based Approach](/aud/completing-the-audit-and-reporting/reporting-on-internal-control#the-top-down-risk-based-approach).",
       "followups": [
         "Why is the control environment entity-level if it detects nothing itself?",
         "What makes an account significant in an integrated audit?",
         "Why is the period-end process always important to evaluate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-01004.mcq-explain-choices": 1,
-    "MCQ-AUD-01004.mcq-concept": 1,
+    "MCQ-AUD-01004.mcq-concept": 2,
     "MCQ-AUD-01004.mcq-remember": 1
   }
 }

@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00594.mcq-concept.v1",
+      "id": "MCQ-AUD-00594.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the group auditor responds when a component auditor falls short, and why independence is handled differently from competence.\n\nBefore involving a component auditor, the group engagement partner determines whether it understands and will comply with the ethical requirements that apply to the group audit, including independence, and whether it has the competence and capabilities the work calls for. The shortfalls lead to different responses:\n\n| Shortfall | Can more involvement cure it? | Response |\n|---|---|---|\n| Lack of independence | No | Do not use the firm's work or make reference to its audit; obtain the evidence another way |\n| Serious concerns about competence | No | Do not use the firm's work |\n| Less serious concerns about competence | Often | More detailed instructions, more frequent communication, visits, review of more working papers |\n\nThe logic: closer involvement can fill gaps in skill, because the group auditor can guide and check the work. It cannot fill a gap in independence, because the problem is the firm's relationship with the client, which no amount of review changes.\n\nApplied to Panda: the Mexican firm holds a direct financial interest in Panda, which impairs its independence under the ethical requirements that apply to the group audit. Its long industry experience speaks to competence, which is not in doubt. The group auditor cannot use the firm's work or make reference to its audit, so it obtains evidence on the subsidiary another way, with its own team or a different component auditor that is independent. See [When a Component Auditor Falls Short](/aud/audit-evidence-and-procedures/using-the-work-of-others#when-a-component-auditor-falls-short).",
+      "text": "Before involving a component auditor, the group partner checks its independence and its competence. Shortfalls get different responses:\n\n| Shortfall | Can more involvement cure it? | Response |\n|---|---|---|\n| Lack of independence | No | Do not use the firm's work or make reference to its audit; obtain the evidence another way |\n| Serious concerns about competence | No | Do not use the firm's work |\n| Less serious concerns about competence | Often | More detailed instructions, more frequent communication, visits, review of more working papers |\n\nCloser involvement can fill gaps in skill, because the group auditor can guide and check the work. It cannot fix independence, which depends on the firm's relationship with the client. The Mexican firm's financial interest in Panda rules it out. See [When a Component Auditor Falls Short](/aud/audit-evidence-and-procedures/using-the-work-of-others#when-a-component-auditor-falls-short).",
       "followups": [
         "What counts as a less serious competence concern?",
         "Could the group team audit the subsidiary itself?",
         "Does the report mention that the firm was not used?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00594.mcq-explain-choices": 1,
-    "MCQ-AUD-00594.mcq-concept": 1,
+    "MCQ-AUD-00594.mcq-concept": 2,
     "MCQ-AUD-00594.mcq-remember": 1
   }
 }

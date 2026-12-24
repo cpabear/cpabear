@@ -3,33 +3,33 @@
   "hash": "71de95b6cf1c",
   "answers": [
     {
-      "id": "MCQ-BAR-00733.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00733.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Lease 4. It fails every sales-type criterion, but the insurer's guarantee lifts it over the direct financing test: 75% + 20% = 95% of fair value, with collection probable.\n\n**Lease 1.** The lease term is 90% of the economic life, a major part of it (75% or more is the benchmark), so the lease-term criterion is met and the lease is sales-type. Its 70% present value does not matter, because one criterion is enough.\n\n**Lease 2.** The payments are worth 75% of fair value and no one guarantees a residual. That fails the sales-type present value test and the direct financing test alike, and the 40% term fails the lease-term criterion. With nothing met, it is an operating lease.\n\n**Lease 3.** A residual guaranteed by the **lessee** counts in the sales-type present value test: 75% + 20% = 95%, substantially all of fair value. The lease is sales-type, so Bear never reaches the direct financing test.\n\n**Lease 4.** This is the answer. In Step 1, the insurer's guarantee does not count, so the present value is only 75%, and the term is only 40%: no criterion is met. In Step 2, a residual guaranteed by an unrelated third party does count, giving 95%, and collection is probable, so both conditions hold and the lease is direct financing.\n\nLease 3 and Lease 4 have identical numbers. The only difference is who guarantees the residual, and that is the point of the question.",
+      "text": "The answer is Lease 4. It meets no sales-type criterion, but the insurer's guarantee lets it pass the direct financing test. Its payments plus the guarantee are 75% + 20% = 95% of fair value, and collection is probable.\n\n**Lease 1.** Its term is 90% of the economic life, a major part of it. That one criterion makes it sales-type, whatever the present value.\n\n**Lease 2.** The payments are only 75% of fair value, nobody guarantees a residual, and the term is only 40%. It meets no test, so it is operating.\n\n**Lease 3.** The lessee's guarantee counts in the sales-type test: 75% + 20% = 95%. That is substantially all, so the lease is sales-type.\n\n**Lease 4.** This is the answer. The insurer's guarantee does not count in the sales-type test, so that test stands at 75% and fails. It does count in the direct financing test.",
       "followups": [
         "What if Lease 4's insurer guaranteed only 10%?",
         "How would Bear account for Lease 2 each year?",
         "Does the lessee in Lease 4 have a finance lease?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00733.mcq-concept.v1",
+      "id": "MCQ-BAR-00733.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the lessor's three-step classification, and in particular where a residual value guarantee counts.\n\nThe idea: the lessor first asks whether the lessee has effectively bought the asset (sales-type). If not, it asks whether the lessor will still recover substantially all of the asset's value, counting help from an outside guarantor, and expects to be paid (direct financing). Anything else is operating.\n\nThe rule: in Step 1, the present value test counts the lease payments plus a residual guaranteed by the **lessee**. In Step 2, it counts a residual guaranteed by the lessee **or an unrelated third party**, and collection must be probable.\n\n| Lease | Step 1: term (75%) | Step 1: PV with lessee guarantee (90%) | Step 2: PV with third-party guarantee, collection probable | Classification |\n|---|---|---|---|---|\n| 1 | 90%: met | 70% | Not reached | Sales-type |\n| 2 | 40% | 75% | 75%: not met | Operating |\n| 3 | 40% | 75% + 20% = 95%: met | Not reached | Sales-type |\n| 4 | 40% | 75% | 75% + 20% = 95%: met | Direct financing |\n\nOnly Lease 4 fails Step 1 and passes Step 2, so it is the direct financing lease. See [Step 3: Otherwise, Operating](/bar/technical-accounting-combinations-and-reporting/leases#step-3-otherwise-operating) for the full decision tree.",
+      "text": "A residual value guarantee counts differently at each step.\n\n| Step | Guarantees added to the lease payments | Other condition |\n|---|---|---|\n| 1. Sales-type present value test | Lessee's only | None |\n| 2. Direct financing test | Lessee's or an unrelated third party's | Collection probable |\n\nA lease is sales-type if any one of the five criteria is met. If none is, Step 2 decides between direct financing and operating. Only Lease 4 fails Step 1 and passes Step 2, because an insurer guarantees its residual.\n\nSee [Step 3: Otherwise, Operating](/bar/technical-accounting-combinations-and-reporting/leases#step-3-otherwise-operating).",
       "followups": [
         "Why does a third-party guarantee count only in Step 2?",
         "What changes in the accounting between Lease 3 and Lease 4?",
         "Could Lease 2 become direct financing with a lessee guarantee?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00733.mcq-explain-choices": 1,
-    "MCQ-BAR-00733.mcq-concept": 1,
+    "MCQ-BAR-00733.mcq-explain-choices": 2,
+    "MCQ-BAR-00733.mcq-concept": 2,
     "MCQ-BAR-00733.mcq-remember": 1
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00565.mcq-steps.v1",
+      "id": "MCQ-REG-00565.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with tuition and required fees.** $8,000. Leave out the $9,000 of room and board.\n2. **Subtract tax-free aid.** The excluded scholarship paid $5,000: $8,000 - $5,000 = $3,000.\n3. **Decide whose payments count.** Eli is his parents' dependent, so his $1,600 is treated as paid by them, along with their own $1,400: $1,600 + $1,400 = $3,000.\n4. **Compute the AOTC.** 100% of the first $2,000 = $2,000, plus 25% of the next $1,000 = $250, for $2,250.\n5. **Check the phase-out.** Joint MAGI of $140,000 is below $160,000, so there is no reduction.\n6. **Answer.** $2,250, of which 40% × $2,250 = $900 is refundable.\n\nWhen a question lists who paid what, first ask whether the student is someone's dependent. If so, every payment counts as made by the person who claims the student.",
+      "text": "1. **Start with tuition and fees.** $8,000. Room and board do not count.\n2. **Subtract the scholarship.** $8,000 - $5,000 = $3,000.\n3. **Count the payments.** Eli is a dependent, so his $1,600 counts as his parents', plus their $1,400: $3,000.\n4. **Compute the credit.** The rate is 100% of the first $2,000 of expenses and 25% of the next $2,000: $2,000 plus 25% of the remaining $1,000 makes $2,250.\n5. **Check the phase-out.** MAGI of $140,000 is below $160,000.\n\nThe credit is **$2,250**.",
       "followups": [
         "What if the scholarship had covered only $3,000?",
         "What if Gail and Ned's MAGI were $170,000?",
         "When do expenses paid with a student loan count?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-REG-00565.mcq-explain-choices": 1,
     "MCQ-REG-00565.mcq-concept": 1,
-    "MCQ-REG-00565.mcq-steps": 1
+    "MCQ-REG-00565.mcq-steps": 2
   }
 }

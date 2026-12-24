@@ -100,9 +100,9 @@
       "hash": "c0a552662f3c",
       "answers": [
         {
-          "id": "isc-relational-databases.codes-that-look-like-numbers.card-plain.v1",
+          "id": "isc-relational-databases.codes-that-look-like-numbers.card-plain.v2",
           "preset": "card-plain",
-          "text": "Some digits count things, and some are only names that happen to be written in digits. Your phone number is a name. Nobody adds two phone numbers together or asks whose is bigger.\n\nA computer told to store a number keeps only its value. To it, 0450 and 450 are the same amount, so it drops the zero as pointless. For a name, that zero is part of the spelling.\n\nSo ask what people do with the field. If they total it or average it, it is a number. If they only look it up or match it, treat it as text and keep every character.",
+          "text": "Some digits are quantities and some are just names, like a phone number. A computer storing a number keeps only its value, so 0450 becomes 450. If people total or average the field, use a number. If they only look it up or match it, use text.",
           "followups": [
             "Why are system-assigned keys an exception?",
             "What data type suits an account code?",
@@ -124,9 +124,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-relational-databases.codes-that-look-like-numbers.card-matters.v1",
+          "id": "isc-relational-databases.codes-that-look-like-numbers.card-matters.v2",
           "preset": "card-matters",
-          "text": "The damage shows up when the code has to match something. Account 450 is not on a chart of accounts that lists 0450, so its entries find no partner when the two files are joined, and their amounts can drop out of the report. The trial balance is then **short**, and nobody deleted anything.\n\nIt also happens on the way to a spreadsheet, long after the database got it right. An auditor who opens an export can turn thousands of codes into the wrong ones just by letting the software guess the type. The original file still has the zeros, which is a good reason to keep it untouched.",
+          "text": "If 0450 is stored as 450, it no longer matches the chart of accounts, so its entries can drop out of a joined report and leave the trial balance short. Even correct data can lose zeros when a spreadsheet guesses the type on import, so keep the original export untouched.",
           "followups": [
             "What other fields are codes, not numbers?",
             "How would I detect codes with missing zeros?",
@@ -137,9 +137,9 @@
         }
       ],
       "versions": {
-        "isc-relational-databases.codes-that-look-like-numbers.card-plain": 1,
+        "isc-relational-databases.codes-that-look-like-numbers.card-plain": 2,
         "isc-relational-databases.codes-that-look-like-numbers.card-example": 1,
-        "isc-relational-databases.codes-that-look-like-numbers.card-matters": 1
+        "isc-relational-databases.codes-that-look-like-numbers.card-matters": 2
       }
     },
     {
@@ -147,9 +147,9 @@
       "hash": "308a20c94eeb",
       "answers": [
         {
-          "id": "isc-relational-databases.database-view.card-plain.v1",
+          "id": "isc-relational-databases.database-view.card-plain.v2",
           "preset": "card-plain",
-          "text": "A view is like a window cut in a wall. You see part of the room behind it, live, but the window holds no furniture of its own. Move a chair in the room, and it moves in the window at the same moment.\n\nSomeone writes a query once, gives it a name, and from then on people can read that name as if it were a table. What they see depends on where the window was cut: which rows and which columns the query lets through.\n\nThat is useful for hiding things. A person can be allowed to look through the window without ever getting into the room.",
+          "text": "A view is like a window into a room: you see what is there now, but the window holds no furniture of its own. It is a saved query that people read like a table. It can show only some rows and columns, so users see those without access to the whole table.",
           "followups": [
             "How does a view protect confidential fields?",
             "Can a view hide rows as well as columns?",
@@ -184,7 +184,7 @@
         }
       ],
       "versions": {
-        "isc-relational-databases.database-view.card-plain": 1,
+        "isc-relational-databases.database-view.card-plain": 2,
         "isc-relational-databases.database-view.card-example": 1,
         "isc-relational-databases.database-view.card-matters": 1
       }
@@ -359,9 +359,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-relational-databases.foreign-key.card-matters.v1",
+          "id": "isc-relational-databases.foreign-key.card-matters.v2",
           "preset": "card-matters",
-          "text": "The foreign key keeps each fact about a customer in one place. Change an address once, and every invoice that points to that customer prints the new one. Copy the address onto each invoice instead, and some go to the old building.\n\nAn enforced foreign key also stops transactions with nobody on the other end. A bill to a customer who is not on file has no credit limit to check it against and no address to send it to, so the company has booked revenue it may never collect.\n\nWhat it cannot do is notice the **wrong** customer. If 15 is keyed for 14 and both exist, the database is satisfied, and customer 15 gets the bill.",
+          "text": "A foreign key lets each customer's details live in one place, so one address change reaches every invoice. An enforced key also blocks bills to customers not on file, who have no credit limit or address. But if 15 is keyed for 14 and both exist, the wrong customer gets the bill.",
           "followups": [
             "What control would catch a wrong but valid customer?",
             "How do I find orphans in existing data?",
@@ -374,7 +374,7 @@
       "versions": {
         "isc-relational-databases.foreign-key.card-plain": 1,
         "isc-relational-databases.foreign-key.card-example": 1,
-        "isc-relational-databases.foreign-key.card-matters": 1
+        "isc-relational-databases.foreign-key.card-matters": 2
       }
     },
     {
@@ -523,9 +523,9 @@
       "hash": "3ef4b6551bef",
       "answers": [
         {
-          "id": "isc-relational-databases.gaps-in-assigned-numbers.card-plain.v1",
+          "id": "isc-relational-databases.gaps-in-assigned-numbers.card-plain.v2",
           "preset": "card-plain",
-          "text": "Think of a deli counter's number roll. A customer pulls number 58, then walks out. Nobody was served as 58, and no one erased anything. The next person simply gets 59.\n\nA database hands out invoice numbers the same way. If saving an invoice fails, its number is often used up all the same. So missing numbers are normal, and most have an innocent story.\n\nThe auditor's job is to collect those stories one by one. When the error log explains six and nine are missing, three have no story yet. That is not an accusation. It is a **short list of things to ask about**.",
+          "text": "Like a deli number a customer takes and abandons, an invoice number can be used up when saving fails. So gaps are normal. The auditor looks for a reason for each one. Six of nine are explained, so three are a short list to ask about, not an accusation.",
           "followups": [
             "What evidence explains a missing number?",
             "What if policy forbids gaps altogether?",
@@ -560,7 +560,7 @@
         }
       ],
       "versions": {
-        "isc-relational-databases.gaps-in-assigned-numbers.card-plain": 1,
+        "isc-relational-databases.gaps-in-assigned-numbers.card-plain": 2,
         "isc-relational-databases.gaps-in-assigned-numbers.card-steps": 1,
         "isc-relational-databases.gaps-in-assigned-numbers.card-matters": 1
       }
@@ -946,9 +946,9 @@
       "hash": "17ef5661655f",
       "answers": [
         {
-          "id": "isc-relational-databases.lookup-table.card-plain.v1",
+          "id": "isc-relational-databases.lookup-table.card-plain.v2",
           "preset": "card-plain",
-          "text": "There are two ways to control who gets into a party. You can write the names on the door itself, which is fine for three guests. Or you can keep a guest list at the door and check each arrival against it.\n\nA `CHECK` with a fixed list is the writing on the door. A lookup table is the guest list. When someone new is invited, you add a line to the list. You do not have to repaint the door.\n\nThe checking itself is done by a foreign key: the value you type must match a row in the list, or the database refuses it.",
+          "text": "A lookup table is like a guest list at the door: each value entered must match a row on the list, or the database refuses it. A fixed `CHECK` list is like names painted on the door. To add a value, you add a row instead of changing the design.",
           "followups": [
             "Who should be allowed to add a value?",
             "What else can a lookup table store?",
@@ -983,7 +983,7 @@
         }
       ],
       "versions": {
-        "isc-relational-databases.lookup-table.card-plain": 1,
+        "isc-relational-databases.lookup-table.card-plain": 2,
         "isc-relational-databases.lookup-table.card-example": 1,
         "isc-relational-databases.lookup-table.card-matters": 1
       }
@@ -1087,9 +1087,9 @@
       "hash": "cb8b85442dea",
       "answers": [
         {
-          "id": "isc-relational-databases.declared-vs-enforced.card-plain.v1",
+          "id": "isc-relational-databases.declared-vs-enforced.card-plain.v2",
           "preset": "card-plain",
-          "text": "A sign on a door says \"Alarm on.\" That does not prove that the alarm is on. Someone may have switched it off to move furniture and forgotten to switch it back.\n\nA rule in a database design is the sign. To load a million old records quickly, staff often turn the rules off for a night. Or the rule was put up only after the bad records were already inside, and nobody checked them.\n\nSo you look at two things: what the design says, and whether the data actually obeys it. If one invoice points to a customer who does not exist, the rule **was not working** when that invoice was saved, whatever the sign says.",
+          "text": "A rule in the database design is like a sign saying \"Alarm on\". It does not prove the alarm is on. Staff may switch a rule off to load data quickly, or add it after bad records are already there. So check whether the data actually obeys it.",
           "followups": [
             "What query finds orphan records?",
             "How would I learn a constraint was disabled?",
@@ -1124,7 +1124,7 @@
         }
       ],
       "versions": {
-        "isc-relational-databases.declared-vs-enforced.card-plain": 1,
+        "isc-relational-databases.declared-vs-enforced.card-plain": 2,
         "isc-relational-databases.declared-vs-enforced.card-example": 1,
         "isc-relational-databases.declared-vs-enforced.card-matters": 1
       }
@@ -1158,9 +1158,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-relational-databases.distinct-count-gap.card-matters.v1",
+          "id": "isc-relational-databases.distinct-count-gap.card-matters.v2",
           "preset": "card-matters",
-          "text": "It is about the cheapest test there is: two counts, a few seconds, and you know whether each document can be told from every other.\n\nA gap means that some later step may go wrong. If one invoice was loaded twice, sales are **overstated**. If two different invoices share a number, a payment meant for one can clear the other, and a customer who paid is chased for the money. An invoice with no number cannot be selected, confirmed, or traced at all.\n\nIt also tells you something about the system: the primary key was not being enforced when these rows were saved, so the other rules in the design deserve a test as well.",
+          "text": "Two quick counts show whether every invoice can be told apart. A gap means trouble. A duplicate load overstates sales, a shared number can apply a payment to the wrong invoice, and a missing number cannot be traced. It also means the primary key was not enforced, so test other rules too.",
           "followups": [
             "How do I tell a double load from shared numbers?",
             "Why might a primary key not be enforced?",
@@ -1173,7 +1173,7 @@
       "versions": {
         "isc-relational-databases.distinct-count-gap.card-plain": 1,
         "isc-relational-databases.distinct-count-gap.card-example": 1,
-        "isc-relational-databases.distinct-count-gap.card-matters": 1
+        "isc-relational-databases.distinct-count-gap.card-matters": 2
       }
     },
     {
@@ -1228,9 +1228,9 @@
       "hash": "d938e4c779b5",
       "answers": [
         {
-          "id": "isc-relational-databases.data-dictionary.card-plain.v1",
+          "id": "isc-relational-databases.data-dictionary.card-plain.v2",
           "preset": "card-plain",
-          "text": "A map has a legend. Without it, you can see a blue line, but you cannot say whether it is a river or a railway. A data dictionary is the legend for a database.\n\nA field called Amt2 tells you almost nothing. The dictionary says that it is the invoice total before sales tax, in dollars, always above zero, calculated from the lines, and owned by the controller.\n\nIt also states the rules the data should follow, and that gives you something to test against. If the dictionary says \"always above zero\" and the data holds a negative, you have found a problem, and nobody can say it was meant to be that way.",
+          "text": "A data dictionary is like a map's legend for a database. A field called Amt2 tells you little, but the dictionary can say it is the invoice total before tax, always above zero. It also states the rules the data should follow, so a negative amount stands out as a problem.",
           "followups": [
             "Who writes and updates the dictionary?",
             "What does metadata mean?",
@@ -1265,7 +1265,7 @@
         }
       ],
       "versions": {
-        "isc-relational-databases.data-dictionary.card-plain": 1,
+        "isc-relational-databases.data-dictionary.card-plain": 2,
         "isc-relational-databases.data-dictionary.card-example": 1,
         "isc-relational-databases.data-dictionary.card-matters": 1
       }

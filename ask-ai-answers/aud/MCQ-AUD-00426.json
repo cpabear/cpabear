@@ -3,33 +3,33 @@
   "hash": "9d724258f06f",
   "answers": [
     {
-      "id": "MCQ-AUD-00426.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00426.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that they do not apply, so the auditor uses its usual cash procedures. AU-C 402, the standard on audits of entities that use a service organization, does not cover services limited to processing transactions the entity specifically authorizes, in the entity's own account at a financial institution. A bank clearing the entity's checks is the standard example.\n\n**They do not apply, so the auditor uses its usual cash procedures.** This is the answer. Grizzly writes the checks and makes the deposits, records every transaction in its own cash records, and reconciles the account each month. The bank is not acting as a service organization for the audit, so the auditor audits cash in the usual way, for example with a bank confirmation and a review of the reconciliations.\n\n**They apply, and the missing report limits the scope of the audit.** This fails twice. The bank's processing is outside AU-C 402, and even for services inside it, a missing SOC 1 report limits the scope only when the auditor cannot obtain other evidence.\n\n**They apply, so the auditor must test the bank's controls at the bank.** Performing procedures at the service organization is one way to get evidence when no report is available, but only for a service organization. Grizzly authorizes each transaction and keeps its own records, so the bank is not one.\n\n**They apply, so the auditor needs a SOC 1 report on the bank's processing.** With the bank's processing outside AU-C 402, no SOC 1 report is needed.\n\nThe fact that the bank has no SOC 1 report is there to distract. It would matter only if the bank were a service organization for the audit, and it is not.",
+      "text": "The answer is that they do not apply, so the auditor uses its usual cash procedures. AU-C 402 excludes services limited to processing transactions the entity specifically authorizes in its own bank account.\n\n**They do not apply, so the auditor uses its usual cash procedures.** This is the answer. Those include a bank confirmation and reviewing Grizzly's reconciliations.\n\n**They apply, and the missing report limits the scope of the audit.** The bank's processing is outside AU-C 402, so no report is needed.\n\n**They apply, so the auditor must test the bank's controls at the bank.** The bank is not a service organization here, so no testing there is required.\n\n**They apply, so the auditor needs a SOC 1 report on the bank's processing.** AU-C 402 does not cover this service, so the auditor does not need a report on it.",
       "followups": [
         "Would a broker executing Grizzly's trade orders be covered?",
         "When would a missing SOC 1 report limit the scope?",
         "What if Grizzly let the bank decide which bills to pay?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00426.mcq-concept.v1",
+      "id": "MCQ-AUD-00426.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the edge of AU-C 402: which outside providers count as service organizations at all.\n\nThe idea: AU-C 402 covers service organizations whose services are part of the user entity's information system relevant to financial reporting, where the provider's controls do part of the entity's work. A bank that clears the checks an entity writes is not doing the entity's accounting. The entity decides each transaction, records it, and can check the bank's work against its own records.\n\nThe rule: AU-C 402 does not apply to services limited to processing transactions that the entity specifically authorizes, in the entity's own account at a financial institution. The chapter's examples are a bank clearing the entity's checks and a broker executing the trades the entity orders. This is the far end of high interaction.\n\n| | Bank clearing Grizzly's checks | Investment manager trading at its own discretion |\n|---|---|---|\n| Who authorizes each transaction? | Grizzly | The manager |\n| Who keeps the records? | Grizzly | The manager; its statements may be the entity's only record |\n| Under AU-C 402? | No | Yes |\n\nGrizzly writes the checks and makes the deposits, records every transaction itself, and reconciles the account monthly. So the requirements for entities that use a service organization do not apply, and the auditor audits cash with its usual procedures, such as a bank confirmation and a review of the reconciliations. The bank's lack of a SOC 1 report does not matter. See [Degree of Interaction](/aud/internal-control/soc-reports#degree-of-interaction).",
+      "text": "AU-C 402 covers service organizations whose services form part of the user's information system for financial reporting.\n\nIt does **not** apply to services limited to processing transactions the entity specifically authorizes in its own account at a financial institution. A bank clearing checks, or a broker executing trades the entity orders, are examples.\n\nGrizzly decides each transaction, records it, and reconciles monthly. So the bank is not a service organization for the audit, and its lack of a SOC 1 report does not matter.\n\nSee [Degree of Interaction](/aud/internal-control/soc-reports#degree-of-interaction).",
       "followups": [
         "Why is the investment manager treated differently from the bank?",
         "Does the exclusion cover a broker trading at its own discretion?",
         "What makes interaction high for a user entity?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00426.mcq-explain-choices": 1,
-    "MCQ-AUD-00426.mcq-concept": 1,
+    "MCQ-AUD-00426.mcq-explain-choices": 2,
+    "MCQ-AUD-00426.mcq-concept": 2,
     "MCQ-AUD-00426.mcq-remember": 1
   }
 }

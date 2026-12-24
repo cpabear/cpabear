@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01111.mcq-concept.v1",
+      "id": "MCQ-BAR-01111.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a lessee measures and amortizes a lease asset under GASB 87.\n\nThe idea: the lease asset is the cost of the right to use the equipment. That cost includes what Bear still owes (the lease liability), what it already paid to get the lease started, and what it spent to get the equipment working, less anything the lessor paid back to it.\n\nThe rules:\n\n- The **lease liability** is the present value of the payments expected during the lease term.\n- The **lease asset** is the lease liability, plus payments made at or before commencement and initial direct costs needed to place the asset into service, less lease incentives received.\n- The lease asset is **amortized** over the shorter of the lease term or the useful life of the underlying asset.\n\n| Component | Amount |\n|---|--:|\n| Lease liability (present value of remaining payments) | $300,000 |\n| Payment made at commencement | 80,000 |\n| Initial direct costs | 6,000 |\n| Lease incentive received | (10,000) |\n| Lease asset | $376,000 |\n\nIn the government-wide statements:\n\n```journal\nJan 1, Year 2\nDr. Lease Asset (Equipment)[a] 376,000\nCr. Lease Liability[l] 300,000\nCr. Cash[a] 76,000\n```\n\nThe cash credit is the $80,000 payment plus the $6,000 of costs, less the $10,000 incentive received. The lease term, four years, is shorter than the eight-year useful life, so amortization is $376,000 ÷ 4 = $94,000 a year. See [Leases (GASB 87)](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#leases-gasb-87).",
+      "text": "Under GASB 87, the **lease liability** is the present value of the payments still expected. The **lease asset** is the cost of the right to use the equipment:\n\n- The lease liability\n- Plus payments made at or before commencement\n- Plus initial direct costs needed to place the asset into service\n- Less lease incentives received\n\nIt is amortized over the **shorter** of the lease term or the underlying asset's useful life. Here the four-year term is shorter. See [Leases (GASB 87)](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#leases-gasb-87).",
       "followups": [
         "Does GASB 87 split leases into operating and finance?",
         "Which function's expense is the amortization charged to?",
         "What is the lease asset's carrying amount at year-end?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01111.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01111.mcq-explain-choices": 1,
-    "MCQ-BAR-01111.mcq-concept": 1,
+    "MCQ-BAR-01111.mcq-concept": 2,
     "MCQ-BAR-01111.mcq-steps": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "3305c607a2e1",
   "answers": [
     {
-      "id": "MCQ-REG-00144.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00144.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is subrogation. A surety that pays the creditor steps into the creditor's shoes and takes over its rights against the debtor, including its security interest in the collateral.\n\n**Reimbursement.** This is a real right Grizzly has: after paying, it may recover the $40,000 from Kodiak. But reimbursement by itself is only an unsecured claim. It gives Grizzly no rights in the truck, and against a debtor with few other assets, an unsecured claim may collect little.\n\n**Subrogation.** This is the answer. By paying the full $40,000, Grizzly takes Polar Bank's place as creditor, along with Polar Bank's perfected security interest in the truck. Grizzly can enforce that interest against Kodiak and look to the truck for repayment.\n\n**Exoneration.** This is a right a surety uses before it pays: asking a court to compel the debtor to pay a debt that is due. Grizzly has already paid, so exoneration no longer fits, and it never gives the surety the creditor's collateral.\n\n**Contribution.** This lets a surety that paid more than its share recover the excess from co-sureties. Grizzly is the only surety, so there is no one to recover from, and contribution runs against co-sureties, not against the debtor's collateral.\n\nThe truck's $25,000 value and Kodiak's few other assets do not change which right applies. They show why subrogation matters here: without it, Grizzly would be one more unsecured creditor of a debtor with little to pay.",
+      "text": "The answer is subrogation. A surety that pays the creditor steps into the creditor's shoes and takes over its rights, including its security interest in the collateral.\n\n**Reimbursement.** Grizzly does have this right to recover the $40,000 from Kodiak. But it is only an unsecured claim, which gives Grizzly no rights in the truck.\n\n**Subrogation.** This is the answer. By paying the full $40,000, Grizzly takes Polar Bank's place as creditor, along with its perfected security interest. Grizzly can enforce that interest and look to the truck for repayment.\n\n**Exoneration.** A surety uses this before paying, to ask a court to make the debtor pay a debt that is due. Grizzly has already paid, and this right never gives a surety the creditor's collateral.\n\n**Contribution.** This lets a surety recover from co-sureties what it paid beyond its share. Grizzly is the only surety, and this right does not reach the debtor's collateral.",
       "followups": [
         "Can Grizzly use both reimbursement and subrogation?",
         "What could Grizzly have done before paying the bank?",
         "What if Polar Bank had released the truck first?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00144.mcq-concept.v1",
+      "id": "MCQ-REG-00144.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the four rights a surety has, and which one carries the creditor's collateral.\n\nIn plain English, a surety who pays someone else's debt should end up with whatever the creditor could have used to collect it. The law gets there with rights that apply at different times and against different people:\n\n| Right | When | What it does |\n|---|---|---|\n| Exoneration | Before paying | Ask a court to compel the debtor to pay a debt that is due |\n| Reimbursement | After paying | Recover the amount paid from the debtor |\n| Subrogation | After paying | Step into the creditor's shoes, including its rights in any collateral |\n| Contribution | After paying more than its share | Recover the excess from co-sureties |\n\nReimbursement and subrogation both run against the debtor, but they differ in strength. Reimbursement is an unsecured claim for what the surety paid. Subrogation gives the surety what the creditor had, so when the creditor held a security interest, the surety now holds it.\n\nGrizzly paid Polar Bank the full $40,000, so it may seek reimbursement from Kodiak. But Kodiak has few other assets, so the claim that matters is the one tied to the truck. Through subrogation, Grizzly takes over Polar Bank's perfected security interest and can enforce it against Kodiak. That is why subrogation is the answer. See [The Surety's Rights](/reg/business-law/debtor-creditor-relationships#the-suretys-rights).",
+      "text": "A surety's four rights differ in timing and target.\n\n| Right | When | What it does |\n|---|---|---|\n| Exoneration | Before paying | Ask a court to compel the debtor to pay a debt that is due |\n| Reimbursement | After paying | Recover the amount paid from the debtor |\n| Subrogation | After paying | Step into the creditor's shoes, including its rights in any collateral |\n| Contribution | After paying more than its share | Recover the excess from co-sureties |\n\nOf the two rights against the debtor, subrogation is stronger. Reimbursement is an unsecured claim for what the surety paid. Subrogation gives the surety whatever the creditor had, including any security interest.\n\nThat matters here because Kodiak has few other assets. Through subrogation, Grizzly takes over Polar Bank's perfected interest in the truck. See [The Surety's Rights](/reg/business-law/debtor-creditor-relationships#the-suretys-rights).",
       "followups": [
         "Why does releasing collateral discharge a surety?",
         "When would contribution apply instead?",
         "How does exoneration work before the surety pays?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00144.mcq-explain-choices": 1,
-    "MCQ-REG-00144.mcq-concept": 1,
+    "MCQ-REG-00144.mcq-explain-choices": 2,
+    "MCQ-REG-00144.mcq-concept": 2,
     "MCQ-REG-00144.mcq-remember": 1
   }
 }

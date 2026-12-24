@@ -3,32 +3,32 @@
   "hash": "a21f4366d9dc",
   "answers": [
     {
-      "id": "MCQ-ISC-00945.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00945.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is `(SELECT CreditLimit FROM Customers WHERE CustomerID = 102)`. A subquery used with a comparison such as `>` must return exactly one value, and this is the only choice that does.\n\n**`(SELECT Amount FROM Invoices WHERE Status = 'Open')`.** Six invoices are open, so this returns six amounts. `Amount >` cannot compare one value with six, so the query fails with an error. A list belongs with `IN`.\n\n**`(SELECT CreditLimit ... WHERE CustomerID = 102)`.** This is the answer. CustomerID is the primary key of Customers, so the condition can select no more than one row, and the subquery returns a single value, Grizzly Inc.'s $60,000 limit. The query runs, though no invoice exceeds $60,000, so it returns no rows.\n\n**`(SELECT AVG(Amount) FROM Invoices GROUP BY CustomerID)`.** The aggregate looks like a single value, but `GROUP BY` produces one average per customer: 101, 102, 103, 104, and orphan 199, five values in all. Without `GROUP BY`, `AVG(Amount)` would return one value, $16,437.50, and the query would run.\n\n**`(SELECT CreditLimit FROM Customers WHERE State IN ('IL', 'NY'))`.** Polar and Kodiak are in Illinois and Grizzly in New York, so this returns three limits. The chapter's own example, the Illinois limits alone, already returns two and fails.\n\n| Subquery | Values returned | Runs? |\n|---|---:|---|\n| Open amounts | 6 | No |\n| Limit for customer 102 | 1 | Yes |\n| Average by customer | 5 | No |\n| Limits in IL or NY | 3 | No |",
+      "text": "The answer is `(SELECT CreditLimit FROM Customers WHERE CustomerID = 102)`. A subquery compared with `>` must return exactly one value, and only this one does.\n\n**`(SELECT Amount FROM Invoices WHERE Status = 'Open')`.** Six invoices are open, so it returns six values and the query fails. A list needs `IN`.\n\n**`(SELECT CreditLimit ... WHERE CustomerID = 102)`.** This is the answer. CustomerID is the primary key, so one row matches, Grizzly Inc.'s $60,000. The query runs, though no invoice exceeds $60,000.\n\n**`(SELECT AVG(Amount) FROM Invoices GROUP BY CustomerID)`.** `GROUP BY` gives one average per customer, five in all, so it fails.\n\n**`(SELECT CreditLimit FROM Customers WHERE State IN ('IL', 'NY'))`.** Polar, Kodiak, and Grizzly give three values, so it fails.",
       "followups": [
         "Does the outer WHERE filter the subquery's rows?",
         "How would IN change what this query means?",
         "What benchmark does the average of open invoices give?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00945.mcq-concept.v1",
+      "id": "MCQ-ISC-00945.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests subqueries that return one value. The idea: a subquery can stand in for a number in a condition, as if the value had been typed in. That is how a query compares each row with a benchmark, such as an average or a limit, which `WHERE` cannot compute on its own.\n\nThe rule is that such a subquery must return exactly one value. If it returns several rows, a comparison like `>` fails with an error, because one amount cannot be compared with a list; the operator for a list is `IN`. Two kinds of subquery return one value: an aggregate with no `GROUP BY`, which gives one total or average for all the rows it reads, and a condition on a primary key, which can match no more than one row.\n\nApplied to the choices: the open invoices give six values, and the Illinois and New York customers give three, so both fail. `AVG(Amount)` with `GROUP BY CustomerID` gives one average per group, five values, and fails too: the grouping, not the aggregate, decides how many rows come back. `WHERE CustomerID = 102` selects Grizzly's row alone, because CustomerID is the primary key, so its CreditLimit is a single value and the query runs.\n\nA second rule from the chapter is worth keeping beside it: the subquery has its own `WHERE`, and the outer query's filters do not reach inside it. See [Subqueries That Return One Value](/isc/data-management/sql-joins-and-query-review#subqueries-that-return-one-value).",
+      "text": "A subquery can stand in for a number, such as an average or a limit, that `WHERE` cannot compute. But with a comparison like `>`, it must return **exactly one value**, or the query errors.\n\nTwo patterns guarantee one value:\n\n- An aggregate with no `GROUP BY`.\n- An equality (`=`) condition on a primary key, which matches at most one row.\n\nA `GROUP BY` returns one value per group, so the grouping, not the aggregate, decides how many rows come back. The subquery's own `WHERE` also sets its population; outer filters do not reach in. See [Subqueries That Return One Value](/isc/data-management/sql-joins-and-query-review#subqueries-that-return-one-value).",
       "followups": [
         "Why can't WHERE use AVG directly?",
         "When should I use IN instead of a comparison?",
         "What if the subquery finds no rows at all?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00945.mcq-explain-choices": 1,
-    "MCQ-ISC-00945.mcq-concept": 1
+    "MCQ-ISC-00945.mcq-explain-choices": 2,
+    "MCQ-ISC-00945.mcq-concept": 2
   }
 }

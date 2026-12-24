@@ -3,33 +3,33 @@
   "hash": "3ace73875dfb",
   "answers": [
     {
-      "id": "MCQ-AUD-01193.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01193.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a qualified conclusion and a going concern section. The report has two separate matters to deal with, and each gets its own response: the inventory departure modifies the conclusion, and the adequately disclosed going concern doubt adds a section without modifying anything.\n\n**An unmodified conclusion and a going concern section.** The going concern section deals with the doubt, but it leaves the inventory unanswered. Leaving overhead out of inventory is a known departure from GAAP that is material and uncorrected, so the conclusion cannot stay unmodified.\n\n**A qualified conclusion and no going concern section.** The qualified conclusion deals with the inventory, but it leaves the doubt unanswered. AR-C 90 requires a separate section headed \"Substantial Doubt About the Entity's Ability to Continue as a Going Concern\" whenever substantial doubt remains and is adequately disclosed, whatever else the report says.\n\n**An adverse conclusion and a going concern section.** An adverse conclusion is for a departure that is both material and pervasive. Birch & Burrow judged the inventory departure material but not pervasive, so the conclusion is qualified, not adverse.\n\n**A qualified conclusion and a going concern section.** This is the answer. The inventory departure, material but not pervasive, calls for a Basis for Qualified Conclusion section and an \"except for\" conclusion. Note 2 discloses the doubt adequately, so the doubt is not a departure and does not add to the qualification, but it still requires the going concern section drawing attention to Note 2.\n\nThe key is to keep the two matters apart. A departure changes the conclusion; adequately disclosed doubt only adds a section.",
+      "text": "The answer is a qualified conclusion and a going concern section. There are two separate matters: the inventory departure modifies the conclusion, and the disclosed doubt adds a section.\n\n**An unmodified conclusion and a going concern section.** Omitting overhead is a material, uncorrected GAAP departure, so the conclusion cannot stay unmodified.\n\n**A qualified conclusion and no going concern section.** AR-C 90 requires the section when substantial doubt remains and is adequately disclosed.\n\n**An adverse conclusion and a going concern section.** Adverse needs a pervasive departure. This one is not.\n\n**A qualified conclusion and a going concern section.** This is the answer. The departure gets an \"except for\" conclusion, and the doubt gets its section pointing to Note 2.",
       "followups": [
         "What would the Basis for Qualified Conclusion say here?",
         "What if Note 2 failed to disclose the doubt adequately?",
         "Does the going concern section say the conclusion is not modified?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01193.mcq-concept.v2",
+      "id": "MCQ-AUD-01193.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests how a review report handles two matters at once: a known departure from GAAP and substantial doubt about going concern. Each follows its own rule, and the report carries both.\n\n**The departure.** When the statements depart from GAAP and management will not correct them, the accountant modifies the conclusion. How far depends on the effect:\n\n| Effect of the departure | Review conclusion |\n|---|---|\n| Material, not pervasive | Qualified (\"except for\"), with a Basis for Qualified Conclusion section |\n| Material and pervasive | Adverse, with a Basis for Adverse Conclusion section |\n\n**The going concern doubt.** Substantial doubt is not itself a departure. When it remains after management's plans and the notes disclose it adequately, AR-C 90 requires a separate section headed \"Substantial Doubt About the Entity's Ability to Continue as a Going Concern.\" The section draws attention to the note and does not change the conclusion. Only inadequate disclosure would turn the doubt into a departure.\n\nPolar leaves overhead out of inventory, a material departure that Birch & Burrow judged not pervasive, so the conclusion is qualified. Note 2 adequately discloses the remaining doubt, so the report also includes the going concern section. That is why the answer is a qualified conclusion and a going concern section. See [Qualified Conclusion](/aud/attestation-and-review-engagements/sample-accountant-reports#qualified-conclusion).",
+      "text": "A departure and going concern doubt follow separate rules, and the report carries both.\n\n| Effect of the departure | Review conclusion |\n|---|---|\n| Material, not pervasive | Qualified (\"except for\"), with a Basis for Qualified Conclusion section |\n| Material and pervasive | Adverse, with a Basis for Adverse Conclusion section |\n\nDoubt is not itself a departure. When it remains and is adequately disclosed, AR-C 90 requires a separate section headed \"Substantial Doubt About the Entity's Ability to Continue as a Going Concern,\" which leaves the conclusion unchanged.\n\nPolar's departure is material, not pervasive, and Note 2 is adequate. So the report has a qualified conclusion plus that section. See [Qualified Conclusion](/aud/attestation-and-review-engagements/sample-accountant-reports#qualified-conclusion).",
       "followups": [
         "How does \"except for\" fit into the review conclusion?",
         "Where does the Basis for Qualified Conclusion section go?",
         "Would the answer change in a compilation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01193.mcq-explain-choices": 2,
-    "MCQ-AUD-01193.mcq-concept": 2,
+    "MCQ-AUD-01193.mcq-explain-choices": 3,
+    "MCQ-AUD-01193.mcq-concept": 3,
     "MCQ-AUD-01193.mcq-remember": 2
   }
 }

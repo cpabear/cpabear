@@ -3,33 +3,33 @@
   "hash": "887cc282ffba",
   "answers": [
     {
-      "id": "MCQ-ISC-00589.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00589.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to record the breach in its own records, without notifying anyone. The loss is a personal data breach, but Bear has concluded it is unlikely to result in a risk to the customers, so no notice is due. Every breach must still be documented.\n\n**Notify the authority within 72 hours and tell the customers without undue delay.** This treats the loss as a high-risk breach. Individuals are told only when the risk to them is high, and even then not when the data was unintelligible to anyone not authorized to see it, as AES-256-encrypted data with a safe key is. The authority need not be told of a breach unlikely to result in a risk.\n\n**Notify the authority within 72 hours, but not the customers.** This applies the 72-hour notice to every breach. Article 33 requires it unless the breach is unlikely to result in a risk to individuals, and Bear's assessment found exactly that.\n\n**Record the breach without notifying anyone.** This is the answer. Article 33(5) requires the controller to document every personal data breach: the facts, its effects, and the remedial action taken. Bear should record the loss and its reasoning, so the supervisory authority can check compliance later.\n\n**Take no action, because encrypted data falls outside the GDPR.** Encrypted personal data is still personal data, and losing the drive is still a breach. Encryption can remove the duties to notify, but not the duty to document.\n\nThe facts behind Bear's conclusion matter. Strong encryption with the key held only in the key management system means no one who finds the drive can read it, and the complete copy means the customers' data was not lost to Bear.",
+      "text": "The answer is Record the breach in its own records, without notifying anyone. The loss is a breach, but Bear concluded it is unlikely to result in a risk.\n\n**Notify the authority within 72 hours and tell the customers without undue delay.** Customers are told only when risk is high, and here the data is unintelligible without the key.\n\n**Notify the authority within 72 hours, but not the customers.** Article 33 does not require it if risk is unlikely.\n\n**Record the breach without notifying anyone.** This is the answer. Article 33(5) requires documenting every breach: facts, effects, and remedial action.\n\n**Take no action, because encrypted data falls outside the GDPR.** Encrypted data is still personal data, and documentation is still required.",
       "followups": [
         "What if the key had been stored on the drive?",
         "Would HIPAA treat a similar encrypted loss the same way?",
         "What does Bear's breach record need to include?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00589.mcq-concept.v1",
+      "id": "MCQ-ISC-00589.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the GDPR's three duties after a breach depend on the risk to individuals, and how encryption affects that risk.\n\nThe GDPR does not treat every personal data breach alike. It scales the controller's duties to the risk:\n\n| Risk to individuals | Document it | Notify the supervisory authority | Tell the individuals |\n|---|---|---|---|\n| Unlikely | Yes | No | No |\n| Likely | Yes | Yes, within 72 hours | No |\n| High | Yes | Yes, within 72 hours | Yes, without undue delay, unless an exception applies |\n\nOne of the exceptions to telling individuals is data that was unintelligible to anyone not authorized to see it, such as encrypted data (Article 34). More broadly, strong encryption whose key stayed safe is a reason a breach may be unlikely to result in a risk at all, which removes the authority notice too (Article 33).\n\nBear lost a USB drive, so this is a personal data breach. But the data was encrypted with AES-256, the key is held only in Bear's key management system, and Bear has a complete copy, so no one who finds the drive can read the data, and Bear still has the use of it. Bear's team concluded that the loss is unlikely to result in a risk, which puts it in the top row: no notice to the authority, no notice to customers. The documentation duty applies to every row, so Bear records the facts, the effects, and its reasoning. See [Encrypted Data and the Duty to Notify](/isc/confidentiality-privacy-and-incident-response/incident-response#encrypted-data-and-the-duty-to-notify).",
+      "text": "The GDPR scales duties to the risk to individuals:\n\n| Risk to individuals | Document it | Notify the supervisory authority | Tell the individuals |\n|---|---|---|---|\n| Unlikely | Yes | No | No |\n| Likely | Yes | Yes, within 72 hours | No |\n| High | Yes | Yes, within 72 hours | Yes, without undue delay, unless an exception applies |\n\nIndividuals need not be told when the data was unintelligible to unauthorized people, as with encryption (Article 34). Strong encryption with a safe key can also make a risk unlikely, removing the authority notice (Article 33).\n\nBear's drive was encrypted with AES-256, the key was safe, and Bear has a copy. So Bear only records the breach.\n\nSee [Encrypted Data and the Duty to Notify](/isc/confidentiality-privacy-and-incident-response/incident-response#encrypted-data-and-the-duty-to-notify).",
       "followups": [
         "Why document a breach no one needs to hear about?",
         "What if the drive's data had been unencrypted?",
         "How does the GDPR define a personal data breach?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00589.mcq-explain-choices": 1,
-    "MCQ-ISC-00589.mcq-concept": 1,
+    "MCQ-ISC-00589.mcq-explain-choices": 2,
+    "MCQ-ISC-00589.mcq-concept": 2,
     "MCQ-ISC-00589.mcq-remember": 1
   }
 }

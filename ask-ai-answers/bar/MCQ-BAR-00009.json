@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00009.mcq-concept.v1",
+      "id": "MCQ-BAR-00009.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how an analyst puts a LIFO company on the same footing as a FIFO company, using the LIFO reserve.\n\nThe idea: when prices rise, LIFO charges the newest, highest costs to cost of goods sold and leaves the oldest, lowest costs in inventory. The **LIFO reserve**, disclosed in the notes, is the excess of inventory at FIFO over inventory at LIFO. Because it builds up over the years, its balance belongs to the balance sheet, and only its change during the year belongs to the income statement.\n\nThe rules:\n\n| Item | On a FIFO basis |\n|---|---|\n| Inventory | LIFO inventory + LIFO reserve |\n| Cost of goods sold | LIFO cost of goods sold - increase in the reserve (or + a decrease) |\n| Pretax income | Higher by the increase in the reserve |\n\nKodiak's reserve rose from $250,000 to $350,000, an increase of $100,000. So FIFO cost of goods sold is $3,800,000 - $100,000 = $3,700,000, gross profit is $5,000,000 - $3,700,000 = $1,300,000, and the FIFO gross margin is $1,300,000 ÷ $5,000,000 = 26.0%, the answer.\n\nAgainst the reported 24.0%, the restatement shows that 2 points of Kodiak's margin gap with a FIFO competitor come from its accounting method, not its operations. See [Comparing LIFO and FIFO Companies](/bar/business-analysis-historical/financial-statement-analysis#comparing-lifo-and-fifo-companies).",
+      "text": "The **LIFO reserve** is how much higher inventory would be under FIFO than under LIFO. Analysts use it to compare a LIFO company with a FIFO company.\n\nThe balance builds up over years, so it adjusts the balance sheet. Only the year's change adjusts the income statement.\n\n| Item | On a FIFO basis |\n|---|---|\n| Inventory | LIFO inventory + reserve |\n| Cost of goods sold | LIFO cost of goods sold - increase in reserve (+ a decrease) |\n\nKodiak's reserve rose, so its FIFO cost of goods sold is lower and its margin higher.\n\nSee [Comparing LIFO and FIFO Companies](/bar/business-analysis-historical/financial-statement-analysis#comparing-lifo-and-fifo-companies).",
       "followups": [
         "How does the restatement affect Kodiak's current ratio?",
         "Why use the change in the reserve, not its balance?",
         "How much higher is Kodiak's pretax income on a FIFO basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00009.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00009.mcq-explain-choices": 1,
-    "MCQ-BAR-00009.mcq-concept": 1,
+    "MCQ-BAR-00009.mcq-concept": 2,
     "MCQ-BAR-00009.mcq-steps": 1
   }
 }

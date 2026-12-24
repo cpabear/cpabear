@@ -3,16 +3,16 @@
   "hash": "092db910e027",
   "answers": [
     {
-      "id": "MCQ-BAR-01651.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-01651.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $90,000; $35,000. Forfeitures stay in the plan until they are used, and when they pay administrative expenses, the expenses are still deductions in full.\n\n**$60,000; $35,000.** This nets the $30,000 of forfeitures used against the fees, reporting only the $60,000 charged to participants' accounts. But all $90,000 of fees were paid out of plan assets to the recordkeeper and auditor. Which part of net assets paid them does not change the expense. The forfeiture balance is right.\n\n**$90,000; $10,000.** The expense is right, but this computes forfeitures as $40,000 - $30,000, leaving out the $25,000 held from earlier years. Forfeitures not yet used at year-end stay in net assets and carry forward until the plan uses them.\n\n**$90,000; $35,000.** This is the answer. Administrative expenses are the full $90,000 of fees. Unallocated forfeitures are $25,000 + $40,000 - $30,000 = $35,000, which the plan discloses along with how it will use them.\n\n**$120,000; $35,000.** This deducts the $30,000 of forfeitures used as if it were a separate outflow on top of the $90,000 of fees. The $30,000 is part of the $90,000, not an extra amount, so counting it again overstates the deductions.\n\n| Forfeiture rollforward | Amount |\n|---|---|\n| Unallocated forfeitures, January 1 | $25,000 |\n| Forfeited during Year 3 | 40,000 |\n| Used to pay fees | (30,000) |\n| Unallocated forfeitures, December 31 | $35,000 |",
+      "text": "The answer is $90,000; $35,000. Expenses paid with forfeitures are still deductions in full. Forfeitures not yet used stay in the plan.\n\n**$60,000; $35,000.** This nets the $30,000 of forfeitures used against the fees. But all $90,000 was paid from plan assets, so all of it is expense.\n\n**$90,000; $10,000.** The expense is right, but the balance leaves out the $25,000 of forfeitures carried in from earlier years.\n\n**$90,000; $35,000.** This is the answer. Expenses are the $90,000 of fees. Unallocated forfeitures are $25,000 carried in + $40,000 forfeited - $30,000 used = $35,000.\n\n**$120,000; $35,000.** This adds the $30,000 used on top of the fees. But that $30,000 is part of the $90,000, not an extra deduction.",
       "followups": [
         "What if forfeitures reduced Kodiak's contributions instead?",
         "Is the $40,000 forfeited an addition for the year?",
         "What must the plan disclose about unused forfeitures?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01651.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01651.mcq-explain-choices": 1,
+    "MCQ-BAR-01651.mcq-explain-choices": 2,
     "MCQ-BAR-01651.mcq-concept": 1,
     "MCQ-BAR-01651.mcq-steps": 1
   }

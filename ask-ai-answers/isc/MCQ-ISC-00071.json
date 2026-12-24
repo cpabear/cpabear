@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00071.mcq-concept.v1",
+      "id": "MCQ-ISC-00071.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how incremental backups are restored.\n\nThe idea: an incremental backup copies only the data changed since the last backup of any type. That makes it the quickest backup to take and the smallest to store, but each incremental is one link in a chain that starts at the last full backup. To restore, the chain has to be rebuilt from the start, in order.\n\nBear's week looks like this:\n\n| Night | Backup | What it holds |\n|---|---|---|\n| Saturday | Full | Everything |\n| Sunday | Incremental | Sunday's changes |\n| Monday | Incremental | Monday's changes |\n| Tuesday | Incremental | Tuesday's changes |\n\nTo recover the data as of Tuesday night, Bear restores Saturday's full backup, then applies the Sunday, Monday, and Tuesday incrementals, in that order. Leaving out any link loses that day's changes; leaving out the full backup loses everything that did not change.\n\nA **differential** backup works differently: it copies everything changed since the last full backup, so a restore needs only the last full backup and the latest differential. That faster restore is paid for with differentials that take longer and grow each night. Under a differential scheme, Bear would need only Saturday's full backup and Tuesday's differential. See [Data Backup Types](/isc/information-systems/availability#data-backup-types).",
+      "text": "An **incremental** backup copies only the data changed since the last backup of any type. It is quick and small, but each one is a link in a chain. To restore, start with the last full backup and apply every incremental since, in order.\n\nA **differential** backup copies everything changed since the last full backup. It takes longer and grows each day, but a restore needs only the full backup and the latest differential.\n\nBear uses incrementals, so it needs Saturday's full backup and then Sunday's, Monday's, and Tuesday's.\n\nSee [Data Backup Types](/isc/information-systems/availability#data-backup-types).",
       "followups": [
         "Why does a differential grow larger each night?",
         "Which backup type uses the least storage?",
         "How often must Bear back up to meet a 4-hour RPO?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-ISC-00071.mcq-explain-choices": 1,
-    "MCQ-ISC-00071.mcq-concept": 1,
+    "MCQ-ISC-00071.mcq-concept": 2,
     "MCQ-ISC-00071.mcq-remember": 1
   }
 }

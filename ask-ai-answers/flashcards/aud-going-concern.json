@@ -112,9 +112,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-going-concern.substantial-doubt-statement.card-example.v1",
+          "id": "aud-going-concern.substantial-doubt-statement.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co. has a $3,000,000 note due in six months and only $500,000 of cash. Its plan is to sell a warehouse.\n\n**If a buyer has signed a contract** for $3,200,000, with the financing in place and closing next month, the doubt is alleviated. The notes describe the maturing debt, how serious management judged it to be, and the sale. They do not say that substantial doubt exists.\n\n**If the warehouse was listed last week** and no one has made an offer, the doubt remains. The notes describe the same three things and add that there is substantial doubt about Koala's ability to continue as a going concern within one year after the statements are issued.",
+          "text": "Koala Co. owes $3,000,000 in six months, has $500,000 of cash, and plans to sell a warehouse.\n\nIf a signed $3,200,000 sale with financing will close next month, the doubt is alleviated. The notes describe the problem and plan but do not say there is substantial doubt. If the warehouse was just listed with no offers, the notes also state that substantial doubt exists.",
           "followups": [
             "What if the buyer backs out before the statements are issued?",
             "How would the auditor check the sale contract?",
@@ -138,7 +138,7 @@
       ],
       "versions": {
         "aud-going-concern.substantial-doubt-statement.card-plain": 1,
-        "aud-going-concern.substantial-doubt-statement.card-example": 1,
+        "aud-going-concern.substantial-doubt-statement.card-example": 2,
         "aud-going-concern.substantial-doubt-statement.card-matters": 1
       }
     },

@@ -3,33 +3,33 @@
   "hash": "10d7c8f1e2c1",
   "answers": [
     {
-      "id": "MCQ-REG-00116.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00116.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that only the agent is liable, because he exceeded his actual authority. An undisclosed principal is bound only by its agent's actual authority, and an agent who contracts in his own name is always liable on the contract.\n\n**Polar and the agent are both liable, and Kodiak may elect which one to sue.** This is the rule for an undisclosed principal when the agent acted with actual authority, as in the chapter's Honey Security example. Here the agent agreed to pay $65,000 under a $50,000 limit, so he had no actual authority, and Polar is not bound. There is no election to make.\n\n**Only the agent is liable, because he exceeded his actual authority.** This is the answer. Kodiak believed it was dealing with the agent alone, so the agent is liable on the contract he signed in his own name. Polar is bound only if the agent had actual authority, and he did not: Polar's written limit was $50,000.\n\n**Polar is liable, because the agent had apparent authority to buy a press.** Apparent authority rests on what the principal led the third party to believe. Kodiak never knew there was a principal, so nothing Polar did could have shaped its belief. An undisclosed principal cannot be bound by apparent authority.\n\n**Polar is liable for $50,000, and the agent for the other $15,000.** The contract cannot be split into the part the agent was authorized to make and the rest. Polar is not bound at all, so the agent is liable for the whole $65,000.\n\nKodiak's later discovery that the agent was acting for Polar does not change this. What matters is what Kodiak knew when it contracted, and whether the agent had actual authority.",
+      "text": "The answer is that only the agent is liable, because he exceeded his actual authority. An undisclosed principal is bound only by actual authority, and an agent who signs in his own name is liable.\n\n**Polar and the agent are both liable, and Kodiak may elect which one to sue.** This applies when the agent of an undisclosed principal had actual authority. At $65,000 against a $50,000 limit, he had none.\n\n**Only the agent is liable, because he exceeded his actual authority.** This is the answer. Kodiak thought it was dealing with him alone, and Polar is not bound.\n\n**Polar is liable, because the agent had apparent authority to buy a press.** Apparent authority needs the principal to shape the third party's belief. Kodiak never knew there was a principal.\n\n**Polar is liable for $50,000, and the agent for the other $15,000.** A contract is not split. The agent owes the whole $65,000.",
       "followups": [
         "What if the price had been $45,000?",
         "Could Polar choose to ratify the $65,000 contract?",
         "What if Kodiak had known the agent was buying for someone?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00116.mcq-concept.v1",
+      "id": "MCQ-REG-00116.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question combines two rules: liability on contracts for an undisclosed principal, and the kinds of authority that can bind a principal.\n\nWith an undisclosed principal, the third party believes the agent is acting for himself. So the agent is always liable: he is the only party the third party knew. Whether the principal is also bound depends on authority, and here one kind drops out. Apparent authority rests on the principal leading a third party to believe the agent has authority, and a third party that never knew there was a principal cannot have relied on one. So an undisclosed principal is bound only by actual authority.\n\n| Question | Rule | Polar's agent |\n|---|---|---|\n| Is the agent liable? | Always, for an undisclosed principal | Yes, he signed in his own name |\n| Did he have actual authority? | Express or implied authority from the principal | No: $65,000 exceeds the $50,000 written limit |\n| Can apparent authority bind Polar? | Never, for an undisclosed principal | No |\n\nPolar is not bound, and Kodiak's remedy is against the agent alone, for the whole contract. Had the agent stayed within $50,000, Polar would have been bound too, and Kodiak could elect to hold either Polar or the agent liable, but not both. See [Contracts](/reg/business-law/agency#contracts).",
+      "text": "With an undisclosed principal, the third party believes the agent acts for himself. So the agent is always liable.\n\nThe principal is bound only by **actual** authority. Apparent authority rests on the principal leading the third party to believe in the agent's authority, which cannot happen if the third party does not know a principal exists.\n\nThe agent exceeded his written limit, so only he is liable. Had he stayed within it, Kodiak could have elected to hold Polar or the agent.\n\nSee [Contracts](/reg/business-law/agency#contracts).",
       "followups": [
         "When can a third party elect between principal and agent?",
         "How do partially disclosed principals differ?",
         "Must Polar indemnify the agent for the $65,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00116.mcq-explain-choices": 1,
-    "MCQ-REG-00116.mcq-concept": 1,
+    "MCQ-REG-00116.mcq-explain-choices": 2,
+    "MCQ-REG-00116.mcq-concept": 2,
     "MCQ-REG-00116.mcq-remember": 1
   }
 }

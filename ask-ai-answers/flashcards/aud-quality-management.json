@@ -171,9 +171,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-quality-management.specified-responses.card-matters.v1",
+          "id": "aud-quality-management.specified-responses.card-matters.v2",
           "preset": "card-matters",
-          "text": "A firm judging its own risks has a blind spot: itself. The firm most likely to say \"independence is no problem here\" is the one that has never checked. If a manager owns shares in a client and nobody asks, the audit is worthless, and the client's lender has relied on it.\n\nThe same goes for complaints. A junior who reports that a partner told her to delete a workpaper needs somewhere to take it. In a firm with no policy, she tells no one or resigns, and the partner does it again. Making these few policies compulsory covers the risks that firms are worst at seeing in themselves.",
+          "text": "A firm judging its own risks can miss its own weak spots, so some responses are compulsory. Without independence confirmations, a manager's shares in a client might go unnoticed and ruin the audit. Without a complaint process, a junior told to delete a workpaper has nowhere to take it.",
           "followups": [
             "How does a firm assess its other risks?",
             "What are allegations in this setting?",
@@ -186,7 +186,7 @@
       "versions": {
         "aud-quality-management.specified-responses.card-plain": 1,
         "aud-quality-management.specified-responses.card-example": 1,
-        "aud-quality-management.specified-responses.card-matters": 1
+        "aud-quality-management.specified-responses.card-matters": 2
       }
     },
     {
@@ -946,9 +946,9 @@
       "hash": "8e933e1e3bcd",
       "answers": [
         {
-          "id": "aud-quality-management.remediation-steps.card-plain.v1",
+          "id": "aud-quality-management.remediation-steps.card-plain.v2",
           "preset": "card-plain",
-          "text": "When the firm finds a mistake in a file, fixing that one file is the easy part. The better question is why it happened.\n\nA leak on the ceiling shows the way. Is it a real leak or a spilled glass? How bad is it, and how many rooms? Where is the water coming from? Then mend the pipe, not the paint, and look again after the next rain.\n\nFirms like to skip the third step and the last check. They hold a training session, declare the matter closed, and never learn that the staff knew the rule all along and had no time to follow it.",
+          "text": "Fixing one file is easy. The firm needs to ask why the mistake happened.\n\nFirst decide whether it points to a flaw in the system. Then judge how serious and widespread it is, find the root cause, fix it, and check that the fix worked. A quick training session may miss the real cause, such as too little time.",
           "followups": [
             "What makes a finding a deficiency?",
             "What does pervasive mean here?",
@@ -983,7 +983,7 @@
         }
       ],
       "versions": {
-        "aud-quality-management.remediation-steps.card-plain": 1,
+        "aud-quality-management.remediation-steps.card-plain": 2,
         "aud-quality-management.remediation-steps.card-example": 1,
         "aud-quality-management.remediation-steps.card-matters": 1
       }
@@ -1064,9 +1064,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-quality-management.pcaob-inspection-frequency.card-matters.v1",
+          "id": "aud-quality-management.pcaob-inspection-frequency.card-matters.v2",
           "preset": "card-matters",
-          "text": "A handful of firms audit most of the money in the stock market. If one of them develops a bad habit, such as trusting management's revenue figures too easily, it spreads across hundreds of companies at once. Finding that out after three years would be too late for the investors who bought in the meantime.\n\nSmall firms still get a visit, because a weak audit of a small public company can wipe out the people who invested in it. But inspecting each of them every year would cost a great deal, and the inspectors would have less time for the firms where one habit does the most damage.",
+          "text": "A bad habit at a large firm can spread across hundreds of public companies at once, so it needs catching quickly. Small firms still matter, since a weak audit can hurt that company's investors. But yearly visits to them all would cost much and leave less time for the biggest risks.",
           "followups": [
             "What does a firm do with inspection findings?",
             "What is the annual evaluation of a firm's system?",
@@ -1079,7 +1079,7 @@
       "versions": {
         "aud-quality-management.pcaob-inspection-frequency.card-plain": 1,
         "aud-quality-management.pcaob-inspection-frequency.card-example": 1,
-        "aud-quality-management.pcaob-inspection-frequency.card-matters": 1
+        "aud-quality-management.pcaob-inspection-frequency.card-matters": 2
       }
     },
     {

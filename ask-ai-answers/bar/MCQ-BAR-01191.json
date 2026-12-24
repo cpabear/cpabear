@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01191.mcq-concept.v1",
+      "id": "MCQ-BAR-01191.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests three grant terms that look alike but are treated differently.\n\nFor government-mandated and voluntary grants, revenue is recognized when **all eligibility requirements** are met. What happens to cash that arrives early depends on which requirement is unmet, and one common term is not an eligibility requirement at all:\n\n| Grant term | Eligibility requirement? | Before it is met |\n|---|---|---|\n| Purpose restriction (road repairs) | No | Revenue now, with restricted net position |\n| Reimbursement (allowable costs) | Yes | Liability (unearned revenue) |\n| Time requirement (fiscal Year 3 only) | Yes | Deferred inflow of resources |\n\nApplied to Kodiak's grants:\n\n| Grant | Fiscal Year 2 revenue | The rest |\n|---|--:|---|\n| Road repairs | $300,000 | None |\n| Federal cost-reimbursement | 150,000 | $250,000 of the advance is a liability |\n| Fiscal Year 3 only | 0 | $350,000 deferred inflow |\n| Total | $450,000 | |\n\nA deferred inflow arises only when time is all that is missing. The federal advance is missing costs, so it is a liability; the fiscal Year 3 grant is missing only the calendar, so it is a deferred inflow. And no repairs having been made does not matter, because spending on the purpose is not an eligibility requirement. See [Example: A Time Requirement Only](/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#example-a-time-requirement-only).",
+      "text": "Grant revenue waits for all **eligibility requirements**. What early cash becomes depends on the term:\n\n| Grant term | Eligibility requirement? | Before it is met |\n|---|---|---|\n| Purpose restriction (road repairs) | No | Revenue now, with restricted net position |\n| Reimbursement (allowable costs) | Yes | Liability (unearned revenue) |\n| Time requirement (fiscal Year 3 only) | Yes | Deferred inflow of resources |\n\nSo having made no road repairs yet does not matter. The unspent advance is a liability, and the Year 3 grant is a deferred inflow.\n\nSee [Example: A Time Requirement Only](/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#example-a-time-requirement-only).",
       "followups": [
         "What entry records the $350,000 when received?",
         "Why doesn't the road restriction delay the revenue?",
         "What happens to the $250,000 advance next year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01191.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01191.mcq-explain-choices": 1,
-    "MCQ-BAR-01191.mcq-concept": 1,
+    "MCQ-BAR-01191.mcq-concept": 2,
     "MCQ-BAR-01191.mcq-steps": 1
   }
 }

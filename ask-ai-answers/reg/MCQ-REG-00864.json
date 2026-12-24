@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00864.mcq-concept.v1",
+      "id": "MCQ-REG-00864.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the scope of Public Law 86-272, the federal statute that limits a state's power to impose a net income tax.\n\nIn plain English, a company may send people into a state to ask for business without becoming subject to that state's income tax, as long as asking is all it does there and the deal is closed and filled from outside. The moment it does other work in the state, the shield is gone.\n\nThe rule: a state cannot impose a net income tax on a company whose only activity in the state is soliciting orders for tangible personal property, if the orders are approved and filled from outside the state. The protection does not cover sales of services, intangibles, or real property, and it does not limit sales taxes or taxes measured by gross receipts.\n\n| Activity in Indiana | Within P.L. 86-272? |\n|---|---|\n| Salespeople soliciting orders approved in Illinois | Yes |\n| Shipping orders from Illinois by common carrier | Yes |\n| Advertising in Indiana media | Yes, a form of solicitation |\n| Installing and repairing furniture | No, a service performed in the state |\n\nBear Co.'s salespeople, shipments, and advertising all fit the protected pattern. Its technicians do more than solicit, so sending them is what would let Indiana impose its net income tax. See [Nexus](/reg/taxation-of-entities/state-and-local-taxation#nexus).",
+      "text": "P.L. 86-272, a federal law, stops a state from imposing a net income tax on a company whose only activity there is soliciting orders for tangible personal property, approved and filled outside the state. Doing other work there loses the protection. It does not protect sales of services, intangibles, or real property, or limit sales or gross receipts taxes.\n\n| Activity in Indiana | Protected? |\n|---|---|\n| Soliciting orders approved in Illinois | Yes |\n| Shipping from Illinois by common carrier | Yes |\n| Advertising in Indiana media | Yes, part of solicitation |\n| Installing and repairing furniture | No, a service in the state |\n\nSee [Nexus](/reg/taxation-of-entities/state-and-local-taxation#nexus).",
       "followups": [
         "Would consulting for Indiana customers end the protection?",
         "What is economic nexus?",
         "Does P.L. 86-272 apply to sales of real property?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-REG-00864.mcq-explain-choices": 1,
-    "MCQ-REG-00864.mcq-concept": 1,
+    "MCQ-REG-00864.mcq-concept": 2,
     "MCQ-REG-00864.mcq-remember": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01117.mcq-concept.v1",
+      "id": "MCQ-BAR-01117.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a government measures an impairment caused by construction stoppage under GASB 42.\n\nThe idea: a project that will not be finished no longer has the service utility the government was building toward. What it still has is an unfinished structure that is worth what someone would pay for it. So the asset comes down to that value, if it is lower than the cost recorded.\n\nThe rule: when construction stops, for example for lack of funding, the asset is reported at the **lower of its carrying amount or fair value**, the same measure used for an impaired capital asset the government will no longer use.\n\n| Step | Amount |\n|---|--:|\n| Carrying amount (construction in progress, including architect fees) | $9,000,000 |\n| Fair value of the unfinished structure | 5,200,000 |\n| Impairment loss: $9,000,000 - $5,200,000 | $3,800,000 |\n\nThe carrying amount is the full historical cost accumulated in construction in progress, so the $400,000 of architect fees stays in it. The $7,000,000 cost to finish plays no part, because the county has no plans to finish.\n\nThis is the one cause measured at fair value. Physical damage uses the restoration cost approach, and changes in laws, regulations, or technology use the service units approach, both of which apply a ratio to the carrying amount. See [Other Measurement Approaches](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#other-measurement-approaches).",
+      "text": "A project that will not be finished no longer offers the service the government was building toward. What remains is an unfinished structure.\n\nSo when construction stops, for example for lack of funding, the asset is reported at the **lower of its carrying amount or fair value**. The carrying amount is the full cost in construction in progress, including professional fees. The loss is the difference.\n\nHere the carrying amount is $9,000,000 and fair value is $5,200,000. The cost to finish plays no part.\n\nSee [Other Measurement Approaches](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#other-measurement-approaches).",
       "followups": [
         "What if the fair value exceeded the carrying amount?",
         "Why aren't the architect fees removed from the carrying amount?",
         "How did Bear City's recreation center example work?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01117.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01117.mcq-explain-choices": 1,
-    "MCQ-BAR-01117.mcq-concept": 1,
+    "MCQ-BAR-01117.mcq-concept": 2,
     "MCQ-BAR-01117.mcq-steps": 1
   }
 }

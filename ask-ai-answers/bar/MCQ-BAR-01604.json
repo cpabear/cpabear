@@ -3,28 +3,28 @@
   "hash": "4c32205f44a7",
   "answers": [
     {
-      "id": "MCQ-BAR-01604.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-01604.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a $12,000 gain in OCI and a $7,000 loss in earnings. When an option's time value is excluded from the assessment of effectiveness, the change in intrinsic value goes to OCI, and the time value reaches earnings in the way the entity elected.\n\n**$0; $5,000 gain.** This reports the whole $5,000 increase in fair value in earnings, which is the treatment for an option not designated as a hedge. In a cash flow hedge, the change in intrinsic value goes to OCI.\n\n**$5,000 gain; $0.** This puts the whole change in OCI, as if no component were excluded. Grizzly excluded time value, and under its election, the change in time value goes to earnings.\n\n**$12,000 gain; $7,000 loss.** This is right. Intrinsic value rose from $0 to ($2.56 - $2.50) × 200,000 = $12,000, which goes to OCI. Time value fell from $10,000 to $15,000 - $12,000 = $3,000, a $7,000 decline. Grizzly elected to recognize each change in time value in earnings as it occurs, so the $7,000 is a loss in earnings.\n\n**$13,000 gain; $8,000 loss.** This applies the default approach, which amortizes the initial time value over the option's life: $10,000 × 4/5 = $8,000 for September through December, with the $1,000 difference from the actual $7,000 decline in OCI. Grizzly elected the alternative, so no amortization applies.\n\n| Component | Sept 1 | Dec 31 | Change | Goes to |\n|---|---:|---:|---:|---|\n| Intrinsic value | $0 | $12,000 | +$12,000 | OCI |\n| Time value | $10,000 | $3,000 | -$7,000 | Earnings |\n| Fair value | $10,000 | $15,000 | +$5,000 | |",
+      "text": "The answer is a $12,000 gain in OCI and a $7,000 loss in earnings. When time value is excluded from the effectiveness test, the change in intrinsic value goes to OCI. Time value goes to earnings in the way Grizzly elected.\n\n**$0; $5,000 gain.** This puts the option's whole $5,000 increase in earnings, as for an option that is not a hedge.\n\n**$5,000 gain; $0.** This puts the whole increase in OCI. Grizzly excluded time value, so that part goes to earnings.\n\n**$12,000 gain; $7,000 loss.** This is the answer. Intrinsic value rose from $0 to ($2.56 - $2.50) × 200,000 = $12,000. Time value fell from the $10,000 premium to $15,000 - $12,000 = $3,000. That $7,000 decline is recorded as it occurs.\n\n**$13,000 gain; $8,000 loss.** This spreads the premium over the option's life, the default method: $10,000 × 4/5 = $8,000. Grizzly elected the other method.",
       "followups": [
         "How does the default amortization approach work?",
         "What happens to the time value by expiration?",
         "When is the $12,000 in AOCI reclassified?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-01604.mcq-concept.v1",
+      "id": "MCQ-BAR-01604.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests how the two parts of an option's value are accounted for when the option is a hedge. An option's fair value is its intrinsic value, what it would be worth if exercised now, plus its time value, the rest, which reflects the chance it gains intrinsic value before it expires. Time value shrinks to zero by expiration.\n\nThe hedged item has nothing that behaves like time value, so entities often exclude it from the assessment of effectiveness. Then:\n\n- The change in intrinsic value is treated like any hedging gain or loss. In a cash flow hedge, it goes to OCI.\n- The excluded time value reaches earnings in one of two ways. By default, the initial time value is amortized into earnings on a systematic and rational basis, with any difference from the actual change in OCI. Alternatively, the entity may elect to recognize each change in time value in earnings as it occurs.\n\nGrizzly's call was at the money when bought, so the $10,000 premium was all time value. At December 31, fuel is $2.56, so intrinsic value is $0.06 × 200,000 = $12,000, which goes to OCI. Time value is $15,000 - $12,000 = $3,000, down $7,000. Grizzly elected the second approach, so the $7,000 decline is a loss in earnings. Together, the $12,000 in OCI and the $7,000 in earnings account for the option's $5,000 increase in fair value.\n\nSee [Options: Intrinsic Value and Time Value](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#options-intrinsic-value-and-time-value).",
+      "text": "An option's fair value is **intrinsic value** (what exercising it now would be worth) plus **time value** (the rest). Time value shrinks to zero by expiration.\n\nAn entity may exclude time value from the effectiveness assessment. Then:\n\n- The change in intrinsic value goes to OCI in a cash flow hedge.\n- Time value reaches earnings in one of two ways. By default, the initial time value is amortized systematically and rationally, with any difference from the actual change in OCI. Or the entity may elect to record each change in earnings as it occurs.\n\nGrizzly made that election, so the drop in time value is a loss in earnings.\n\nSee [Options: Intrinsic Value and Time Value](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#options-intrinsic-value-and-time-value).",
       "followups": [
         "What if the option were not designated as a hedge?",
         "How is intrinsic value computed for a put?",
         "Where does the $12,000 go once the fuel is used?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01604.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01604.mcq-explain-choices": 1,
-    "MCQ-BAR-01604.mcq-concept": 1,
+    "MCQ-BAR-01604.mcq-explain-choices": 2,
+    "MCQ-BAR-01604.mcq-concept": 2,
     "MCQ-BAR-01604.mcq-steps": 1
   }
 }

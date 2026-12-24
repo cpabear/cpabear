@@ -3,16 +3,16 @@
   "hash": "c457b0243d16",
   "answers": [
     {
-      "id": "MCQ-BAR-01835.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-01835.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $5,650,000. Income tax is derived tax revenue, recognized in the year the income is earned, net of expected refunds, and in the general fund it must also be available within 60 days.\n\n**$5,650,000.** This is the answer: $5,500,000 withheld and remitted during Year 2, plus $450,000 withheld from December wages and remitted in January, less $300,000 of expected refunds. Both receipts are tax on Year 2 income, and both are available.\n\n**$5,850,000.** This adds the $200,000 of estimated payments toward Year 3 tax. That income has not been earned yet, so the cash is a liability, not revenue, on both bases.\n\n**$5,950,000.** This ignores the expected refunds. The city expects to refund $300,000 of Year 2 overwithholding, and derived tax revenue is recognized net of estimated refunds.\n\n**$6,250,000.** This is the government-wide amount, $5,500,000 + $450,000 + $600,000 - $300,000. In the general fund, the $600,000 paid with returns in April falls outside the 60-day availability period, so it is a deferred inflow of resources (unavailable revenue).\n\n| Item | Government-wide | General fund |\n|---|--:|--:|\n| Withheld and remitted in Year 2 | $5,500,000 | $5,500,000 |\n| December withholding, remitted January | 450,000 | 450,000 |\n| Paid with returns in April | 600,000 | Deferred inflow |\n| Expected refunds | (300,000) | (300,000) |\n| Estimated payments for Year 3 | Liability | Liability |\n| Revenue | $6,250,000 | $5,650,000 |",
+      "text": "The answer is $5,650,000. Income tax is recorded when the income is earned, less expected refunds. The general fund also requires availability within 60 days.\n\n**$5,650,000.** This is the answer: $5,500,000 received in Year 2 plus $450,000 received in January, less $300,000 of refunds.\n\n**$5,850,000.** This adds the $200,000 paid early for Year 3 income. That income is not earned yet, so it is a liability.\n\n**$5,950,000.** This ignores the refunds. The city records tax net of the $300,000 it expects to return.\n\n**$6,250,000.** This is the government-wide figure. The $600,000 paid in April is too late for the general fund.",
       "followups": [
         "Why is December withholding remitted in January Year 2 revenue?",
         "When does the April payment become general fund revenue?",
         "How is tax on Year 1 wages remitted in Year 2 treated?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01835.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01835.mcq-explain-choices": 1,
+    "MCQ-BAR-01835.mcq-explain-choices": 2,
     "MCQ-BAR-01835.mcq-concept": 1,
     "MCQ-BAR-01835.mcq-steps": 1
   }

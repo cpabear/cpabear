@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00199.mcq-concept.v1",
+      "id": "MCQ-TCP-00199.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests when life insurance proceeds are included in the insured's gross estate.\n\nIn plain English, life insurance pays out at death, so the question is whether the insured controlled the policy closely enough for it to count as part of what he left behind. If he could change the beneficiary or borrow against it, or if his estate receives the money, it is his. Giving the policy to an irrevocable trust removes it, but only if the gift happens well before death: within three years, it is pulled back in.\n\nThe rules from the chapter:\n\n1. Proceeds are included in the insured's gross estate if the insured held **any incidents of ownership** (such as the right to change the beneficiary or borrow against the policy) or the **estate is the beneficiary**.\n2. Transferring a policy to an irrevocable life insurance trust keeps the proceeds out of the estate, provided the insured **survives the transfer by three years**.\n\n| Policy | Why | Included |\n|---|---|---:|\n| Owned by Drew | Incidents of ownership at death | $500,000 |\n| To a trust 2 years before death | Within three years | 300,000 |\n| To a trust 5 years before death | Survived by more than three years | 0 |\n| Owned from the start by the daughter | Drew never held incidents of ownership | 0 |\n| Gross estate | | $800,000 |\n\nAll four beneficiaries still receive the proceeds free of income tax under §101(a). See [Life Insurance](/tcp/personal-financial-planning/#life-insurance).",
+      "text": "The question is whether the insured still controlled the policy, or gave it up too late.\n\n- Proceeds are included in the insured's gross estate if the insured held **any incidents of ownership**, such as the right to change the beneficiary or borrow against the policy, or if the **estate is the beneficiary**.\n- Transferring a policy to an irrevocable life insurance trust keeps the proceeds out only if the insured **survives the transfer by three years**.\n\nSo Drew's own policy and the recent transfer count. The older transfer and the daughter's policy do not. All the beneficiaries still receive the proceeds free of income tax; estate inclusion is a separate issue. See [Life Insurance](/tcp/personal-financial-planning/#life-insurance).",
       "followups": [
         "What did Connelly decide about corporate-owned policies?",
         "What is an irrevocable life insurance trust for?",
         "Does estate inclusion make the proceeds taxable income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00199.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00199.mcq-explain-choices": 1,
-    "MCQ-TCP-00199.mcq-concept": 1,
+    "MCQ-TCP-00199.mcq-concept": 2,
     "MCQ-TCP-00199.mcq-steps": 1
   }
 }

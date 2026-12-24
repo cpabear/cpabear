@@ -641,9 +641,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.no-section-704c-for-s-corporations.card-matters.v1",
+          "id": "tcp-tax-planning-for-s-corporations.no-section-704c-for-s-corporations.card-matters.v2",
           "preset": "card-matters",
-          "text": "Pat agreed to an equal split of the business and also took on the tax on $30,000 of Kim's gain, or $6,000 at a 20% rate, probably without being told. Nothing on the closing papers shows it, and it surfaces only when the land is sold, when it is awkward to raise.\n\nIt can be settled at the start. The built-in gain can be counted when the shares are issued, so that Kim receives fewer of them, or the company can buy the land from Kim instead, which taxes the gain to Kim. An adviser who has worked mainly with partnerships is the most likely to miss it.",
+          "text": "Pat takes on tax on $30,000 of Kim's gain, $6,000 at 20%, usually without knowing until the land is sold. Fix it up front: issue Kim fewer shares, or have the company buy the land from Kim. Partnership-minded advisers often miss this.",
           "followups": [
             "How does the partnership rule work?",
             "What basis does the S corporation take in the land?",
@@ -656,7 +656,7 @@
       "versions": {
         "tcp-tax-planning-for-s-corporations.no-section-704c-for-s-corporations.card-plain": 1,
         "tcp-tax-planning-for-s-corporations.no-section-704c-for-s-corporations.card-steps": 1,
-        "tcp-tax-planning-for-s-corporations.no-section-704c-for-s-corporations.card-matters": 1
+        "tcp-tax-planning-for-s-corporations.no-section-704c-for-s-corporations.card-matters": 2
       }
     },
     {
@@ -782,9 +782,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.aep-first-election.card-matters.v1",
+          "id": "tcp-tax-planning-for-s-corporations.aep-first-election.card-matters.v2",
           "preset": "card-matters",
-          "text": "Choosing to pay more tax looks like a mistake, so owners tend to turn it down. The extra $20,000 of dividend, or $4,000 of tax at a 20% rate, has to be set against what the old profits cost if they stay: a 21% tax each year that investment income is over a quarter of receipts, and after three such years, no S status at all.\n\nFor a company whose income all comes from an active business, the election buys little, and the default is better. For one with a lot of rent and interest, it can pay for itself in a year. One owner who refuses to sign can block it, so that conversation comes first.",
+          "text": "The extra $20,000 dividend, $4,000 of tax at 20%, can be worth it. Old AE&P can trigger 21% tax when investment income exceeds a quarter of receipts, and after three such years, loss of S status. Active-business companies gain little. All affected shareholders must consent.",
           "followups": [
             "What is the tax on excess passive income?",
             "How does the deemed dividend election differ?",
@@ -797,7 +797,7 @@
       "versions": {
         "tcp-tax-planning-for-s-corporations.aep-first-election.card-plain": 1,
         "tcp-tax-planning-for-s-corporations.aep-first-election.card-steps": 1,
-        "tcp-tax-planning-for-s-corporations.aep-first-election.card-matters": 1
+        "tcp-tax-planning-for-s-corporations.aep-first-election.card-matters": 2
       }
     },
     {
@@ -1017,9 +1017,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.salary-tradeoffs.card-matters.v1",
+          "id": "tcp-tax-planning-for-s-corporations.salary-tradeoffs.card-matters.v2",
           "preset": "card-matters",
-          "text": "A company owner who hears that a low salary saves payroll tax may set it at almost nothing and lose most of the QBI deduction. Suppose $30,000 more of salary would lift the deduction from $30,000 to $42,000. At a 35% rate, that saves 35% × $12,000 = $4,200.\n\nThe raise is not free, though. It can cost 15.3% × $30,000 = $4,590 of payroll tax, which may eat up the gain. So the two have to be worked out together. And the first question is always what the work is really worth, because the salary has to be reasonable before anyone starts looking for the best number.",
+          "text": "Cutting salary to save payroll tax can shrink the QBI deduction. $30,000 more salary might raise the deduction from $30,000 to $42,000, saving $4,200 at 35%. But it may cost $4,590 of payroll tax. Weigh both, starting with a reasonable salary.",
           "followups": [
             "What happens if the IRS finds the salary too low?",
             "Did the 2025 tax act keep the QBI deduction?",
@@ -1032,7 +1032,7 @@
       "versions": {
         "tcp-tax-planning-for-s-corporations.salary-tradeoffs.card-plain": 1,
         "tcp-tax-planning-for-s-corporations.salary-tradeoffs.card-example": 1,
-        "tcp-tax-planning-for-s-corporations.salary-tradeoffs.card-matters": 1
+        "tcp-tax-planning-for-s-corporations.salary-tradeoffs.card-matters": 2
       }
     },
     {

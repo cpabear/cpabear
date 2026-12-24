@@ -3,33 +3,33 @@
   "hash": "cf3ce3af1997",
   "answers": [
     {
-      "id": "MCQ-REG-00741.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00741.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is as a guaranteed payment deducted from its income. With two members and no election, Grizzly Outfitters is taxed as a partnership, and a payment to a member for services, set without regard to the LLC's income, is a guaranteed payment.\n\n**As W-2 wages, with income tax and FICA withheld.** Wages are the rule for a member who works for an LLC taxed as an S or C corporation. A member who works for an LLC taxed as a partnership is a partner, not an employee, so there are no wages and no withholding.\n\n**As a distribution that reduces Sarah's basis.** A distribution is a withdrawal of profits and is not deductible. Sarah's $50,000 is pay for managing the business, fixed without regard to the LLC's income, which makes it compensation in the form of a guaranteed payment, not a distribution.\n\n**As a dividend paid out of its earnings and profits.** Dividends come from corporations. Grizzly Outfitters has made no election, so it is not a corporation, and it has no earnings and profits to pay out.\n\n**As a guaranteed payment deducted from its income.** This is the answer. Grizzly Outfitters deducts the $50,000 in computing its ordinary business income and reports it on Sarah's K-1. Sarah reports it as ordinary income, generally subject to self-employment tax.\n\nThe phrase \"managing the business full time\" sounds like a job with a salary, which is what pulls toward W-2 wages. The classification, not the description of the work, decides how the payment is treated.",
+      "text": "The answer is as a guaranteed payment deducted from its income. With two members and no election, Grizzly Outfitters is a partnership. A payment to a member for services, set without regard to income, is a guaranteed payment.\n\n**As W-2 wages, with income tax and FICA withheld.** That applies to an LLC taxed as a corporation. In a partnership, a working member is a partner, not an employee.\n\n**As a distribution that reduces Sarah's basis.** A distribution is a withdrawal of profits. This $50,000 is pay for managing the business, fixed regardless of income.\n\n**As a dividend paid out of its earnings and profits.** Only corporations pay dividends. Grizzly Outfitters made no election, so it is not one.\n\n**As a guaranteed payment deducted from its income.** This is the answer. The LLC deducts it in computing ordinary business income and shows it on Sarah's K-1. Sarah reports ordinary income, generally subject to self-employment tax.",
       "followups": [
         "Would Sarah's payment be wages if the LLC elected S status?",
         "What if Grizzly Outfitters had only one member?",
         "What if the payment depended on the LLC's profit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00741.mcq-concept.v1",
+      "id": "MCQ-REG-00741.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how an LLC's classification decides what a working member's pay is and how it is taxed.\n\nAlways identify the classification first. A domestic LLC with two or more members and no election is a partnership, so the partnership rules apply. Under them, a member who works in the business is not an employee. A payment for services that is set without regard to the partnership's income is a guaranteed payment:\n\n- The partnership deducts it in computing ordinary business income.\n- It is reported on the member's K-1.\n- The member reports it as ordinary income, generally subject to self-employment tax.\n\nThe same $50,000 would be treated differently if the LLC had elected corporate status:\n\n| Classification | Pay to a working member |\n|---|---|\n| Partnership (default for two or more members) | Guaranteed payment |\n| S or C corporation (by election) | W-2 wages, subject to payroll taxes |\n\nGrizzly Outfitters has two members, Sarah and Pat, and has never filed Form 8832 or Form 2553, so it is a partnership. Sarah's $50,000 is for managing the business full time and does not depend on its income, so it is a guaranteed payment that the LLC deducts. See [How classification drives the analysis](/reg/taxation-of-entities/limited-liability-company#how-classification-drives-the-analysis).",
+      "text": "A domestic LLC with two or more members and no election is a partnership. A member who works there is not an employee. Pay for services set without regard to income is a guaranteed payment:\n\n- The partnership deducts it in computing ordinary business income.\n- It is reported on the member's K-1.\n- The member reports ordinary income, generally subject to self-employment tax.\n\n| Classification | Pay to a working member |\n|---|---|\n| Partnership (default for two or more members) | Guaranteed payment |\n| S or C corporation (by election) | W-2 wages, subject to payroll taxes |\n\nSo Sarah's $50,000 is a guaranteed payment. See [How classification drives the analysis](/reg/taxation-of-entities/limited-liability-company#how-classification-drives-the-analysis).",
       "followups": [
         "Is a guaranteed payment always subject to self-employment tax?",
         "How would a distribution to Sarah be treated instead?",
         "Does Sarah's basis include a share of the LLC's debt?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00741.mcq-explain-choices": 1,
-    "MCQ-REG-00741.mcq-concept": 1,
+    "MCQ-REG-00741.mcq-explain-choices": 2,
+    "MCQ-REG-00741.mcq-concept": 2,
     "MCQ-REG-00741.mcq-remember": 1
   }
 }

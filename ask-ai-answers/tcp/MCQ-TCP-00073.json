@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00073.mcq-concept.v1",
+      "id": "MCQ-TCP-00073.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests why a QCD beats a cash gift for a donor who takes the standard deduction. A QCD is an **exclusion**: the amount the IRA trustee pays straight to a public charity never enters gross income. A cash gift is a **deduction**, and for a couple who does not itemize, that deduction is capped at $2,000 on a joint return. So the comparison is the whole gift excluded against at most $2,000 deducted.\n\n| | RMD in cash, gift in cash | $12,000 QCD |\n|---|---:|---:|\n| IRA distribution in income | $30,000 | $18,000 |\n| Non-itemizer charitable deduction | $2,000 | $0 |\n| IRA income less the charitable deduction | $28,000 | $18,000 |\n\nTaxable income falls by $10,000. No charitable deduction is allowed for an excluded amount, so the $2,000 deduction is lost, but trading a $2,000 deduction for a $12,000 exclusion is a good trade.\n\nThe QCD also counts toward Glenn's RMD, and because it lowers AGI it can protect benefits tied to AGI. Here it changes none of them: MAGI stays below $150,000 either way, so the senior deductions are unaffected, and the couple has no Social Security benefits for a lower AGI to protect. See [Qualified Charitable Distributions](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#qualified-charitable-distributions).",
+      "text": "A QCD is an **exclusion**: money the IRA trustee pays straight to a public charity never enters income. A cash gift is a **deduction**, and for non-itemizers it is capped at $2,000 on a joint return.\n\nSo compare the whole gift excluded with at most $2,000 deducted. The exclusion wins, and it also counts toward Glenn's required distribution. MAGI stays below $150,000 either way, so the senior deductions do not change.\n\nSee [Qualified Charitable Distributions](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#qualified-charitable-distributions).",
       "followups": [
         "When must the QCD happen relative to the RMD?",
         "How would Social Security benefits change the saving?",
         "What if Glenn sent the $12,000 to a donor-advised fund?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00073.mcq-steps.v1",
+      "id": "MCQ-TCP-00073.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Baseline: RMD in cash, gift in cash.** AGI includes the full $30,000 RMD. The $12,000 cash gift to the church earns the non-itemizer deduction, capped at $2,000 on a joint return.\n2. **Alternative: a $12,000 QCD.** The trustee pays $12,000 to the church, which is excluded from income, and Glenn takes $18,000 in cash. No charitable deduction is allowed for the QCD, and there is no other gift.\n3. **Change in AGI.** $30,000 - $18,000 = $12,000 lower.\n4. **Change in deductions.** The $2,000 non-itemizer deduction is lost.\n5. **Net change in taxable income.** $12,000 - $2,000 = $10,000 lower.\n6. **Check the senior deductions.** MAGI is $120,000 or $108,000, below $150,000 either way, so they do not change.\n\nAnswer: $10,000.\n\nOn the exam, a QCD comparison nets two things: the exclusion gained and the charitable deduction given up.",
+      "text": "1. **Cash gift.** AGI includes the whole $30,000 required distribution. The $12,000 cash gift earns a non-itemizer deduction, capped at $2,000 for joint filers.\n2. **QCD method.** The trustee pays $12,000 to the church, so AGI includes only $18,000. There is no deduction for that gift.\n3. **Find the drop in AGI.** $30,000 - $18,000 = $12,000.\n4. **Subtract the lost deduction.** $12,000 - $2,000 = **$10,000**.",
       "followups": [
         "What if they gave $1,500 a year instead?",
         "Does the QCD satisfy all of Glenn's RMD?",
         "What would a single donor give up instead of $2,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-TCP-00073.mcq-explain-choices": 1,
-    "MCQ-TCP-00073.mcq-concept": 1,
-    "MCQ-TCP-00073.mcq-steps": 1
+    "MCQ-TCP-00073.mcq-concept": 2,
+    "MCQ-TCP-00073.mcq-steps": 2
   }
 }

@@ -15,33 +15,33 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00277.mcq-concept.v1",
+      "id": "MCQ-FAR-00277.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the elimination of intra-entity profits under the equity method.\n\nWhen Kodiak sells goods to Grizzly at a profit, part of that profit is, in effect, profit Grizzly made dealing with itself, because it owns 40% of the seller. Until Grizzly resells the goods to an outside party, that part has not been earned. The rule:\n\n- Eliminate the investor's **percentage** of the profit still in the buyer's inventory at year-end.\n- The rule is the same for a downstream sale (investor to investee) and an upstream sale (investee to investor, as here).\n- The elimination reduces both equity in earnings and the investment account.\n- When the goods are resold in a later year, the deferred profit is recognized then.\n\nFor Grizzly:\n\n| Step | Amount |\n|---|---:|\n| Kodiak's gross profit rate ($60,000 ÷ $150,000) | 40% |\n| Unrealized profit in Grizzly's ending inventory (40% × $50,000) | $20,000 |\n| Grizzly's share (40% ownership × $20,000) | $8,000 |\n| Share of Kodiak's net income (40% × $400,000) | $160,000 |\n| Equity in earnings ($160,000 - $8,000) | $152,000 |\n\n```journal\nDec 31, Year 2\nDr. Equity in earnings of investee[r] 8,000\nCr. Investment in Kodiak[a] 8,000\n```\n\nThe two 40% figures are unrelated: one is Kodiak's gross profit rate, the other Grizzly's ownership. See [Intra-Entity Profits](/far/assets/investments#intra-entity-profits).",
+      "text": "Profit on a sale between investor and investee is not earned until the goods are resold to outsiders.\n\n- Eliminate the investor's **ownership percentage** of the profit still in the buyer's inventory.\n- The rule covers **downstream** sales (investor to investee) and **upstream** sales (investee to investor).\n- It reduces equity in earnings and the investment. The profit is recognized when the goods are resold.\n\nHere 40% ownership × $20,000 = $8,000. See [Intra-Entity Profits](/far/assets/investments#intra-entity-profits).",
       "followups": [
         "What if Grizzly held none of the goods at year-end?",
         "Does the elimination also reduce the investment account?",
         "How are Kodiak's dividends recorded by Grizzly?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00277.mcq-steps.v1",
+      "id": "MCQ-FAR-00277.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the gross profit rate on the intra-entity sales.** ($150,000 - $90,000) ÷ $150,000 = $60,000 ÷ $150,000 = 40%.\n2. **Find the unrealized profit in ending inventory.** Grizzly still holds $50,000 of the goods at the price it paid: 40% × $50,000 = $20,000.\n3. **Take Grizzly's share.** 40% ownership × $20,000 = $8,000.\n4. **Take Grizzly's share of Kodiak's net income.** 40% × $400,000 = $160,000.\n5. **Subtract the elimination.** $160,000 - $8,000 = $152,000.\n\nEquity in earnings is $152,000. The 40% × $100,000 = $40,000 of dividends Grizzly receives reduces the investment, not income, and the $8,000 is recognized when Grizzly sells the goods.\n\nOn the exam, the unrealized profit is in the goods still on hand, measured at the price the buyer paid. Multiply that inventory by the seller's gross profit rate, then by the ownership percentage.",
+      "text": "1. **Gross profit rate.** Kodiak's gross profit of $60,000 on $150,000 of sales is 40%.\n2. **Unrealized profit.** 40% × $50,000 = $20,000.\n3. **Grizzly's share.** 40% ownership × $20,000 = $8,000.\n4. **Share of income.** 40% × $400,000 = $160,000.\n5. **Subtract.** $160,000 - $8,000 = **$152,000**.\n\nThe two 40% figures are unrelated: gross profit rate and ownership.",
       "followups": [
         "What entry recognizes the $8,000 in Year 3?",
         "What if Grizzly held $75,000 of the goods at year-end?",
         "How much does Grizzly's investment change in Year 2?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-FAR-00277.mcq-explain-choices": 1,
-    "MCQ-FAR-00277.mcq-concept": 1,
-    "MCQ-FAR-00277.mcq-steps": 1
+    "MCQ-FAR-00277.mcq-concept": 2,
+    "MCQ-FAR-00277.mcq-steps": 2
   }
 }

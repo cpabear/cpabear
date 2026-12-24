@@ -3,33 +3,33 @@
   "hash": "cc0f016fa0e8",
   "answers": [
     {
-      "id": "MCQ-AUD-00774.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00774.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that an accrual of $250,000 is needed, because the cause arose before year-end. What places a legal matter in a period is when its underlying cause occurred, not when the suit was filed. The customer was injured in December, Year 1, by a product sold in November, Year 1, so the liability existed at December 31, Year 1.\n\n**No accrual or disclosure, because the suit was filed after year-end.** This lets the filing date decide the period. The February 10, Year 2, filing is only how Bear and its auditor learned of a condition that already existed at year-end.\n\n**Disclosure but no accrual, because the suit was filed after year-end.** Disclosure without accrual fits a matter whose cause arose after year-end, such as an injury in January, Year 2. Here the cause arose in Year 1, and the lawyer's evaluation makes the loss probable and reasonably estimable, which calls for an accrual.\n\n**An accrual of $250,000, because the cause arose before year-end.** This is the answer. The loss is probable, the lawyer estimates it at $250,000, and the information is available before the statements are issued on March 15, Year 2. Bear accrues $250,000 and discloses the suit. If Bear refused, the auditor would consider the effect on the opinion.\n\n**An accrual of $600,000, because that is the amount the customer seeks.** The amount a plaintiff claims is not the measure of the loss. Bear accrues its reasonable estimate, $250,000, based on the lawyer's evaluation.",
+      "text": "The answer is that an accrual of $250,000 is needed, because the cause arose before year-end. A legal matter belongs to the period of its underlying cause, not the filing date. The injury occurred in December, Year 1.\n\n**No accrual or disclosure, because the suit was filed after year-end.** The February 10 filing is only how Bear learned of an existing condition.\n\n**Disclosure but no accrual, because the suit was filed after year-end.** That fits a cause arising after year-end. Here the loss is probable and estimable.\n\n**An accrual of $250,000, because the cause arose before year-end.** This is the answer. The information is available before the March 15 issuance. Bear also discloses the suit.\n\n**An accrual of $600,000, because that is the amount the customer seeks.** A plaintiff's demand is not the measure of loss. Bear accrues its $250,000 estimate.",
       "followups": [
         "What if the injury had happened in January, Year 2?",
         "How does the auditor learn of suits filed after year-end?",
         "What if the lawyer gave a range instead of $250,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00774.mcq-concept.v1",
+      "id": "MCQ-AUD-00774.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the auditor decides which period a legal matter belongs to. For each matter, the auditor needs evidence about three things: the period in which the underlying cause occurred, the likelihood of an unfavorable outcome, and the amount or range of the potential loss.\n\nThe period follows the event that gave rise to the claim, not the date someone files suit. A matter that arose from events before year-end can require an accrual even if the suit was filed later. Once the period is settled, ASC 450-20 decides the accounting:\n\n| Likelihood of loss | Accounting |\n|---|---|\n| Probable | Accrue if the amount can be reasonably estimated, and disclose |\n| Reasonably possible | Disclose, with no accrual |\n| Remote | Generally no disclosure |\n\nApply the three questions to Bear:\n\n- **Period:** the product was sold in November, Year 1, and the injury occurred in December, Year 1, so the cause existed at December 31, Year 1. The February 10, Year 2, suit is evidence about that condition.\n- **Likelihood:** the lawyer concludes that a loss is probable.\n- **Amount:** the lawyer estimates $250,000. The $600,000 the customer seeks is a demand, not an estimate.\n\nThe information arrives before the statements are issued on March 15, Year 2, so it belongs in the Year 1 statements. Bear accrues $250,000 and discloses the suit. See [What the Auditor Is Evaluating](/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#what-the-auditor-is-evaluating).",
+      "text": "The auditor needs evidence about when the underlying cause occurred, the likelihood of an unfavorable outcome, and the amount or range of the loss. The period follows the event behind the claim, not the filing date.\n\nUnder ASC 450-20, a probable and reasonably estimable loss is accrued and disclosed. A reasonably possible loss is disclosed only, and a remote one generally not.\n\nBear's cause arose in December, Year 1, the lawyer calls the loss probable at $250,000, and the news comes before the March 15, Year 2, issuance. See [What the Auditor Is Evaluating](/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#what-the-auditor-is-evaluating).",
       "followups": [
         "Would a remote loss from this suit need disclosure?",
         "What does Bear disclose besides the accrued amount?",
         "When does a probable loss get disclosure only?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00774.mcq-explain-choices": 1,
-    "MCQ-AUD-00774.mcq-concept": 1,
+    "MCQ-AUD-00774.mcq-explain-choices": 2,
+    "MCQ-AUD-00774.mcq-concept": 2,
     "MCQ-AUD-00774.mcq-remember": 1
   }
 }

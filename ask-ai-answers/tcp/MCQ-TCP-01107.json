@@ -3,28 +3,28 @@
   "hash": "152248afb4e3",
   "answers": [
     {
-      "id": "MCQ-TCP-01107.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-01107.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $31,500. When 50% or more of an S corporation's stock is sold or exchanged during the year its election ends, it must close its books on the termination date, so the C short year is taxed on the income actually earned in it.\n\n**$31,500.** This is the answer. Jordan sold 60% of the stock, so the per-day allocation is not available. The C short year (August 8 through December 31) has the $150,000 actually earned in it ($500,000 - $350,000), and 21% × $150,000 = $31,500.\n\n**$42,000.** This allocates income by days: $500,000 × 146/365 = $200,000, and 21% × $200,000 = $42,000. That is the default when the shareholders do not elect to close the books, but it is not allowed when 50% or more of the stock changes hands during the year.\n\n**$73,500.** This taxes the $350,000 earned from January 1 through August 7, the S short year. That income belongs to the S period and passes through to the shareholders on Form 1120-S; the corporation pays tax only on its C short year.\n\n**$105,000.** This taxes the whole $500,000 at 21%, as if Polar had been a C corporation all year. The election ended on August 8, not January 1, so the income before that date is S corporation income.\n\n| Period | Days | Income | Taxed to |\n|---|---:|---:|---|\n| S short year (January 1 to August 7) | 219 | $350,000 | Shareholders |\n| C short year (August 8 to December 31) | 146 | 150,000 | Polar, at 21% |\n\nThe C short year's income is annualized to figure the tax, which makes no difference at a flat 21% rate.",
+      "text": "The answer is $31,500. At least 50% of the stock changed hands, so Polar must close its books, and the C short year is taxed on income actually earned in it.\n\n**$31,500.** This is the answer. Jordan sold 60%, so Polar cannot allocate by days. The C short year earned $500,000 - $350,000 = $150,000, and 21% × $150,000 = $31,500.\n\n**$42,000.** This allocates by days: 21% × ($500,000 × 146/365) = $42,000. That default is not allowed when 50% or more of the stock changes hands.\n\n**$73,500.** This taxes the $350,000 earned in the S short year. That income passes through to shareholders.\n\n**$105,000.** This taxes all $500,000, as if Polar were a C corporation all year. The election ended August 8.",
       "followups": [
         "Why does a sale to a partnership end the election?",
         "When can Polar elect S status again?",
         "Could the IRS treat this termination as inadvertent?"
       ],
       "model": "claude-code",
-      "written": "2026-12-22"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-01107.mcq-concept.v2",
+      "id": "MCQ-TCP-01107.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests how income is split when an S election ends partway through a year. The idea: the corporation was an S corporation for part of the year and a C corporation for the rest, so the year is cut into two short years. Income of the S short year passes through to the shareholders; income of the C short year is taxed to the corporation at 21%.\n\nThe rules for the split:\n\n- **Per-day allocation** is the default: the year's income is spread evenly over its days.\n- **Closing the books**, using the income actually earned in each period, is available if the corporation elects it with the consent of everyone who was a shareholder during the S short year and everyone who is a shareholder on the first day of the C short year.\n- **Closing the books is required** if 50% or more of the stock is sold or exchanged during the year.\n\nApplied to Polar: a partnership is an ineligible shareholder, so Jordan's sale ends the election on August 8, 2026. Because he sold 60% of the stock, Polar must close its books. The $350,000 earned through August 7 passes through on Form 1120-S, and the $150,000 earned from August 8 on is taxed on Form 1120: 21% × $150,000 = $31,500. Per day, the C short year would have carried $200,000 of income. Here the required method happens to favor Polar, but it applies whichever way it cuts. Polar generally cannot re-elect S status for 5 years without IRS consent.\n\nThe chapter covers these consequences in [What Termination Means](/tcp/entity-tax-planning/tax-planning-for-s-corporations#what-termination-means).",
+      "text": "When an S election ends during the year, the year splits into an S short year, whose income passes through to shareholders, and a C short year, taxed at 21%.\n\n- **Per-day allocation** is the default: income is spread evenly over the days.\n- **Closing the books** (actual income in each period) may be elected with the consent of all S short year shareholders and those on the C short year's first day.\n- **Closing the books is required** if 50% or more of the stock is sold or exchanged during the year.\n\nA partnership is an ineligible shareholder, and Jordan sold 60%, so Polar must close its books. See [What Termination Means](/tcp/entity-tax-planning/tax-planning-for-s-corporations#what-termination-means).",
       "followups": [
         "How would a shareholder agreement have prevented this?",
         "What if Jordan had sold only 30% of the stock?",
         "Which returns does Polar file for 2026?"
       ],
       "model": "claude-code",
-      "written": "2026-12-22"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-01107.mcq-steps.v2",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-01107.mcq-explain-choices": 2,
-    "MCQ-TCP-01107.mcq-concept": 2,
+    "MCQ-TCP-01107.mcq-explain-choices": 3,
+    "MCQ-TCP-01107.mcq-concept": 3,
     "MCQ-TCP-01107.mcq-steps": 2
   }
 }

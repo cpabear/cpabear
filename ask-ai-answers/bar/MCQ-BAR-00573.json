@@ -3,33 +3,33 @@
   "hash": "bfd91bc248a8",
   "answers": [
     {
-      "id": "MCQ-BAR-00573.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00573.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is coding software for sale after technological feasibility, before release. ASC 730 expenses R&D as incurred, and this is the only cost listed that falls in one of the few groups that reach the balance sheet: software costs capitalized under the software standards.\n\n**Building and testing a preproduction prototype.** Designing, building, and testing preproduction prototypes is one of the typical R&D activities. The prototype comes before commercial production, so its cost is R&D expense as incurred, however useful the finished appliance turns out to be.\n\n**Coding software for sale after technological feasibility.** This is the answer. For software to be sold, the costs of producing the product masters from technological feasibility until general release are capitalized under ASC 985-20. Only the coding done before technological feasibility is R&D expense.\n\n**Materials consumed in a pilot plant.** A pilot plant that is not of a scale economically feasible for commercial production is an R&D activity. The materials it consumes are used up in that activity, so they are R&D expense.\n\n**Equipment built for one experiment, with no alternative future use.** Equipment is capitalized only when it has an alternative future use, in other R&D projects or in operations. Equipment built for a single experiment has none, so its full cost is R&D expense when acquired, even if it will physically last for years.",
+      "text": "The answer is coding software for sale after technological feasibility, before release. ASC 730 expenses R&D as incurred, but ASC 985-20 capitalizes this software cost.\n\n**Building and testing a preproduction prototype.** Designing and testing prototypes before commercial production is a typical R&D activity, so it is expensed.\n\n**Coding software for sale after technological feasibility.** This is the answer. Only the coding done before technological feasibility is R&D expense.\n\n**Materials consumed in a pilot plant.** A pilot plant too small for economical commercial production is R&D, and its materials are used up.\n\n**Equipment built for one experiment, with no alternative future use.** With no other use, the full cost is R&D expense when acquired.",
       "followups": [
         "Is software coding before technological feasibility always R&D?",
         "When does a pilot plant stop counting as R&D?",
         "Is legal work on a patent application R&D?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00573.mcq-concept.v1",
+      "id": "MCQ-BAR-00573.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the general rule of ASC 730 and the short list of exceptions to it.\n\nThe idea: a company spends on research hoping for future benefits, but whether any single project will pay off is too uncertain to measure. So GAAP does not try. R&D costs are expensed as incurred, and the real question is whether a cost falls inside ASC 730 or outside it.\n\nOnly a few R&D-related items ever reach the balance sheet:\n\n1. Materials, equipment, facilities, and purchased intangibles that have an alternative future use.\n2. In-process R&D acquired in a business combination.\n3. Software costs capitalized under the software standards (ASC 350-40 for internal-use software and ASC 985-20 for software to be sold).\n\nFor software to be sold, the dividing line is technological feasibility. Coding before it is R&D expense; producing the product masters after it, until general release, is capitalized.\n\nApplied to Panda's four costs:\n\n| Cost | Treatment |\n|---|---|\n| Preproduction prototype | R&D expense: a classic R&D activity before commercial production |\n| Software coding after technological feasibility | Capitalized under ASC 985-20 |\n| Materials consumed in a pilot plant | R&D expense: the pilot plant is R&D, and the materials are used up |\n| Equipment with no alternative future use | R&D expense in full when acquired |\n\nOnly the software coding fits one of the three exceptions, so it is the cost Panda capitalizes. See [The General Rule](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#the-general-rule).",
+      "text": "R&D costs are expensed as incurred, because whether a project will pay off is too uncertain to measure. Only a few related items reach the balance sheet:\n\n1. Materials, equipment, facilities, and purchased intangibles with an alternative future use.\n2. In-process R&D acquired in a business combination.\n3. Software costs capitalized under the software standards (ASC 350-40 for internal use, ASC 985-20 for sale).\n\nFor software to be sold, the line is technological feasibility. Only the post-feasibility coding here fits an exception. See [The General Rule](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#the-general-rule).",
       "followups": [
         "Why does GAAP expense R&D instead of capitalizing it?",
         "How do research and development differ under ASC 730?",
         "Are oil and gas exploration costs R&D?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00573.mcq-explain-choices": 1,
-    "MCQ-BAR-00573.mcq-concept": 1,
+    "MCQ-BAR-00573.mcq-explain-choices": 2,
+    "MCQ-BAR-00573.mcq-concept": 2,
     "MCQ-BAR-00573.mcq-remember": 1
   }
 }

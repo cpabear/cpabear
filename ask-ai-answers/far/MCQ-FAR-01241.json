@@ -3,16 +3,16 @@
   "hash": "b75f690f9085",
   "answers": [
     {
-      "id": "MCQ-FAR-01241.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-01241.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is no effect on stockholders' equity and a decrease in liabilities. A cash dividend reduces equity on the declaration date, when it becomes a liability; the payment only settles that liability.\n\n**No effect; decrease.** This is the answer. On January 10, Year 3, Bear debits dividends payable and credits cash for $200,000 (400,000 × $0.50). Assets and liabilities fall together, and equity does not change.\n\n**Decrease; no effect.** This records the dividend when it is paid, as if nothing happened at declaration. The board's declaration on December 1, Year 2, already debited retained earnings and credited dividends payable.\n\n**Decrease; decrease.** This charges retained earnings a second time. Retained earnings absorbed the $200,000 at declaration; the payment does not touch equity again.\n\n**No effect; no effect.** This treats the payment date like the record date. The record date, December 20, only fixes who will be paid and needs no entry, but the payment moves cash and clears the liability.\n\n| Date | Entry | Equity | Liabilities |\n|---|---|---|---|\n| Declaration, Dec 1, Year 2 | Debit retained earnings, credit dividends payable | Decrease | Increase |\n| Record, Dec 20, Year 2 | None | No effect | No effect |\n| Payment, Jan 10, Year 3 | Debit dividends payable, credit cash | No effect | Decrease |",
+      "text": "The answer is no effect on stockholders' equity and a decrease in liabilities. Equity fell when the dividend was declared. Payment only settles the liability.\n\n**No effect; decrease.** This is the answer. Bear debits dividends payable and credits cash for 400,000 × $0.50 = $200,000.\n\n**Decrease; no effect.** This records the dividend at payment. The December 1 declaration already reduced retained earnings and created the liability.\n\n**Decrease; decrease.** The liability does fall, but equity does not. This charges retained earnings for the same dividend a second time.\n\n**No effect; no effect.** That describes the record date, which needs no entry. Payment clears the liability.",
       "followups": [
         "What liability does Bear report at December 31, Year 2?",
         "How would a property dividend change these entries?",
         "Do treasury shares receive the dividend?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-01241.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01241.mcq-explain-choices": 1,
+    "MCQ-FAR-01241.mcq-explain-choices": 2,
     "MCQ-FAR-01241.mcq-concept": 1,
     "MCQ-FAR-01241.mcq-remember": 1
   }

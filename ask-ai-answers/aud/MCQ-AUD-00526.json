@@ -3,33 +3,33 @@
   "hash": "4205fec1882a",
   "answers": [
     {
-      "id": "MCQ-AUD-00526.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00526.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that analytical procedures are still required in planning and near the end of the audit. Choosing tests of details settles only the substantive phase. It does not touch the two uses that every audit requires.\n\n**The conclusion is appropriate, since analytical procedures are optional in every phase.** This is the senior's mistake stated as a rule. Analytical procedures are optional only as substantive procedures. In risk assessment they are required, to identify unusual amounts, ratios, and trends that point to risks of material misstatement, and near the end of the audit they are required again.\n\n**Analytical procedures are still required in planning and near the end of the audit.** This is the answer. Panda's auditor must still perform them as risk assessment procedures and in the overall review, where the auditor forms an overall conclusion about whether the statements are consistent with its understanding of the entity.\n\n**Analytical procedures are still required as substantive procedures for revenue.** Substantive analytical procedures are never required, for revenue or any other account. What the standards do require for revenue is analytical procedures relating to revenue during risk assessment, to spot unusual relationships that may point to fraud. This choice moves that planning requirement into the substantive phase.\n\n**Analytical procedures are required in planning, but the final review is optional.** Half right. The overall review near the end of the audit is also required.\n\nThe senior's plan for substantive evidence is sound. Analytical procedures work best for large volumes of transactions with predictable relationships, and accounts made up of a few large transactions with unpredictable relationships are better tested with tests of details. Only the conclusion that the audit needs no analytical procedures at all is wrong.",
+      "text": "The answer is that analytical procedures are still required in planning and near the end of the audit. Using only tests of details settles the substantive phase, not the two required uses.\n\n**The conclusion is appropriate, since analytical procedures are optional in every phase.** They are optional only as substantive procedures. They are required in risk assessment and in the final review.\n\n**Analytical procedures are still required in planning and near the end of the audit.** This is the answer. In planning they help find risks. In the final review they help the auditor conclude whether the statements fit the understanding of the entity.\n\n**Analytical procedures are still required as substantive procedures for revenue.** Substantive analytics are never required. The required revenue analytics belong to risk assessment, to spot possible fraud.\n\n**Analytical procedures are required in planning, but the final review is optional.** The first half is right, but the final review is also required.",
       "followups": [
         "Why are a few large transactions hard to test analytically?",
         "What does the overall review near the end involve?",
         "Which revenue analytics are required during planning?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00526.mcq-concept.v1",
+      "id": "MCQ-AUD-00526.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests when analytical procedures are required. The idea is that they play three roles in an audit, and only one of them is a matter of choice.\n\n| Audit phase | Required? | Purpose |\n|---|---|---|\n| Risk assessment (planning) | Required | Identify unusual amounts, ratios, and trends that point to risks of material misstatement |\n| Substantive testing | Optional | Provide evidence about an assertion, alone or with tests of details |\n| Overall review near the end of the audit | Required | Form an overall conclusion about whether the statements are consistent with the auditor's understanding of the entity |\n\nThe two required uses are not tests of an assertion, so tests of details cannot stand in for them. In planning, the auditor works with high-level data to find where to look. At the end, the auditor steps back and asks whether the audited statements, read as a whole, make sense.\n\nThe substantive use is optional because the auditor chooses the procedures that best fit each assertion. Analytical procedures suit large volumes of transactions with plausible, predictable relationships. Panda's accounts are the opposite, a few large transactions with unpredictable relationships, so relying on tests of details for substantive evidence is a reasonable choice.\n\nThat choice affects only the middle row. Panda's auditor still has to perform analytical procedures in risk assessment and in the overall review, so the senior's conclusion fails. See [When Analytical Procedures Are Required](/aud/audit-evidence-and-procedures/analytical-procedures#when-analytical-procedures-are-required).",
+      "text": "Analytical procedures play three roles, and only one is optional.\n\n| Audit phase | Required? | Purpose |\n|---|---|---|\n| Risk assessment (planning) | Required | Identify unusual amounts, ratios, and trends that point to risks of material misstatement |\n| Substantive testing | Optional | Provide evidence about an assertion, alone or with tests of details |\n| Overall review near the end of the audit | Required | Form an overall conclusion about whether the statements are consistent with the auditor's understanding of the entity |\n\nTests of details cannot replace the two required uses, which are not tests of an assertion. Substantive use is optional because the auditor picks what fits each assertion. Panda's few large, unpredictable transactions are better tested with details, but planning and final review analytics are still needed.\n\nSee [When Analytical Procedures Are Required](/aud/audit-evidence-and-procedures/analytical-procedures#when-analytical-procedures-are-required).",
       "followups": [
         "Why are planning analytics less precise than substantive ones?",
         "What happens if the final review reveals a new risk?",
         "Do PCAOB standards require the same three uses?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00526.mcq-explain-choices": 1,
-    "MCQ-AUD-00526.mcq-concept": 1,
+    "MCQ-AUD-00526.mcq-explain-choices": 2,
+    "MCQ-AUD-00526.mcq-concept": 2,
     "MCQ-AUD-00526.mcq-remember": 1
   }
 }

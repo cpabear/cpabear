@@ -3,16 +3,16 @@
   "hash": "da2f1908ac2d",
   "answers": [
     {
-      "id": "MCQ-BAR-01270.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-01270.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $4.4 million for Bear and $4.8 million for Polar. Because each company writes its own definition of adjusted EBITDA, the analyst has to restate both on one definition, here one that treats stock-based compensation as an expense.\n\n**$4.4 million; $4.5 million.** Bear's figure is right, but Polar's deducts its $0.3 million of stock-based compensation a second time. Polar's definition does not exclude that expense, so its $4.8 million is already after it.\n\n**$4.4 million; $4.8 million.** This is the answer. Bear's $5.0 million left out $0.6 million of stock-based compensation, so on the analyst's basis it becomes $5.0 million - $0.6 million = $4.4 million. Polar's $4.8 million already treats the expense as a cost and needs no change.\n\n**$5.0 million; $4.8 million.** These are the reported figures. They share a name but not a definition, so comparing them directly makes Bear look $0.2 million ahead when, on a common basis, it is $0.4 million behind.\n\n**$5.0 million; $5.1 million.** This does put both companies on one basis, but it is Bear's basis, which excludes stock-based compensation: Polar's $4.8 million + $0.3 million = $5.1 million. The analyst chose the basis that treats the expense as a cost, so Bear's figure comes down rather than Polar's going up.\n\nRevenue of $40 million each is not needed for the amounts, though it would turn them into margins.",
+      "text": "The answer is $4.4 million and $4.8 million. The analyst restates both on one definition, with stock-based compensation as an expense.\n\n**$4.4 million; $4.5 million.** This deducts Polar's $0.3 million twice: $4.8 million - $0.3 million = $4.5 million.\n\n**$4.4 million; $4.8 million.** This is the answer. Bear: $5.0 million - $0.6 million = $4.4 million. Polar needs no change.\n\n**$5.0 million; $4.8 million.** These are the reported figures. They share a name but not a definition, so they cannot be compared.\n\n**$5.0 million; $5.1 million.** This uses Bear's definition, adding back Polar's expense: $4.8 million + $0.3 million = $5.1 million. The analyst treats the expense as a cost instead.",
       "followups": [
         "What are the two companies' adjusted EBITDA margins?",
         "Why is stock-based compensation a real cost?",
         "What other limitations do non-GAAP measures have?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01270.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01270.mcq-explain-choices": 1,
+    "MCQ-BAR-01270.mcq-explain-choices": 2,
     "MCQ-BAR-01270.mcq-concept": 1,
     "MCQ-BAR-01270.mcq-steps": 1
   }

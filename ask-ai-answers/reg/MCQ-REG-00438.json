@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00438.mcq-concept.v1",
+      "id": "MCQ-REG-00438.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how total support is measured. It matters for both dependency tests: a qualifying child must not provide more than half of his or her own support, and a qualifying relative must receive more than half of it from the taxpayer.\n\nTotal support is what is actually spent on the person during the year for food, lodging, clothing, education, medical and dental care (including health insurance premiums), recreation, and transportation. Three rules shape the number:\n\n- **Lodging is measured at its fair rental value,** not at the provider's actual costs such as mortgage interest, property taxes, and utilities.\n- **Some payments are not support at all,** including life insurance premiums, the person's own income and Social Security taxes, and funeral expenses.\n- **The person's own money counts only if it is spent on support.** Benefits used for clothing are support the person provides; benefits put into savings are not support.\n\n| Item | Amount | Provided by |\n|---|---:|---|\n| Room, at fair rental value | $7,200 | Dev |\n| Food | 3,600 | Dev |\n| Health insurance premiums | 2,400 | Dev |\n| Benefits spent on clothing, medical care, and recreation | 4,800 | Sal |\n| Total support | $18,000 | |\n\nLeft out are Dev's $5,000 of actual room costs (replaced by the fair rental value), the $1,000 of life insurance premiums, and the $10,200 of benefits Sal saved. Dev provides $13,200 of the $18,000, more than half, so Sal passes the support test for Dev. See [What Counts as Support](/reg/taxation-of-individuals/filing-status#what-counts-as-support).",
+      "text": "Total support is what is actually spent on the person for food, lodging, clothing, education, medical care (including health insurance), recreation, and transportation.\n\n- **Lodging counts at fair rental value,** not the provider's actual costs.\n- **Some payments are not support,** such as life insurance premiums, the person's own income and Social Security taxes, and funeral costs.\n- **The person's own money counts only if spent on support.** Savings do not count.\n\nSo Sal's support is the $7,200 room, $3,600 of food, $2,400 of health premiums, and $4,800 of benefits he spent. That is $18,000. Dev provides $13,200, more than half. See [What Counts as Support](/reg/taxation-of-individuals/filing-status#what-counts-as-support).",
       "followups": [
         "How are a student child's scholarships treated in support?",
         "What if Dev's brother paid for Sal's food?",
         "Does Sal's own Social Security tax count as support?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00438.mcq-steps.v1",
+      "id": "MCQ-REG-00438.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Value the lodging.** Use the room's fair rental value, $7,200, not Dev's $5,000 of actual costs.\n2. **Add the necessities Dev pays for.** Food, $3,600, and health insurance premiums, $2,400, which are part of medical care.\n3. **Leave out what is not support.** The $1,000 of premiums on the policy insuring Sal's life is not support.\n4. **Count only the benefits Sal spends on support.** He spends $4,800 on clothing, medical care, and recreation. The other $15,000 - $4,800 = $10,200 goes into savings and is not support.\n5. **Add.** $7,200 + $3,600 + $2,400 + $4,800 = $18,000.\n6. **Check the support test.** Dev provides $7,200 + $3,600 + $2,400 = $13,200. Half of $18,000 is $9,000, so Dev provides more than half.\n\nThe answer is $18,000.\n\nWhen a support question gives both the actual cost and the fair rental value of lodging, use the fair rental value.",
+      "text": "1. **Value the lodging** at fair rental value: $7,200, not Dev's $5,000 of costs.\n2. **Add what Dev buys:** $3,600 of food and $2,400 of health insurance premiums.\n3. **Leave out** the $1,000 life insurance premiums.\n4. **Count only benefits Sal spends:** $4,800. The other $15,000 - $4,800 = $10,200 is savings.\n5. **Add:** $7,200 + $3,600 + $2,400 + $4,800 = **$18,000**.\n6. **Check the support test.** Dev provides $7,200 + $3,600 + $2,400 = $13,200, more than half of $18,000.",
       "followups": [
         "What if the room's fair rental value were $4,000?",
         "What if Sal spent $12,000 of his benefits?",
         "Does Sal also pass the gross income test?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-REG-00438.mcq-explain-choices": 1,
-    "MCQ-REG-00438.mcq-concept": 1,
-    "MCQ-REG-00438.mcq-steps": 1
+    "MCQ-REG-00438.mcq-concept": 2,
+    "MCQ-REG-00438.mcq-steps": 2
   }
 }

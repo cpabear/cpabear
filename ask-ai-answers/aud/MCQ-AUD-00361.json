@@ -3,33 +3,33 @@
   "hash": "ccaf7af186ff",
   "answers": [
     {
-      "id": "MCQ-AUD-00361.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00361.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the ERP edit check that rejects orders with no valid customer number. Information-processing controls work on the data of individual transactions, and the edit check acts on every order as it is entered.\n\n**The CEO's quarterly message on the code of conduct.** This is part of the control environment, the tone at the top. It is an entity-level control: it makes the process controls more reliable by shaping how people behave, but it never acts on an order, an invoice, or a payment.\n\n**The audit committee's oversight of the financial reporting process.** Board and audit committee oversight also belongs to the control environment. It works indirectly, through the people and processes it oversees, not on individual transactions.\n\n**Internal audit's annual evaluation of the purchasing process controls.** A periodic evaluation of whether controls work is a monitoring activity. It checks the controls rather than processing transactions, and it looks at them once a year, long after the transactions were recorded.\n\n**An ERP edit check that rejects orders with no valid customer number.** This is the answer. SAS 145 defines information-processing controls as controls in IT applications or manual processes that directly address risks to the integrity of information, meaning its completeness, accuracy, and validity. The edit check sits inside the order-to-cash process and turns away an order for a customer who does not exist in the system, which protects the validity of the sales data.",
+      "text": "The answer is the ERP edit check that rejects orders with no valid customer number. Information-processing controls act on the data of individual transactions, and this one checks every order.\n\n**The CEO's quarterly message on the code of conduct.** This is part of the control environment, the tone at the top. It never acts on a transaction.\n\n**The audit committee's oversight of the financial reporting process.** This is also the control environment. It works through people, not on individual transactions.\n\n**Internal audit's annual evaluation of the purchasing process controls.** This is monitoring. It checks controls after the fact rather than processing transactions.\n\n**An ERP edit check that rejects orders with no valid customer number.** This is the answer. It directly protects the validity of sales data.",
       "followups": [
         "Can a manual control be an information-processing control?",
         "How do entity-level controls make process controls more reliable?",
         "What does the blueprint call these controls?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00361.mcq-concept.v1",
+      "id": "MCQ-AUD-00361.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the difference between the controls inside a business process and the controls that sit above it.\n\nA business process turns an economic event into recorded information: a transaction is initiated, authorized, recorded, processed, and reported. The controls inside that flow are what the blueprint calls transaction-level controls. AU-C 315, as revised by SAS 145, calls them information-processing controls: controls in IT applications or manual processes that directly address risks to the integrity of information, meaning its completeness, accuracy, and validity. They can be automated, like an edit check, or manual, like a clerk comparing shipping documents with invoices.\n\nEntity-level controls work differently. The tone at the top, board and audit committee oversight, and monitoring do not act on any one transaction. They make the process controls more reliable.\n\n| Control at Grizzly | Kind | Acts on individual transactions? |\n|---|---|---|\n| CEO's message on the code of conduct | Control environment | No |\n| Audit committee oversight | Control environment | No |\n| Internal audit's annual evaluation | Monitoring | No |\n| ERP edit check on customer numbers | Information-processing control | Yes |\n\nOnly the edit check works directly on the data of each order, so it is the information-processing control. See [What a Business Process Is to the Auditor](/aud/internal-control/business-processes-and-walkthroughs#what-a-business-process-is-to-the-auditor).",
+      "text": "A business process turns an economic event into recorded information. AU-C 315, as revised by SAS 145, calls the controls inside that flow **information-processing controls**. They directly address the completeness, accuracy, and validity of information, and may be automated or manual.\n\nEntity-level controls, such as tone at the top, board oversight, and monitoring, do not act on any one transaction. They make process controls more reliable.\n\nAt Grizzly, only the edit check works on each order's data. See [What a Business Process Is to the Auditor](/aud/internal-control/business-processes-and-walkthroughs#what-a-business-process-is-to-the-auditor).",
       "followups": [
         "What are the five stages every business process shares?",
         "Does SAS 145 apply to issuer audits?",
         "Is a daily shipping-to-invoice comparison also this kind of control?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00361.mcq-explain-choices": 1,
-    "MCQ-AUD-00361.mcq-concept": 1,
+    "MCQ-AUD-00361.mcq-explain-choices": 2,
+    "MCQ-AUD-00361.mcq-concept": 2,
     "MCQ-AUD-00361.mcq-remember": 1
   }
 }

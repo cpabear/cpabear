@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00231.mcq-concept.v1",
+      "id": "MCQ-BAR-00231.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests NPV with uneven cash flows, and the incremental cost rule that keeps sunk costs out.\n\nThe idea: NPV compares the cash a project costs today with the cash it returns, all in today's dollars. When the benefits differ from year to year, each must be discounted for its own wait. A dollar in Year 3 is worth less today than a dollar in Year 1, so it matters when the big benefits arrive.\n\nThe rule: NPV = the sum of each year's cash flow × its present value of $1 factor, less the initial cost. The annuity factor is a shortcut only for equal amounts each year. Costs already incurred, like Panda's feasibility study, are the same whatever the decision, so they stay out.\n\n| Year | Benefit | Factor | Present value |\n|---:|---:|---:|---:|\n| 1 | $60,000 | 0.909091 | $54,545 |\n| 2 | 110,000 | 0.826446 | 90,909 |\n| 3 | 130,000 | 0.751315 | 97,671 |\n| Total | | | $243,125 |\n| Less cost | | | (250,000) |\n| NPV | | | ($6,875) |\n\nThe NPV is negative, so the system does not earn Panda's 10% return. The benefit-cost ratio says the same: $243,125 ÷ $250,000 = 0.97, just under 1. Before rejecting it, management could still weigh benefits it cannot price, as the chapter suggests: $6,875 ÷ 2.486852 = about $2,765 a year after tax would close the gap. See [Discount the Benefits](/bar/business-analysis-prospective/planning-techniques#discount-the-benefits).",
+      "text": "NPV is the present value of each year's cash flow, less the initial cost. When amounts differ by year, discount each with its own present value of $1 factor. The annuity factor works only for equal amounts.\n\nCosts already incurred, such as Panda's $12,000 study, are sunk and stay out.\n\nThe NPV is negative, so the system does not earn 10%. Management could still weigh benefits it cannot price.\n\nSee [Discount the Benefits](/bar/business-analysis-prospective/planning-techniques#discount-the-benefits).",
       "followups": [
         "Why does the timing of the large benefits matter?",
         "What makes the feasibility study a sunk cost?",
         "How would unpriced benefits change this decision?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00231.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00231.mcq-explain-choices": 1,
-    "MCQ-BAR-00231.mcq-concept": 1,
+    "MCQ-BAR-00231.mcq-concept": 2,
     "MCQ-BAR-00231.mcq-steps": 1
   }
 }

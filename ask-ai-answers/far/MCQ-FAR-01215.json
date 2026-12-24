@@ -3,16 +3,16 @@
   "hash": "e3f1a8fdc7a5",
   "answers": [
     {
-      "id": "MCQ-FAR-01215.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-01215.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the maximum potential payments under a loan guarantee whose default is remote. The commitments and contingencies note describes conditions that exist at year-end and gives the amounts a reader needs, but it leaves out general business risks and never overstates gains.\n\n**Maximum payments under a remote guarantee.** This is the answer. A guarantee is disclosed with its terms, the maximum potential amount of future payments, any recourse, and the carrying amount of the liability, even when default is remote. In the chapter's exercise, Grizzly's corrected note gives the $2,000,000 maximum on Cub Cycles' loan though default is remote.\n\n**Possible rise in import tariffs.** Higher tariffs next year are a general business risk. No condition at year-end obligates Kodiak to anyone, so nothing is accrued, and the matter does not belong in the note, whatever reserve the board directs. If the board wants the risk visible, it can appropriate retained earnings within equity.\n\n**Present value of a cleanup accrual.** A remediation liability whose timing is not fixed is not discounted, so there is no present value to report. The note gives the undiscounted accrual and states that it is not discounted.\n\n**Statement that an appealed award will be collected.** A jury award under appeal is a gain contingency. The note describes it without implying that it will be collected, and nothing is recognized until the matter is resolved.",
+      "text": "The answer is the maximum potential payments under a loan guarantee whose default is remote. The note covers conditions existing at year-end. It omits general business risks and never overstates gains.\n\n**Maximum payments under a remote guarantee.** This is the answer. Guarantees are disclosed even when default is remote.\n\n**Possible rise in import tariffs.** This is a general business risk. It does not belong in the note, whatever reserve the board sets aside.\n\n**Present value of a cleanup accrual.** When timing is not fixed, the accrual is not discounted.\n\n**Statement that an appealed award will be collected.** An appealed award is a gain contingency. The note must not imply it will be collected.",
       "followups": [
         "What does the note say about a reasonably possible loss?",
         "Is a guarantee liability recognized when default is remote?",
         "How is a purchase obligation presented in the note?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-01215.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01215.mcq-explain-choices": 1,
+    "MCQ-FAR-01215.mcq-explain-choices": 2,
     "MCQ-FAR-01215.mcq-concept": 1,
     "MCQ-FAR-01215.mcq-remember": 1
   }

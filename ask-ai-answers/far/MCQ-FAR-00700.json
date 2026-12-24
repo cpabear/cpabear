@@ -3,16 +3,16 @@
   "hash": "f96e616f40d2",
   "answers": [
     {
-      "id": "MCQ-FAR-00700.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00700.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Income approach; Level 3.\" The question asks two separate things: the approach comes from the technique, and the level comes from the inputs. Discounting future cash flows is the income approach, and Panda's own retention forecasts, which are significant, put the whole measurement in Level 3.\n\n**Cost approach; Level 3.** The level is right, but the approach is wrong. The cost approach measures what it would cost today to replace an asset's service capacity, adjusted for obsolescence. Panda is discounting cash flows, not pricing a replacement.\n\n**Income approach; Level 2.** The approach is right, but the level is wrong. Panda's retention forecasts are its own assumptions, unobservable Level 3 inputs. A measurement takes the level of the lowest-level input that is significant to it, so one significant Level 3 input makes the whole measurement Level 3.\n\n**Market approach; Level 2.** Both parts are wrong. The market approach uses prices from transactions in identical or comparable assets, and Panda uses none. The level is Level 3, for the reason above.\n\n**Income approach; Level 3.** This is the answer. Converting future cash flows to a single present value is the income approach, and the significant unobservable input sets the level.\n\nA discounted cash flow model is not Level 3 by nature. Built only on observable market data, the same model would be Level 2.",
+      "text": "The answer is \"Income approach; Level 3.\" Discounting cash flows is the income approach. Panda's own retention forecasts are unobservable and significant, so the measurement is Level 3.\n\n**Cost approach; Level 3.** The level is right, but the cost approach prices a replacement. Panda is discounting cash flows.\n\n**Income approach; Level 2.** The approach is right, but the forecasts are Panda's own assumptions, which are Level 3 inputs.\n\n**Market approach; Level 2.** The market approach uses prices of identical or comparable assets. Panda uses none.\n\n**Income approach; Level 3.** This is the answer.",
       "followups": [
         "What if Panda's retention forecast were not significant?",
         "Can a market approach measurement ever be Level 3?",
         "What disclosures does a Level 3 measurement need?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00700.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-00700.mcq-explain-choices": 1,
+    "MCQ-FAR-00700.mcq-explain-choices": 2,
     "MCQ-FAR-00700.mcq-concept": 1,
     "MCQ-FAR-00700.mcq-remember": 1
   }

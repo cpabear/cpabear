@@ -3,33 +3,33 @@
   "hash": "c870644896e2",
   "answers": [
     {
-      "id": "MCQ-AUD-00219.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00219.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is users as a group, with reasonable knowledge of business and diligence. Materiality asks whether a misstatement would influence the judgment of a reasonable user, and the auditor answers that for users as a group, not for any one reader.\n\n**Polar's management.** Management prepares the statements and is responsible for them, but materiality is not judged from the preparer's side. It turns on the effect a misstatement would have on the decisions of the people who use the statements.\n\n**The loan officer.** The bank is a user, but the loan officer's $5,000 test is an unusually specific need of one reader, and the auditor does not ordinarily consider that kind of need. If her personal line set materiality, the audit would have to find every $5,000 error in every expense, and an audit is designed to find misstatements that could change users' decisions, not every error in the books.\n\n**Polar's audit committee.** The audit committee oversees financial reporting, but it is not the yardstick either. Materiality is judged from the viewpoint of the users who rely on the statements to make decisions.\n\n**Users as a group, with reasonable knowledge of business and diligence.** This is the answer. The auditor pictures investors, lenders, and others who have a reasonable knowledge of business and study the statements with reasonable diligence. Polar's outside shareholders and its bank both belong to that group, but the group's view, not one member's rule, sets the amount.\n\nThe $150,000 overall materiality, 5% of pretax income, is the auditor's judgment of what would matter to that group. The loan officer's request does not change it.",
+      "text": "The answer is users as a group, with reasonable knowledge of business and diligence. Materiality asks whether a misstatement would influence a reasonable user's judgment.\n\n**Polar's management.** Management prepares the statements, but materiality depends on the people who use them to make decisions.\n\n**The loan officer.** The bank is a user, but the $5,000 test is an unusual need of one reader. Auditors do not ordinarily set materiality around it.\n\n**Polar's audit committee.** The committee oversees reporting. It is not the group whose decisions materiality protects.\n\n**Users as a group, with reasonable knowledge of business and diligence.** This is the answer. Investors, lenders, and others like them are the yardstick. The $150,000 amount reflects what would matter to them.",
       "followups": [
         "Could Polar's loan covenants make a small misstatement material?",
         "What makes a user \"reasonable\" under the definition?",
         "Would the answer change if Polar were an issuer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00219.mcq-concept.v1",
+      "id": "MCQ-AUD-00219.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests whose decisions materiality protects. Misstatements, including omissions, are material if there is a substantial likelihood that, individually or in the aggregate, they would influence the judgment made by a reasonable user based on the financial statements. The key word is reasonable: the auditor pictures users as a group, not a particular person.\n\nThe chapter describes that group as investors, lenders, and others who have a reasonable knowledge of business and study the statements with reasonable diligence. Three other features go with the concept:\n\n- Both size and nature count, so a small misstatement can be material because of what it does.\n- Materiality is set in the context of the financial statements as a whole.\n- Setting it is a matter of professional judgment, not a formula.\n\nFor an issuer, PCAOB standards express the same idea in securities-law terms: a substantial likelihood that a reasonable investor would view the fact as significantly altering the total mix of information available.\n\nApplied to Polar, the auditor has set overall materiality at $150,000, 5% of pretax income, as a judgment about what would influence users as a group. The loan officer is a real user, but her rule that any expense moving by more than $5,000 matters is an unusually specific need of one reader, and the auditor does not ordinarily set materiality around it. Management and the audit committee prepare and oversee the statements; they are not the users who rely on them to decide whether to invest or lend.\n\nSo the auditor judges materiality from the viewpoint of users as a group, with reasonable knowledge of business and diligence. See [What Materiality Means](/aud/audit-planning-and-risk-assessment/materiality#what-materiality-means).",
+      "text": "Misstatements, including omissions, are material if there is a substantial likelihood that, alone or together, they would influence a **reasonable user's** judgment. Users are considered as a group, such as investors and lenders who know business reasonably well and read the statements with reasonable diligence.\n\nAlso: size and nature both count, materiality is set for the statements as a whole, and it takes professional judgment. For issuers, the test is whether a reasonable investor would see the fact as significantly altering the total mix of information. A single banker's $5,000 rule is not the standard. See [What Materiality Means](/aud/audit-planning-and-risk-assessment/materiality#what-materiality-means).",
       "followups": [
         "Can a small misstatement still be material because of its nature?",
         "Why is materiality a judgment rather than a formula?",
         "What does \"in the aggregate\" add to the definition?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00219.mcq-explain-choices": 1,
-    "MCQ-AUD-00219.mcq-concept": 1,
+    "MCQ-AUD-00219.mcq-explain-choices": 2,
+    "MCQ-AUD-00219.mcq-concept": 2,
     "MCQ-AUD-00219.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "82635e6c795d",
   "answers": [
     {
-      "id": "MCQ-ISC-00021.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00021.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Polar, because the devices are outside the provider's layers. Under SaaS the provider runs everything from its data centers up to the application, in its own environment. The laptops and phones Polar's people use to reach the application are not part of that environment, so they are Polar's to secure.\n\n**Polar, because the devices are outside the provider's layers.** This is the answer. Security in the cloud, including how users reach the service, stays with the customer. Polar's controls would include device encryption, screen locking, and mobile device management, for its own laptops and for any personal phones it allows.\n\n**The provider, because under SaaS it is responsible for the whole stack.** The provider does run the application and everything beneath it, but only inside its own environment. Its stack ends at the application; it does not reach out to the browsers on Polar's devices.\n\n**The provider for the laptops and Polar for the employees' own phones.** Who owns a device does not move it into the provider's layers. Neither the company laptops nor the personal phones are the provider's. Polar decides whether personal phones may be used at all and, if so, how they must be secured.\n\n**Each accountant personally, because each device is used by one person.** Employees follow Polar's policies, such as an acceptable use policy, but the duty to secure the devices that reach Polar's data rests with Polar, not with individual employees.\n\nThe browser access and the travel are there to make the devices seem part of the service. They are how users reach the cloud, and that is the customer's side of the line.",
+      "text": "The answer is Polar, because the devices are outside the provider's layers. Under SaaS the provider runs everything up to the application, but only in its own environment.\n\n**Polar, because the devices are outside the provider's layers.** This is the answer. How users reach the service is the customer's side. Polar might use encryption, screen locking, and mobile device management.\n\n**The provider, because under SaaS it is responsible for the whole stack.** Its stack ends at the application. It does not reach the devices Polar's people use.\n\n**The provider for the laptops and Polar for the employees' own phones.** Neither is part of the provider's environment, whoever owns it. Polar also decides whether personal phones are allowed.\n\n**Each accountant personally, because each device is used by one person.** Employees follow Polar's policies, but securing devices that reach Polar's data is Polar's duty.",
       "followups": [
         "What controls should Polar require on personal phones?",
         "How does an acceptable use policy fit in?",
         "Who decides which accountants may use the application?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00021.mcq-concept.v1",
+      "id": "MCQ-ISC-00021.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question combines two parts of the chapter: end-user devices and the shared responsibility model.\n\nEnd-user devices, the desktops, laptops, tablets, and phones employees use to reach the organization's systems, are a frequent entry point for attacks and a frequent exit point for data. Moving an application to SaaS does not change that, because the devices stay where they were: in employees' hands.\n\nThe shared responsibility model divides the duties. The provider is responsible for security of the cloud, and under SaaS that reaches all the way up: facilities, hardware, virtualization, operating system, and application. The customer is responsible for security in the cloud: its data, its users' access, and how it configures the services it uses. The devices sit outside the provider's environment entirely:\n\n| What | Whose job under SaaS |\n|---|---|\n| Data centers, hardware, virtualization, operating system, application | Provider |\n| Data classification and users' access | Polar |\n| Laptops and phones used to reach the application | Polar |\n\nSo Polar secures the laptops and phones, with the controls the chapter lists for end-user devices: device encryption, mobile device management, endpoint detection and response, automatic screen locking, remote wipe, and an acceptable use policy. For personal phones, Polar first decides whether to allow them, then how they must be protected.\n\nThe answer is Polar, because the devices are outside the provider's layers. Even the most complete service model leaves the customer's own end of the connection to the customer. See [End-User Devices](/isc/information-systems/it-infrastructure#end-user-devices).",
+      "text": "Under the shared responsibility model, the provider secures the cloud: under SaaS, everything from data centers up to the application. The customer is responsible for its data, its users' access, and how it configures the service.\n\nLaptops and phones that reach the application sit outside the provider's environment. So Polar secures them, with controls such as device encryption, mobile device management, screen locking, remote wipe, and an acceptable use policy. Even SaaS leaves the customer's end to the customer. See [End-User Devices](/isc/information-systems/it-infrastructure#end-user-devices).",
       "followups": [
         "Why are end-user devices an entry point for attacks?",
         "What does remote wipe protect against?",
         "Who secures the application itself under SaaS?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00021.mcq-explain-choices": 1,
-    "MCQ-ISC-00021.mcq-concept": 1,
+    "MCQ-ISC-00021.mcq-explain-choices": 2,
+    "MCQ-ISC-00021.mcq-concept": 2,
     "MCQ-ISC-00021.mcq-remember": 1
   }
 }

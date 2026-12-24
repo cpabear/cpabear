@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00042.mcq-concept.v1",
+      "id": "MCQ-TCP-00042.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the related-use rule for tangible personal property given to charity.\n\nThe idea: a donor of appreciated long-term property usually deducts its full value. For tangible personal property, such as art, furniture, or collectibles, there is one more condition: the charity must use the item in its exempt purpose. A museum that displays a painting uses it that way; a hospital that sells it to raise money does not. When the use is unrelated, the deduction drops to basis.\n\nThe rules for gifts to public charities:\n\n| Property | Deduction | AGI limit |\n|---|---|---|\n| Long-term capital gain property | FMV | 30% |\n| Tangible personal property the charity does not use in its exempt purpose | Basis (or FMV if lower) | 50% |\n\nStock carries no use test: long-term stock is deductible at FMV whatever the charity does with it.\n\nFor Taylor, the painting counts at its $20,000 basis and the stock at its $15,000 FMV, $35,000 in all. The 0.5% floor, 0.5% × $200,000 = $1,000, leaves $34,000. Given to a museum that would display it, the painting would have been deductible based on its $50,000 value, subject to the 30% of AGI limit for capital gain property. See [Charitable Contributions of Noncash Property](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#charitable-contributions-of-noncash-property).",
+      "text": "Appreciated long-term property is usually deducted at fair market value. Tangible personal property, such as art, has one more condition: the charity must use it in its exempt purpose. A museum that displays a painting does. A hospital that sells it does not, so the deduction drops to basis (or value if lower).\n\nStock has no use test. Long-term stock counts at value whatever the charity does with it.\n\nTaylor's $20,000 painting and $15,000 stock, less the $1,000 floor, give $34,000.\n\nSee [Charitable Contributions of Noncash Property](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#charitable-contributions-of-noncash-property).",
       "followups": [
         "Does land face the same use test as a painting?",
         "What if Taylor had owned the painting only 10 months?",
         "How does the 0.5% floor apply to several gifts?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00042.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00042.mcq-explain-choices": 1,
-    "MCQ-TCP-00042.mcq-concept": 1,
+    "MCQ-TCP-00042.mcq-concept": 2,
     "MCQ-TCP-00042.mcq-steps": 1
   }
 }

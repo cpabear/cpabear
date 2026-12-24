@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00018.mcq-concept.v1",
+      "id": "MCQ-AUD-00018.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests when a firm may provide nonattest services, such as bookkeeping, to an attest client. In plain English: the firm may do the work as long as the client stays in charge. Independence survives when the firm prepares and management decides.\n\nThe general requirements are:\n\n1. The client agrees to perform all management responsibilities related to the service.\n2. The client designates an individual with suitable skill, knowledge, or experience, preferably within senior management, to oversee the service, evaluate its adequacy and results, and accept responsibility for it.\n3. The firm does not assume management responsibilities, such as making decisions, authorizing transactions, or having custody of client assets.\n\nBefore performing the service, the firm documents in writing its understanding with the client about the service and each party's responsibilities.\n\nAt Kodiak, the controller has suitable accounting knowledge, oversees the services, reviews the firm's work, and accepts responsibility for the results, so the first two requirements are met. The third turns on each activity:\n\n| Activity | Who decides? | Effect on independence |\n|---|---|---|\n| Proposing adjusting entries the controller approves | The controller | None |\n| Recommending improvements to controls | Kodiak | None |\n| Posting entries the controller approved | The controller | None |\n| Approving vendor invoices for payment | The firm | Impaired: a management responsibility |\n\nSee [Nonattest Services](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#nonattest-services).",
+      "text": "A firm may provide nonattest services to an attest client if the client stays in charge:\n\n1. The client agrees to perform all management responsibilities for the service.\n2. It designates someone with suitable skill, knowledge, or experience, preferably in senior management, to oversee the service, evaluate it, and accept responsibility.\n3. The firm assumes no management responsibility, such as making decisions, authorizing transactions, or holding client assets.\n\nThe firm also documents the understanding in writing beforehand. Kodiak's controller covers the second test. Proposing, advising, and posting approved entries pass the third, but approving invoices fails it. See [Nonattest Services](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#nonattest-services).",
       "followups": [
         "Who should Kodiak designate to oversee the services?",
         "Is making decisions for the client always prohibited?",
         "Must the firm put its understanding with Kodiak in writing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00018.mcq-explain-choices": 1,
-    "MCQ-AUD-00018.mcq-concept": 1,
+    "MCQ-AUD-00018.mcq-concept": 2,
     "MCQ-AUD-00018.mcq-remember": 1
   }
 }

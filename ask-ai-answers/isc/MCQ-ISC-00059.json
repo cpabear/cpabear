@@ -3,33 +3,33 @@
   "hash": "e1b9e5f47434",
   "answers": [
     {
-      "id": "MCQ-ISC-00059.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00059.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is where staff will take customer orders if the office is closed. It keeps a critical business function running with people, processes, and facilities, which is the business continuity plan's job.\n\n**Steps to restore the ERP database from the latest backup.** Restoring a database is restoring technology. That belongs in the disaster recovery plan, which covers IT systems and data.\n\n**Where staff will take customer orders if the office is closed.** This is the answer. The item is about a business function, taking orders, and the people and place that carry it on, not the systems behind it. The BCP covers the whole organization and keeps critical functions running during and after a disruption.\n\n**The recovery site where replacement servers will be started.** A DRP says where processing will resume if the primary site is lost. Choosing a hot, warm, or cold site, or cloud-based recovery, is part of restoring IT systems, so it is DRP content.\n\n**The order in which network devices and servers are brought back.** The restore sequence for technology is DRP content too.\n\nEach wrong choice names a piece of technology: a database, servers, network devices. The correct one names people and a place to work. The two plans are linked, because the DRP is usually a component of the BCP: the continuity plan says which functions must keep going, and the recovery plan says how the technology behind them comes back.",
+      "text": "The answer is where staff will take customer orders if the office is closed. It keeps a business function going with people and a place, which is the job of the business continuity plan (BCP).\n\n**Steps to restore the ERP database from the latest backup.** Restoring a database brings back technology. It belongs in the disaster recovery plan (DRP), which covers IT systems and data.\n\n**Where staff will take customer orders if the office is closed.** This is the answer. The item is about taking orders, a business function, and who does it where. The BCP keeps critical functions running during and after a disruption.\n\n**The recovery site where replacement servers will be started.** Where computer processing resumes is part of restoring IT, so it goes in the DRP.\n\n**The order in which network devices and servers are brought back.** A restore sequence for technology is also DRP content.",
       "followups": [
         "How does business resiliency relate to these two plans?",
         "Who decides which business functions are critical?",
         "Should both plans include a communication protocol?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00059.mcq-concept.v1",
+      "id": "MCQ-ISC-00059.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the line between a business continuity plan (BCP) and a disaster recovery plan (DRP).\n\nBoth put business resiliency into practice: an organization's ability to anticipate, absorb, respond to, and recover from disruptions. They differ in scope:\n\n| Plan | Scope | Focus | Example for Grizzly |\n|---|---|---|---|\n| Business continuity plan | The whole organization | Keeping critical business functions running: people, processes, facilities | Where staff take customer orders if the office closes |\n| Disaster recovery plan | IT systems and data | Restoring servers, networks, databases, and applications | Restoring the ERP database, starting servers at the recovery site, the order in which devices come back |\n\nThe DRP is usually a component of the BCP. The continuity plan says which business functions must keep going, and the recovery plan says how the technology behind them comes back.\n\nTo classify an item, ask what it keeps going or brings back. A database restore, a recovery site for servers, and a restore sequence for network devices all bring back technology, so they go in the DRP. Where staff will work so the company can keep taking orders keeps a business function going with people and a facility, so it goes in the BCP. That is why the answer is where staff will take customer orders if the office is closed. See [Business Resiliency, Continuity, and Disaster Recovery](/isc/information-systems/availability#business-resiliency-continuity-and-disaster-recovery).",
+      "text": "A business continuity plan and a disaster recovery plan differ in scope.\n\n| Plan | Covers | Focus |\n|---|---|---|\n| Business continuity plan (BCP) | The whole organization | Keeping critical functions running: people, processes, facilities |\n| Disaster recovery plan (DRP) | IT systems and data | Restoring servers, networks, databases, and applications |\n\nThe DRP is usually part of the BCP. To classify an item, ask whether it keeps a business function going or brings technology back. A place for staff to keep taking orders does the first, so it belongs in the BCP.\n\nSee [Business Resiliency, Continuity, and Disaster Recovery](/isc/information-systems/availability#business-resiliency-continuity-and-disaster-recovery).",
       "followups": [
         "What makes either plan complete enough to rely on?",
         "How are continuity and recovery plans tested?",
         "Does the business impact analysis feed both plans?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00059.mcq-explain-choices": 1,
-    "MCQ-ISC-00059.mcq-concept": 1,
+    "MCQ-ISC-00059.mcq-explain-choices": 2,
+    "MCQ-ISC-00059.mcq-concept": 2,
     "MCQ-ISC-00059.mcq-remember": 1
   }
 }

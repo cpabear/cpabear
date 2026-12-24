@@ -3,28 +3,28 @@
   "hash": "b2303ec31a73",
   "answers": [
     {
-      "id": "MCQ-TCP-00746.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00746.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $165,000. Selling an installment note triggers the gain not yet reported, measured against the note's basis.\n\n**($15,000).** This treats the note's $300,000 face as its basis, so the bank's discount looks like a loss: $285,000 - $300,000. The note's basis excludes the gain not yet reported on it, 60% × $300,000 = $180,000.\n\n**$0.** This is the draft's treatment, which leaves the gain deferred as if Den still held the note. The installment method defers gain only while the seller holds the note; selling it is a disposition under §453B.\n\n**$105,000.** This takes the note's basis as 60% of the balance, the gross profit percentage, instead of 40%: $285,000 - $180,000. The 60% is the part of the balance that is unreported gain; basis is the other 40%.\n\n**$165,000.** This is the answer. The gross profit percentage is ($500,000 - $200,000) ÷ $500,000 = 60%. After the 2025 payment, the unpaid balance is $300,000, and its basis is $300,000 - $180,000 = $120,000. The gain is $285,000 - $120,000 = $165,000, a §1231 gain because it takes the character of the land.\n\nOver the life of the sale, Den reports $60,000 in 2024, $60,000 in 2025, and $165,000 in 2026, or $285,000 in all: $15,000 less than collecting the note would have brought, because the bank paid $15,000 below face.",
+      "text": "The answer is $165,000. Selling an installment note triggers the gain not yet reported: the sale price less the note's basis.\n\n**($15,000).** This uses the note's $300,000 face as its basis: $285,000 - $300,000. Basis excludes the 60% of the balance, $180,000, that is unreported gain.\n\n**$0.** This is the draft's deferral. It lasts only while the seller holds the note.\n\n**$105,000.** This takes the basis as 60% of the balance: $285,000 - $180,000. The 60% is unreported gain; basis is the other 40%.\n\n**$165,000.** This is the answer. The gross profit percentage is $300,000 ÷ $500,000 = 60%. The balance is $300,000, so the basis is $300,000 - $180,000 = $120,000. Then $285,000 - $120,000 = $165,000 of §1231 gain.",
       "followups": [
         "What if Den had given the note away?",
         "What if the note had passed to an heir at death?",
         "Is the gain on a note ever capital gain?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00746.mcq-concept.v1",
+      "id": "MCQ-TCP-00746.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what happens when a client disposes of an installment note.\n\nThe installment method defers gain only while the seller holds the note. If the client sells it, gives it away, or cancels it, §453B triggers the deferred gain that year. The disposition belongs on the schedule even though the property was sold years earlier, and a draft often misses it because nothing new happened to a fixed asset.\n\nThe note's basis is its unpaid balance less the gain not yet reported on it. With a 60% gross profit percentage, 60% of each dollar of principal is unreported gain, so basis is the other 40%.\n\n| Den's note in January 2026 | Amount |\n|---|---:|\n| Unpaid balance | $300,000 |\n| Gain not yet reported: 60% | (180,000) |\n| Basis of the note: 40% | $120,000 |\n| Amount realized from the bank | $285,000 |\n| Gain | $165,000 |\n\nOn a sale, the gain or loss is the amount realized less that basis; on a gift or other disposition, it is the note's FMV less that basis. The gain has the character of the property originally sold, so the storage-yard land, used in the business for nine years, makes it a §1231 gain on Form 4797. The answer is $165,000. See [Selling or Giving Away the Note](/tcp/property-transactions/how-to-review-asset-disposition-schedules#selling-or-giving-away-the-note).",
+      "text": "The installment method defers gain only while the seller holds the note. Selling, giving away, or canceling it triggers the deferred gain that year. Drafts often miss this, because no fixed asset moves.\n\nThe note's basis is its unpaid balance less the gain not yet reported. On a sale, gain is the amount realized less that basis; on a gift or other disposition, its value less that basis. The gain keeps the character of the property sold.\n\nSo Den's note has a $120,000 basis, and the $285,000 sale gives $165,000 of §1231 gain. See [Selling or Giving Away the Note](/tcp/property-transactions/how-to-review-asset-disposition-schedules#selling-or-giving-away-the-note).",
       "followups": [
         "Why is the total gain $15,000 less than collecting the note?",
         "What if a related buyer resold the land within two years?",
         "How does canceling a related person's note work?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00746.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00746.mcq-explain-choices": 1,
-    "MCQ-TCP-00746.mcq-concept": 1,
+    "MCQ-TCP-00746.mcq-explain-choices": 2,
+    "MCQ-TCP-00746.mcq-concept": 2,
     "MCQ-TCP-00746.mcq-steps": 1
   }
 }

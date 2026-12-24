@@ -3,33 +3,33 @@
   "hash": "35d14e896265",
   "answers": [
     {
-      "id": "MCQ-AUD-00525.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00525.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is obsolete goods kept at cost without a write-down. Inventory turnover is cost of goods sold divided by average inventory, so a fall from 8 to 5 times means inventory grew relative to cost of goods sold. With Bear's products, customers, and sales volume unchanged, the auditor looks for a misstatement that swells inventory without adding to cost of goods sold.\n\n**Obsolete goods kept at cost without a write-down.** This is the answer. Goods that should have been written down stay in inventory at cost, and nothing reaches cost of goods sold. The denominator grows while the numerator does not, so turnover falls. This points the auditor to the valuation of inventory.\n\n**Damaged goods written off twice through an error.** A double write-off understates inventory and, when it is charged to cost of goods sold, overstates cost of goods sold. A smaller denominator and a larger numerator push turnover up, not down.\n\n**Freight-out costs recorded in cost of goods sold.** Freight-out is a selling cost. Recording it in cost of goods sold raises the numerator and leaves inventory alone, so turnover rises.\n\n**Sales recorded at the wrong selling prices.** Pricing errors change revenue, which is not part of this ratio. Cost of goods sold and inventory are untouched, so turnover would not move.\n\nTo see how large the change is: if cost of goods sold held steady, as flat volume suggests, average inventory is now 8 ÷ 5 = 1.6 times its Year 1 level. That is the kind of buildup that obsolete goods left on the books, or quantities overstated in the count, would produce.",
+      "text": "The answer is obsolete goods kept at cost without a write-down. Inventory turnover is cost of goods sold divided by average inventory. With sales volume flat, a drop from 8 to 5 times points to inventory that has grown too large.\n\n**Obsolete goods kept at cost without a write-down.** This is the answer. Inventory stays too high and nothing reaches cost of goods sold, so turnover falls.\n\n**Damaged goods written off twice through an error.** This understates inventory and, if charged to cost of goods sold, overstates that too. Both push turnover up.\n\n**Freight-out costs recorded in cost of goods sold.** Freight-out is a selling cost. Putting it in cost of goods sold raises the top number, so turnover rises.\n\n**Sales recorded at the wrong selling prices.** Selling prices affect revenue, which is not part of this ratio, so turnover does not move.",
       "followups": [
         "What if the inventory count quantities were overstated instead?",
         "Which procedures test inventory valuation after this finding?",
         "Could the auditor compare turnover with the industry instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00525.mcq-concept.v1",
+      "id": "MCQ-AUD-00525.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a ratio points the auditor toward a misstatement. Ratio analysis pays off when the auditor knows which way a misstatement would push the ratio.\n\n**Inventory turnover** is cost of goods sold divided by average inventory: roughly, how many times a year the company sells through its stock. Obsolete goods that should have been written down, or quantities overstated in the count, swell inventory without adding to cost of goods sold, so turnover falls. A fall points toward the **valuation** and **existence** of inventory.\n\nThe way to work a question like this is to trace each misstatement through the top and the bottom of the ratio:\n\n| Misstatement | Effect on the ratio | Turnover |\n|---|---|---|\n| Obsolete goods not written down | Inventory too high | Falls |\n| Damaged goods written off twice | Cost of goods sold too high, inventory too low | Rises |\n| Freight-out in cost of goods sold | Cost of goods sold too high | Rises |\n| Wrong selling prices | Neither part changes | No change |\n\nBear sells the same products to the same customers at flat volume, so a drop from 8 to 5 times is an unexpected relationship, exactly what planning analytics are meant to surface. Only the obsolete goods push turnover down, so that is the answer, and the auditor plans more work on inventory valuation. See [Ratios That Point to Misstatements](/aud/audit-evidence-and-procedures/analytical-procedures#ratios-that-point-to-misstatements).",
+      "text": "**Inventory turnover** is cost of goods sold divided by average inventory, roughly how many times a year the company sells through its stock. Ratio analysis helps when the auditor knows which way a misstatement pushes the ratio.\n\nObsolete goods not written down, or overstated count quantities, swell inventory without adding to cost of goods sold. Turnover falls, which points to the **valuation** and **existence** of inventory.\n\nTo test a possible misstatement, ask what it does to the top and the bottom of the ratio. Bear's products, customers, and volume are unchanged, so a drop from 8 to 5 is unexpected and calls for more work on inventory valuation.\n\nSee [Ratios That Point to Misstatements](/aud/audit-evidence-and-procedures/analytical-procedures#ratios-that-point-to-misstatements).",
       "followups": [
         "Why does flat sales volume matter to this conclusion?",
         "How does days' sales in receivables work the same way?",
         "Can planning analytics alone prove the inventory is obsolete?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00525.mcq-explain-choices": 1,
-    "MCQ-AUD-00525.mcq-concept": 1,
+    "MCQ-AUD-00525.mcq-explain-choices": 2,
+    "MCQ-AUD-00525.mcq-concept": 2,
     "MCQ-AUD-00525.mcq-remember": 1
   }
 }

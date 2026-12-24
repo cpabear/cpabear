@@ -3,16 +3,16 @@
   "hash": "a22e4ecbd359",
   "answers": [
     {
-      "id": "MCQ-FAR-01078.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-01078.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a note breaking relevant expense captions into specified natural expenses. A public business entity keeps its income statement as it is and adds a tabular note that shows what each relevant expense caption is made of.\n\n**A note breaking expense captions into natural expenses.** This is the answer. For each relevant caption, such as Polar's cost of sales and its selling, general, and administrative expenses, the note shows purchases of inventory, employee compensation, depreciation, intangible asset amortization, and depletion, with a qualitative description of what remains. Polar also discloses its total selling expenses and how it defines them.\n\n**New lines on the face of the income statement.** The new rules leave the face of the income statement unchanged. The breakdown is a disclosure, not a new presentation format, so Polar keeps its captions by function.\n\n**A note splitting revenue into categories.** Disaggregating revenue by product line, geography, timing, and similar categories comes from the revenue standard, ASC 606. It applies to revenue and is a separate requirement.\n\n**A note listing significant segment expenses.** Significant segment expenses provided to the chief operating decision maker come from segment reporting under ASC 280. That is a separate disclosure, and the FAR blueprint leaves segment reporting to BAR.\n\nThe common thread in the wrong choices: each is a real disclosure or presentation, but of something else (the face of the statement, revenue, or segments).",
+      "text": "The answer is a note breaking relevant expense captions into specified natural expenses. The new rules add detail about what captions such as cost of sales contain. The face of the income statement stays as it is.\n\n**A note breaking expense captions into natural expenses.** This is the answer. It shows amounts such as purchases of inventory, employee compensation, and depreciation inside each caption.\n\n**New lines on the face of the income statement.** The rules require the breakdown in a note, not extra lines on the statement.\n\n**A note splitting revenue into categories.** Breaking down revenue is required by the revenue standard, ASC 606, not by these rules.\n\n**A note listing significant segment expenses.** That belongs to segment reporting under ASC 280, which is a separate requirement.",
       "followups": [
         "When does the expense disaggregation note first apply?",
         "Must a private company provide this expense note?",
         "Does Polar also disclose its total selling expenses?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-01078.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01078.mcq-explain-choices": 1,
+    "MCQ-FAR-01078.mcq-explain-choices": 2,
     "MCQ-FAR-01078.mcq-concept": 1,
     "MCQ-FAR-01078.mcq-remember": 1
   }

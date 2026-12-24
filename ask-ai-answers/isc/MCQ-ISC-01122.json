@@ -3,16 +3,16 @@
   "hash": "11e22cc346ab",
   "answers": [
     {
-      "id": "MCQ-ISC-01122.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-01122.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is CC9, risk mitigation. The supplemental criteria, CC6 through CC9, add security detail that COSO's principles do not spell out, and CC9 covers business disruption and vendor risk.\n\n**CC4, monitoring activities.** CC4 restates COSO's monitoring principles: ongoing and separate evaluations of whether the entity's own internal control is working, and communicating deficiencies. The word \"reviews\" in the control makes CC4 tempting, but the review checks whether a vendor met its contract, which is managing vendor risk.\n\n**CC6, logical and physical access.** CC6 covers logical and physical access to systems and data. A vendor's security requirements may well include access rules, but the control itself assesses vendors, sets contract terms, and checks compliance. The mistake is mapping the control by a detail rather than by what it does.\n\n**CC8, change management.** CC8 covers authorizing, testing, and approving changes to the system before they are deployed. Nothing in this control changes the system, so CC8 is a criterion from another topic.\n\n**CC9, risk mitigation.** This is the answer. Assessing a vendor's risks before engaging it, writing security requirements into the contract, and reviewing each year whether the vendor met them is vendor risk management, which CC9 addresses.\n\n| Criteria | Topic |\n|---|---|\n| CC1 to CC5 | COSO's 17 principles, by component |\n| CC6 | Logical and physical access |\n| CC7 | System operations |\n| CC8 | Change management |\n| CC9 | Risk mitigation: business disruption and vendor risk |\n\nKodiak's 85 vendors, 12 of which handle customer data, show how far the control reaches, but they do not change where it maps.",
+      "text": "The answer is CC9, risk mitigation. CC9 covers business disruption and vendor risk.\n\n**CC4, monitoring activities.** CC4 is about evaluating whether the entity's own internal control works. The vendor review here manages vendor risk.\n\n**CC6, logical and physical access.** Access rules may be among vendor requirements, but this control is about assessing and overseeing vendors.\n\n**CC8, change management.** CC8 covers authorizing and testing changes to the system. This control changes nothing.\n\n**CC9, risk mitigation.** This is the answer. Assessing a vendor, writing requirements into its contract, and checking yearly is vendor risk management.",
       "followups": [
         "Which criteria cover detecting and responding to security events?",
         "How do CC1 to CC5 relate to COSO's components?",
         "When do the additional specific criteria apply?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-ISC-01122.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-ISC-01122.mcq-explain-choices": 1,
+    "MCQ-ISC-01122.mcq-explain-choices": 2,
     "MCQ-ISC-01122.mcq-concept": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01743.mcq-concept.v1",
+      "id": "MCQ-BAR-01743.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests what the final budget includes and how the original-to-final variance is measured.\n\nThe idea: a budget changes during the year. Councils add money for emergencies, cut it when revenues fall short, and shift it between departments. The schedule keeps the original plan visible and shows how far the final plan moved from it.\n\nThe rule: the original budget is the first complete appropriated budget, as adopted. The final budget is the original adjusted for all legally authorized amendments and transfers during the year. Under GASB 103, the schedule must show the variance from original to final (final less original) and the variance from final to actual (actual on the budgetary basis less final), and significant variances are explained in the notes to RSI.\n\nApplied to Bear City: the $300,000 supplemental appropriation is an amendment that raises total general fund appropriations to $7,500,000. The $150,000 transfer is also legally authorized, but it moves appropriations from parks to police within the same fund, so it changes department lines without changing the total. The original-to-final variance for total appropriations is $7,500,000 - $7,200,000 = $300,000. Actual budgetary-basis spending of $7,420,000 was $80,000 under the final budget.\n\nSee [Budgetary Comparison Schedules](/bar/governmental-financial-statements/required-supplementary-information#budgetary-comparison-schedules) for the five columns.",
+      "text": "The budgetary comparison schedule shows the original plan and how far the final plan moved from it.\n\n- The **original budget** is the first complete appropriated budget, as adopted.\n- The **final budget** is the original adjusted for all legally authorized amendments and transfers during the year.\n- Under GASB 103, the schedule shows two variances: original to final, and final to actual (on the budgetary basis). Significant variances are explained in the notes to RSI.\n\nFor Bear City, the $300,000 supplemental appropriation raises the total. The $150,000 transfer from parks to police stays within the general fund, so only department lines change.\n\nSee [Budgetary Comparison Schedules](/bar/governmental-financial-statements/required-supplementary-information#budgetary-comparison-schedules).",
       "followups": [
         "How is the final-to-actual variance for revenues computed?",
         "Why does the actual column use the budgetary basis?",
         "What do the notes to RSI explain about variances?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01743.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01743.mcq-explain-choices": 1,
-    "MCQ-BAR-01743.mcq-concept": 1,
+    "MCQ-BAR-01743.mcq-concept": 2,
     "MCQ-BAR-01743.mcq-steps": 1
   }
 }

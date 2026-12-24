@@ -3,33 +3,33 @@
   "hash": "03307e94259f",
   "answers": [
     {
-      "id": "MCQ-ISC-00546.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00546.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is anonymization. The privacy officer's requirement, that no one, Kingfisher included, can link the records back to customers, rules out every method that keeps a way back.\n\n**Anonymization.** This is the answer. Anonymization removes identifying information permanently. Once it is done, there is no key, vault, or link table that leads back to the customers, so neither the researchers nor Kingfisher can reidentify them.\n\n**Encryption.** Encryption is reversible by anyone with the key, and Kingfisher holds the key. It could decrypt the data and identify the customers whenever it chose. Encryption keeps data from people without the key; it does not stop the key holder.\n\n**Pseudonymization.** Pseudonymization replaces identifiers with artificial ones, such as customer codes, but keeps the link back in a separate place. The researchers could not identify anyone, but Kingfisher, which holds the link, could. That is why pseudonymized data is still personal data under the GDPR.\n\n**Tokenization.** Tokenization replaces values with random tokens and keeps the real values in a secured token vault. Whoever controls the vault, here Kingfisher, can exchange a token for the real value, so the link back still exists.\n\nThe words \"including Kingfisher itself\" decide the question. If the requirement were only that the researchers could not identify anyone, pseudonymization or tokenization might do. Because it reaches Kingfisher too, only a method with no way back meets it.",
+      "text": "The answer is Anonymization. No one, Kingfisher included, may be able to link records to customers, so any method with a way back fails.\n\n**Anonymization.** This is the answer. It removes identifying information permanently. No key, vault, or link table leads back to customers.\n\n**Encryption.** Anyone with the key can reverse it, and Kingfisher holds the key.\n\n**Pseudonymization.** It replaces identifiers with artificial ones but keeps the link separately. Kingfisher holds that link, so it could reidentify customers. That is why the GDPR still treats such data as personal data.\n\n**Tokenization.** It replaces values with random tokens and keeps the real values in a token vault. Kingfisher controls the vault and could exchange a token for the real value.",
       "followups": [
         "Why is pseudonymized data still personal data under the GDPR?",
         "When would pseudonymization be the better choice?",
         "Is anonymized data still covered by privacy rules?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00546.mcq-concept.v1",
+      "id": "MCQ-ISC-00546.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the methods for disguising data, and in particular which of them can be reversed.\n\nAll of these methods make data useless to people who should not see it. The difference that matters here is whether, and by whom, the original can be recovered:\n\n| Method | What it does | Reversible? |\n|---|---|---|\n| Encryption | Transforms data with a key | Yes, with the key |\n| Tokenization | Replaces the value with a random token; the real value stays in a vault | Yes, through the vault |\n| Pseudonymization | Replaces identifiers with artificial ones; the link back is kept separately | Yes, with the separately held link |\n| Anonymization | Removes identifying information permanently | No |\n\nThe first three protect data from whoever lacks the key, the vault, or the link, but whoever holds it can always go back. That is why pseudonymized data is still personal data under the GDPR. Only anonymization leaves no way back, which is why it suits research and aggregate analysis.\n\nKingfisher's privacy officer set the bar at no one, including Kingfisher. Kingfisher would hold the key, the vault, or the link table under any of the first three methods, so each fails the requirement. Anonymization is the only method that meets it. See [Protecting Confidential Data in Applications](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#protecting-confidential-data-in-applications).",
+      "text": "These methods all disguise data. The question is whether the original can be recovered.\n\n| Method | What it does | Reversible? |\n|---|---|---|\n| Encryption | Transforms data with a key | Yes, with the key |\n| Tokenization | Replaces the value with a random token; the real value stays in a vault | Yes, through the vault |\n| Pseudonymization | Replaces identifiers with artificial ones; the link back is kept separately | Yes, with the separately held link |\n| Anonymization | Removes identifying information permanently | No |\n\nWith the first three, whoever holds the key, vault, or link can go back. That is why pseudonymized data is still personal data under the GDPR. Kingfisher would be that holder, so only anonymization meets its privacy officer's requirement.\n\nSee [Protecting Confidential Data in Applications](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#protecting-confidential-data-in-applications).",
       "followups": [
         "Which method suits test data for a new application?",
         "What is the difference between masking and scrambling?",
         "Why does tokenization reduce PCI DSS scope?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00546.mcq-explain-choices": 1,
-    "MCQ-ISC-00546.mcq-concept": 1,
+    "MCQ-ISC-00546.mcq-explain-choices": 2,
+    "MCQ-ISC-00546.mcq-concept": 2,
     "MCQ-ISC-00546.mcq-remember": 1
   }
 }

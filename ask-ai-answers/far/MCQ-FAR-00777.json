@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00777.mcq-concept.v1",
+      "id": "MCQ-FAR-00777.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the quantitative part of the liquidity and availability note, which every NFP discloses.\n\nIn plain English, the note asks how much of the NFP's money and near-money it can actually spend on ordinary operations in the coming year. An asset has to pass three tests: it is a financial asset, it will be cash within the year, and neither a donor nor the board has reserved it for something else.\n\n| Item | Financial asset? | Cash within a year? | Free for general use? | Counted |\n|---|---|---|---|---:|\n| Cash and cash equivalents | Yes | Yes | Yes | $500,000 |\n| Endowment cash | Yes | Yes | No: perpetual endowment | 0 |\n| Accounts receivable | Yes | Yes | Yes | 40,000 |\n| Pledges for the enclosure | Yes | Yes | No: restricted to the enclosure | 0 |\n| Investments, less land reserve | Yes | Yes | Yes | 500,000 |\n| Land reserve | Yes | Yes | No: board designation | 0 |\n| Prepaid expenses | No | | | 0 |\n| Available | | | | $1,040,000 |\n\nThe pledges show why timing alone is not enough. A pledge due within a year whose only restriction is time stays in the total, because the restriction ends when the cash arrives. These pledges also carry a purpose restriction, so they come out, just as Grizzly's note subtracts its pledge for the bear enclosure. See [Liquidity and Availability Note](/far/specialized-reporting/nfp-statement-of-financial-position#liquidity-and-availability-note).",
+      "text": "The note shows how much of the NFP's financial assets it can spend on general operations in the coming year. An asset counts only if it passes three tests:\n\n1. It is a financial asset. Prepaid expenses are not.\n2. It will be cash within a year.\n3. No donor or board has reserved it for something else.\n\nTiming alone is not enough. A pledge limited only by time can count, but these pledges are also restricted to the enclosure. See [Liquidity and Availability Note](/far/specialized-reporting/nfp-statement-of-financial-position#liquidity-and-availability-note).",
       "followups": [
         "How did Grizzly's note reach $1,194,000?",
         "Would an unused line of credit change the total?",
         "Why is a board designation subtracted but still unrestricted?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00777.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00777.mcq-explain-choices": 1,
-    "MCQ-FAR-00777.mcq-concept": 1,
+    "MCQ-FAR-00777.mcq-concept": 2,
     "MCQ-FAR-00777.mcq-steps": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01245.mcq-concept.v1",
+      "id": "MCQ-BAR-01245.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests vertical analysis, also called common-size statements. Instead of comparing one item across years, you compare every item with a base in the same statement and period. The result shows the statement's composition: how much of the assets is inventory, or how much of revenue goes to cost of goods sold.\n\nThe rule is: common-size percentage = line item ÷ base amount × 100. On the income statement the base is net revenue. On the balance sheet the base is total assets. Every line, including subtotals such as total current assets, uses the same base, so the percentages add up the way the amounts do.\n\nFor Polar, inventory of $180,000 ÷ total assets of $720,000 = 25.0%. Total current assets are 62.5% of total assets, and inventory's 25.0% is part of that. Net revenue and the Year 1 inventory balance are not needed: one is the income statement's base, and the other belongs to horizontal analysis.\n\nBecause each line is a percentage, common-size statements let an analyst compare companies of different sizes, or compare a company with its industry average. If competitors hold inventory equal to 15% of total assets, Polar's 25% would prompt questions about slow-moving stock or a different way of doing business.\n\nThe chapter's example is in [Vertical Analysis (Common-Size Statements)](/bar/business-analysis-historical/financial-statement-analysis#vertical-analysis-common-size-statements).",
+      "text": "Vertical analysis, or common-size statements, shows each line as a percentage of one base in the same statement and period. This shows what the statement is made of, not how it changed over time.\n\n| Statement | Base |\n|---|---|\n| Balance sheet | Total assets |\n| Income statement | Net revenue |\n\nEvery line, subtotals included, uses that base. Removing size this way lets you compare companies, large or small. Polar's inventory is $180,000 ÷ $720,000 = 25.0% of its assets.\n\nSee [Vertical Analysis (Common-Size Statements)](/bar/business-analysis-historical/financial-statement-analysis#vertical-analysis-common-size-statements).",
       "followups": [
         "Why can common-size figures compare companies of different sizes?",
         "What might a rising inventory percentage suggest?",
         "Can horizontal and vertical analysis be used together?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01245.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01245.mcq-explain-choices": 1,
-    "MCQ-BAR-01245.mcq-concept": 1,
+    "MCQ-BAR-01245.mcq-concept": 2,
     "MCQ-BAR-01245.mcq-steps": 1
   }
 }

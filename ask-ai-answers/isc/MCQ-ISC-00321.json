@@ -3,33 +3,33 @@
   "hash": "a396817f9ce0",
   "answers": [
     {
-      "id": "MCQ-ISC-00321.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00321.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is RPA bot; ERP invoice-capture module. The bot recovers its small one-time cost faster, but the module's larger annual saving gives it the higher net benefit over three years.\n\nFirst, the figures. Each annual saving is $120,000 less the option's annual cost: $120,000 - $80,000 = $40,000 for the bot and $120,000 - $50,000 = $70,000 for the module.\n\n| Option | Annual saving | Payback | 3-year net benefit |\n|---|---:|---:|---:|\n| RPA bot | $40,000 | $10,000 ÷ $40,000 × 12 = 3.0 months | 3 × $40,000 - $10,000 = $110,000 |\n| ERP invoice-capture module | $70,000 | $60,000 ÷ $70,000 × 12 = 10.3 months | 3 × $70,000 - $60,000 = $150,000 |\n\n**ERP invoice-capture module; ERP invoice-capture module.** The module saves more each year, but a larger saving does not mean a faster payback. Its $60,000 cost takes about 10.3 months to recover, against 3 months for the bot's $10,000.\n\n**ERP invoice-capture module; RPA bot.** This reverses both comparisons. The bot pays back faster, and the module's 3-year net benefit is higher, $150,000 against $110,000.\n\n**RPA bot; ERP invoice-capture module.** This is the answer. The bot wins on payback, 3.0 months against 10.3, and the module wins on 3-year net benefit, $150,000 against $110,000.\n\n**RPA bot; RPA bot.** The bot's low cost does give it the faster payback, but its smaller annual saving leaves it $40,000 behind over three years.\n\nThe two measures disagree because payback looks only at how fast the one-time cost comes back and ignores every year after that. When both options pay back within a year, as here, the net benefit and the qualitative questions decide, and both favor the module.",
+      "text": "The answer is RPA bot; ERP invoice-capture module. Annual savings are $120,000 less each annual cost: $40,000 for the bot and $70,000 for the module.\n\n**ERP invoice-capture module; ERP invoice-capture module.** The module saves more each year, but its $60,000 cost takes about 10.3 months to recover, against 3 for the bot.\n\n**ERP invoice-capture module; RPA bot.** This reverses both comparisons, since the bot pays back faster and the module earns more over three years.\n\n**RPA bot; ERP invoice-capture module.** This is the answer. Payback is $10,000 ÷ $40,000 × 12 = 3 months for the bot and $60,000 ÷ $70,000 × 12 = 10.3 months for the module. The 3-year net benefit is 3 × $40,000 - $10,000 = $110,000 for the bot and 3 × $70,000 - $60,000 = $150,000 for the module.\n\n**RPA bot; RPA bot.** The bot does pay back faster, but it ends $40,000 behind over three years.",
       "followups": [
         "Why does payback ignore savings after the cost is recovered?",
         "Which qualitative questions favor the module here?",
         "What controls would each option need?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00321.mcq-concept.v1",
+      "id": "MCQ-ISC-00321.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests two ways of measuring an improvement's payoff, and why they can point in opposite directions.\n\nIn plain English, **payback** asks how quickly a change earns back what it cost to make. **Net benefit** asks how much it earns in total over a set horizon, here three years, after that cost. A cheap change with a modest saving pays back fast; an expensive change with a big saving pays back slower but can earn more over time.\n\nThe rules, as the chapter applies them:\n\n- Annual saving = today's annual cost - the option's annual cost.\n- Payback = one-time cost ÷ annual saving × 12 months.\n- 3-year net benefit = 3 × annual saving - one-time cost.\n\nFor Panda Industries, the bot saves $120,000 - $80,000 = $40,000 a year and pays back in $10,000 ÷ $40,000 × 12 = 3.0 months; over three years it nets 3 × $40,000 - $10,000 = $110,000. The module saves $120,000 - $50,000 = $70,000, pays back in $60,000 ÷ $70,000 × 12 = 10.3 months, and nets 3 × $70,000 - $60,000 = $150,000. So the bot has the shorter payback and the module the higher net benefit.\n\nPayback ignores everything after the cost is recovered, so it is a poor tiebreaker when both options pay back within a year. Then the chapter looks to the net benefit and to whether the change removes the root cause and keeps the control in the system of record, and both favor the module. See [Comparing Costs and Benefits](/isc/data-management/reconciling-and-improving-processes#comparing-costs-and-benefits).",
+      "text": "**Payback** asks how fast a change earns back its one-time cost. **Net benefit** asks how much it earns in total over a set period after that cost.\n\n- Annual saving = today's annual cost - the option's annual cost.\n- Payback = one-time cost ÷ annual saving × 12 months.\n- 3-year net benefit = 3 × annual saving - one-time cost.\n\nPanda's bot pays back first, but the module nets more. Payback ignores everything after recovery, so when both pay back within a year, the net benefit and whether the change removes the root cause matter more.\n\nSee [Comparing Costs and Benefits](/isc/data-management/reconciling-and-improving-processes#comparing-costs-and-benefits).",
       "followups": [
         "When should payback decide between two options?",
         "How would a 5-year horizon change the comparison?",
         "Why does a bot not remove the root cause?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00321.mcq-explain-choices": 1,
-    "MCQ-ISC-00321.mcq-concept": 1,
+    "MCQ-ISC-00321.mcq-explain-choices": 2,
+    "MCQ-ISC-00321.mcq-concept": 2,
     "MCQ-ISC-00321.mcq-remember": 1
   }
 }

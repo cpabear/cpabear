@@ -3,28 +3,28 @@
   "hash": "7c17b75e615b",
   "answers": [
     {
-      "id": "MCQ-TCP-01218.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-01218.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $6,000. On a below-market demand loan from a corporation to a shareholder, the forgone interest for the period the loan is outstanding is a deemed dividend, and forgone interest is the interest at the AFR less the interest actually payable.\n\n**$0.** This treats the loan as outside §7872 because Riley pays some interest. A demand loan is below-market whenever its stated rate is less than the AFR, and 1% is below the 4% short-term rate. Nor does the $10,000 de minimis exception help: the loan is $400,000.\n\n**$6,000.** This is the answer: $400,000 × (4% - 1%) × 6/12. The loan was made on July 1, so it was outstanding for 6 months of 2027. Kodiak has ample E&P, so the whole deemed transfer is a dividend.\n\n**$8,000.** This charges the full 4% AFR for the 6 months, $400,000 × 4% × 6/12, without subtracting the 1% Riley actually pays. That $8,000 is Kodiak's total interest income for 2027: the $2,000 Riley paid plus the $6,000 imputed. Only the $6,000 she did not pay is forgone interest, and only that is treated as a dividend.\n\n**$12,000.** This computes a full year of forgone interest, $400,000 × 3%. The loan was outstanding only from July 1, and a demand loan's forgone interest is figured for the time it is actually outstanding.\n\nRiley is treated as paying the $6,000 back to Kodiak as interest, deductible only if it qualifies under the usual interest rules. Kodiak cannot deduct the dividend, so the loan raises its taxable income by the $6,000 of imputed interest.",
+      "text": "The answer is $6,000. The deemed dividend is the forgone interest, AFR less interest payable, for the months the loan is outstanding.\n\n**$0.** This treats the loan as fine because Riley pays something. 1% is below the 4% AFR, and $400,000 is far above the $10,000 de minimis limit.\n\n**$6,000.** This is the answer: $400,000 × (4% - 1%) × 6/12.\n\n**$8,000.** This charges the full 4% and ignores the 1% Riley pays. It is Kodiak's total interest income, not the dividend.\n\n**$12,000.** This uses a full year, $400,000 × 3%. The loan started July 1.",
       "followups": [
         "How would a term loan to Riley be taxed instead?",
         "What if Kodiak had no earnings and profits?",
         "What if the loan were only $10,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-01218.mcq-concept.v1",
+      "id": "MCQ-TCP-01218.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests how §7872 recasts a below-market demand loan from a corporation to its shareholder.\n\nThe idea: a corporation that lends its owner money at a low rate is handing over value, the interest it could have earned. Section 7872 makes that visible. It treats the corporation as if it charged the full AFR and paid the owner enough to cover the difference, so the owner has a dividend and the corporation has interest income.\n\nThe rule: for a demand loan, forgone interest is computed for each period the loan is outstanding, at the short-term AFR less the interest actually payable. On a corporation-to-shareholder loan, the lender is treated as transferring the forgone interest to the borrower as a dividend (to the extent of E&P), and the borrower as paying it back as interest. The corporation cannot deduct the dividend, so its taxable income rises by the imputed interest.\n\nApplied here:\n\n- Riley owns 70% of Kodiak and does not work there, so the loan is a corporation-to-shareholder loan, and the $10,000 de minimis exception cannot cover a $400,000 loan.\n- The loan carries 1% against a 4% short-term AFR, so 3% is forgone.\n- It was outstanding for 6 months: $400,000 × 3% × 6/12 = $6,000.\n\nRiley reports a $6,000 dividend, and Kodiak reports $8,000 of interest income, the $2,000 paid plus the $6,000 imputed. See [Below-Market Loans (IRC §7872)](/tcp/property-transactions/related-party-transactions#below-market-loans-irc-7872) for the table of deemed transfers by type of loan.",
+      "text": "§7872 treats a corporation lending cheaply as if it charged the AFR and paid the shareholder the difference.\n\nFor a demand loan, forgone interest is computed for the time outstanding, at the short-term AFR less interest actually payable. On a loan to a shareholder it is a dividend (to the extent of E&P), and the shareholder is treated as paying it back as interest. The dividend is not deductible.\n\nRiley's $6,000 is a dividend. Kodiak's interest income is that plus the $2,000 paid, $8,000. See [Below-Market Loans (IRC §7872)](/tcp/property-transactions/related-party-transactions#below-market-loans-irc-7872).",
       "followups": [
         "What changes if Riley lends the money to Kodiak instead?",
         "Can Riley deduct the deemed interest she pays?",
         "Why does a demand loan use the short-term AFR?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-01218.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-01218.mcq-explain-choices": 1,
-    "MCQ-TCP-01218.mcq-concept": 1,
+    "MCQ-TCP-01218.mcq-explain-choices": 2,
+    "MCQ-TCP-01218.mcq-concept": 2,
     "MCQ-TCP-01218.mcq-steps": 1
   }
 }

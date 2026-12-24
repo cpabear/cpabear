@@ -112,9 +112,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-business-process-models.flowchart-work-symbols.card-example.v1",
+          "id": "isc-business-process-models.flowchart-work-symbols.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co. handles customer refunds this way, with each step's shape in brackets.\n\n1. A clerk types the refund request into the system (**sloped top**).\n2. The system looks up the original sale (**rectangle**).\n3. Was the item bought within 30 days? (**diamond**)\n4. If not, a supervisor reads the letter and decides what to offer (**trapezoid**).\n\nSteps 1 and 4 both involve a person, yet they get different shapes: in step 1 data is keyed into the system, and in step 4 work is done away from it. A reviewer would look hard at step 1, where a mistyped amount could enter, and at step 4, which depends on one person's judgment.",
+          "text": "Cub Co. handles a refund:\n\n1. A clerk keys in the request: **sloped top**.\n2. The system looks up the sale: **rectangle**.\n3. Bought within 30 days? **diamond**.\n4. If not, a supervisor decides by hand: **trapezoid**.\n\nSteps 1 and 4 both involve a person, but only step 1 keys data into the system, where a typing error could enter.",
           "followups": [
             "Which symbol would the customer's letter have?",
             "What if the system made the decision in step 4?",
@@ -138,7 +138,7 @@
       ],
       "versions": {
         "isc-business-process-models.flowchart-work-symbols.card-plain": 1,
-        "isc-business-process-models.flowchart-work-symbols.card-example": 1,
+        "isc-business-process-models.flowchart-work-symbols.card-example": 2,
         "isc-business-process-models.flowchart-work-symbols.card-matters": 1
       }
     },
@@ -300,9 +300,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-business-process-models.context-diagram.card-example.v1",
+          "id": "isc-business-process-models.context-diagram.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co. draws its payroll as one process, \"0 Run payroll\". Three outsiders surround it:\n\n- **Employees** send hours worked and receive pay statements.\n- **The bank** receives a payment file.\n- **The tax authority** receives payroll tax reports.\n\nThat is the complete diagram: one process, three entities, and four labeled flows. A manager asks where the salary rates are kept. The context diagram can't say, since rates sit in a data store inside the process, and those first appear on the level 0 diagram. But it shows at a glance that employee data leaves the company in two directions, to the bank and to the tax authority, and both routes need protecting.",
+          "text": "Koala Co. draws payroll as one process, \"0 Run payroll\", with three outside entities:\n\n- **Employees** send hours and receive pay statements.\n- **The bank** receives a payment file.\n- **The tax authority** receives payroll tax reports.\n\nSalary rates sit in a data store, so they first appear on the level 0 diagram.",
           "followups": [
             "What might this look like at level 0?",
             "Why leave out the data stores?",
@@ -326,7 +326,7 @@
       ],
       "versions": {
         "isc-business-process-models.context-diagram.card-plain": 1,
-        "isc-business-process-models.context-diagram.card-example": 1,
+        "isc-business-process-models.context-diagram.card-example": 2,
         "isc-business-process-models.context-diagram.card-matters": 1
       }
     },
@@ -723,9 +723,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-business-process-models.gateway-types.card-example.v1",
+          "id": "isc-business-process-models.gateway-types.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. handles new vendors with three gateways.\n\n- **+** after \"Receive application\": \"Check tax ID\" and \"Confirm bank account\" both happen for every vendor.\n- **O** after that: \"Insurance review\" if the vendor works on site, and \"Privacy review\" if it handles customer data. A cleaning firm needs the first, a mailing house the second, and an IT contractor who works on site with customer files needs both. (One condition always holds, since other vendors go to a \"Standard review\".)\n- **X** at the end: approve or reject, never both.\n\nSuppose the first diamond had an X instead. Each vendor would then get a tax check *or* a bank check, and half the protection would be gone.",
+          "text": "Grizzly Inc. reviews new vendors:\n\n- **+** splits to \"Check tax ID\" and \"Confirm bank account\": both happen for every vendor.\n- **O** sends on-site vendors to \"Insurance review\", data handlers to \"Privacy review\", and others to \"Standard review\". One vendor can get more than one.\n- **X** ends it: approve or reject, never both.\n\nAn X instead of + would skip one of the two checks.",
           "followups": [
             "When can the final decision start?",
             "Would the IT contractor's two reviews run together?",
@@ -749,7 +749,7 @@
       ],
       "versions": {
         "isc-business-process-models.gateway-types.card-plain": 1,
-        "isc-business-process-models.gateway-types.card-example": 1,
+        "isc-business-process-models.gateway-types.card-example": 2,
         "isc-business-process-models.gateway-types.card-matters": 1
       }
     },
@@ -911,9 +911,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-business-process-models.matching-notation-to-question.card-example.v1",
+          "id": "isc-business-process-models.matching-notation-to-question.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co. suspects that former staff can still reach customer addresses. The auditor's first question is *where are the addresses kept?*\n\nThe context diagram shows only \"0 Manage customer orders\", so it is no help. The level 0 **data flow diagram** shows three processes that use addresses, reading from two stores: \"Customer master\" and \"Mailing list\". The second is a surprise, and it goes onto the list of access tests.\n\nThe next question is *who could both add a customer and approve credit?* The data flow diagram can't say. The **BPMN diagram** shows both tasks in the sales manager's lane. Two questions, two diagrams, and neither one could have answered for the other.",
+          "text": "Kodiak Co. fears former staff can reach customer addresses. To ask *where addresses are kept*, a level 0 **data flow diagram** shows the data stores, including a surprise \"Mailing list\".\n\nTo ask *who could both add a customer and approve credit*, a **BPMN diagram** shows both tasks in the sales manager's lane.",
           "followups": [
             "How are the access tests then carried out?",
             "When would a document flowchart help here?",
@@ -937,7 +937,7 @@
       ],
       "versions": {
         "isc-business-process-models.matching-notation-to-question.card-plain": 1,
-        "isc-business-process-models.matching-notation-to-question.card-example": 1,
+        "isc-business-process-models.matching-notation-to-question.card-example": 2,
         "isc-business-process-models.matching-notation-to-question.card-matters": 1
       }
     },
@@ -958,9 +958,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-business-process-models.problems-on-the-page.card-example.v1",
+          "id": "isc-business-process-models.problems-on-the-page.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co.'s order diagram shows a line from \"Check credit\" *back* to \"Enter order\". The numbers behind it: of 400 orders a week, 60 go back (60 ÷ 400 = 15%).\n\nThe quick answer is to hire someone to re-enter them. The better one is to ask why they come back. It turns out that salespeople leave out the customer number, so the credit check can't find the customer. Making that field required on the order screen removes most of the 60.\n\nThe same diagram has a \"Weekly order list\" with no line leaving it. The sales manager confirms that nobody has read it since the new system arrived, so printing it stops.",
+          "text": "Bear Co.'s diagram shows an arrow from \"Check credit\" back to \"Enter order\" for 60 of 400 weekly orders. Instead of hiring a re-keyer, ask why: salespeople omit customer numbers. Requiring that field removes most of the rework.\n\nA \"Weekly order list\" with no arrow out turns out to be unread, so printing stops.",
           "followups": [
             "What should be measured after the fix?",
             "Which problem would \"Enter order\" twice suggest?",
@@ -984,7 +984,7 @@
       ],
       "versions": {
         "isc-business-process-models.problems-on-the-page.card-plain": 1,
-        "isc-business-process-models.problems-on-the-page.card-example": 1,
+        "isc-business-process-models.problems-on-the-page.card-example": 2,
         "isc-business-process-models.problems-on-the-page.card-matters": 1
       }
     },
@@ -1146,9 +1146,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-business-process-models.cycle-time-efficiency.card-steps.v1",
+          "id": "isc-business-process-models.cycle-time-efficiency.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Turn the cycle time into minutes,** the unit used for the work. 4 days × 8 hours = 32 hours, and 32 × 60 = 1,920 minutes.\n2. **Take the touch time.** It is 48 minutes, the time somebody really works on the item.\n3. **Divide.** 48 ÷ 1,920 = 0.025, or **2.5%**.\n4. **Read the result.** The other 1,920 - 48 = 1,872 minutes are waiting. Working twice as fast would save 24 minutes and leave 1,896. Cutting the waiting in half would save 936.\n\nThe usual slip is mixing units, such as dividing 48 minutes by 32 hours. The other is using 24-hour days when the question gives working days of 8 hours.",
+          "text": "1. **Cycle time in minutes:** 4 days × 8 hours × 60 = 1,920 minutes.\n2. **Touch time:** 48 minutes of actual work.\n3. **Divide:** 48 ÷ 1,920 = **2.5%**.\n4. **Read it:** the other 1,872 minutes are waiting, so cutting waits helps far more than working faster.\n\nKeep the units the same, and use 8-hour days, not 24.",
           "followups": [
             "What would the efficiency be if waiting were halved?",
             "How does BPMN show waiting?",
@@ -1172,7 +1172,7 @@
       ],
       "versions": {
         "isc-business-process-models.cycle-time-efficiency.card-plain": 1,
-        "isc-business-process-models.cycle-time-efficiency.card-steps": 1,
+        "isc-business-process-models.cycle-time-efficiency.card-steps": 2,
         "isc-business-process-models.cycle-time-efficiency.card-matters": 1
       }
     },
@@ -1240,9 +1240,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-business-process-models.separating-payroll-duties.card-example.v1",
+          "id": "isc-business-process-models.separating-payroll-duties.card-example.v2",
           "preset": "card-example",
-          "text": "At Kodiak Co., one payroll clerk sets up \"J. Rivers\", with the clerk's own bank account, and releases $3,200 a month.\n\nNow see where each fix would stop it:\n\n- **HR adds employees:** HR has no hiring papers for J. Rivers, so the name never goes in.\n- **A second person approves the payroll:** the controller sees 41 names where department heads report 40.\n- **System roles:** the clerk's login can't open the \"add employee\" screen.\n- **Independent review of changes:** the monthly change report shows a new employee whose bank account matches the clerk's.\n\nAny one of them might catch it. Together they also cover the month when one of them is skipped.",
+          "text": "A payroll clerk adds \"J. Rivers\" with the clerk's own bank account and releases $3,200 a month.\n\n- **HR adds employees:** with no hiring papers, the name never goes in.\n- **Second approver:** the controller sees 41 names where departments report 40.\n- **System roles:** the clerk cannot open \"add employee\".\n- **Independent review:** the report shows a new employee with the clerk's bank account.",
           "followups": [
             "What if the clerk changes a real employee's bank account?",
             "Who is independent enough to do the review?",
@@ -1266,7 +1266,7 @@
       ],
       "versions": {
         "isc-business-process-models.separating-payroll-duties.card-plain": 1,
-        "isc-business-process-models.separating-payroll-duties.card-example": 1,
+        "isc-business-process-models.separating-payroll-duties.card-example": 2,
         "isc-business-process-models.separating-payroll-duties.card-matters": 1
       }
     }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00198.mcq-concept.v1",
+      "id": "MCQ-TCP-00198.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how cash value withdrawals from a life insurance policy are taxed, and how that differs from an annuity.\n\nIn plain English, the premiums Lee paid were after-tax money, so getting them back is not income. For an ordinary permanent life policy, the law is generous about the order: the premiums come out first, and only after they are all recovered is anything taxed. That is the reverse of an annuity, where earnings come out first.\n\nThe rules from the chapter:\n\n| Contract | Order of a withdrawal | Tax on the taxable part |\n|---|---|---|\n| Life insurance, not a MEC | Basis (premiums paid) first | Ordinary income on the excess |\n| Modified endowment contract (MEC) | Earnings first, like an annuity | Ordinary income, plus 10% additional tax before 59½ |\n| Nonqualified annuity, before annuitization | Earnings first | Ordinary income, plus 10% additional tax before 59½ |\n\nPolicy loans from a policy that is not a MEC are not taxable unless the policy lapses with a loan outstanding.\n\nLee's policy is not a MEC, and Lee has $45,000 of basis. The $50,000 withdrawal returns the full $45,000 tax-free, and only the $5,000 beyond it is ordinary income. So $45,000 is the tax-free return of investment. See [Life Insurance](/tcp/personal-financial-planning/#life-insurance).",
+      "text": "The premiums were paid with after-tax money, so getting them back is not income. What matters is the order in which a withdrawal comes out:\n\n| Contract | Order of a withdrawal | Tax on the taxable part |\n|---|---|---|\n| Life insurance, not a MEC | Basis (premiums paid) first | Ordinary income on the excess |\n| Modified endowment contract (MEC) | Earnings first, like an annuity | Ordinary income, plus 10% additional tax before 59½ |\n| Nonqualified annuity, before annuitization | Earnings first | Ordinary income, plus 10% additional tax before 59½ |\n\nA loan from a policy that is not a MEC is not taxable unless the policy lapses with the loan outstanding.\n\nLee's policy is not a MEC, so Lee recovers all the premiums paid before any gain is taxed. See [Life Insurance](/tcp/personal-financial-planning/#life-insurance).",
       "followups": [
         "How does a policy become a MEC?",
         "Is a MEC's death benefit still tax-free?",
         "When does a policy loan become taxable?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00198.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00198.mcq-explain-choices": 1,
-    "MCQ-TCP-00198.mcq-concept": 1,
+    "MCQ-TCP-00198.mcq-concept": 2,
     "MCQ-TCP-00198.mcq-steps": 1
   }
 }

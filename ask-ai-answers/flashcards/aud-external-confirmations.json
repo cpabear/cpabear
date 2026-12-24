@@ -723,9 +723,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-external-confirmations.payment-in-transit-exception.card-example.v1",
+          "id": "aud-external-confirmations.payment-in-transit-exception.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc.'s books show $46,000 due from a customer. The customer confirms $37,000 and says it mailed a $9,000 check on December 28.\n\nThe gap is $46,000 - $37,000 = $9,000, so the check would explain all of it. The auditor looks in the January cash receipts records.\n\n- **A $9,000 receipt on January 3** fits a check mailed on December 28. It is a timing difference, and the $46,000 at December 31 stands.\n- **A $9,000 receipt dated December 30** means that Grizzly had the money before year-end and recorded it late. That is a cutoff error, and receivables drop by $9,000.\n- **No receipt at all** leaves the question open, and the auditor keeps investigating, theft included.",
+          "text": "Grizzly Inc. shows $46,000 due, but the customer confirms $37,000 and says it mailed a $9,000 check on December 28.\n\nA receipt on January 3 makes this a timing difference, and $46,000 is correct at year-end. A receipt dated December 30 means Grizzly recorded it late, so receivables drop by $9,000. No receipt at all means the auditor keeps investigating, including possible theft.",
           "followups": [
             "What if the check arrived for a smaller amount?",
             "Where does cash stand in the cutoff error?",
@@ -749,7 +749,7 @@
       ],
       "versions": {
         "aud-external-confirmations.payment-in-transit-exception.card-plain": 1,
-        "aud-external-confirmations.payment-in-transit-exception.card-example": 1,
+        "aud-external-confirmations.payment-in-transit-exception.card-example": 2,
         "aud-external-confirmations.payment-in-transit-exception.card-matters": 1
       }
     },

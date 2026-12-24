@@ -3,33 +3,33 @@
   "hash": "618053c5be57",
   "answers": [
     {
-      "id": "MCQ-AUD-01142.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01142.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to decline to issue a compilation report on the projection. AR-C 80 does not allow a compilation report on a projection that leaves out either the identification of the hypothetical assumptions or a description of the limitations on its usefulness, and Bear's management refuses to add either one.\n\n**Issue the compilation report, since a compilation gives no assurance.** Giving no assurance does not relax the presentation requirements. These items act as gatekeepers: without them, no report may be issued at all.\n\n**Decline to issue a compilation report on the projection.** This is the answer. Users cannot understand a projection without knowing which assumption is hypothetical, here the acquisition Bear's board has not approved, and how that limits the projection's usefulness. Unless management adds both items, the CPA does not issue a report.\n\n**Issue the report with a paragraph describing the missing items.** A separate paragraph is how a compilation report discloses a departure in historical statements. For a projection, these items are required before any report can be issued, so a paragraph cannot stand in for them.\n\n**Issue the report but restrict its use to Kodiak Bank.** A projection is already for limited use, by Bear and parties negotiating directly with it, such as Kodiak Bank. Restricting the report does not supply the hypothetical assumption or the limitations users need.\n\nBear's draft does include the summary of significant assumptions, so that requirement is met. The problem is the two items a projection needs on top of it.",
+      "text": "The answer is to decline to issue a compilation report on the projection. AR-C 80 forbids it when a projection lacks identified hypothetical assumptions or a description of its limitations.\n\n**Issue the compilation report, since a compilation gives no assurance.** Giving no assurance does not relax the presentation requirements. Without them, no report may be issued.\n\n**Decline to issue a compilation report on the projection.** This is the answer. Users need to know the unapproved acquisition is hypothetical and how that limits the projection's usefulness.\n\n**Issue the report with a paragraph describing the missing items.** A paragraph in the report cannot stand in for items the presentation itself must contain.\n\n**Issue the report but restrict its use to Kodiak Bank.** A projection is already limited-use. Restriction does not supply the missing information.",
       "followups": [
         "What if only the limitations description were missing?",
         "Does a forecast need its hypothetical assumptions identified?",
         "What two statements does a projection compilation report add?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01142.mcq-concept.v1",
+      "id": "MCQ-AUD-01142.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the presentation requirements that act as gatekeepers in a compilation of prospective financial information. A compilation under AR-C 80 gives no assurance, but users still need certain information to read prospective statements sensibly, so the accountant does not issue a report on a presentation that lacks it:\n\n| Missing from the presentation | Applies to | Result |\n|---|---|---|\n| Summary of significant assumptions | Forecasts and projections | No compilation report |\n| Identification of the hypothetical assumptions | Projections | No compilation report |\n| Description of the limitations on the presentation's usefulness | Projections | No compilation report |\n\nThese are not matters a paragraph in the report can disclose, or a restriction on use can fix. Users cannot understand a projection without knowing which assumptions are hypothetical and how its usefulness is limited, so the items have to be in the presentation itself.\n\nBear's projection rests on an acquisition its board has not approved, a hypothetical assumption. The draft includes the summary of significant assumptions, but management refuses to identify the acquisition as hypothetical or to describe the limitations. Either omission alone would bar a report, and here both are missing. So the CPA declines to issue a compilation report on the projection. See [Compiling Prospective Financial Statements](/aud/attestation-and-review-engagements/attestation-engagements#compiling-prospective-financial-statements).",
+      "text": "A compilation gives no assurance, but users still need certain information. Without it, the accountant issues no report:\n\n| Missing | Applies to |\n|---|---|\n| Summary of significant assumptions | Forecasts and projections |\n| Identification of hypothetical assumptions | Projections |\n| Description of limitations on usefulness | Projections |\n\nA report paragraph or restriction cannot fix these; they belong in the presentation. Bear's management refuses the last two, so the CPA declines. See [Compiling Prospective Financial Statements](/aud/attestation-and-review-engagements/attestation-engagements#compiling-prospective-financial-statements).",
       "followups": [
         "Who may use Bear's projection once it is complete?",
         "Must the CPA be independent of Bear to compile it?",
         "How is a projection different from a forecast?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01142.mcq-explain-choices": 1,
-    "MCQ-AUD-01142.mcq-concept": 1,
+    "MCQ-AUD-01142.mcq-explain-choices": 2,
+    "MCQ-AUD-01142.mcq-concept": 2,
     "MCQ-AUD-01142.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "bf47463c6169",
   "answers": [
     {
-      "id": "MCQ-AUD-01046.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01046.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to identify the revenue misstatement individually and give the others' count and total. The communication to those charged with governance identifies material uncorrected misstatements individually, and when there are many individually immaterial ones, the auditor may give their number and overall monetary effect instead of the details of each.\n\n**Report all 26 misstatements as one total overstatement of $400,000.** This folds a material misstatement into a total: $340,000 + $60,000 = $400,000. The $340,000 revenue overstatement exceeds the $300,000 materiality, and a material misstatement is never summarized with the small ones. It must be identified on its own.\n\n**Identify the revenue misstatement individually and give the others' count and total.** This is the answer. The $340,000 overstatement is described individually, with the effect it may have on the opinion. The 25 smaller items may be reported as one group: 25 misstatements overstating pretax income by $60,000. The auditor also asks that all of them be corrected.\n\n**Report the revenue misstatement alone, because the other misstatements are immaterial.** Uncorrected misstatements are communicated whether or not they are material; only clearly trivial ones drop out, and each of the 25 is above that threshold. They may be summarized, but not left out.\n\n**Leave out any request for correction, because management has already declined.** The auditor asks those charged with governance that the uncorrected misstatements be corrected even though management has declined. The board oversees management and may direct it to make the corrections.",
+      "text": "The answer is to identify the revenue misstatement individually and give the others' count and total. Material uncorrected misstatements are identified individually, while many immaterial ones may be summarized by number and total effect.\n\n**Report all 26 misstatements as one total overstatement of $400,000.** This buries a material item. The $340,000 exceeds the $300,000 materiality and must be identified on its own.\n\n**Identify the revenue misstatement individually and give the others' count and total.** This is the answer. The 25 smaller items may be reported as one group totaling $60,000, and the auditor asks that all be corrected.\n\n**Report the revenue misstatement alone, because the other misstatements are immaterial.** Only clearly trivial items drop out, and these 25 are above that level.\n\n**Leave out any request for correction, because management has already declined.** The auditor still asks those charged with governance for correction, since the board oversees management.",
       "followups": [
         "What must the auditor say about the effect on the opinion?",
         "Are prior-period uncorrected misstatements part of this communication?",
         "Does this communication have to be in writing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01046.mcq-concept.v1",
+      "id": "MCQ-AUD-01046.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what the auditor tells those charged with governance about uncorrected misstatements.\n\nUncorrected misstatements do not stop with management. The auditor communicates them to those charged with governance too, because the board oversees financial reporting and can push management to fix what management refused to fix. The communication has three required parts:\n\n- **The misstatements**, together with the effect they may have, individually or in the aggregate, on the opinion in the auditor's report.\n- **A request that they be corrected**, made even though management has already declined.\n- **The effect of uncorrected misstatements related to prior periods** on the relevant accounts and disclosures and on the statements as a whole.\n\nMaterial uncorrected misstatements are identified **individually**. For small items there is a shortcut: when there are a large number of individually immaterial uncorrected misstatements, the auditor may communicate their **number and overall monetary effect** rather than the details of each. A material misstatement is never folded into such a total.\n\nPolar's case sorts cleanly:\n\n| Item | Material? | How communicated |\n|---|---|---|\n| Revenue overstatement, $340,000 | Yes, above $300,000 | Individually, with its effect on the opinion |\n| 25 smaller misstatements, $60,000 in total | No, individually immaterial | By count and total |\n\nSo the auditor describes the revenue misstatement on its own, reports the other 25 as a group, and asks that all of them be corrected. See [Communicating Uncorrected Misstatements](/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#communicating-uncorrected-misstatements).",
+      "text": "The board can push management to fix what management refused to fix. So the communication to those charged with governance includes:\n\n- **The misstatements**, together with the effect they may have, individually or in the aggregate, on the opinion in the auditor's report.\n- **A request that they be corrected**, made even though management has already declined.\n- **The effect of uncorrected misstatements related to prior periods** on the relevant accounts and disclosures and on the statements as a whole.\n\nMaterial items are identified **individually**. Many individually immaterial ones may be reported by their **number and overall monetary effect**.\n\nSo the $340,000 revenue overstatement, above the $300,000 materiality, is described on its own, and the other 25 are reported as a group. See [Communicating Uncorrected Misstatements](/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#communicating-uncorrected-misstatements).",
       "followups": [
         "Why ask the board to correct what management declined?",
         "What if there were only three small misstatements?",
         "Does the clearly trivial threshold apply to this communication?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01046.mcq-explain-choices": 1,
-    "MCQ-AUD-01046.mcq-concept": 1,
+    "MCQ-AUD-01046.mcq-explain-choices": 2,
+    "MCQ-AUD-01046.mcq-concept": 2,
     "MCQ-AUD-01046.mcq-remember": 1
   }
 }

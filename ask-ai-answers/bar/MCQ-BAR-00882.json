@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00882.mcq-steps.v1",
+      "id": "MCQ-BAR-00882.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Lay out the obligation.** A $900,000 settlement agreed in November, Year 2, payable $300,000 in December, Year 2, and $300,000 on June 30 of Year 3 and of Year 4.\n2. **General fund, modified accrual.** Claims and judgments are expenditures only as they mature. At December 31, Year 2, only the December installment had come due: $300,000.\n3. **Governmental activities, full accrual.** The county incurred the whole obligation in Year 2: an expense of $900,000, with an unpaid liability of $900,000 - $300,000 = $600,000 at year-end.\n4. **Answer in the order asked.** General fund, then governmental activities: $300,000; $900,000.\n\nOn the exam, when a question asks for a fund amount and a government-wide amount together, work each basis on its own. A choice with the same number twice usually applies one basis to both.",
+      "text": "1. **General fund (modified accrual).** Only the December installment had matured: $300,000.\n2. **Governmental activities (full accrual).** The county incurred the whole obligation in Year 2: $900,000 expense, with $900,000 - $300,000 = $600,000 still owed.\n3. **Answer in the order asked.** **$300,000; $900,000**.",
       "followups": [
         "How is the $600,000 split between current and noncurrent?",
         "What if the whole $900,000 were due in December?",
         "What fund liability does the general fund report at year-end?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00882.mcq-explain-choices": 1,
     "MCQ-BAR-00882.mcq-concept": 1,
-    "MCQ-BAR-00882.mcq-steps": 1
+    "MCQ-BAR-00882.mcq-steps": 2
   }
 }

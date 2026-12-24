@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00447.mcq-concept.v1",
+      "id": "MCQ-BAR-00447.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests relevant costs in a make-or-buy decision, including the opportunity cost of the space the part uses.\n\nThe idea: only costs and benefits that differ between the alternatives matter. Allocated fixed overhead looks like a cost of making the part, but if it continues whether Grizzly makes the part or not, dropping the part saves none of it. The space, on the other hand, looks free because Grizzly already has it, but making the part there gives up rent another company would pay.\n\nThe rule: compare the relevant costs of each alternative, counting any benefit given up as an opportunity cost.\n\n| | Make | Buy |\n|---|---:|---:|\n| Variable cost (20,000 × $12) | $240,000 | |\n| Purchase price (20,000 × $15) | | $300,000 |\n| Rent from the freed space | | (40,000) |\n| Allocated fixed overhead ($100,000, continues) | Not relevant | Not relevant |\n| Net relevant cost | $240,000 | $260,000 |\n\nBuying costs $20,000 a year more than making, which is why the answer is a $20,000 disadvantage. Counting the rent as a cost of making instead gives the same result: $240,000 + $40,000 = $280,000 to make against $300,000 to buy. Either way, the chapter's point holds: make-or-buy decisions turn on the other uses of the factory space. See [Opportunity Cost](/bar/business-analysis-prospective/economic-and-market-influences#opportunity-cost).",
+      "text": "In a make-or-buy decision, count only what **differs** between the choices.\n\n- **Allocated fixed overhead** that continues either way is irrelevant.\n- **The space** is not free. Using it to make the part gives up rent, an opportunity cost.\n\nSo compare the variable cost of making with the purchase price less the rent earned. Adding the rent to the cost of making instead gives the same result. See [Opportunity Cost](/bar/business-analysis-prospective/economic-and-market-influences#opportunity-cost).",
       "followups": [
         "Why is allocated overhead irrelevant if it continues?",
         "When would buying the part be the better choice?",
         "How is this like a special order at full capacity?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00447.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00447.mcq-explain-choices": 1,
-    "MCQ-BAR-00447.mcq-concept": 1,
+    "MCQ-BAR-00447.mcq-concept": 2,
     "MCQ-BAR-00447.mcq-steps": 1
   }
 }

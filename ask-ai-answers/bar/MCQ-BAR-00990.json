@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00990.mcq-concept.v1",
+      "id": "MCQ-BAR-00990.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the final-to-actual variance works for revenues, which runs the opposite way from expenditures.\n\nThe idea: for revenues, more is better. A government that collects more than it expected has more to spend, so actual revenue above the budget is favorable. For expenditures it is the reverse: spending below the budget is favorable.\n\nThe rule: in the final-to-actual column, a revenue variance is favorable when actual revenue exceeds the final budget, and an expenditure variance is favorable when actual spending is less than the final budget. GASB's own illustrations label the columns \"over (under)\" instead; either labeling works if it is applied consistently. The total variance is the net of the line variances.\n\n| Revenue | Final budget | Actual | Variance |\n|---|---:|---:|---:|\n| Property taxes | $6,000,000 | $6,180,000 | $180,000 |\n| Sales taxes | 2,500,000 | 2,440,000 | (60,000) |\n| Licenses and permits | 400,000 | 430,000 | 30,000 |\n| Total | $8,900,000 | $9,050,000 | $150,000 |\n\nPositive amounts are favorable and the amount in parentheses is unfavorable. The $200,000 increase in the sales tax estimate is a change in the budget, so it belongs in the original-to-final column, not the final-to-actual column. The answer is $150,000 favorable. See [Example Budgetary Comparison Schedule](/bar/governmental-financial-statements/budgetary-comparison-reporting#example-budgetary-comparison-schedule).",
+      "text": "For revenues, more than budgeted is favorable. For expenditures, it is the reverse: less than budgeted is favorable.\n\nThe final-to-actual column compares actual amounts with the final budget, and the total variance is the net of the line variances. GASB's illustrations label the columns \"over (under)\" rather than favorable or unfavorable, which works if applied consistently.\n\nThe $200,000 increase in the sales tax estimate is a budget change, so it goes in the original-to-final column. See [Example Budgetary Comparison Schedule](/bar/governmental-financial-statements/budgetary-comparison-reporting#example-budgetary-comparison-schedule).",
       "followups": [
         "How are expenditure variances labeled in the same schedule?",
         "What if actual sales taxes had been $2,560,000?",
         "Does the actual revenue column use the GAAP basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00990.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00990.mcq-explain-choices": 1,
-    "MCQ-BAR-00990.mcq-concept": 1,
+    "MCQ-BAR-00990.mcq-concept": 2,
     "MCQ-BAR-00990.mcq-steps": 1
   }
 }

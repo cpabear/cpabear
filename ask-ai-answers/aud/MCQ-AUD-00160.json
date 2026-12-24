@@ -3,33 +3,33 @@
   "hash": "96f49de15a81",
   "answers": [
     {
-      "id": "MCQ-AUD-00160.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00160.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is evaluate the basis for the team's independence conclusion. An engagement quality review is an objective evaluation of the team's significant judgments and the conclusions it reached, and independence is one of the conclusions the reviewer evaluates.\n\n**Reperform a sample of the team's tests of inventory pricing.** The review is an evaluation, not a second audit. The reviewer reviews selected workpapers related to significant judgments but is not expected to reperform audit procedures.\n\n**Select the customer balances the team will confirm.** Designing and performing procedures is the engagement team's work. A reviewer who chose the confirmation sample would later be evaluating his or her own decisions, and the objectivity that makes the review worth having would be lost.\n\n**Evaluate the basis for the team's independence conclusion.** This is the answer. Along with it, the reviewer discusses significant matters and judgments with the engagement partner and team, reviews selected workpapers related to those judgments, considers whether difficult or contentious matters were properly consulted on, and reads the financial statements and the proposed report.\n\n**Cosign the auditor's report with the engagement partner.** The reviewer does not sign the auditor's report. Under AS 1220, which governs Grizzly's audit, the reviewer provides concurring approval of issuance, and the firm may not let Grizzly use the report until the reviewer does.\n\nThe facts that the reviewer comes from another office and has never worked on the engagement support objectivity, but they do not change what the reviewer does.",
+      "text": "The answer is evaluate the basis for the team's independence conclusion. The review is an objective evaluation of the team's significant judgments and conclusions.\n\n**Reperform a sample of the team's tests of inventory pricing.** The reviewer evaluates. The review is not a second audit.\n\n**Select the customer balances the team will confirm.** That is the team's work. The reviewer would later be judging their own choice.\n\n**Evaluate the basis for the team's independence conclusion.** This is the answer.\n\n**Cosign the auditor's report with the engagement partner.** The reviewer does not sign. Under AS 1220, they give concurring approval of issuance.",
       "followups": [
         "Why must the reviewer stay outside the engagement team?",
         "What if the reviewer finds the firm isn't independent?",
         "Can a partner from outside the firm be the reviewer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00160.mcq-concept.v1",
+      "id": "MCQ-AUD-00160.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what an engagement quality reviewer does, and the line between evaluating the work and doing it.\n\nThe idea: the reviewer is an objective second look at the judgments that matter most, someone outside the engagement team who asks whether its significant judgments and conclusions hold up. If the reviewer starts designing or performing procedures, the review turns into self-review, and its value is gone.\n\nThe reviewer:\n\n- discusses significant matters and judgments with the engagement partner and the team;\n- reviews selected workpapers related to those judgments;\n- considers whether difficult or contentious matters were properly consulted on;\n- evaluates the basis for the team's conclusions on independence; and\n- reads the financial statements and the proposed report.\n\nThe reviewer is not expected to reperform audit procedures and does not sign the auditor's report. For Grizzly, an issuer, AS 1220 has the reviewer give concurring approval of issuance, and only if the reviewer is not aware of a significant engagement deficiency. One such deficiency is that the firm is not independent of the client, so the independence conclusion bears directly on that approval.\n\nApplied here, reperforming inventory tests and choosing which customer balances to confirm are the team's work, and cosigning the report is not the reviewer's role. Evaluating the basis for the team's independence conclusion is on the list, so it is the answer. See [What the Reviewer Does](/aud/ethics-professional-responsibilities-and-general-principles/quality-management#what-the-reviewer-does).",
+      "text": "The reviewer is an objective second look, from outside the team, at the judgments that matter most. Doing procedures would turn the review into self-review.\n\nThe reviewer:\n\n- discusses significant matters and judgments with the partner and team;\n- reviews selected workpapers about those judgments;\n- considers whether difficult matters were properly consulted on;\n- **evaluates the basis for the independence conclusions**; and\n- reads the financial statements and proposed report.\n\nThe reviewer does not reperform procedures or sign the report. For an issuer, AS 1220 requires concurring approval of issuance. See [What the Reviewer Does](/aud/ethics-professional-responsibilities-and-general-principles/quality-management#what-the-reviewer-does).",
       "followups": [
         "What other significant engagement deficiencies block concurring approval?",
         "Does the AICPA's review cover the same matters?",
         "When must the review of an issuer audit be finished?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00160.mcq-explain-choices": 1,
-    "MCQ-AUD-00160.mcq-concept": 1,
+    "MCQ-AUD-00160.mcq-explain-choices": 2,
+    "MCQ-AUD-00160.mcq-concept": 2,
     "MCQ-AUD-00160.mcq-remember": 1
   }
 }

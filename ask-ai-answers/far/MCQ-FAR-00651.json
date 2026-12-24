@@ -3,16 +3,16 @@
   "hash": "25adf6ae2283",
   "answers": [
     {
-      "id": "MCQ-FAR-00651.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00651.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $885,000. The indirect method starts from consolidated net income, including the noncontrolling interest's share, adds back depreciation, and subtracts the increase in receivables: $800,000 + $120,000 - $35,000 = $885,000.\n\n**$840,000.** This starts from the net income attributable to Bear: $800,000 - $45,000 = $755,000, then $755,000 + $120,000 - $35,000 = $840,000. All of Polar's operating cash flows are the group's, so the reconciliation starts from consolidated net income.\n\n**$885,000.** This is the answer. Consolidated net income of $800,000, plus $120,000 of depreciation, a noncash expense, less the $35,000 increase in receivables, which is income not yet collected in cash.\n\n**$930,000.** This adds back the noncontrolling interest's $45,000 share of income as if it were a noncash expense: $885,000 + $45,000. It is not an expense at all. It is an allocation of consolidated net income, which already includes it, so it is neither deducted nor added back.\n\n**$955,000.** This adds the $35,000 increase in receivables instead of subtracting it: $800,000 + $120,000 + $35,000. Sales made on credit and not yet collected raised income without raising cash, so an increase in receivables is subtracted.\n\nTwo facts are there to distract. The $30,000 of dividends Polar paid to its noncontrolling shareholders is a financing outflow, not an operating one. The 70% ownership does not enter operating cash flows at all.",
+      "text": "The answer is $885,000. The indirect method starts from consolidated net income, adds back depreciation, and subtracts the increase in receivables.\n\n**$840,000.** This starts from Bear's share of income, $755,000. All of Polar's operating cash flows are the group's, so start from consolidated net income.\n\n**$885,000.** This is the answer: $800,000 + $120,000 - $35,000 = $885,000.\n\n**$930,000.** This adds back the noncontrolling interest's $45,000 share. It is not an expense, so there is nothing to add back.\n\n**$955,000.** This adds the receivables increase. Sales not yet collected raised income without raising cash, so it is subtracted.",
       "followups": [
         "Where are dividends to noncontrolling shareholders reported?",
         "Why isn't the noncontrolling interest's share an expense?",
         "What if receivables had decreased by $35,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00651.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-00651.mcq-explain-choices": 1,
+    "MCQ-FAR-00651.mcq-explain-choices": 2,
     "MCQ-FAR-00651.mcq-concept": 1,
     "MCQ-FAR-00651.mcq-steps": 1
   }

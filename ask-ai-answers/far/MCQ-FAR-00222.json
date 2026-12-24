@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00222.mcq-concept.v1",
+      "id": "MCQ-FAR-00222.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the conventional retail inventory method. A retailer knows the retail price of everything on hand, so it can find ending inventory at retail and convert it to cost with a cost-to-retail ratio that reflects how its goods are priced.\n\nThe rule: ending inventory at cost = ending inventory at retail × (goods available at cost ÷ goods available at retail). The conventional method builds the denominator with net markups but without net markdowns. A larger denominator gives a lower ratio and a lower, more conservative ending inventory, which approximates lower of cost or market. Including the markdowns too would give an average cost result instead. Freight-in goes in the cost column only.\n\n| | Cost | Retail |\n|---|---:|---:|\n| Beginning inventory | $36,000 | $60,000 |\n| Purchases | 154,000 | 240,000 |\n| Freight-in | 2,000 | |\n| Net markups | | 20,000 |\n| Goods available before markdowns | $192,000 | $320,000 |\n| Net markdowns | | (12,000) |\n| Net sales | | (248,000) |\n| Ending inventory at retail | | $60,000 |\n\nThe ratio is $192,000 ÷ $320,000 = 60%, and ending inventory at cost is $60,000 × 60% = $36,000. See [Retail Inventory Method](/far/assets/inventory#retail-inventory-method).",
+      "text": "The retail method finds ending inventory at retail, then converts it to cost with a cost-to-retail ratio:\n\ngoods available at cost ÷ goods available at retail\n\nThe **conventional** version includes net markups but not net markdowns in the ratio. That gives a lower ratio and approximates lower of cost or market. Markdowns still reduce ending inventory at retail. Freight-in goes in the cost column only. See [Retail Inventory Method](/far/assets/inventory#retail-inventory-method).",
       "followups": [
         "Why does leaving out markdowns approximate lower of cost or market?",
         "Can the retail method be used in annual statements?",
         "Which measurement rule applies to retail method inventory?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00222.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00222.mcq-explain-choices": 1,
-    "MCQ-FAR-00222.mcq-concept": 1,
+    "MCQ-FAR-00222.mcq-concept": 2,
     "MCQ-FAR-00222.mcq-steps": 1
   }
 }

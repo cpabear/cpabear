@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01560.mcq-concept.v1",
+      "id": "MCQ-BAR-01560.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests how a primary beneficiary first consolidates a VIE, and the difference between a VIE that is a business and one that is not.\n\nThe idea: becoming the primary beneficiary of a VIE is like gaining control of a subsidiary, so the first consolidation looks like an acquisition. Everything starts at fair value. What happens to any excess of the price plus the noncontrolling interest over the identifiable net assets depends on whether the VIE is a business.\n\nThe rule:\n\n- **A VIE that is a business:** apply the acquisition method. Measure the identifiable assets, liabilities, and noncontrolling interest at fair value, and recognize the excess as **goodwill**.\n- **A VIE that is not a business:** measure the same items at fair value, but recognize **no goodwill**; the difference is a gain or loss.\n\nEither way, the primary beneficiary consolidates all of the VIE's assets and liabilities, not a percentage of them, and presents the other parties' equity as a noncontrolling interest.\n\nApplied to Cub: identifiable net assets at fair value are $5,000,000 - $3,900,000 = $1,100,000. Grizzly paid $300,000, and the other investors' 75% is worth $870,000, for $1,170,000 in all. Because Cub is a business, the $70,000 excess is goodwill. The $4,850,000 carrying amount plays no part.\n\nSee [The Primary Beneficiary](/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#the-primary-beneficiary).",
+      "text": "Becoming the primary beneficiary is like gaining control, so everything starts at fair value. The primary beneficiary consolidates all of the VIE and shows the other parties' equity as a noncontrolling interest.\n\n- **A VIE that is a business:** apply the acquisition method and record any excess of the price plus the noncontrolling interest over identifiable net assets as **goodwill**.\n- **A VIE that is not a business:** record **no goodwill**; the difference is a gain or loss.\n\nCub is a business, so the excess is goodwill. See [The Primary Beneficiary](/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#the-primary-beneficiary).",
       "followups": [
         "What makes Grizzly the primary beneficiary here?",
         "Can more than one party be Cub's primary beneficiary?",
         "What do the other variable interest holders in Cub report?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01560.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01560.mcq-explain-choices": 1,
-    "MCQ-BAR-01560.mcq-concept": 1,
+    "MCQ-BAR-01560.mcq-concept": 2,
     "MCQ-BAR-01560.mcq-steps": 1
   }
 }

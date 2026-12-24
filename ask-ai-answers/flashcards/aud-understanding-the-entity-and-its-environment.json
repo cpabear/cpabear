@@ -159,9 +159,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-understanding-the-entity-and-its-environment.price-rise-and-revenue.card-steps.v1",
+          "id": "aud-understanding-the-entity-and-its-environment.price-rise-and-revenue.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Find the drop in units.** Elasticity of 2 means that buyers react twice as strongly as the price moves: 2 × 10% = 20% fewer units.\n2. **Turn both changes into multipliers.** The price is 1 + 0.10 = 1.10 of the old one. Units are 1 - 0.20 = 0.80 of the old number.\n3. **Multiply them,** because revenue is price times units: 1.10 × 0.80 = 0.88.\n4. **Read the result.** Revenue is 88% of what it was, so it falls 1 - 0.88 = **12%**.\n\nThe usual slip is to add the two percentages, 10% - 20% = -10%. The higher price is earned only on the units that are left, so the two changes have to be multiplied.",
+          "text": "1. **Units:** elasticity 2 × 10% price rise = 20% fewer units.\n2. **Multipliers:** price is 1.10 of before, units 0.80.\n3. **Revenue:** 1.10 × 0.80 = 0.88, so it falls **12%**.\n\nDo not just add +10% and -20%. The higher price applies only to the units still sold.",
           "followups": [
             "What if elasticity were 0.5 instead?",
             "How does this look with actual dollar amounts?",
@@ -185,7 +185,7 @@
       ],
       "versions": {
         "aud-understanding-the-entity-and-its-environment.price-rise-and-revenue.card-plain": 1,
-        "aud-understanding-the-entity-and-its-environment.price-rise-and-revenue.card-steps": 1,
+        "aud-understanding-the-entity-and-its-environment.price-rise-and-revenue.card-steps": 2,
         "aud-understanding-the-entity-and-its-environment.price-rise-and-revenue.card-matters": 1
       }
     },
@@ -206,9 +206,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-understanding-the-entity-and-its-environment.price-elasticity-computation.card-steps.v1",
+          "id": "aud-understanding-the-entity-and-its-environment.price-elasticity-computation.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Divide the reaction by its cause.** Quantity goes on top and price on the bottom: 10% ÷ 20% = **0.5** in absolute value.\n2. **Compare it with 1.** Since 0.5 is less than 1, buyers reacted by less than the price moved, and demand is **inelastic**.\n3. **Find the effect on revenue.** The price is 1.20 of the old one and units are 0.90 of the old number: 1.20 × 0.90 = 1.08. Revenue **rises 8%**.\n\nThe common slip is to turn the fraction over: 20% ÷ 10% = 2, which would call the product elastic. The buyers' response always goes on top. As a check, an elastic product could not have brought in more money after a price increase.",
+          "text": "1. **Elasticity:** quantity change over price change: 10% ÷ 20% = **0.5**.\n2. **Classify:** below 1, so demand is **inelastic**.\n3. **Revenue:** new price times new units, 1.20 × 0.90 = 1.08, so revenue **rises 8%**.\n\nKeep quantity on top. Flipping it gives 2 and wrongly calls demand elastic.",
           "followups": [
             "What if units had fallen 25% instead?",
             "Why not just subtract 10% from 20%?",
@@ -232,7 +232,7 @@
       ],
       "versions": {
         "aud-understanding-the-entity-and-its-environment.price-elasticity-computation.card-plain": 1,
-        "aud-understanding-the-entity-and-its-environment.price-elasticity-computation.card-steps": 1,
+        "aud-understanding-the-entity-and-its-environment.price-elasticity-computation.card-steps": 2,
         "aud-understanding-the-entity-and-its-environment.price-elasticity-computation.card-matters": 1
       }
     },
@@ -629,9 +629,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-understanding-the-entity-and-its-environment.income-elasticity-computation.card-steps.v1",
+          "id": "aud-understanding-the-entity-and-its-environment.income-elasticity-computation.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Read the elasticity.** It is the percentage change in units for each 1% change in income, so 1.5 means that units move one and a half times as far as income does.\n2. **Multiply by the change in income.** Income is expected to fall 6%: 1.5 × 6% = **9%**.\n3. **Set the direction.** The figure is positive, so units move the same way as income. Income falls, and so do unit sales, by about 9%.\n\nThe slip to avoid is dividing, 6% ÷ 1.5 = 4%, which would make a sensitive product look steady. The result is also about units. If the company has to cut its price as well, revenue would fall by more than 9%.",
+          "text": "1. **Elasticity** shows the percentage change in units for each 1% change in income.\n2. **Multiply:** 1.5 × 6% = **9%**.\n3. **Direction:** it is positive, so falling income means falling unit sales, about 9%.\n\nDo not divide 6% by 1.5. This is units only; price cuts would lower revenue further.",
           "followups": [
             "What if the elasticity were negative?",
             "How would a price cut change the estimate?",
@@ -655,7 +655,7 @@
       ],
       "versions": {
         "aud-understanding-the-entity-and-its-environment.income-elasticity-computation.card-plain": 1,
-        "aud-understanding-the-entity-and-its-environment.income-elasticity-computation.card-steps": 1,
+        "aud-understanding-the-entity-and-its-environment.income-elasticity-computation.card-steps": 2,
         "aud-understanding-the-entity-and-its-environment.income-elasticity-computation.card-matters": 1
       }
     },

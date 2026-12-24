@@ -3,16 +3,16 @@
   "hash": "5b19e06c1ed5",
   "answers": [
     {
-      "id": "MCQ-BAR-01485.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-01485.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $510,000. Under ASC 985-20, every cost incurred to establish technological feasibility is research and development, and a company without a detailed program design reaches feasibility only with a tested working model.\n\n**$250,000.** This expenses the payroll product's $180,000 and the budgeting product's $70,000 of design and planning, but capitalizes the $260,000 of budgeting coding because management had committed to funding it. A funding commitment starts capitalization for internal-use software under ASC 350-40. Software to be sold waits for technological feasibility, and the budgeting product has no working model yet.\n\n**$330,000.** This expenses all of the budgeting product's costs but capitalizes the $180,000 of coding and testing that produced the payroll product's working model. That work is how the payroll product established technological feasibility, so it is research and development.\n\n**$510,000.** This is the answer: $180,000 for the payroll product's working model plus $70,000 + $260,000 for the budgeting product, which never reached feasibility in Year 1.\n\n**$750,000.** This also expenses the $240,000 of payroll coding and testing from April through July, as if capitalization waited for general release. General release is when capitalization stops. Costs between technological feasibility on March 31 and release on August 1 are capitalized.\n\nThe $50,000 of customer support after release is expensed too, but as a support cost, not research and development.\n\n| Cost | Treatment |\n|---|---|\n| Payroll working model, $180,000 | Research and development |\n| Payroll coding after the model, $240,000 | Capitalized |\n| Payroll customer support, $50,000 | Expensed, not research and development |\n| Budgeting design and planning, $70,000 | Research and development |\n| Budgeting coding, $260,000 | Research and development |",
+      "text": "The answer is $510,000. Costs before technological feasibility are research and development, and without a detailed design, feasibility needs a tested working model.\n\n**$250,000.** This capitalizes the budgeting coding because funding was committed. A funding commitment matters only for internal-use software.\n\n**$330,000.** This leaves out the $180,000 spent building the payroll working model. That work is how feasibility was established, so it is research and development.\n\n**$510,000.** This is the answer: $180,000 for payroll plus $70,000 and $260,000 for budgeting.\n\n**$750,000.** This adds the $240,000 of payroll coding after feasibility. That is capitalized.",
       "followups": [
         "When will Bear start capitalizing the budgeting product's costs?",
         "What if Bear used detailed program designs instead?",
         "When does amortization of the payroll product begin?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01485.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01485.mcq-explain-choices": 1,
+    "MCQ-BAR-01485.mcq-explain-choices": 2,
     "MCQ-BAR-01485.mcq-concept": 1,
     "MCQ-BAR-01485.mcq-steps": 1
   }

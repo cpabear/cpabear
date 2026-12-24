@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00435.mcq-concept.v1",
+      "id": "MCQ-ISC-00435.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how to tell social engineering attacks apart. Social engineering manipulates people rather than technology, and the chapter's attacks differ mainly in two ways: the medium the attack uses and who it targets.\n\n| Attack | Medium | Target |\n|---|---|---|\n| Phishing | Email | Many people at once |\n| Spear phishing | Email | A particular person or organization |\n| Whaling | Email | Senior executives |\n| Business email compromise | Email | Staff who send money or change payment details |\n| Vishing | Phone call | Whoever answers |\n| Smishing | Text message | Whoever reads it |\n\nSo the first question in any scenario is how the attacker reached the victim. A voice call narrows the field to vishing, or to deepfake impersonation if the voice is an AI-generated copy of someone the victim knows.\n\nThe Kingfisher clerk received a telephone call from a man claiming to work in the bank's fraud department, who asked for the online banking password to stop a supposed fraudulent transfer. A phone call that impersonates a trusted party to extract information is vishing.\n\nBecause social engineering targets people, technical controls cannot fully stop it. The chapter's key control is security awareness training together with procedures, here the rule to hang up and call the bank back at a number already on file. See [Social Engineering](/isc/security/threats-and-attacks#social-engineering).",
+      "text": "Social engineering manipulates people rather than technology. The attacks differ mainly in how they reach the victim and whom they target.\n\n| Attack | Medium | Target |\n|---|---|---|\n| Phishing | Email | Many people at once |\n| Spear phishing | Email | A particular person or organization |\n| Whaling | Email | Senior executives |\n| Business email compromise | Email | Staff who send money or change payment details |\n| Vishing | Phone call | Whoever answers |\n| Smishing | Text message | Whoever reads it |\n\nThe clerk's caller posed as the bank and asked for a password by phone, so it is vishing.\n\nTechnology cannot fully stop it. Training and procedures help, such as hanging up and calling the bank back at a number already on file.\n\nSee [Social Engineering](/isc/security/threats-and-attacks#social-engineering).",
       "followups": [
         "How is baiting different from the other social engineering attacks?",
         "Would this call also count as pretexting?",
         "Why can't technical controls fully stop social engineering?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-ISC-00435.mcq-explain-choices": 1,
-    "MCQ-ISC-00435.mcq-concept": 1,
+    "MCQ-ISC-00435.mcq-concept": 2,
     "MCQ-ISC-00435.mcq-remember": 1
   }
 }

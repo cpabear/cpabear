@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-01129.mcq-concept.v1",
+      "id": "MCQ-AUD-01129.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests a requirement that belongs to the contractual basis: significant interpretations of the contract.\n\nA contractual basis follows the financial reporting provisions of an agreement, and an agreement cannot settle every question in advance. When a provision is silent or unclear, management has to decide how to apply it, and that decision can change the figures the other party relies on. So AU-C 800 links two steps:\n\n- **At acceptance**, the auditor obtains an understanding of any significant interpretations of the contract that management made in preparing the statements.\n- **In evaluating the statements**, the auditor evaluates whether they describe those interpretations.\n\nThese sit alongside the usual requirements: a description of the basis and how it differs from GAAP, not quantified, and, in the report, a description of the statements' purpose and a restricted-use alert.\n\nPolar's loan agreement defines net earnings but does not say whether a gain from an insurance recovery belongs in it. Management excluded the $400,000 gain. That is a significant interpretation, especially because First National Bank uses net earnings to test a covenant. The auditor expects a note describing how management interpreted the definition. The statements stay measured under the agreement, not GAAP, and nothing requires the bank's written approval. See [Acceptance and Performing the Audit](/aud/completing-the-audit-and-reporting/special-purpose-frameworks#acceptance-and-performing-the-audit).",
+      "text": "An agreement cannot answer every question. When a provision is silent or unclear, management must interpret it, and that can change the figures the other party relies on.\n\nSo for a contractual basis:\n\n- at acceptance, the auditor learns of significant interpretations management made; and\n- in evaluating the statements, the auditor checks that they describe them.\n\nThe statements stay measured under the agreement, not GAAP, and no written approval from the other party is needed.\n\nExcluding the $400,000 insurance gain from net earnings, which the bank uses to test a covenant, is such an interpretation, so a note should describe it. See [Acceptance and Performing the Audit](/aud/completing-the-audit-and-reporting/special-purpose-frameworks#acceptance-and-performing-the-audit).",
       "followups": [
         "When does the auditor first learn of these interpretations?",
         "Does a regulatory basis carry the same interpretation rule?",
         "Does the report describe the purpose of these statements?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-01129.mcq-explain-choices": 1,
-    "MCQ-AUD-01129.mcq-concept": 1,
+    "MCQ-AUD-01129.mcq-concept": 2,
     "MCQ-AUD-01129.mcq-remember": 1
   }
 }

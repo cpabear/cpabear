@@ -3,16 +3,16 @@
   "hash": "d619a32752c1",
   "answers": [
     {
-      "id": "MCQ-TCP-00840.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00840.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $6,900. A personal casualty loss is deductible only if it comes from a declared disaster, and then only after a $100 floor per casualty and a reduction of 10% of AGI.\n\n**$6,900.** This is the answer. The flood loss is the $25,000 drop in value (less than the $200,000 basis) minus the $10,000 insurance payment: $15,000. Subtract the $100 floor to get $14,900, then 10% of AGI, $8,000, to get $6,900.\n\n**$7,000.** This leaves out the $100 floor: $15,000 - $8,000 = $7,000. The floor comes off each casualty loss before the 10% of AGI reduction.\n\n**$9,800.** This also counts the car accident: ($15,000 - $100) + ($3,000 - $100) - $8,000 = $9,800. The accident was not part of a declared disaster, and a loss outside a disaster is deductible only against casualty gains. Alex has none, so the car loss is not deductible.\n\n**$14,900.** This subtracts the $100 floor but stops there. The loss is deductible only to the extent it exceeds 10% of AGI, so $8,000 more comes off.\n\n| Step | Amount |\n|---|---|\n| Decline in value | $25,000 |\n| Less insurance | (10,000) |\n| Loss | 15,000 |\n| Less $100 floor | (100) |\n| Less 10% of $80,000 AGI | (8,000) |\n| Deduction | $6,900 |\n\nStarting in 2026, losses from state-declared disasters qualify too, under the same floors.",
+      "text": "The answer is $6,900. A personal casualty loss is deductible only if it comes from a declared disaster, after a $100 floor per casualty and then a reduction of 10% of AGI.\n\n**$6,900.** This is the answer. The flood loss is the $25,000 drop in value (under the $200,000 basis) minus $10,000 of insurance: $15,000. Subtract the $100 floor and 10% of AGI, $8,000, to get $6,900.\n\n**$7,000.** This leaves out the $100 floor: $15,000 - $8,000 = $7,000.\n\n**$9,800.** This adds the car accident. After each $100 floor, the flood is $14,900 and the car is $2,900, less $8,000 of AGI reduction. The accident was not a declared disaster, so it can only offset casualty gains, and Alex has none.\n\n**$14,900.** This stops after the $100 floor: $15,000 - $100 = $14,900. The $8,000, which is 10% of AGI, must also come off.",
       "followups": [
         "Would a state-declared disaster loss be deductible in 2026?",
         "What if insurance had paid the full $25,000?",
         "Is the casualty loss an itemized deduction?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00840.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00840.mcq-explain-choices": 1,
+    "MCQ-TCP-00840.mcq-explain-choices": 2,
     "MCQ-TCP-00840.mcq-concept": 1,
     "MCQ-TCP-00840.mcq-steps": 1
   }

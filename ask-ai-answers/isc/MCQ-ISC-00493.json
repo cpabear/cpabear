@@ -3,33 +3,33 @@
   "hash": "589431f730ba",
   "answers": [
     {
-      "id": "MCQ-ISC-00493.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00493.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is mandatory access control. The system compares each user's clearance with each document's classification label and enforces the result centrally, and no user or owner can change labels or grant access.\n\n**Discretionary access control.** Under DAC, the owner of each resource decides who may use it. Here the owners of documents cannot grant anyone access, which is the opposite of discretionary.\n\n**Mandatory access control.** This is the answer. MAC enforces a central security policy by comparing security labels on users (clearances) with labels on data (classifications). Access is granted only when the clearance is at least as high as the label, and no one can override it. That strictness suits military, government, and other highly sensitive settings, such as a defense contractor's design documents.\n\n**Role-based access control.** RBAC attaches permissions to job roles, and users get the permissions of their roles. Here access depends on clearances and labels, not on a person's role. Two engineers in the same job could have different clearances and see different documents.\n\n**Single sign-on.** SSO is an authentication technique that lets one login reach many applications. It decides how users prove who they are, not what they may access, so it is not an authorization model at all.\n\nThe stem's key phrases are \"classification label,\" \"clearance,\" and \"neither users nor the owners of documents can change labels or give anyone else access.\" Labels plus no owner discretion is MAC.",
+      "text": "The answer is mandatory access control. The system compares each user's clearance with each document's label, and no user or owner can change labels or grant access.\n\n**Discretionary access control.** Under DAC, a resource's owner decides who may use it. Here document owners cannot grant anyone access.\n\n**Mandatory access control.** This is the answer. MAC enforces a central policy that compares clearances with data classifications, and no one can override it.\n\n**Role-based access control.** RBAC attaches permissions to job roles. Here access depends on clearances and labels, so two engineers in the same job could see different documents.\n\n**Single sign-on.** SSO lets one login reach many applications. It is an authentication technique, not an authorization model.",
       "followups": [
         "Why is MAC impractical for most businesses?",
         "Which model do most business systems use?",
         "Who sets the labels in a MAC system?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00493.mcq-concept.v1",
+      "id": "MCQ-ISC-00493.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the three authorization models the blueprint names.\n\nOnce a user is authenticated, authorization decides what that user may access and do. The models differ in who decides:\n\n| Model | How access is decided | Who sets permissions | Typical use |\n|---|---|---|---|\n| Discretionary (DAC) | The owner of each resource decides who may use it | Individual resource owners | Small, flexible environments |\n| Role-based (RBAC) | Permissions attach to job roles | Administrators, based on job functions | Most business systems |\n| Mandatory (MAC) | The system compares security labels on users (clearances) and data (classifications) | A central security policy the system enforces | Military, government, highly sensitive settings |\n\nThe chapter's decision path starts with one question: is the data highly classified? If yes, MAC. If not, many users with similar jobs point to RBAC, and otherwise DAC. DAC is the most flexible and the least controlled; MAC is the most restrictive and impractical for most businesses; RBAC sits between them.\n\nThe defense contractor's system labels each document Confidential, Secret, or Top Secret, gives each user a clearance, and grants access only when the clearance is at least as high as the label. Neither users nor document owners can change labels or share access. Labels compared by the system, with no owner discretion, is mandatory access control. Single sign-on is a distractor of a different kind: it is an authentication technique, not an authorization model. See [Authorization Models](/isc/security/mitigation#authorization-models).",
+      "text": "Authorization decides what an authenticated user may access and do. The three models differ in who decides:\n\n| Model | How access is decided | Who sets permissions | Typical use |\n|---|---|---|---|\n| Discretionary (DAC) | The owner of each resource decides who may use it | Individual resource owners | Small, flexible environments |\n| Role-based (RBAC) | Permissions attach to job roles | Administrators, based on job functions | Most business systems |\n| Mandatory (MAC) | The system compares security labels on users (clearances) and data (classifications) | A central security policy the system enforces | Military, government, highly sensitive settings |\n\nHere the system compares classification labels with clearances, and neither users nor owners can override it. That is MAC. Single sign-on is an authentication technique, not an authorization model. See [Authorization Models](/isc/security/mitigation#authorization-models).",
       "followups": [
         "How is an access control list used with these models?",
         "What makes DAC the least controlled model?",
         "Where does attribute-based access control fit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00493.mcq-explain-choices": 1,
-    "MCQ-ISC-00493.mcq-concept": 1,
+    "MCQ-ISC-00493.mcq-explain-choices": 2,
+    "MCQ-ISC-00493.mcq-concept": 2,
     "MCQ-ISC-00493.mcq-remember": 1
   }
 }

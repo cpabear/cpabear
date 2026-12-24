@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00466.mcq-concept.v1",
+      "id": "MCQ-BAR-00466.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the first limit on the relative fair value rule for goodwill: only a business takes goodwill with it.\n\nWhen a business within a reporting unit is sold, part of the unit's goodwill goes with it, allocated by relative fair values. But goodwill is included in the carrying amount of what is sold only when what is sold is a business. Assets that are not a business, such as a single warehouse or a fleet of trucks, take no goodwill, even though they belong to a reporting unit that has goodwill. The gain or loss is the price less the assets' own carrying amount, and the unit keeps all its goodwill.\n\n| What is sold | Goodwill that goes with it |\n|---|---|\n| A business integrated into the unit | A share based on relative fair values |\n| A business never integrated into the unit | The goodwill acquired with it |\n| Assets that are not a business | None |\n\nGrizzly's warehouse is a single asset, so its 10% share of the unit's fair value does not matter. The gain is $1,200,000 - $900,000 = $300,000:\n\n```journal\nDr. Cash[a] 1,200,000\nCr. Warehouse, Net of Accumulated Depreciation[a] 900,000\nCr. Gain on Sale of Warehouse[g] 300,000\n```\n\nSee [When Goodwill Does Not Follow Relative Fair Values](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#when-goodwill-does-not-follow-relative-fair-values).",
+      "text": "Part of a reporting unit's goodwill goes with a sale only when what is sold is a business. Assets that are not a business, such as a single warehouse, take none, so the gain is the price less their own carrying amount.\n\n| What is sold | Goodwill that goes with it |\n|---|---|\n| A business integrated into the unit | A share based on relative fair values |\n| A business never integrated into the unit | The goodwill acquired with it |\n| Assets that are not a business | None |\n\nThe warehouse's 10% share of fair value therefore does not matter. See [When Goodwill Does Not Follow Relative Fair Values](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#when-goodwill-does-not-follow-relative-fair-values).",
       "followups": [
         "When does a never-integrated business take its own goodwill?",
         "Is a fleet of trucks treated like the warehouse?",
         "Does the unit's goodwill still need annual testing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00466.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00466.mcq-explain-choices": 1,
-    "MCQ-BAR-00466.mcq-concept": 1,
+    "MCQ-BAR-00466.mcq-concept": 2,
     "MCQ-BAR-00466.mcq-steps": 1
   }
 }

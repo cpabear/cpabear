@@ -3,33 +3,33 @@
   "hash": "a18ec60da83d",
   "answers": [
     {
-      "id": "MCQ-AUD-00124.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00124.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is February 26, Year 2. Under AU-C 700, the report is dated no earlier than the date on which the auditor has obtained sufficient appropriate evidence, including evidence that the audit documentation has been reviewed, that all the statements, including the related notes, have been prepared, and that management has asserted its responsibility for them. The last of those conditions was met on February 26.\n\n**February 18, Year 2.** This is when fieldwork ended. Finishing fieldwork is not enough: on that date the engagement partner had not yet reviewed the documentation, the notes were unfinished, and management had not taken responsibility for the statements.\n\n**February 24, Year 2.** By this date the documentation had been reviewed, so one condition was met. But the notes were not finished and management had not yet asserted its responsibility for the statements, so the evidence for the opinion was still incomplete.\n\n**February 26, Year 2.** This is the answer. It is the first date on which all three conditions held: the partner's review was done (February 24), and management finished the notes and asserted its responsibility for the statements (February 26).\n\n**March 3, Year 2.** This is the report release date, when the firm grants Polar permission to use the report. The report may be dated earlier. The release date matters for something else: it starts the 60-day assembly period, which for this nonissuer ends on May 2, Year 2.\n\nThe question rewards finding the latest of the required events, not the first or last date in the stem.",
+      "text": "The answer is February 26, Year 2. Under AU-C 700, the report is dated no earlier than when the auditor has enough evidence, including that documentation is reviewed, all statements and notes are prepared, and management has asserted responsibility. All held by February 26.\n\n**February 18, Year 2.** Fieldwork ended, but review, notes, and management's assertion were still missing.\n\n**February 24, Year 2.** Review was done, but the notes and management's assertion were not.\n\n**February 26, Year 2.** This is the answer. It is the first date on which all three conditions held.\n\n**March 3, Year 2.** This is the report release date. It starts the 60-day assembly period, but the report can be dated earlier.",
       "followups": [
         "Who decides when the report is released?",
         "Why must the partner's review come before the report date?",
         "When must Polar's audit file be fully assembled?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00124.mcq-concept.v1",
+      "id": "MCQ-AUD-00124.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the auditor's report is dated, and how that date differs from the release date that starts assembly. In plain English, the report date is a promise that, as of that day, the auditor had everything it needed to support the opinion, so it cannot come before the last piece is in place.\n\nUnder AU-C 700, the report is dated no earlier than the date on which the auditor has obtained sufficient appropriate audit evidence, including evidence that:\n\n1. the **audit documentation has been reviewed**;\n2. all the statements that make up the financial statements, **including the related notes, have been prepared**; and\n3. **management has asserted that it takes responsibility** for them.\n\nSo most of the documentation must be finished and reviewed before the report is dated. A file still waiting for the engagement partner's review cannot support a dated report. After the report date, the assembly period is for administrative work only, and it runs from the **report release date**, not the report date.\n\nFor Polar:\n\n| Date | Event | Condition met? |\n|---|---|---|\n| February 18 | Fieldwork ends | None of the three |\n| February 24 | Partner finishes review | Review only |\n| February 26 | Notes finished; management asserts responsibility | All three |\n| March 3 | Report released | Starts the 60-day assembly period |\n\nThe earliest report date is February 26, Year 2. See [The Report Date and the Assembly Period](/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#the-report-date-and-the-assembly-period).",
+      "text": "The report date says the auditor had all the support it needed by that day. Under AU-C 700, it is no earlier than the date the auditor has sufficient appropriate evidence, including evidence that:\n\n1. the **audit documentation has been reviewed**;\n2. all the statements that make up the financial statements, **including the related notes, have been prepared**; and\n3. **management has asserted that it takes responsibility** for them.\n\nSo the file must be largely finished and reviewed first. The **report release date** is different: it starts the assembly period, which is for administrative work only.\n\nHere the last condition was met on February 26.\n\nSee [The Report Date and the Assembly Period](/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#the-report-date-and-the-assembly-period).",
       "followups": [
         "Can the team write up evidence after the report date?",
         "Could the report be dated before the notes were final?",
         "How does the report release date differ from the report date?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00124.mcq-explain-choices": 1,
-    "MCQ-AUD-00124.mcq-concept": 1,
+    "MCQ-AUD-00124.mcq-explain-choices": 2,
+    "MCQ-AUD-00124.mcq-concept": 2,
     "MCQ-AUD-00124.mcq-remember": 1
   }
 }

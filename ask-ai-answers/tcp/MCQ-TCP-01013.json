@@ -3,28 +3,28 @@
   "hash": "444888f43f92",
   "answers": [
     {
-      "id": "MCQ-TCP-01013.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-01013.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $0; $9,000. Pat's 2026 schedule must start from her 2025 ending outside basis, $26,000, not from the capital account in item L, and the year's increases come before the December 31 distribution.\n\n**$0; $5,000.** This starts correctly at $26,000 and adds the $4,000 of income, but it leaves out the $4,000 increase in Pat's share of Kodiak's liabilities. Under §752, an increase in a partner's share of liabilities is treated as a contribution of money, so it raises basis. Without it, basis ends at $26,000 + $4,000 - $25,000 = $5,000.\n\n**$0; $9,000.** This is the answer. $26,000 + $4,000 of income + $4,000 increase in liabilities = $34,000. The $25,000 distribution is less than that, so there is no gain, and basis ends at $9,000.\n\n**$0; $19,000.** This adds the whole $14,000 ending share of liabilities to the $26,000 beginning basis. But $26,000 already includes the $10,000 beginning share, so only the $4,000 increase belongs on the schedule. Adding $14,000 counts $10,000 twice.\n\n**$1,000; $0.** This is the staff's draft. Starting from item L's $16,000 drops Pat's $10,000 share of liabilities: $16,000 + $4,000 + $4,000 = $24,000, and the $25,000 distribution then appears to exceed basis by $1,000. Item L is a tax-basis capital account, a cross-check, not a basis figure.\n\nThe year-end cross-check confirms the answer: item L ends at a $5,000 deficit ($16,000 + $4,000 - $25,000), and $14,000 in item K1 less that $5,000 deficit is $9,000, matching the corrected schedule.",
+      "text": "The answer is $0; $9,000. The 2026 schedule starts from 2025's ending outside basis, $26,000, not item L, and the increases come before the distribution.\n\n**$0; $5,000.** This omits the $4,000 rise in Pat's share of liabilities, from $10,000 to $14,000. It counts as a contribution of money.\n\n**$0; $9,000.** This is the answer. $26,000 + $4,000 income + $4,000 liabilities - $25,000 = $9,000, with no gain.\n\n**$0; $19,000.** This adds the whole $14,000 share of liabilities. $10,000 of it is already in the $26,000.\n\n**$1,000; $0.** This is the staff's draft, starting at item L's $16,000 and dropping the $10,000 of liabilities. Item L is a capital account, not basis.",
       "followups": [
         "When can outside basis differ from item L plus K1?",
         "Why does the distribution come after the year's income?",
         "Does a decrease in liabilities reduce basis the same way?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-01013.mcq-concept.v2",
+      "id": "MCQ-TCP-01013.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests two review steps: checking the carryforwards and refusing a shortcut. A basis schedule is a roll-forward, so each year must start exactly where last year's corrected schedule ended. For a partner, that ending figure includes her share of partnership liabilities, which the capital account in item L leaves out.\n\nThe rule: beginning outside basis equals last year's ending outside basis. During the year, basis rises by income items and by any increase in the partner's share of liabilities, which §752 treats as a contribution of money; then it falls by distributions, then by losses. Item L is a tax-basis capital account, so it is a cross-check, not a starting point. For a partner who has been in the partnership since it was formed, outside basis should equal item L plus item K1.\n\nApplied here, Pat's 2025 schedule ended at $26,000. Add the $4,000 of income and the $4,000 increase in her share of liabilities to reach $34,000, subtract the $25,000 distribution, and basis ends at $9,000 with no gain. The draft started from $16,000, dropped the $10,000 of liabilities already in her basis, and reported a $1,000 gain that does not exist. The year-end cross-check catches it: item K1's $14,000 less item L's $5,000 deficit is $9,000.\n\nSee [The Review, Step by Step](/tcp/entity-tax-compliance/how-to-review-basis-schedules#how-to-review-a-basis-schedule) and [Cross-Checking a Partner's Basis With the K-1](/tcp/entity-tax-compliance/how-to-review-basis-schedules#cross-checking-a-partners-basis-with-the-k-1).",
+      "text": "A basis schedule is a roll-forward: each year starts where last year's corrected schedule ended. For a partner, that figure includes her share of liabilities, which the capital account in item L omits.\n\nBasis rises for income and for increases in her liability share, which §752 treats as money contributed. It then falls for distributions, then losses. For a partner there since formation, outside basis should equal item L plus item K1, so use that as a cross-check.\n\nThe staff's error was starting from item L. See [The Review, Step by Step](/tcp/entity-tax-compliance/how-to-review-basis-schedules#how-to-review-a-basis-schedule) and [Cross-Checking a Partner's Basis With the K-1](/tcp/entity-tax-compliance/how-to-review-basis-schedules#cross-checking-a-partners-basis-with-the-k-1).",
       "followups": [
         "What documents support each line of a partner's schedule?",
         "How does a §704(d) loss affect the cross-check?",
         "Where would the draft's gain have appeared on the return?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-01013.mcq-steps.v2",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-01013.mcq-explain-choices": 2,
-    "MCQ-TCP-01013.mcq-concept": 2,
+    "MCQ-TCP-01013.mcq-explain-choices": 3,
+    "MCQ-TCP-01013.mcq-concept": 3,
     "MCQ-TCP-01013.mcq-steps": 2
   }
 }

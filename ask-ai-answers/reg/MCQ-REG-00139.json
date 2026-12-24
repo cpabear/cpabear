@@ -3,33 +3,33 @@
   "hash": "ae84300fb96d",
   "answers": [
     {
-      "id": "MCQ-REG-00139.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00139.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is rescission of the contract, but not damages. Polar's president misstated a material fact without knowing it was false, which is an innocent misrepresentation. That makes the contract voidable by Bear, which relied on it, but it does not support damages.\n\n**Damages of $60,000 for fraud in the inducement.** Fraud requires a knowing misrepresentation, intended to induce reliance. Polar's president honestly believed the roof had been replaced, based on an invoice Polar had no reason to doubt. Without knowledge of falsity there is no fraud, and so no damages.\n\n**Rescission of the contract, but not damages.** This is the answer. The roof's age is a material fact in buying a building, and Bear relied on the statement. An innocent misrepresentation makes the contract voidable, so Bear may rescind, returning the building and recovering its $900,000. It may not keep the building and collect the $60,000 cost of a new roof.\n\n**Rescission of the contract plus punitive damages.** Punitive damages are generally not available for breach of contract. They are possible only when the breach also involves a tort such as fraud, and an honest misstatement is not fraud.\n\n**No remedy, because Polar did not know the statement was false.** Knowledge of falsity is what separates fraud from innocent misrepresentation, not what decides whether Bear has any remedy. Both make a contract voidable, so Bear may still rescind.",
+      "text": "The answer is rescission of the contract, but not damages. An honest false statement of a material fact is an innocent misrepresentation.\n\n**Damages of $60,000 for fraud in the inducement.** Fraud needs a knowing falsehood meant to be relied on. The president honestly believed the invoice.\n\n**Rescission of the contract, but not damages.** This is the answer. Bear relied on a material fact, so it may return the building and recover its $900,000. It cannot keep it and collect the roof cost.\n\n**Rescission of the contract plus punitive damages.** Punitive damages need a tort such as fraud, and an honest mistake is not one.\n\n**No remedy, because Polar did not know the statement was false.** Knowledge separates fraud from innocent misrepresentation, but either makes the contract voidable.",
       "followups": [
         "What if Polar's president knew the roof was old?",
         "Can Bear keep the building and still recover something?",
         "How is fraud in the execution different?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00139.mcq-concept.v1",
+      "id": "MCQ-REG-00139.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the difference between fraud in the inducement and innocent misrepresentation, two defenses based on defective assent.\n\nBoth involve a false statement of a material fact that the other party relied on. What separates them is what the speaker knew, and that decides the remedy:\n\n| Defense | Speaker knew it was false? | Effect on the contract | Remedies |\n|---|---|---|---|\n| Fraud in the inducement | Yes, and intended reliance | Voidable | Rescission, or damages; punitive damages are possible, because fraud is a tort |\n| Innocent misrepresentation | No | Voidable | Rescission only, no damages |\n\nThe idea behind the split: a party misled by an honest misstatement should not be stuck with a deal built on a false fact, so it may undo the contract. But the speaker did not lie, so the law stops at undoing the deal rather than charging the speaker for the buyer's losses.\n\nPolar's president honestly believed the roof had been replaced five years ago, based on an invoice Polar had no reason to doubt. That is an innocent misrepresentation of a material fact, and Bear relied on it. Bear may rescind, returning the building and recovering its $900,000, but it cannot recover the $60,000 cost of a new roof as damages. See [Defenses Based on Defective Assent](/reg/business-law/contracts#defenses-based-on-defective-assent).",
+      "text": "Both fraud and innocent misrepresentation involve a false material fact the other party relied on. What the speaker knew decides the remedy:\n\n| Defense | Speaker knew it was false? | Effect on the contract | Remedies |\n|---|---|---|---|\n| Fraud in the inducement | Yes, and intended reliance | Voidable | Rescission, or damages; punitive damages are possible, because fraud is a tort |\n| Innocent misrepresentation | No | Voidable | Rescission only, no damages |\n\nA party misled by an honest mistake may undo the deal, but the speaker did not lie, so no damages follow.\n\nPolar's president honestly believed the invoice, so Bear may only rescind.\n\nSee [Defenses Based on Defective Assent](/reg/business-law/contracts#defenses-based-on-defective-assent).",
       "followups": [
         "When are punitive damages available in a contract case?",
         "How does mutual mistake differ from innocent misrepresentation?",
         "What does rescission and restitution give Bear?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00139.mcq-explain-choices": 1,
-    "MCQ-REG-00139.mcq-concept": 1,
+    "MCQ-REG-00139.mcq-explain-choices": 2,
+    "MCQ-REG-00139.mcq-concept": 2,
     "MCQ-REG-00139.mcq-remember": 1
   }
 }

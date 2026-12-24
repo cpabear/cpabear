@@ -27,21 +27,21 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00784.mcq-steps.v2",
+      "id": "MCQ-TCP-00784.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Start with Logan's direct shares.** 300.\n2. **Work out Priya's ownership first.** She owns 100 shares directly. Kodiak's 400 shares are attributed to its partners in proportion, so she is treated as owning 60% × 400 = 240. Priya's total: 100 + 240 = 340.\n3. **Check whether those 340 shares can move to Logan.** Her 100 are her own. The 240 came through entity attribution, which counts as actual ownership, so they can be attributed again.\n4. **Apply family attribution.** Logan is Priya's spouse, so add all 340: 300 + 340 = 640.\n5. **Convert.** 640 ÷ 1,000 = 64%.\n\nAnswer: 64%.\n\nBefore attributing a family member's shares, ask how that person came to own them. Shares that came from an entity pass along; shares that came through the family or partner rule stop.",
+      "text": "1. **Logan's direct shares:** 300.\n2. **Priya's ownership:** 100 directly, plus 60% × 400 = 240 through Kodiak, for 340.\n3. **Check they can move:** the 240 came through an entity, which counts as actual ownership, so it can be attributed again.\n4. **Add the spouse's shares:** 300 + 340 = 640.\n5. **Percentage:** 640 ÷ 1,000 = **64%**.\n\nShares a person got through family or partners would stop there.",
       "followups": [
         "What if Logan owned 100 shares instead of 300?",
         "Is Priya treated as owning Logan's shares too?",
         "What if Kodiak owned 200 Panda shares instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-TCP-00784.mcq-explain-choices": 2,
     "MCQ-TCP-00784.mcq-concept": 2,
-    "MCQ-TCP-00784.mcq-steps": 2
+    "MCQ-TCP-00784.mcq-steps": 3
   }
 }

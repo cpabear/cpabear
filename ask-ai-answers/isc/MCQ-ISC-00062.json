@@ -3,33 +3,33 @@
   "hash": "01465e535ba0",
   "answers": [
     {
-      "id": "MCQ-ISC-00062.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00062.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is restore Monday's backup and redo Tuesday's work. Only a copy made before the deletion still holds the invoice table.\n\n**Fail over to the mirror in the second data center.** Mirroring writes every change to both copies at once. The script's deletion is a change like any other, so it reached the mirror the same moment it hit the primary. Failing over would move Grizzly to a database that also has no table.\n\n**Restore Monday's backup and redo Tuesday's work.** This is the answer. The 11 p.m. Monday backup was taken before the 3 p.m. Tuesday deletion, so it still holds the table. The invoices entered on Tuesday before 3 p.m. must then be re-entered or recovered from the database's transaction log.\n\n**Activate the warm site named in the recovery plan.** A recovery site replaces lost facilities and equipment. Nothing is wrong with Grizzly's equipment, and the data loaded at a warm site would come from the same backups anyway.\n\n**Copy the invoice table back from the mirror.** This makes the same mistake as failing over. The mirror is an exact, real-time copy, so it lost the table when the primary did, and there is nothing to copy.\n\nMirroring protects against losing a disk, a server, or a site. It does not protect against a bad change, because it copies mistakes as faithfully as good transactions.",
+      "text": "The answer is restore Monday's backup and redo Tuesday's work. Only a copy made before the deletion still has the invoice table.\n\n**Fail over to the mirror in the second data center.** Mirroring writes every change to both copies at once, including the deletion. The mirror has no table either.\n\n**Restore Monday's backup and redo Tuesday's work.** This is the answer. The 11 p.m. Monday backup predates the 3 p.m. Tuesday deletion. Tuesday's invoices must then be re-entered or recovered from the database's transaction log.\n\n**Activate the warm site named in the recovery plan.** A recovery site replaces lost facilities and equipment. Grizzly's equipment is fine, and a warm site would load the same backups.\n\n**Copy the invoice table back from the mirror.** The mirror is an exact, real-time copy. It lost the table when the primary did, so there is nothing to copy.",
       "followups": [
         "Would asynchronous replication have saved the table?",
         "Would RAID have protected the invoice table?",
         "What limits how much of Tuesday's work is lost?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00062.mcq-concept.v1",
+      "id": "MCQ-ISC-00062.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the difference between protecting against a failure and protecting against a mistake.\n\n**Mirroring** keeps an exact, real-time copy: every write goes to both copies at once. That gives near-instant failover with essentially no data loss when a disk, a server, or a whole data center fails. But a mirror cannot tell a good change from a bad one. A deleted table, a corrupting program, or files encrypted by ransomware reach the mirror as faithfully as a valid invoice.\n\nA **backup** is a copy taken at a point in time, and it stays as it was. That makes it the only way to go back to before an event.\n\n| Event | Does the mirror help? | Does a backup help? |\n|---|---|---|\n| A disk, server, or site fails | Yes, failover is near-instant | Yes, but restoring takes longer |\n| A user or script deletes data | No, the deletion is mirrored | Yes, restore a copy from before the error |\n| Ransomware encrypts files | No, the encryption is mirrored | Yes, if a copy was out of its reach |\n\nSo the chapter's rule is that mirroring and replication supplement backups and never replace them.\n\nGrizzly's problem is a mistaken deletion, not lost equipment. The mirror lost the table at the same moment, and a warm site would run on the same backups. The 11 p.m. Monday backup is the last copy that still holds the table, so Grizzly restores it and redoes Tuesday's work up to 3 p.m. That lost day is also why the backup frequency must meet the recovery point objective. See [Mirroring and Replication](/isc/information-systems/availability#mirroring-and-replication).",
+      "text": "**Mirroring** keeps an exact, real-time copy: every write goes to both copies at once. It gives near-instant failover when a disk, server, or site fails. But it copies mistakes too, such as a deleted table or files encrypted by ransomware.\n\nA **backup** is a copy taken at one point in time, and it stays as it was. So it lets you go back to before an error. Mirroring therefore supplements backups and never replaces them.\n\nGrizzly's problem is a deletion, not failed equipment. It must restore Monday night's backup and redo the work since then.\n\nSee [Mirroring and Replication](/isc/information-systems/availability#mirroring-and-replication).",
       "followups": [
         "What is the recovery point objective, exactly?",
         "Why keep one backup offline against ransomware?",
         "When is failing over to a mirror the right move?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00062.mcq-explain-choices": 1,
-    "MCQ-ISC-00062.mcq-concept": 1,
+    "MCQ-ISC-00062.mcq-explain-choices": 2,
+    "MCQ-ISC-00062.mcq-concept": 2,
     "MCQ-ISC-00062.mcq-remember": 1
   }
 }

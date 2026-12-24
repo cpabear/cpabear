@@ -923,9 +923,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-state-and-local-taxation.pass-through-entity-tax.card-matters.v1",
+          "id": "reg-state-and-local-taxation.pass-through-entity-tax.card-matters.v2",
           "preset": "card-matters",
-          "text": "For a partner in the 37% bracket who is already over the cap, $10,000 of state tax paid personally saves nothing on the federal return. Paid by the partnership, it can save up to $3,700. With four such partners, that is as much as $14,800 a year, at no cost to the state.\n\nIt does not happen by itself. The partnership has to make the election, usually by a set date, and one missed form costs every partner the benefit for the year. The adviser who never mentions it to a profitable partnership is the one the partners will call when they hear about it from someone else.",
+          "text": "A partner in the 37% bracket who is already over the cap saves nothing federally by paying $10,000 of state tax personally. If the partnership pays it, the partner can save up to $3,700.\n\nBut the saving is not automatic. The partnership must make the election, usually by a set date, or the partners lose the benefit for that year.",
           "followups": [
             "Did the 2025 tax act limit this deduction?",
             "Is the election worthwhile for low-income partners?",
@@ -938,7 +938,7 @@
       "versions": {
         "reg-state-and-local-taxation.pass-through-entity-tax.card-plain": 1,
         "reg-state-and-local-taxation.pass-through-entity-tax.card-steps": 1,
-        "reg-state-and-local-taxation.pass-through-entity-tax.card-matters": 1
+        "reg-state-and-local-taxation.pass-through-entity-tax.card-matters": 2
       }
     }
   ]

@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00141.mcq-concept.v1",
+      "id": "MCQ-REG-00141.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests discharge by impossibility and its neighbors.\n\nIn plain English, the law excuses a party when an unforeseen event changes the deal at its root, not when performance merely becomes less profitable or harder for that party. For impossibility, the test is objective: could anyone perform? If someone could, the party must perform or answer in damages.\n\nThe chapter describes three related grounds:\n\n| Ground | Test |\n|---|---|\n| Impossibility | Performance becomes objectively impossible, as when the subject matter is destroyed, a party to a personal services contract dies, or a new law makes performance illegal |\n| Commercial impracticability | An unforeseen event makes performance extremely and unreasonably difficult or costly |\n| Frustration of purpose | An unforeseen event destroys the main purpose of the contract for one party, even though performance is still possible |\n\nApply them to the four events. A fire that destroys the warehouse makes it objectively impossible to renovate that building, so Cub's duty is discharged. The other three fail. A 15% rise in lumber prices is an ordinary cost increase, not an extreme and unforeseen one. A foreman quitting is a problem only for Cub; the work can still be done. And underbidding is Cub's own unilateral mistake, which binds it because nothing suggests Polar knew. See [Ways a Contract Is Discharged](/reg/business-law/contracts#ways-a-contract-is-discharged).",
+      "text": "The law excuses performance when an unforeseen event changes the deal at its root, not when it merely becomes harder or less profitable.\n\n| Ground | Test |\n|---|---|\n| Impossibility | Performance becomes objectively impossible, as when the subject matter is destroyed, a party to a personal services contract dies, or a new law makes performance illegal |\n| Commercial impracticability | An unforeseen event makes performance extremely and unreasonably difficult or costly |\n| Frustration of purpose | An unforeseen event destroys the main purpose of the contract for one party, even though performance is still possible |\n\nThe fire makes performance objectively impossible. A price rise, a departing employee, and Cub's own underbid do not.\n\nSee [Ways a Contract Is Discharged](/reg/business-law/contracts#ways-a-contract-is-discharged).",
       "followups": [
         "When does the death of a party discharge a contract?",
         "How does the chapter's parade example show frustration?",
         "Does a material alteration of a written contract discharge it?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-REG-00141.mcq-explain-choices": 1,
-    "MCQ-REG-00141.mcq-concept": 1,
+    "MCQ-REG-00141.mcq-concept": 2,
     "MCQ-REG-00141.mcq-remember": 1
   }
 }

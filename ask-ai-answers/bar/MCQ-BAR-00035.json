@@ -3,33 +3,33 @@
   "hash": "13ec1a95a71e",
   "answers": [
     {
-      "id": "MCQ-BAR-00035.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00035.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is adjusted EBITDA, presented after net income. Item 10(e) of Regulation S-K does not ban non-GAAP measures in filings, but it prohibits some presentations outright, and the other three choices each break one of those prohibitions.\n\n**Adjusted EBITDA, presented after net income.** This is the answer. A measure with a title different from EBITDA may carry other adjustments, such as restructuring charges. Placing it after net income gives the GAAP measure greater prominence, and with the reconciliation and the statement of why the measure is useful, it meets every requirement.\n\n**Free cash flow per share, presented after operating cash flow.** Free cash flow is a liquidity measure, and a liquidity measure may not be presented per share. The placement after operating cash flow and the reconciliation do not cure it, because the prohibition is absolute.\n\n**A measure titled EBITDA that also excludes restructuring charges.** A measure called EBITDA must be calculated exactly as the acronym says, starting from net income and adding back only interest, taxes, depreciation, and amortization. Excluding restructuring charges as well is fine, but the measure then needs a different title, such as \"Adjusted EBITDA.\"\n\n**Adjusted net income, presented in the notes to the financial statements.** Non-GAAP measures may not appear on the face of the financial statements or in the notes. They belong in MD&A, earnings releases, and similar disclosures outside the statements.\n\nThe stem's promise of a comparable GAAP measure, a reconciliation, and a statement of purpose is there to show that those requirements are met for every choice. What separates them is the prohibited presentations.",
+      "text": "The answer is adjusted EBITDA, presented after net income. Item 10(e) of Regulation S-K allows non-GAAP measures in filings, but it bans certain presentations.\n\n**Adjusted EBITDA, presented after net income.** This is the answer. The title shows it differs from plain EBITDA, and placing it after net income gives the GAAP measure greater prominence.\n\n**Free cash flow per share, presented after operating cash flow.** Free cash flow measures liquidity, and liquidity measures may not be shown per share. Good placement and a reconciliation do not cure that.\n\n**A measure titled EBITDA that also excludes restructuring charges.** A measure called EBITDA may adjust only for interest, taxes, depreciation, and amortization. This one needs a different title.\n\n**Adjusted net income, presented in the notes to the financial statements.** Non-GAAP measures may not appear in the statements or notes. They belong in places such as MD&A.",
       "followups": [
         "Why may free cash flow not be shown per share?",
         "Does Regulation G apply to these measures as well?",
         "Could Grizzly show adjusted EBITDA before net income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00035.mcq-concept.v1",
+      "id": "MCQ-BAR-00035.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The SEC does not prohibit non-GAAP measures. It requires transparency, so investors can see the adjustments and judge them. For measures in SEC filings such as a Form 10-K, Item 10(e) of Regulation S-K sets two layers of rules.\n\nThe first layer is what every measure needs: the most directly comparable GAAP measure, presented with equal or greater prominence; a quantitative reconciliation to it; and a statement of why management believes the measure is useful to investors. Grizzly's plan meets all three for every measure.\n\nThe second layer is a short list of presentations that are prohibited even when the first layer is met:\n\n| Prohibited | What it rules out here |\n|---|---|\n| Non-GAAP measures on the face of the statements or in the notes | Adjusted net income in the notes |\n| Liquidity measures per share | Free cash flow per share |\n| A measure called EBIT or EBITDA calculated any other way | \"EBITDA\" that also excludes restructuring charges |\n\nAdjusted EBITDA is clearly titled as something other than EBITDA, sits in MD&A rather than the statements, is not a per-share liquidity measure, and follows net income, so net income has greater prominence. Nothing in the second layer reaches it, which is why it is the permitted presentation. See [SEC Rules on Non-GAAP Measures](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#sec-rules-on-non-gaap-measures).",
+      "text": "Item 10(e) of Regulation S-K covers non-GAAP measures in SEC filings. Every measure needs:\n\n- the most comparable GAAP measure, with equal or greater prominence\n- a reconciliation to it\n- a statement of why it is useful to investors\n\nSome presentations are banned even then:\n\n- non-GAAP measures on the face of the financial statements or in the notes\n- liquidity measures per share\n- a measure called EBIT or EBITDA that is not calculated as the name says\n\nSee [SEC Rules on Non-GAAP Measures](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#sec-rules-on-non-gaap-measures).",
       "followups": [
         "What makes free cash flow a liquidity measure?",
         "Can a non-GAAP measure be misleading even if reconciled?",
         "Do these rules apply to an earnings release too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00035.mcq-explain-choices": 1,
-    "MCQ-BAR-00035.mcq-concept": 1,
+    "MCQ-BAR-00035.mcq-explain-choices": 2,
+    "MCQ-BAR-00035.mcq-concept": 2,
     "MCQ-BAR-00035.mcq-remember": 1
   }
 }

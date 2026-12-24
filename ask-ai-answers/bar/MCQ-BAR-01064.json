@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01064.mcq-concept.v1",
+      "id": "MCQ-BAR-01064.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how to treat a bond issue that paid for more than one thing.\n\nThe idea: debt is capital-related because of what the borrowed money paid for, not because of the kind of debt it is or how it will be repaid. A general obligation bond repaid from taxes can be capital-related, and a single issue can be partly capital-related and partly not. So follow the money, dollar by dollar.\n\nThe rule: only the portion of a bond issue attributable to acquiring, constructing, or improving capital assets is subtracted in net investment in capital assets. The rest, like any other debt with no related capital asset, reduces unrestricted net position.\n\n| Liability | What it paid for | Capital-related? |\n|---|---|---|\n| Bonds, $9,000,000 | The jail | Yes |\n| Bonds, $3,000,000 | A legal settlement | No |\n| Lease liabilities, $2,000,000 | Right-to-use office space | Yes |\n| Compensated absences, $1,500,000 | Employee leave earned | No |\n\nSo net investment in capital assets is $40,000,000 - $9,000,000 - $2,000,000 = $29,000,000. The settlement bonds and the compensated absences, $4,500,000 in all, are part of the calculation of unrestricted net position. See [Mixed-Purpose Debt and Refunding Bonds](/bar/governmental-transactions-and-items/net-position-and-components#mixed-purpose-debt-and-refunding-bonds).",
+      "text": "Debt is capital-related because of what the borrowed money paid for, not the kind of debt or how it will be repaid. One bond issue can be partly capital-related and partly not.\n\nNet investment in capital assets subtracts only the portion used to acquire, construct, or improve capital assets. Debt with no related capital asset reduces unrestricted net position.\n\nHere, the $9,000,000 jail portion and the $2,000,000 of lease liabilities count. The $3,000,000 settlement portion and the $1,500,000 of compensated absences do not. See [Mixed-Purpose Debt and Refunding Bonds](/bar/governmental-transactions-and-items/net-position-and-components#mixed-purpose-debt-and-refunding-bonds).",
       "followups": [
         "How are refunding bonds classified under the same test?",
         "What if some jail bond proceeds were still unspent?",
         "Can a revenue bond be partly capital-related too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01064.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01064.mcq-explain-choices": 1,
-    "MCQ-BAR-01064.mcq-concept": 1,
+    "MCQ-BAR-01064.mcq-concept": 2,
     "MCQ-BAR-01064.mcq-steps": 1
   }
 }

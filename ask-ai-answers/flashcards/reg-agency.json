@@ -488,9 +488,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-agency.amount-owed-to-agent.card-steps.v1",
+          "id": "reg-agency.amount-owed-to-agent.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **The contract payment.** The agent was personally liable to the third party because the principal was undisclosed. The contract was authorized, so the principal must **indemnify** the full $12,000.\n2. **The travel.** It was an authorized expense of the principal's business, so the principal must **reimburse** $700.\n3. **The ticket.** It came from the agent's own violation. The principal owes $0 for it.\n4. **Add what the principal owes.** $12,000 + $700 = **$12,700**.\n\nThe agent paid $12,000 + $700 + $200 = $12,900 in all, and bears the last $200. The usual slip is to include the ticket because it happened on a business trip. The test is who caused the cost, not where the agent was going.",
+          "text": "1. **Contract payment:** the agent was personally liable because the principal was undisclosed. The contract was authorized, so the principal must **indemnify** $12,000.\n2. **Travel:** an authorized expense, so **reimburse** $700.\n3. **Ticket:** the agent's own violation, so the principal owes $0, even though it happened on the trip.\n4. **Total:** $12,000 + $700 = **$12,700**.",
           "followups": [
             "What if the agent had exceeded its authority?",
             "Could the third party have sued the principal instead?",
@@ -514,7 +514,7 @@
       ],
       "versions": {
         "reg-agency.amount-owed-to-agent.card-plain": 1,
-        "reg-agency.amount-owed-to-agent.card-steps": 1,
+        "reg-agency.amount-owed-to-agent.card-steps": 2,
         "reg-agency.amount-owed-to-agent.card-matters": 1
       }
     },

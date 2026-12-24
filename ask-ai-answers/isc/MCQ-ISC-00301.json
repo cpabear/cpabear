@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00301.mcq-concept.v1",
+      "id": "MCQ-ISC-00301.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests capacity and the bottleneck.\n\nThe idea: in a process whose steps run in sequence, every item has to pass through every step. However fast the other steps are, items leave the process no faster than the slowest step lets them through. That slowest step is the bottleneck, and adding staff anywhere else only lengthens the queue in front of it.\n\nThe rule: each step's capacity is its staff times each person's rate, and the process's capacity is the lowest of them. Once the bottleneck is relieved, the next slowest step becomes the limit.\n\n| Step | Before the change | After the change |\n|---|---:|---:|\n| Capture | 4 × 30 = 120 | 120 |\n| Matching | 3 × 25 = 75 | 4 × 25 = 100 |\n| Approval | 2 × 45 = 90 | 90 |\n| Process capacity | 75 (matching) | 90 (approval) |\n\nApplied to Kodiak, matching was the bottleneck at 75 an hour, below the peak demand of 85. The fourth matching clerk raises it to 100, and approval, at 90, becomes the new bottleneck. So the process can now handle 90 invoices an hour, enough for the peak. The 85 is demand, not capacity, and 100 and 120 are the capacities of steps that no longer limit the process. See [Cycle Time and Capacity](/isc/data-management/business-process-models#cycle-time-and-capacity).",
+      "text": "When steps run in sequence, every item passes through each, so the process moves no faster than its slowest step, the **bottleneck**. Capacity of a step is staff times each person's rate, and the process's capacity is the lowest.\n\nMatching was the bottleneck at 75, below the peak of 85. Adding a clerk raises it to 100, and approval, at 90, becomes the new limit. See [Cycle Time and Capacity](/isc/data-management/business-process-models#cycle-time-and-capacity).",
       "followups": [
         "What would a fifth matching clerk add?",
         "What does a bottleneck look like on a flowchart?",
         "How does routing work by rules relieve a bottleneck?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00301.mcq-steps.v1",
+      "id": "MCQ-ISC-00301.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute each step's capacity before the change.** Capture: 4 × 30 = 120 an hour. Matching: 3 × 25 = 75. Approval: 2 × 45 = 90.\n2. **Find the original bottleneck.** The lowest is matching, at 75, below the peak of 85.\n3. **Apply the change.** A fourth matching clerk: 4 × 25 = 100 an hour.\n4. **Find the new bottleneck.** Capture 120, matching 100, approval 90. The lowest is now approval, at 90.\n5. **State the process's capacity.** The process can handle no more than its bottleneck: 90 invoices an hour.\n6. **Compare with demand.** 90 is enough for the peak of 85. The 85 is demand, not capacity.\n\nThe answer is 90.\n\nOn the exam, recompute every step after a change, not only the one that changed. Relieving one bottleneck usually exposes the next.",
+      "text": "1. **Compute capacities.** Capture 4 × 30 = 120, matching 3 × 25 = 75, approval 2 × 45 = 90 an hour.\n2. **Add the matching clerk.** Matching becomes 4 × 25 = 100.\n3. **Find the new bottleneck.** Approval, at 90, is now lowest.\n4. **State capacity.** The process handles **90 invoices an hour**, enough for the peak of 85.\n\nRecompute every step after a change, since relieving one bottleneck exposes the next.",
       "followups": [
         "What if 95 invoices arrived each hour?",
         "How many approvers would lift capacity to 100?",
         "Why does extra capture capacity not help?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-ISC-00301.mcq-explain-choices": 1,
-    "MCQ-ISC-00301.mcq-concept": 1,
-    "MCQ-ISC-00301.mcq-steps": 1
+    "MCQ-ISC-00301.mcq-concept": 2,
+    "MCQ-ISC-00301.mcq-steps": 2
   }
 }

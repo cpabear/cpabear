@@ -15,33 +15,33 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00095.mcq-concept.v1",
+      "id": "MCQ-FAR-00095.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests when a subjective acceleration clause makes long-term debt current.\n\nA subjective acceleration clause lets the lender demand repayment if, in its own judgment, the borrower's financial condition deteriorates. Unlike a covenant, it sets no measurable test. The clause alone does not make the debt current, because the lender has not yet used its judgment. What matters is how likely the lender is to use it:\n\n| Circumstances | Treatment |\n|---|---|\n| Recurring losses or liquidity problems make acceleration likely | Current liability |\n| Acceleration is remote | Noncurrent liability, with no disclosure needed |\n| Anything in between | Noncurrent liability, with the clause disclosed |\n\nGrizzly sits in the first row. Three years of large losses and trouble paying suppliers are exactly the recurring losses and liquidity problems the rule describes, so the bank is likely to demand the full $300,000 within the year. The whole note is current, not just the $100,000 installment due December 31, Year 3.\n\nThe bonds show the limit of the rule. Financial trouble makes debt current only through a right the lender holds, and the bond indenture gives the bondholders none. Due in Year 9, the bonds stay noncurrent.\n\nCurrent liabilities are $200,000 + $15,000 + $300,000 = $515,000. See [Demand Notes and Acceleration Clauses](/far/financial-statement-presentation/balance-sheet#demand-notes-and-acceleration-clauses).",
+      "text": "A **subjective acceleration clause** lets the lender demand repayment if, in its judgment, the borrower's condition deteriorates. The clause alone does not make debt current. The likelihood decides:\n\n| Circumstances | Treatment |\n|---|---|\n| Recurring losses or liquidity problems make acceleration likely | Current liability |\n| Acceleration is remote | Noncurrent liability, with no disclosure needed |\n| Anything in between | Noncurrent liability, with the clause disclosed |\n\nGrizzly's losses and supplier trouble make acceleration likely. The bonds give no right to demand repayment, so they stay noncurrent. See [Demand Notes and Acceleration Clauses](/far/financial-statement-presentation/balance-sheet#demand-notes-and-acceleration-clauses).",
       "followups": [
         "How does a subjective clause differ from a debt covenant?",
         "Is a demand note treated the same way?",
         "Why does the classification matter so much to lenders?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00095.mcq-steps.v1",
+      "id": "MCQ-FAR-00095.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Take the plainly current items.** Accounts payable $200,000 + accrued interest $15,000 = $215,000.\n2. **Classify the note by its schedule first.** Three installments of $100,000: the one due December 31, Year 3, is current, and $200,000 is due later.\n3. **Apply the subjective acceleration clause.** Grizzly has three years of large losses and is struggling to pay suppliers, so acceleration is likely. The whole $300,000 note is current, not just the first installment.\n4. **Check the bonds.** The indenture has no acceleration clause, and the $500,000 is due in Year 9, so the bonds stay noncurrent. Financial trouble alone gives the bondholders no right to demand repayment.\n5. **Add.** $215,000 + $300,000 = $515,000.\n\nOn the exam, a subjective acceleration clause is only half the test. Read the borrower's circumstances: recurring losses or liquidity problems make the whole debt current.",
+      "text": "1. **Take payables and interest.** $200,000 + $15,000 = $215,000.\n2. **Judge the note.** Acceleration is likely, so all $300,000 is current.\n3. **Check the bonds.** No clause, due Year 9: noncurrent.\n4. **Add.** $215,000 + $300,000 = **$515,000**.",
       "followups": [
         "What would working capital be if current assets were $600,000?",
         "What if Grizzly had only one year of small losses?",
         "Is accrued interest on the bonds a current liability?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-FAR-00095.mcq-explain-choices": 1,
-    "MCQ-FAR-00095.mcq-concept": 1,
-    "MCQ-FAR-00095.mcq-steps": 1
+    "MCQ-FAR-00095.mcq-concept": 2,
+    "MCQ-FAR-00095.mcq-steps": 2
   }
 }

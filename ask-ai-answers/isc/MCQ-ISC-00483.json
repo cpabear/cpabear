@@ -3,33 +3,33 @@
   "hash": "2ac591a99026",
   "answers": [
     {
-      "id": "MCQ-ISC-00483.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00483.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is strategy and objective-setting. Deciding how much cyber risk the company will accept while setting its strategy is defining risk appetite, and the guide places that in strategy and objective-setting.\n\n**Governance and culture.** This component covers the board's oversight of cyber risk and a culture in which security is everyone's job. The board is the one acting here, which makes this choice tempting, but defining risk appetite while setting strategy belongs to another component. The component depends on what the activity is, not on who carries it out.\n\n**Strategy and objective-setting.** This is the answer. The component covers considering cyber risk when setting strategy and defining how much cyber risk the organization will accept, its risk appetite. Bear's board is doing both at once as it plans the expansion into online sales.\n\n**Performance.** Performance covers identifying, assessing, and prioritizing individual cyber risks and choosing responses to them. That work happens within the risk appetite already set; it does not set the appetite.\n\n**Information, communication, and reporting.** This component covers getting cyber risk information to the right people, including regular reporting to the board. The board receives that information to make its decision, but the decision itself is not reporting.\n\nThe stem names two things, strategy for online sales and how much risk to accept in pursuing it, and both point to the same component.",
+      "text": "The answer is strategy and objective-setting. Deciding how much cyber risk to accept while setting strategy is defining risk appetite, which belongs to this component.\n\n**Governance and culture.** This covers the board's oversight of cyber risk and a culture where security is everyone's job. The board is acting here, but the component depends on the activity, not on who does it.\n\n**Strategy and objective-setting.** This is the answer. It covers considering cyber risk when setting strategy and defining risk appetite, the amount of risk the company will accept. Bear's board is doing both.\n\n**Performance.** This covers identifying, assessing, and prioritizing individual cyber risks and choosing responses. That work happens within an appetite already set.\n\n**Information, communication, and reporting.** This covers getting cyber risk information to the right people, including the board. The board's decision is not reporting.",
       "followups": [
         "How does risk appetite guide the choice of risk response?",
         "What does the review and revision component cover?",
         "Why does COSO treat cyber risk as a business risk?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00483.mcq-concept.v1",
+      "id": "MCQ-ISC-00483.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how COSO's *Managing Cyber Risk in a Digital Age* applies the five components of the 2017 enterprise risk management framework to cyber risk.\n\nThe guide's point is that cyber risk is a business risk, managed with the same discipline as any other, not just an IT problem. Each ERM component has a cyber meaning:\n\n| ERM component | Applied to cyber risk |\n|---|---|\n| Governance and culture | The board oversees cyber risk; leadership builds a culture in which security is everyone's job |\n| Strategy and objective-setting | Cyber risk is considered when setting strategy, and the organization defines its risk appetite |\n| Performance | Cyber risks are identified, assessed, and prioritized, and responses are chosen and carried out |\n| Review and revision | The organization watches for changes that alter its cyber risk, and improves its approach |\n| Information, communication, and reporting | Cyber risk information reaches the right people, including the board |\n\n**Risk appetite** is the amount of risk the organization will accept in pursuit of its strategy. It is set alongside strategy, and it guides the work that follows: a risk already within the appetite may simply be accepted, while one beyond it must be reduced, shared, or avoided.\n\nBear's board, while setting its strategy for online sales, decides how much cyber risk the company is willing to accept in pursuing it. That is defining risk appetite, which falls under strategy and objective-setting. The board's involvement does not move it to governance and culture, because the component depends on the activity, not on who performs it. See [COSO Frameworks for Cyber Risk](/isc/security/mitigation#coso-frameworks-for-cyber-risk).",
+      "text": "COSO's guide treats cyber risk as a business risk, not just an IT problem, and applies the five enterprise risk management components to it:\n\n| ERM component | Applied to cyber risk |\n|---|---|\n| Governance and culture | The board oversees cyber risk; leadership builds a culture in which security is everyone's job |\n| Strategy and objective-setting | Cyber risk is considered when setting strategy, and the organization defines its risk appetite |\n| Performance | Cyber risks are identified, assessed, and prioritized, and responses are chosen and carried out |\n| Review and revision | The organization watches for changes that alter its cyber risk, and improves its approach |\n| Information, communication, and reporting | Cyber risk information reaches the right people, including the board |\n\n**Risk appetite** is the amount of risk the organization will accept in pursuit of its strategy. It is set alongside strategy, so Bear's decision falls under strategy and objective-setting, even though the board makes it. See [COSO Frameworks for Cyber Risk](/isc/security/mitigation#coso-frameworks-for-cyber-risk).",
       "followups": [
         "Which component covers choosing responses to cyber risks?",
         "What is the other COSO guide the References list?",
         "How do the Trust Services Criteria use COSO's 2013 framework?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00483.mcq-explain-choices": 1,
-    "MCQ-ISC-00483.mcq-concept": 1,
+    "MCQ-ISC-00483.mcq-explain-choices": 2,
+    "MCQ-ISC-00483.mcq-concept": 2,
     "MCQ-ISC-00483.mcq-remember": 1
   }
 }

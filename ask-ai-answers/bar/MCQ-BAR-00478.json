@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00478.mcq-concept.v1",
+      "id": "MCQ-BAR-00478.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests when capitalization of internal-use software starts and stops. An internal-use project moves through three stages, and the stage in which a cost is incurred decides its treatment. Until management has chosen a path and committed money to it, the project is still an idea. Once the company is building the software, its costs create an asset. Once the software runs, the remaining costs keep it running.\n\n| Stage | Bear's costs | Treatment |\n|---|---|---|\n| Preliminary project | Evaluating technologies and selecting a vendor, $60,000 | Expense |\n| Application development, from April 1 | Coding, $400,000; testing with parallel processing, $90,000 | Capitalize |\n| Post-implementation, from October 1 | Minor bug fixes, $15,000 | Expense |\n\nThe precise rule: capitalization begins when the preliminary project stage is complete **and** management with the relevant authority commits to funding the project and believes it is probable the project will be completed and the software used as intended. It stops when the software is substantially complete and ready for its intended use, meaning all substantial testing is done.\n\nThe March design is the subtle cost. Designing the chosen path is an application development activity, but the funding commitment came only on April 1, so the $50,000 is expensed. Bear capitalizes $400,000 + $90,000 = $490,000. See [The Three Stages](/bar/technical-accounting-assets-and-revenue/internally-developed-software#the-three-stages).",
+      "text": "Internal-use software has three stages: preliminary project (expense), application development (capitalize), and post-implementation (expense).\n\nCapitalization starts when the preliminary stage is complete **and** management with authority commits funding and judges completion and use probable. It stops when the software is substantially complete and ready for use, with all substantial testing done.\n\nSo the March design is expensed, since funding came April 1. See [The Three Stages](/bar/technical-accounting-assets-and-revenue/internally-developed-software#the-three-stages).",
       "followups": [
         "Is training ever capitalized during application development?",
         "How does ASU 2025-06 change when capitalization starts?",
         "What happens if the project is abandoned midway?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00478.mcq-steps.v1",
+      "id": "MCQ-BAR-00478.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the start date.** Capitalization begins once the preliminary stage is complete and management commits to funding a project it judges probable of completion: April 1.\n2. **Find the end date.** Capitalization stops when the software is ready for its intended use, with all substantial testing done: October 1.\n3. **Place each cost.**\n   - Evaluating technologies and selecting a vendor, January and February: before April 1, expense $60,000.\n   - Designing the system in March: before April 1, expense $50,000.\n   - Coding, April through August: capitalize $400,000.\n   - Testing in September, including parallel processing: capitalize $90,000.\n   - Fixing minor bugs after October 1: expense $15,000.\n4. **Add the capitalized costs.** $400,000 + $90,000 = $490,000.\n5. **Check.** $490,000 capitalized + $125,000 expensed = $615,000, the total of the five costs.\n\nThe answer is $490,000.\n\nOn the exam, mark the two dates on the cost list first. The activity matters only for costs inside that window, where training and overhead are still expensed.",
+      "text": "1. **Find the start date.** Capitalization starts April 1, when management committed funding and judged completion probable.\n2. **Find the end date.** It stops when the system is ready for use, October 1.\n3. **Expense the costs outside that window.** These are evaluation ($60,000), March design ($50,000), and later bug fixes ($15,000).\n4. **Add the costs inside it.** Coding of $400,000 plus testing of $90,000 is **$490,000**.",
       "followups": [
         "What entry records Bear's capitalized and expensed costs?",
         "When does amortization of the logistics system begin?",
         "Does parallel processing count as testing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00478.mcq-explain-choices": 1,
-    "MCQ-BAR-00478.mcq-concept": 1,
-    "MCQ-BAR-00478.mcq-steps": 1
+    "MCQ-BAR-00478.mcq-concept": 2,
+    "MCQ-BAR-00478.mcq-steps": 2
   }
 }

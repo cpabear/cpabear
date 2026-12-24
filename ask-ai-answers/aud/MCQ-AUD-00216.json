@@ -3,33 +3,33 @@
   "hash": "0457e514872b",
   "answers": [
     {
-      "id": "MCQ-AUD-00216.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00216.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is impairment understated, because the discount rate is too low. Rising bond yields raise the return investors require, so the discount rate used to value the reporting unit should rise too. Keeping last year's 8% overstates the present value of the cash flows and the unit's fair value, which can hide or reduce a goodwill impairment.\n\n**Impairment understated, because the discount rate is too low.** This is the answer. Yields on bonds of companies with similar risk rose about 3 percentage points, so 8% no longer reflects the return the market requires. A rate that is too low discounts the future cash flows too little, the fair value comes out too high, and the excess of the unit's carrying amount over its fair value, which drives the impairment, comes out too small or disappears.\n\n**Impairment overstated, because the discount rate is too low.** The diagnosis is right but the direction is wrong. A lower discount rate produces a higher present value and a higher fair value, which reduces the impairment rather than increasing it.\n\n**Interest expense understated on Grizzly's fixed-rate debt.** Interest on fixed-rate debt does not change when market yields rise; Grizzly still pays 6%. The rising yields matter because of their effect on the discount rate in the impairment model.\n\n**No added risk, because the discount rate is management's choice.** The rate is management's estimate, but significant estimates must rest on supportable assumptions. A discount rate that ignores a 3-point rise in market yields is not supportable.\n\nThe 6% fixed rate on Grizzly's own debt is there to distract. It is a historical contract rate, not a measure of the return the market requires today.",
+      "text": "The answer is impairment understated, because the discount rate is too low. When bond yields rise, investors require a higher return, so the discount rate should rise too.\n\n**Impairment understated, because the discount rate is too low.** This is the answer. A rate that is too low shrinks future cash flows too little. The reporting unit's fair value comes out too high, so any impairment comes out too small or disappears.\n\n**Impairment overstated, because the discount rate is too low.** The diagnosis is right but the direction is wrong. A low rate raises fair value, which reduces the impairment.\n\n**Interest expense understated on Grizzly's fixed-rate debt.** Fixed-rate interest does not change when market yields rise. Grizzly still pays 6%, which is not today's required return either.\n\n**No added risk, because the discount rate is management's choice.** It is management's estimate, but significant estimates must rest on supportable assumptions. Ignoring a 3-point rise in yields is not supportable.",
       "followups": [
         "Why is the discount rate tied to market bond yields?",
         "What other estimates do rising yields affect?",
         "Would a falling yield environment cut the other way?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00216.mcq-concept.v1",
+      "id": "MCQ-AUD-00216.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question combines two parts of the auditor's understanding: economic conditions and the entity's significant estimates.\n\n**The economics.** Bond yields are the return investors require on bonds. When yields rise, investors demand more for the same risk, and the discount rates used in impairment tests and fair value models rise with them. A higher discount rate means future cash flows are worth less today.\n\n**The accounting policy test.** Among accounting policies, the auditor considers whether significant estimates rest on supportable assumptions. A discount rate is a key assumption in a discounted cash flow model, and it has to reflect current market conditions.\n\nPut together, the direction runs like this:\n\n| Discount rate | Present value of cash flows | Fair value of the reporting unit | Goodwill impairment |\n|---|---|---|---|\n| Too low | Too high | Too high | Too small, or hidden |\n| Raised for current yields | Lower | Lower | Measured against a realistic fair value |\n\nGrizzly kept last year's 8% even though yields on bonds of companies with similar risk rose about 3 percentage points. That rate is likely too low, so the model overstates the reporting unit's fair value and may understate or hide an impairment. Grizzly's own 6% fixed-rate debt is beside the point: its interest does not change with market yields, and a historical contract rate is not today's required return. See [Economic Concepts the Exam Tests](/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#economic-concepts-the-exam-tests).",
+      "text": "A discounted cash flow model values a business by shrinking future cash flows to today's value. The **discount rate** sets how much they shrink: a higher rate means a lower value.\n\nBond yields show the return investors require for a level of risk. When yields rise, discount rates should rise too. The auditor considers whether significant estimates rest on supportable assumptions.\n\n| Discount rate | Fair value of reporting unit | Impairment |\n|---|---|---|\n| Too low | Too high | Too small or hidden |\n\nGrizzly kept 8% after comparable yields rose about 3 points. See [Economic Concepts the Exam Tests](/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#economic-concepts-the-exam-tests).",
       "followups": [
         "How do rising yields affect bond investments Grizzly holds?",
         "What does the federal funds rate have to do with this?",
         "Which other accounting policy areas does the auditor consider?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00216.mcq-explain-choices": 1,
-    "MCQ-AUD-00216.mcq-concept": 1,
+    "MCQ-AUD-00216.mcq-explain-choices": 2,
+    "MCQ-AUD-00216.mcq-concept": 2,
     "MCQ-AUD-00216.mcq-remember": 1
   }
 }

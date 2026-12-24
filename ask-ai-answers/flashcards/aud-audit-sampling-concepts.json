@@ -241,9 +241,9 @@
       "hash": "bde9ccda30d0",
       "answers": [
         {
-          "id": "aud-audit-sampling-concepts.misstatement-depends-on-objective.card-plain.v1",
+          "id": "aud-audit-sampling-concepts.misstatement-depends-on-objective.card-plain.v2",
           "preset": "card-plain",
-          "text": "Whether something counts as a mistake depends on what you are checking. Suppose you count the money in a family's two jars to see how much there is in all. If someone put a dollar in the wrong jar, your total is still right.\n\nHere the auditor is checking that the receivables are real and that the total holds. A payment credited to the wrong customer makes one account too high and the other too low by the same amount. The total does not move, so for this check nothing is misstated. For a different question, such as which customers are behind on their bills, it could matter a lot.",
+          "text": "What counts as an error depends on the question. A payment posted to the wrong customer makes one account too high and another too low, but the total is unchanged. For existence of the total, it is not a misstatement.",
           "followups": [
             "What would count as a misstatement in this test?",
             "How could a misposting hide theft?",
@@ -278,7 +278,7 @@
         }
       ],
       "versions": {
-        "aud-audit-sampling-concepts.misstatement-depends-on-objective.card-plain": 1,
+        "aud-audit-sampling-concepts.misstatement-depends-on-objective.card-plain": 2,
         "aud-audit-sampling-concepts.misstatement-depends-on-objective.card-example": 1,
         "aud-audit-sampling-concepts.misstatement-depends-on-objective.card-matters": 1
       }
@@ -288,9 +288,9 @@
       "hash": "409498494293",
       "answers": [
         {
-          "id": "aud-audit-sampling-concepts.voided-vs-missing-item.card-plain.v1",
+          "id": "aud-audit-sampling-concepts.voided-vs-missing-item.card-plain.v2",
           "preset": "card-plain",
-          "text": "The question behind both cases is why the item cannot be tested.\n\nA properly voided check was never paid, so nobody was supposed to approve a payment. The rule simply does not apply, and the auditor picks another check instead. It is like drawing a blank card and drawing again.\n\nLost documents are another matter. The payment happened and should have been approved, but there is nothing to show for it. The auditor cannot give the company the benefit of the doubt, because the control may have failed and the paper may be missing for that very reason. With nothing to show that the control was performed, the item counts as a failure.",
+          "text": "A properly voided check was never paid, so the control did not apply: pick another. Lost documents are different. The payment happened, and nothing shows the control worked, so it counts as a failure.",
           "followups": [
             "How does the auditor know a check was properly voided?",
             "What if a lost document turns up later?",
@@ -325,7 +325,7 @@
         }
       ],
       "versions": {
-        "aud-audit-sampling-concepts.voided-vs-missing-item.card-plain": 1,
+        "aud-audit-sampling-concepts.voided-vs-missing-item.card-plain": 2,
         "aud-audit-sampling-concepts.voided-vs-missing-item.card-example": 1,
         "aud-audit-sampling-concepts.voided-vs-missing-item.card-matters": 1
       }
@@ -488,9 +488,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-audit-sampling-concepts.statistical-features.card-example.v1",
+          "id": "aud-audit-sampling-concepts.statistical-features.card-example.v2",
           "preset": "card-example",
-          "text": "Three auditors at Koala Co. each test 70 invoices.\n\n- **First:** random numbers pick the 70, and software computes an upper limit on error at a 5% risk. Both features are there, so the sample is **statistical**.\n- **Second:** random numbers pick the 70, and the auditor looks at the errors and judges them minor. The math is missing, so it is **nonstatistical**.\n- **Third:** the auditor picks 70 by eye and then runs them through the same software. The draw was not random, so it is **nonstatistical**, and the software's output has no meaning.\n\nThe second sample may still be perfectly good evidence. The third auditor should not quote the computed risk.",
+          "text": "Three auditors test 70 invoices at Koala Co.:\n\n- Random picks, computed error limit at 5% risk: **statistical**.\n- Random picks, errors judged by eye: **nonstatistical**.\n- Picked by eye, then run through software: **nonstatistical**, and the output is meaningless.",
           "followups": [
             "Could the second auditor still make the sample statistical?",
             "Does systematic selection count as random?",
@@ -514,7 +514,7 @@
       ],
       "versions": {
         "aud-audit-sampling-concepts.statistical-features.card-plain": 1,
-        "aud-audit-sampling-concepts.statistical-features.card-example": 1,
+        "aud-audit-sampling-concepts.statistical-features.card-example": 2,
         "aud-audit-sampling-concepts.statistical-features.card-matters": 1
       }
     },

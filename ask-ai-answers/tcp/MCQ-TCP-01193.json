@@ -3,32 +3,32 @@
   "hash": "e33bd024ef53",
   "answers": [
     {
-      "id": "MCQ-TCP-01193.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-01193.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the kitchen equipment is treated as sold for its $60,000 FMV, producing $60,000 of ordinary income. Since 2018, only real property qualifies for §1031, so personal property in a real estate exchange is never like-kind, and what the client gives up is sold, with its own gain and its own recapture.\n\n**Disregarded incidental property.** This misreads the 15% rule. In a deferred exchange, incidental personal property worth no more than 15% of the real property can be disregarded when the replacement is identified. That is an identification rule only. It does not make the personal property like-kind, and it says nothing about property the client gives up.\n\n**Like-kind property.** Personal property is not like-kind to anything in a real estate exchange, and since 2018 it does not qualify for §1031 at all. Being transferred with the building, or listed in the same contract, does not change what it is.\n\n**Sold, producing §1231 gain.** This gets the sale right but misses recapture. The equipment cost $90,000 and has a $0 basis after bonus depreciation, so its $60,000 gain is less than the depreciation claimed, and all of it is §1245 ordinary income, computed in Form 4797, Part III.\n\n**Sold, producing ordinary income.** This is the answer. Panda is treated as selling the equipment for $60,000 and using it to pay for part of the warehouse. The gain is $60,000 - $0 = $60,000, all recapture. The real property side still qualifies: Panda received no boot, so it recognizes no gain on the restaurant, and the warehouse and land take $500,000 + $0 + $60,000 = $560,000 of basis, their $860,000 FMV less the $300,000 deferred gain.",
+      "text": "The answer is that the kitchen equipment is sold for its $60,000 FMV, producing $60,000 of ordinary income. Only real property qualifies for §1031, so equipment given up is sold, with its own recapture.\n\n**Disregarded incidental property.** The 15% rule only affects identifying the replacement in a deferred exchange. It does not make equipment like-kind.\n\n**Like-kind property.** Personal property is not like-kind, even when transferred with a building.\n\n**Sold, producing §1231 gain.** The sale is right, but after 100% bonus the basis is $0, so the whole gain is §1245 recapture.\n\n**Sold, producing ordinary income.** This is the answer. The $60,000 - $0 gain is all recapture, within the $90,000 of bonus depreciation. The real property exchange still defers its gain.",
       "followups": [
         "What if Panda had received furniture instead of giving it?",
         "Where does a reviewer usually find the personal property?",
         "How is the $560,000 basis split with the land?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-01193.mcq-concept.v2",
+      "id": "MCQ-TCP-01193.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests how personal property is handled when it travels with real estate in a like-kind exchange.\n\nThe idea: since 2018, §1031 covers only real property. Real estate is rarely exchanged bare, though: a restaurant comes with its kitchen equipment, an apartment building with its appliances. That personal property is not like-kind to anything in the exchange, so it is treated as if it were bought or sold for cash, whatever the contract calls it.\n\nThe rule has two sides. Personal property the client receives is boot: it triggers gain up to its FMV and takes its FMV as its basis. Personal property the client gives up is sold, with its own gain or loss and its own recapture. In a deferred exchange, incidental personal property worth no more than 15% of the real property can be disregarded when the replacement is identified, but it is still not like-kind property.\n\nApplied here: Panda gives up kitchen equipment with a $0 basis and a $60,000 FMV. It is treated as sold for $60,000, a $60,000 gain that is all §1245 recapture because it is less than the $90,000 of bonus depreciation. The 7.5% figure is beside the point: the 15% rule never makes equipment like-kind. The restaurant-for-warehouse exchange still defers its $300,000 gain. A Form 8824 prepared from the deed alone misses the equipment, which usually appears on a bill of sale signed at closing or in the purchase agreement.\n\nSee [Personal Property in a Real Estate Exchange](/tcp/property-transactions/how-to-review-asset-disposition-schedules#personal-property-in-a-real-estate-exchange).",
+      "text": "Only real property qualifies for §1031. Personal property traveling with a building is treated as bought or sold for cash.\n\nPersonal property **received** is boot, taking its value as basis. Personal property **given up** is sold, with its own gain or loss and recapture. The 15% incidental property rule affects only identification.\n\nSo Panda's equipment is a $60,000 §1245 gain, while the restaurant-for-warehouse exchange still defers $300,000. A Form 8824 prepared from the deed alone misses the equipment. See [Personal Property in a Real Estate Exchange](/tcp/property-transactions/how-to-review-asset-disposition-schedules#personal-property-in-a-real-estate-exchange).",
       "followups": [
         "What if Panda received $60,000 of furniture instead?",
         "Does the equipment's gain go on Form 8824 or Form 4797?",
         "How does the 15% rule work when identifying replacements?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-TCP-01193.mcq-explain-choices": 2,
-    "MCQ-TCP-01193.mcq-concept": 2
+    "MCQ-TCP-01193.mcq-explain-choices": 3,
+    "MCQ-TCP-01193.mcq-concept": 3
   }
 }

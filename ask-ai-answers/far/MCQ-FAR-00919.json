@@ -3,28 +3,28 @@
   "hash": "6580445c4a88",
   "answers": [
     {
-      "id": "MCQ-FAR-00919.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00919.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $103,000. In the account it is drawn on, a transfer check is an outstanding check like any other until the bank pays it: $140,000 + $6,000 - $18,000 - $25,000 = $103,000.\n\n**$97,000.** This leaves out the $6,000 deposit in transit: $140,000 - $18,000 - $25,000. Grizzly has recorded the deposit, and First Bear Bank will credit it in January, so it is added to the balance per bank.\n\n**$103,000.** This is the answer. Start with First Bear's $140,000 balance, add the $6,000 deposit in transit, and subtract all the checks the bank had not paid by December 31: the $18,000 of other checks and the $25,000 transfer check.\n\n**$128,000.** This leaves the transfer check off the outstanding list because the cash stayed within Grizzly: $140,000 + $6,000 - $18,000. First Bear had not paid it by December 31, so its balance still includes $25,000 that Grizzly's books have already moved to Cub Savings. Leaving it in would count the $25,000 in both accounts.\n\n**$153,000.** This treats the transfer as a deposit in transit in the account it came from: $140,000 + $6,000 - $18,000 + $25,000. It is a deposit only in the receiving account. In the paying account it is an outstanding check.\n\nAt Cub Savings, which credited the deposit on December 31, the transfer is not a reconciling item at all. Grizzly's total cash counts the $25,000 once, in Cub Savings.",
+      "text": "The answer is $103,000. In the paying account, the transfer is an outstanding check: $140,000 + $6,000 - $18,000 - $25,000 = $103,000.\n\n**$97,000.** $140,000 - $18,000 - $25,000 leaves out the $6,000 deposit in transit.\n\n**$103,000.** This is the answer. Add the deposit in transit and subtract both the other checks and the transfer check.\n\n**$128,000.** $140,000 + $6,000 - $18,000 omits the transfer check. First Bear had not paid it, so the $25,000 would count in both accounts.\n\n**$153,000.** $140,000 + $6,000 - $18,000 + $25,000 treats it as a deposit in transit. It is a deposit only at Cub Savings.",
       "followups": [
         "What if Cub Savings credited the deposit on January 2?",
         "What if Grizzly recorded the receipt but not the disbursement?",
         "Does the transfer need any journal entry at year-end?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00919.mcq-concept.v1",
+      "id": "MCQ-FAR-00919.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "Companies with more than one bank account move cash among them, and each transfer appears in two reconciliations. When Grizzly writes a check on one account and deposits it in another, its books should record both sides on the same date: a disbursement from the paying account and a receipt in the receiving account. Total cash does not change.\n\nThe banks take a few days to catch up, and each side is reconciled in its own account:\n\n| Account | Until its bank catches up, the transfer is | Entry? |\n|---|---|---|\n| Paying account (First Bear) | An outstanding check | No |\n| Receiving account (Cub Savings) | A deposit in transit | No |\n\nHere Cub Savings credited the deposit on December 31, so it had caught up by year-end, and there is nothing to reconcile there. First Bear did not pay the check until January 4, so at December 31 the $25,000 is an outstanding check in First Bear's reconciliation, alongside the other $18,000. First Bear's adjusted balance is $140,000 + $6,000 - $18,000 - $25,000 = $103,000.\n\nBoth reconciling treatments are bank-side timing items, and neither needs an entry, because Grizzly recorded both sides on December 30. Trouble starts only when the two sides are recorded in different periods: a receipt before year-end with the disbursement after counts the same cash in both accounts and overstates cash. See [Transfers Between Bank Accounts](/far/accounting-basics/reconciliations-and-rollforwards#transfers-between-bank-accounts).",
+      "text": "Both sides of a transfer between accounts should be recorded on the same date. Each account is then reconciled on its own while the banks catch up:\n\n| Account | Until its bank catches up, the transfer is | Entry? |\n|---|---|---|\n| Paying account (First Bear) | An outstanding check | No |\n| Receiving account (Cub Savings) | A deposit in transit | No |\n\nCub Savings credited the deposit on December 31, so nothing reconciles there. First Bear paid on January 4, so the $25,000 is outstanding at year-end.\n\nNeither treatment needs an entry. Trouble comes if the receipt is recorded before year-end and the disbursement after: the cash counts twice.\n\nSee [Transfers Between Bank Accounts](/far/accounting-basics/reconciliations-and-rollforwards#transfers-between-bank-accounts).",
       "followups": [
         "What if the disbursement were recorded in January instead?",
         "Why does recording both sides together protect total cash?",
         "What is Grizzly's total cash effect of the transfer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00919.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-00919.mcq-explain-choices": 1,
-    "MCQ-FAR-00919.mcq-concept": 1,
+    "MCQ-FAR-00919.mcq-explain-choices": 2,
+    "MCQ-FAR-00919.mcq-concept": 2,
     "MCQ-FAR-00919.mcq-steps": 1
   }
 }

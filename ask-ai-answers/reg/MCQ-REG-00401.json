@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00401.mcq-steps.v1",
+      "id": "MCQ-REG-00401.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the amount canceled.** $200,000 owed - $120,000 paid = $80,000.\n2. **Check the other exclusions.** Rosa is not in a Title 11 bankruptcy, so the exclusion for the full discharge does not apply, and the question rules out qualified farm debt and qualified real property business debt.\n3. **Measure insolvency just before the discharge.** Liabilities, including the full loan, $500,000 - fair market value of assets $450,000 = $50,000.\n4. **Exclude up to the insolvency.** Lesser of $80,000 or $50,000 = $50,000 excluded.\n5. **Include the rest.** $80,000 - $50,000 = $30,000.\n6. **Note the cost of the exclusion.** Rosa reduces tax attributes, such as an NOL or the basis of her property, by the $50,000 excluded.\n\nOn the exam, measure insolvency immediately before the cancellation, with the canceled loan still counted in full among the liabilities, as the question does.",
+      "text": "1. **Find the amount canceled.** $200,000 - $120,000 = $80,000.\n2. **Check other exclusions.** No bankruptcy, farm debt, or real property business debt applies.\n3. **Measure insolvency just before.** Liabilities $500,000, including the full loan, minus assets $450,000 = $50,000.\n4. **Exclude up to the insolvency.** $50,000, the lesser of $80,000 and $50,000.\n5. **Include the rest.** $80,000 - $50,000 = **$30,000**.\n\nRosa must reduce tax attributes by the $50,000 excluded.",
       "followups": [
         "What if Rosa's assets were worth $520,000?",
         "What if the bank had settled for $160,000 instead?",
         "What if Rosa's liabilities totaled $600,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-REG-00401.mcq-explain-choices": 1,
     "MCQ-REG-00401.mcq-concept": 1,
-    "MCQ-REG-00401.mcq-steps": 1
+    "MCQ-REG-00401.mcq-steps": 2
   }
 }

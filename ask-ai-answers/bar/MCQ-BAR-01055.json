@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01055.mcq-concept.v1",
+      "id": "MCQ-BAR-01055.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the look-back adjustment for an internal service fund that serves governmental departments.\n\nThe idea: an internal service fund charges departments for its services, and the departments record the charges as expenditures. If the fund charges more than its costs, the departments' expenses are overstated; if it charges less, they are understated. Government-wide, each function's expenses should show what its services actually cost.\n\nThe rule has three parts. Add the internal service fund's net position to governmental activities. Eliminate the internal billings, so expenses are not counted twice. Then allocate the fund's net income or loss back to the functions it billed, in proportion to what it charged each one. A profit reduces their expenses; a loss increases them.\n\n| | Public safety | Public works | Total |\n|---|--:|--:|--:|\n| Billings | $600,000 | $400,000 | $1,000,000 |\n| Share of billings | 60% | 40% | 100% |\n| Actual cost allocated | 540,000 | 360,000 | 900,000 |\n| Reduction in expenses | $60,000 | $40,000 | $100,000 |\n\nPublic works' expenses were $5,000,000, including the $400,000 billing. Replacing the billing with its $360,000 share of actual cost reduces them by $40,000, to $4,960,000. See [Internal Service Fund Adjustments](/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#internal-service-fund-adjustments).",
+      "text": "An internal service fund's charges may differ from its costs. A profit means departments were overcharged, and a loss means they were undercharged. Government-wide, each function should show the actual cost.\n\nFor an internal service fund serving governmental departments:\n\n1. Add its net position to governmental activities.\n2. Eliminate the internal billings.\n3. Allocate its net income or loss back to the functions billed, by billings. A profit reduces expenses; a loss increases them.\n\nHere 60% of the $100,000 profit reduces public safety expenses, and 40% reduces public works expenses.\n\nSee [Internal Service Fund Adjustments](/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#internal-service-fund-adjustments).",
       "followups": [
         "What if the fleet fund had operated at a loss?",
         "Does the look-back adjustment change total net position?",
         "How does the fleet fund's profit show in the reconciliation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01055.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01055.mcq-explain-choices": 1,
-    "MCQ-BAR-01055.mcq-concept": 1,
+    "MCQ-BAR-01055.mcq-concept": 2,
     "MCQ-BAR-01055.mcq-steps": 1
   }
 }

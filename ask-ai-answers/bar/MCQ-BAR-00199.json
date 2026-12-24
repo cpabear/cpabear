@@ -3,33 +3,33 @@
   "hash": "bd10dfa2a77e",
   "answers": [
     {
-      "id": "MCQ-BAR-00199.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00199.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the volume assumption implies market share gains that need support. Each part of a projection should be tested against the index that answers its question: price against inflation, and volume against the industry's growth.\n\n**The projection is reasonable because it exceeds expected inflation.** Beating inflation shows only that some of the growth is more than price. It says nothing about whether 9% more units is achievable, and revenue growth of 12%, three times the industry's 4%, needs a reason.\n\n**The price assumption is too high because it exceeds GDP growth.** Price increases are tested against inflation, not against real GDP growth, which measures the real growth of the economy. A 3% price increase matches the 3% expected inflation, so the price assumption looks reasonable.\n\n**The projection is too low because industry growth plus inflation is 7%.** Industry revenue growth in dollars already includes price increases, so adding inflation counts them twice. And Kodiak's 12% is well above the industry's 4%, not below it.\n\n**The volume assumption implies market share gains that need support.** This is the answer. An industry growing 4% in dollars, with prices rising about 3%, is selling only about 1% more units. For Kodiak to sell 9% more, it would have to win customers from its competitors. With no new products, locations, or acquisitions to explain that, the analyst should ask for support or revise the volume assumption downward.",
+      "text": "The answer is that the volume assumption implies market share gains that need support. Test price against inflation, and volume against industry growth.\n\n**The projection is reasonable because it exceeds expected inflation.** Beating inflation says nothing about whether 9% more units is achievable.\n\n**The price assumption is too high because it exceeds GDP growth.** Price is tested against inflation, and 3% matches it.\n\n**The projection is too low because industry growth plus inflation is 7%.** Industry dollar growth already includes price increases, and 12% is well above 4%.\n\n**The volume assumption implies market share gains that need support.** This is the answer. The industry sells only about 1% more units, so 9% means taking share, with nothing planned to explain it.",
       "followups": [
         "What would make 9% volume growth supportable?",
         "How could housing starts help test this forecast?",
         "Which index tests projected interest costs?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00199.mcq-concept.v1",
+      "id": "MCQ-BAR-00199.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the second reasonableness test for a projection: comparing it with outside economic and industry indices. A projection that departs sharply from them needs an explanation.\n\nEach index answers one question:\n\n| Index or benchmark | Question it answers |\n|---|---|\n| GDP growth rate | Is the projected revenue growth reasonable given expected economic conditions? |\n| Consumer Price Index (CPI) | Are projected cost increases consistent with expected inflation? |\n| Industry revenue growth | Is the company projected to gain or lose market share? |\n| Prime rate or SOFR | Are projected interest costs consistent with expected borrowing rates? |\n\nKodiak's 12% splits into two assumptions, and each gets its own test:\n\n- **Price, 3%.** Matches the 3% expected inflation, so it is reasonable.\n- **Volume, 9%.** Industry revenue grows 4% in dollars, which already includes about 3% of price increases, so industry unit volume grows only about 1%. Kodiak's units would grow far faster than the industry's, which means taking market share.\n\nGaining share can be supportable, with a new product launch or an acquisition, for example. Kodiak plans neither, so the volume assumption is the part that needs support. See [Analyzing Forecasts and Projections](/bar/business-analysis-prospective/budgeting-forecasting-and-projection#analyzing-forecasts-and-projections).",
+      "text": "Test a projection against outside indices, and explain any sharp departure.\n\n| Index or benchmark | Question it answers |\n|---|---|\n| GDP growth rate | Is the projected revenue growth reasonable given expected economic conditions? |\n| Consumer Price Index (CPI) | Are projected cost increases consistent with expected inflation? |\n| Industry revenue growth | Is the company projected to gain or lose market share? |\n| Prime rate or SOFR | Are projected interest costs consistent with expected borrowing rates? |\n\nSplit Kodiak's 12%. The 3% price matches inflation. The 9% volume far exceeds the industry's roughly 1% unit growth (4% in dollars, less about 3% price).\n\nSee [Analyzing Forecasts and Projections](/bar/business-analysis-prospective/budgeting-forecasting-and-projection#analyzing-forecasts-and-projections).",
       "followups": [
         "What ratios should be checked on projected statements?",
         "What if industry revenue were forecast to grow 12%?",
         "How does GDP growth fit into this test?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00199.mcq-explain-choices": 1,
-    "MCQ-BAR-00199.mcq-concept": 1,
+    "MCQ-BAR-00199.mcq-explain-choices": 2,
+    "MCQ-BAR-00199.mcq-concept": 2,
     "MCQ-BAR-00199.mcq-remember": 1
   }
 }

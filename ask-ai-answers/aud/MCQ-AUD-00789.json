@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00789.mcq-concept.v1",
+      "id": "MCQ-AUD-00789.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests matching a detection procedure to the place a legal matter would leave a trace.\n\nManagement may not volunteer unfavorable legal matters, and it may not think of a tax dispute as \"litigation\" at all. So the auditor combines procedures, and each reaches a different source:\n\n| Procedure | What it reaches |\n|---|---|\n| Letters of audit inquiry, legal expense invoices | Matters lawyers have handled |\n| Reading minutes | Reports from counsel, settlement authorizations, discussions of investigations |\n| Reading contracts, loan agreements, and correspondence with regulators and taxing authorities | Guarantees, penalties, indemnifications, and disputed assessments |\n| Bank confirmations | Guarantees and other contingent liabilities involving the bank |\n| Broad inquiries of management | Matters management may not label as litigation |\n\nKodiak disputed the $400,000 sales tax assessment itself and never consulted a lawyer, so the procedures aimed at lawyers miss it. The assessment exists as a notice from the state tax department, so reading correspondence with taxing authorities is the procedure most likely to bring it to the auditor's attention. The auditor then evaluates whether a loss is probable or reasonably possible and how the assessment should be accrued or disclosed. See [Procedures to Detect Litigation](/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#procedures-to-detect-litigation).",
+      "text": "Management may not think of a tax dispute as litigation, so the auditor uses procedures that reach different sources. Inquiry letters and legal invoices reach matters lawyers handled. Minutes, contracts, correspondence with regulators and taxing authorities, bank confirmations, and broad inquiry of management reach others.\n\nKodiak disputed the assessment itself and hired no lawyer, so lawyer-based procedures miss it. The notice sits in tax department correspondence. The auditor then evaluates whether the loss is probable or reasonably possible. See [Procedures to Detect Litigation](/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#procedures-to-detect-litigation).",
       "followups": [
         "How should the auditor phrase its inquiries of management?",
         "What if Kodiak had hired a tax lawyer for the dispute?",
         "Does management's representation cover this assessment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00789.mcq-explain-choices": 1,
-    "MCQ-AUD-00789.mcq-concept": 1,
+    "MCQ-AUD-00789.mcq-concept": 2,
     "MCQ-AUD-00789.mcq-remember": 1
   }
 }

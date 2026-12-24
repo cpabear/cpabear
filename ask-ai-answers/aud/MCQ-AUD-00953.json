@@ -3,33 +3,33 @@
   "hash": "3249e8b0ef75",
   "answers": [
     {
-      "id": "MCQ-AUD-00953.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00953.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a lawyer's reply effective February 20, Year 2. The lawyer's response should be effective close to the report date, and an effective date about two weeks before the March 6 report date is exactly what the sample legal letter asks for.\n\n**A representation letter dated March 13, Year 2.** Wrong date. The representation letter is dated as of the date of the auditor's report, March 6, not the release date. The auditor's responsibility for subsequent events ends on the report date, and management's representations cover the same period.\n\n**An engagement letter dated March 1, Year 2.** Far too late. The terms of the engagement must be agreed before the audit is performed. The sample engagement letter is dated in September, before planning begins, not days before the report.\n\n**An internal control letter dated May 20, Year 2.** Too late. For a nonissuer, the written communication of a significant deficiency is due no later than 60 days after the report release date. Counting from the March 13 release: 18 more days to March 31, 30 in April, and 12 in May make 60, so the deadline is May 12, Year 2. May 20 misses it by eight days.\n\n**A lawyer's reply effective February 20, Year 2.** This is the answer. The auditor wants the lawyer's response to cover a period that ends close to the report date, so the letter asks for an effective date no earlier than about two weeks before it. February 20 is about two weeks before March 6. Had the effective date been well before the report date, the auditor would obtain an update.",
+      "text": "The answer is a lawyer's reply effective February 20, Year 2. A lawyer's response should be effective close to the report date, and February 20 is about two weeks before March 6.\n\n**A representation letter dated March 13, Year 2.** It should be dated as of the report date, March 6, not the release date.\n\n**An engagement letter dated March 1, Year 2.** Terms are agreed before the audit is performed, not days before the report.\n\n**An internal control letter dated May 20, Year 2.** For a nonissuer it is due within 60 days after the March 13 release, or May 12, Year 2.\n\n**A lawyer's reply effective February 20, Year 2.** This is the answer. It is close enough to the report date.",
       "followups": [
         "What should the internal control letter's latest date be?",
         "What if the report date slipped to late March?",
         "Why is the engagement letter sent before planning?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00953.mcq-concept.v1",
+      "id": "MCQ-AUD-00953.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the date rule for each of the audit letters. Each date ties to a different event, and a wrong date is often the error a question wants you to find.\n\n| Letter | Date rule | Bear's dates |\n|---|---|---|\n| Engagement letter | Before the audit begins | Before planning, as the September sample shows; March 1, Year 2, is far too late |\n| Lawyer's response | Effective close to the report date, about two weeks before it here; otherwise obtain an update | February 20, Year 2, fits |\n| Representation letter | As of the date of the auditor's report | March 6, Year 2, not March 13 |\n| Internal control letter (nonissuer) | Best by the report release date; no later than 60 days after it | By May 12, Year 2 |\n\nThe anchors differ. The report date, March 6, governs the representation letter and the lawyer's response, because the auditor wants both to cover a period that ends at or close to the report date. The release date, March 13, governs the internal control letter for a nonissuer: 60 days from March 13, Year 2, is May 12, Year 2 (18 days left in March, 30 in April, and 12 in May).\n\nCheck each choice against its rule. A representation letter dated on the release date and an engagement letter dated days before the report both fail, and an internal control letter dated May 20 is eight days late. The lawyer's response effective February 20, about two weeks before the March 6 report, is the one appropriate date. See [Comparing the Letters](/aud/completing-the-audit-and-reporting/sample-audit-letters#comparing-the-letters).",
+      "text": "Each audit letter has its own date rule.\n\n| Letter | Date rule |\n|---|---|\n| Engagement | Before the audit begins |\n| Lawyer's response | Effective close to the report date, else update |\n| Representation | As of the report date |\n| Internal control (nonissuer) | Best by release; within 60 days after it |\n\nFor Bear, the report is dated March 6 and released March 13, so the internal control letter is due by May 12. See [Comparing the Letters](/aud/completing-the-audit-and-reporting/sample-audit-letters#comparing-the-letters).",
       "followups": [
         "How would an issuer's internal control letter deadline differ?",
         "Why does the lawyer's response need to be so late?",
         "What happens if management signs the representations late?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00953.mcq-explain-choices": 1,
-    "MCQ-AUD-00953.mcq-concept": 1,
+    "MCQ-AUD-00953.mcq-explain-choices": 2,
+    "MCQ-AUD-00953.mcq-concept": 2,
     "MCQ-AUD-00953.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "e255e3ceefca",
   "answers": [
     {
-      "id": "MCQ-AUD-00050.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00050.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is availability bias. A widely reported ransomware attack at an unrelated retailer, recent and vivid, is driving the senior's plan, while Kodiak's own facts point to revenue as the likely risk.\n\n**Anchoring bias.** Anchoring is relying too heavily on a starting number, such as last year's balance, and adjusting too little from it. No starting number drives the senior's plan; a news story does.\n\n**Availability bias.** This is the answer. Availability bias is overweighting information that is recent or vivid, even when it has nothing to do with the client. Nothing at Kodiak points to unusual IT risks, yet most of the risk assessment hours go to IT security because the attack is on the senior's mind.\n\n**Automation bias.** Automation bias is over-relying on output from systems, analytics, or AI tools. The plan is not based on any such output. The subject of the plan, IT security, is technology, which is what makes this choice tempting, but the bias is about the source of the auditor's belief, not the topic.\n\n**Confirmation bias.** Confirmation bias is favoring evidence that supports an existing belief. At this point the senior has not gathered or weighed any evidence about Kodiak, so there is nothing yet to favor or discount.\n\nThe cost of the bias is real: Kodiak's revenue comes from complex long-term contracts, which is where misstatement is most likely, and the plan gives revenue few hours. A risk assessment built on Kodiak's own facts, and reviewed by someone who can challenge it, counters the bias.",
+      "text": "The answer is availability bias. A recent, widely reported attack elsewhere is driving the plan, while Kodiak's own facts point to revenue.\n\n**Anchoring bias.** This is adjusting too little from a starting number. A news story, not a number, drives the plan.\n\n**Availability bias.** This is the answer. It is overweighting recent or vivid information, even if unrelated to the client.\n\n**Automation bias.** This is over-relying on output from systems or AI tools. The topic is technology, but no such output is involved.\n\n**Confirmation bias.** This is favoring evidence that supports a belief. The senior has not yet weighed any evidence.",
       "followups": [
         "How should the senior rebalance the risk assessment hours?",
         "How can review counter availability bias in planning?",
         "What does anchoring bias look like during planning?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00050.mcq-concept.v1",
+      "id": "MCQ-AUD-00050.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests availability bias, one of the five unconscious biases the chapter covers.\n\nIn plain English, the mind treats what comes to mind easily as more likely or more important than it is. Recent, vivid, or widely reported events come to mind easily, so they get too much weight. The chapter's example: after reading about a fraud at a hospital, the auditor overestimates fraud risk at an unrelated manufacturer.\n\n| Bias | What drives it |\n|---|---|\n| Availability | Recent or vivid information |\n| Anchoring | A starting number |\n| Confirmation | An existing belief about the client |\n| Overconfidence | The auditor's view of its own knowledge |\n| Automation | Output from systems, analytics, or AI tools |\n\nThe Kodiak plan fits the first row. The ransomware attack happened at a large retailer, not at Kodiak, and nothing at Kodiak points to unusual IT risks. Yet the senior puts most of the risk assessment hours into IT security and few into revenue, even though Kodiak's revenue comes from complex long-term contracts, the obvious place to look for misstatement.\n\nThe bias matters because risk assessment drives the whole audit. Hours spent on a vivid but irrelevant risk are hours taken from the real one. Because biases are unconscious, the counter is structural: a risk assessment built on Kodiak's own facts and reviewed by someone who can challenge it. See [Unconscious Biases](/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#unconscious-biases).",
+      "text": "**Availability bias** treats what comes easily to mind, such as recent, vivid, or widely reported events, as more likely or important than it is. For example, after reading about a fraud at a hospital, an auditor overrates fraud risk at an unrelated manufacturer.\n\nThe ransomware attack hit a retailer, not Kodiak, and nothing at Kodiak points to unusual IT risk. Yet IT security gets most of the risk assessment hours, and complex contract revenue gets few.\n\nBecause biases go unnoticed, counter them with structure: base the assessment on Kodiak's own facts and have someone challenge it. See [Unconscious Biases](/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#unconscious-biases).",
       "followups": [
         "What structural safeguards counter unconscious biases?",
         "What makes a risk assessment free of bias?",
         "Can a news event ever be relevant to a client's risks?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00050.mcq-explain-choices": 1,
-    "MCQ-AUD-00050.mcq-concept": 1,
+    "MCQ-AUD-00050.mcq-explain-choices": 2,
+    "MCQ-AUD-00050.mcq-concept": 2,
     "MCQ-AUD-00050.mcq-remember": 1
   }
 }

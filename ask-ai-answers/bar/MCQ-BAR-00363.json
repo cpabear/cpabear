@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00363.mcq-concept.v1",
+      "id": "MCQ-BAR-00363.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the interest rate risk of the aggressive working capital strategy.\n\nThe idea: debt whose rate resets with the market passes every rate change straight into interest expense. Short-term borrowing resets often, because each note is renewed at the going rate. Fixed-rate long-term debt keeps its rate until it matures. So the more of a company's financing is short term, the more its earnings move with short-term rates.\n\nThe rule: change in net income = average floating-rate debt × change in rate × (1 - tax rate).\n\n| Debt | Average balance | Rate | Affected? |\n|---|---:|---|---|\n| Short-term bank borrowing | $6,000,000 | Resets with the market | Yes |\n| Long-term debt | $5,000,000 | Fixed at 8% | No |\n\nFor Grizzly: $6,000,000 × 2% = $120,000 more interest, and $120,000 × (1 - 25%) = $90,000 less net income.\n\nThe chapter's Panda comparison shows how this risk ranks across strategies. If short-term rates rise 3 percentage points, the aggressive plan, with $5,000,000 of average short-term debt, loses $112,500 of net income; the matching plan, with $2,000,000, loses $45,000; and the conservative plan, with none, is unaffected. Grizzly, borrowing $6,000,000 on average and $2,000,000 even at its seasonal low, sits at the aggressive end.\n\nThat is why the answer is $90,000. See [Reading the Trade-Off](/bar/business-analysis-prospective/working-capital-management#reading-the-trade-off).",
+      "text": "Short-term debt resets to market rates as notes are renewed, so a rate change hits interest expense. Floating-rate debt means debt whose rate changes with the market in this way. Fixed-rate long-term debt does not change. The more a company borrows short term, the more its earnings move with rates.\n\nChange in net income = average floating-rate debt × change in rate × (1 - tax rate).\n\nGrizzly's aggressive strategy leaves $6,000,000 exposed on average. See [Reading the Trade-Off](/bar/business-analysis-prospective/working-capital-management#reading-the-trade-off).",
       "followups": [
         "How is refinancing risk different from interest rate risk?",
         "Why use the average balance rather than the peak?",
         "How would an inverted yield curve change the aggressive plan's appeal?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00363.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00363.mcq-explain-choices": 1,
-    "MCQ-BAR-00363.mcq-concept": 1,
+    "MCQ-BAR-00363.mcq-concept": 2,
     "MCQ-BAR-00363.mcq-steps": 1
   }
 }

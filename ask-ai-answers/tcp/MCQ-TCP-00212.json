@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00212.mcq-concept.v1",
+      "id": "MCQ-TCP-00212.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the gift tax treatment of a 529 plan contribution and the 5-year election.\n\nIn plain English, money put into a 529 plan for someone else is a gift to the beneficiary, and it qualifies for the annual exclusion, the amount anyone can give each person each year free of gift tax. A large lump sum would blow past one year's exclusion, so the donor can elect to treat it as given in five equal parts over five years, using five years of exclusions. The election has a ceiling, though: five times the annual exclusion.\n\nThe rules from the chapter:\n\n- Each 529 contribution is a completed gift that qualifies for the annual exclusion.\n- A donor can elect to spread a large gift over 5 years: 5 × $19,000 = $95,000 for 2026.\n\n| Avery's 2026 contribution | Amount |\n|---|---:|\n| Contribution | $100,000 |\n| Spread over 2026 through 2030 (5 × $19,000) | (95,000) |\n| Excess, a 2026 gift | $5,000 |\n| 2026 gifts: $19,000 spread + $5,000 excess | $24,000 |\n| Less 2026 annual exclusion | (19,000) |\n| Taxable gift for 2026 | $5,000 |\n\nEach of 2027 through 2030 is treated as receiving $19,000 of the gift, which that year's exclusion covers, and Avery makes no other gifts to her grandson in those years. So the answer is $5,000. See [Qualified Tuition Programs (529 Plans)](/tcp/personal-financial-planning/#qualified-tuition-programs-529-plans).",
+      "text": "A contribution to a 529 plan is a completed gift to the beneficiary and qualifies for the annual exclusion, the amount one may give each person each year free of gift tax.\n\nFor a large lump sum, the donor may elect to treat it as made evenly over five years, using five years of exclusions. The election covers at most five times the annual exclusion, $95,000 for 2026. The excess is a gift in the year paid.\n\nEach spread year's share is then covered by that year's exclusion, as long as there are no other gifts to the same person. Avery makes none, so only the excess is taxable. See [Qualified Tuition Programs (529 Plans)](/tcp/personal-financial-planning/#qualified-tuition-programs-529-plans).",
       "followups": [
         "How large a contribution could Avery spread in 2027?",
         "Are 529 contributions deductible for federal tax?",
         "Can Avery change the 529's beneficiary later?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00212.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00212.mcq-explain-choices": 1,
-    "MCQ-TCP-00212.mcq-concept": 1,
+    "MCQ-TCP-00212.mcq-concept": 2,
     "MCQ-TCP-00212.mcq-steps": 1
   }
 }

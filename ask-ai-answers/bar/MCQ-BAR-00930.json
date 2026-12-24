@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00930.mcq-steps.v1",
+      "id": "MCQ-BAR-00930.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Ask of each item:** is it held for others, or is it the county's own?\n2. **Pension plan, $40,000,000.** Administered by the county through a qualifying trust: fiduciary, in a pension trust fund.\n3. **School districts' share of the pool, $12,000,000.** The external portion, held in a qualifying trust: fiduciary, in an investment trust fund.\n4. **County's own share of the pool, $8,000,000.** The county's own resources: not fiduciary.\n5. **Federal grant, $2,000,000.** The county selects and monitors the recipients, which is administrative involvement: not fiduciary.\n6. **Park endowment, $3,000,000.** The earnings maintain county parks, the county's own program: a permanent fund, not fiduciary.\n7. **Add the fiduciary items.** $40,000,000 + $12,000,000 = $52,000,000.\n\nThe answer is $52,000,000.\n\nOn the exam, work a list question like this item by item. Each wrong choice here adds exactly one item that fails the test.",
+      "text": "1. **Count the pension plan.** It is held in a qualifying trust for employees: $40,000,000.\n2. **Count the school districts' pool share.** It belongs to outsiders and is held in trust: $12,000,000.\n3. **Drop the county's own share.** The $8,000,000 is the county's money.\n4. **Drop the federal grant.** The county selects and monitors the recipients, so the $2,000,000 is its own.\n5. **Drop the park endowment.** The $3,000,000 supports the county's own parks.\n6. **Add what remains.** $40,000,000 + $12,000,000 = **$52,000,000**.",
       "followups": [
         "What if the county only forwarded the federal grant?",
         "Which two statements report the $52,000,000?",
         "What caption labels the pension plan's net position?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00930.mcq-explain-choices": 1,
     "MCQ-BAR-00930.mcq-concept": 1,
-    "MCQ-BAR-00930.mcq-steps": 1
+    "MCQ-BAR-00930.mcq-steps": 2
   }
 }

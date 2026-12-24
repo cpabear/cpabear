@@ -3,33 +3,33 @@
   "hash": "31326c88389d",
   "answers": [
     {
-      "id": "MCQ-BAR-00975.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00975.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"An explanation of why the general fund's balance decreased during the year.\" Under GASB 103, MD&A is limited to topics in five sections, and explaining a major fund's change belongs in one of them, the detailed analyses.\n\n**An explanation of why the general fund's balance decreased during the year.** This is the answer. The detailed analyses explain the significant changes in the fund balance or net position and results of each major fund, including restrictions, commitments, and assignments that affect what resources are available. The general fund is always a major fund, so its decrease must be explained there.\n\n**An analysis of significant variances between the final budget and actual results.** GASB 34 put this in MD&A, but GASB 103 moved it out. Significant budget variances are now explained in the notes to RSI, next to the budgetary comparison schedule. Older study materials that list eight MD&A topics describe the superseded rule.\n\n**A projection of property tax revenues for each of the next five years.** This is a forecast. MD&A may describe the expected effects of facts and decisions already known, such as an adopted tax rate, but a five-year projection rests on assumptions about conditions not yet known, such as how the tax base will grow. Forecasts do not belong in MD&A.\n\n**A list of the city's principal officials and an organization chart.** These do not relate to any of the five sections. They belong in the introductory section of the annual comprehensive financial report, with the letter of transmittal, which is not RSI and is not audited.",
+      "text": "The answer is \"An explanation of why the general fund's balance decreased during the year.\" MD&A is limited to topics in GASB 103's five sections, and this fits the detailed analyses.\n\n**An explanation of why the general fund's balance decreased during the year.** This is the answer. The detailed analyses must explain significant changes in each major fund, and the general fund is always major.\n\n**An analysis of significant variances between the final budget and actual results.** GASB 34 put this in MD&A, but GASB 103 moved it to the notes to RSI. Older study materials listing eight topics are outdated.\n\n**A projection of property tax revenues for each of the next five years.** This is a forecast that rests on conditions not yet known. MD&A does not include forecasts.\n\n**A list of the city's principal officials and an organization chart.** These belong in the introductory section of the annual comprehensive financial report, which is not audited.",
       "followups": [
         "Where does the modified approach discussion go now?",
         "Must MD&A analyze nonmajor funds too?",
         "Can MD&A describe a tax rate already adopted for next year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00975.mcq-concept.v2",
+      "id": "MCQ-BAR-00975.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests the boundaries GASB 103 puts around MD&A.\n\nThe idea: MD&A is meant to be a focused, objective analysis, not a place for everything management might want to say. So GASB 103 limits it to topics in five sections. A government may add detail about those topics, but information that does not relate to them belongs elsewhere in the report, and speculation is not allowed anywhere in MD&A.\n\nThe rule: MD&A covers only these five sections:\n\n1. Overview of the financial statements\n2. Financial summary\n3. Detailed analyses, government-wide and for each major fund\n4. Significant capital asset and long-term financing activity\n5. Currently known facts, decisions, or conditions\n\nTesting each choice against the list:\n\n| Item | Fits a section? | Where it goes |\n|---|---|---|\n| Why the general fund's balance fell | Yes, detailed analyses | MD&A |\n| Budget variance analysis | No, moved out by GASB 103 | Notes to RSI |\n| Five-year property tax projection | No, a forecast | Not in MD&A |\n| Principal officials and organization chart | No | Introductory section |\n\nThe general fund is always a major fund, and the detailed analyses must explain the significant changes in each major fund's balance and results, so that explanation belongs in MD&A. See [Limits on MD&A Content](/bar/governmental-financial-statements/managements-discussion-and-analysis#limits-on-mda-content).",
+      "text": "MD&A is a focused, objective analysis, not a place for anything management wants to say. GASB 103 limits it to topics in five sections:\n\n1. Overview of the financial statements\n2. Financial summary\n3. Detailed analyses, government-wide and for each major fund\n4. Significant capital asset and long-term financing activity\n5. Currently known facts, decisions, or conditions\n\nA government may add detail on these topics, but unrelated information goes elsewhere, and speculation is not allowed. The general fund is always major, so the drop in its balance must be explained in the third section. See [Limits on MD&A Content](/bar/governmental-financial-statements/managements-discussion-and-analysis#limits-on-mda-content).",
       "followups": [
         "What counts as boilerplate in MD&A?",
         "Can the general fund analysis refer back to the government-wide analysis?",
         "Where does a new bond issue go among the five sections?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00975.mcq-explain-choices": 2,
-    "MCQ-BAR-00975.mcq-concept": 2,
+    "MCQ-BAR-00975.mcq-explain-choices": 3,
+    "MCQ-BAR-00975.mcq-concept": 3,
     "MCQ-BAR-00975.mcq-remember": 2
   }
 }

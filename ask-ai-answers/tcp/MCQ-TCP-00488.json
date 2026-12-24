@@ -15,16 +15,16 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00488.mcq-concept.v3",
+      "id": "MCQ-TCP-00488.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "This question tests two things at once: which income is unrelated business income, and the rule that each unrelated business is computed on its own.\n\nIn plain English, an exempt organization pays tax only on income from a trade or business that is regularly carried on and not substantially related to its exempt purpose, and even then most passive investment income and a few activities are carved out. Once the taxable businesses are identified, a loss in one cannot shelter the profit of another. Each stands alone, so a losing sideline does not cut the tax on a profitable one.\n\nThe rules that decide this question:\n\n1. Dividends are excluded passive income unless they are debt-financed.\n2. The sale of donated merchandise, as in a thrift shop, is excluded entirely.\n3. Since 2018, UBTI is computed separately for each unrelated business (§512(a)(6)). A business with a loss counts as zero, and its loss carries forward only against that same business.\n4. The $1,000 specific deduction is taken once, against the total.\n\n| Activity | Net income | Counts toward UBTI |\n|---|---:|---:|\n| Parking garage | $30,000 | $30,000 |\n| Magazine advertising | (8,000) | 0 |\n| Dividends on stock bought without debt | 14,000 | Excluded |\n| Thrift shop selling donated goods | 18,000 | Excluded |\n| Less: specific deduction | | (1,000) |\n| UBTI | | $29,000 |\n\nThat is why the answer is $29,000. See [Each Business Computed Separately](/tcp/entity-tax-compliance/tax-exempt-organizations#each-business-computed-separately).",
+      "text": "Unrelated business income comes from a regularly carried on business that is not substantially related to the exempt purpose. Dividends are excluded unless debt-financed, and sales of donated goods are excluded entirely.\n\nSince 2018, each unrelated business is computed separately (§512(a)(6)). A loss counts as zero and carries forward only against that business. The $1,000 specific deduction comes off the total once.\n\nSo the garage counts $30,000, the magazine's $8,000 loss counts as zero, and UBTI is $30,000 - $1,000 = $29,000. See [Each Business Computed Separately](/tcp/entity-tax-compliance/tax-exempt-organizations#each-business-computed-separately).",
       "followups": [
         "What if the garage were staffed entirely by volunteers?",
         "How would the tax be computed on the $29,000?",
         "What if the stock had been bought with borrowed money?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00488.mcq-steps.v3",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00488.mcq-explain-choices": 3,
-    "MCQ-TCP-00488.mcq-concept": 3,
+    "MCQ-TCP-00488.mcq-concept": 4,
     "MCQ-TCP-00488.mcq-steps": 3
   }
 }

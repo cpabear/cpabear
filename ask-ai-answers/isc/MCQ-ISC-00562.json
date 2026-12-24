@@ -3,33 +3,33 @@
   "hash": "6f3d01eccfe8",
   "answers": [
     {
-      "id": "MCQ-ISC-00562.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00562.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is encrypt it with AES, and send the AES key under Polar's public key. This combines the speed of symmetric encryption with the safe key exchange of asymmetric encryption, which is how real systems handle bulk data.\n\n**Encrypt the whole file with RSA under Polar's public key each night.** Only Polar could read the file, so the confidentiality goal is met. But asymmetric encryption is slow and computationally heavy, a poor fit for 40 gigabytes every night. It fails the requirement that the file be encrypted quickly.\n\n**Encrypt it with AES, and send the AES key under Polar's public key.** This is the answer. AES, the fast symmetric standard, encrypts the 40-gigabyte file. Bear then encrypts the AES key itself with Polar's public key, so only Polar's private key can recover it. Polar decrypts the AES key, then uses it to decrypt the file. Bear can use a new AES key each night.\n\n**Encrypt it with an AES key that Bear sends Polar by email every month.** AES is fast enough, but sending the secret key by ordinary email exposes it to anyone who intercepts the message, and with it every file encrypted under it that month. This is the key distribution problem that asymmetric encryption solves.\n\n**Hash it with SHA-256, and send the hash along with the file.** A hash lets Polar check that the file was not changed, but hashing is not encryption. The file itself travels unencrypted, readable by anyone who intercepts it.",
+      "text": "The answer is Encrypt it with AES, and send the AES key under Polar's public key. This pairs symmetric speed with safe asymmetric key exchange.\n\n**Encrypt the whole file with RSA under Polar's public key each night.** Only Polar could read it, but asymmetric encryption is too slow for 40 gigabytes.\n\n**Encrypt it with AES, and send the AES key under Polar's public key.** This is the answer. AES encrypts the large file fast. Only Polar's private key can recover the AES key, which then decrypts the file.\n\n**Encrypt it with an AES key that Bear sends Polar by email every month.** Anyone who intercepts the email gets the key and every file encrypted with it.\n\n**Hash it with SHA-256, and send the hash along with the file.** A hash shows whether the file changed. It does not encrypt, so anyone could read the file.",
       "followups": [
         "Which key would Bear use to sign the nightly file?",
         "How does TLS use the same combination?",
         "Why use a new AES key each night?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00562.mcq-concept.v1",
+      "id": "MCQ-ISC-00562.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests why real systems combine symmetric and asymmetric encryption, and how the combination works.\n\nEach kind of encryption has one strength and one weakness:\n\n| | Symmetric (AES) | Asymmetric (RSA, ECC) |\n|---|---|---|\n| Strength | Fast; suited to large volumes of data | Easy key distribution: the public key can be shared openly |\n| Weakness | Hard key distribution: the secret key must reach the other party safely | Slow and computationally heavy |\n\nUsed together, each covers the other's weakness. The sender encrypts the data with a symmetric key, then encrypts that key with the recipient's public key. Only the recipient's private key can unlock the symmetric key, and the symmetric key unlocks the data. TLS works the same way: asymmetric cryptography to agree on a session key, then symmetric encryption for the data.\n\nBear has both needs at once. The file is 40 gigabytes and must be encrypted quickly, which calls for AES. It must be readable only by Polar, and the AES key has to reach Polar safely, which calls for Polar's public key. RSA alone meets the second need but not the first, emailing an AES key meets the first but exposes the key, and a SHA-256 hash protects integrity, not confidentiality. The answer is to encrypt the file with AES and send the AES key under Polar's public key. See [Symmetric and Asymmetric Encryption](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#symmetric-and-asymmetric-encryption).",
+      "text": "Each kind of encryption has a strength and a weakness:\n\n| | Symmetric (AES) | Asymmetric (RSA, ECC) |\n|---|---|---|\n| Strength | Fast; suited to large volumes of data | Easy key distribution: the public key can be shared openly |\n| Weakness | Hard key distribution: the secret key must reach the other party safely | Slow and computationally heavy |\n\nReal systems combine them. The data is encrypted with a symmetric key, and that key is encrypted with the recipient's public key. TLS works the same way.\n\nBear's 40-gigabyte file needs AES for speed. Sending the AES key under Polar's public key ensures only Polar can recover it.\n\nSee [Symmetric and Asymmetric Encryption](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#symmetric-and-asymmetric-encryption).",
       "followups": [
         "What would a hash add to the encrypted file?",
         "Why are DES and 3DES no longer used?",
         "Where should Polar keep its private key?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00562.mcq-explain-choices": 1,
-    "MCQ-ISC-00562.mcq-concept": 1,
+    "MCQ-ISC-00562.mcq-explain-choices": 2,
+    "MCQ-ISC-00562.mcq-concept": 2,
     "MCQ-ISC-00562.mcq-remember": 1
   }
 }

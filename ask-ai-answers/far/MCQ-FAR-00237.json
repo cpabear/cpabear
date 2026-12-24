@@ -3,33 +3,33 @@
   "hash": "27c5cfaf2940",
   "answers": [
     {
-      "id": "MCQ-FAR-00237.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00237.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"A cargo ship that Bear is building as a discrete project, to sell.\" Interest is capitalized only on a qualifying asset while it is being built: an asset a company builds for its own use, or a discrete project it builds for sale or lease.\n\n**Tractors that Bear manufactures routinely, in large quantities, for sale.** Inventory produced routinely, in large quantities or on a repetitive basis, is not a qualifying asset. Interest incurred while making it is expensed.\n\n**A machine that Bear bought ready for use and placed in service in March.** An asset that is ready for its intended use when it is acquired has no construction period, so there is no avoidable interest to capitalize.\n\n**A warehouse that Bear finished building in Year 1 and used all of Year 2.** The warehouse was a qualifying asset while Bear built it, but capitalization stopped when it was ready for use in Year 1. Interest in Year 2 on an asset already in use is expensed.\n\n**A cargo ship that Bear is building as a discrete project, to sell.** This is the answer. A ship or a real estate development built as a discrete project for sale or lease qualifies, just as an asset built for Bear's own use does. Bear capitalizes avoidable interest on the ship's weighted-average accumulated expenditures for Year 2.\n\nThe contrast between the tractors and the ship is the heart of the question. Both are built for sale, but the tractors come off a line in quantity, while the ship is a single, long project.",
+      "text": "The answer is \"A cargo ship that Bear is building as a discrete project, to sell.\" A qualifying asset is one being built for the company's own use, or as a separate project to sell or lease.\n\n**Tractors that Bear manufactures routinely, in large quantities, for sale.** This treats any goods being made as qualifying. Inventory produced routinely in large quantities does not qualify, so interest is expensed.\n\n**A machine that Bear bought ready for use and placed in service in March.** This treats any new asset as qualifying. It needed no construction, so there is no period to capitalize over.\n\n**A warehouse that Bear finished building in Year 1 and used all of Year 2.** It qualified only while being built. Year 2 interest is expensed.\n\n**A cargo ship that Bear is building as a discrete project, to sell.** This is the answer. It is one separate project, still under construction.",
       "followups": [
         "Why doesn't routine inventory qualify for capitalized interest?",
         "How is avoidable interest on the ship computed?",
         "Would a building constructed to lease out qualify?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00237.mcq-concept.v1",
+      "id": "MCQ-FAR-00237.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests which assets are **qualifying assets** for interest capitalization. The idea: when a company spends money building something over a long period, the interest on the money tied up in it is part of what the asset costs, like the materials and labor. Once the asset is ready, interest goes back to being an ordinary expense of the period.\n\nThe rule from the chapter:\n\n| Qualifies | Does not qualify |\n|---|---|\n| Assets a company builds for its own use | Inventory routinely produced in large quantities, or on a repetitive basis |\n| Discrete projects built for sale or lease, such as ships and real estate developments | Assets already in use, or ready for use when acquired |\n\nApplied to Bear's four assets:\n\n- The tractors are routine, repetitive production, so their interest is expensed.\n- The machine was bought ready for use, so it never had a construction period.\n- The warehouse was in use all of Year 2, so its capitalization period ended in Year 1.\n- The cargo ship is a discrete project under construction during Year 2.\n\nSo the cargo ship is the qualifying asset. Bear capitalizes avoidable interest on its weighted-average accumulated expenditures, at the weighted-average rate on its general borrowings, up to the interest Bear actually incurred. See [Constructed Assets and Capitalized Interest](/far/assets/property-plant-and-equipment#constructed-assets-and-capitalized-interest).",
+      "text": "Interest becomes part of an asset's cost only while a **qualifying asset** is being built.\n\n| Qualifies | Does not qualify |\n|---|---|\n| Assets a company builds for its own use | Inventory routinely produced in large quantities, or on a repetitive basis |\n| Discrete projects built for sale or lease, such as ships and real estate developments | Assets already in use, or ready for use when acquired |\n\nSo the ship qualifies. Bear capitalizes avoidable interest on its weighted-average accumulated expenditures, up to the interest incurred. See [Constructed Assets and Capitalized Interest](/far/assets/property-plant-and-equipment#constructed-assets-and-capitalized-interest).",
       "followups": [
         "When does capitalization begin on the cargo ship?",
         "What rate applies when there is no specific construction loan?",
         "Does land being developed count as a qualifying asset?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-00237.mcq-explain-choices": 1,
-    "MCQ-FAR-00237.mcq-concept": 1,
+    "MCQ-FAR-00237.mcq-explain-choices": 2,
+    "MCQ-FAR-00237.mcq-concept": 2,
     "MCQ-FAR-00237.mcq-remember": 1
   }
 }

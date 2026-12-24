@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00693.mcq-concept.v1",
+      "id": "MCQ-AUD-00693.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "A customer account sometimes ends the year with a credit balance: the customer overpaid, paid the same invoice twice, or paid in advance for goods not yet shipped, or a credit memo exceeded the amount owed. A credit balance is not a smaller receivable. It is an amount the entity owes the customer, so when credit balances are material in total, they are reported as a liability (for advance payments, a contract liability under ASC 606) rather than netted against the debit balances.\n\nThe aged trial balance total nets debit and credit balances together, so agreeing it to the general ledger does not reveal them. The auditor sorts the trial balance to list the credit balances, asks why the large ones arose, and proposes reclassifying them. An unexplained credit balance can also point to a payment posted to the wrong customer's account.\n\n| | As drafted | Corrected |\n|---|---:|---:|\n| Accounts receivable, gross | $780,000 | $800,000 |\n| Less: allowance for credit losses | (30,000) | (30,000) |\n| Accounts receivable, net | $750,000 | $770,000 |\n| Amounts due to customers | 0 | 20,000 |\n\nThe proposed entry:\n\n```journal\nDecember 31, Year 1\nDr. Accounts Receivable[a] 20,000\nCr. Amounts Due to Customers[l] 20,000\n```\n\nSee [Credit Balances in Customer Accounts](/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue#credit-balances-in-customer-accounts).",
+      "text": "A credit balance arises when a customer overpays, pays twice, pays in advance, or gets a credit memo larger than what it owes. The entity owes that money to the customer. If material in total, it is reported as a liability (a contract liability under ASC 606 for advance payments).\n\nThe ledger total nets debits and credits, so agreeing it to the trial balance hides this. The auditor lists the credit balances, asks about large ones, and proposes reclassifying:\n\n| | As drafted | Corrected |\n|---|---:|---:|\n| Accounts receivable, gross | $780,000 | $800,000 |\n| Less: allowance for credit losses | (30,000) | (30,000) |\n| Accounts receivable, net | $750,000 | $770,000 |\n| Amounts due to customers | 0 | 20,000 |\n\n```journal\nDecember 31, Year 1\nDr. Accounts Receivable[a] 20,000\nCr. Amounts Due to Customers[l] 20,000\n```\n\nSee [Credit Balances in Customer Accounts](/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue#credit-balances-in-customer-accounts).",
       "followups": [
         "Why doesn't agreeing the trial balance reveal credit balances?",
         "When is a customer prepayment a contract liability?",
         "What if the credit balances were immaterial?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00693.mcq-explain-choices": 1,
-    "MCQ-AUD-00693.mcq-concept": 1,
+    "MCQ-AUD-00693.mcq-concept": 2,
     "MCQ-AUD-00693.mcq-remember": 1
   }
 }

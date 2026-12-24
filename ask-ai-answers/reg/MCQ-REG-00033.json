@@ -3,33 +3,33 @@
   "hash": "81c5b66f0374",
   "answers": [
     {
-      "id": "MCQ-REG-00033.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00033.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the firm with six CPA owners and four non-CPA owners who work in it full-time. Under the UAA, a simple majority of a firm's ownership, in both financial interests and voting rights, must belong to licensed CPAs, and every owner who is not a CPA must actively participate in the firm or an affiliated entity.\n\nWith ten owners holding equal interests and votes, each owner holds 10% of both.\n\n**Six CPA owners and four non-CPA owners who work in it full-time.** This is the answer. Six of ten is 60%, more than half, and all four non-CPA owners actively participate.\n\n**Five CPA owners and five non-CPA owners who work in it full-time.** Five of ten is exactly 50%. A simple majority means more than half, so a tie falls short, even though the non-CPA owners all work in the firm.\n\n**Seven CPA owners, two non-CPA owners who work in it, and one passive investor.** The CPAs hold 70%, so the majority test is met. The firm fails the second test: a passive investor who does not work in the firm cannot be an owner at all, however small the stake.\n\n**Four CPA owners and six owners who passed the exam but hold no license.** Passing the exam does not make someone a licensee, so only the four licensed owners count toward the majority: 40%. The other six sit on the non-CPA side of the count.\n\nThe majority is measured by both financial interests and voting rights. Here the two always match, because every owner holds an equal share of each, so a head count settles it.",
+      "text": "The answer is the firm with six CPA owners and four non-CPA owners who work in it full-time. Under the UAA, licensed CPAs must hold more than half of the financial interests and voting rights, and every other owner must actively participate in the firm or an affiliated entity.\n\n**Six CPA owners and four non-CPA owners who work in it full-time.** This is the answer. CPAs hold 60%, and all four other owners work there.\n\n**Five CPA owners and five non-CPA owners who work in it full-time.** CPAs hold exactly 50%, which is not more than half.\n\n**Seven CPA owners, two non-CPA owners who work in it, and one passive investor.** CPAs hold 70%, but a passive investor cannot be an owner.\n\n**Four CPA owners and six owners who passed the exam but hold no license.** Passing the exam does not make someone a CPA, so CPAs hold only 40%.",
       "followups": [
         "Must the CPA owners be licensed in State X itself?",
         "Does a firm with no office in State X need a permit?",
         "What if the passive investor began working in the firm?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00033.mcq-concept.v1",
+      "id": "MCQ-REG-00033.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests who may own a CPA firm that holds a permit.\n\nIn plain English, a firm that calls itself a CPA firm or performs attest work must be controlled by licensed CPAs, and anyone else who owns part of it must be someone who works there, not an outside investor.\n\nUnder the UAA, a firm needs a permit from a state's board if it has an office in the state and performs attest services or uses the title \"CPA\" or \"CPA firm\". To get and keep the permit, it must pass two ownership tests:\n\n1. **Majority test.** A simple majority of the ownership, measured by both financial interests and voting rights, must belong to CPAs licensed in some state. A simple majority is more than 50%.\n2. **Participation test.** Owners who are not CPAs must be individuals who actively participate in the firm or an affiliated entity. A passive investor cannot be an owner.\n\n| Firm | Licensed CPAs' share | Problem |\n|---|---|---|\n| 6 CPAs, 4 non-CPAs working full-time | 60% | None |\n| 5 CPAs, 5 non-CPAs working full-time | 50% | Not more than half |\n| 7 CPAs, 2 working non-CPAs, 1 passive investor | 70% | A passive investor cannot be an owner |\n| 4 CPAs, 6 owners who passed the exam without a license | 40% | Not more than half |\n\nOnly the firm with six CPA owners and four non-CPA owners who work in it full-time passes both tests. See [Firm Permits](/reg/ethics-and-federal-tax-procedures/licensing-and-disciplinary-systems#firm-permits).",
+      "text": "A CPA firm must be controlled by licensed CPAs, and its other owners must work there. Under the UAA, a firm must pass two ownership tests to get and keep a permit:\n\n1. **Majority test.** A simple majority of the ownership, measured by both financial interests and voting rights, must belong to CPAs licensed in some state. A simple majority is more than 50%.\n2. **Participation test.** Owners who are not CPAs must be individuals who actively participate in the firm or an affiliated entity. A passive investor cannot be an owner.\n\nEvery owner here has an equal share, so counting owners settles the first test. Only the firm with six CPA owners and four working non-CPA owners passes both. See [Firm Permits](/reg/ethics-and-federal-tax-procedures/licensing-and-disciplinary-systems#firm-permits).",
       "followups": [
         "Can a non-CPA owner work for an affiliated entity instead?",
         "When does a firm need a permit from a state board?",
         "What peer review does a firm need to renew its permit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00033.mcq-explain-choices": 1,
-    "MCQ-REG-00033.mcq-concept": 1,
+    "MCQ-REG-00033.mcq-explain-choices": 2,
+    "MCQ-REG-00033.mcq-concept": 2,
     "MCQ-REG-00033.mcq-remember": 1
   }
 }

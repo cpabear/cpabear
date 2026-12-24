@@ -3,33 +3,33 @@
   "hash": "a7a8d3a6887e",
   "answers": [
     {
-      "id": "MCQ-AUD-01082.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01082.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to express a qualified opinion because the statements are misstated. With any inconsistency, the auditor's first job is to decide which document is wrong. Here the MD&A's $48 million is right, and the income statement's $52 million includes $4 million of revenue for services Polar will not perform until the following year.\n\n**Express a qualified opinion because the statements are misstated.** This is the answer. The problem is a misstatement of the financial statements, so the auditor evaluates it like any other misstatement. Management refuses to adjust, and the $4 million overstatement is material but not pervasive, which leads to a qualified opinion.\n\n**Describe the inconsistency in the report's Other Information section.** That is the response when the other information is wrong and stays uncorrected. Here the MD&A is correct, so there is no misstatement of the other information to describe.\n\n**Ask management to change the MD&A to agree with the income statement.** This would remove the inconsistency by making the MD&A wrong as well, with both reporting $52 million. The correction belongs in the income statement, which should show $52 million - $4 million = $48 million, the amount already in the MD&A.\n\n**Add an emphasis-of-matter paragraph that points to the difference.** An emphasis-of-matter paragraph draws attention to a matter appropriately presented or disclosed in the financial statements. It cannot stand in for a modified opinion when the statements are misstated.",
+      "text": "The answer is to express a qualified opinion because the statements are misstated. First decide which document is wrong. The MD&A's $48 million is right. The income statement's $52 million includes $4 million of revenue for services not yet to be performed.\n\n**Express a qualified opinion because the statements are misstated.** This is the answer. Management refuses to adjust, and the overstatement is material but not pervasive.\n\n**Describe the inconsistency in the report's Other Information section.** That is for other information that is wrong and uncorrected. Here the MD&A is correct.\n\n**Ask management to change the MD&A to agree with the income statement.** This would make both documents wrong. The income statement needs fixing: $52 million - $4 million = $48 million.\n\n**Add an emphasis-of-matter paragraph that points to the difference.** That paragraph draws attention to a matter properly presented or disclosed in the statements. It cannot replace a modified opinion for a misstatement.",
       "followups": [
         "What if the overstatement were material and pervasive?",
         "How does the auditor decide which document is wrong?",
         "Should the auditor still read the rest of the MD&A?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01082.mcq-concept.v1",
+      "id": "MCQ-AUD-01082.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the first decision the auditor makes when the other information and the financial statements disagree: which one is wrong. An inconsistency only says the two documents do not match. The response depends entirely on where the error is.\n\nWhen the auditor finds an apparent material inconsistency, it discusses it with management and performs other procedures as needed to decide where the problem lies. Then the path splits:\n\n| Which document is wrong? | What the problem is | If management will not correct it |\n|---|---|---|\n| The other information | A misstatement of the other information | Go to those charged with governance; then describe it in the Other Information section, or in serious cases withhold the report or withdraw |\n| The financial statements | A misstatement of the financial statements | Evaluate it like any other misstatement and modify the opinion if it is material |\n\nAt Polar, the auditor concluded that the MD&A's $48 million is right and that the income statement overstates revenue by $4 million, for services not yet performed. So the problem sits in the financial statements. Management will not adjust, and the misstatement is material but not pervasive, so the auditor expresses a qualified opinion. Nothing goes in the Other Information section, because the MD&A is correct.",
+      "text": "When other information and the statements disagree, the auditor first decides which one is wrong. It discusses the difference with management and does whatever else is needed to decide. The response then depends on where the error is.\n\n| Which is wrong? | If management will not correct it |\n|---|---|\n| The other information | Go to those charged with governance. If still uncorrected, describe it in the Other Information section or, in serious cases, withhold the report or withdraw |\n| The financial statements | Evaluate it like any misstatement and modify the opinion if material |\n\nAt Polar, the statements are wrong. The misstatement is material but not pervasive, so the opinion is qualified. Nothing goes in the Other Information section, because the MD&A is correct.",
       "followups": [
         "What if the MD&A had been the wrong document?",
         "Does the Other Information section mention the revenue difference?",
         "What if management corrected the income statement before the report date?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01082.mcq-explain-choices": 1,
-    "MCQ-AUD-01082.mcq-concept": 1,
+    "MCQ-AUD-01082.mcq-explain-choices": 2,
+    "MCQ-AUD-01082.mcq-concept": 2,
     "MCQ-AUD-01082.mcq-remember": 1
   }
 }

@@ -15,20 +15,20 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00866.mcq-concept.v1",
+      "id": "MCQ-TCP-00866.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests the tax treatment of a Roth conversion and the rule that it cannot be undone.\n\n**The idea.** Converting a traditional IRA to a Roth IRA means paying tax now so that future growth and qualified withdrawals are tax-free. Because the tax is paid up front, the timing and size of a conversion matter, and there is no second chance if the market falls after it.\n\n**The rule.** The converted amount, less any basis, is ordinary income in the year of the conversion. A conversion can no longer be undone, so a decline in value afterward does not reduce the tax. A conversion belongs in a low-income year, such as the years between retirement and required minimum distributions, and should be sized from a careful projection to fill a low bracket without crossing into the hidden rates above. IRA income is not net investment income, but it raises MAGI, so it can still increase the NIIT, trim the senior deduction, or push dividends out of the 0% band.\n\n**Applied here.** Shiloh converted $60,000 of pretax money in January, so all $60,000 is 2026 ordinary income. The later drop to $45,000 changes nothing on the return, and losses inside the Roth IRA are not deductible. Shiloh's only protection was planning: converting in smaller pieces, or later in the year once income was known.\n\nSee [Retirement and Health Accounts](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#retirement-and-health-accounts).",
+      "text": "A Roth conversion means paying tax now so that later qualified withdrawals are tax-free. The amount converted, less any basis, is ordinary income that year.\n\nA conversion cannot be undone. If the value falls afterward, the tax does not. That is why the size and year of a conversion should come from a careful projection, ideally in a low-income year.\n\nSo Shiloh reports $60,000, although the account is now worth $45,000. See [Retirement and Health Accounts](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#retirement-and-health-accounts).",
       "followups": [
         "Can a conversion push dividends out of the 0% band?",
         "What is the deadline for a 2026 Roth conversion?",
         "Should I convert all at once or over several years?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-TCP-00866.mcq-explain-choices": 1,
-    "MCQ-TCP-00866.mcq-concept": 1
+    "MCQ-TCP-00866.mcq-concept": 2
   }
 }

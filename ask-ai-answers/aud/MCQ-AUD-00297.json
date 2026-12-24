@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00297.mcq-concept.v1",
+      "id": "MCQ-AUD-00297.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests COSO's standard for effective internal control and what a major deficiency does to it.\n\nThe idea: the five components are not a menu on which an entity can score well on most and pass. They work as one system. Control activities, however well designed, can drift out of operation, and monitoring is what tells management when that happens.\n\nCOSO's test has three parts. Internal control is effective only when:\n\n1. Each of the five components is present and functioning.\n2. Each relevant principle is present and functioning.\n3. The five components operate together as an integrated system.\n\nA deficiency that severely reduces the likelihood that the entity can achieve its objectives is a major deficiency, and management cannot conclude that internal control is effective while one exists. Before calling a deficiency major, management considers whether other components mitigate it; once it is judged major, nothing elsewhere offsets it.\n\nBear Co.'s control activities are well designed and operating, but no one evaluates whether they continue to function. Management weighed the system as a whole and still judged the monitoring gap to be a major deficiency. So however strong the other four components are, management cannot conclude that internal control is effective. See [How the Framework Is Built](/aud/internal-control/coso-framework#how-the-framework-is-built).",
+      "text": "The five components work as one system. Internal control is effective only when:\n\n1. Each of the five components is present and functioning.\n2. Each relevant principle is present and functioning.\n3. The five components operate together as an integrated system.\n\nManagement considers whether other components mitigate a deficiency before calling it major. Once it is major, management cannot conclude that control is effective. So Bear's strong control activities do not save it. See [How the Framework Is Built](/aud/internal-control/coso-framework#how-the-framework-is-built).",
       "followups": [
         "What kinds of evaluations would close Bear's monitoring gap?",
         "Who should hear about Bear's monitoring deficiency?",
         "Are points of focus part of the effectiveness test?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00297.mcq-explain-choices": 1,
-    "MCQ-AUD-00297.mcq-concept": 1,
+    "MCQ-AUD-00297.mcq-concept": 2,
     "MCQ-AUD-00297.mcq-remember": 1
   }
 }

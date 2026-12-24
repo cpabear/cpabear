@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00895.mcq-concept.v1",
+      "id": "MCQ-BAR-00895.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a proprietary fund splits net position into its three components.\n\nThe idea: total net position is one number, but readers want to know how much of it is tied up in capital assets, how much outsiders have limited, and how much is free to use. The components answer those questions in that order, with unrestricted as whatever is left.\n\nThe rule:\n\n- **Net investment in capital assets:** capital assets, net of accumulated depreciation, less the debt that financed them, current and noncurrent portions alike.\n- **Restricted:** resources whose use is constrained by external parties, such as creditors through a bond indenture, or by law. Liabilities payable from those resources reduce the amount.\n- **Unrestricted:** the residual. Designations by the governing board are not restrictions, so they stay here.\n\nFor the airport fund:\n\n| Component | Computation | Amount |\n|---|---|--:|\n| Net investment in capital assets | $30,000,000 - $14,000,000 | $16,000,000 |\n| Restricted for debt service | Indenture reserve | 1,200,000 |\n| Unrestricted | $20,000,000 - $16,000,000 - $1,200,000 | 2,800,000 |\n| Total net position | | $20,000,000 |\n\nThe $800,000 designated for the expansion is inside the $2,800,000. See [Statement of Net Position](/bar/governmental-financial-statements/proprietary-funds-financial-statements#statement-of-net-position).",
+      "text": "A proprietary fund splits net position into three parts:\n\n- **Net investment in capital assets:** capital assets net of depreciation, less the debt that financed them, both current and noncurrent.\n- **Restricted:** limited by outside parties, such as creditors through a bond indenture, or by law, less liabilities payable from those resources.\n- **Unrestricted:** whatever is left.\n\nA board designation is not a restriction, so the $800,000 stays unrestricted. See [Statement of Net Position](/bar/governmental-financial-statements/proprietary-funds-financial-statements#statement-of-net-position).",
       "followups": [
         "How does the chapter's water utility compute its net investment?",
         "What external parties can create a restriction?",
         "Is a deferred outflow from a refunding part of net investment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00895.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00895.mcq-explain-choices": 1,
-    "MCQ-BAR-00895.mcq-concept": 1,
+    "MCQ-BAR-00895.mcq-concept": 2,
     "MCQ-BAR-00895.mcq-steps": 1
   }
 }

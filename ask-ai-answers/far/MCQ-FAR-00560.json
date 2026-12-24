@@ -3,33 +3,33 @@
   "hash": "1cefeb8bac37",
   "answers": [
     {
-      "id": "MCQ-FAR-00560.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00560.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"A 12-month lease with a 12-month renewal option Kodiak is unlikely to exercise.\" A lease qualifies for the short-term exception only if, at commencement, its lease term is 12 months or less and it has no purchase option the lessee is reasonably certain to exercise.\n\n**A 10-month lease with a purchase option Kodiak is reasonably certain to exercise.** The term is short enough, but a purchase option the lessee is reasonably certain to exercise disqualifies a lease however short its term. Kodiak is in substance buying the asset.\n\n**A 9-month lease with a 6-month renewal option Kodiak is reasonably certain to exercise.** The lease term includes renewal periods the lessee is reasonably certain to exercise, so the term is 9 + 6 = 15 months, more than 12.\n\n**A four-year lease that, at the end of this year, has 10 months left to run.** The 12-month test is applied at commencement, when this lease had a four-year term. It stays on the balance sheet as it nears its end.\n\n**A 12-month lease with a 12-month renewal option Kodiak is unlikely to exercise.** This is the answer. Kodiak is not reasonably certain to renew, so the lease term is the 12-month noncancelable period, which meets \"12 months or less,\" and there is no purchase option. Kodiak expenses the payments straight-line over the term and records no ROU asset or lease liability.",
+      "text": "The answer is \"A 12-month lease with a 12-month renewal option Kodiak is unlikely to exercise.\" At commencement, the lease term must be 12 months or less, with no purchase option the lessee is reasonably certain to exercise.\n\n**A 10-month lease with a purchase option Kodiak is reasonably certain to exercise.** The term is short enough, but a purchase option Kodiak is reasonably certain to exercise disqualifies any lease.\n\n**A 9-month lease with a 6-month renewal option Kodiak is reasonably certain to exercise.** A renewal Kodiak is reasonably certain to exercise counts in the term, making it 15 months.\n\n**A four-year lease that, at the end of this year, has 10 months left to run.** The 12-month test is applied at commencement, when the term was four years.\n\n**A 12-month lease with a 12-month renewal option Kodiak is unlikely to exercise.** This is the answer. The term is 12 months, with no purchase option.",
       "followups": [
         "How does Kodiak record its payments under the exception?",
         "Can Kodiak elect the exception lease by lease?",
         "Does a termination option affect the 12-month test?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00560.mcq-concept.v1",
+      "id": "MCQ-FAR-00560.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the short-term lease exception. For a short lease, recording an ROU asset and a liability adds little, so a lessee may elect to leave such leases off the balance sheet and expense the payments on a straight-line basis over the lease term. The election is made by class of underlying asset, not lease by lease.\n\nA lease qualifies only if, at commencement:\n\n1. Its **lease term** is 12 months or less, and\n2. It has **no purchase option** the lessee is reasonably certain to exercise.\n\nThe lease term is the same one used to measure any lease: the noncancelable period, plus periods covered by an option to extend that the lessee is reasonably certain to exercise, plus periods covered by an option to terminate that it is reasonably certain not to exercise. So a renewal option counts only if it is reasonably certain.\n\n| Lease | Test result | Qualifies? |\n|---|---|---|\n| 10 months, purchase option reasonably certain | Fails the purchase option test | No |\n| 9 months, 6-month renewal reasonably certain | Lease term is 15 months | No |\n| Four years, 10 months left | Lease term at commencement was four years | No |\n| 12 months, 12-month renewal unlikely | Lease term is 12 months, no purchase option | Yes |\n\nThat is why only the 12-month lease with an unlikely renewal may stay off Kodiak's balance sheet. See [Short-Term Lease Exception](/far/special-topics-and-transactions/lease-accounting#short-term-lease-exception).",
+      "text": "A lessee may elect, by class of asset, to keep **short-term leases** off the balance sheet and expense the payments straight-line. At commencement:\n\n1. The lease term is 12 months or less.\n2. There is no purchase option the lessee is reasonably certain to exercise.\n\nThe lease term includes renewals the lessee is reasonably certain to take, and periods after a termination option it is reasonably certain not to take. So an unlikely renewal does not count. See [Short-Term Lease Exception](/far/special-topics-and-transactions/lease-accounting#short-term-lease-exception).",
       "followups": [
         "How would a 13-month lease be accounted for?",
         "What if a short lease has free rent months?",
         "Are short-term lease payments expensed as paid?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-00560.mcq-explain-choices": 1,
-    "MCQ-FAR-00560.mcq-concept": 1,
+    "MCQ-FAR-00560.mcq-explain-choices": 2,
+    "MCQ-FAR-00560.mcq-concept": 2,
     "MCQ-FAR-00560.mcq-remember": 1
   }
 }

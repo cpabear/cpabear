@@ -3,33 +3,33 @@
   "hash": "d27a2e6308bc",
   "answers": [
     {
-      "id": "MCQ-ISC-00517.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00517.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"The policy is out of date; update it to the approved process.\" The CIO approved the switch from the change advisory board to peer approval in the repository two years ago, but the written policy, last updated four years ago, was never changed. The practice is authorized; the document is stale.\n\n**Staff are not following the procedure; require board approval again.** This would fit if engineers were skipping a procedure that is still required. Here management approved the new process in writing, so the engineers are following the current procedure. Bringing back the board would undo a decision management made.\n\n**The policy is out of date; update it to the approved process.** This is the answer. The difference between practice and policy exists because the document lagged behind an authorized change. The fix is to update the policy to describe peer approval in the repository. The CPA can then evaluate whether that process is adequate in its own right.\n\n**Training is inadequate; retrain the engineers on the written policy.** Retraining would teach the engineers a process management has replaced. Inadequate training fits people who do not know a requirement that still applies.\n\n**The difference is immaterial; document nothing about it.** A walkthrough documents every difference between practice and policy. An out-of-date policy misleads anyone who relies on it, such as a new engineer or an auditor, so the difference is worth reporting.\n\nThe policy's age, four years against a change made two years ago, is a clue that points to the stale document rather than a fact to set aside.",
+      "text": "The answer is \"The policy is out of date; update it to the approved process.\" The CIO approved peer approval two years ago, but the four-year-old policy was never changed.\n\n**Staff are not following the procedure; require board approval again.** The engineers follow the approved process. Restoring the board would undo management's decision.\n\n**The policy is out of date; update it to the approved process.** This is the answer. The CPA can then evaluate whether peer approval is adequate on its own terms.\n\n**Training is inadequate; retrain the engineers on the written policy.** Retraining would teach a process management has already replaced.\n\n**The difference is immaterial; document nothing about it.** A walkthrough documents differences. A stale policy misleads anyone who relies on it.",
       "followups": [
         "How would the CPA evaluate peer approval in the repository?",
         "What if the CIO had never approved the change?",
         "Which common criteria series covers change approval?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00517.mcq-concept.v1",
+      "id": "MCQ-ISC-00517.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what a difference between practice and policy means in a walkthrough, and why the CPA asks why it exists before recommending anything.\n\nThe idea: a walkthrough compares what people actually do with what the documented policy requires. When the two differ, the difference itself does not say who is wrong. Sometimes people are not doing what they should, and sometimes the document no longer describes what they should do.\n\nThe rule: a difference between practice and policy usually has one of three explanations, and each leads to a different recommendation.\n\n| Explanation | What the facts look like | Recommendation |\n|---|---|---|\n| People are not following the procedure | The requirement still applies, and people skip it | Enforce the procedure |\n| The policy is out of date | Management authorized a new practice, but the document was never changed | Update the policy |\n| Training is inadequate | People do not know a requirement that still applies | Train them on it |\n\nApplied to Bear Co.: the policy, last updated four years ago, requires the change advisory board's approval. The engineers use peer approval in the repository, a change the CIO approved in writing two years ago. The practice is authorized and the engineers follow it, so the written policy is what is wrong.\n\nSo the CPA documents the difference and recommends updating the policy to the approved process, then evaluates whether peer approval is adequate on its own terms. See [Walkthroughs of IT Security Procedures](/isc/security/security-testing#walkthroughs-of-it-security-procedures).",
+      "text": "When practice differs from policy, the difference alone does not say which is wrong. The CPA finds out why:\n\n| Explanation | What the facts look like | Recommendation |\n|---|---|---|\n| People are not following the procedure | The requirement still applies, and people skip it | Enforce the procedure |\n| The policy is out of date | Management authorized a new practice, but the document was never changed | Update the policy |\n| Training is inadequate | People do not know a requirement that still applies | Train them on it |\n\nThe CIO approved Bear's new process in writing, and the engineers follow it. So the written policy is what is wrong. The CPA documents the difference, recommends updating the policy, and then evaluates whether peer approval is adequate. See [Walkthroughs of IT Security Procedures](/isc/security/security-testing#walkthroughs-of-it-security-procedures).",
       "followups": [
         "What steps does a walkthrough follow from start to finish?",
         "Why should the CPA ask why a difference exists?",
         "How would inadequate training look in a walkthrough?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00517.mcq-explain-choices": 1,
-    "MCQ-ISC-00517.mcq-concept": 1,
+    "MCQ-ISC-00517.mcq-explain-choices": 2,
+    "MCQ-ISC-00517.mcq-concept": 2,
     "MCQ-ISC-00517.mcq-remember": 1
   }
 }

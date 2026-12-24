@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00262.mcq-concept.v1",
+      "id": "MCQ-BAR-00262.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests one-at-a-time sensitivity analysis on a budget, and why a price change and a volume change of the same size have different effects.\n\nThe idea: operating income is what is left after variable and fixed costs, so it is small next to sales. Any change in revenue that is not matched by a change in costs lands entirely on that small number.\n\n- **Price** changes revenue without changing variable cost per unit, so every dollar of a price cut comes straight out of operating income.\n- **Volume** changes revenue and variable costs together, so only the contribution margin on the lost units is lost.\n\n| | Budget | Price 10% lower | Volume 10% lower |\n|---|---:|---:|---:|\n| Sales | $2,000,000 | $1,800,000 | $1,800,000 |\n| Variable costs | (1,200,000) | (1,200,000) | (1,080,000) |\n| Contribution margin | 800,000 | 600,000 | 720,000 |\n| Fixed costs | (600,000) | (600,000) | (600,000) |\n| Operating income | $200,000 | $0 | $120,000 |\n| Change | | -100% | -40% |\n\nThe 40% follows from operating leverage: the degree of operating leverage is $800,000 ÷ $200,000 = 4.0, so a 10% change in volume moves operating income 4.0 × 10% = 40%. A 10% price change moves it by 10% of sales, $200,000, which is all of the $200,000 of operating income. The answer is 100%; 40%. See [One Assumption at a Time](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#one-assumption-at-a-time).",
+      "text": "A price change and a volume change of the same size do not have the same effect.\n\n- **Price** changes revenue but not variable cost per unit. Every dollar of a price cut comes straight out of operating income.\n- **Volume** changes revenue and variable costs together. Only the contribution margin on the lost units is lost.\n\nFixed costs stay put either way. Because operating income is small next to sales, both changes hit it hard. That is why Kodiak's price cut wipes out all of it and the volume drop takes 40%. See [One Assumption at a Time](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#one-assumption-at-a-time).",
       "followups": [
         "Why is operating leverage so high in this budget?",
         "How would a tornado ranking treat price and volume?",
         "What if fixed costs were $400,000 instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00262.mcq-steps.v1",
+      "id": "MCQ-BAR-00262.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find budgeted operating income.** $2,000,000 - $1,200,000 - $600,000 = $200,000.\n2. **Cut the price 10%.** Sales fall by 10% × $2,000,000 = $200,000. Units are unchanged, so variable costs stay at $1,200,000 and fixed costs at $600,000.\n3. **Compute operating income at the lower price.** $1,800,000 - $1,200,000 - $600,000 = $0, a drop of $200,000 ÷ $200,000 = 100%.\n4. **Cut the volume 10%.** Sales and variable costs both fall 10%, to $1,800,000 and $1,080,000. Fixed costs stay at $600,000.\n5. **Compute operating income at the lower volume.** $1,800,000 - $1,080,000 - $600,000 = $120,000, a drop of $80,000 ÷ $200,000 = 40%.\n6. **Answer in the order asked.** Price first, then volume: 100%; 40%.\n\nOn the exam, the degree of operating leverage is a shortcut for the volume change: contribution margin ÷ operating income = $800,000 ÷ $200,000 = 4.0, and 4.0 × 10% = 40%. It does not work for a price change, which leaves variable costs where they are.",
+      "text": "1. **Find budgeted operating income.** $2,000,000 - $1,200,000 - $600,000 = $200,000.\n2. **Cut the price 10%.** Sales fall to $1,800,000. Costs stay: $1,800,000 - $1,200,000 - $600,000 = $0, a **100%** drop.\n3. **Cut the volume 10%.** Sales fall to $1,800,000 and variable costs to $1,080,000. Operating income is $1,800,000 - $1,080,000 - $600,000 = $120,000.\n4. **Measure that drop.** Income fell by $80,000, and $80,000 ÷ $200,000 = **40%**.\n\nThe operating leverage shortcut, 4.0 × 10% = 40%, works for volume only, not price.",
       "followups": [
         "What if the selling price rose 10% instead?",
         "How far could volume fall before Kodiak breaks even?",
         "Why doesn't the operating leverage shortcut fit a price cut?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00262.mcq-explain-choices": 1,
-    "MCQ-BAR-00262.mcq-concept": 1,
-    "MCQ-BAR-00262.mcq-steps": 1
+    "MCQ-BAR-00262.mcq-concept": 2,
+    "MCQ-BAR-00262.mcq-steps": 2
   }
 }

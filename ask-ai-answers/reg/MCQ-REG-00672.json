@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00672.mcq-concept.v1",
+      "id": "MCQ-REG-00672.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what counts as gross receipts on Schedule C.\n\nThe idea is simple: everything the business earns is income, in whatever form it arrives and whether or not anyone reports it to the IRS. Gross receipts include sales (less returns and allowances), fees for services, the fair market value of goods or services received in barter, interest on business accounts, and recoveries of amounts deducted in earlier years. Borrowed money is not income, because it comes with an obligation to repay.\n\n| Item | Included? | Amount |\n|---|---|---:|\n| Fees on Forms 1099-NEC | Yes | $60,000 |\n| Fees with no Form 1099 | Yes: income whether or not reported | 30,000 |\n| Furniture received for services | Yes: barter, at fair market value | 4,000 |\n| Refund of premiums deducted in 2025 | Yes: a recovery of a deduction that reduced tax | 1,000 |\n| Bank loan proceeds | No: must be repaid | 0 |\n| Total | | $95,000 |\n\nFor payments made after 2025, the threshold for a business to file Form 1099-NEC rose from $600 to $2,000, so more of a sole proprietor's fees arrive with no form at all. That changes the paperwork, not the income. See [Income](/reg/taxation-of-entities/sole-proprietorship#income).",
+      "text": "Everything the business earns is income, in any form and whether or not the IRS is told. Gross receipts include fees, the fair market value of property or services received in barter, and recoveries of amounts deducted in earlier years. Borrowed money is not income, because it must be repaid.\n\nSo the $60,000 of 1099 fees, the $30,000 of other fees, the $4,000 furniture, and the $1,000 premium refund (its deduction reduced her tax) count, for $95,000. The loan does not.\n\nSee [Income](/reg/taxation-of-entities/sole-proprietorship#income).",
       "followups": [
         "When does a payment platform file Form 1099-K?",
         "Is interest on the business bank account Schedule C income?",
         "Are sales returns subtracted from gross receipts?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00672.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00672.mcq-explain-choices": 1,
-    "MCQ-REG-00672.mcq-concept": 1,
+    "MCQ-REG-00672.mcq-concept": 2,
     "MCQ-REG-00672.mcq-steps": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "0e6ff9d2adb8",
   "answers": [
     {
-      "id": "MCQ-ISC-00409.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00409.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is open and flexible. It is one of COBIT 2019's three governance framework principles, which describe how the COBIT framework itself is built. The other three choices are governance system principles, which describe the governance system an enterprise builds with it.\n\n**Dynamic governance system.** This is a governance system principle. It says the enterprise's governance system adapts when design factors, such as strategy or technology, change. It is about the enterprise's system, not the framework.\n\n**End-to-end governance system.** Also a governance system principle. It says the governance system covers all of the enterprise's information and technology, not only the IT function. Again, it describes the enterprise's system.\n\n**Open and flexible.** This is the answer. This governance framework principle says the COBIT framework itself can take in new content and adapt to new issues. It sits alongside the other two framework principles: based on a conceptual model, and aligned to major standards.\n\n**Tailored to enterprise needs.** A governance system principle: the enterprise customizes its governance system using design factors. \"Flexible\" and \"tailored\" sound alike, which is the trap, but tailoring is something the enterprise does to its own system, while openness and flexibility describe the framework.\n\nNotice that every wrong choice describes the enterprise's governance system, and two of them even contain the words \"governance system.\" That is a useful tell on the exam.",
+      "text": "The answer is open and flexible. It is one of the three **governance framework** principles, about how COBIT itself is built. The other choices are **governance system** principles.\n\n**Dynamic governance system.** This says the enterprise's system adapts when design factors change.\n\n**End-to-end governance system.** This says the system covers all the enterprise's information and technology.\n\n**Open and flexible.** This is the answer. The COBIT framework can take in new content and adapt to new issues.\n\n**Tailored to enterprise needs.** This says the enterprise customizes its own system. It sounds like \"flexible\" but is a system principle.",
       "followups": [
         "What does \"based on a conceptual model\" mean?",
         "What are all six governance system principles?",
         "How do focus areas show COBIT is open and flexible?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00409.mcq-concept.v1",
+      "id": "MCQ-ISC-00409.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the difference between COBIT 2019's two sets of principles.\n\nThe idea: COBIT is both a framework (a published model) and a guide for building something (each enterprise's governance system). It has principles for each. One set says what a good governance system should be; the other says how the COBIT framework itself is designed.\n\n| Set | Describes | Principles |\n|---|---|---|\n| **Six governance system principles** | The governance system an enterprise builds | Provide stakeholder value; holistic approach; dynamic governance system; governance distinct from management; tailored to enterprise needs; end-to-end governance system |\n| **Three governance framework principles** | The COBIT framework itself | Based on a conceptual model; open and flexible; aligned to major standards |\n\n\"Open and flexible\" means the framework can take in new content and adapt to new issues. The chapter ties it to focus areas: because new topics keep arising, the number of focus areas is virtually unlimited, and that is part of what makes COBIT open and flexible.\n\nOf the four choices, three come from the first row: dynamic, end-to-end, and tailored to enterprise needs all describe an enterprise's governance system. Only open and flexible comes from the second row, so it is the governance framework principle. See [Governance Framework Principles (Three)](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#governance-framework-principles-three).",
+      "text": "COBIT 2019 is both a framework and a guide for building each enterprise's governance system, so it has principles for each.\n\n| Set | Principles |\n|---|---|\n| **Six governance system principles** | Provide stakeholder value; holistic approach; dynamic; distinct from management; tailored to enterprise needs; end-to-end |\n| **Three governance framework principles** | Based on a conceptual model; open and flexible; aligned to major standards |\n\nOnly \"open and flexible\" describes the framework itself. See [Governance Framework Principles (Three)](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#governance-framework-principles-three).",
       "followups": [
         "What does \"aligned to major standards\" let COBIT do?",
         "What are the seven components of a governance system?",
         "How is tailoring different from openness?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00409.mcq-explain-choices": 1,
-    "MCQ-ISC-00409.mcq-concept": 1,
+    "MCQ-ISC-00409.mcq-explain-choices": 2,
+    "MCQ-ISC-00409.mcq-concept": 2,
     "MCQ-ISC-00409.mcq-remember": 1
   }
 }

@@ -53,9 +53,9 @@
       "hash": "1b4d5f878169",
       "answers": [
         {
-          "id": "aud-compliance-with-laws-and-regulations.other-laws-responsibility.card-plain.v1",
+          "id": "aud-compliance-with-laws-and-regulations.other-laws-responsibility.card-plain.v2",
           "preset": "card-plain",
-          "text": "A restaurant has to follow fire codes, health codes, hiring laws, parking rules, and hundreds more. None of them tells it what profit to report. An auditor who tried to check them all would never finish, and would need to be a fire inspector and a lawyer besides.\n\nSo the standards ask for something smaller and definite: put the question to the people in charge, read what the regulators have written to them, and keep your eyes open. If a violation is big enough to bring a fine or shut the doors, it has probably left a trail in one of those places. The auditor never promises to have found every one.",
+          "text": "A company follows hundreds of laws, such as fire and health codes, that do not set any figure in its statements. An auditor cannot test them all.\n\nSo the auditor does limited steps: ask management and the board, and read letters from regulators, while staying alert. There is no promise to find every violation.",
           "followups": [
             "What are the two specified procedures?",
             "Why do these laws matter to the statements at all?",
@@ -90,7 +90,7 @@
         }
       ],
       "versions": {
-        "aud-compliance-with-laws-and-regulations.other-laws-responsibility.card-plain": 1,
+        "aud-compliance-with-laws-and-regulations.other-laws-responsibility.card-plain": 2,
         "aud-compliance-with-laws-and-regulations.other-laws-responsibility.card-example": 1,
         "aud-compliance-with-laws-and-regulations.other-laws-responsibility.card-matters": 1
       }
@@ -159,9 +159,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-compliance-with-laws-and-regulations.noncompliance-definition.card-example.v1",
+          "id": "aud-compliance-with-laws-and-regulations.noncompliance-definition.card-example.v2",
           "preset": "card-example",
-          "text": "Four things happen at Koala Co. this year.\n\n- A driver tips waste oil into a river to save time on a delivery route. This is **noncompliance**: it was done on Koala's work.\n- The office forgets to renew a food license. This is **noncompliance**, though nobody meant it.\n- A consultant pays an official to speed up a building permit for Koala. This is **noncompliance**, since it was done on Koala's behalf.\n- The controller hides income from a home rental on a personal tax return. This is **not** Koala's noncompliance.\n\nThe controller's tax problem may still make the auditor think harder about the controller's honesty, but it creates no fine for Koala.",
+          "text": "At Koala Co., a driver dumps waste oil in a river on a delivery route. That is noncompliance. So is the office forgetting to renew a food license, even though nobody meant it, and a consultant bribing an official for a Koala building permit.\n\nThe controller hiding home rental income on a personal tax return is not Koala's noncompliance.",
           "followups": [
             "What would the auditor do about the unlicensed food sales?",
             "Could the waste oil create a liability for Koala?",
@@ -185,7 +185,7 @@
       ],
       "versions": {
         "aud-compliance-with-laws-and-regulations.noncompliance-definition.card-plain": 1,
-        "aud-compliance-with-laws-and-regulations.noncompliance-definition.card-example": 1,
+        "aud-compliance-with-laws-and-regulations.noncompliance-definition.card-example": 2,
         "aud-compliance-with-laws-and-regulations.noncompliance-definition.card-matters": 1
       }
     },
@@ -241,9 +241,9 @@
       "hash": "f584d28a32de",
       "answers": [
         {
-          "id": "aud-compliance-with-laws-and-regulations.detection-limits.card-plain.v1",
+          "id": "aud-compliance-with-laws-and-regulations.detection-limits.card-plain.v2",
           "preset": "card-plain",
-          "text": "An accountant looks at a company through its records, a bit like seeing a street through one window. Whatever happens in front of the window is easy to see. Whatever happens around the corner is not.\n\nA false tax return is right in front of the glass: the tax expense is in the ledger, and it can be recalculated. A factory venting fumes at night is around the corner. No invoice shows it, and even if the auditor smelled something, telling whether a limit was broken takes an engineer and a lawyer. Distance hurts twice, since the act is harder to see and harder to recognize.",
+          "text": "The auditor sees a company mostly through its accounting records.\n\nA false tax return shows up there: tax expense is in the ledger and can be recalculated. A factory venting fumes at night leaves no invoice, and judging whether a limit was broken takes engineers and lawyers. So a distant act is both harder to notice and harder to recognize as illegal.",
           "followups": [
             "Which illegal acts sit close to the statements?",
             "When does a distant act finally reach the statements?",
@@ -278,7 +278,7 @@
         }
       ],
       "versions": {
-        "aud-compliance-with-laws-and-regulations.detection-limits.card-plain": 1,
+        "aud-compliance-with-laws-and-regulations.detection-limits.card-plain": 2,
         "aud-compliance-with-laws-and-regulations.detection-limits.card-example": 1,
         "aud-compliance-with-laws-and-regulations.detection-limits.card-matters": 1
       }
@@ -382,9 +382,9 @@
       "hash": "b5a824035aae",
       "answers": [
         {
-          "id": "aud-compliance-with-laws-and-regulations.payments-that-signal-noncompliance.card-plain.v1",
+          "id": "aud-compliance-with-laws-and-regulations.payments-that-signal-noncompliance.card-plain.v2",
           "preset": "card-plain",
-          "text": "A bribe has to be disguised as something, and the disguises are few. It becomes a \"consulting fee\" with no consulting in it. It is tucked into an agent's commission that is far too big. It hides in a price that makes no sense, so the extra can flow to someone. Or it moves in cash, or through an account with a number and no name, so nobody can follow it.\n\nWhat ties the four together is that the payment does not fit what the company got for it. There may be a good explanation. The auditor's job is to ask for it and see whether it holds up.",
+          "text": "A bribe has to be disguised. It can pose as a \"consulting fee\" with no real work, an oversized commission, an odd price that leaves extra money to pass on, or cash and numbered accounts that are hard to trace.\n\nIn each, the payment does not fit what the company got. The auditor asks why.",
           "followups": [
             "What does the auditor do after spotting such a payment?",
             "Which other indicators does the standard list?",
@@ -419,7 +419,7 @@
         }
       ],
       "versions": {
-        "aud-compliance-with-laws-and-regulations.payments-that-signal-noncompliance.card-plain": 1,
+        "aud-compliance-with-laws-and-regulations.payments-that-signal-noncompliance.card-plain": 2,
         "aud-compliance-with-laws-and-regulations.payments-that-signal-noncompliance.card-example": 1,
         "aud-compliance-with-laws-and-regulations.payments-that-signal-noncompliance.card-matters": 1
       }
@@ -429,9 +429,9 @@
       "hash": "3e34aa2e2534",
       "answers": [
         {
-          "id": "aud-compliance-with-laws-and-regulations.indicators-of-noncompliance.card-plain.v1",
+          "id": "aud-compliance-with-laws-and-regulations.indicators-of-noncompliance.card-plain.v2",
           "preset": "card-plain",
-          "text": "Imagine paying a real estate agent three times the normal fee, on the sale of land to a town, with a bill that says only \"services.\" You would wonder where the rest of the money went.\n\nThat is all the auditor knows so far: the fee is triple the usual 4%, a foreign government is on the other side, and nobody has said what the agent did. It may be a bribe passed through the agent. It may be a hard market where agents charge more. The auditor does not have to decide which today, only to find out enough to know what it could do to the statements.",
+          "text": "The fee is triple the usual 4%, a foreign government is involved, and nobody has said what the agent did. That could hide a bribe, or it could be a hard market where agents charge more.\n\nThe auditor does not decide which yet. The next step is to learn enough to judge the possible effect on the statements.",
           "followups": [
             "What information would the auditor ask for?",
             "Which law covers bribes to foreign officials?",
@@ -466,7 +466,7 @@
         }
       ],
       "versions": {
-        "aud-compliance-with-laws-and-regulations.indicators-of-noncompliance.card-plain": 1,
+        "aud-compliance-with-laws-and-regulations.indicators-of-noncompliance.card-plain": 2,
         "aud-compliance-with-laws-and-regulations.indicators-of-noncompliance.card-example": 1,
         "aud-compliance-with-laws-and-regulations.indicators-of-noncompliance.card-matters": 1
       }
@@ -570,9 +570,9 @@
       "hash": "18a5b47f643a",
       "answers": [
         {
-          "id": "aud-compliance-with-laws-and-regulations.management-involved.card-plain.v1",
+          "id": "aud-compliance-with-laws-and-regulations.management-involved.card-plain.v2",
           "preset": "card-plain",
-          "text": "If the person selling you a house hid a leaking roof, you would not just knock the price of a roof off your offer. You would wonder about the wiring, the plumbing, and every \"it's fine\" you heard on the tour.\n\nThe people running the company have told the auditor many things that are hard to check: that all the debts are listed, that nothing is pledged, that no one is suing. If those same people took part in breaking the law, all of it needs a second look. The auditor also has to ask a harder question: can we work for these people at all?",
+          "text": "If managers helped break the law, the problem is bigger than the violation. The auditor has relied on their word for things that are hard to check, such as that all debts are listed and nobody is suing.\n\nAll of that now needs a second look. The auditor also has to consider whether to keep working for them.",
           "followups": [
             "When would the auditor actually withdraw?",
             "Who should the auditor report this to?",
@@ -607,7 +607,7 @@
         }
       ],
       "versions": {
-        "aud-compliance-with-laws-and-regulations.management-involved.card-plain": 1,
+        "aud-compliance-with-laws-and-regulations.management-involved.card-plain": 2,
         "aud-compliance-with-laws-and-regulations.management-involved.card-example": 1,
         "aud-compliance-with-laws-and-regulations.management-involved.card-matters": 1
       }
@@ -617,9 +617,9 @@
       "hash": "1a25037a67c8",
       "answers": [
         {
-          "id": "aud-compliance-with-laws-and-regulations.communicating-to-governance.card-plain.v1",
+          "id": "aud-compliance-with-laws-and-regulations.communicating-to-governance.card-plain.v2",
           "preset": "card-plain",
-          "text": "The board answers for whether the company obeys the law, so it needs to know when the company has not. The auditor passes along everything except the truly trivial, such as a late fee of a few dollars.\n\n\"It is too small to change the financial statements\" is not a reason to keep quiet. That test is for the numbers, and this is about conduct. A modest fine can point to a habit that will cost far more next time. And if the violation looks both deliberate and large, the auditor does not wait for the usual end-of-audit meeting, but speaks up as soon as it can be done.",
+          "text": "The board answers for whether the company obeys the law. So the auditor tells it about any noncompliance, except the truly trivial.\n\n\"Too small to affect the statements\" is not a reason to stay quiet, since a small fine can signal a costly habit. If a violation seems both intentional and material, the auditor reports it as soon as practicable.",
           "followups": [
             "What does clearly inconsequential mean?",
             "What if the board itself is involved?",
@@ -654,7 +654,7 @@
         }
       ],
       "versions": {
-        "aud-compliance-with-laws-and-regulations.communicating-to-governance.card-plain": 1,
+        "aud-compliance-with-laws-and-regulations.communicating-to-governance.card-plain": 2,
         "aud-compliance-with-laws-and-regulations.communicating-to-governance.card-example": 1,
         "aud-compliance-with-laws-and-regulations.communicating-to-governance.card-matters": 1
       }
@@ -664,9 +664,9 @@
       "hash": "c1f5547c90bb",
       "answers": [
         {
-          "id": "aud-compliance-with-laws-and-regulations.next-higher-level.card-plain.v1",
+          "id": "aud-compliance-with-laws-and-regulations.next-higher-level.card-plain.v2",
           "preset": "card-plain",
-          "text": "You would not report a dishonest manager to that same manager. You would go to whoever the manager answers to.\n\nFor an auditor, that often means skipping past the CEO to the audit committee, whose members do not run the business day to day. At a small company, there may be nobody above the person involved: the owner is the president, the board, and the suspect. The auditor cannot invent someone to tell, and is not free to call the police or the bank either, because of the duty to keep client matters confidential. So the sensible step is to ask a lawyer what the options are.",
+          "text": "You would not report a suspected wrongdoer to that same person. You go to whoever they answer to, such as the audit committee above the CEO.\n\nIn a small company, an owner-president may have nobody above. Confidentiality still limits telling outsiders, so the auditor considers asking a lawyer what the options are.",
           "followups": [
             "What legal options might the lawyer discuss?",
             "Is withdrawing possible when no higher level exists?",
@@ -701,7 +701,7 @@
         }
       ],
       "versions": {
-        "aud-compliance-with-laws-and-regulations.next-higher-level.card-plain": 1,
+        "aud-compliance-with-laws-and-regulations.next-higher-level.card-plain": 2,
         "aud-compliance-with-laws-and-regulations.next-higher-level.card-example": 1,
         "aud-compliance-with-laws-and-regulations.next-higher-level.card-matters": 1
       }
@@ -782,9 +782,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-compliance-with-laws-and-regulations.section-10a-trigger.card-matters.v1",
+          "id": "aud-compliance-with-laws-and-regulations.section-10a-trigger.card-matters.v2",
           "preset": "card-matters",
-          "text": "Investors in a public company have no seat at the table when the auditor and management argue over an illegal act. With no set process, an auditor could lose that argument, resign quietly, and leave shareholders to find out on their own.\n\nThe conditions make sure that the heavy step is used for the right cases. If every violation went to the board under this process, companies would treat it as routine. If only the auditor's private judgment decided, some would never dare to use it. A clear test takes away the excuse to wait, and tells directors who ignore a material violation that the SEC is next.",
+          "text": "Without a set process, an auditor who disagrees with management about a public company's illegal act might quietly resign, leaving investors unaware. These conditions reserve formal reporting for serious cases that the company will not fix. They also warn directors who ignore a material violation that the SEC can hear of it next.",
           "followups": [
             "What are the two deadlines after the board report?",
             "Can the auditor just resign instead?",
@@ -797,7 +797,7 @@
       "versions": {
         "aud-compliance-with-laws-and-regulations.section-10a-trigger.card-plain": 1,
         "aud-compliance-with-laws-and-regulations.section-10a-trigger.card-example": 1,
-        "aud-compliance-with-laws-and-regulations.section-10a-trigger.card-matters": 1
+        "aud-compliance-with-laws-and-regulations.section-10a-trigger.card-matters": 2
       }
     },
     {
@@ -899,9 +899,9 @@
       "hash": "c157e41421bd",
       "answers": [
         {
-          "id": "aud-compliance-with-laws-and-regulations.opinion-scope-limitation.card-plain.v1",
+          "id": "aud-compliance-with-laws-and-regulations.opinion-scope-limitation.card-plain.v2",
           "preset": "card-plain",
-          "text": "There is a difference between \"this is wrong\" and \"I was not able to find out.\" An adverse opinion says the first. A person who has not been able to look cannot honestly say it.\n\nIf a key witness has left the country, or the records are missing, the auditor does not know whether a law was broken or what it might cost. The honest report says there is a gap. If the gap is important but contained, the opinion is qualified: fine, except for this one thing we could not check. If it could affect everything, the auditor gives no opinion at all, which is a disclaimer.",
+          "text": "An adverse opinion says the statements are wrong. But if a witness is gone or records are missing, the auditor does not know that.\n\nThe report says there is a gap instead. If its possible effect is material but contained, the opinion is qualified. If it could be pervasive, the auditor gives no opinion, which is a disclaimer.",
           "followups": [
             "When would the auditor choose a disclaimer over qualified?",
             "What if management caused the gap on purpose?",
@@ -936,7 +936,7 @@
         }
       ],
       "versions": {
-        "aud-compliance-with-laws-and-regulations.opinion-scope-limitation.card-plain": 1,
+        "aud-compliance-with-laws-and-regulations.opinion-scope-limitation.card-plain": 2,
         "aud-compliance-with-laws-and-regulations.opinion-scope-limitation.card-example": 1,
         "aud-compliance-with-laws-and-regulations.opinion-scope-limitation.card-matters": 1
       }
@@ -1005,9 +1005,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-compliance-with-laws-and-regulations.accruing-a-fine.card-steps.v1",
+          "id": "aud-compliance-with-laws-and-regulations.accruing-a-fine.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Decide whether to accrue.** The fine is probable and a range can be estimated, so a liability is required.\n2. **Pick the amount.** No figure in the range is a better estimate than another, so use the minimum, $200,000.\n3. **Compare with the books.** Kodiak recorded $50,000: $200,000 - $50,000 = $150,000. The liability is **understated by $150,000**, and so is the expense.\n4. **Work out the disclosure.** Kodiak could still lose more than the accrual: $700,000 - $200,000 = **$500,000**.\n\nThe usual slip is to measure the extra loss from the $50,000 Kodiak booked, which gives $650,000. Measure it from the amount that should be accrued. Another is to accrue the midpoint, $450,000, which U.S. GAAP does not use here.",
+          "text": "1. **Decide whether to accrue.** The fine is probable and a range can be estimated, so yes.\n2. **Pick the amount.** No figure is better than another, so use the low end, $200,000.\n3. **Compare with the books.** $200,000 - $50,000 accrued = **$150,000 understated**, for both liability and expense.\n4. **Find the disclosure.** The possible extra loss is $700,000 - $200,000 = **$500,000**.\n\nMeasure that extra from $200,000, not from the $50,000 booked.",
           "followups": [
             "What correcting entry would Kodiak record?",
             "What if $400,000 were the best estimate?",
@@ -1031,7 +1031,7 @@
       ],
       "versions": {
         "aud-compliance-with-laws-and-regulations.accruing-a-fine.card-plain": 1,
-        "aud-compliance-with-laws-and-regulations.accruing-a-fine.card-steps": 1,
+        "aud-compliance-with-laws-and-regulations.accruing-a-fine.card-steps": 2,
         "aud-compliance-with-laws-and-regulations.accruing-a-fine.card-matters": 1
       }
     },

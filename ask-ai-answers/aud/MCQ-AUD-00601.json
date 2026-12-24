@@ -3,33 +3,33 @@
   "hash": "83e8a8aaf0f9",
   "answers": [
     {
-      "id": "MCQ-AUD-00601.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00601.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the report should state that another auditor audited the subsidiary, and give its size. When the group auditor makes reference, its report says that part of the group was audited by another auditor and gives the size of that part, in dollar amounts or percentages. The referred-to auditor is named only if it gives permission and its report is presented with the group auditor's report.\n\n**Name Birch & Burrow, because the firm has given its permission.** Permission is one of two conditions. A referred-to auditor is named only if it agrees and its report is presented with the group auditor's report, and here the second condition fails.\n\n**Not mention the subsidiary's audit, since the opinion is unmodified.** Silence fits a component auditor on the engagement team. Once the partner decides to make reference, the report must say that another auditor audited part of the group and give the size of that part.\n\n**Qualify the opinion on the portion audited by Birch & Burrow.** Making reference divides responsibility; it does not modify the opinion. The opinion on that part rests on the other auditor's report.\n\n**State that another auditor audited the subsidiary, and give its size.** This is the answer. The conditions for making reference are met, so the report refers to the other auditor's audit and gives the size of the subsidiary, without naming Birch & Burrow, whose report will not be presented.\n\nThe stem's detail that Birch & Burrow gave permission is the trap: it satisfies only half of the naming rule.",
+      "text": "The answer is that the report should state that another auditor audited the subsidiary, and give its size. The referred-to auditor is named only if it permits this and its report is presented with the group report.\n\n**Name Birch & Burrow, because the firm has given its permission.** Permission is only one of two conditions. Its report will not be presented.\n\n**Not mention the subsidiary's audit, since the opinion is unmodified.** Silence fits a component auditor on the team. Once the partner makes reference, the report must say so.\n\n**Qualify the opinion on the portion audited by Birch & Burrow.** Making reference divides responsibility. It does not modify the opinion.\n\n**State that another auditor audited the subsidiary, and give its size.** This is the answer. Size is given in dollars or percentages, and the firm is not named.",
       "followups": [
         "How is the subsidiary's size shown in the report?",
         "What conditions must be met to make reference?",
         "Does making reference change the type of opinion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00601.mcq-concept.v1",
+      "id": "MCQ-AUD-00601.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a report makes reference to a referred-to auditor, and when that auditor is named.\n\nMaking reference is the one way a group auditor divides responsibility for the opinion. Instead of being involved in the work on a component, it relies on another auditor's audit report on that component, and the opinion on that part rests on the other report. Because readers need to know that, the report must say so:\n\n- It states that part of the group was audited by another auditor.\n- It gives the size of that part, in dollar amounts or percentages.\n- It names the referred-to auditor only if two conditions are both met: the referred-to auditor gives permission, and its report is presented together with the group auditor's report.\n\nMaking reference does not modify the opinion. An unmodified opinion with a reference is still unmodified; the reference describes how responsibility is divided.\n\n| Birch & Burrow's situation | The group report |\n|---|---|\n| Permission given and report presented | May name the firm |\n| Permission given, report not presented | Refers to the other auditor's audit without naming the firm |\n\nApplied to Grizzly: all the conditions for making reference are met, and the partner has chosen to make reference. Birch & Burrow has given permission, but its report will not be presented with the group report, so the second naming condition fails. The report states that another auditor audited the subsidiary and gives the subsidiary's size, without naming Birch & Burrow. See [Two Ways to Work With Another Auditor](/aud/audit-evidence-and-procedures/using-the-work-of-others#two-ways-to-work-with-another-auditor).",
+      "text": "Making reference is how a group auditor divides responsibility. The opinion on that component rests on the other auditor's report, and the group report says so:\n\n- It states that part of the group was audited by another auditor.\n- It gives the size of that part, in dollar amounts or percentages.\n- It names the referred-to auditor only if two conditions are both met: the referred-to auditor gives permission, and its report is presented together with the group auditor's report.\n\nIt does not modify the opinion. Birch & Burrow gave permission, but its report is not presented, so it is not named. See [Two Ways to Work With Another Auditor](/aud/audit-evidence-and-procedures/using-the-work-of-others#two-ways-to-work-with-another-auditor).",
       "followups": [
         "Why would a group auditor choose to make reference?",
         "Can a referred-to auditor be on the engagement team?",
         "How do PCAOB standards handle dividing responsibility?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00601.mcq-explain-choices": 1,
-    "MCQ-AUD-00601.mcq-concept": 1,
+    "MCQ-AUD-00601.mcq-explain-choices": 2,
+    "MCQ-AUD-00601.mcq-concept": 2,
     "MCQ-AUD-00601.mcq-remember": 1
   }
 }

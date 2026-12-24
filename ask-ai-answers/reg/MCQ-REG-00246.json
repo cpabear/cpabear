@@ -3,33 +3,33 @@
   "hash": "a99877eb02b0",
   "answers": [
     {
-      "id": "MCQ-REG-00246.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00246.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that Polar may not reclaim any of the printers, because its demand came too late. A seller that discovers the buyer received goods on credit while insolvent may reclaim them by demanding them within 10 days after the buyer received them. The limit is lifted only if the buyer misrepresented its solvency to the seller in writing within 3 months before delivery, and Kodiak made no statements about its finances at all.\n\n**Polar may reclaim the 250 printers Kodiak still holds, because Kodiak was insolvent.** This applies the right to reclaim without its time limit. Insolvency at receipt is where the right starts, but without a written misrepresentation of solvency, the demand must come within 10 days after receipt.\n\n**Polar may reclaim the 250 printers, because the 60-day credit period has not ended.** The 10 days run from the buyer's receipt of the goods, June 1, not from the end of the credit term. The credit term is when payment is due, which has nothing to do with the reclaiming deadline.\n\n**Polar may reclaim the 250 printers, but only after demanding adequate assurance.** Adequate assurance is the remedy for reasonable grounds for insecurity about future performance. It does not create or extend a right to reclaim goods already delivered.\n\n**Polar may not reclaim any of the printers, because its demand came too late.** This is the answer. Kodiak received the printers on June 1, so Polar had until June 11 to demand them. Its June 15 demand was 4 days late. Polar is left with a claim for the $90,000 price as an unsecured creditor.\n\nEven a timely demand would not have reached the 50 printers Kodiak sold to customers in the ordinary course of business, which is why the other choices speak of 250.",
+      "text": "The answer is that Polar may not reclaim any printers: its demand came too late. A buyer's insolvency allows reclaiming only on a demand within 10 days after receipt, unless the buyer misrepresented solvency in writing within 3 months before delivery.\n\n**Polar may reclaim the 250 printers Kodiak still holds, because Kodiak was insolvent.** The demand must still come within 10 days after receipt.\n\n**Polar may reclaim the 250 printers, because the 60-day credit period has not ended.** The 10 days run from receipt on June 1, not from the credit term.\n\n**Polar may reclaim the 250 printers, but only after demanding adequate assurance.** Adequate assurance concerns doubts about future performance, not delivered goods.\n\n**Polar may not reclaim any of the printers, because its demand came too late.** This is the answer. The deadline was June 11. Polar is just an unsecured creditor.",
       "followups": [
         "What if Polar had demanded the printers on June 9?",
         "What if Kodiak had lied about its finances in a letter?",
         "What can a seller do before delivering to an insolvent buyer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00246.mcq-concept.v1",
+      "id": "MCQ-REG-00246.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the seller's narrow right to take back goods from an insolvent buyer after delivery.\n\nBefore delivery, a seller that learns the buyer is insolvent has strong protection: it may refuse to deliver except for cash, and it may stop goods in transit. Once a credit sale is complete and the goods are with the buyer, the seller is normally just an unsecured creditor for the price. UCC §2-702 gives it one short window to undo that.\n\nThe rule:\n\n- A seller that discovers the buyer **received goods on credit while insolvent** may **reclaim** them by demanding their return **within 10 days after the buyer received them**.\n- The 10-day limit does not apply if the buyer made a **misrepresentation of solvency in writing** to that seller within **3 months before delivery**.\n- The right does not reach goods already resold to a buyer in the ordinary course of business or another good-faith purchaser.\n- A seller that reclaims gives up its other remedies for those goods.\n\nApply it to Polar's dates:\n\n| Date | Event |\n|---|---|\n| June 1 | Kodiak, insolvent, receives the printers |\n| June 11 | Last day for Polar to demand them |\n| June 15 | Polar demands them: too late |\n\nKodiak made no statements about its finances to Polar, so the exception cannot help. Polar keeps only its claim for the $90,000 price. See [Reclaiming Goods from an Insolvent Buyer](/reg/business-law/sales-article-of-the-ucc#reclaiming-goods-from-an-insolvent-buyer).",
+      "text": "Before delivery, a seller learning of a buyer's insolvency may insist on cash or stop goods in transit. After a credit delivery, it is usually an unsecured creditor. UCC §2-702 gives one short exception:\n\n- A seller may **reclaim** goods an insolvent buyer received on credit by demanding them **within 10 days after receipt**.\n- The limit is lifted if the buyer made a **written misrepresentation of solvency** to the seller within **3 months before delivery**.\n- It does not reach goods resold to a buyer in the ordinary course or another good-faith purchaser.\n- Reclaiming gives up other remedies for those goods.\n\nKodiak made no statement, and Polar's demand was late. See [Reclaiming Goods from an Insolvent Buyer](/reg/business-law/sales-article-of-the-ucc#reclaiming-goods-from-an-insolvent-buyer).",
       "followups": [
         "Why can't Polar reclaim the 50 printers already sold?",
         "What does Polar give up if it reclaims the goods?",
         "How is reclaiming different from stopping goods in transit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00246.mcq-explain-choices": 1,
-    "MCQ-REG-00246.mcq-concept": 1,
+    "MCQ-REG-00246.mcq-explain-choices": 2,
+    "MCQ-REG-00246.mcq-concept": 2,
     "MCQ-REG-00246.mcq-remember": 1
   }
 }

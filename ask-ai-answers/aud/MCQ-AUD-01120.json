@@ -3,33 +3,33 @@
   "hash": "73b9714fdd5b",
   "answers": [
     {
-      "id": "MCQ-AUD-01120.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01120.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is determining that the tax basis is acceptable in the circumstances. Ursa could have used GAAP, so management had a choice of frameworks, and in that case the description of its responsibilities includes determining that the framework it chose is acceptable.\n\n**Quantifying the effects of each difference between the tax basis and GAAP.** The statements describe how the tax basis differs from GAAP, but neither management nor the auditor has to quantify the effects of the differences.\n\n**Preparing and fairly presenting the statements under GAAP.** Management is responsible for preparing and fairly presenting the statements in accordance with the framework it applied, the income tax basis. Naming GAAP would describe statements Ursa did not prepare.\n\n**Determining that the tax basis is acceptable in the circumstances.** This is the answer. No regulator or agreement requires a particular framework, and Ursa's owners and bank would accept GAAP statements, so management chose the tax basis. AU-C 800 then requires the report's description of management's responsibilities to include determining that the chosen framework is acceptable in the circumstances, alongside preparing and fairly presenting the statements in accordance with it.\n\n**Restricting distribution of the statements to its owners and its bank.** A restricted-use alert is the auditor's, and only for contractual and some regulatory bases. Tax-basis statements need no restriction, and limiting distribution is not a responsibility the report assigns to management.\n\nThe fact that the owners and the bank would accept GAAP is not a distraction. It is what shows that management had a choice.",
+      "text": "The answer is determining that the tax basis is acceptable in the circumstances. Management had a choice of frameworks, so the report includes this duty.\n\n**Quantifying the effects of each difference between the tax basis and GAAP.** The differences are described, but nobody has to quantify them.\n\n**Preparing and fairly presenting the statements under GAAP.** Management prepares them under the tax basis it applied.\n\n**Determining that the tax basis is acceptable in the circumstances.** This is the answer. Nothing required a framework, and the users would have accepted GAAP, so management chose.\n\n**Restricting distribution of the statements to its owners and its bank.** Tax-basis statements need no restriction, and distribution is not a management duty in the report.",
       "followups": [
         "Does the engagement letter describe this responsibility too?",
         "Would a regulatory-basis report include this responsibility?",
         "What else does the report say management is responsible for?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01120.mcq-concept.v1",
+      "id": "MCQ-AUD-01120.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests a responsibility that appears in the report only when management picks its own framework.\n\nWhen a regulator or an agreement prescribes the framework, management simply follows it. When nothing prescribes one and management chooses, say, the tax basis over GAAP, the choice is itself a judgment management is responsible for. So when management has a choice of frameworks, it is responsible for choosing an acceptable one, and the engagement letter describes that responsibility. In the report, the description of management's responsibility includes determining that the framework is acceptable in the circumstances.\n\n| Situation | Added responsibility in the report |\n|---|---|\n| A regulator or an agreement prescribes the framework | None |\n| Management chooses the framework | Determining that it is acceptable in the circumstances |\n\nUrsa is not required by any regulator or agreement to use a particular framework, and its owners and bank would accept GAAP. Management chose the income tax basis, so the report says management is responsible for determining that the tax basis is acceptable in the circumstances, alongside preparing and fairly presenting the statements in accordance with that basis. Quantifying differences from GAAP is not required of anyone, and a restricted-use alert is the auditor's, for other bases. See [What the Report Includes](/aud/completing-the-audit-and-reporting/special-purpose-frameworks#what-the-report-includes).",
+      "text": "When a regulator or agreement prescribes the framework, management simply follows it. When management picks one, such as the tax basis over GAAP, that choice is its judgment.\n\nSo the report's description of management's responsibility includes determining that the framework is acceptable in the circumstances, and the engagement letter describes that responsibility. This sits alongside preparing and fairly presenting the statements under it.\n\nUrsa has no prescribed framework, so management chose the tax basis and must determine it is acceptable. See [What the Report Includes](/aud/completing-the-audit-and-reporting/special-purpose-frameworks#what-the-report-includes).",
       "followups": [
         "What must the auditor understand before accepting this engagement?",
         "Does choosing the tax basis change the opinion's wording?",
         "Can management ever choose a contractual basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01120.mcq-explain-choices": 1,
-    "MCQ-AUD-01120.mcq-concept": 1,
+    "MCQ-AUD-01120.mcq-explain-choices": 2,
+    "MCQ-AUD-01120.mcq-concept": 2,
     "MCQ-AUD-01120.mcq-remember": 1
   }
 }

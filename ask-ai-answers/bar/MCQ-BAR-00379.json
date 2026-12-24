@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00379.mcq-concept.v1",
+      "id": "MCQ-BAR-00379.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the two decisions behind a working capital strategy, and the after-tax gain from moving toward the aggressive end.\n\nPolar's plan has one change of each kind:\n\n| Change | Decision | Interest saved before tax |\n|---|---|---:|\n| Use $1,500,000 of idle cash to repay 7.5% debt | Investment: hold less in current assets | $1,500,000 × 7.5% = $112,500 |\n| Refinance $2,000,000 of 7.5% debt with 5.5% notes | Financing: fund permanent needs short term | $2,000,000 × 2% = $40,000 |\n| Total | | $152,500 |\n\nThe repayment gives up nothing, because the cash sat in an account that paid no interest. Interest is deductible, so net income rises by $152,500 × (1 - 25%) = $114,375.\n\nBoth changes move Polar toward the aggressive strategy, which earns more in exchange for less liquidity and more risk. The repayment lowers current assets and the refinancing raises current liabilities, so both lower the current ratio from 1.8. The $2,000,000 of notes must be renewed each time they mature, which is refinancing risk, and their cost will follow short-term rates, which is interest rate risk.\n\nThat is why the answer is $114,375. See [Two Decisions: How Much to Hold and How to Finance It](/bar/business-analysis-prospective/working-capital-management#two-decisions-how-much-to-hold-and-how-to-finance-it).",
+      "text": "Each change moves Polar toward an aggressive strategy. Repaying debt with idle cash is an investment decision: hold less in current assets. Refinancing long-term debt with short-term notes is a financing decision.\n\nNet income rises by the interest saved less the tax on it. The repayment gives up nothing, because the cash earned no interest.\n\nBoth changes lower the current ratio from 1.8. The new notes also bring refinancing and interest rate risk. See [Two Decisions: How Much to Hold and How to Finance It](/bar/business-analysis-prospective/working-capital-management#two-decisions-how-much-to-hold-and-how-to-finance-it).",
       "followups": [
         "What if the idle cash had earned 4%?",
         "How would Polar's working capital change?",
         "What if short-term rates rose above 7.5%?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00379.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00379.mcq-explain-choices": 1,
-    "MCQ-BAR-00379.mcq-concept": 1,
+    "MCQ-BAR-00379.mcq-concept": 2,
     "MCQ-BAR-00379.mcq-steps": 1
   }
 }

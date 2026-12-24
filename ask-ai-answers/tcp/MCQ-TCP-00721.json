@@ -3,33 +3,33 @@
   "hash": "7a519702d7b2",
   "answers": [
     {
-      "id": "MCQ-TCP-00721.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00721.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that all of it is long-term capital gain taxed at 0%, 15%, or 20%. Dana's stock is qualified small business stock, but stock acquired before July 5, 2025, earns no §1202 exclusion unless it is held more than 5 years, and Dana held hers about 4 years and 3 months.\n\n**All of it excluded.** This overlooks the holding period. Polar's stock meets the other tests, but for older stock the exclusion requires more than 5 years, and March 2023 to June 2027 falls short.\n\n**75% excluded, the rest at a maximum 28%.** This applies the 3-, 4-, and 5-year tiers, which would give 75% after 4 years. Those tiers cover only stock acquired after July 4, 2025. Dana bought her stock in March 2023, so the older rule applies.\n\n**All long-term capital gain at a maximum 28%.** The 28% maximum applies only to the part of the gain left taxable when a partial exclusion applies. Here nothing is excluded, so the regular capital gain rates apply.\n\n**All long-term capital gain at 0%, 15%, or 20%.** This is the answer. With no exclusion, the $1,000,000 - $200,000 = $800,000 gain is taxed like any other long-term capital gain on stock held more than one year.\n\nPolar's manufacturing business, its $20 million of gross assets, and the original issuance all confirm the stock is QSBS. They make the holding period the one fact that decides the question. Had Dana wanted to defer the gain, she could have reinvested the proceeds in other QSBS within 60 days under §1045.",
+      "text": "The answer is that all of it is long-term capital gain taxed at 0%, 15%, or 20%. Stock acquired before July 5, 2025, gets no §1202 exclusion unless held more than 5 years. Dana held it about 4 years and 3 months.\n\n**All of it excluded.** This overlooks the holding period. The stock is qualified small business stock, but March 2023 to June 2027 is not more than 5 years.\n\n**75% excluded, the rest at a maximum 28%.** The 75% tier for 4 years applies only to stock acquired after July 4, 2025.\n\n**All long-term capital gain at a maximum 28%.** The 28% maximum applies only to the taxable part left after a partial exclusion. Here nothing is excluded.\n\n**All long-term capital gain at 0%, 15%, or 20%.** This is the answer. With no exclusion, the $1,000,000 - $200,000 = $800,000 gain is taxed like any other long-term capital gain.",
       "followups": [
         "What if Dana had held the stock until April 2028?",
         "What if Dana bought the stock in August 2025?",
         "How could Dana have deferred this gain?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00721.mcq-concept.v1",
+      "id": "MCQ-TCP-00721.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests which §1202 schedule applies, and what happens when the stock does not meet it.\n\nIn plain English, OBBBA made the QSBS exclusion more generous, but only for stock acquired after July 4, 2025. Older stock still follows the old rule: nothing is excluded until the stock has been held more than 5 years, and then the percentage depends on when it was acquired (100% for stock acquired after September 27, 2010). Stock that falls short gets no special treatment at all; its gain is an ordinary long-term capital gain.\n\n| | Stock acquired after July 4, 2025 | Older stock (Dana's) |\n|---|---|---|\n| Exclusion | 50% at 3 years, 75% at 4, 100% at 5 or more | Only after more than 5 years |\n| Per-issuer cap | Greater of $15,000,000 (indexed) or 10 × basis | Greater of $10,000,000 or 10 × basis |\n| Gross assets limit at issuance | $75,000,000 (indexed) | $50,000,000 |\n\nThe 28% maximum rate applies only to the part of the gain left taxable under a partial exclusion. With no exclusion, the regular 0%, 15%, or 20% rates apply.\n\nDana bought in March 2023 and sold in June 2027, about 4 years and 3 months later. Under the older rule, that earns nothing, so the whole $800,000 is long-term capital gain at regular rates. See [Section 1202 Qualified Small Business Stock](/tcp/property-transactions/gains-and-losses-on-asset-disposition#section-1202-qualified-small-business-stock).",
+      "text": "The §1202 exclusion for qualified small business stock depends on when the stock was acquired. The tiers of 50% at 3 years, 75% at 4, and 100% at 5 apply only to stock acquired after July 4, 2025. Older stock gets nothing until held more than 5 years; then the percentage depends on when it was acquired (100% after September 27, 2010).\n\nStock that falls short is taxed as ordinary long-term capital gain, at 0%, 15%, or 20%. The 28% maximum applies only when there is a partial exclusion.\n\nDana bought in March 2023 and sold in June 2027, so none of the $800,000 is excluded. See [Section 1202 Qualified Small Business Stock](/tcp/property-transactions/gains-and-losses-on-asset-disposition#section-1202-qualified-small-business-stock).",
       "followups": [
         "Is the excluded gain on newer stock an AMT preference?",
         "Which businesses cannot qualify for QSBS?",
         "What does the 80% active asset test mean?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-TCP-00721.mcq-explain-choices": 1,
-    "MCQ-TCP-00721.mcq-concept": 1,
+    "MCQ-TCP-00721.mcq-explain-choices": 2,
+    "MCQ-TCP-00721.mcq-concept": 2,
     "MCQ-TCP-00721.mcq-remember": 1
   }
 }

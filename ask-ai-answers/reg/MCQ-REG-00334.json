@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00334.mcq-concept.v1",
+      "id": "MCQ-REG-00334.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests when the Alternative Depreciation System is required. ADS uses the straight-line method over longer recovery periods than the General Depreciation System, so it gives smaller deductions early on. The tax law requires it in a few situations and lets any taxpayer elect it for a class of property.\n\nADS is **required** for:\n\n- Listed property used 50% or less for business\n- Property used mainly outside the United States\n- Property financed with tax-exempt bonds\n- The buildings and qualified improvement property of a real property business that elects out of the business interest limit\n\nCorporations also use ADS to compute earnings and profits, but that does not change the depreciation on the return.\n\n| Taylor's asset | Required category? | System |\n|---|---|---|\n| Equipment used mainly in Canada | Yes: used mainly outside the U.S. | ADS |\n| Car, 70% business use | No: business use is over 50% | GDS, with the auto caps |\n| Office furniture with bonus | No: bonus depreciation is GDS | GDS |\n| Store with a bank mortgage | No: not tax-exempt bond financing | GDS, 39 years |\n\nThe wrong choices are near misses: listed property, but not at 50% or less; financed property, but not with tax-exempt bonds; and bonus depreciation, which belongs to GDS. Only the Canadian equipment falls squarely in a required category. See [The Alternative Depreciation System](/reg/property-transactions/cost-recovery-depreciation-and-amortization#the-alternative-depreciation-system).",
+      "text": "The **Alternative Depreciation System (ADS)** is straight-line over longer periods. Any taxpayer may elect it, and it is **required** for:\n\n- Listed property used 50% or less for business\n- Property used mainly outside the United States\n- Property financed with tax-exempt bonds\n- The buildings and qualified improvement property of a real property business that elects out of the business interest limit\n\nTaylor's Canadian branch equipment is used mainly abroad, so it must use ADS. The others are near misses. The car's business use is over 50%. Bonus depreciation is part of the regular system. A bank mortgage is not tax-exempt bond financing.\n\nSee [The Alternative Depreciation System](/reg/property-transactions/cost-recovery-depreciation-and-amortization#the-alternative-depreciation-system).",
       "followups": [
         "What ADS recovery period applies to office furniture?",
         "What does electing out of the business interest limit cost?",
         "How is ADS used for a corporation's earnings and profits?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-REG-00334.mcq-explain-choices": 1,
-    "MCQ-REG-00334.mcq-concept": 1,
+    "MCQ-REG-00334.mcq-concept": 2,
     "MCQ-REG-00334.mcq-remember": 1
   }
 }

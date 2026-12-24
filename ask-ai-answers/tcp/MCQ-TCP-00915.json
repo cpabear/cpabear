@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00915.mcq-concept.v1",
+      "id": "MCQ-TCP-00915.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests the return on an investment net of tax, and how the rate depends on the kind of income.\n\nThe idea: what an investor keeps is what matters, and different kinds of investment income are taxed at different rates. A stock paying qualified dividends can beat a higher-yielding bond once both are taxed.\n\nThe rule: after-tax return = pretax return × (1 - marginal tax rate). The rate is the one that applies to that income: qualified dividends at 0%, 15%, or 20%, and interest and other dividends at ordinary rates. High-income investors also owe the 3.8% net investment income tax on taxable interest, dividends, and gains, but not on tax-exempt interest.\n\nApplied to Harper: her qualified dividends bear 15% + 3.8% = 18.8%, so the stock's 4% yield becomes 4% × 0.812 = 3.25% after tax. The bond's interest bears 35% + 3.8% = 38.8%, so its 5% becomes 3.06%. The stock wins on income alone, before counting any growth in its price, which is not taxed until the stock is sold.\n\nDo not confuse this with the tax-equivalent yield, which divides a tax-exempt yield by 1 minus the rate to compare it with taxable yields. See [Return on Investment Net of Tax](/tcp/personal-financial-planning#return-on-investment-net-of-tax).",
+      "text": "Different kinds of investment income are taxed at different rates, so compare what the investor keeps.\n\nAfter-tax return = pretax return × (1 - the rate on that income). Qualified dividends get the 0%, 15%, or 20% rates, and interest gets ordinary rates. High-income investors add the 3.8% NIIT to both, though not to tax-exempt interest.\n\nSo Harper's dividends bear 18.8%, while the bond's interest bears 38.8%. The bond yields only 3.06% after tax, less than the stock's 3.25%, despite its higher stated yield. See [Return on Investment Net of Tax](/tcp/personal-financial-planning#return-on-investment-net-of-tax).",
       "followups": [
         "How would a 20% dividend rate change the answer?",
         "When should I use the tax-equivalent yield?",
         "Can qualified dividends be taxed at 0%?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00915.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00915.mcq-explain-choices": 1,
-    "MCQ-TCP-00915.mcq-concept": 1,
+    "MCQ-TCP-00915.mcq-concept": 2,
     "MCQ-TCP-00915.mcq-steps": 1
   }
 }

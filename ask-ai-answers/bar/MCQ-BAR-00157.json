@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00157.mcq-concept.v1",
+      "id": "MCQ-BAR-00157.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the reconciliation: every variance is a step between actual cost and the standard cost allowed, so together they account for the whole difference.\n\nFor each input, the steps run from actual cost, through actual inputs at standard prices (or, for fixed overhead, the budget), to the standard cost allowed for the output. The price, rate, and spending variances are the first step; the quantity, efficiency, and production volume variances are the second. Adding both steps for all four inputs takes you from total actual cost to total standard cost allowed.\n\nSo the net of all the variances is:\n\n| Item | Amount |\n|---|---:|\n| Actual manufacturing cost | $93,000 |\n| Standard cost allowed (2,100 × $43) | $90,300 |\n| Net variances | $2,700 U |\n\nThe production volume variance is part of that net: (2,200 - 2,100) × $15 = $1,500 U, from making 100 fewer crates than the fixed overhead rate assumed. The other $1,200 is the net of the price, quantity, rate, efficiency, and spending variances.\n\nMeasuring the materials price variance at use keeps the reconciliation exact; at purchase, part of it would belong to materials still in Raw Materials. See [Reconciling the Month](/bar/business-analysis-historical/variance-analysis#reconciling-the-month).",
+      "text": "Every variance is one step between actual cost and the standard cost allowed for the output. So all of them added together equal the whole difference.\n\nThat includes price, rate, and spending variances, quantity and efficiency variances, and the production volume variance. Measuring the materials price variance at use keeps the total exact. At purchase, part of it would relate to material still in storage.\n\nSee [Reconciling the Month](/bar/business-analysis-historical/variance-analysis#reconciling-the-month).",
       "followups": [
         "Why isn't the planned 2,200 crates the benchmark?",
         "What does the $1,500 volume variance say about the plant?",
         "How would the $2,700 be closed at year-end?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00157.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00157.mcq-explain-choices": 1,
-    "MCQ-BAR-00157.mcq-concept": 1,
+    "MCQ-BAR-00157.mcq-concept": 2,
     "MCQ-BAR-00157.mcq-steps": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00489.mcq-concept.v1",
+      "id": "MCQ-REG-00489.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "Interest on a car loan has always been personal interest, which is not deductible. For 2025 through 2028, OBBBA carves out a temporary deduction for interest on a loan to buy a new vehicle for personal use, up to $10,000 a year. The tests are strict:\n\n- **The loan.** Incurred after 2024 to buy the vehicle, and secured by a first lien on it.\n- **The vehicle.** A car, minivan, van, SUV, pickup, or motorcycle under 14,000 pounds, with final assembly in the United States and original use beginning with the taxpayer. Leases, used vehicles, and commercial vehicles do not qualify, and the VIN must be on the return.\n- **The phase-out.** The deduction is reduced by $200 for each $1,000, or part of $1,000, of MAGI over $100,000 ($200,000 MFJ).\n\nIt is a deduction from AGI, claimed on Schedule 1-A whether or not the taxpayer itemizes.\n\n| Omar's interest | Qualifies? | Amount |\n|---|---|---:|\n| New U.S.-assembled SUV, first lien | Yes | $3,000 |\n| Used pickup | No: personal interest | 0 |\n| Less: phase-out, 6 × $200 | | (1,200) |\n| Deduction | | $1,800 |\n\nOmar's MAGI is $106,000 - $100,000 = $6,000 over the threshold, six $1,000 steps. See [Car Loan Interest (2025-2028)](/reg/taxation-of-individuals/adjustments-and-deductions#car-loan-interest-2025-2028).",
+      "text": "Car loan interest is normally personal and not deductible. For 2025 through 2028, interest on a loan to buy a new vehicle for personal use is deductible up to $10,000 a year.\n\n- The loan must be incurred after 2024 and secured by a first lien.\n- The vehicle must be under 14,000 pounds, assembled in the United States, and brand new, so that its original use begins with the taxpayer. The VIN goes on the return.\n- The deduction drops $200 for each $1,000, or part of $1,000, of MAGI over $100,000 ($200,000 MFJ).\n\nOmar's SUV interest of $3,000 qualifies; the used truck does not. His MAGI is $6,000 over, so 6 × $200 = $1,200 comes off, leaving $1,800. See [Car Loan Interest (2025-2028)](/reg/taxation-of-individuals/adjustments-and-deductions#car-loan-interest-2025-2028).",
       "followups": [
         "Would a home equity loan used for the SUV qualify?",
         "What if Omar's MAGI were $106,500?",
         "What happens to this deduction after 2028?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00489.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00489.mcq-explain-choices": 1,
-    "MCQ-REG-00489.mcq-concept": 1,
+    "MCQ-REG-00489.mcq-concept": 2,
     "MCQ-REG-00489.mcq-steps": 1
   }
 }

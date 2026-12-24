@@ -3,28 +3,28 @@
   "hash": "b9e05c239b72",
   "answers": [
     {
-      "id": "MCQ-BAR-01428.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-01428.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $6,350. A lockbox frees the float it removes on mailed payments, and its yearly benefit is what that cash earns, less the per-check and fixed fees.\n\n**$6,350.** This is the answer. Only the $100,000 a day of checks has float to cut, so the lockbox frees 3 × $100,000 = $300,000, which earns $300,000 × 5% = $15,000 a year. Polar receives 50 × 365 = 18,250 checks, so the fees are 18,250 × $0.20 = $3,650 plus $5,000, or $8,650. Net: $15,000 - $8,650 = $6,350.\n\n**$10,000.** This subtracts only the $5,000 fixed fee from the $15,000. The per-check fee of $0.20 on 18,250 checks a year adds $3,650 of cost.\n\n**$15,000.** This is the gross benefit, what the freed cash earns, with neither fee subtracted. Both fees are costs of the lockbox.\n\n**$15,350.** This applies the 3-day cut to all $160,000 of daily receipts: 3 × $160,000 = $480,000, earning $24,000, less $8,650 of fees. The $60,000 a day of electronic transfers is available the same day, so there is no mail or clearing time for a lockbox to remove.\n\nThe break-even float reduction is $8,650 ÷ ($100,000 × 5%) = 1.73 days, comfortably below the 3 days the bank expects. As more customers move to electronic payment, the check volume falls, and the cash a lockbox can free shrinks with it.",
+      "text": "The answer is $6,350. A lockbox only speeds up mailed checks, $100,000 a day. The electronic money is already available the same day.\n\n**$6,350.** This is the answer. The box frees 3 days × $100,000 = $300,000, which earns 5%, or $15,000. Fees are $0.20 on 18,250 checks a year, or $3,650, plus $5,000, for $8,650. The net is $15,000 - $8,650 = $6,350.\n\n**$10,000.** This subtracts only the $5,000 fixed fee and omits the per-check fees.\n\n**$15,000.** This is what the freed cash earns before any fee.\n\n**$15,350.** This applies the 3 days to all $160,000 of daily receipts. Electronic transfers have no float to cut.",
       "followups": [
         "What if half the checks switched to electronic payment?",
         "What if Polar used the cash to repay borrowing at 8%?",
         "What makes up collection float?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-01428.mcq-concept.v1",
+      "id": "MCQ-BAR-01428.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests how a lockbox creates value: by cutting collection float on mailed payments, freeing cash that can earn a return or repay debt.\n\nThe idea: float is the time between when a customer sends a payment and when the money is available to use. For a check, that means mail time, processing time at the company, and bank clearing time. A lockbox is a post office box near the customers, emptied by the bank several times a day, and the bank deposits the checks at once. Fewer days in transit means less money in transit, and that money is freed once and earns a return every year.\n\nThe rule: a lockbox pays when days saved × daily receipts × the interest rate exceeds its cost. Only receipts that have float count. Electronic payments have already shrunk float, so they gain nothing from a lockbox.\n\nApplied to Polar: the checks bring in $100,000 a day, so 3 days saved frees $300,000, which earns $15,000 a year at 5%. The electronic $60,000 a day is available the same day and frees nothing. The bank charges $0.20 on 18,250 checks a year ($3,650) plus $5,000, or $8,650, so the net benefit is $6,350.\n\nSee [Float and Lockbox Systems](/bar/business-analysis-prospective/working-capital-management#float-and-lockbox-systems).",
+      "text": "A lockbox is a post office box near customers that the bank empties several times a day. It cuts float, the time a mailed check is in transit. That frees cash once, and the cash then earns a return or repays debt every year.\n\nIt pays when days saved × daily receipts × interest rate exceeds its cost. Only receipts with float count. Electronic payments are already fast, so they gain nothing. See [Float and Lockbox Systems](/bar/business-analysis-prospective/working-capital-management#float-and-lockbox-systems).",
       "followups": [
         "How does disbursement float differ from collection float?",
         "What is concentration banking used for?",
         "Why is the freed cash a one-time amount?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01428.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01428.mcq-explain-choices": 1,
-    "MCQ-BAR-01428.mcq-concept": 1,
+    "MCQ-BAR-01428.mcq-explain-choices": 2,
+    "MCQ-BAR-01428.mcq-concept": 2,
     "MCQ-BAR-01428.mcq-steps": 1
   }
 }

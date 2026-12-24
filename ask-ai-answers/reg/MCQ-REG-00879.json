@@ -3,16 +3,16 @@
   "hash": "d798c47d5da6",
   "answers": [
     {
-      "id": "MCQ-REG-00879.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00879.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is yes, because its fees from State F customers create nexus. Kodiak's fees exceed State F's economic nexus threshold, and P.L. 86-272 does not cover services, so nothing blocks State F's net income tax.\n\n**No, because Kodiak has no physical presence in State F.** This applies a physical presence standard. A state may base income tax nexus on economic presence, such as sales into the state above a stated threshold, even when the business has no office, employees, or property there.\n\n**No, because P.L. 86-272 protects Kodiak's sales into State F.** P.L. 86-272 protects only a company whose in-state activity is soliciting orders for tangible personal property. Consulting is a service, so the statute does not apply at all.\n\n**No, because Kodiak performs all of its services outside State F.** Where the work is done does not decide nexus. Kodiak's receipts from State F customers give it economic nexus even though its staff work in State A. Where the work is done can matter later, in sourcing receipts for the sales factor, but not in deciding whether State F may tax.\n\n**Yes, because its fees from State F customers create nexus.** This is the answer. Nexus exists through economic presence, and P.L. 86-272, the federal statute that limits a state's net income tax, covers only solicitation of orders for goods. State F may tax the share of Kodiak's business income apportioned to it.",
+      "text": "The answer is yes, because its fees from State F customers create nexus. The fees exceed State F's economic nexus threshold, and P.L. 86-272 does not cover services.\n\n**No, because Kodiak has no physical presence in State F.** A state may base income tax nexus on economic presence, without any office, employees, or property there.\n\n**No, because P.L. 86-272 protects Kodiak's sales into State F.** That law protects only soliciting orders for tangible personal property. Consulting is a service.\n\n**No, because Kodiak performs all of its services outside State F.** Where work is done does not decide nexus. It may matter later in sourcing receipts for the sales factor.\n\n**Yes, because its fees from State F customers create nexus.** This is the answer. State F may tax the share of Kodiak's business income apportioned to it.",
       "followups": [
         "What if Kodiak's fees were below the threshold?",
         "How would State F source Kodiak's consulting receipts?",
         "What if Kodiak sold goods into State F instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00879.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-00879.mcq-explain-choices": 1,
+    "MCQ-REG-00879.mcq-explain-choices": 2,
     "MCQ-REG-00879.mcq-concept": 1,
     "MCQ-REG-00879.mcq-remember": 1
   }

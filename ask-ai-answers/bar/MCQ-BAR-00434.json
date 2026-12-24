@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00434.mcq-concept.v1",
+      "id": "MCQ-BAR-00434.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a forward contract hedges transaction exposure.\n\nThe idea: Grizzly owes a fixed number of euros, but its cost in dollars depends on the exchange rate on the day it pays. A stronger euro raises that cost. A forward contract fixes the exchange rate today for an exchange on a future date, so Grizzly knows its dollar cost now, whatever the euro does.\n\nThe rule: the hedged cost is the foreign amount × the forward rate. Compared with not hedging, the hedge saves (or costs) the foreign amount × the difference between the spot rate at settlement and the forward rate.\n\n| | Rate | Dollars paid |\n|---|---:|---:|\n| Unhedged, at the settlement-date spot rate | $1.17 | $468,000 |\n| Hedged, at the forward rate | $1.12 | $448,000 |\n| Reduction from hedging | $0.05 | $20,000 |\n\nThe euro rose past the forward rate, so the forward saved Grizzly $20,000, which is why that is the answer. The $1.10 spot rate on the day Grizzly hedged plays no part in the comparison.\n\nThis is the mirror of the chapter's example. There, Grizzly expects to receive euros and fears a weaker euro, so it sells euros forward. Here it owes euros and fears a stronger euro, so it buys euros forward. In both cases the trade-off is the same: if the euro had moved the other way, Grizzly would have given up the gain. See [Hedging with Forward Contracts](/bar/business-analysis-prospective/economic-and-market-influences#hedging-with-forward-contracts).",
+      "text": "A **forward contract** fixes today the exchange rate for a future exchange. Grizzly owes euros, so a stronger euro would raise its dollar cost. Buying euros forward removes that risk.\n\nThe hedge saves or costs the foreign amount × (spot rate at settlement - forward rate). The spot rate on the hedge date does not matter.\n\nIf the euro had fallen below $1.12, Grizzly would still pay $1.12. A hedge buys certainty, not profit. See [Hedging with Forward Contracts](/bar/business-analysis-prospective/economic-and-market-influences#hedging-with-forward-contracts).",
       "followups": [
         "Why does a hedge buy certainty, not profit?",
         "What if Grizzly also had euro receivables?",
         "Which type of currency exposure does this forward remove?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00434.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00434.mcq-explain-choices": 1,
-    "MCQ-BAR-00434.mcq-concept": 1,
+    "MCQ-BAR-00434.mcq-concept": 2,
     "MCQ-BAR-00434.mcq-steps": 1
   }
 }

@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00921.mcq-concept.v1",
+      "id": "MCQ-BAR-00921.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests where a fiduciary component unit is reported.\n\nThe idea: a legally separate pension plan can still be part of a government's reporting entity, as a component unit. But its resources belong to the plan's members, not to the government, so it is reported the way the government's own fiduciary funds are: only in the fiduciary fund statements, never in the government-wide statements.\n\nThe rule: fiduciary funds present exactly two statements, with a column for each fiduciary fund type, and any fiduciary component units are reported in them together with the primary government's own fiduciary funds.\n\n| Statement | What it shows |\n|---|---|\n| Statement of fiduciary net position | Assets, deferred outflows, liabilities, deferred inflows, and net position at the end of the period |\n| Statement of changes in fiduciary net position | Additions to and deductions from net position during the period |\n\nThe Bear City Employees' Retirement System is legally separate, administered through a qualifying trust, and a fiduciary component unit. So it is not discretely presented, not blended, and not left to the notes: it appears in the city's statement of fiduciary net position and statement of changes in fiduciary net position, with the city's own fiduciary funds. See [Required Financial Statements](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#required-financial-statements).",
+      "text": "A legally separate pension plan can still be a component unit in a government's reporting entity. Its resources belong to plan members, so it is reported like the government's own fiduciary funds.\n\nA fiduciary component unit appears, with those funds, in two statements only:\n\n- Statement of fiduciary net position\n- Statement of changes in fiduciary net position\n\nIt is never in the government-wide statements. So Bear City's retirement system is not discretely presented, blended, or left to the notes.\n\nSee [Required Financial Statements](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#required-financial-statements).",
       "followups": [
         "What are a pension plan's additions and deductions?",
         "What net position caption does a pension plan use?",
         "Why are fiduciary inflows not called revenues?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00921.mcq-explain-choices": 1,
-    "MCQ-BAR-00921.mcq-concept": 1,
+    "MCQ-BAR-00921.mcq-concept": 2,
     "MCQ-BAR-00921.mcq-remember": 1
   }
 }

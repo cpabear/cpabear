@@ -3,33 +3,33 @@
   "hash": "05dfecd8fee3",
   "answers": [
     {
-      "id": "MCQ-ISC-00658.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00658.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to treat it as evidence about the period, affecting the description and the opinion. The outage happened in October, Year 1, during the period, and came to light on January 20, Year 2, between the end of the period and the February 26 report date. That makes it a subsequent event that reveals a condition existing during the period.\n\n**As a condition arising after the period, disclosed only if users would be misled.** The discovery came after the period, but the outage did not. What decides the kind of subsequent event is when the condition existed, not when it was found, and this one existed in October.\n\n**As evidence about the period, affecting the description and the opinion.** This is the answer. October has 31 × 24 = 744 hours, so 99.95% uptime allows 744 × 0.05% = 0.372 hours, about 22 minutes, of downtime. A 9-hour outage left October's uptime at (744 - 9) ÷ 744 ≈ 98.79%, a significant failure to meet the commitment and the kind of system incident the description must disclose. The failover misconfiguration behind it bears on whether the availability controls were suitably designed and operated effectively. So the description may need to change, and the opinion may be affected.\n\n**As a subsequently discovered fact, since it was found after the period ended.** Subsequently discovered facts become known after the report date. This came to light on January 20, before the February 26 report date, so it is a subsequent event.\n\n**As a matter for next year's examination, when the fix will be tested.** The outage and the failed failover happened in Year 1, the period being reported on, so they must be dealt with in this report. Testing the fix next year would tell users nothing about Year 1.\n\nPolar's having recorded the outage as planned maintenance does not change what happened.",
+      "text": "The answer is to treat it as evidence about the period, affecting the description and the opinion. The outage was in October, Year 1, so this is a subsequent event about the period.\n\n**As a condition arising after the period, disclosed only if users would be misled.** The outage existed during the period, whenever it was found.\n\n**As evidence about the period, affecting the description and the opinion.** This is the answer. October has 31 × 24 = 744 hours, so 99.95% uptime allows 744 × 0.05% = 0.372 hours of downtime, about 22 minutes. A 9-hour outage is a serious system incident, and its cause bears on the availability controls.\n\n**As a subsequently discovered fact, since it was found after the period ended.** That label is for facts learned after the report date. This came on January 20.\n\n**As a matter for next year's examination, when the fix will be tested.** It happened in Year 1, so this report must cover it.",
       "followups": [
         "What if the outage had begun on January 5, Year 2?",
         "Which availability criteria does the failed failover bear on?",
         "Must management's representations mention this outage?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00658.mcq-concept.v1",
+      "id": "MCQ-ISC-00658.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how to classify something discovered after the period, and why the classification turns on when the condition existed.\n\nThe idea: anything found late has two dates, when the condition existed and when it became known. Where those dates fall against the period end and the report date tells the service auditor what to do.\n\nThe rule:\n\n| When the condition existed | When it became known | What it is | Effect |\n|---|---|---|---|\n| During the period | Between period end and report date | Subsequent event: evidence about conditions during the period | May require changes to the description or affect the opinion |\n| After the period | Between period end and report date | Subsequent event: condition arising after the period | No effect on the opinion; disclosed if users would be misled |\n| By the report date | After the report date | Subsequently discovered fact | Determine whether the report would have changed, and if so, see that users are informed |\n\nApplied to Polar: the outage happened in October, Year 1, and became known on January 20, Year 2, before the February 26 report date, which is the first row. October's 744 hours at 99.95% allow about 22 minutes of downtime, so a 9-hour outage is a significant failure to meet the uptime commitment, a system incident to disclose in the description. The failover misconfiguration bears on the design and operating effectiveness of the availability controls. So the service auditor treats the discovery as evidence about the period that can change the description and the opinion. See [Subsequent Events and Subsequently Discovered Facts](/isc/soc-engagements/planning-and-performing-soc-engagements#subsequent-events-and-subsequently-discovered-facts).",
+      "text": "A late discovery has two dates: when the condition existed and when it became known.\n\n- Condition in the period, known before the report date: a subsequent event that may change the description or opinion.\n- Condition arising after the period, known before the report date: no effect on the opinion, but disclosed if users would be misled.\n- Condition that existed by the report date but became known only after it: a subsequently discovered fact.\n\nThe outage fits the first. See [Subsequent Events and Subsequently Discovered Facts](/isc/soc-engagements/planning-and-performing-soc-engagements#subsequent-events-and-subsequently-discovered-facts).",
       "followups": [
         "What if this outage came to light in April, Year 2?",
         "How does the uptime commitment connect to the criteria?",
         "What procedures does the service auditor use to find such events?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00658.mcq-explain-choices": 1,
-    "MCQ-ISC-00658.mcq-concept": 1,
+    "MCQ-ISC-00658.mcq-explain-choices": 2,
+    "MCQ-ISC-00658.mcq-concept": 2,
     "MCQ-ISC-00658.mcq-remember": 1
   }
 }

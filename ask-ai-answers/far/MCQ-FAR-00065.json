@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00065.mcq-concept.v1",
+      "id": "MCQ-FAR-00065.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question combines two parts of the chapter: the expense disaggregation requirement to disclose total selling expenses, and the classification of costs as cost of goods sold, selling, administrative, or nonoperating.\n\nUnder ASU 2024-03, a public business entity discloses its total selling expenses and, in annual periods, how it defines selling expenses. The definition then drives the total. Grizzly's covers two activities: obtaining customer orders and delivering goods to customers. Each cost is classified by the function it serves:\n\n| Item | Function | Selling expense? |\n|---|---|---|\n| Sales salaries and commissions, $120,000 | Obtaining orders | Yes |\n| Advertising, $40,000 | Obtaining orders | Yes |\n| Freight-out, $25,000 | Delivering to customers | Yes |\n| Depreciation on delivery trucks, $15,000 | Delivering to customers | Yes |\n| Freight-in, $30,000 | Cost of inventory | No, cost of goods sold |\n| Officers' salaries, $90,000 | Running the company | No, administrative |\n| Interest expense, $20,000 | Financing | No, nonoperating |\n\nTotal selling expenses are $120,000 + $40,000 + $25,000 + $15,000 = $200,000.\n\nDepreciation is an expense by nature, one of the categories the disaggregation note breaks out, but in the functional captions it sits wherever the asset is used. The delivery trucks serve selling, so their depreciation is in selling expenses. See [Expense Disaggregation Disclosures (ASU 2024-03)](/far/financial-statement-presentation/income-statement#expense-disaggregation-disclosures-asu-2024-03).",
+      "text": "A public business entity discloses total selling expenses and, in annual periods, how it defines them. Its definition drives the total.\n\nClassify each cost by the function it serves. Depreciation goes wherever the asset is used, so the delivery trucks' depreciation is a selling expense. Freight-in is an inventory cost, officers' salaries are administrative, and interest is nonoperating. See [Expense Disaggregation Disclosures (ASU 2024-03)](/far/financial-statement-presentation/income-statement#expense-disaggregation-disclosures-asu-2024-03).",
       "followups": [
         "Which five categories does the disaggregation note break out?",
         "Does the disclosure change the face of the income statement?",
         "Would a private company disclose total selling expenses?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00065.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00065.mcq-explain-choices": 1,
-    "MCQ-FAR-00065.mcq-concept": 1,
+    "MCQ-FAR-00065.mcq-concept": 2,
     "MCQ-FAR-00065.mcq-steps": 1
   }
 }

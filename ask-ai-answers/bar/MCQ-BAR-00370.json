@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00370.mcq-concept.v1",
+      "id": "MCQ-BAR-00370.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how to judge a lockbox: a one-time release of cash against a yearly cost.\n\nThe idea: collection float is the time from when a customer sends a check to when the money is usable. A lockbox is a post office box near the customers that the bank empties several times a day, depositing the checks at once. It cuts mail and processing time, so less money is in transit at any moment. That drop is cash freed, once. The bank charges for the service every year, so the freed cash has to earn more each year than the fees.\n\nThe rule: a lockbox pays when days saved × daily receipts × the interest rate exceeds its cost.\n\n| Item | Annual amount |\n|---|---:|\n| Cash freed: 3 days × $150,000 = $450,000, at 5% | $22,500 |\n| Fees: 36,500 checks × $0.20, plus $5,000 fixed | (12,300) |\n| Net annual benefit | $10,200 |\n\nThe check count is 100 a day × 365 days = 36,500, and the fees are $7,300 + $5,000 = $12,300.\n\nSetting the benefit equal to the cost gives the break-even float reduction: $12,300 ÷ ($150,000 × 5%) = 1.64 days. The bank expects 3 days, so the lockbox still pays if that estimate proves somewhat optimistic. That is why the answer is $10,200. See [Float and Lockbox Systems](/bar/business-analysis-prospective/working-capital-management#float-and-lockbox-systems).",
+      "text": "A lockbox is a post office box near customers that the bank empties several times a day. It cuts the time checks spend in the mail and in processing. That frees cash once, while the bank charges fees every year.\n\nIt pays when days saved × daily receipts × interest rate exceeds the yearly cost. Here that is $22,500 against $12,300. It would break even at about 1.64 days saved. See [Float and Lockbox Systems](/bar/business-analysis-prospective/working-capital-management#float-and-lockbox-systems).",
       "followups": [
         "What are the three parts of collection float?",
         "How is disbursement float different?",
         "Do electronic payments make lockboxes less useful?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00370.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00370.mcq-explain-choices": 1,
-    "MCQ-BAR-00370.mcq-concept": 1,
+    "MCQ-BAR-00370.mcq-concept": 2,
     "MCQ-BAR-00370.mcq-steps": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "1e905acfa0e2",
   "answers": [
     {
-      "id": "MCQ-ISC-00211.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00211.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to supply the 14 dates from shipping records, then declare `NOT NULL`. The last step of an examination is to conclude on each finding, and the fix has two parts in a fixed order: correct the data, then add the constraint so the error cannot recur.\n\n**Declare InvoiceDate `NOT NULL` and leave the 14 existing rows as they are.** This does the second half without the first. Most databases refuse to add `NOT NULL` while existing rows break it. Where a rule can be added without checking old rows, the 14 undated invoices would still escape every cutoff test.\n\n**Change the dictionary to say that InvoiceDate is optional.** This makes the documentation match the error. An invoice with no date cannot be assigned to a period, so the dictionary's rule is the right one, and the schema is what must change.\n\n**Supply the 14 dates from shipping records, then declare `NOT NULL`.** This is the answer. Correcting the data first deals with the errors that have already happened. The shipping records are the right source, because the dictionary defines InvoiceDate as the date the goods shipped. The constraint then makes the database itself refuse a missing date from any source.\n\n**Have the billing screen require a date on each new invoice.** An application check protects only the data entered through that screen. Imports and direct inserts would still save invoices with no date, and the 14 existing rows would stay undated.\n\nStated in full, the finding is: the rule broken is domain integrity as the dictionary defines it, the error allowed is an invoice that escapes period cutoff, and the error has already happened 14 times.",
+      "text": "The answer is to supply the 14 dates from shipping records, then declare `NOT NULL`. A good fix corrects the bad data first and then stops it from recurring.\n\n**Declare InvoiceDate `NOT NULL` and leave the 14 existing rows as they are.** Most databases refuse this while rows break the rule. Where they allow it, the 14 invoices stay undated.\n\n**Change the dictionary to say that InvoiceDate is optional.** This makes the documentation match the error. An undated invoice cannot be assigned to a period.\n\n**Supply the 14 dates from shipping records, then declare `NOT NULL`.** This is the answer. InvoiceDate is defined as the shipping date, so those records are the right source. The database then refuses any missing date.\n\n**Have the billing screen require a date on each new invoice.** Imports and direct inserts can bypass a screen, and the 14 rows stay undated.",
       "followups": [
         "Why are shipping records the right source for the dates?",
         "What risk do undated invoices create for cutoff?",
         "Which checklist step compares the dictionary with the schema?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00211.mcq-concept.v1",
+      "id": "MCQ-ISC-00211.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the last step of examining a database's structure: concluding on a finding and choosing a fix that works.\n\nThe idea: a finding has a past and a future. The past is the bad data already saved; the future is the next bad row. A good fix deals with both, in the right order.\n\nThe chapter's rule for concluding states four things for each problem: the rule it breaks, the error it allows, whether that error has already happened, and the fix, which is to correct the data, then add the constraint or change the design so the error cannot recur.\n\n| Element | Grizzly's finding |\n|---|---|\n| Rule broken | Domain integrity: the dictionary requires a date, and the schema does not |\n| Error allowed | An invoice with no date, which escapes period cutoff |\n| Already happened? | Yes, 14 times |\n| Fix | Supply the 14 dates from shipping records, then declare `NOT NULL` |\n\nThe order matters. Most databases refuse to add `NOT NULL` while rows break it, and even where one allows it, the 14 old invoices would stay undated. The shipping records are the source because the dictionary defines InvoiceDate as the shipping date. Once the data is clean, the constraint makes the database refuse a missing date from any source, including imports and direct inserts that a screen check never sees. Rewriting the dictionary would make the documentation match the error instead of fixing it. See [Examining a Database's Structure](/isc/data-management/normalization-and-database-review#examining-a-databases-structure).",
+      "text": "A finding has a past, the bad data already saved, and a future, the next bad row. A good fix deals with both.\n\nTo conclude on a finding, state the rule broken, the error it allows, whether it has happened, and the fix. Here the dictionary requires a date but the schema does not. An undated invoice escapes period cutoff, and it has happened 14 times.\n\nThe fix is to correct the data first, then add the constraint. That way the database itself refuses a missing date from any source. See [Examining a Database's Structure](/isc/data-management/normalization-and-database-review#examining-a-databases-structure).",
       "followups": [
         "Why is a database constraint stronger than a screen check?",
         "What would the finding say if no rows were undated?",
         "What are the other steps in the examination checklist?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00211.mcq-explain-choices": 1,
-    "MCQ-ISC-00211.mcq-concept": 1,
+    "MCQ-ISC-00211.mcq-explain-choices": 2,
+    "MCQ-ISC-00211.mcq-concept": 2,
     "MCQ-ISC-00211.mcq-remember": 1
   }
 }

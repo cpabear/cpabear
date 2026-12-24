@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00410.mcq-concept.v1",
+      "id": "MCQ-BAR-00410.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the difference between the two forms of bank borrowing: how firmly the bank is bound, and what that costs.\n\n| | Line of credit | Revolving credit agreement |\n|---|---|---|\n| Nature | Informal understanding | Formal commitment |\n| Must the bank lend? | No; it can decline if conditions change | Yes, up to the stated amount for the term |\n| Term | The coming year | Often two or three years |\n| Fee on the unused amount | Often none | Commitment fee |\n\nThe commitment fee is the price of certainty. The bank must stand ready to lend whether or not Polar draws, so it charges a fee on the part not borrowed. That fee raises the effective rate on what Polar does borrow, just as the chapter's 0.5% fee on an unused $1,500,000 raised Panda's line from 6.67% to 6.85%.\n\nPolar wants assurance that it can borrow up to $5,000,000 at any time over three years, even if credit markets tighten, and it expects to borrow, repay, and borrow again. Only a revolving credit agreement binds the bank that way, and the bank will charge a commitment fee on the unused portion. See [Lines of Credit and Revolving Credit Agreements](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#lines-of-credit-and-revolving-credit-agreements).",
+      "text": "| | Line of credit | Revolving credit agreement |\n|---|---|---|\n| Nature | Informal understanding | Formal commitment |\n| Must the bank lend? | No | Yes, up to the limit for the term |\n| Term | Coming year | Often two or three years |\n| Fee on unused amount | Often none | Commitment fee |\n\nThe fee is the price of certainty, and raises the effective rate on what is borrowed. Polar needs certainty over three years, so only the revolving agreement works. See [Lines of Credit and Revolving Credit Agreements](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#lines-of-credit-and-revolving-credit-agreements).",
       "followups": [
         "How do I compute the effective rate with a commitment fee?",
         "Why does a seasonal line often require a clean-up period?",
         "When would an informal line be enough?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00410.mcq-explain-choices": 1,
-    "MCQ-BAR-00410.mcq-concept": 1,
+    "MCQ-BAR-00410.mcq-concept": 2,
     "MCQ-BAR-00410.mcq-remember": 1
   }
 }

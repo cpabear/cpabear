@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00696.mcq-concept.v1",
+      "id": "MCQ-AUD-00696.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question combines two ideas: sales cutoff, and the link between receivables and the allowance for credit losses.\n\n**Cutoff.** Under ASC 606, revenue from selling goods is recognized when control passes to the customer. Under FOB shipping point, that is usually at shipment. Kodiak recorded a $50,000 sale on December 30 for goods shipped January 2, so the sale, and the receivable it created, belong in Year 2. A sale recorded before shipment overstates revenue and receivables at year-end.\n\n**The allowance follows the receivables.** Kodiak estimates expected credit losses by applying loss rates to its aged balances. When a balance comes out of a category, the allowance for that category comes down with it.\n\n| Age | Corrected balance | Rate | Allowance |\n|---|---:|---:|---:|\n| 0 to 30 days | $450,000 | 2% | $9,000 |\n| 31 to 90 days | 100,000 | 10% | 10,000 |\n| Over 90 days | 40,000 | 50% | 20,000 |\n| Total | $590,000 | | $39,000 |\n\nAccounts receivable, net: $590,000 - $39,000 = $551,000.\n\nThe auditor accepts the loss rates, so the only change is the balance they apply to. Correcting one number without the other (removing the sale but keeping the $40,000 allowance) gives $550,000 and misses the $1,000 that came out with it. See [Cutoff](/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue#cutoff).",
+      "text": "Two ideas combine here: sales cutoff and the allowance for credit losses.\n\nUnder ASC 606, revenue is recognized when control passes, usually at shipment under FOB shipping point. So a sale recorded December 30 for goods shipped January 2 belongs in Year 2.\n\nThe allowance follows the receivables. Kodiak applies loss rates to its aged balances, so removing a balance lowers that category's allowance too:\n\n| Age | Corrected balance | Rate | Allowance |\n|---|---:|---:|---:|\n| 0 to 30 days | $450,000 | 2% | $9,000 |\n| 31 to 90 days | 100,000 | 10% | 10,000 |\n| Over 90 days | 40,000 | 50% | 20,000 |\n| Total | $590,000 | | $39,000 |\n\nNet receivables are $590,000 - $39,000 = $551,000. Removing the sale but keeping the old $40,000 allowance gives $550,000. See [Cutoff](/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue#cutoff).",
       "followups": [
         "How would the auditor have found this cutoff error?",
         "What evidence supports Kodiak's expected loss rates?",
         "How is the aging schedule itself tested?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00696.mcq-steps.v1",
+      "id": "MCQ-AUD-00696.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Spot the cutoff error.** The $50,000 sale was shipped FOB shipping point on January 2, so control passed in Year 2. Remove it from December 31 receivables.\n2. **Correct the 0 to 30 days category.** $500,000 - $50,000 = $450,000.\n3. **Recompute gross receivables.** $450,000 + $100,000 + $40,000 = $590,000.\n4. **Recompute the allowance by category.**\n   - $450,000 × 2% = $9,000\n   - $100,000 × 10% = $10,000\n   - $40,000 × 50% = $20,000\n   - Total: $9,000 + $10,000 + $20,000 = $39,000\n5. **Compute net receivables.** $590,000 - $39,000 = $551,000.\n\nKodiak should report accounts receivable, net, of $551,000.\n\nOn the exam, when a correction removes a receivable from an aged category, recompute the allowance on the corrected balances before netting. Fixing the gross amount alone gives $550,000, one of the wrong choices.",
+      "text": "1. **Fix the cutoff error.** Control passed in Year 2, so remove the $50,000 sale.\n2. **Correct the 0 to 30 days category:** $500,000 - $50,000 = $450,000.\n3. **Total gross receivables:** $450,000 + $100,000 + $40,000 = $590,000.\n4. **Recompute the allowance:** $450,000 × 2% = $9,000, $100,000 × 10% = $10,000, and $40,000 × 50% = $20,000, a total of $39,000.\n5. **Compute net receivables:** $590,000 - $39,000 = **$551,000**.",
       "followups": [
         "What if the sale had been shipped December 30 instead?",
         "What was net receivables before the correction?",
         "How much does the correction reduce credit loss expense?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00696.mcq-explain-choices": 1,
-    "MCQ-AUD-00696.mcq-concept": 1,
-    "MCQ-AUD-00696.mcq-steps": 1
+    "MCQ-AUD-00696.mcq-concept": 2,
+    "MCQ-AUD-00696.mcq-steps": 2
   }
 }

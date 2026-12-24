@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00560.mcq-concept.v1",
+      "id": "MCQ-REG-00560.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests which payments count as care for the child and dependent care credit. The credit pays for care that lets a parent work, not for everything a child costs.\n\n| Payment | Counts? | Why |\n|---|---|---|\n| After-school program, $2,600 | Yes | Care outside the home while Tess works |\n| Tess's mother, summer care, $1,200 | Yes | A relative who is not Tess's spouse, dependent, or child under 19 |\n| Overnight camp, $1,000 | No | Day camps count; overnight camps do not |\n| Tess's 17-year-old son, $600 | No | Payments to the taxpayer's own child under 19 never count |\n\nThe same section also rules out tuition for kindergarten and higher grades, while nursery school and preschool count.\n\nOnce the qualifying expenses are known, the usual limits apply: $3,000 for one qualifying individual or $6,000 for two or more, and no more than earned income. Tess's children ages 6 and 11 are under 13, so $6,000 is her cap, and $3,800 is under it. At AGI of $62,000, a head of household is in the 35% range, so the credit is $3,800 × 35% = $1,330. See [Which Care Expenses Qualify](/reg/taxation-of-individuals/tax-computation-and-credits#which-care-expenses-qualify).",
+      "text": "The child and dependent care credit covers care that lets a parent work. Some payments do not count:\n\n- overnight camps (day camps do count),\n- payments to the taxpayer's own child under 19, and\n- tuition for kindergarten and higher.\n\nA relative who is not a dependent, such as Tess's mother, may be paid for care.\n\nThe qualifying total is limited to $3,000 for one qualifying child or $6,000 for two or more, and to earned income. The rate depends on AGI. See [Which Care Expenses Qualify](/reg/taxation-of-individuals/tax-computation-and-credits#which-care-expenses-qualify).",
       "followups": [
         "Why doesn't the 17-year-old count as a qualifying individual?",
         "Does a nanny's pay count the same as day care?",
         "What if the camp had been a day camp?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00560.mcq-steps.v1",
+      "id": "MCQ-REG-00560.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Screen each payment.** After-school program, $2,600: qualifies. Her mother's summer care, $1,200: qualifies, since her mother is not her dependent. Overnight camp, $1,000: does not qualify. Her son, $600: does not qualify, since he is her child under 19.\n2. **Add the qualifying expenses.** $2,600 + $1,200 = $3,800.\n3. **Apply the dollar limit.** Two qualifying children under 13 (ages 6 and 11) set a $6,000 limit, and $3,800 is below it.\n4. **Apply the earned income limit.** Tess earned $62,000, far above $3,800.\n5. **Find the rate.** Head of household AGI of $62,000 is in the 35% range, which lasts until $75,000.\n6. **Compute the credit.** $3,800 × 35% = $1,330.\n\nOn the exam, screen payments one at a time before adding anything. Each wrong choice here adds one payment that fails a test.",
+      "text": "1. **Screen the payments.** The after-school program and her mother's care count. The overnight camp and payment to her 17-year-old do not.\n2. **Total.** $2,600 + $1,200 = $3,800.\n3. **Apply the limits.** Two children under 13 allow $6,000, and earned income is far higher.\n4. **Find the rate.** A head of household with AGI of $62,000 gets 35%.\n5. **Compute.** $3,800 × 35% = **$1,330**.",
       "followups": [
         "What if Tess had only one child under 13?",
         "How would excluded employer assistance change this credit?",
         "Is this credit refundable if Tess owes little tax?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-REG-00560.mcq-explain-choices": 1,
-    "MCQ-REG-00560.mcq-concept": 1,
-    "MCQ-REG-00560.mcq-steps": 1
+    "MCQ-REG-00560.mcq-concept": 2,
+    "MCQ-REG-00560.mcq-steps": 2
   }
 }

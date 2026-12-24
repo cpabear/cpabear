@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00601.mcq-concept.v1",
+      "id": "MCQ-BAR-00601.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests one of the exceptions to fair value measurement in a business combination.\n\nThe general rule: on the acquisition date, the acquirer recognizes all identifiable assets acquired and liabilities assumed, generally at fair value. A few items follow their own standards instead, such as income taxes, employee benefits, and leases. Contract assets and contract liabilities from the acquiree's revenue contracts are one of them: the acquirer measures them under ASC 606 **as if it had originated the contracts itself** (ASU 2021-08). In effect, the acquirer carries the same contract liability the acquiree would have, and recognizes it as revenue as it performs.\n\n| Amount | What it is | Bear recognizes |\n|---|---|---|\n| $100,000 paid in advance | Contract liability under ASC 606 | $100,000 |\n| $60,000 fair value of that obligation | Fair value measure | Not used |\n| $150,000 not yet billed | Remaining performance obligation, no cash received | Nothing |\n\nPolar uses the same policies as Bear and reports a $100,000 contract liability, so Bear recognizes $100,000 on July 1, Year 1. The liability reduces the identifiable net assets and so raises goodwill compared with the $60,000 fair value. See [Recognizing Identifiable Assets and Liabilities](/bar/technical-accounting-combinations-and-reporting/business-combinations#recognizing-identifiable-assets-and-liabilities).",
+      "text": "In a business combination, assets and liabilities are generally recorded at fair value. Some follow their own standards instead, such as income taxes, employee benefits, leases, and contract assets and liabilities from the acquiree's revenue contracts.\n\nFor those contracts, the acquirer applies ASC 606 **as if it had originated them** (ASU 2021-08). So it usually carries the same contract liability the acquiree would have.\n\nA contract liability is money received before performance: $100,000 here. The $60,000 fair value is not used, and the unbilled $150,000 is not a liability.\n\nSee [Recognizing Identifiable Assets and Liabilities](/bar/technical-accounting-combinations-and-reporting/business-combinations#recognizing-identifiable-assets-and-liabilities).",
       "followups": [
         "Why does the unbilled $150,000 create no liability?",
         "Does this exception also cover contract assets?",
         "How are deferred taxes measured in an acquisition?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00601.mcq-steps.v1",
+      "id": "MCQ-BAR-00601.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Identify the item.** A contract liability from Polar's revenue contracts: support customers have paid for but not yet received.\n2. **Pick the measurement rule.** Contract liabilities are an exception to fair value. Bear measures them under ASC 606, as if it had originated the contracts.\n3. **Apply ASC 606.** An originator reports a contract liability for consideration received before it performs: $100,000. Polar uses the same policies as Bear, so its $100,000 carries over.\n4. **Drop what is not a liability.** The $250,000 - $100,000 = $150,000 not yet billed or paid is a remaining performance obligation, not a liability.\n5. **Set aside the fair value.** The $60,000 measure is not used for a contract liability.\n\nThe answer is $100,000.\n\nOn the exam, when a business combination stem gives both a fair value and an ASC 606 amount for an acquiree's deferred revenue, use the ASC 606 amount.",
+      "text": "1. **Identify the item.** A contract liability: support paid for but not yet given.\n2. **Pick the rule.** ASC 606, not fair value, as if Bear had made the contracts.\n3. **Apply it.** Money received before performance is $100,000, and Polar's policies match Bear's.\n4. **Leave out the rest.** The $150,000 unbilled is not a liability, and the $60,000 fair value is not used.\n\nThe answer is **$100,000**.",
       "followups": [
         "What if customers had prepaid the full $250,000?",
         "What entry records the support as Bear provides it?",
         "Which standard created this exception?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00601.mcq-explain-choices": 1,
-    "MCQ-BAR-00601.mcq-concept": 1,
-    "MCQ-BAR-00601.mcq-steps": 1
+    "MCQ-BAR-00601.mcq-concept": 2,
+    "MCQ-BAR-00601.mcq-steps": 2
   }
 }

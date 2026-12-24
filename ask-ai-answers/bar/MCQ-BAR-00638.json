@@ -3,28 +3,28 @@
   "hash": "748502975115",
   "answers": [
     {
-      "id": "MCQ-BAR-00638.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00638.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $60,000. When a primary beneficiary first consolidates a VIE that is not a business, it measures the VIE's identifiable assets and liabilities and the noncontrolling interest at fair value but recognizes no goodwill. The excess of the consideration paid plus the NCI's fair value over the identifiable net assets is a loss: ($200,000 + $760,000) - ($3,000,000 - $2,100,000) = $960,000 - $900,000 = $60,000.\n\n**$0.** This treats the $60,000 excess as goodwill, as the acquisition method would if Den were a business. Because Den is not a business, no goodwill is recognized, and the excess is a loss.\n\n**$20,000.** This measures the NCI at 80% of the identifiable net assets: 80% × $900,000 = $720,000, so $200,000 + $720,000 - $900,000 = $20,000. The primary beneficiary measures the NCI at its fair value, $760,000.\n\n**$60,000.** This is the answer. Identifiable net assets at fair value are $3,000,000 - $2,100,000 = $900,000. Polar's $200,000 plus the NCI's $760,000 is $960,000, and the $60,000 excess is a loss, not goodwill.\n\n**$260,000.** This uses the carrying amount of Den's assets: $2,800,000 - $2,100,000 = $700,000 of net assets, so $960,000 - $700,000 = $260,000. The VIE's identifiable assets and liabilities are measured at fair value when it is first consolidated, so the assets go in at $3,000,000.\n\nThe $2,800,000 carrying amount is there to distract: only fair values enter the computation.",
+      "text": "The answer is $60,000. For a VIE that is not a business, everything is measured at fair value, no goodwill is recorded, and any excess is a loss.\n\n**$0.** This treats the excess as goodwill, which is right only if Den were a business.\n\n**$20,000.** This measures the NCI at 80% of net assets, $720,000. The NCI is measured at its fair value, $760,000.\n\n**$60,000.** This is the answer: ($200,000 + $760,000) - ($3,000,000 - $2,100,000) = $60,000.\n\n**$260,000.** This uses the assets' $2,800,000 carrying amount. They go in at their $3,000,000 fair value.",
       "followups": [
         "What if Den were a business instead?",
         "What if the total were less than $900,000?",
         "How does Polar report the NCI afterward?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00638.mcq-concept.v1",
+      "id": "MCQ-BAR-00638.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a primary beneficiary first consolidates a VIE that is not a business.\n\nThe idea: becoming the primary beneficiary brings the whole VIE onto Polar's balance sheet, at fair value, even though Polar paid for only 20% of its equity. If the VIE is a business, the primary beneficiary applies the acquisition method, and paying more than the identifiable net assets are worth produces goodwill. Goodwill represents the value of a business beyond its identifiable net assets, though, so when the VIE is not a business, no goodwill is recorded, and the excess is a loss.\n\nThe rule, for a VIE that is not a business:\n\n- Measure the VIE's identifiable assets and liabilities at fair value.\n- Measure the noncontrolling interest at fair value.\n- Recognize no goodwill. Compare the consideration paid plus the NCI's fair value with the identifiable net assets; any difference is a gain or loss.\n\nApplied to Den:\n\n| | Amount |\n|---|--:|\n| Consideration paid by Polar | $200,000 |\n| Fair value of the NCI (the other investors' 80%) | 760,000 |\n| Total | $960,000 |\n| Less: identifiable net assets at fair value ($3,000,000 - $2,100,000) | (900,000) |\n| Loss recognized | $60,000 |\n\nPolar consolidates 100% of Den's assets and liabilities at fair value and reports the NCI at $760,000. See [The Primary Beneficiary](/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#the-primary-beneficiary).",
+      "text": "The primary beneficiary brings the whole VIE onto its balance sheet, even though Polar paid for only 20% of the equity.\n\nGoodwill is the value of a business beyond its identifiable net assets. So when the VIE is **not** a business:\n\n- Measure the identifiable assets, liabilities, and noncontrolling interest at fair value.\n- Record no goodwill.\n- Compare the consideration paid plus the NCI's fair value with the identifiable net assets. The difference is a gain or loss.\n\nHere Polar's payment plus the NCI is more than the net assets, so it is a loss. See [The Primary Beneficiary](/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#the-primary-beneficiary).",
       "followups": [
         "Why is the NCI measured at fair value here?",
         "What makes Polar the primary beneficiary with only 20%?",
         "Does Polar consolidate all of Den's liabilities?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00638.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-00638.mcq-explain-choices": 1,
-    "MCQ-BAR-00638.mcq-concept": 1,
+    "MCQ-BAR-00638.mcq-explain-choices": 2,
+    "MCQ-BAR-00638.mcq-concept": 2,
     "MCQ-BAR-00638.mcq-steps": 1
   }
 }

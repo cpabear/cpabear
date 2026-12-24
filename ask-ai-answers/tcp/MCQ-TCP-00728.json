@@ -3,45 +3,45 @@
   "hash": "9f661f1c3121",
   "answers": [
     {
-      "id": "MCQ-TCP-00728.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00728.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $60,000; $0. On nonrecourse debt, the whole debt is the amount realized, so Polar has a gain and no cancellation of debt income.\n\n**($120,000); $0.** This is the draft's result. It treats the land as sold for its $380,000 FMV, $380,000 - $500,000 = ($120,000), and ignores the debt. When a lender forecloses on nonrecourse debt, the amount realized is the whole $560,000 the land secured, even though the land is worth less.\n\n**($120,000); $180,000.** This applies the rule for recourse debt: a sale at FMV for a $120,000 loss, plus $560,000 - $380,000 = $180,000 of forgiven debt as cancellation of debt income. With nonrecourse debt the lender can look only to the land, so the transaction does not split, and all $560,000 is amount realized.\n\n**$0; $0.** This treats the foreclosure as a nonevent because Polar received no cash. A foreclosure is a sale of the property to the lender, and the Form 1099-A is often the only document that shows it.\n\n**$60,000; $0.** This is the answer. The amount realized is the $560,000 of debt Polar is relieved of: $560,000 - $500,000 = $60,000. The land was used in the business for twelve years, so the gain is a §1231 gain in Part I of Form 4797, and there is no cancellation of debt income.\n\nThe $380,000 FMV on the Form 1099-A does not enter the computation for nonrecourse debt. It matters only when the debt is recourse.",
+      "text": "The answer is $60,000; $0. On nonrecourse debt, the whole debt is the amount realized, so there is a gain and no cancellation of debt income.\n\n**($120,000); $0.** This is the draft: it treats the land as sold for its $380,000 FMV. FMV is not used with nonrecourse debt.\n\n**($120,000); $180,000.** This applies the recourse rule, splitting off $560,000 - $380,000 as debt income. Nonrecourse debt does not split.\n\n**$0; $0.** This ignores the foreclosure because no cash changed hands. A foreclosure is a sale.\n\n**$60,000; $0.** This is the answer. $560,000 - $500,000 = $60,000, a §1231 gain.",
       "followups": [
         "What if the mortgage had been recourse and forgiven?",
         "Why does nonrecourse debt produce no cancellation of debt income?",
         "What does a Form 1099-C add to a foreclosure?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00728.mcq-concept.v2",
+      "id": "MCQ-TCP-00728.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests how a foreclosure is measured when the property is worth less than the debt.\n\nIn plain English, a foreclosure is a sale: Polar disposed of the land to the lender, even though no buyer paid cash. What Polar received is relief from the debt, and the kind of debt decides how much of that relief counts as sale proceeds.\n\n| Kind of debt | Amount realized | Cancellation of debt income |\n|---|---|---|\n| Nonrecourse (the lender can look only to the property) | The whole debt | None |\n| Recourse (the borrower is personally liable) | The property's FMV | Forgiven debt above FMV, ordinary income |\n\nPolar's mortgage is nonrecourse, so the amount realized is the full $560,000, even though the land was worth only $380,000. The gain is $560,000 - $500,000 = $60,000, a §1231 gain because the land was used in the business for more than a year, and none of it is cancellation of debt income.\n\nHad the debt been recourse, Polar would have a $120,000 §1231 loss and $180,000 of ordinary cancellation of debt income: the same $60,000 net, with a different character. With nonrecourse debt, the answer is $60,000; $0. See [Foreclosures and Repossessions](/tcp/property-transactions/how-to-review-asset-disposition-schedules#foreclosures-and-repossessions).",
+      "text": "A foreclosure is a sale to the lender. What the owner receives is relief from the debt, and the kind of debt decides how much of it counts as proceeds.\n\n| Kind of debt | Amount realized | Cancellation of debt income |\n|---|---|---|\n| Nonrecourse (the lender can look only to the property) | The whole debt | None |\n| Recourse (the borrower is personally liable) | The property's FMV | Forgiven debt above FMV, ordinary income |\n\nPolar's debt is nonrecourse, so it realizes $560,000 and has a $60,000 §1231 gain. Recourse debt would give a $120,000 loss and $180,000 of ordinary income: the same net, with a different character. See [Foreclosures and Repossessions](/tcp/property-transactions/how-to-review-asset-disposition-schedules#foreclosures-and-repossessions).",
       "followups": [
         "Could an insolvent client exclude cancellation of debt income?",
         "Is a deed in lieu of foreclosure treated the same?",
         "Why is the fixed-asset system likely to miss a foreclosure?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00728.mcq-steps.v2",
+      "id": "MCQ-TCP-00728.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Recognize the disposition.** The Form 1099-A shows a foreclosure, which is a sale of the land to the lender.\n2. **Identify the kind of debt.** The mortgage is nonrecourse, so the lender can look only to the land.\n3. **Find the amount realized.** For nonrecourse debt, it is the whole debt the land secured: $560,000. The $380,000 FMV is not used.\n4. **Compute the gain.** $560,000 - $500,000 = $60,000.\n5. **Check for cancellation of debt income.** None: the whole debt is amount realized, so nothing is left over as forgiven debt.\n6. **Characterize the gain.** Land used in the business for twelve years: a §1231 gain in Form 4797, Part I.\n7. **Answer in the order asked.** $60,000; $0.\n\nOn a foreclosure question, find the word recourse or nonrecourse before computing anything. It decides whether the FMV matters at all.",
+      "text": "1. **Recognize the sale.** The Form 1099-A shows a foreclosure.\n2. **Check the debt.** It is nonrecourse.\n3. **Find the amount realized.** The whole $560,000; the $380,000 FMV is not used.\n4. **Compute the gain.** $560,000 - $500,000 = **$60,000**, a §1231 gain.\n5. **Check for debt income.** None.\n\nFind the word recourse or nonrecourse first.",
       "followups": [
         "What if the nonrecourse debt were only $450,000?",
         "Where would cancellation of debt income be reported?",
         "What if Polar had held the land only ten months?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-TCP-00728.mcq-explain-choices": 2,
-    "MCQ-TCP-00728.mcq-concept": 2,
-    "MCQ-TCP-00728.mcq-steps": 2
+    "MCQ-TCP-00728.mcq-explain-choices": 3,
+    "MCQ-TCP-00728.mcq-concept": 3,
+    "MCQ-TCP-00728.mcq-steps": 3
   }
 }

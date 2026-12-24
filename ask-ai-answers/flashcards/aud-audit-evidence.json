@@ -194,9 +194,9 @@
       "hash": "98f5c46eb8ce",
       "answers": [
         {
-          "id": "aud-audit-evidence.what-makes-evidence-reliable.card-plain.v1",
+          "id": "aud-audit-evidence.what-makes-evidence-reliable.card-plain.v2",
           "preset": "card-plain",
-          "text": "Each factor asks the same thing: how many chances were there for someone to change this, or to be wrong, before it reached me?\n\nAn outsider has less reason to shade the facts than the company does. Good controls make the company's own records harder to get wrong. What I saw myself passed through no one else. Something written cannot be remembered differently next week. An original has not been through a scanner or an editing program.\n\nThey are rules of thumb. An outsider can be careless, and an internal record can be excellent. So they tell the auditor where to start, not what to conclude.",
+          "text": "Each factor asks how likely the evidence was to be wrong or changed before reaching you. Outsiders, good controls, direct access, writing, and originals all lower that risk. They are guidelines, not certainties.",
           "followups": [
             "What is an exception to the outside source rule?",
             "Is an electronic document less reliable than paper?",
@@ -231,7 +231,7 @@
         }
       ],
       "versions": {
-        "aud-audit-evidence.what-makes-evidence-reliable.card-plain": 1,
+        "aud-audit-evidence.what-makes-evidence-reliable.card-plain": 2,
         "aud-audit-evidence.what-makes-evidence-reliable.card-example": 1,
         "aud-audit-evidence.what-makes-evidence-reliable.card-matters": 1
       }

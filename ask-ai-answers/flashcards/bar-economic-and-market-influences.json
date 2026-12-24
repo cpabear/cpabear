@@ -6,9 +6,9 @@
       "hash": "7f1c20ce8218",
       "answers": [
         {
-          "id": "bar-economic-and-market-influences.demand-vs-quantity-demanded.card-plain.v1",
+          "id": "bar-economic-and-market-influences.demand-vs-quantity-demanded.card-plain.v2",
           "preset": "card-plain",
-          "text": "A price tag and a heat wave can both sell more ice cream, but they do it differently. When the shop cuts its price, people are the same as they were yesterday; they just buy more because it costs less. That is a change in quantity demanded.\n\nWhen the heat arrives, people want more ice cream at **every** price, whether the tag says $3 or $5. Their wanting has changed, not the price, and that is a change in demand.\n\nSo ask one question: did the product's own price cause it? If yes, buyers moved along the same curve. If something else did, the curve itself moved.",
+          "text": "A price cut sells more ice cream because people buy more at the lower price. That is a change in quantity demanded: a move along the same curve. A heat wave makes people want more at every price, so the whole curve shifts. That is a change in demand. Ask whether the product's own price caused it.",
           "followups": [
             "Which way does the curve shift when demand increases?",
             "What shifts the supply curve?",
@@ -30,9 +30,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-economic-and-market-influences.demand-vs-quantity-demanded.card-matters.v1",
+          "id": "bar-economic-and-market-influences.demand-vs-quantity-demanded.card-matters.v2",
           "preset": "card-matters",
-          "text": "Mix the two up and a manager credits the wrong cause. Suppose sales jump in the month a company cuts its price, but the jump really came from a competitor closing its stores. The manager concludes that customers love low prices and cuts again. The next cut brings few new sales and gives away margin on every unit already being sold.\n\nForecasts suffer the same way. The company controls its own price, but a shift in demand that came from incomes, tastes, or a rival's trouble can reverse without warning. A company that builds a plant on the second kind of growth may be left with empty capacity.",
+          "text": "A manager who mixes them up credits the wrong cause. Sales may rise after a price cut only because a competitor closed stores. Cutting again then brings few new sales and gives up margin. Demand shifts can also reverse without warning, so building a plant on one is risky.",
           "followups": [
             "How do companies separate the two effects in practice?",
             "What happens to equilibrium price when demand falls?",
@@ -43,9 +43,9 @@
         }
       ],
       "versions": {
-        "bar-economic-and-market-influences.demand-vs-quantity-demanded.card-plain": 1,
+        "bar-economic-and-market-influences.demand-vs-quantity-demanded.card-plain": 2,
         "bar-economic-and-market-influences.demand-vs-quantity-demanded.card-example": 1,
-        "bar-economic-and-market-influences.demand-vs-quantity-demanded.card-matters": 1
+        "bar-economic-and-market-influences.demand-vs-quantity-demanded.card-matters": 2
       }
     },
     {

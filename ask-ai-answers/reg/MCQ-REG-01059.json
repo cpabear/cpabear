@@ -3,16 +3,16 @@
   "hash": "48a6a90a3e16",
   "answers": [
     {
-      "id": "MCQ-REG-01059.mcq-explain-choices.v1",
+      "id": "MCQ-REG-01059.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $172,000. When more than one provision applies to the same asset, the order is Section 179 first, then bonus depreciation on the remaining basis, then regular MACRS on what is left. Kodiak's December 2024 contract puts the equipment on the old phase-down schedule, so its bonus rate for 2026 is 20%.\n\n**$140,000.** This skips bonus depreciation: $100,000 of Section 179 plus $200,000 × 20% of MACRS. Kodiak did not elect out, and property acquired before January 20, 2025, still gets 20% when placed in service in 2026.\n\n**$172,000.** This is the answer: $100,000 of Section 179, then $200,000 × 20% = $40,000 of bonus depreciation, then $160,000 × 20% = $32,000 of MACRS.\n\n**$180,000.** This takes the right Section 179 and bonus amounts but applies MACRS to $200,000 instead of $160,000. Each step reduces the basis for the next, so MACRS applies only to the basis left after both Section 179 and bonus depreciation.\n\n**$188,000.** This reverses the first two steps: bonus depreciation of $300,000 × 20% = $60,000, then Section 179 of $100,000, then MACRS on the $140,000 left, $28,000. Section 179 comes first, and bonus depreciation applies to the basis left after it.\n\n| Step | Basis | Deduction | Basis left |\n|---|---:|---:|---:|\n| Section 179 | $300,000 | $100,000 | $200,000 |\n| Bonus, 20% | $200,000 | $40,000 | $160,000 |\n| MACRS, 20% | $160,000 | $32,000 | $128,000 |\n| Total | | $172,000 | |",
+      "text": "The answer is $172,000. The order is Section 179 first, then bonus depreciation, then regular MACRS. The December 2024 contract means a 2026 bonus rate of only 20%.\n\n**$140,000.** This skips bonus depreciation: $100,000 of Section 179 plus MACRS on the $300,000 - $100,000 = $200,000 left, at 20%. Kodiak did not elect out, so it gets the 20% bonus.\n\n**$172,000.** This is the answer. Section 179 takes $100,000, leaving $300,000 - $100,000 = $200,000. Bonus is $200,000 × 20% = $40,000, leaving $200,000 - $40,000 = $160,000. MACRS is $160,000 × 20% = $32,000.\n\n**$180,000.** This applies MACRS to the basis after Section 179 only. Bonus depreciation must come off too.\n\n**$188,000.** This reverses the first two steps: bonus of $300,000 × 20% = $60,000, then Section 179 of $100,000, then MACRS of $28,000 on the $140,000 left. Section 179 comes first.",
       "followups": [
         "What if Kodiak had signed the contract in 2025?",
         "What is the equipment's 2027 MACRS deduction?",
         "Why does the order of the steps matter?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-01059.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-01059.mcq-explain-choices": 1,
+    "MCQ-REG-01059.mcq-explain-choices": 2,
     "MCQ-REG-01059.mcq-concept": 1,
     "MCQ-REG-01059.mcq-steps": 1
   }

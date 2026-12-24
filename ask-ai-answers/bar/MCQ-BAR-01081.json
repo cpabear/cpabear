@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01081.mcq-concept.v1",
+      "id": "MCQ-BAR-01081.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how GASB 100 sorts accounting changes and error corrections, and which of them change beginning net position.\n\nThe idea: beginning net position should start Year 2 on the right footing. If last year's number was wrong, or the reporting entity now includes more than it did, the opening balance is fixed. If the government has simply learned something new about the future, the change runs through the current and later years instead.\n\nThe rule:\n\n| Change | How reported | Effect on beginning net position |\n|---|---|---|\n| Change in accounting principle | Retroactively | Restated |\n| Error correction | Retroactively | Restated |\n| Change to or within the financial reporting entity | Adjusts beginning balances of the current period | Adjusted |\n| Change in accounting estimate | Prospectively | None |\n\nThe notes include a tabular reconciliation of each beginning balance as previously reported, the adjustments, and the balance as restated. For Bear City's governmental activities:\n\n| | Amount |\n|---|--:|\n| Net position, December 31, Year 1, as previously reported | $50,000,000 |\n| Change to the financial reporting entity: Building Authority | 2,000,000 |\n| Error correction: omitted Year 1 grant revenue | 300,000 |\n| Net position, January 1, Year 2, as restated and adjusted | $52,300,000 |\n\nThe revised estimate of uncollectible fines is left out; it affects Year 2 and later revenue. See [Restating Beginning Net Position (GASB 100)](/bar/governmental-transactions-and-items/net-position-and-components#restating-beginning-net-position-gasb-100).",
+      "text": "Under GASB 100, beginning net position changes if last year's number was wrong or the reporting entity changed. New information about an estimate affects only current and later years.\n\n| Change | Effect on beginning net position |\n|---|---|\n| Change in accounting principle | Restated |\n| Error correction | Restated |\n| Change to or within the reporting entity | Adjusted |\n| Change in accounting estimate | None |\n\nSo the new component unit and omitted revenue count; the fines estimate does not. See [Restating Beginning Net Position (GASB 100)](/bar/governmental-transactions-and-items/net-position-and-components#restating-beginning-net-position-gasb-100).",
       "followups": [
         "How do I tell an error from a change in estimate?",
         "Would a change in accounting principle be handled like the error?",
         "Where does the adjustment appear on the statements?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-01081.mcq-steps.v1",
+      "id": "MCQ-BAR-01081.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Classify each item.** The Building Authority joining as a blended component unit: a change to the financial reporting entity. The omitted Year 1 grant revenue: an error correction. The new uncollectible fines estimate: a change in accounting estimate.\n2. **Pick the treatment.** The entity change adjusts beginning balances of the current period. The error correction is retroactive. The estimate change is prospective.\n3. **Set the direction.** The authority brings $2,000,000 of net position. The omitted revenue understated Year 1 net position, so the correction adds $300,000.\n4. **Compute.** $50,000,000 + $2,000,000 + $300,000 = $52,300,000.\n5. **Leave out the estimate.** The $100,000 does not reduce beginning net position; the new estimate applies from Year 2 on.\n\nThe answer is $52,300,000.\n\nOn the exam, the word \"estimate\" is the signal to leave an item out of beginning net position, however the stem frames its effect on prior years.",
+      "text": "1. **Classify each item.** Adding the Building Authority changes the reporting entity. The missed grant revenue is an error. The new fines estimate is a change in estimate.\n2. **Pick the treatment.** The first two change the opening balance. The estimate affects only Year 2 and later.\n3. **Adjust the balance.** $50,000,000 + $2,000,000 + $300,000 = **$52,300,000**.\n4. **Leave out the estimate.** The $100,000 does not reduce beginning net position.",
       "followups": [
         "What if the omitted revenue had been overstated instead?",
         "Why isn't the estimate change applied to Year 1?",
         "Does the authority's net position count as Year 2 revenue?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-01081.mcq-explain-choices": 1,
-    "MCQ-BAR-01081.mcq-concept": 1,
-    "MCQ-BAR-01081.mcq-steps": 1
+    "MCQ-BAR-01081.mcq-concept": 2,
+    "MCQ-BAR-01081.mcq-steps": 2
   }
 }

@@ -3,33 +3,33 @@
   "hash": "250882d70289",
   "answers": [
     {
-      "id": "MCQ-BAR-00764.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00764.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is operating, with no selling profit or loss. The lease meets a sales-type criterion, but the hourly charges are not lease payments, so a sales-type lease would show a selling loss, and a lease with variable payments not based on an index or rate that would produce a selling loss is an operating lease.\n\n**Operating, with no selling profit or loss.** This is the answer. As a sales-type lease, revenue would be the $150,000 lease receivable against cost of goods sold of $180,000, a $30,000 selling loss. Because the lease has usage-based variable payments and sales-type treatment would produce a selling loss, Grizzly classifies it as operating instead: it keeps and depreciates the machine, recognizes the fixed rent straight-line, and recognizes the hourly charges as the machine is used.\n\n**Sales-type, with a $20,000 selling profit.** This includes the expected hourly charges in the lease receivable: $150,000 + $50,000 = $200,000, less $180,000. Variable payments based on usage are not lease payments, so they are left out of the receivable, whatever Grizzly expects to collect.\n\n**Sales-type, with a $30,000 selling loss.** This applies the five criteria alone. The $30,000 loss is the right computation, but the rule for variable payments overrides the classification: when they would make a sales-type or direct financing lease show a selling loss at commencement, the lessor classifies the lease as operating.\n\n**Direct financing, with a $30,000 selling loss.** A lease that meets a sales-type criterion, here a term equal to the machine's entire economic life, is never a direct financing lease. The direct financing test applies only after all five criteria fail, and the selling loss rule makes this lease operating instead.",
+      "text": "The answer is operating, with no selling profit or loss. As a sales-type lease, it would show a selling loss. A lease with usage-based payments that would cause such a loss is classified as operating.\n\n**Operating, with no selling profit or loss.** This is the answer. Grizzly keeps and depreciates the machine, and records the rent and hourly charges as income.\n\n**Sales-type, with a $20,000 selling profit.** This puts the hourly charges, worth $50,000, in the receivable. Usage-based payments are not lease payments.\n\n**Sales-type, with a $30,000 selling loss.** The loss is computed correctly, $150,000 of fixed rent less the $180,000 cost. But the usage-payment rule changes the classification.\n\n**Direct financing, with a $30,000 selling loss.** A lease that meets a sales-type criterion is never direct financing.",
       "followups": [
         "How does Grizzly recognize income from the hourly charges?",
         "What if the variable payments were tied to the CPI?",
         "Would the rule apply if there were a selling profit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00764.mcq-concept.v1",
+      "id": "MCQ-BAR-00764.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the one exception to the lessor's classification steps: the variable-payment selling loss rule.\n\nThe idea: usage-based payments are left out of a sales-type lease's receivable, because no one knows how much they will be. When those payments are a large part of what the lessor expects to collect, leaving them out can make the lease look like a sale at a loss, even when the lessor expects to come out ahead, as Grizzly does here. Rather than book that loss on day one, the lessor keeps the asset and treats the deal as an operating lease.\n\nThe rule: if a lease has variable payments that do not depend on an index or rate, and classifying it as sales-type or direct financing would produce a selling loss at commencement, the lessor classifies it as an operating lease.\n\n| Step | Grizzly's machine |\n|---|---|\n| Sales-type criterion met? | Yes: the term is the machine's whole economic life |\n| Lease receivable | $150,000 (fixed rent only; hourly charges excluded) |\n| Revenue less cost of goods sold | $150,000 - $180,000 = ($30,000), a selling loss |\n| Variable payments not based on an index or rate? | Yes: $12 an hour of use |\n| Classification | Operating |\n\nAs an operating lessor, Grizzly keeps and depreciates the machine, recognizes the fixed rent straight-line, and recognizes the hourly charges when the machine is used. There is no selling profit or loss. See [Step 3: Otherwise, Operating](/bar/technical-accounting-combinations-and-reporting/leases#step-3-otherwise-operating).",
+      "text": "Usage-based payments are left out of the lease receivable. If they are large, a lease can look like a sale at a loss even though the lessor expects to come out ahead.\n\nSo the rule is: if a lease has variable payments not based on an index or rate, and sales-type or direct financing classification would cause a **selling loss** at commencement, classify it as **operating**.\n\nGrizzly's term is the whole economic life, but its fixed rent is worth less than the machine's $180,000 carrying amount. The rule applies.\n\nSee [Step 3: Otherwise, Operating](/bar/technical-accounting-combinations-and-reporting/leases#step-3-otherwise-operating).",
       "followups": [
         "What if the machine's carrying amount were $140,000?",
         "What would Grizzly's lease income include each year?",
         "Could a direct financing lease trigger this rule too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00764.mcq-explain-choices": 1,
-    "MCQ-BAR-00764.mcq-concept": 1,
+    "MCQ-BAR-00764.mcq-explain-choices": 2,
+    "MCQ-BAR-00764.mcq-concept": 2,
     "MCQ-BAR-00764.mcq-remember": 1
   }
 }

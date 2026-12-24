@@ -1980,9 +1980,9 @@
       "hash": "d1e144a28e85",
       "answers": [
         {
-          "id": "reg-adjustments-and-deductions.qbi-sstb-above-range.card-plain.v1",
+          "id": "reg-adjustments-and-deductions.qbi-sstb-above-range.card-plain.v2",
           "preset": "card-plain",
-          "text": "At high incomes, the law wants the deduction to go to businesses that employ people and own equipment, not to professionals selling their own knowledge. So it lists fields where the owner's skill is the product: health, law, accounting, consulting, and others. Once income is high enough, those businesses are cut off.\n\nArchitects also sell their skill, but Congress left them and engineers off the list. The line follows the list, not a principle, so the list has to be learned. Architects can still claim the deduction, as long as the firm pays enough wages or owns enough property.\n\nBelow the threshold, none of this matters, and the accountant gets the deduction like anyone else.",
+          "text": "Above the top of the income range, a specified service business, such as accounting, law, or health, gets no deduction. Congress left architects and engineers off that list, so they can still claim it, limited by wages paid and property owned. Below the threshold, the distinction doesn't matter.",
           "followups": [
             "Which other fields are specified services?",
             "What happens inside the phase-in range?",
@@ -2017,7 +2017,7 @@
         }
       ],
       "versions": {
-        "reg-adjustments-and-deductions.qbi-sstb-above-range.card-plain": 1,
+        "reg-adjustments-and-deductions.qbi-sstb-above-range.card-plain": 2,
         "reg-adjustments-and-deductions.qbi-sstb-above-range.card-example": 1,
         "reg-adjustments-and-deductions.qbi-sstb-above-range.card-matters": 1
       }

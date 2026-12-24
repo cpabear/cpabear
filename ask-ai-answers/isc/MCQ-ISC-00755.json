@@ -3,33 +3,33 @@
   "hash": "d1e8ed8bcdec",
   "answers": [
     {
-      "id": "MCQ-ISC-00755.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00755.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the opinions on suitability of design and operating effectiveness. A file transfer service that, configured exactly as described, still accepts unencrypted connections is a design deficiency, and in a Type 2 report a design deficiency that leaves a criterion unmet modifies both opinions.\n\n**The opinion on suitability of design only.** That would be the effect in a Type 1 report, which has no opinion on operating effectiveness. In a Type 2 report, a control that could not meet the criterion even when performed perfectly cannot have operated effectively to meet it, so operating effectiveness is modified too.\n\n**The opinion on operating effectiveness only.** This is the effect of operating deviations in a suitably designed control. Here the service works exactly as configured, so nothing failed to operate. The design is the problem: it allows unencrypted connections when Bear commits to encrypting all client data in transit.\n\n**The opinions on suitability of design and operating effectiveness.** This is the answer. No other control addresses the risk, so CC6.7 is not met, and the cause is design. Each opinion is qualified for CC6.7, because the problem is confined to that one criterion, with a paragraph before the opinion explaining the matter.\n\n**The opinions on the description, design, and operating effectiveness.** The description states the configuration accurately, so it presents the system as it actually is. Only the controls fall short, and an accurate description of a deficient control is still an accurate description.",
+      "text": "The answer is the opinions on suitability of design and operating effectiveness. A service configured as described yet accepting unencrypted connections is a design deficiency.\n\n**The opinion on suitability of design only.** That is the Type 1 effect. In a Type 2 report, a control that cannot meet the criterion even if perfect cannot have operated effectively to meet it.\n\n**The opinion on operating effectiveness only.** That is the effect of operating deviations. Here nothing failed to operate; the design allows unencrypted connections.\n\n**The opinions on suitability of design and operating effectiveness.** This is the answer. With no other control, CC6.7 is not met, and both opinions are qualified for it.\n\n**The opinions on the description, design, and operating effectiveness.** The description states the configuration accurately. An accurate description of a deficient control is still accurate.",
       "followups": [
         "Why is this qualified rather than adverse?",
         "What would make the description opinion modified too?",
         "How would a Type 1 report handle this finding?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00755.mcq-concept.v1",
+      "id": "MCQ-ISC-00755.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests which opinions a finding modifies in a SOC 2 Type 2 report.\n\nThe idea: a Type 2 opinion has several parts: whether the description is fairly presented, whether the controls were suitably designed, and whether they operated effectively. Each kind of finding reaches the parts it logically affects. A flaw in design reaches further than a lapse in operation, because a control built wrong could not have worked even on its best day.\n\nThe rule: many unmodified Type 2 reports list exceptions. The opinion is modified only when, considering all the controls that address it, a criterion is not met. Then:\n\n| Finding | Opinions modified |\n|---|---|\n| Design deficiency | Suitability of design and, in a Type 2 report, operating effectiveness |\n| Operating deviations that leave a criterion unmet | Operating effectiveness only |\n| An undisclosed system incident, or a described control never put in place | The description, in addition |\n\nThe opinion is qualified when the problem is confined to one or a few criteria and adverse when it is pervasive.\n\nApplied to Bear Co.: the file transfer service is configured exactly as the description states and still accepts unencrypted connections, which breaks the commitment to encrypt all client data in transit. That is a design deficiency. No other control addresses the risk, so CC6.7 is not met. The description is accurate, so it is unaffected. The problem is confined to CC6.7, so both modified opinions are qualified.\n\nSo the service auditor modifies the opinions on suitability of design and operating effectiveness. See [When the Opinion Is Modified](/isc/soc-engagements/evaluating-soc-2-controls#when-the-opinion-is-modified).",
+      "text": "A Type 2 report has opinions on the description, design, and operating effectiveness. A finding affects the ones it logically reaches.\n\nAn opinion on the controls is modified only when a criterion is not met, considering all the controls that address it:\n\n| Finding | Opinions modified |\n|---|---|\n| Design deficiency | Suitability of design and, in a Type 2 report, operating effectiveness |\n| Operating deviations that leave a criterion unmet | Operating effectiveness only |\n| An undisclosed system incident, or a described control never put in place | The description, in addition |\n\nIt is qualified when confined to one or a few criteria, and adverse when pervasive.\n\nBear Co.'s service works as configured, so this is a design flaw. CC6.7 alone is unmet, so both control opinions are qualified.\n\nSee [When the Opinion Is Modified](/isc/soc-engagements/evaluating-soc-2-controls#when-the-opinion-is-modified).",
       "followups": [
         "How does \"except for\" wording work in the opinion?",
         "What is a system incident under DC4?",
         "Would another encryption control change the conclusion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00755.mcq-explain-choices": 1,
-    "MCQ-ISC-00755.mcq-concept": 1,
+    "MCQ-ISC-00755.mcq-explain-choices": 2,
+    "MCQ-ISC-00755.mcq-concept": 2,
     "MCQ-ISC-00755.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "fff2028eac07",
   "answers": [
     {
-      "id": "MCQ-AUD-00357.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00357.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is delivery of the payroll register only to the payroll manager. Output controls make sure results are complete and accurate and reach only authorized people, and restricting who receives a sensitive report does exactly that.\n\n**A check that rejects any time card over 80 hours.** This is a limit check. It rejects unreasonable data as it is entered, so it is an input control. It acts before payroll is ever processed.\n\n**A sequence check that flags gaps in paycheck numbers during processing.** Flagging missing or duplicate document numbers as transactions are processed is a processing control. The stem even says \"during processing.\" It makes sure entered data is processed completely, not that results reach the right people.\n\n**Delivery of the payroll register only to the payroll manager.** This is the answer. The payroll register is a result of processing, and it is sensitive: it shows every employee's pay. Limiting its distribution to the payroll manager is restricting the distribution of a sensitive report, one of the chapter's examples of an output control.\n\n**A check digit that verifies each employee number as it is keyed.** A check digit catches transposition errors in identification numbers at entry, so it is an input control.\n\nAll four are application controls in Bear's payroll application. What separates them is the stage of processing each one addresses: two act on data going in, one on data being processed, and one on results coming out.",
+      "text": "The answer is delivery of the payroll register only to the payroll manager. Output controls make sure results are accurate, complete, and reach only authorized people.\n\n**A check that rejects any time card over 80 hours.** This is a limit check on data as it is entered, so it is an input control.\n\n**A sequence check that flags gaps in paycheck numbers during processing.** Flagging missing or duplicate numbers while transactions are processed is a processing control.\n\n**Delivery of the payroll register only to the payroll manager.** This is the answer. The register shows everyone's pay, so limiting who receives this result is an output control.\n\n**A check digit that verifies each employee number as it is keyed.** This catches transposed digits at entry, so it is an input control.",
       "followups": [
         "What other output controls might Bear use for payroll?",
         "How does a run-to-run total work?",
         "Are batch totals input or processing controls?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00357.mcq-concept.v1",
+      "id": "MCQ-AUD-00357.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how application controls are grouped. Application controls work at the transaction level, and the chapter sorts them by the stage of processing they address:\n\n| Stage | Purpose | Examples |\n|---|---|---|\n| Input | Data entered is complete, accurate, and authorized | Validity checks, limit or range checks, check digits, completeness checks, batch totals |\n| Processing | Entered data is processed completely and accurately | Run-to-run totals, sequence checks for missing or duplicate document numbers, automated calculations such as sales tax or discounts |\n| Output | Results are complete and accurate and reach only authorized people | Reconciling output totals to input totals, restricting the distribution of sensitive reports, management review of exception reports |\n\nTo classify a control, ask when it acts and what it protects. A control that looks at data as it is keyed is an input control. One that works on transactions as the system handles them is a processing control. One that checks or protects what comes out, the reports and results, is an output control.\n\nBear's four controls sort cleanly. Rejecting time cards over 80 hours is a limit check at entry, and a check digit on employee numbers also acts at entry, so both are input controls. The sequence check on paycheck numbers runs during processing. Delivering the payroll register only to the payroll manager controls who receives a result, so it is the output control. See [Application Controls](/aud/internal-control/information-technology-controls#application-controls).",
+      "text": "Application controls are grouped by the stage of processing they address. Ask when the control acts and what it protects.\n\n| Stage | Purpose | Examples |\n|---|---|---|\n| Input | Data entered is complete, accurate, and authorized | Validity checks, limit or range checks, check digits, completeness checks, batch totals |\n| Processing | Entered data is processed completely and accurately | Run-to-run totals, sequence checks for missing or duplicate document numbers, automated calculations such as sales tax or discounts |\n| Output | Results are complete and accurate and reach only authorized people | Reconciling output totals to input totals, restricting the distribution of sensitive reports, management review of exception reports |\n\nAt Bear, restricting who gets the register protects a result, so it is the output control. See [Application Controls](/aud/internal-control/information-technology-controls#application-controls).",
       "followups": [
         "How do application controls depend on general IT controls?",
         "What does an exception report review accomplish?",
         "Is an automated sales tax calculation a processing control?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00357.mcq-explain-choices": 1,
-    "MCQ-AUD-00357.mcq-concept": 1,
+    "MCQ-AUD-00357.mcq-explain-choices": 2,
+    "MCQ-AUD-00357.mcq-concept": 2,
     "MCQ-AUD-00357.mcq-remember": 1
   }
 }

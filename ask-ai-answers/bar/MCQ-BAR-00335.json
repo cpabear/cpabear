@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00335.mcq-concept.v1",
+      "id": "MCQ-BAR-00335.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the simplest way to compare risk responses in numbers: total expected cost.\n\nThe idea: a risk with a 5% chance each year of a $4,000,000 loss costs Polar $200,000 a year on average, even though most years nothing happens. A response is worth its price if what it costs plus the loss it leaves behind is less than that.\n\nThe rule:\n\n- **Expected loss** = likelihood × impact.\n- **Total expected cost of a response** = the response's annual cost + the expected loss that remains after it.\n- Compare that total with the expected loss of accepting the risk.\n\n| Response | Annual cost | Expected loss retained | Total expected cost |\n|---|---:|---:|---:|\n| Accept | $0 | $200,000 | $200,000 |\n| Reduce (barriers) | 60,000 | 80,000 | 140,000 |\n\nThe barriers save $200,000 - $140,000 = $60,000 a year, so they pass the cost-benefit test.\n\nExpected cost is not the whole test, though. The barriers lower the likelihood but not the impact, so a $4,000,000 loss is still possible. COSO's aim is a residual risk within the entity's appetite at a sensible cost, so Polar should check that a single loss of that size is within its tolerance. See [Weighing the Costs and Benefits of a Response](/bar/business-analysis-prospective/risk-management#weighing-the-costs-and-benefits-of-a-response).",
+      "text": "**Expected loss** is likelihood × impact: the average yearly cost of a risk. A response's **total expected cost** is its annual cost plus the expected loss that remains. Compare that with the expected loss of accepting.\n\n| Response | Annual cost | Expected loss retained | Total expected cost |\n|---|---:|---:|---:|\n| Accept | $0 | $200,000 | $200,000 |\n| Reduce (barriers) | 60,000 | 80,000 | 140,000 |\n\nExpected cost is not the whole test. The barriers lower likelihood but not impact, so a $4,000,000 loss is still possible. Polar should check that it is within tolerance. See [Weighing the Costs and Benefits of a Response](/bar/business-analysis-prospective/risk-management#weighing-the-costs-and-benefits-of-a-response).",
       "followups": [
         "Why does insurance usually cost more than the expected loss?",
         "When would a response with higher expected cost be better?",
         "Could Polar combine the barriers with insurance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00335.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00335.mcq-explain-choices": 1,
-    "MCQ-BAR-00335.mcq-concept": 1,
+    "MCQ-BAR-00335.mcq-concept": 2,
     "MCQ-BAR-00335.mcq-steps": 1
   }
 }

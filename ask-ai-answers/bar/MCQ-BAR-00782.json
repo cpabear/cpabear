@@ -3,33 +3,33 @@
   "hash": "1b72f10fc7f7",
   "answers": [
     {
-      "id": "MCQ-BAR-00782.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00782.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"A start-up division with no revenue yet, reviewed monthly by the CODM.\" An operating segment has three characteristics: business activities from which it may earn revenues and incur expenses, operating results the CODM regularly reviews, and discrete financial information. The start-up has all three; each wrong choice is missing one.\n\n**Its headquarters, which earns only incidental rental revenue.** A corporate headquarters that earns no revenue, or only incidental revenue, is not an operating segment. The rent does not turn headquarters into a business activity of its own, so it fails the first characteristic.\n\n**A product line whose results the CODM does not regularly review.** Discrete information alone is not enough. Without regular review by the CODM to allocate resources and assess performance, the product line fails the second characteristic.\n\n**A sales region for which no discrete financial information is prepared.** Without discrete financial information, there are no separate results for the CODM to review, so the region fails the third characteristic.\n\n**A start-up division with no revenue yet, reviewed monthly by the CODM.** This is the answer. The first characteristic asks whether a component may earn revenues, not whether it already does, so a start-up can be an operating segment before its first sale. The CEO, as CODM, regularly reviews its discrete results each month, which meets the other two.",
+      "text": "The answer is \"A start-up division with no revenue yet, reviewed monthly by the CODM.\" An operating segment needs business activities that may earn revenues and incur expenses, regular review of results by the CODM, and discrete financial information.\n\n**Its headquarters, which earns only incidental rental revenue.** Headquarters with only incidental revenue is not a segment. Rent does not make it a business activity.\n\n**A product line whose results the CODM does not regularly review.** Without regular CODM review, it cannot be an operating segment, whatever else it has.\n\n**A sales region for which no discrete financial information is prepared.** With no separate financial information, there are no separate results for the CODM to review.\n\n**A start-up division with no revenue yet, reviewed monthly by the CODM.** This is the answer. A segment only has to be able to earn revenue, and the CEO, as CODM, reviews its results monthly.",
       "followups": [
         "Can a segment that sells only to other segments qualify?",
         "Who can serve as the chief operating decision maker?",
         "When may two operating segments be aggregated?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00782.mcq-concept.v1",
+      "id": "MCQ-BAR-00782.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how ASC 280 defines an operating segment under the management approach.\n\nThe idea: segments are not drawn by an outside rule such as product type or geography. They follow the way the company is actually run. The chief operating decision maker (CODM), the person or group that allocates resources and assesses performance, often the CEO or an executive committee, looks at the business in certain pieces, and those pieces are the operating segments.\n\nThe rule: an operating segment is a component of a public entity that has all three of these characteristics:\n\n1. It engages in business activities from which it may earn revenues and incur expenses, including from transactions with other parts of the company.\n2. Its operating results are regularly reviewed by the CODM to make decisions about resources and assess performance.\n3. Discrete financial information is available for it.\n\nApplied to Bear's four components:\n\n| Component | Characteristic missing |\n|---|---|\n| Headquarters with incidental rent | First: no business activity beyond incidental revenue |\n| Product line not regularly reviewed | Second: no regular CODM review |\n| Sales region without discrete information | Third: no discrete financial information |\n| Start-up division reviewed monthly | None |\n\nThe word \"may\" in the first characteristic is what saves the start-up: it engages in activities from which it may earn revenue, even though it has none yet. That is why the start-up division is the operating segment. See [The Management Approach](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#the-management-approach).",
+      "text": "Segments follow how the company is actually run. They are the pieces the chief operating decision maker (CODM) looks at to allocate resources and judge performance.\n\nA component of a public entity is an operating segment if it has all three:\n\n1. Business activities from which it **may** earn revenues and incur expenses, including from other parts of the company.\n2. Operating results the CODM regularly reviews to make those decisions.\n3. Discrete financial information.\n\nThe word \"may\" lets a start-up with no revenue yet qualify.\n\nSee [The Management Approach](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#the-management-approach).",
       "followups": [
         "Is an operating segment automatically a reportable segment?",
         "What if the start-up's results were reviewed only yearly?",
         "Can a functional department ever be an operating segment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00782.mcq-explain-choices": 1,
-    "MCQ-BAR-00782.mcq-concept": 1,
+    "MCQ-BAR-00782.mcq-explain-choices": 2,
+    "MCQ-BAR-00782.mcq-concept": 2,
     "MCQ-BAR-00782.mcq-remember": 1
   }
 }

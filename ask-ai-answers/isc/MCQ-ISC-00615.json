@@ -3,33 +3,33 @@
   "hash": "bc7aa223b699",
   "answers": [
     {
-      "id": "MCQ-ISC-00615.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00615.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is confidentiality. Kingfisher's commitments are about keeping customers' business information from unauthorized people and destroying it on schedule, which is what the confidentiality category addresses.\n\n**Availability.** Availability asks whether information and systems are available for operation and use. Backups often come up under availability, since criterion A1.2 covers data backup processes and recovery infrastructure, which makes this choice tempting. But Kingfisher's commitments are about who may see the backups and when they are destroyed, not whether data can be restored.\n\n**Confidentiality.** This is the answer. The category covers information designated as confidential, such as customers' contracts, pricing, and unreleased financial results. Its two criteria match the two commitments: identifying and maintaining confidential information (C1.1) and disposing of it as committed (C1.2), here within 30 days after a customer leaves.\n\n**Privacy.** Privacy covers only personal information about individuals, and it adds matters such as notice, consent, and individuals' access to their data. Contracts, pricing, and financial results are business information, so the commitments call for confidentiality.\n\n**Processing integrity.** Processing integrity asks whether system processing is complete, valid, accurate, timely, and authorized. Keeping backups from the wrong people and destroying them on schedule is a matter of protecting information, not of processing it correctly.\n\nSecurity is always covered in a SOC 2® examination. Management adds the other categories that match its commitments, and these commitments point to confidentiality.",
+      "text": "The answer is confidentiality. The commitments are about keeping business information from unauthorized people and destroying it on schedule.\n\n**Availability.** Backups often come up under availability (A1.2), which makes this tempting. But the commitments are about who sees the backups and when they are destroyed, not about restoring data.\n\n**Confidentiality.** This is the answer. Its two criteria match the two commitments: identifying and keeping confidential information (C1.1) and disposing of it as committed (C1.2).\n\n**Privacy.** Privacy covers only personal information about individuals. Contracts, pricing, and financial results are business information.\n\n**Processing integrity.** This asks whether processing is complete, valid, accurate, timely, and authorized. Protecting backups is not about processing correctly.",
       "followups": [
         "What if the backups held customers' employee records?",
         "When would Kingfisher also add availability?",
         "How do availability and processing integrity differ?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00615.mcq-concept.v1",
+      "id": "MCQ-ISC-00615.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests matching a service organization's commitments to the right Trust Services category.\n\nSecurity is always in a SOC 2® examination. Management adds any of the other four categories when it has made commitments to users about that category and users want assurance on them. Each category asks its own question:\n\n| Category | Addresses whether... |\n|---|---|\n| Availability | Information and systems are available for operation and use |\n| Processing integrity | System processing is complete, valid, accurate, timely, and authorized |\n| Confidentiality | Information designated as confidential is protected |\n| Privacy | Personal information is collected, used, retained, disclosed, and disposed of to meet the entity's objectives |\n\nThe chapter flags two pairs that are easy to mix up. Availability asks whether the system is up and can be used; processing integrity asks whether what it processes comes out right. Confidentiality covers any information designated as confidential, such as a customer's business plans or financial records; privacy covers only personal information about individuals.\n\nKingfisher has committed to keep backups of customers' contracts, pricing, and unreleased financial results from anyone a customer has not authorized (C1.1, identifying and maintaining confidential information) and to destroy them within 30 days after a customer leaves (C1.2, disposal). That is business information, not personal information, and the commitments concern who sees it and how it is disposed of, not whether it is available. So confidentiality is the category to add. See [Matching Categories to Commitments](/isc/soc-engagements/planning-and-performing-soc-engagements#matching-categories-to-commitments).",
+      "text": "Security is always in a SOC 2® examination. Management adds other categories to match its commitments.\n\n| Category | Addresses whether... |\n|---|---|\n| Availability | Information and systems are available for operation and use |\n| Processing integrity | System processing is complete, valid, accurate, timely, and authorized |\n| Confidentiality | Information designated as confidential is protected |\n| Privacy | Personal information is collected, used, retained, disclosed, and disposed of to meet the entity's objectives |\n\nConfidentiality covers any information designated as confidential, such as business records. Privacy covers only personal information about individuals. Kingfisher's promise to protect and destroy business data points to confidentiality. See [Matching Categories to Commitments](/isc/soc-engagements/planning-and-performing-soc-engagements#matching-categories-to-commitments).",
       "followups": [
         "Why did Polar leave privacy out of its examination?",
         "Can a system be available but fail processing integrity?",
         "When would Kingfisher add processing integrity?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00615.mcq-explain-choices": 1,
-    "MCQ-ISC-00615.mcq-concept": 1,
+    "MCQ-ISC-00615.mcq-explain-choices": 2,
+    "MCQ-ISC-00615.mcq-concept": 2,
     "MCQ-ISC-00615.mcq-remember": 1
   }
 }

@@ -3,16 +3,16 @@
   "hash": "08479f8b3d2e",
   "answers": [
     {
-      "id": "MCQ-AUD-01612.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01612.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $1,360,000. Fixed production overhead is allocated on the basis of normal capacity, but when production is abnormally high, the rate per unit falls so that inventory is not carried above actual cost.\n\n**$1,000,000.** This is 40,000 × $25, direct costs only. It treats fixed production overhead as a period expense, but GAAP assigns it to the units produced, so each unit in ending inventory carries a share.\n\n**$1,360,000.** This is the answer. At 200,000 units, the normal-capacity rate of $12 would assign more overhead than Panda incurred, so the rate falls to $1,800,000 ÷ 200,000 = $9. Each unit costs $25 + $9 = $34, and 40,000 × $34 = $1,360,000.\n\n**$1,450,000.** This divides the overhead by the 160,000 units sold: $1,800,000 ÷ 160,000 = $11.25, so each unit costs $36.25. Overhead attaches to the units produced, not the units sold, and 200,000 were produced.\n\n**$1,480,000.** This uses the normal-capacity rate: $1,800,000 ÷ 150,000 = $12, so each unit costs $37. Applied to 200,000 units, that rate assigns $2,400,000 of overhead when only $1,800,000 was incurred, carrying inventory above actual cost.\n\nThe normal-capacity rate works as a ceiling: it keeps the rate from rising in a slow year, and abnormally high production lowers it in a busy one. The $60 selling price only confirms that net realizable value is well above the $34 unit cost, so no write-down is needed.",
+      "text": "The answer is $1,360,000. When production is abnormally high, the fixed overhead rate falls so inventory is not above actual cost.\n\n**$1,000,000.** This uses only direct costs, 40,000 × $25. Fixed overhead attaches to units produced.\n\n**$1,360,000.** This is the answer. The rate is $1,800,000 ÷ 200,000 = $9, so each unit costs $25 + $9 = $34, and 40,000 × $34 = $1,360,000.\n\n**$1,450,000.** This divides overhead by 160,000 units sold, $11.25 each. Use units produced.\n\n**$1,480,000.** This uses the normal rate, $1,800,000 ÷ 150,000 = $12. Over 200,000 units, that assigns $2,400,000 when only $1,800,000 was incurred.",
       "followups": [
         "What if production had been abnormally low instead?",
         "Where does unallocated fixed overhead go?",
         "How does the auditor test overhead allocation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-AUD-01612.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-AUD-01612.mcq-explain-choices": 1,
+    "MCQ-AUD-01612.mcq-explain-choices": 2,
     "MCQ-AUD-01612.mcq-concept": 1,
     "MCQ-AUD-01612.mcq-steps": 1
   }

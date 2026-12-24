@@ -3,33 +3,33 @@
   "hash": "f3bb52a79215",
   "answers": [
     {
-      "id": "MCQ-FAR-00439.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00439.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Buying back the bonds on the open market and holding them as treasury bonds.\" A liability is extinguished only when the debtor pays the creditor and is relieved of the obligation, or is legally released from being the primary obligor, by the creditor or by a court.\n\n**Depositing Treasury securities in an irrevocable trust that will pay the bonds.** This is an in-substance defeasance. The debt is covered in economic terms, but the bondholders have not been paid and have not released Bear. The bonds stay on the balance sheet, the trust's assets stay among Bear's assets, and no gain or loss is recognized.\n\n**Selling a division to a buyer that assumed the bonds, with Bear still liable on them.** The buyer has promised to pay, but the bondholders did not release Bear. If the buyer fails to pay, Bear still owes them, so the debt is not extinguished.\n\n**Obtaining a committed bank line of credit large enough to repay all of the bonds.** A line of credit gives Bear the means to pay the bonds. Until it actually pays them, the bonds remain outstanding.\n\n**Buying back the bonds on the open market and holding them as treasury bonds.** This is the answer. Reacquiring its own bonds is payment to the bondholders, which extinguishes the debt even though Bear has not canceled the bonds. Bear removes their carrying amount and recognizes any gain or loss.",
+      "text": "The answer is \"Buying back the bonds on the open market and holding them as treasury bonds.\" A debt is extinguished only if the debtor pays the creditor and is relieved of it, or is legally released as primary obligor by the creditor or a court.\n\n**Depositing Treasury securities in an irrevocable trust that will pay the bonds.** The bondholders are not yet paid and have not released Bear, so the bonds stay on its books.\n\n**Selling a division to a buyer that assumed the bonds, with Bear still liable on them.** If the buyer fails to pay, Bear still owes the bondholders.\n\n**Obtaining a committed bank line of credit large enough to repay all of the bonds.** Access to cash is not payment to the bondholders.\n\n**Buying back the bonds on the open market and holding them as treasury bonds.** This is the answer. Bear has paid the bondholders, even though it has not canceled the bonds.",
       "followups": [
         "How is the gain or loss on the buyback measured?",
         "Where does Bear report the trust's assets after a defeasance?",
         "What if the bondholders released Bear after the division sale?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00439.mcq-concept.v1",
+      "id": "MCQ-FAR-00439.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests when a liability comes off the balance sheet. Covering a debt, arranging the cash to pay it, or getting someone else to promise to pay it is not enough. The creditor's claim against the debtor has to end.\n\nThe rule (ASC 405-20) recognizes two ways a liability is extinguished:\n\n1. **Payment.** The debtor pays the creditor and is relieved of the obligation. Reacquiring its own bonds counts, whether the debtor cancels them or holds them as treasury bonds.\n2. **Legal release.** The debtor is legally released from being the primary obligor, by the creditor or by a court.\n\n| Action | Creditor paid? | Legally released? | Extinguished? |\n|---|---|---|---|\n| Treasury securities in an irrevocable trust | No | No | No |\n| Buyer assumes the bonds, Bear still liable | No | No | No |\n| Committed line of credit | No | No | No |\n| Buyback, held as treasury bonds | Yes | Not needed | Yes |\n\nThe trust is an **in-substance defeasance**: economically the debt is covered, but the bondholders still have their claim against Bear. So the bonds stay on the balance sheet, the trust's assets stay among Bear's assets, and no gain or loss is recognized.\n\nOnly the buyback extinguishes the bonds. See [In-Substance Defeasance](/far/liabilities/long-term-liabilities-and-bonds#in-substance-defeasance).",
+      "text": "A liability comes off the balance sheet only when the creditor's claim against the debtor ends. Covering the debt, arranging cash to pay it, or having someone else promise to pay is not enough. There are two ways:\n\n1. **Payment.** The debtor pays the creditor and is relieved of the obligation. Buying back its own bonds counts, even if it holds them as treasury bonds.\n2. **Legal release.** The creditor or a court legally releases the debtor as primary obligor.\n\nA trust set up to pay the bonds (**in-substance defeasance**) does neither, so the bonds stay on the books with no gain or loss. Only the buyback works here. See [In-Substance Defeasance](/far/liabilities/long-term-liabilities-and-bonds#in-substance-defeasance).",
       "followups": [
         "How does Bear record the buyback of the bonds?",
         "Would a court discharge in bankruptcy extinguish the bonds?",
         "Is the defeasance trust a current or noncurrent asset?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-00439.mcq-explain-choices": 1,
-    "MCQ-FAR-00439.mcq-concept": 1,
+    "MCQ-FAR-00439.mcq-explain-choices": 2,
+    "MCQ-FAR-00439.mcq-concept": 2,
     "MCQ-FAR-00439.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "cf56bd3ed850",
   "answers": [
     {
-      "id": "MCQ-AUD-00071.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00071.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the senior associate in the Chicago office who works only on other clients. Under the DOL's rules, professional employees who work in an office that participates in a significant portion of the audit are members of the firm even if they do not work on the audit, and a member may not hold a direct financial interest in the plan sponsor during the period covered by the financial statements.\n\n**A senior associate in the Denver office who works only on other clients.** A professional employee is a member of the firm only if he or she participates in the audit or is located in an office that participates in a significant portion of it. The Denver office has no part in the audit, and this person does not work on it.\n\n**An audit manager in the Denver office who works only on other clients.** A manager is a professional employee, not a partner, so the same test applies: no work on the audit and no office participation, so not a member.\n\n**A tax manager in the Denver office who prepares returns for other clients.** Same result. Neither the tax manager nor the Denver office takes part in the audit, so the manager is not a member of the firm.\n\n**A senior associate in the Chicago office who works only on other clients.** This is the answer. The Chicago office performs the plan audit, so every professional employee located there is a member of the firm, whatever clients he or she personally serves. Shares of Cub Entertainment during the year covered are a direct financial interest in the plan sponsor and impair independence.\n\nNotice that none of the four is a partner. Had the question included a Denver partner, that partner's holding would also impair independence, since the DOL treats all partners as members wherever they work.",
+      "text": "The answer is the senior associate in the Chicago office. Under DOL rules, professional employees in an office doing a significant portion of the audit are firm members, even if off the audit. Members may not hold sponsor stock during the period covered.\n\n**A senior associate in the Denver office who works only on other clients.** This person neither works on the audit nor sits in a participating office.\n\n**An audit manager in the Denver office who works only on other clients.** The same applies: a manager is a professional employee, not a partner.\n\n**A tax manager in the Denver office who prepares returns for other clients.** Tax work for other clients in an office outside the audit does not make a manager a member.\n\n**A senior associate in the Chicago office who works only on other clients.** This is the answer. Chicago does the audit, so this person is a member. So is any partner.",
       "followups": [
         "How does the SEC's covered person rule differ here?",
         "What decides which office someone belongs to?",
         "Could the firm's own benefit plan own sponsor shares?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00071.mcq-concept.v1",
+      "id": "MCQ-AUD-00071.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the DOL's definition of a member of the firm, which decides whose investments count.\n\nThe DOL's prohibitions reach the accountant, the firm, and any member of the firm, defined broadly:\n\n- **all partners and shareholder employees**, wherever they work and whether or not they have anything to do with the plan;\n- **professional employees** who participate in the audit, or who work in an office of the firm that participates in a significant portion of the audit;\n- the firm's own employee benefit plans; and\n- any entity whose operating, financial, or accounting policies any of these people or plans can control.\n\nAn office is a reasonably distinct subgroup of the firm whose people generally serve the same clients or work on the same kinds of matters, so substance, not street address, decides which office someone belongs to.\n\nThe two halves of the rule work differently:\n\n| Person | Test | Member? |\n|---|---|---|\n| Any partner | Always | Yes |\n| Professional employee in the audit office | Office participates in a significant portion | Yes |\n| Professional employee elsewhere, not on the audit | Neither condition | No |\n\nAll four people here are professional employees, not partners, and none works on the plan audit. So the office test decides. The Chicago office performs the audit, which makes the Chicago senior associate a member, and his or her Cub Entertainment shares during the period covered impair independence. The three Denver employees are not members. See [Who Is a Member of the Firm](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#who-is-a-member-of-the-firm).",
+      "text": "DOL prohibitions reach the accountant, the firm, and any **member of the firm**:\n\n- **all partners and shareholder employees**, wherever they work and whether or not they have anything to do with the plan;\n- **professional employees** who participate in the audit, or who work in an office of the firm that participates in a significant portion of the audit;\n- the firm's own employee benefit plans; and\n- any entity whose operating, financial, or accounting policies any of these people or plans can control.\n\nAn office is a reasonably distinct subgroup whose people generally serve the same clients or work on the same kinds of matters. Substance, not street address, decides it.\n\nHere all four are professional employees off the audit, so their office decides.\n\nSee [Who Is a Member of the Firm](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#who-is-a-member-of-the-firm).",
       "followups": [
         "Why does the DOL treat partners more broadly than staff?",
         "Does a holding in the plan itself work the same way?",
         "When does a new auditor's sponsor stock not count?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00071.mcq-explain-choices": 1,
-    "MCQ-AUD-00071.mcq-concept": 1,
+    "MCQ-AUD-00071.mcq-explain-choices": 2,
+    "MCQ-AUD-00071.mcq-concept": 2,
     "MCQ-AUD-00071.mcq-remember": 1
   }
 }

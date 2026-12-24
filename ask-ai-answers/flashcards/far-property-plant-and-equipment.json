@@ -617,9 +617,9 @@
       "hash": "b9125d731e59",
       "answers": [
         {
-          "id": "far-property-plant-and-equipment.repairs-vs-improvements.card-plain.v1",
+          "id": "far-property-plant-and-equipment.repairs-vs-improvements.card-plain.v2",
           "preset": "card-plain",
-          "text": "Compare an oil change with a new engine. The oil change keeps the car running the way it already did, and you will need another in a few months. The new engine gives you years of driving you did not have before.\n\nA company sorts its spending the same way. Money that only holds an asset where it was is a cost of this year. Money that makes the asset last longer, produce more, or run more cheaply helps future years as well, so it joins the asset and is spread over them. The size of the bill is not the test; what it buys is.",
+          "text": "An oil change keeps a car running as it was. A new engine gives it more years.\n\nSpending that only keeps an asset going is this year's expense. Spending that makes it last longer or produce more is added to the asset. The size of the bill is not the test.",
           "followups": [
             "What is an extraordinary repair?",
             "Why do some books debit accumulated depreciation?",
@@ -654,7 +654,7 @@
         }
       ],
       "versions": {
-        "far-property-plant-and-equipment.repairs-vs-improvements.card-plain": 1,
+        "far-property-plant-and-equipment.repairs-vs-improvements.card-plain": 2,
         "far-property-plant-and-equipment.repairs-vs-improvements.card-example": 1,
         "far-property-plant-and-equipment.repairs-vs-improvements.card-matters": 1
       }
@@ -1205,9 +1205,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-property-plant-and-equipment.impairment-recoverable-asset.card-matters.v1",
+          "id": "far-property-plant-and-equipment.impairment-recoverable-asset.card-matters.v2",
           "preset": "card-matters",
-          "text": "A company that books a $70,000 loss here lowers its assets and income for no reason, and it cannot take the loss back later, because held-for-use write-downs are never written back up. Later years then look better than they should, since they carry less depreciation. A new manager who wants to start from a low base would find that handy.\n\nThere is a lesson for readers as well. This asset can stay at $500,000 while the market would pay $430,000. A balance sheet shows what a company expects to recover by using its plant, not what a sale would bring, and a lender should ask for an appraisal.",
+          "text": "Booking a $70,000 loss here would understate assets and income, and it could never be reversed. Later years would look better because depreciation is lower.\n\nReaders should also know that $500,000 is not a sale value. A lender should get an appraisal.",
           "followups": [
             "Which yardstick applies in each step?",
             "What events would trigger this test?",
@@ -1220,7 +1220,7 @@
       "versions": {
         "far-property-plant-and-equipment.impairment-recoverable-asset.card-plain": 1,
         "far-property-plant-and-equipment.impairment-recoverable-asset.card-steps": 1,
-        "far-property-plant-and-equipment.impairment-recoverable-asset.card-matters": 1
+        "far-property-plant-and-equipment.impairment-recoverable-asset.card-matters": 2
       }
     },
     {

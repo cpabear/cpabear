@@ -3,16 +3,16 @@
   "hash": "eaa798d1e797",
   "answers": [
     {
-      "id": "MCQ-REG-00978.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00978.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $2,500. Ben's wages, earned 8 months before filing, are outside the 180-day priority window, so they are a general unsecured claim that shares in what is left after the priority claims.\n\n**$0.** This treats wages earned before the window as worthless. Losing priority does not erase a claim; Ben's $5,000 simply moves down to rank with the trade creditors.\n\n**$2,500.** This is the answer. The priority claims, administrative expenses of $20,000, Ava's wages of $6,000, and taxes of $14,000, total $40,000 and are paid in full first. That leaves $60,000 for general unsecured claims of $115,000 + $5,000 = $120,000, or 50 cents on the dollar. Ben receives 50% × $5,000 = $2,500.\n\n**$3,125.** This divides the $100,000 among all $160,000 of claims at 62.5%, as though every unsecured claim ranked equally. Priority claims are paid in full before general unsecured claims receive anything.\n\n**$5,000.** This gives Ben's wages priority. Wages have priority only if earned within 180 days before filing, and then only up to $17,150 per person. Ben's are within the cap but outside the window.\n\n| Class | Claims | Paid |\n|---|---:|---:|\n| Administrative expenses | $20,000 | $20,000 |\n| Priority wages (Ava) | 6,000 | 6,000 |\n| Priority taxes | 14,000 | 14,000 |\n| General unsecured | 120,000 | 60,000 |",
+      "text": "The answer is $2,500. Ben's wages were earned more than 180 days before filing, so they have no priority. They are a general unsecured claim, paid 50%.\n\n**$0.** Losing priority does not erase the claim. It ranks with the trade creditors.\n\n**$2,500.** This is the answer. Priority claims take $20,000 + $6,000 + $14,000 = $40,000. The remaining $60,000 covers general claims of $115,000 + $5,000 = $120,000, or 50%. Ben gets 50% × $5,000.\n\n**$3,125.** This spreads $100,000 over all $160,000 of claims, or 62.5%. Priority claims must be paid in full first.\n\n**$5,000.** This gives Ben priority. His claim is under the wage cap, but it is outside the 180-day window.",
       "followups": [
         "What if Ben's wages had been earned 3 months before filing?",
         "How would a $25,000 recent wage claim be treated?",
         "Where do domestic support obligations rank in this order?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00978.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-00978.mcq-explain-choices": 1,
+    "MCQ-REG-00978.mcq-explain-choices": 2,
     "MCQ-REG-00978.mcq-concept": 1,
     "MCQ-REG-00978.mcq-steps": 1
   }

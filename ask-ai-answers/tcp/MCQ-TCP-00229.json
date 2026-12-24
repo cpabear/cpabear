@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00229.mcq-concept.v1",
+      "id": "MCQ-TCP-00229.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how to compute current earnings and profits. Taxable income is a poor measure of what a corporation can pay out: it leaves out some real income, includes deductions that cost nothing, and ignores some real costs. Current E&P corrects for those differences, starting from taxable income.\n\n| Adjustment | Bear Co.'s item | Amount |\n|---|---|---:|\n| Taxable income | | $400,000 |\n| Add back deductions that are not outlays | DRD | 26,000 |\n| Add back accelerated cost recovery | Bonus depreciation over ADS, $90,000 - $30,000 | 60,000 |\n| Add excluded income | Tax-exempt interest | 12,000 |\n| Subtract nondeductible outlays | Fine | (3,000) |\n| | Nondeductible half of meals | (4,000) |\n| | Federal income tax | (84,000) |\n| Current E&P | | $407,000 |\n\nEach adjustment asks one question: does this item change what Bear Co. actually has available to distribute? The tax-exempt interest is real cash, so it goes in. The DRD cost nothing, and E&P allows only ADS depreciation, so both come back. The fine, the disallowed meals, and the federal income tax were all paid, so they come out, even though none of them was deducted. See [Nonliquidating Distributions](/tcp/entity-tax-compliance/c-corporations#nonliquidating-distributions).",
+      "text": "Current earnings and profits (E&P) measures what a corporation really has available to distribute. Taxable income is the starting point, but it needs corrections:\n\n| Adjustment | Bear Co.'s item | Amount |\n|---|---|---:|\n| Taxable income | | $400,000 |\n| Add back deductions that are not outlays | DRD | 26,000 |\n| Add back accelerated cost recovery | Bonus depreciation over ADS, $90,000 - $30,000 | 60,000 |\n| Add excluded income | Tax-exempt interest | 12,000 |\n| Subtract nondeductible outlays | Fine | (3,000) |\n| | Nondeductible half of meals | (4,000) |\n| | Federal income tax | (84,000) |\n| Current E&P | | $407,000 |\n\nThe tax-exempt interest is real cash, so it is added. The DRD cost nothing, and E&P allows only ADS depreciation, so both are added back. The fine, the other half of the meals, and the federal income tax were paid, so they are subtracted. See [Nonliquidating Distributions](/tcp/entity-tax-compliance/c-corporations#nonliquidating-distributions).",
       "followups": [
         "How does a deferred installment sale gain affect E&P?",
         "How is a charitable contribution carryover handled for E&P?",
         "What if Bear Co. used straight-line depreciation for tax?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00229.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00229.mcq-explain-choices": 1,
-    "MCQ-TCP-00229.mcq-concept": 1,
+    "MCQ-TCP-00229.mcq-concept": 2,
     "MCQ-TCP-00229.mcq-steps": 1
   }
 }

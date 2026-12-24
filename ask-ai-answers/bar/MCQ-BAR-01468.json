@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01468.mcq-concept.v1",
+      "id": "MCQ-BAR-01468.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests how goodwill is measured when the acquirer buys less than 100% of a business.\n\nOnce Grizzly controls Cub Outdoor, it consolidates all of Cub Outdoor's assets and liabilities, not just 90% of them. So goodwill is measured for the whole business too. The other owners' stake, the noncontrolling interest, is valued and added to what Grizzly paid, giving a value for 100% of the company. Whatever that total exceeds the fair value of the identifiable net assets is goodwill.\n\nThe rule (ASC 805): goodwill = consideration transferred + fair value of the noncontrolling interest + fair value of any previously held interest - fair value of the identifiable net assets. U.S. GAAP measures the noncontrolling interest at its acquisition-date fair value; IFRS also allows its proportionate share of the identifiable net assets, but U.S. GAAP does not. The acquiree's book values, including any goodwill on its books, do not enter the computation.\n\nApplied here: Grizzly paid $3,600,000 and held nothing before, and the noncontrolling interest is worth $380,000, so 100% of Cub Outdoor is valued at $3,980,000. The identifiable net assets are worth $3,100,000. Goodwill is $3,980,000 - $3,100,000 = $880,000. Cub Outdoor's $200,000 of old goodwill is not an identifiable asset; Grizzly's own measurement replaces it.\n\nSee [Goodwill and Its Initial Measurement](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#goodwill-and-its-initial-measurement) in the chapter.",
+      "text": "Once Grizzly controls Cub Outdoor, it consolidates all of its assets and liabilities, so goodwill is for the whole business.\n\nGoodwill = consideration transferred + fair value of the noncontrolling interest + fair value of any previously held interest - fair value of identifiable net assets.\n\nU.S. GAAP measures the noncontrolling interest at fair value. Book values, including old goodwill on the acquiree's books, are ignored. See [Goodwill and Its Initial Measurement](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#goodwill-and-its-initial-measurement).",
       "followups": [
         "How would goodwill differ under the IFRS proportionate method?",
         "What gain arises when an earlier interest is remeasured?",
         "Does a 100% purchase use the same formula?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01468.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01468.mcq-explain-choices": 1,
-    "MCQ-BAR-01468.mcq-concept": 1,
+    "MCQ-BAR-01468.mcq-concept": 2,
     "MCQ-BAR-01468.mcq-steps": 1
   }
 }

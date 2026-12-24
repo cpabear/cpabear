@@ -3,33 +3,33 @@
   "hash": "8b68542453f4",
   "answers": [
     {
-      "id": "MCQ-AUD-00764.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00764.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to ask management to address the uncertainty and evaluate its response. When the evidence shows management has not taken appropriate steps to understand or address estimation uncertainty, AU-C 540 has the auditor go back to management first.\n\n**Ask management to address the uncertainty and evaluate its response.** This is the answer. The estimate is management's responsibility, so the auditor asks management to do more: perform further procedures to understand the uncertainty, reconsider its point estimate, or consider more disclosure. Then the auditor evaluates what management does.\n\n**Develop an auditor's range and compare it with Grizzly's allowance.** This is a real step, but it comes second. The auditor develops its own point estimate or range only to the extent that management's response still does not address the uncertainty, and where it can. Asking management comes first.\n\n**Communicate a significant deficiency to those charged with governance.** The auditor does evaluate whether management's failure is a deficiency in internal control and, if so, communicates it as AU-C 265 requires. But that evaluation runs alongside the work on the estimate; it does not replace asking management to address the uncertainty, and the stem does not yet establish how severe any deficiency is.\n\n**Qualify the opinion because the estimate lacks sufficient support.** Nothing prevents the auditor from obtaining evidence, and management has not yet been asked to fix the problem. A modified opinion is premature.\n\nThe fact that receivables are Grizzly's largest asset explains why the uncertainty matters so much here, but it does not change the order of the steps.",
+      "text": "The answer is to ask management to address the uncertainty and evaluate its response. When management has not taken appropriate steps to understand or address it, AU-C 540 sends the auditor back to management first.\n\n**Ask management to address the uncertainty and evaluate its response.** This is the answer. Management owns the estimate, so it is asked to do further procedures, reconsider the point estimate, or consider more disclosure.\n\n**Develop an auditor's range and compare it with Grizzly's allowance.** This comes second, only if management's response still falls short and the auditor can do it.\n\n**Communicate a significant deficiency to those charged with governance.** The auditor does consider whether this is a control deficiency, but that does not replace asking management. Its severity is not yet known.\n\n**Qualify the opinion because the estimate lacks sufficient support.** Nothing yet prevents obtaining evidence, and management has not been asked to fix the problem.",
       "followups": [
         "What if management refuses to reconsider its estimate?",
         "How should Grizzly disclose the uncertainty?",
         "How is a misstatement measured once the auditor builds a range?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00764.mcq-concept.v1",
+      "id": "MCQ-AUD-00764.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what the auditor does when management has not dealt with estimation uncertainty.\n\nManagement is expected to understand how uncertain each estimate is and to deal with that uncertainty in two ways: by choosing a point estimate that suits the range of possible outcomes, and by disclosing the uncertainty when the framework calls for it. Grizzly has done neither. It booked the number its model produced without considering any other outcome, although losses could vary widely, and its notes say nothing about the uncertainty.\n\nAU-C 540 sets out the auditor's steps in order:\n\n1. **Ask management to do more.** Perform further procedures to understand the uncertainty, reconsider the point estimate, or consider more disclosure. Then evaluate management's response.\n2. **Develop the auditor's own point estimate or range,** only to the extent that the response still does not address the uncertainty, and where the auditor can.\n3. **Evaluate whether management's failure is a deficiency in internal control** and, if so, communicate it as AU-C 265 requires.\n\nThe order reflects who owns the estimate. Management prepares the financial statements, so it is given the first chance to understand and address its own uncertainty. The auditor's own estimate is a fallback, not a substitute for management's work.\n\nSo Grizzly's auditor first asks management to address the uncertainty and then evaluates the response. See [When Management Has Not Addressed Estimation Uncertainty](/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates#when-management-has-not-addressed-estimation-uncertainty).",
+      "text": "Management should understand each estimate's uncertainty, choose a suitable point estimate, and disclose the uncertainty when required. Grizzly did neither.\n\nAU-C 540 sets the order:\n\n1. Ask management to do more, such as further procedures, a new point estimate, or more disclosure, and evaluate the response.\n2. Develop the auditor's own estimate or range only if the response falls short, and where possible.\n3. Evaluate whether there is a control deficiency and communicate it as AU-C 265 requires.\n\nManagement goes first because it owns the estimate. See [When Management Has Not Addressed Estimation Uncertainty](/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates#when-management-has-not-addressed-estimation-uncertainty).",
       "followups": [
         "What does a point estimate that suits the range mean?",
         "Why does the auditor's own estimate come only second?",
         "Could this failure be a significant deficiency?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00764.mcq-explain-choices": 1,
-    "MCQ-AUD-00764.mcq-concept": 1,
+    "MCQ-AUD-00764.mcq-explain-choices": 2,
+    "MCQ-AUD-00764.mcq-concept": 2,
     "MCQ-AUD-00764.mcq-remember": 1
   }
 }

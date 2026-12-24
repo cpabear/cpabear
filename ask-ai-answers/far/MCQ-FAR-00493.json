@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00493.mcq-concept.v1",
+      "id": "MCQ-FAR-00493.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the bonus method when a new partner pays less than the book value of the interest it receives.\n\nThe bonus method keeps total capital equal to prior capital plus the new partner's contribution. The partners then rearrange that total so the new partner's account matches the agreed share, and any difference between the contribution and the share is a bonus:\n\n- If the new partner pays more than the book value of its share, the excess is a bonus to the existing partners.\n- If the new partner pays less, the shortfall is a bonus to the new partner, taken from the existing partners.\n\nEither way, the existing partners give or receive the bonus in their profit-and-loss ratio, not their capital ratio.\n\nFor Kodiak:\n\n| Step | Amount |\n|---|---:|\n| Capital before admission ($90,000 + $60,000) | $150,000 |\n| Grizzly's contribution | 50,000 |\n| Total capital after admission | $200,000 |\n| Grizzly's 30% share | $60,000 |\n| Bonus to Grizzly ($60,000 - $50,000) | $10,000 |\n\nBear and Polar share profits equally, so each gives up $5,000. Bear's capital falls from $90,000 to $85,000, and Polar's from $60,000 to $55,000. See [Bonus Method](/far/equity/partnerships#bonus-method).",
+      "text": "Under the bonus method, total capital equals old capital plus the new contribution. It is then rearranged so the new partner has the agreed share.\n\n- New partner pays **more** than the book value of its share: the old partners get the bonus.\n- New partner pays **less**: the new partner gets the bonus from the old partners.\n\nOld partners share the bonus in their **profit-and-loss ratio**, not their capital ratio.\n\nGrizzly pays $50,000 for a $60,000 share, so Bear and Polar each give up $5,000.\n\nSee [Bonus Method](/far/equity/partnerships#bonus-method).",
       "followups": [
         "Why would partners give a new partner a bonus?",
         "How does the goodwill method differ from this?",
         "What if Bear and Polar shared profits 70:30?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00493.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00493.mcq-explain-choices": 1,
-    "MCQ-FAR-00493.mcq-concept": 1,
+    "MCQ-FAR-00493.mcq-concept": 2,
     "MCQ-FAR-00493.mcq-steps": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "1606f047567a",
   "answers": [
     {
-      "id": "MCQ-REG-00153.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00153.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Kodiak, because it perfected its PMSI within 20 days. A purchase money security interest in equipment beats an earlier perfected interest in the same goods if it is perfected within 20 days after the debtor receives them.\n\n**Polar Bank, because it filed its financing statement first.** First to file or perfect is the general rule between two perfected interests, and Polar Bank did file first, on February 1. But the PMSI exception overrides it. Kodiak's credit enabled Panda to buy the machine, and Kodiak filed within 20 days of delivery.\n\n**Polar Bank, because Kodiak did not notify it of the PMSI.** Notice to earlier secured parties is a condition of the PMSI exception for inventory. A machine used in Panda's factory is equipment, and the equipment exception requires only timely perfection, not notice.\n\n**Kodiak, because it perfected its PMSI within 20 days.** This is the answer. Kodiak kept a security interest to secure the machine's price, so it holds a PMSI. Panda received the machine on May 1, and Kodiak filed on May 15, 14 days later.\n\n**Kodiak, because a PMSI is perfected automatically on attachment.** This reaches the right creditor for the wrong reason. Automatic perfection applies only to a PMSI in consumer goods. Had Kodiak never filed, its interest in the equipment would have been unperfected, and Polar Bank's perfected interest would win.\n\nPolar Bank's after-acquired property clause did give it a perfected interest in the machine the moment Panda acquired it. That interest simply ranks behind Kodiak's.",
+      "text": "The answer is Kodiak, because it perfected its PMSI within 20 days. A purchase money security interest (PMSI) in equipment beats an earlier perfected interest if perfected within 20 days after the debtor receives the goods.\n\n**Polar Bank, because it filed its financing statement first.** First to file or perfect is the general rule. The PMSI exception overrides it here.\n\n**Polar Bank, because Kodiak did not notify it of the PMSI.** Notice is required only for inventory. A factory machine is equipment, so timely perfection is enough.\n\n**Kodiak, because it perfected its PMSI within 20 days.** This is the answer. Kodiak kept the interest to secure the price. It filed on May 15, 14 days after Panda received the machine on May 1.\n\n**Kodiak, because a PMSI is perfected automatically on attachment.** That is true only for consumer goods. If Kodiak had never filed, Polar Bank would win.",
       "followups": [
         "What if Kodiak had filed on May 25?",
         "How would the answer change if the machine were inventory?",
         "What makes a security interest a PMSI?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00153.mcq-concept.v1",
+      "id": "MCQ-REG-00153.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the purchase money exception to the first-to-file rule.\n\nOrdinarily, between two perfected security interests in the same collateral, the first to file or perfect wins. A lender with an after-acquired property clause, like Polar Bank, would then come first on every new item the debtor buys. The PMSI exception lets the creditor whose credit enabled the purchase jump ahead of that earlier lender in the goods it financed, if it acts promptly:\n\n| PMSI in | Beats an earlier perfected interest if |\n|---|---|\n| Inventory | It is perfected when the debtor receives the goods, and the PMSI holder notifies the earlier secured party |\n| Equipment and other goods | It is perfected within 20 days after the debtor receives the goods |\n\nApply it to the machine. Kodiak sold it on credit and kept a security interest to secure the price, so Kodiak holds a PMSI. The machine is used in Panda's factory, so it is equipment, and no notice to Polar Bank is required. Panda received the machine on May 1, and Kodiak filed on May 15, 14 days later, within the 20-day window. Kodiak therefore has priority in the machine, even though Polar Bank filed on February 1. See [Priority](/reg/business-law/debtor-creditor-relationships#priority).",
+      "text": "Ordinarily, the first to file or perfect wins. So a lender with an after-acquired property clause, such as Polar Bank, comes first on new items. The **PMSI** exception lets the creditor who financed a purchase jump ahead in those goods, if it acts promptly:\n\n| PMSI in | Beats an earlier perfected interest if |\n|---|---|\n| Inventory | It is perfected when the debtor receives the goods, and the PMSI holder notifies the earlier secured party |\n| Equipment and other goods | It is perfected within 20 days after the debtor receives the goods |\n\nA PMSI is a security interest that secures the price of the goods, or a loan used to buy them. Kodiak's machine is equipment, so it needed no notice, only filing within 20 days. It filed in 14. See [Priority](/reg/business-law/debtor-creditor-relationships#priority).",
       "followups": [
         "What does Polar Bank still have in the machine?",
         "Who wins between two unperfected interests?",
         "Does a buyer in the ordinary course beat both lenders?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00153.mcq-explain-choices": 1,
-    "MCQ-REG-00153.mcq-concept": 1,
+    "MCQ-REG-00153.mcq-explain-choices": 2,
+    "MCQ-REG-00153.mcq-concept": 2,
     "MCQ-REG-00153.mcq-remember": 1
   }
 }

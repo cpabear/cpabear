@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00561.mcq-concept.v1",
+      "id": "MCQ-FAR-00561.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how long leasehold improvements are amortized. Improvements a lessee makes to leased property, such as a store build-out, are useful to the lessee only while the lease runs. So their cost is normally spread over the shorter of their useful life and the remaining lease term.\n\nThe rule has two refinements:\n\n- **Lease term** means the lease term as defined for the lease itself: the noncancelable period plus renewals the lessee is reasonably certain to exercise. A renewal that is not reasonably certain does not extend it.\n- **Common control exception.** In a lease between entities under common control, such as two companies owned by the same parent, the lessee amortizes improvements over their useful life to the common control group, regardless of the lease term, for as long as it controls the use of the leased asset.\n\n| Amortization period | Applies when |\n|---|---|\n| Shorter of useful life and remaining lease term | The landlord is unrelated (Bear's case) |\n| Useful life to the common control group | The lease is between entities under common control |\n\nFor Bear, the term is 8 years, 6 remain on January 1, Year 3, and 6 is shorter than 15. $180,000 ÷ 6 = $30,000 a year, so the carrying amount at December 31, Year 3, is $150,000. See [Leasehold Improvements and Common Control Leases](/far/special-topics-and-transactions/lease-accounting#leasehold-improvements-and-common-control-leases).",
+      "text": "Leasehold improvements are amortized over the **shorter of their useful life and the remaining lease term**. The lease term includes renewals only if the lessee is reasonably certain to exercise them.\n\nOne exception: between entities under **common control**, the lessee uses the useful life to the group, for as long as it controls the asset.\n\nBear's landlord is unrelated, so 6 years applies. See [Leasehold Improvements and Common Control Leases](/far/special-topics-and-transactions/lease-accounting#leasehold-improvements-and-common-control-leases).",
       "followups": [
         "What if a common control lessee stops controlling the asset?",
         "How does a tenant improvement allowance affect improvements?",
         "What other relief does ASU 2023-01 give private companies?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00561.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00561.mcq-explain-choices": 1,
-    "MCQ-FAR-00561.mcq-concept": 1,
+    "MCQ-FAR-00561.mcq-concept": 2,
     "MCQ-FAR-00561.mcq-steps": 1
   }
 }

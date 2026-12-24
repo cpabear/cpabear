@@ -3,33 +3,33 @@
   "hash": "28fbdf307925",
   "answers": [
     {
-      "id": "MCQ-ISC-00537.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00537.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Polar's public key. To keep a message readable only by the recipient, the sender encrypts it with the recipient's public key, because only the matching private key, which never leaves the recipient, can decrypt it.\n\n**Bear's private key.** This is the key Bear would use to sign, not to keep a secret. What Bear's private key encrypts, Bear's public key decrypts, and Bear's public key is public. Anyone who intercepted the price list could open it. It would prove the list came from Bear, but it would hide it from no one.\n\n**Bear's public key.** A message encrypted with Bear's public key can be opened only with Bear's private key. Polar does not have that key, so Polar could not read the price list at all. This uses the wrong pair: for confidentiality, the pair that matters is the recipient's.\n\n**Polar's private key.** Bear does not have it and should never have it. A private key stays with its owner; if Bear held Polar's private key, Polar's key pair would already be compromised.\n\n**Polar's public key.** This is the answer. Bear has Polar's public key, which anyone may hold, and what it encrypts only Polar's private key can decrypt. Only Polar holds that key, so only Polar can read the price list.\n\nThe rule to carry into the exam: for confidentiality, encrypt with the recipient's public key; for a signature, the sender uses its own private key.",
+      "text": "The answer is Polar's public key. For confidentiality, the sender encrypts with the recipient's public key, because only the recipient's matching private key can decrypt.\n\n**Bear's private key.** This is for signing, not secrecy. Anyone with Bear's public key, which is public, could open the price list. It would show the list came from Bear but hide it from no one.\n\n**Bear's public key.** Only Bear's private key could open the message. Polar does not have that key, so Polar could not read it.\n\n**Polar's private key.** Bear does not have it and never should. A private key stays with its owner. If Bear held it, Polar's key pair would be compromised.\n\n**Polar's public key.** This is the answer. Anyone may hold it, and what it encrypts only Polar's private key can decrypt.",
       "followups": [
         "What if Bear also wanted to prove it sent the list?",
         "Why not just use one shared AES key instead?",
         "How does Bear know the public key is really Polar's?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00537.mcq-concept.v1",
+      "id": "MCQ-ISC-00537.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a key pair works in asymmetric encryption, and which key to use when the goal is confidentiality.\n\nIn asymmetric encryption, each party has two keys. The public key can be handed to anyone; the private key never leaves its owner. The two are linked by one rule: what one key of the pair encrypts, only the other key of that pair can decrypt. That rule gives two different uses, depending on which key starts the process:\n\n| Goal | Encrypt or sign with | Decrypt or verify with |\n|---|---|---|\n| Confidentiality: only the recipient can read it | Recipient's public key | Recipient's private key |\n| Digital signature: prove who sent it and that it was not changed | Sender's private key | Sender's public key |\n\nBear's goal is confidentiality: only Polar should be able to read the price list. So Bear needs a key whose partner only Polar holds. That is Polar's public key. Bear already has it, since public keys are shared openly, and once the list is encrypted under it, only Polar's private key can open it. Bear's own keys belong to the signature row, and Polar's private key is never in Bear's hands.\n\nThe answer is Polar's public key. See [Symmetric and Asymmetric Encryption](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#symmetric-and-asymmetric-encryption).",
+      "text": "Each party has two linked keys. The public key can be shared with anyone, and the private key never leaves its owner. What one key of a pair encrypts, only the other can decrypt.\n\n| Goal | Encrypt or sign with | Decrypt or verify with |\n|---|---|---|\n| Confidentiality: only the recipient can read it | Recipient's public key | Recipient's private key |\n| Digital signature: prove who sent it and that it was not changed | Sender's private key | Sender's public key |\n\nBear wants only Polar to read the list, so it needs a key whose partner only Polar holds: Polar's public key.\n\nSee [Symmetric and Asymmetric Encryption](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#symmetric-and-asymmetric-encryption).",
       "followups": [
         "Why is asymmetric encryption used mostly for small jobs?",
         "Which algorithms does the chapter list as asymmetric?",
         "Does a digital signature keep a message secret?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00537.mcq-explain-choices": 1,
-    "MCQ-ISC-00537.mcq-concept": 1,
+    "MCQ-ISC-00537.mcq-explain-choices": 2,
+    "MCQ-ISC-00537.mcq-concept": 2,
     "MCQ-ISC-00537.mcq-remember": 1
   }
 }

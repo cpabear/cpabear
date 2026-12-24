@@ -3,32 +3,32 @@
   "hash": "1c38f72f972c",
   "answers": [
     {
-      "id": "MCQ-REG-01007.mcq-explain-choices.v2",
+      "id": "MCQ-REG-01007.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Ava's sale of her used piano to Ben. Article 2 governs contracts for the sale of goods, meaning tangible, movable personal property, whoever the seller is.\n\n**Shares of Polar Co. stock.** Stock is an intangible: a right in a company, not a physical thing that can be moved. Article 2 does not cover intangibles, so a sale of shares falls under other law. The mistake is treating anything that can be bought and sold as goods.\n\n**Ava's used piano.** This is the answer. A piano is tangible and movable, so the sale is a sale of goods. Ava is not a merchant, but Article 2 applies to every sale of goods. Merchant status only switches on certain special rules within it, such as the firm offer and the implied warranty of merchantability.\n\n**Panda's warehouse and land.** A building and the land under it are real estate, not goods, so common law governs the sale. The mistake is assuming the UCC covers every commercial deal between businesses.\n\n**Polar's cleaning contract.** Cleaning is a service. A contract for services is governed by common law, and any supplies the cleaner brings along are incidental to the main purpose of buying a service.\n\n| Contract | What is sold | Governing law |\n|---|---|---|\n| Stock sale | Intangible | Other law |\n| Piano sale | Goods | Article 2 |\n| Warehouse sale | Real estate | Common law |\n| Cleaning contract | Services | Common law |",
+      "text": "The answer is Ava's sale of her used piano to Ben. Article 2 governs sales of goods, meaning tangible, movable property, whether or not the seller is a merchant.\n\n**Shares of Polar Co. stock.** Stock is intangible, a right in a company. Other law governs it, not Article 2.\n\n**Ava's used piano.** This is the answer. A piano is tangible and movable. Merchant status only switches on certain special rules.\n\n**Panda's warehouse and land.** Land and buildings are real estate, governed by common law, even between businesses.\n\n**Polar's cleaning contract.** This is a contract for services, so common law governs.",
       "followups": [
         "What if a contract mixes goods and services?",
         "Does Article 2 cover the sale of a used car?",
         "Which Article 2 rules apply only to merchants?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-01007.mcq-concept.v2",
+      "id": "MCQ-REG-01007.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests the scope of Article 2: which contracts it governs at all.\n\n**The idea.** Article 2 was written for trade in things. It sets rules for buying and selling physical, movable property and leaves other kinds of deals to the law that already governed them.\n\n**The rule.** Article 2 governs contracts for the sale of goods: tangible, movable personal property. It does not cover services, real estate, or intangibles such as stocks, which remain under common law or other statutes. It applies to every sale of goods, by merchants and non-merchants alike; merchant status only triggers a handful of special rules within Article 2. When a contract mixes goods and services, the predominant purpose test decides which law governs.\n\n**Applied here.** Ava's piano is a physical object she can hand over, so her sale to Ben is a sale of goods, and Article 2 governs it even though neither of them is in the piano business. The stock is intangible, the warehouse and land are real estate, and the cleaning contract is for services, so none of those falls under Article 2.\n\nThe chapter's [Overview](/reg/business-law/sales-article-of-the-ucc#overview) covers scope and the predominant purpose test, and [Merchants](/reg/business-law/sales-article-of-the-ucc#merchants) lists the rules that apply only to merchants.",
+      "text": "Article 2 governs contracts for the sale of **goods**: tangible, movable personal property. It does not cover services, real estate, or intangibles such as stock. Those stay under common law or other statutes.\n\nIt applies to every sale of goods, by merchants and others. Merchant status only triggers some special rules. For a mix of goods and services, the predominant purpose test decides.\n\nAva's piano is goods, so Article 2 governs although neither party deals in pianos. See [Overview](/reg/business-law/sales-article-of-the-ucc#overview) and [Merchants](/reg/business-law/sales-article-of-the-ucc#merchants).",
       "followups": [
         "How does the predominant purpose test work?",
         "What did the 2022 amendments change for hybrid contracts?",
         "Who counts as a merchant under Article 2?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-01007.mcq-explain-choices": 2,
-    "MCQ-REG-01007.mcq-concept": 2
+    "MCQ-REG-01007.mcq-explain-choices": 3,
+    "MCQ-REG-01007.mcq-concept": 3
   }
 }

@@ -3,33 +3,33 @@
   "hash": "d882deca63ea",
   "answers": [
     {
-      "id": "MCQ-AUD-00165.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00165.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that its conclusions are agreed with the group and have been implemented. Under AU-C 220, consultation is not finished when the team asks the question. The engagement partner must determine that the nature and scope of the consultation, and the conclusions resulting from it, are agreed with the party consulted, and that the conclusions agreed have been implemented.\n\n**That its conclusions are agreed with the group and have been implemented.** This is the answer. For Kodiak, the partner confirms that the team and the national accounting group agree on what was asked and what was concluded about whether the loan modification is an extinguishment, and that the audit reflects that conclusion.\n\n**That Kodiak's management has accepted the group's conclusions in writing.** Consultation is between the engagement team and others inside or outside the firm. Management's agreement is not part of the requirement, and the team may need to propose an adjustment that management resists.\n\n**That an engagement quality reviewer evaluated the conclusions first.** Kodiak is a nonissuer, and a nonissuer audit has an engagement quality review only when law, regulation, or the firm's policies require one. Consultation does not wait for one. Where there is a review, the reviewer evaluates the consultation as part of it.\n\n**That a partner from the group signs the auditor's report as well.** The national accounting group advises the team. The engagement partner signs the report and keeps overall responsibility for the engagement.",
+      "text": "The answer is that its conclusions are agreed with the group and have been implemented. AU-C 220 requires the partner to determine this about consultations.\n\n**That its conclusions are agreed with the group and have been implemented.** This is the answer. The partner also confirms the nature and scope of the consultation were agreed.\n\n**That Kodiak's management has accepted the group's conclusions in writing.** Management's agreement is not required. The team may even propose an adjustment management resists.\n\n**That an engagement quality reviewer evaluated the conclusions first.** Kodiak is a nonissuer, and no review is required unless law or firm policy calls for one.\n\n**That a partner from the group signs the auditor's report as well.** The national group only advises the team. The engagement partner signs and keeps responsibility.",
       "followups": [
         "When must the team consult on a matter?",
         "What if the team disagrees with the national office's conclusion?",
         "Does an engagement quality reviewer look at consultations?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00165.mcq-concept.v1",
+      "id": "MCQ-AUD-00165.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the engagement partner's responsibility for consultation under AU-C 220.\n\nThe idea: on difficult or contentious matters, a team should ask people with more expertise, but asking only helps if both sides understand the question and the answer the same way and the answer is then used. AU-C 220 closes that loop.\n\nThe rule has three parts:\n\n1. **When to consult.** The engagement partner takes responsibility for the team consulting on difficult or contentious matters, on matters the firm's policies say require consultation, and on other matters the partner judges need it, at the appropriate level inside or outside the firm.\n2. **Agreement.** The partner determines that the nature and scope of the consultation, and the conclusions resulting from it, are agreed with the party consulted.\n3. **Implementation.** The partner determines that the conclusions agreed have been implemented.\n\nIf the team and the people consulted disagree, that is a difference of opinion, resolved under the firm's policies before the report is dated.\n\nApplied to Kodiak: whether a loan modification is an extinguishment is the kind of difficult accounting question teams take to a national accounting group. The partner's job is to make sure the team and the group agree on what was asked and concluded, and that the audit reflects the conclusion. Management's written acceptance, an engagement quality review, and a second signature on the report are not part of the requirement. See [Consultation and Differences of Opinion](/aud/ethics-professional-responsibilities-and-general-principles/quality-management#consultation-and-differences-of-opinion).",
+      "text": "Asking experts helps only if both sides understand the question and answer alike, and the answer is used. Under AU-C 220, the engagement partner:\n\n1. **Ensures consultation** on difficult or contentious matters, matters firm policy requires, and others the partner judges need it.\n2. Determines that the **nature, scope, and conclusions are agreed** with the party consulted.\n3. Determines that the conclusions **have been implemented**.\n\nA disagreement with those consulted is a difference of opinion, resolved before the report is dated. See [Consultation and Differences of Opinion](/aud/ethics-professional-responsibilities-and-general-principles/quality-management#consultation-and-differences-of-opinion).",
       "followups": [
         "Can the team consult someone outside the firm?",
         "How did the chapter's bill-and-hold example work out?",
         "Who resolves a disagreement with the people consulted?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00165.mcq-explain-choices": 1,
-    "MCQ-AUD-00165.mcq-concept": 1,
+    "MCQ-AUD-00165.mcq-explain-choices": 2,
+    "MCQ-AUD-00165.mcq-concept": 2,
     "MCQ-AUD-00165.mcq-remember": 1
   }
 }

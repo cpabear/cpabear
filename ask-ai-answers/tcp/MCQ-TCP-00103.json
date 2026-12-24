@@ -3,33 +3,33 @@
   "hash": "9580d5978e57",
   "answers": [
     {
-      "id": "MCQ-TCP-00103.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00103.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Morgan buying Kodiak Growth Fund shares in Morgan's IRA on December 28, 2026. The wash sale rule disallows a loss when the seller buys substantially identical securities within 30 days before or after the sale, and purchases in the seller's own IRA count.\n\n**Kodiak Growth Fund in Morgan's IRA, December 28.** This is the answer. December 28 is 18 days after the December 10 sale, inside the window, and the shares are the very same fund. Because the replacement shares sit in an IRA, the disallowed loss is not added to any basis, so the $9,000 is lost for good rather than deferred.\n\n**A growth index fund from a different sponsor, December 10.** A fund that tracks an index is not substantially identical to an actively managed fund, so buying it the same day keeps Morgan invested without a wash sale. This is the usual fix: buy a similar but not identical fund.\n\n**Morgan's adult son buys Kodiak Growth Fund, December 15.** The rule reaches purchases by the seller, the seller's spouse, and a corporation the seller controls, but not purchases by an adult child.\n\n**Kodiak Growth Fund in a taxable account, January 12, 2027.** This purchase is 33 days after the sale. The 30-day window after a December 10 sale ends on January 9, 2027, so the loss is allowed.",
+      "text": "The answer is Morgan buying Kodiak Growth Fund shares in Morgan's IRA on December 28, 2026. A loss is disallowed if substantially identical securities are bought within 30 days of the sale, even in an IRA.\n\n**Kodiak Growth Fund in Morgan's IRA, December 28.** This is the answer. Same fund, 18 days after the sale. An IRA purchase adds nothing to basis, so the loss is gone for good.\n\n**A growth index fund from a different sponsor, December 10.** An index fund is not substantially identical to an actively managed fund, so there is no wash sale.\n\n**Morgan's adult son buys Kodiak Growth Fund, December 15.** The rule covers the seller, the seller's spouse, the seller's IRA, and a corporation the seller controls. An adult child is not covered.\n\n**Kodiak Growth Fund in a taxable account, January 12, 2027.** This is 33 days after the sale, past the window that ended January 9. The loss is allowed.",
       "followups": [
         "What happens to a loss disallowed by a taxable-account purchase?",
         "Does the rule reach purchases made before the sale?",
         "Does the wash sale rule apply to gains?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00103.mcq-concept.v1",
+      "id": "MCQ-TCP-00103.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the reach of the wash sale rule, which matters every December when clients harvest losses.\n\nThe idea: a client cannot claim a tax loss while keeping essentially the same investment. A sale at a loss followed by a quick buy-back changes nothing economically, so the loss is disallowed.\n\n| Element | What it covers |\n|---|---|\n| Time | Purchases within 30 days before or after the sale |\n| Property | Substantially identical securities only |\n| Buyer | The seller, the seller's spouse, the seller's IRA, a corporation the seller controls |\n| Result | Loss disallowed; normally added to the replacement shares' basis, but lost for good when the IRA buys |\n\nApplied to Morgan's December 10 sale:\n\n- The IRA purchase on December 28 is inside the window, of the same fund, by a covered buyer: a wash sale.\n- The growth index fund is not substantially identical to an actively managed fund: no wash sale.\n- The adult son is not a covered buyer: no wash sale.\n- January 12, 2027, is 33 days after the sale, past the January 9 end of the window: no wash sale.\n\nThe IRA purchase is the costly mistake. In a taxable account the disallowed loss would move into the new shares' basis and come back on a later sale, but an IRA purchase leaves no basis to add it to. See [Investments: Losses, Gains, and the NIIT](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#investments-losses-gains-and-the-niit).",
+      "text": "A client cannot claim a tax loss while keeping essentially the same investment. That is what the wash sale rule prevents.\n\n| Element | What it covers |\n|---|---|\n| Time | Purchases within 30 days before or after the sale |\n| Property | Substantially identical securities only |\n| Buyer | The seller, the seller's spouse, the seller's IRA, a corporation the seller controls |\n| Result | Loss disallowed; normally added to the replacement shares' basis, but lost for good when the IRA buys |\n\nMorgan's IRA purchase meets the time, property, and buyer tests. It is also the costliest kind: a disallowed loss normally moves into the new shares' basis, but in an IRA it is gone for good. See [Investments: Losses, Gains, and the NIIT](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#investments-losses-gains-and-the-niit).",
       "followups": [
         "How long must Morgan wait to buy the fund back?",
         "Can Morgan's spouse buy the fund in January?",
         "Does a disallowed loss change the new shares' holding period?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-TCP-00103.mcq-explain-choices": 1,
-    "MCQ-TCP-00103.mcq-concept": 1,
+    "MCQ-TCP-00103.mcq-explain-choices": 2,
+    "MCQ-TCP-00103.mcq-concept": 2,
     "MCQ-TCP-00103.mcq-remember": 1
   }
 }

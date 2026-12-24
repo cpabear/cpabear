@@ -3,33 +3,33 @@
   "hash": "3ae8566f849e",
   "answers": [
     {
-      "id": "MCQ-AUD-00445.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00445.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Inappropriate, since further audit procedures are still needed.\" Risk assessment procedures produce evidence, but they are not enough on their own to support the opinion. They tell the auditor where to look; further audit procedures then gather the evidence.\n\n**Appropriate, since risk assessment procedures produce audit evidence.** The premise is true but the conclusion does not follow. The inquiries, observation, and analytical comparison with headcount were performed to understand payroll and identify where misstatements could occur, not to test the recorded amount. Evidence of that kind cannot support the opinion alone.\n\n**Inappropriate, since further audit procedures are still needed.** This is the answer. After assessing risk, the auditor performs further audit procedures in response: tests of controls, substantive procedures, or both. A low assessed risk reduces the extent of that work, but it does not remove it.\n\n**Appropriate, if management confirms payroll in its representation letter.** A written representation is management's word. It complements other evidence but cannot replace the procedures the auditor must perform.\n\n**Appropriate once payroll controls are tested and found effective.** Testing controls is a further audit procedure, so this is closer, but it still falls short. Effective controls support the low assessment and reduce substantive testing, yet payroll is a material expense, and a material expense still needs substantive procedures whatever the assessed risk.\n\nThe fact that the risk assessment procedures showed nothing unusual is what makes the senior's shortcut tempting. It supports a low assessment, not an end to the work.",
+      "text": "The answer is \"Inappropriate, since further audit procedures are still needed.\" Risk assessment procedures produce evidence, but not enough on its own to support the opinion.\n\n**Appropriate, since risk assessment procedures produce audit evidence.** The premise is true but the conclusion does not follow. These procedures aim to find where misstatements could occur, not to test the recorded payroll amount.\n\n**Inappropriate, since further audit procedures are still needed.** This is the answer. The auditor must next perform tests of controls, substantive procedures, or both. A low risk reduces the work but does not remove it.\n\n**Appropriate, if management confirms payroll in its representation letter.** A representation is management's word. It complements other evidence but cannot replace procedures.\n\n**Appropriate once payroll controls are tested and found effective.** Effective controls can reduce substantive testing. But payroll is material, so it still needs substantive procedures whatever the assessed risk.",
       "followups": [
         "Why must material accounts get substantive procedures regardless of risk?",
         "How does a low assessed risk change the extent of testing?",
         "Can inquiry alone ever give sufficient appropriate evidence?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00445.mcq-concept.v1",
+      "id": "MCQ-AUD-00445.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how evidence flows through an audit, and why the first round of procedures is not the last.\n\nThe audit runs in two stages. **Risk assessment procedures** come first: the auditor learns about the entity and identifies where material misstatements could occur. Those procedures do produce audit evidence, but the standards treat it as not enough on its own to support the opinion. The auditor then performs **further audit procedures** designed in response to the assessed risks:\n\n| Stage | Purpose | Examples for payroll |\n|---|---|---|\n| Risk assessment procedures | Identify where misstatements could occur | Inquiry of the payroll manager, observing the process, comparing payroll with headcount |\n| Further audit procedures | Obtain evidence that responds to the assessed risks | Tests of payroll controls; substantive procedures such as tests of details or a substantive analytical procedure |\n\nThe assessed risk sets how much further work is needed, not whether any is needed. A low risk means less extensive further procedures. And because payroll is a material expense, it needs substantive procedures whatever the assessed risk, even if controls are tested and found effective.\n\nAt Bear Co., the risk assessment procedures showed nothing unusual, which supports the low assessment. But the senior's plan stops at the first stage, so it is inappropriate: further audit procedures are still needed. See [Evidence and the Flow of the Audit](/aud/audit-evidence-and-procedures/audit-evidence#evidence-and-the-flow-of-the-audit).",
+      "text": "An audit has two stages. **Risk assessment procedures** come first, to find where material misstatements could occur. They produce some evidence, but not enough for the opinion. **Further audit procedures** then respond to the assessed risks, through tests of controls, substantive procedures, or both.\n\nThe risk level sets how much further work is needed, not whether any is needed. A material expense such as payroll needs substantive procedures even when risk is low. So the senior's plan, which stops at stage one, is wrong. See [Evidence and the Flow of the Audit](/aud/audit-evidence-and-procedures/audit-evidence#evidence-and-the-flow-of-the-audit).",
       "followups": [
         "What counts as a further audit procedure?",
         "How do effective controls reduce substantive testing?",
         "Does evidence from earlier audits help with payroll?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00445.mcq-explain-choices": 1,
-    "MCQ-AUD-00445.mcq-concept": 1,
+    "MCQ-AUD-00445.mcq-explain-choices": 2,
+    "MCQ-AUD-00445.mcq-concept": 2,
     "MCQ-AUD-00445.mcq-remember": 1
   }
 }

@@ -359,9 +359,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-reviewing-form-1040.loss-limit-forms.card-matters.v1",
+          "id": "reg-reviewing-form-1040.loss-limit-forms.card-matters.v2",
           "preset": "card-matters",
-          "text": "A loss with no basis form attached is an open question on the return. The K-1 reports the owner's share of the loss, but it doesn't say whether the owner may deduct it. Entering a $50,000 loss with only $30,000 of basis overstates the deduction by $20,000, which is $4,800 of tax at 24%, to be repaid with interest.\n\nThe forms are worth as much in later years. When the owner finally has basis or passive income, or sells the business, the suspended amounts can be used. An owner without the records has a hard time proving a loss from six years ago, and may give it up.",
+          "text": "A K-1 loss does not mean the owner may deduct it. A $50,000 loss with only $30,000 of basis overstates the deduction by $20,000, or $4,800 of tax at 24%. The forms also track suspended amounts, so the owner can prove and use them years later.",
           "followups": [
             "How is suspended loss tracked from year to year?",
             "When is Form 8582 not required?",
@@ -374,7 +374,7 @@
       "versions": {
         "reg-reviewing-form-1040.loss-limit-forms.card-plain": 1,
         "reg-reviewing-form-1040.loss-limit-forms.card-example": 1,
-        "reg-reviewing-form-1040.loss-limit-forms.card-matters": 1
+        "reg-reviewing-form-1040.loss-limit-forms.card-matters": 2
       }
     }
   ]

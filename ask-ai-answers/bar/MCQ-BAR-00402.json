@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00402.mcq-concept.v1",
+      "id": "MCQ-BAR-00402.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the effective rate on a loan secured by inventory, and which costs belong in it.\n\nAny loan's effective rate is its annual cost, including fees, divided by the money the borrower can actually use. Two features of inventory loans matter here. Lenders advance only part of the inventory's value, because the goods must still be sold and might fetch much less in a forced sale. And the arrangements that give the lender control, such as a public warehouse, charge fees the borrower pays only because it is borrowing.\n\nA cost belongs in the rate only if the borrowing causes it:\n\n| Item | Cost of the loan? | Amount |\n|---|---|---:|\n| Interest (8% × $1,500,000) | Yes | $120,000 |\n| Warehouse fee | Yes: paid only to secure the loan | 45,000 |\n| Insurance | No: paid with or without the loan | 0 |\n| Annual cost | | $165,000 |\n\nThe usable funds are the advance, 75% × $2,000,000 = $1,500,000, so the effective rate is $165,000 ÷ $1,500,000 = 11.00%. A warehouse receipt gives the lender the most control over its collateral, but here the fee adds 3 percentage points to the 8% stated rate. See [Financing with Inventory](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#financing-with-inventory).",
+      "text": "The effective rate is the yearly cost, including fees, divided by the money you can actually use. A lender advances only part of the inventory's value, since the goods might sell for less in a forced sale.\n\nCount a cost only if the loan causes it. The warehouse fee is paid just to secure the loan, so it counts. The insurance is paid with or without the loan, so it does not. See [Financing with Inventory](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#financing-with-inventory).",
       "followups": [
         "Why is a warehouse receipt loan safest for the lender?",
         "What if the lender advanced 80% instead?",
         "Which goods suit warehouse receipt financing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00402.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00402.mcq-explain-choices": 1,
-    "MCQ-BAR-00402.mcq-concept": 1,
+    "MCQ-BAR-00402.mcq-concept": 2,
     "MCQ-BAR-00402.mcq-steps": 1
   }
 }

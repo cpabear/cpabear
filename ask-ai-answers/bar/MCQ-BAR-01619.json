@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01619.mcq-concept.v1",
+      "id": "MCQ-BAR-01619.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests the seller-lessee's accounting once a sale and leaseback qualifies as a sale, and in particular what happens to the leaseback's lease liability after commencement.\n\n**The idea.** When the transfer is a sale, the seller-lessee is done with the asset: it derecognizes it and takes the full gain. From then on, it is simply a lessee, and the leaseback is accounted for like any other lease.\n\n**The rule.** At commencement, the seller-lessee records a right-of-use asset and a lease liability at the present value of the leaseback payments. For an operating leaseback with level payments, it reports a single straight-line lease expense equal to the payment. Behind that expense, the liability accrues interest at the discount rate and is reduced by each payment, and the right-of-use asset is reduced by the difference.\n\n**Applied to Polar.** The leaseback is operating (42% of the remaining life, 77% of fair value), so the sale stands, with an $80,000 gain. The liability starts at $200,000, accrues 8% interest of $16,000, and is reduced by the $50,091 payment, leaving $165,909. Polar's income statement shows lease expense of $50,091, not interest.\n\nThe chapter's [Example: Bear Co. Sells and Leases Back Its Building](/bar/technical-accounting-combinations-and-reporting/leases#example-bear-co-sells-and-leases-back-its-building) walks through the same entries.",
+      "text": "Once the transfer is a sale, the seller-lessee is simply a lessee. It records a right-of-use asset and lease liability at the present value of the payments.\n\nFor an operating leaseback, it reports one straight-line lease expense. Behind that expense, the liability accrues interest and falls with each payment, and the right-of-use asset is reduced by the difference.\n\nSo Polar's income statement shows lease expense of $50,091, but the liability still follows an interest schedule.\n\nSee [Example: Bear Co. Sells and Leases Back Its Building](/bar/technical-accounting-combinations-and-reporting/leases#example-bear-co-sells-and-leases-back-its-building).",
       "followups": [
         "How is Polar's right-of-use asset reduced each year?",
         "Why is the gain recognized all at once?",
         "How would a finance leaseback change Polar's accounting?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01619.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01619.mcq-explain-choices": 1,
-    "MCQ-BAR-01619.mcq-concept": 1,
+    "MCQ-BAR-01619.mcq-concept": 2,
     "MCQ-BAR-01619.mcq-steps": 1
   }
 }

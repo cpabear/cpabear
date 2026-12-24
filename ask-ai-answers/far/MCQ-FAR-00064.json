@@ -3,33 +3,33 @@
   "hash": "f0370b88b783",
   "answers": [
     {
-      "id": "MCQ-FAR-00064.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00064.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"In discontinued operations, net of tax, as for Year 3.\" The results of a discontinued operation are reported in discontinued operations for every period presented.\n\n**As originally issued, within income from continuing operations.** Comparative statements are not left as issued here. If Year 2 kept the marine division in continuing operations and Year 3 did not, the two years' income from continuing operations would be measured on different bases, and a reader could not compare them.\n\n**Within continuing operations, with the sale described in a note.** A note does not replace the reclassification. Keeping a component in continuing operations with a note is the treatment when the held-for-sale criteria are met after year-end but before the statements are issued. Here the sale happened in Year 3, a period presented, so the Year 2 results move too.\n\n**As an adjustment to the beginning balance of retained earnings.** Reclassifying the division's results moves them within Year 2's income statement; it does not change Year 2 net income. There is no error to correct, so nothing is adjusted in retained earnings.\n\n**In discontinued operations, net of tax, as for Year 3.** This is the answer. In the period a component is disposed of or classified as held for sale, its results for every prior period presented are reclassified to discontinued operations as well. Kodiak's Year 2 income from continuing operations then excludes the marine division, and Year 2 net income is unchanged.",
+      "text": "The answer is \"In discontinued operations, net of tax, as for Year 3.\" A discontinued operation's results are reported there for every period presented.\n\n**As originally issued, within income from continuing operations.** Year 2 must be reclassified, or the two years' continuing income could not be compared.\n\n**Within continuing operations, with the sale described in a note.** A note does not replace reclassification. That treatment applies when the held-for-sale criteria are first met after year-end, before the statements are issued.\n\n**As an adjustment to the beginning balance of retained earnings.** There is no error. Year 2 net income does not change.\n\n**In discontinued operations, net of tax, as for Year 3.** This is the answer. All prior periods presented are reclassified the same way.",
       "followups": [
         "Does Year 2 net income change after the reclassification?",
         "What if the sale had been decided after Year 3 ended?",
         "What if the division were only held for sale in Year 3?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00064.mcq-concept.v1",
+      "id": "MCQ-FAR-00064.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how discontinued operations affect comparative statements.\n\nDiscontinued operations exist so readers can see what the continuing business earns and project it forward. That only works if every year in the comparison measures continuing operations the same way. If Year 3 excluded the marine division and Year 2 included it, a reader would see a change in continuing income that was really just the division leaving.\n\nThe rule: in the period a component is disposed of or classified as held for sale, its results are reported in discontinued operations for the current period and for every prior period presented.\n\n| Kodiak's Year 2 column | As originally issued | As presented with Year 3 |\n|---|---|---|\n| Marine division's results | In income from continuing operations | In discontinued operations, net of tax |\n| Income from continuing operations | Includes the division | Excludes the division |\n| Net income | Unchanged | Unchanged |\n\nThis is a reclassification, not the correction of an error. The division's results move between sections of the income statement, and Year 2 net income does not change, so retained earnings is untouched. The chapter's Panda Industries example works the same way: once the apparel division is reported in discontinued operations, its earlier results are reclassified there too. See [Criteria Met After Year-End](/far/financial-statement-presentation/income-statement#criteria-met-after-year-end).",
+      "text": "Discontinued operations let readers see what the continuing business earns. That works only if every year measures continuing operations the same way.\n\nSo when a component is disposed of or classified as held for sale, its results go to discontinued operations for the current period and every prior period presented.\n\nThis is a reclassification, not an error correction. Kodiak's Year 2 results move within the income statement, but net income and retained earnings stay the same. See [Criteria Met After Year-End](/far/financial-statement-presentation/income-statement#criteria-met-after-year-end).",
       "followups": [
         "Does the reclassification change Year 2 income tax expense?",
         "How is the Year 3 gain or loss on the sale reported?",
         "What qualifies the marine division as a discontinued operation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-00064.mcq-explain-choices": 1,
-    "MCQ-FAR-00064.mcq-concept": 1,
+    "MCQ-FAR-00064.mcq-explain-choices": 2,
+    "MCQ-FAR-00064.mcq-concept": 2,
     "MCQ-FAR-00064.mcq-remember": 1
   }
 }

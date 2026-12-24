@@ -3,16 +3,16 @@
   "hash": "533bedc3452f",
   "answers": [
     {
-      "id": "MCQ-FAR-01256.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-01256.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $138,000. Under the bonus method, a payment to a withdrawing partner above its capital balance is a bonus charged to the remaining partners in their relative profit-and-loss ratio.\n\n**$138,000.** This is the answer. Grizzly receives $76,000 for a $60,000 capital balance, a $16,000 bonus. Bear and Polar share profits 20:60, or 1:3 between them, so Polar bears $12,000 and Bear $4,000. Polar's capital falls from $150,000 to $138,000.\n\n**$140,000.** This charges the bonus in the ratio of the remaining capital balances: Polar's $150,000 is 62.5% of the $240,000 that stays, so Polar bears $10,000. Capital balances do not govern how a bonus is shared; the profit-and-loss ratio does.\n\n**$140,400.** This uses Polar's 60% from the original three-way ratio, charging Polar $9,600. But Grizzly's 20% does not bear part of its own bonus. Between the two remaining partners the ratio is 20:60, so Polar's share is 60 ÷ 80 = 75%.\n\n**$198,000.** This is the goodwill method. The $16,000 premium is Grizzly's 20% of an implied $80,000 of goodwill, and Polar would be credited with 60% of it, $48,000. The partners use the bonus method, which records no goodwill and reduces the remaining partners' capital instead.\n\n| Ratio used | Polar's share of the $16,000 | Polar's capital |\n|---|---:|---:|\n| Relative profit-and-loss ratio, 75% | $12,000 | $138,000 |\n| Capital balances, 62.5% | 10,000 | 140,000 |\n| Original ratio, 60% | 9,600 | 140,400 |",
+      "text": "The answer is $138,000. Grizzly is paid more than its $60,000 capital, and the remaining partners bear that bonus in their relative ratio, 20:60.\n\n**$138,000.** This is the answer. The bonus is $76,000 - $60,000 = $16,000, and Polar bears three-fourths, $12,000.\n\n**$140,000.** This shares the bonus by capital balances, charging Polar 62.5%. A bonus follows the profit-and-loss ratio.\n\n**$140,400.** This charges Polar its original 60%. Only Bear and Polar bear the bonus, so Polar's share is 75%.\n\n**$198,000.** This is the goodwill method, which raises Polar's capital. The partners use the bonus method.",
       "followups": [
         "What if Grizzly accepted only $50,000 for its interest?",
         "How would the goodwill method record this withdrawal?",
         "What if Polar bought Grizzly's interest personally?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-01256.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01256.mcq-explain-choices": 1,
+    "MCQ-FAR-01256.mcq-explain-choices": 2,
     "MCQ-FAR-01256.mcq-concept": 1,
     "MCQ-FAR-01256.mcq-steps": 1
   }

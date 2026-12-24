@@ -805,9 +805,9 @@
       "hash": "3c657c921574",
       "answers": [
         {
-          "id": "aud-information-technology-controls.it-operations-controls.card-plain.v1",
+          "id": "aud-information-technology-controls.it-operations-controls.card-plain.v2",
           "preset": "card-plain",
-          "text": "A bakery that opens at six depends on things nobody sees: the ovens come on at four, an alarm sounds if one stays cold, a second copy of the recipes is kept elsewhere, and breakdowns are repaired instead of forgotten.\n\nA company's systems need the same steady care. Jobs that move data overnight must start on time and in the right order. Somebody must be told when one fails. A spare copy of the data must exist, and someone must have tried restoring it. And each problem must be followed until it is solved. None of this decides who gets in or what a program calculates. It keeps the work flowing.",
+          "text": "These controls keep computer work running reliably. Overnight jobs must run on time and in order, someone must hear when one fails, data must be backed up with restores actually tested, and problems must be followed until fixed.\n\nThey do not control who gets access or what programs calculate.",
           "followups": [
             "Why does the order of batch jobs matter?",
             "How often should backups be tested?",
@@ -842,7 +842,7 @@
         }
       ],
       "versions": {
-        "aud-information-technology-controls.it-operations-controls.card-plain": 1,
+        "aud-information-technology-controls.it-operations-controls.card-plain": 2,
         "aud-information-technology-controls.it-operations-controls.card-example": 1,
         "aud-information-technology-controls.it-operations-controls.card-matters": 1
       }
@@ -1181,9 +1181,9 @@
       "hash": "27ab5881fec8",
       "answers": [
         {
-          "id": "aud-information-technology-controls.one-test-of-automated-control.card-plain.v1",
+          "id": "aud-information-technology-controls.one-test-of-automated-control.card-plain.v2",
           "preset": "card-plain",
-          "text": "A vending machine that gives the right change today will give it tomorrow, provided nobody has opened it in between. A cashier who gave the right change once might be tired tomorrow. So you could check the machine once, but you would want to watch the cashier on several days.\n\nA program is the vending machine. One test can speak for a whole year, but the locked door is what makes that true. General IT controls are the lock: they show that nobody changed the program or found a way around it. If the lock is broken, the single test speaks only for the day it was done.",
+          "text": "A program does the same thing every time unless someone changes it or gets around it. General IT controls show that neither happened, so one test can cover the whole year.\n\nIf those controls are weak, the one test proves only what happened that day.",
           "followups": [
             "How does the auditor show the program was unchanged?",
             "What counts as bypassing a control?",
@@ -1218,7 +1218,7 @@
         }
       ],
       "versions": {
-        "aud-information-technology-controls.one-test-of-automated-control.card-plain": 1,
+        "aud-information-technology-controls.one-test-of-automated-control.card-plain": 2,
         "aud-information-technology-controls.one-test-of-automated-control.card-example": 1,
         "aud-information-technology-controls.one-test-of-automated-control.card-matters": 1
       }
@@ -1487,9 +1487,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-information-technology-controls.pervasive-itgc-weakness.card-matters.v1",
+          "id": "aud-information-technology-controls.pervasive-itgc-weakness.card-matters.v2",
           "preset": "card-matters",
-          "text": "The tempting response is to patch one spot: retest the invoice match, find it working, and move on. Every other automatic check in the system keeps its place in the audit plan without having earned it, and so do the reports the auditor pulls from it.\n\nSay the aging report had been altered to show old balances as recent. The allowance built on it is too small, the auditor's test of the allowance uses the same report, and both agree. The bank relying on those receivables is the one who finds out. The word \"pervasive\" is there to keep the auditor from stopping at the first control checked.",
+          "text": "Retesting only one control, say the invoice match, is not enough. Every automated check and system report depends on the same weak change controls. If an altered aging report makes old balances look recent, the allowance is too small and the auditor's test, using that report, agrees with it.",
           "followups": [
             "Which other general IT controls have this effect?",
             "What does moving to a substantive approach involve?",
@@ -1502,7 +1502,7 @@
       "versions": {
         "aud-information-technology-controls.pervasive-itgc-weakness.card-plain": 1,
         "aud-information-technology-controls.pervasive-itgc-weakness.card-example": 1,
-        "aud-information-technology-controls.pervasive-itgc-weakness.card-matters": 1
+        "aud-information-technology-controls.pervasive-itgc-weakness.card-matters": 2
       }
     },
     {
@@ -1534,9 +1534,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-information-technology-controls.itgc-effect-on-approach.card-matters.v1",
+          "id": "aud-information-technology-controls.itgc-effect-on-approach.card-matters.v2",
           "preset": "card-matters",
-          "text": "Reducing direct tests is a trade: the auditor gives up some checking in return for controls that can be trusted. If the controls over IT turn out to be weak and the plan is not changed, the auditor has made half the trade. Few transactions were tested, and nothing stands in for the rest, so a pricing error across thousands of invoices can pass into revenue unseen.\n\nTiming matters as well. An auditor who looks at IT controls in the fall can plan the extra work. One who learns of the problem in January has to do it with the deadline close, while the lenders wait for the statements.",
+          "text": "Relying on automated controls lets the auditor test fewer transactions. If the underlying IT controls are weak and the plan does not change, nothing covers the gap, and a pricing error across thousands of invoices could go unnoticed. Testing IT controls early also leaves time to plan extra work before the deadline.",
           "followups": [
             "How does this affect assessed control risk?",
             "When is a substantive approach alone not enough?",
@@ -1549,7 +1549,7 @@
       "versions": {
         "aud-information-technology-controls.itgc-effect-on-approach.card-plain": 1,
         "aud-information-technology-controls.itgc-effect-on-approach.card-example": 1,
-        "aud-information-technology-controls.itgc-effect-on-approach.card-matters": 1
+        "aud-information-technology-controls.itgc-effect-on-approach.card-matters": 2
       }
     },
     {

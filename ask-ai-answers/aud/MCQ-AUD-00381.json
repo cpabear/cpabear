@@ -3,33 +3,33 @@
   "hash": "2e21d345cad2",
   "answers": [
     {
-      "id": "MCQ-AUD-00381.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00381.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is completeness. Deliveries missing from the receiving system are missing from the report Grizzly uses to accrue payables, so liabilities for goods already received can go unrecorded.\n\n**Completeness.** This is the answer. Grizzly owes vendors for the goods its dock workers accepted, but until the receiving clerk enters those deliveries, sometimes weeks later, they are not on the received-not-invoiced report. The month-end accrual built from that report leaves them out, so accounts payable is understated at month-end and, if it happens near December 31, at year-end. The same gap leaves the received goods out of the records, so inventory is understated too.\n\n**Existence.** Existence is at risk when recorded payables may not be real, such as a payable recorded for goods that never arrived. Here the problem runs the other way: real receipts that are not recorded at all.\n\n**Rights and obligations.** Grizzly accepted the goods, so it owes the vendors, and the liabilities are genuinely its obligations. The weakness is not about whose obligations they are but whether they are recorded.\n\n**Accuracy, valuation, and allocation.** The amounts of the payables that are recorded are not in question. The weakness affects whether some liabilities appear at all.\n\nThe weakness also undermines a report the auditor might use. A search for unrecorded liabilities based on the received-not-invoiced report would miss exactly these items, so the auditor would rely instead on payments after year-end and vendor statements.",
+      "text": "The answer is completeness. Unrecorded deliveries are missing from the accrual report, so liabilities for goods received go unrecorded.\n\n**Completeness.** This is the answer. Grizzly owes for the goods, but until they are entered, the accrual leaves them out and payables are understated.\n\n**Existence.** Existence concerns recorded payables that may not be real. Here, real ones are missing.\n\n**Rights and obligations.** Grizzly accepted the goods, so the debts are its own. The problem is that they are not recorded.\n\n**Accuracy, valuation, and allocation.** This concerns the amounts of recorded items. The weakness affects whether liabilities appear at all.",
       "followups": [
         "What control would fix the dock workers' unrecorded receipts?",
         "How else can the auditor search for unrecorded liabilities?",
         "Which assertion is at risk if goods are bought without authorization?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00381.mcq-concept.v1",
+      "id": "MCQ-AUD-00381.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the what-could-go-wrong analysis, which ties a step in a process to an assertion.\n\nAt each step, the auditor asks what could go wrong that would misstate the financial statements. A misstatement can arise only where data is created, changed, moved, or summarized, so those points are where the auditor looks. The chapter's analysis of Grizzly's purchasing process pairs each step with the assertion it threatens:\n\n| Step | What could go wrong | Assertion |\n|---|---|---|\n| Requisition | Goods are bought without authorization | Occurrence |\n| Receiving | Goods are received but never recorded | Completeness |\n| Three-way match | An invoice is paid for goods not received, at the wrong price, or twice | Occurrence, accuracy |\n| Posting | A purchase is coded to the wrong account or period | Classification, cutoff |\n| Month-end | Goods received but not invoiced are not accrued | Completeness |\n\nThe stem combines the receiving and month-end rows. Deliveries accepted while the clerk is away do not reach the receiving system, so they are missing from the received-not-invoiced report, and the accrual built from that report is short. Liabilities that exist go unrecorded, which is a completeness problem.\n\nEach WCGW also affects the data the entity produces. Here the report itself is incomplete, so the auditor cannot rely on it for a search for unrecorded liabilities and turns to payments after year-end and vendor statements instead. See [What Could Go Wrong](/aud/internal-control/business-processes-and-walkthroughs#what-could-go-wrong).",
+      "text": "At each step where data is created, changed, moved, or summarized, the auditor asks what could go wrong that would misstate the statements, and links it to an assertion.\n\nHere, goods are received but not recorded, so the month-end report and accrual are short. That is completeness. The report is also unreliable for finding unrecorded liabilities, so the auditor looks to payments after year-end and vendor statements. See [What Could Go Wrong](/aud/internal-control/business-processes-and-walkthroughs#what-could-go-wrong).",
       "followups": [
         "How does the WCGW link to information produced by the entity?",
         "Why does inventory end up understated too?",
         "What makes a report reliable enough to use as evidence?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00381.mcq-explain-choices": 1,
-    "MCQ-AUD-00381.mcq-concept": 1,
+    "MCQ-AUD-00381.mcq-explain-choices": 2,
+    "MCQ-AUD-00381.mcq-concept": 2,
     "MCQ-AUD-00381.mcq-remember": 1
   }
 }

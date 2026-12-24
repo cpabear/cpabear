@@ -3,33 +3,33 @@
   "hash": "f48bc1c22aa6",
   "answers": [
     {
-      "id": "MCQ-FAR-01091.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-01091.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to disclose the claim and range, with no accrual. A loss contingency is accrued only when a loss is probable and can be reasonably estimated; a loss that is only reasonably possible is disclosed, not accrued.\n\n**Accrue $100,000 and disclose the rest.** This is the treatment for a probable loss whose range has no best estimate: accrue the low end of the range and disclose the possible additional loss. Panda's counsel judges the loss only reasonably possible, so the first condition for accrual is not met.\n\n**Accrue $300,000, the midpoint.** IFRS uses the midpoint when every amount in a range is equally likely. U.S. GAAP does not: even for a probable loss it accrues the low end of such a range. And this loss is not probable, so nothing is accrued.\n\n**Make no accrual and no disclosure.** This is the usual treatment for a remote loss. A reasonably possible loss is more likely than remote, so the notes must describe it.\n\n**Disclose the claim and range, with no accrual.** This is the answer. Panda reports no liability and no loss. Its notes describe the lawsuit and give the $100,000 to $500,000 estimate of possible loss, just as Bear's Note 6 describes the $300,000 lawsuit from its former distributor and says Bear has accrued no liability.\n\n| Likelihood | Accrue? | Disclose? |\n|---|---|---|\n| Probable and estimable | Yes | Yes |\n| Reasonably possible | No | Yes |\n| Remote | No | Usually no |",
+      "text": "The answer is to disclose the claim and range, with no accrual. A loss is accrued only if it is probable and can be reasonably estimated. This one is reasonably possible, which calls for disclosure alone.\n\n**Accrue $100,000 and disclose the rest.** This accrues the low end of the range. That is right for a probable loss with no best estimate, but this loss is not probable.\n\n**Accrue $300,000, the midpoint.** This borrows the IFRS midpoint for equally likely amounts. For a probable loss, U.S. GAAP would use the low end, and this loss is not probable.\n\n**Make no accrual and no disclosure.** This is the treatment for a remote loss. A reasonably possible loss must be disclosed.\n\n**Disclose the claim and range, with no accrual.** This is the answer. A note describes the lawsuit and gives the $100,000 to $500,000 range.",
       "followups": [
         "What if counsel later judges the loss probable?",
         "Why is there a contingencies caption with no amount?",
         "What if a $250,000 loss were probable?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-01091.mcq-concept.v1",
+      "id": "MCQ-FAR-01091.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests how a loss contingency reaches the financial statements through the notes. A lawsuit that might cost the company money is a loss contingency. Whether it becomes a liability on the balance sheet depends on how likely the loss is and whether it can be estimated. When it is not recorded, the notes still tell readers about it.\n\nThe rule under U.S. GAAP:\n\n- **Probable and reasonably estimable:** accrue a loss and a liability, and disclose it. If only a range can be estimated and no amount in it is a better estimate, accrue the low end.\n- **Reasonably possible:** do not accrue; disclose the nature of the contingency and an estimate of the possible loss or range, or say that no estimate can be made.\n- **Remote:** generally neither accrue nor disclose.\n\nApplied to Panda: counsel believes the loss is reasonably possible but not probable, so there is no accrual. Panda discloses the lawsuit and the $100,000 to $500,000 range in a note. The balance sheet may carry a commitments and contingencies caption with no amount, pointing to that note.\n\nBear's Note 6 is the same case: a $300,000 lawsuit, a loss that is reasonably possible but not probable, and no liability accrued. See [Selected Notes](/far/financial-statement-presentation/sample-financial-statements#selected-notes).",
+      "text": "A lawsuit is a loss contingency. Its treatment depends on how likely the loss is:\n\n- **Probable and estimable:** accrue and disclose. If no amount in a range is best, accrue the low end.\n- **Reasonably possible:** disclose the nature and the estimated loss or range (or say none can be made). No accrual.\n- **Remote:** generally nothing.\n\nPanda's counsel says reasonably possible, so it discloses the $100,000 to $500,000 range only. See [Selected Notes](/far/financial-statement-presentation/sample-financial-statements#selected-notes).",
       "followups": [
         "What does the commitments and contingencies caption mean?",
         "How is a probable loss with a range accrued?",
         "What other notes does Bear's set include?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-01091.mcq-explain-choices": 1,
-    "MCQ-FAR-01091.mcq-concept": 1,
+    "MCQ-FAR-01091.mcq-explain-choices": 2,
+    "MCQ-FAR-01091.mcq-concept": 2,
     "MCQ-FAR-01091.mcq-remember": 1
   }
 }

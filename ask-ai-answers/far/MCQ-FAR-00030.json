@@ -3,33 +3,33 @@
   "hash": "12959c1efa9c",
   "answers": [
     {
-      "id": "MCQ-FAR-00030.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00030.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"The conditions, the plans, and a statement of substantial doubt.\" Kodiak's planned offering cannot alleviate the doubt, because it is not probable of being effectively implemented.\n\n**The conditions, the plans, and a statement of substantial doubt.** This is the answer. The $5,000,000 offering would cover the $4,000,000 of maturing debt if it happened. But plans count only if it is probable both that they will be effectively implemented and that they will mitigate the conditions. With no board approval and no committed investors, the first test fails, so the notes must state that substantial doubt exists, along with the principal conditions, management's evaluation of them, and its plans.\n\n**The conditions and the plans, with no statement of substantial doubt.** This is the disclosure when management's plans alleviate the doubt. Kodiak's plans would solve the problem only if they happen, and they are not probable of being effectively implemented.\n\n**A statement that Kodiak has adopted the liquidation basis of accounting.** Substantial doubt does not change the basis of accounting. The statements stay on the going concern basis unless liquidation becomes imminent.\n\n**Nothing, because the planned offering would cover the maturing debt.** Disclosure is required whenever conditions raise substantial doubt. And because the offering is not probable of being implemented, it cannot be counted in deciding whether the doubt is alleviated.\n\nThe size of the offering is the bait in this question: a plan large enough to repay the debt still counts for nothing until it is probable of happening.",
+      "text": "The answer is \"The conditions, the plans, and a statement of substantial doubt.\" A plan relieves doubt only if it is probable to be carried out. This offering is not.\n\n**The conditions, the plans, and a statement of substantial doubt.** This is the answer. The board has not approved the offering and no investor is committed. The notes also give management's evaluation.\n\n**The conditions and the plans, with no statement of substantial doubt.** This applies only when the plans relieve the doubt, and these cannot.\n\n**A statement that Kodiak has adopted the liquidation basis of accounting.** Doubt alone does not change the basis. That happens only when liquidation is imminent.\n\n**Nothing, because the planned offering would cover the maturing debt.** The $5,000,000 would cover the $4,000,000, but an offering that is not probable cannot be counted.",
       "followups": [
         "What if the board had approved the offering before issuance?",
         "When would Kodiak switch to the liquidation basis?",
         "What does probable mean in the going concern evaluation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00030.mcq-concept.v1",
+      "id": "MCQ-FAR-00030.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests when management's plans can alleviate substantial doubt about going concern.\n\nUnder ASC 205-40, plans count only if two things are both probable:\n\n1. **Implementation:** the plans will be effectively implemented within one year after the statements are issued (or available to be issued).\n2. **Mitigation:** once implemented, they will mitigate the conditions that raise the doubt.\n\nGenerally, a plan must have been approved before the statements are issued to be considered probable of being implemented. A hoped-for stock offering with no approval and no committed investors does not count.\n\nKodiak's plan would pass the second test if it happened, since $5,000,000 would cover the $4,000,000 of debt. It fails the first: the board has not approved the offering, and no investor has committed to buy the shares. So the doubt is not alleviated. The notes describe the principal conditions, management's evaluation of them, and its plans, and they state that there is substantial doubt about Kodiak's ability to continue as a going concern.\n\nOne thing does not change: the basis of accounting. Kodiak still prepares its statements on the going concern basis, and would switch to the liquidation basis only if liquidation became imminent. See [Evaluating Substantial Doubt](/far/introduction-and-conceptual-framework/conceptual-framework#evaluating-substantial-doubt).",
+      "text": "Under ASC 205-40, management's plans alleviate substantial doubt only if both are probable:\n\n1. **Implementation:** they will be effectively carried out within one year after the statements are issued (or available to be issued).\n2. **Mitigation:** once carried out, they will mitigate the conditions.\n\nGenerally, a plan must be approved before issuance to be probable. Kodiak's $5,000,000 offering would cover the $4,000,000 debt, but it has no approval and no committed investors. So the doubt remains and must be stated.\n\nKodiak keeps the going concern basis unless liquidation is imminent.\n\nSee [Evaluating Substantial Doubt](/far/introduction-and-conceptual-framework/conceptual-framework#evaluating-substantial-doubt).",
       "followups": [
         "How would the notes differ if the plans alleviated the doubt?",
         "Could a refinancing plan alleviate the doubt instead?",
         "Must management evaluate going concern every quarter?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-00030.mcq-explain-choices": 1,
-    "MCQ-FAR-00030.mcq-concept": 1,
+    "MCQ-FAR-00030.mcq-explain-choices": 2,
+    "MCQ-FAR-00030.mcq-concept": 2,
     "MCQ-FAR-00030.mcq-remember": 1
   }
 }

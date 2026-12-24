@@ -3,33 +3,33 @@
   "hash": "b01fdd5c798e",
   "answers": [
     {
-      "id": "MCQ-AUD-00362.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00362.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is its completeness, accuracy, and validity. SAS 145 defines information-processing controls as controls that directly address risks to the integrity of information, and it spells integrity out as those three qualities.\n\n**Confidentiality, integrity, and availability.** These are the objectives of information security, often called the CIA triad. They ask whether systems and data are protected. The word \"integrity\" appears in both lists, which makes this choice tempting, but the triad describes security, not the qualities of the financial data that process controls protect.\n\n**Completeness, accuracy, and validity.** This is the answer. Bear's two controls show two of the three at work. The edit check that rejects orders with no valid customer number protects validity, since only orders for real customers get in. The clerk's daily comparison of shipping documents with the invoices the ERP created protects completeness, since a shipment with no invoice would surface.\n\n**Existence, rights and obligations, and valuation.** These are assertions about account balances. Information-processing controls help address risks of material misstatement at the assertion level, but the definition describes the integrity of the information itself, not management's claims about balances.\n\n**Relevance, faithful representation, and comparability.** These are qualitative characteristics of useful financial information in the FASB's conceptual framework. They describe what makes financial reporting useful to its readers, not the auditing standards' description of information integrity.",
+      "text": "The answer is its completeness, accuracy, and validity. SAS 145 spells out integrity of information with those three qualities.\n\n**Confidentiality, integrity, and availability.** These are information security objectives, the CIA triad. They concern protecting systems, not this definition.\n\n**Completeness, accuracy, and validity.** This is the answer. The edit check protects validity, and the shipping-to-invoice comparison protects completeness.\n\n**Existence, rights and obligations, and valuation.** These are assertions about account balances, not the integrity of information.\n\n**Relevance, faithful representation, and comparability.** These are FASB qualities of useful financial information, from a different framework.",
       "followups": [
         "Which control would protect the accuracy of Bear's invoices?",
         "How do these controls connect to the assertions?",
         "How is integrity of information different from the assertions?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00362.mcq-concept.v1",
+      "id": "MCQ-AUD-00362.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the definition at the center of transaction-level controls.\n\nIn plain terms, a process control makes sure the data flowing through a process are all there, are right, and are real. AU-C 315, as revised by SAS 145, puts it precisely: information-processing controls are controls in IT applications or manual processes that directly address risks to the integrity of information, meaning its **completeness**, **accuracy**, and **validity**.\n\n- **Completeness:** every transaction that happened is captured, such as every shipment being billed.\n- **Accuracy:** each transaction is recorded at the right amount and with the right details.\n- **Validity:** each recorded transaction is genuine, such as an order from an actual customer.\n\nBear's two controls fit the definition. The edit check rejects orders with no valid customer number, so it protects validity. The clerk's comparison of each day's shipping documents with the invoices the ERP created catches shipments that were never billed, so it protects completeness.\n\nThe other choices are real sets of three from other frameworks: the CIA triad of information security, three of the assertions about account balances, and three of the FASB's qualitative characteristics. Each is sound in its own place, but the auditing standards define the integrity of information as its completeness, accuracy, and validity.",
+      "text": "Information-processing controls are controls in IT applications or manual processes that directly address risks to the integrity of information. Integrity means:\n\n- **Completeness:** every transaction that happened is captured.\n- **Accuracy:** each is recorded at the right amount with the right details.\n- **Validity:** each recorded transaction is genuine.\n\nSimply put, the data are all there, right, and real. Bear's edit check keeps out orders from invalid customers, and the clerk's comparison finds shipments never billed.",
       "followups": [
         "Can one control protect more than one of the three?",
         "How do entity-level controls differ from these?",
         "Are information-processing controls always automated?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00362.mcq-explain-choices": 1,
-    "MCQ-AUD-00362.mcq-concept": 1,
+    "MCQ-AUD-00362.mcq-explain-choices": 2,
+    "MCQ-AUD-00362.mcq-concept": 2,
     "MCQ-AUD-00362.mcq-remember": 1
   }
 }

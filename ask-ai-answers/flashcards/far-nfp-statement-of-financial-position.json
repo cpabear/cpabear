@@ -206,9 +206,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-nfp-statement-of-financial-position.condition-met-entry.card-steps.v1",
+          "id": "far-nfp-statement-of-financial-position.condition-met-entry.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Clear the advance.** The $40,000 can no longer be demanded back, so debit Refundable Advance for $40,000.\n2. **Record what the donor still owes:** $90,000 - $40,000 = **$50,000** of grants receivable.\n3. **Recognize the whole promise:** $40,000 + $50,000 = **$90,000** of contribution revenue.\n4. **Choose the class.** The grant is for operations, so it has no purpose restriction. The rest is due next month, and as long as that is in the same year, no time restriction applies either.\n\nThe usual slip is to recognize only the $40,000 already received, or only the $50,000 still to come. The condition applied to the full grant, so all of it becomes revenue when the condition is met.",
+          "text": "1. **Clear the advance:** debit refundable advance $40,000.\n2. **Record the receivable:** $90,000 - $40,000 = **$50,000**.\n3. **Recognize revenue:** $40,000 + $50,000 = **$90,000**.\n4. **Choose the class:** an operating grant has no purpose restriction. The rest is due next month, and if that is in the same year, there is no time restriction either.\n\nDo not record just the cash received or just the amount still due.",
           "followups": [
             "What if the rest were due the following year?",
             "What entry is made when the $50,000 arrives?",
@@ -232,7 +232,7 @@
       ],
       "versions": {
         "far-nfp-statement-of-financial-position.condition-met-entry.card-plain": 1,
-        "far-nfp-statement-of-financial-position.condition-met-entry.card-steps": 1,
+        "far-nfp-statement-of-financial-position.condition-met-entry.card-steps": 2,
         "far-nfp-statement-of-financial-position.condition-met-entry.card-matters": 1
       }
     },

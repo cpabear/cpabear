@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00892.mcq-concept.v1",
+      "id": "MCQ-FAR-00892.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests accrued interest, the most common accrued expense.\n\nInterest builds up with the passage of time, whether or not a payment is due. So at the balance sheet date, a borrower records the interest for the time that has passed since the note was signed or interest was last paid, as interest expense and interest payable. The lender records the mirror image, interest receivable and interest income.\n\nThe amount is the principal times the annual rate times the fraction of a year that has passed: principal × annual rate × months outstanding / 12. The rate on a note is an annual rate, so always multiply by the fraction of the year. Count the months from the date the note was signed, or from the last interest payment, to the balance sheet date. Interest for months after year-end belongs to the next period, even though it is paid in the same check.\n\nFor Grizzly, the note was signed September 1, and no interest has been paid. September, October, November, and December make four months: $120,000 × 8% × 4/12 = $3,200. The rest of the $9,600 annual payment, $6,400, is Year 2 expense. The prime rate plays no part, because the note carries its own stated rate. See [Interest on a Note](/far/accounting-basics/adjusting-journal-entries#interest-on-a-note).",
+      "text": "Interest builds up with time, even if no payment is due. At the balance sheet date, the borrower records interest expense and interest payable:\n\nprincipal × annual rate × months outstanding / 12\n\nCount from the signing date or the last interest payment. Use the note's stated rate (8%), not the prime rate. Here that is $3,200; later months belong to Year 2.\n\nSee [Interest on a Note](/far/accounting-basics/adjusting-journal-entries#interest-on-a-note).",
       "followups": [
         "What happens to interest payable when Grizzly pays in August?",
         "How would the bank record its side at year-end?",
         "What happens if Grizzly never records this accrual?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00892.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00892.mcq-explain-choices": 1,
-    "MCQ-FAR-00892.mcq-concept": 1,
+    "MCQ-FAR-00892.mcq-concept": 2,
     "MCQ-FAR-00892.mcq-steps": 1
   }
 }

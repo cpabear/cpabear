@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00108.mcq-concept.v1",
+      "id": "MCQ-BAR-00108.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the mechanics of activity-based costing: one rate per activity pool, applied to each product's use of that pool's driver, and the chapter's treatment of facility-level costs.\n\nThe chapter's steps are to identify the activities, assign overhead to each activity pool, select a cost driver for each pool, compute an activity rate, and allocate to products by their use of each driver.\n\nActivity rate = Activity cost pool ÷ Total driver volume\n\n| Pool | Rate | Product Z uses | Assigned |\n|---|---|---:|---:|\n| Machine setups (batch-level) | $120,000 ÷ 400 = $300 per setup | 50 setups | $15,000 |\n| Product engineering (product-sustaining) | $60,000 ÷ 150 = $400 per change order | 30 orders | 12,000 |\n| Plant management (facility-level) | No driver | | 0 |\n| Total | | | $27,000 |\n\nPlant management supports the whole plant. Nothing a product does makes it larger or smaller, so any allocation, by setups, by thirds, or by anything else, would be arbitrary. The chapter notes that many ABC systems leave facility-level costs unallocated for that reason, and Grizzly does.\n\nEach wrong choice either splits a cost that has a real driver or adds an arbitrary share of the $90,000. See [Activity-Based Costing (ABC)](/bar/business-analysis-historical/activity-based-and-variable-costing#activity-based-costing-abc).",
+      "text": "Activity-based costing puts overhead into activity pools and picks a cost driver for each. Activity rate = activity cost pool ÷ total driver volume. A product is charged its use of each driver times that rate.\n\nFacility-level costs, such as plant management, support the whole plant. No product makes them larger or smaller, so any allocation would be arbitrary. Many ABC systems leave them unallocated, as Grizzly does. So Product Z is charged only for its setups and change orders.\n\nSee [Activity-Based Costing (ABC)](/bar/business-analysis-historical/activity-based-and-variable-costing#activity-based-costing-abc).",
       "followups": [
         "Why is product engineering a product-sustaining activity?",
         "What if Grizzly allocated plant management on machine hours?",
         "How would a single plantwide rate treat these pools?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00108.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00108.mcq-explain-choices": 1,
-    "MCQ-BAR-00108.mcq-concept": 1,
+    "MCQ-BAR-00108.mcq-concept": 2,
     "MCQ-BAR-00108.mcq-steps": 1
   }
 }

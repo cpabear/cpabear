@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00299.mcq-concept.v1",
+      "id": "MCQ-FAR-00299.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the implementation costs of a cloud computing arrangement that is a service contract.\n\nThe idea: Polar has not bought software. It pays a vendor to use software the vendor hosts, so there is no software asset, and the hosting fees are a service expense. But getting the hosted software to work for Polar takes real setup work, which benefits the whole term of the arrangement. Under ASU 2018-15, Polar treats those implementation costs the way it would treat the costs of internal-use software, stage by stage:\n\n| Stage | Polar's cost | Treatment |\n|---|---|---|\n| Preliminary project (evaluating vendors) | $15,000 | Expense |\n| Application development (configuration, integration, testing) | $60,000 + $18,000 | Capitalize |\n| Post-implementation and operation (training) | $9,000 | Expense |\n\nThe $36,000 of hosting fees is outside the stage model: it is the service itself, expensed as received.\n\nSo Polar capitalizes $78,000. The capitalized costs are not an intangible asset. They go in the same balance sheet line as prepaid hosting fees and are amortized on a straight-line basis over the term, $78,000 ÷ 3 = $26,000 a year, in the same income statement line as the hosting fees. See [Cloud Computing Arrangements](/far/assets/intangible-assets#cloud-computing-arrangements).",
+      "text": "Polar has not bought software, so there is no software asset, and hosting fees are a service expense. Under ASU 2018-15, though, implementation costs are treated stage by stage, like internal-use software:\n\n| Stage | Polar's cost | Treatment |\n|---|---|---|\n| Preliminary project (evaluating vendors) | $15,000 | Expense |\n| Application development (configuration, integration, testing) | $60,000 + $18,000 | Capitalize |\n| Post-implementation and operation (training) | $9,000 | Expense |\n\nSo Polar capitalizes $78,000. It is not an intangible asset. It sits in the same balance sheet line as prepaid hosting fees and is amortized straight-line over the three-year term, in the same income statement line as the fees.\n\nSee [Cloud Computing Arrangements](/far/assets/intangible-assets#cloud-computing-arrangements).",
       "followups": [
         "When does amortization of the $78,000 start?",
         "How are these payments classified for cash flows?",
         "Would maintenance costs be capitalized here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00299.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00299.mcq-explain-choices": 1,
-    "MCQ-FAR-00299.mcq-concept": 1,
+    "MCQ-FAR-00299.mcq-concept": 2,
     "MCQ-FAR-00299.mcq-steps": 1
   }
 }

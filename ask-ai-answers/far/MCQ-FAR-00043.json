@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00043.mcq-concept.v1",
+      "id": "MCQ-FAR-00043.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests expense recognition (matching): expenses are recognized in the same period as the revenues they help generate. None of Panda's three costs is tied to particular sales, so the approach depends on how long each provides benefit:\n\n| Cost | Approach | Year 2 expense |\n|---|---|---:|\n| Rent paid in advance for three years | Systematic and rational allocation | $9,000 |\n| Equipment with a five-year life | Systematic and rational allocation (depreciation) | 5,000 |\n| Trade show booth | Immediate recognition | 8,000 |\n| Total | | $22,000 |\n\nRent and depreciation benefit several periods, so each is spread over the time it covers. The rent is $36,000 × 9/36 = $9,000 for April through December, leaving $27,000 of prepaid rent. Depreciation is $50,000 / 5 × 6/12 = $5,000 for July through December. The booth served only the September show, so it has no future benefit and is expensed at once.\n\nThis is the accrual basis at work: when cash is paid does not decide the expense. Panda paid $36,000 for rent and $50,000 for equipment in Year 2, but only $9,000 + $5,000 = $14,000 of those costs belongs to Year 2. See [Expense Recognition (Matching)](/far/introduction-and-conceptual-framework/conceptual-framework#expense-recognition-matching).",
+      "text": "Matching puts expenses in the period that benefits. None of these costs ties to particular sales, so it depends on how long each helps:\n\n| Cost | Approach | Year 2 expense |\n|---|---|---:|\n| Three years of rent in advance | Systematic allocation | $9,000 |\n| Equipment, five-year life | Depreciation | 5,000 |\n| Trade show booth | Immediate recognition | 8,000 |\n| Total | | $22,000 |\n\nCash paid does not decide the expense.\n\nSee [Expense Recognition (Matching)](/far/introduction-and-conceptual-framework/conceptual-framework#expense-recognition-matching).",
       "followups": [
         "How much rent expense will Panda record in Year 3?",
         "What if the equipment had a residual value?",
         "Which costs are matched by direct association?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00043.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00043.mcq-explain-choices": 1,
-    "MCQ-FAR-00043.mcq-concept": 1,
+    "MCQ-FAR-00043.mcq-concept": 2,
     "MCQ-FAR-00043.mcq-steps": 1
   }
 }

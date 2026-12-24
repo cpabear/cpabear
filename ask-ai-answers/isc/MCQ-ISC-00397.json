@@ -3,33 +3,33 @@
   "hash": "17a7becc14df",
   "answers": [
     {
-      "id": "MCQ-ISC-00397.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00397.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to select and tailor controls based on risk, then assess and monitor them. SP 800-53 gives organizations a catalog to draw from and leaves the decisions to them.\n\n**Implement all of the catalog's controls on every one of Kodiak's systems.** The catalog is not a checklist to apply in full. Each organization decides which controls it needs by managing risk, then selects the controls its systems need. Implementing every control everywhere would ignore the risk-based selection the publication describes.\n\n**Assign each control to the job title the catalog names as responsible.** The catalog names no job title. Revision 5 wrote the controls as outcomes and removed references to who carries them out, so that any organization can use them. Kodiak decides for itself who performs each control.\n\n**Select and tailor controls based on risk, then assess and monitor them.** This is the answer. Each organization manages risk through a defined process (NIST's Risk Management Framework, SP 800-37), selects and tailors controls to its systems and risk tolerance, implements them, assesses whether they work, and monitors them over time. This is the full set of organizational responsibilities the publication describes.\n\n**Implement the controls, then ask NIST to certify Kodiak's compliance.** NIST publishes the catalog but does not certify organizations. Assessing whether the controls work is Kodiak's own responsibility, whether it does the assessment itself or engages an assessor.",
+      "text": "The answer is to select and tailor controls based on risk, then assess and monitor them. SP 800-53 is a catalog, and each organization decides what to use.\n\n**Implement all of the catalog's controls on every one of Kodiak's systems.** The catalog is not a checklist to apply in full. Controls are chosen by risk.\n\n**Assign each control to the job title the catalog names as responsible.** The catalog names no job titles. Revision 5 wrote controls as outcomes, and Kodiak decides who performs them.\n\n**Select and tailor controls based on risk, then assess and monitor them.** This is the answer. These are the responsibilities the publication describes.\n\n**Implement the controls, then ask NIST to certify Kodiak's compliance.** NIST publishes the catalog but certifies no one. Assessing the controls is Kodiak's responsibility.",
       "followups": [
         "What is the Risk Management Framework?",
         "How do organization-defined parameters help with tailoring?",
         "Who is in SP 800-53's target audience?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00397.mcq-concept.v1",
+      "id": "MCQ-ISC-00397.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the organizational responsibilities that NIST SP 800-53 describes: what an organization does once it decides to use the catalog.\n\nThe idea: SP 800-53 is a catalog of security and privacy controls built to serve organizations with very different risks. Rather than prescribe one set of controls for all, it puts the decisions in the organization's hands.\n\nThe rule, in the order the chapter gives it:\n\n1. **Manage risk** through a defined process, NIST's Risk Management Framework (SP 800-37).\n2. **Select and tailor** controls to the organization's systems and risk tolerance.\n3. **Implement** them.\n4. **Assess** whether they work.\n5. **Monitor** them over time.\n\nTwo features of Revision 5 support this. It wrote the controls as outcomes without naming who carries them out, so each organization assigns its own people. And it moved the control baselines to a separate publication, SP 800-53B, as starting points that organizations tailor.\n\nKodiak's IT director proposes four approaches. Implementing everything everywhere skips the selection step. Assigning controls to named job titles relies on something Revision 5 removed. Asking NIST for certification misplaces the assessment step, which belongs to Kodiak. Only selecting and tailoring controls based on risk, then assessing and monitoring them, matches the publication. See [NIST SP 800-53](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#nist-sp-800-53).",
+      "text": "SP 800-53 serves organizations with very different risks, so it leaves decisions to each one:\n\n1. Manage risk through a defined process (NIST's Risk Management Framework, SP 800-37).\n2. Select and tailor controls to its systems and risk tolerance.\n3. Implement them.\n4. Assess whether they work.\n5. Monitor them over time.\n\nRevision 5's controls do not say who carries them out, and its baselines sit in SP 800-53B as starting points to tailor. See [NIST SP 800-53](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#nist-sp-800-53).",
       "followups": [
         "What are control baselines, and where are they?",
         "How is the catalog organized into families?",
         "Is SP 800-53 required for Kodiak?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00397.mcq-explain-choices": 1,
-    "MCQ-ISC-00397.mcq-concept": 1,
+    "MCQ-ISC-00397.mcq-explain-choices": 2,
+    "MCQ-ISC-00397.mcq-concept": 2,
     "MCQ-ISC-00397.mcq-remember": 1
   }
 }

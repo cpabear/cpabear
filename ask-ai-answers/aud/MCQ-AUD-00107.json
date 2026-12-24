@@ -3,9 +3,9 @@
   "hash": "e01919ee9641",
   "answers": [
     {
-      "id": "MCQ-AUD-00107.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00107.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is yes; no. Bear is an issuer, and AS 1301 requires its auditor to provide the engagement letter to the audit committee every year. Grizzly is a nonissuer, and AU-C 210 does not require a new letter each year when nothing calls for revising the terms.\n\n**Yes; yes.** The first half is right. The second applies the issuer rule to Grizzly. For a nonissuer, the auditor assesses each year whether the terms need revising. Here nothing has changed and Grizzly understands its terms, so a documented reminder is enough.\n\n**Yes; no.** This is the answer. Bear's audit committee gets the letter annually under AS 1301, even with nothing new. Grizzly's audit can continue under the existing terms, because none of the usual triggers for a new or revised letter is present: no change in management, governance, ownership, business, or framework, and no sign of misunderstanding.\n\n**No; yes.** This reverses the two rules. The annual letter is the PCAOB requirement for issuers, while a nonissuer's recurring audit may continue under the existing terms.\n\n**No; no.** The second half is right, but the first applies the nonissuer rule to Bear. Under AS 1301, an issuer's auditor establishes the terms with the audit committee, records them in an engagement letter, and provides that letter every year, whether or not anything changed.\n\nThe stem's long list of things that did not change is what settles Grizzly's half. It does not affect Bear's, because the issuer rule does not depend on change.",
+      "text": "The answer is yes; no. AS 1301 requires an issuer's auditor to give the audit committee an engagement letter every year. For a nonissuer, AU-C 210 requires no new letter when nothing calls for revising the terms.\n\n**Yes; yes.** This applies the issuer rule to Grizzly. Nothing changed, so a documented reminder of the terms is enough.\n\n**Yes; no.** This is the answer. Bear gets a letter every year. Grizzly has no reason for a new one.\n\n**No; yes.** This reverses the rules: the annual letter is for issuers, and a nonissuer may continue under its existing terms.\n\n**No; no.** This applies the nonissuer rule to Bear. An issuer gets a letter every year, changes or not.",
       "followups": [
         "What changes would call for a new nonissuer letter?",
         "Who agrees to the terms of an issuer audit?",
@@ -15,9 +15,9 @@
       "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00107.mcq-concept.v2",
+      "id": "MCQ-AUD-00107.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests how engagement letters work for continuing clients, and how the issuer and nonissuer rules differ.\n\n**Nonissuers (AU-C 210).** The auditor does not have to issue a new engagement letter every year. Each year, though, it must assess whether circumstances require revising the terms and, if they do not, remind management of the existing ones and document the reminder. A new or revised letter is usually appropriate after:\n\n- a change in senior management or in those charged with governance;\n- a significant change in ownership, or in the nature or size of the business;\n- a change in legal or regulatory requirements, or in the financial reporting framework; or\n- any sign that management misunderstands the objective or scope of the audit.\n\n**Issuers (AS 1301).** The auditor establishes the terms of the engagement with the audit committee, records them in an engagement letter, and provides the letter to the audit committee every year. There is no \"nothing changed\" exception.\n\n| Client | Standard | Engagement letter each year? |\n|---|---|---|\n| Bear Co., issuer | AS 1301 | Yes, always |\n| Grizzly Industries, nonissuer | AU-C 210 | Only if circumstances call for it |\n\nNeither company had a change in management, governance, ownership, business, or framework, and both understand their terms. That matters only for Grizzly. So the answer, in the order asked, is yes for Bear and no for Grizzly. See [Recurring Engagements](/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#recurring-engagements).",
+      "text": "**Nonissuers (AU-C 210).** No new letter is required every year. Each year the auditor checks whether the terms need revising. If not, it reminds management of them and documents the reminder. A new letter is usually appropriate after:\n\n- a change in senior management or those charged with governance;\n- a significant change in ownership, or in the nature or size of the business;\n- a change in legal or regulatory requirements or the reporting framework; or\n- a sign that management misunderstands the objective or scope.\n\n**Issuers (AS 1301).** The auditor agrees the terms with the audit committee and gives it an engagement letter every year, with no exception.\n\nSo the unchanged facts matter only for Grizzly.\n\nSee [Recurring Engagements](/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#recurring-engagements).",
       "followups": [
         "What must the engagement letter contain?",
         "Which PCAOB standard covers acceptance as a preliminary activity?",
@@ -28,8 +28,8 @@
     }
   ],
   "versions": {
-    "MCQ-AUD-00107.mcq-explain-choices": 2,
-    "MCQ-AUD-00107.mcq-concept": 2,
+    "MCQ-AUD-00107.mcq-explain-choices": 3,
+    "MCQ-AUD-00107.mcq-concept": 3,
     "MCQ-AUD-00107.mcq-remember": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-01034.mcq-concept.v1",
+      "id": "MCQ-REG-01034.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests the basis of **stock acquired in a wash sale**. The idea: a taxpayer should not be able to sell stock at a loss, deduct the loss, and still hold the same investment. So the loss is disallowed when substantially identical stock is bought within 30 days before or after the sale. But the loss is only postponed, not destroyed: it moves into the basis of the replacement shares.\n\nThe rule:\n\n- A wash sale occurs when stock is sold at a loss and substantially identical stock is bought within 30 days **before or after** the sale, a 61-day window.\n- The disallowed loss is **added** to the basis of the replacement shares: their cost plus the disallowed loss.\n- The holding period of the shares sold **tacks on** to the replacement shares.\n\nApplied to Taylor: she sold her 2022 shares for $5,000, a $4,000 loss on her $9,000 basis. Fifteen days earlier, she had bought 100 identical shares for $5,200. A purchase before the sale counts as much as one after, so the loss is disallowed. Her basis in the November 20 shares is $5,200 + $4,000 = $9,200, and her holding period for them reaches back to 2022. When she sells them, the deferred $4,000 reduces her gain or adds to her loss.\n\nSee [Stock Acquired in a Wash Sale](/reg/property-transactions/determination-of-basis#stock-acquired-in-a-wash-sale).",
+      "text": "A **wash sale** is a loss sale with a purchase of substantially identical stock within 30 days **before or after**, a 61-day window. The loss is postponed, not destroyed:\n\n- the disallowed loss is **added** to the replacement shares' cost, and\n- the old holding period **tacks on**.\n\nTaylor's November 20 purchase came 15 days before the December 5 sale, so the $4,000 loss moves into those shares' basis. See [Stock Acquired in a Wash Sale](/reg/property-transactions/determination-of-basis#stock-acquired-in-a-wash-sale).",
       "followups": [
         "What if her IRA had bought the replacement shares?",
         "Can the wash sale window cross into a new year?",
         "How is a partial replacement handled?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-01034.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-01034.mcq-explain-choices": 1,
-    "MCQ-REG-01034.mcq-concept": 1,
+    "MCQ-REG-01034.mcq-concept": 2,
     "MCQ-REG-01034.mcq-steps": 1
   }
 }

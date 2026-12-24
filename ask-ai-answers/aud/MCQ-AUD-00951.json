@@ -3,33 +3,33 @@
   "hash": "4e7dbe355fe0",
   "answers": [
     {
-      "id": "MCQ-AUD-00951.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00951.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is in writing, before the auditor's report is issued. For an issuer, AS 1305, and AS 2201 in an integrated audit, require significant deficiencies and material weaknesses to be communicated in writing to management and the audit committee before the auditor's report is issued.\n\n**Orally, as soon as the deficiency is identified.** Significant deficiencies and material weaknesses must be communicated in writing. An earlier oral communication can be useful, especially for a problem that needs prompt action, but it does not replace the written one.\n\n**In writing, before the auditor's report is issued.** This is the answer. Grizzly is an issuer in an integrated audit, so the PCAOB's timing applies: the written communication must reach management and the audit committee before the report goes out. With the report expected in late February, the letter must go out before then.\n\n**In writing, within 60 days after Grizzly's fiscal year-end.** No standard measures this deadline from the fiscal year-end. The 60-day window exists, but it belongs to nonissuer audits and runs from a different date, the report release date. This choice mixes the two.\n\n**In writing, no later than 60 days after the report release date.** This is the AU-C 265 deadline for nonissuers. It would be right for Bear Co. or Polar Inc., but Grizzly is an issuer, and issuer audits require the communication before the report is issued.\n\nThe written form is the same in both frameworks; only the timing differs.",
+      "text": "The answer is in writing, before the auditor's report is issued. For an issuer, AS 1305, and AS 2201 in an integrated audit, require this for significant deficiencies.\n\n**Orally, as soon as the deficiency is identified.** An early oral notice can help, but it does not replace the written one.\n\n**In writing, before the auditor's report is issued.** This is the answer. It goes to management and the audit committee.\n\n**In writing, within 60 days after Grizzly's fiscal year-end.** No standard measures this deadline from the fiscal year-end; the 60-day window runs from report release.\n\n**In writing, no later than 60 days after the report release date.** That is the nonissuer deadline under AU-C 265, but Grizzly is an issuer.",
       "followups": [
         "Who receives the letter in a nonissuer audit?",
         "Can a material weakness be raised orally earlier?",
         "What does AS 1305 require besides the timing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00951.mcq-concept.v1",
+      "id": "MCQ-AUD-00951.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the timing of the internal control letter differs between issuer and nonissuer audits.\n\nBoth sets of standards agree on what is communicated and how: significant deficiencies and material weaknesses go **in writing** to management and those charged with governance (for an issuer, the audit committee). They differ on when:\n\n| Audit | Standard | Deadline for the written communication |\n|---|---|---|\n| Nonissuer | AU-C 265 | No later than 60 days after the report release date, and best made by the release date |\n| Issuer | AS 1305; AS 2201 in an integrated audit | Before the auditor's report is issued |\n\nAn earlier oral communication may help, for example with a material weakness that needs prompt action, but the written letter is still required.\n\nGrizzly Industries is an issuer, and Honeycomb & Hollow is performing an integrated audit of its financial statements and its internal control over financial reporting. So AS 1305 and AS 2201 set the timing, and the written communication of the significant deficiency must reach Grizzly's management and audit committee before the late-February report is issued. An oral heads-up alone does not meet the rule, and the 60-day window, measured from the release date and not from the fiscal year-end, applies only to nonissuers. See [Communication of Internal Control Deficiencies](/aud/completing-the-audit-and-reporting/sample-audit-letters#communication-of-internal-control-deficiencies).",
+      "text": "Issuers and nonissuers both communicate significant deficiencies and material weaknesses in writing to management and those charged with governance. They differ on timing:\n\n| Audit | Standard | Deadline |\n|---|---|---|\n| Nonissuer | AU-C 265 | Within 60 days after report release, best by release |\n| Issuer | AS 1305; AS 2201 if integrated | Before the report is issued |\n\nGrizzly is an issuer, so the letter must go out before the late-February report. See [Communication of Internal Control Deficiencies](/aud/completing-the-audit-and-reporting/sample-audit-letters#communication-of-internal-control-deficiencies).",
       "followups": [
         "Must a nonissuer's letter wait until after the report?",
         "Who signs the internal control letter?",
         "What makes a deficiency significant rather than a material weakness?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00951.mcq-explain-choices": 1,
-    "MCQ-AUD-00951.mcq-concept": 1,
+    "MCQ-AUD-00951.mcq-explain-choices": 2,
+    "MCQ-AUD-00951.mcq-concept": 2,
     "MCQ-AUD-00951.mcq-remember": 1
   }
 }

@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00114.mcq-concept.v1",
+      "id": "MCQ-BAR-00114.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the reconciliation of absorption and variable costing income when fixed overhead per unit changes from year to year.\n\nThe idea: variable costing expenses each year's fixed overhead in that year. Absorption costing expenses it when the units carrying it are sold. So the gap between the two incomes is the fixed overhead that absorption costing moves into or out of inventory:\n\nAbsorption income = Variable income + Fixed overhead deferred in ending inventory - Fixed overhead released from beginning inventory\n\nThe shortcut, change in inventory units × fixed overhead per unit, works only when beginning and ending inventory carry the same rate. When the rate changes, price each layer at its own rate: ending inventory at the current year's rate and beginning inventory at the prior year's rate.\n\n| Kodiak, Year 2 | Units | Rate | Fixed overhead |\n|---|---:|---:|---:|\n| Released from beginning inventory (Year 1 units, sold first under FIFO) | 2,000 | $20 | ($40,000) |\n| Deferred in ending inventory (Year 2 units) | 1,500 | 16 | 24,000 |\n| Net difference | | | ($16,000) |\n\nThe rates come from actual costing: $200,000 ÷ 10,000 = $20 in Year 1 and $200,000 ÷ 12,500 = $16 in Year 2. Absorption income is $300,000 - $16,000 = $284,000. The shortcut at either rate, 500 fewer units × $20 or × $16, misses, because neither rate fits both layers. See [Worked Example: Kodiak Partners, Two Years](/bar/business-analysis-historical/activity-based-and-variable-costing#worked-example-kodiak-partners-two-years).",
+      "text": "Variable costing expenses each year's fixed overhead in that year. Absorption costing expenses it only when the units carrying it are sold. So:\n\nAbsorption income = variable income + fixed overhead deferred in ending inventory - fixed overhead released from beginning inventory.\n\nA shortcut, change in inventory units × rate, works only if both inventories carry the same rate. Kodiak's production changed, so its rate per unit changed too. Price each inventory at its own year's rate. Under FIFO, the older Year 1 units are sold first.\n\nSee [Worked Example: Kodiak Partners, Two Years](/bar/business-analysis-historical/activity-based-and-variable-costing#worked-example-kodiak-partners-two-years).",
       "followups": [
         "Which income is higher when inventory falls?",
         "Why price ending inventory at the current year's rate?",
         "What made the Year 2 rate fall to $16?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00114.mcq-steps.v1",
+      "id": "MCQ-BAR-00114.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute each year's fixed overhead rate.** Year 1: $200,000 ÷ 10,000 = $20. Year 2: $200,000 ÷ 12,500 = $16.\n2. **Find the inventory layers.** End of Year 1: 10,000 - 8,000 = 2,000 units. End of Year 2: 2,000 + 12,500 - 13,000 = 1,500 units.\n3. **Find the overhead released.** Under FIFO, the 2,000 Year 1 units are sold first in Year 2: 2,000 × $20 = $40,000 leaves inventory.\n4. **Find the overhead deferred.** The 1,500 units left are from Year 2: 1,500 × $16 = $24,000 stays in inventory.\n5. **Adjust variable costing income.** $300,000 + $24,000 - $40,000 = $284,000.\n\nThe answer is $284,000.\n\nOn the exam, when production changes and the company uses actual costing, the fixed overhead rate changes too. Price the beginning and ending layers separately instead of using the shortcut.",
+      "text": "1. **Compute each year's fixed overhead rate.** $200,000 ÷ 10,000 = $20 (Year 1) and $200,000 ÷ 12,500 = $16 (Year 2).\n2. **Find the units in inventory.** Year 1 ends with 10,000 - 8,000 = 2,000. Year 2 ends with 2,000 + 12,500 - 13,000 = 1,500.\n3. **Find the overhead released.** FIFO sells the 2,000 Year 1 units first: 2,000 × $20 = $40,000.\n4. **Find the overhead deferred.** The 1,500 units left are Year 2 units: 1,500 × $16 = $24,000.\n5. **Adjust variable costing income.** $300,000 + $24,000 - $40,000 = **$284,000**.",
       "followups": [
         "What was Kodiak's Year 1 income difference?",
         "What if Kodiak had sold only 12,500 units in Year 2?",
         "Why are the ending units priced at $16, not $20?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00114.mcq-explain-choices": 1,
-    "MCQ-BAR-00114.mcq-concept": 1,
-    "MCQ-BAR-00114.mcq-steps": 1
+    "MCQ-BAR-00114.mcq-concept": 2,
+    "MCQ-BAR-00114.mcq-steps": 2
   }
 }

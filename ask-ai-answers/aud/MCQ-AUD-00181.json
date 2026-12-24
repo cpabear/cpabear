@@ -3,33 +3,33 @@
   "hash": "a0fd67185b2c",
   "answers": [
     {
-      "id": "MCQ-AUD-00181.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00181.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is year-end bank reconciliations, with an owner and due date. The client assistance request list sets out the schedules, reconciliations, and documents the client will prepare for the auditor, with an owner and a due date for each item, so the work is ready when the auditor needs it.\n\n**Year-end bank reconciliations, with an owner and due date.** This is the answer. A bank reconciliation is a schedule Bear prepares from its own records, and the list names who at Bear is responsible for it and when it is due. That is exactly what the list, often called a PBC (\"prepared by client\") list, is for.\n\n**The hours budgeted for each audit area and staff level.** Planned hours by area and staff level make up the time budget, the second supporting document. It is the auditor's own tool for managing the engagement, built from last year's actual hours and adjusted for changes, not a request to the client.\n\n**The planned materiality for the financial statements as a whole.** Materiality is the auditor's judgment, set in the overall audit strategy. Bear does not prepare it, so it has no place on a list of client deliverables.\n\n**The auditor's assessment of the fraud risks in revenue.** Risk assessments are the auditor's own work, recorded in its strategy and plan. Putting the details of the auditor's fraud response on a document handed to the client could also make its procedures predictable.\n\nThe pattern is the same for all three wrong choices: each is something the auditor creates for itself. Only the bank reconciliation is something the client produces.",
+      "text": "The answer is year-end bank reconciliations, with an owner and due date. The client assistance request list shows what the client will prepare, who owns each item, and when it is due.\n\n**Year-end bank reconciliations, with an owner and due date.** This is the answer. Bear prepares the reconciliation from its own records.\n\n**The hours budgeted for each audit area and staff level.** This is the auditor's time budget, a tool for managing the engagement, not a client task.\n\n**The planned materiality for the financial statements as a whole.** Materiality is the auditor's judgment. Bear does not prepare it.\n\n**The auditor's assessment of the fraud risks in revenue.** Risk assessments are the auditor's own work, and sharing fraud response details could make procedures predictable.",
       "followups": [
         "What else typically appears on a PBC list?",
         "How is the time budget built each year?",
         "Why give each PBC item an owner and due date?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00181.mcq-concept.v1",
+      "id": "MCQ-AUD-00181.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the two supporting documents that keep the audit plan practical. Most audits are recurring, so the auditor starts from last year's plan, updates it for what has changed, and backs it with two working tools:\n\n| Document | What it holds | Who it serves |\n|---|---|---|\n| Client assistance request list (PBC list) | The schedules, reconciliations, and documents the client will provide, with an owner and due date for each item | Tells the client what to prepare and by when |\n| Time budget | The hours planned for each area and each staff level, built from last year's actual hours and adjusted for changes | Lets the auditor manage the engagement; actual hours are compared with it during the audit |\n\nThe PBC list exists so that the client's work is ready when the auditor needs it. A missing reconciliation on the day the team arrives to test cash wastes the team's time, and naming an owner and a due date for each item gives the client a clear assignment.\n\nSome things the auditor needs are not client work at all. Materiality is a judgment set in the overall audit strategy, and risk assessments are the auditor's own analysis, recorded in the strategy and plan. Neither goes on a list of items for the client to prepare.\n\nFor Bear's Year 2 audit, the year-end bank reconciliations are a schedule Bear prepares from its own records, so they belong on the list, with an owner and a due date. See [Planning Materials: Starting From Last Year](/aud/audit-planning-and-risk-assessment/planning-the-audit#planning-materials-starting-from-last-year).",
+      "text": "Two tools keep the audit plan practical, usually updated from last year:\n\n| Document | What it holds | Purpose |\n|---|---|---|\n| Client assistance request list (PBC, \"prepared by client\") | Schedules and documents the client will provide, with owner and due date | Tells the client what to prepare |\n| Time budget | Planned hours by area and staff level | Lets the auditor manage the engagement |\n\nThe client's schedules, such as bank reconciliations, go on the list. Materiality and risk assessments are the auditor's own work, so they do not. See [Planning Materials: Starting From Last Year](/aud/audit-planning-and-risk-assessment/planning-the-audit#planning-materials-starting-from-last-year).",
       "followups": [
         "How does last year's audit shape the PBC list?",
         "Does the PBC list change when the client gets a new system?",
         "Why compare actual hours with the time budget?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00181.mcq-explain-choices": 1,
-    "MCQ-AUD-00181.mcq-concept": 1,
+    "MCQ-AUD-00181.mcq-explain-choices": 2,
+    "MCQ-AUD-00181.mcq-concept": 2,
     "MCQ-AUD-00181.mcq-remember": 1
   }
 }

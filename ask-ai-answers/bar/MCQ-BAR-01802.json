@@ -3,32 +3,32 @@
   "hash": "8a76549a1650",
   "answers": [
     {
-      "id": "MCQ-BAR-01802.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01802.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the software used under a cloud subscription. GASB 104 requires the capital asset note to show lease assets, an operator's intangible right-to-use assets in a partnership, subscription assets, and other intangible assets separately from owned capital assets.\n\n**Land donated by a developer.** A donation changes how the land is measured (acquisition value) and how it is reported in the statement of activities (capital grants and contributions), but the city owns the land. It goes in the land class with Bear's other owned land. The mistake is confusing how an asset was acquired with whether it is owned.\n\n**Vehicles bought on a three-year installment note.** Paying over time does not change ownership. Bear owns the vehicles, which go in machinery and equipment, and the note is a separate liability. The mistake is treating a financed purchase like a lease.\n\n**Equipment bought with a federal grant.** The source of the money does not matter. Equipment bought with grant money is owned by Bear and reported in machinery and equipment. The mistake is thinking restricted funding calls for separate disclosure in the capital asset note.\n\n**Software used under a cloud subscription.** This is a subscription-based IT arrangement under GASB 96. Bear does not own the software; it holds an intangible right to use it, recorded as a subscription asset. GASB 104 requires subscription assets to be shown separately from owned assets, by major class.\n\n| Item | Owned? | Shown separately under GASB 104? |\n|---|---|---|\n| Donated land | Yes | No |\n| Financed vehicles | Yes | No |\n| Grant-funded equipment | Yes | No |\n| Cloud software subscription | No, right to use | Yes |",
+      "text": "The answer is the software used under a cloud subscription. GASB 104 requires subscription assets to be shown separately from owned assets.\n\n**Land donated by a developer.** The city owns it. A donation changes only its measurement (acquisition value) and the revenue reported.\n\n**Vehicles bought on a three-year installment note.** Bear owns them. The note is a separate liability.\n\n**Equipment bought with a federal grant.** Bear owns it. The source of the money does not call for separate disclosure.\n\n**Software used under a cloud subscription.** This is the answer. Bear holds only a right to use it, a subscription asset under GASB 96.",
       "followups": [
         "What does the note disclose for assets held for sale?",
         "What does the capital asset rollforward show for each class?",
         "Are lease assets amortized like subscription assets?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-01802.mcq-concept.v2",
+      "id": "MCQ-BAR-01802.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests the separate disclosure GASB 104 requires in the capital asset note.\n\nThe idea: the capital asset note tells readers what a government has to work with. A right to use someone else's building or software is a different kind of resource from a building the government owns outright, even when both are reported as capital assets. Readers should be able to see the two apart.\n\nThe rule: the capital asset note presents a rollforward (beginning balance, increases, decreases, ending balance) by major class, for governmental and business-type activities separately. Under GASB 104, it must also show these separately from owned assets:\n\n- Lease assets under GASB 87\n- Intangible right-to-use assets an operator recognizes in a partnership under GASB 94\n- Subscription assets under GASB 96\n- Other intangible assets\n\nGASB 104 also requires disclosure of capital assets held for sale.\n\nApplied to Bear City: the donated land, the vehicles bought on an installment note, and the grant-funded equipment are all owned, however they were acquired or paid for, so they go in their owned classes. The cloud software subscription is a subscription asset, a right to use the vendor's software, so it is disclosed separately.\n\nThe disclosure requirements are in [Note Disclosures](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#note-disclosures).",
+      "text": "A right to use someone else's property is a different resource from property the government owns. Readers should see them apart.\n\nThe capital asset note rolls each major class forward, with governmental and business-type activities separate. Under GASB 104, it must show these apart from owned assets:\n\n- Lease assets under GASB 87\n- Intangible right-to-use assets an operator recognizes in a partnership under GASB 94\n- Subscription assets under GASB 96\n- Other intangible assets\n\nIt also discloses capital assets held for sale. Donated, financed, and grant-funded assets are still owned.\n\nSee [Note Disclosures](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#note-disclosures).",
       "followups": [
         "When is a capital asset held for sale?",
         "How is a subscription asset first measured?",
         "Is depreciation in the note shown by function?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-01802.mcq-explain-choices": 2,
-    "MCQ-BAR-01802.mcq-concept": 2
+    "MCQ-BAR-01802.mcq-explain-choices": 3,
+    "MCQ-BAR-01802.mcq-concept": 3
   }
 }

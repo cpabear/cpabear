@@ -30,9 +30,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-year-end-tax-planning.effective-marginal-rate.card-matters.v1",
+          "id": "tcp-year-end-tax-planning.effective-marginal-rate.card-matters.v2",
           "preset": "card-matters",
-          "text": "Every year-end decision is a price comparison, and the bracket is often the wrong price. A couple told that a Roth conversion \"costs 12%\" may convert $10,000 and pay $2,700 instead of $1,200, because each dollar also pushed long-term gain out of the 0% band. Had they known, they might have converted in a year with no gains.\n\nIt cuts the other way too. A deduction taken inside a phase-out saves more than the bracket suggests, so a pretax retirement contribution that looked ordinary may be the best move on the list.\n\nNobody can see this by looking at a rate table. It takes the second run of the projection.",
+          "text": "The bracket is often the wrong price. A couple told a Roth conversion \"costs 12%\" may pay $2,700, not $1,200, on $10,000, because it pushes long-term gain out of the 0% band. A deduction inside a phase-out can also save more than expected. Run the projection twice.",
           "followups": [
             "How do I run the projection both ways?",
             "Which clients are most likely to be in a phase-out?",
@@ -45,7 +45,7 @@
       "versions": {
         "tcp-year-end-tax-planning.effective-marginal-rate.card-plain": 1,
         "tcp-year-end-tax-planning.effective-marginal-rate.card-example": 1,
-        "tcp-year-end-tax-planning.effective-marginal-rate.card-matters": 1
+        "tcp-year-end-tax-planning.effective-marginal-rate.card-matters": 2
       }
     },
     {
@@ -218,9 +218,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-year-end-tax-planning.timing-equal-rates.card-matters.v1",
+          "id": "tcp-year-end-tax-planning.timing-equal-rates.card-matters.v2",
           "preset": "card-matters",
-          "text": "Deferral at equal rates is real but modest: roughly a year's interest on the tax. On $10,000 of income at 24%, that might be $120. Knowing the size keeps clients from taking silly risks for it, such as delaying a bill to a customer who may not be around in January, or buying equipment they do not need because \"it's deductible.\"\n\nIt is also a habit that can hurt. People who defer every year without thinking will do it in a year when the next rate is higher, and give up far more than a year's interest. The rule is a starting point for years that look alike.",
+          "text": "Deferral at equal rates saves only about a year's interest, perhaps $120 on $10,000 at 24%. So take no big risks for it. Deferring by habit can also backfire in a year when next year's rate is higher.",
           "followups": [
             "When should income be accelerated instead?",
             "How do I estimate next year's rate?",
@@ -233,7 +233,7 @@
       "versions": {
         "tcp-year-end-tax-planning.timing-equal-rates.card-plain": 1,
         "tcp-year-end-tax-planning.timing-equal-rates.card-example": 1,
-        "tcp-year-end-tax-planning.timing-equal-rates.card-matters": 1
+        "tcp-year-end-tax-planning.timing-equal-rates.card-matters": 2
       }
     },
     {
@@ -312,9 +312,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-year-end-tax-planning.tax-saved-by-timing.card-matters.v1",
+          "id": "tcp-year-end-tax-planning.tax-saved-by-timing.card-matters.v2",
           "preset": "card-matters",
-          "text": "Knowing that the prize is $2,800, not $8,000, keeps the decision honest. A client might accept real risk to save $8,000 but not $2,800, for example by leaving a $25,000 bonus with an employer that is short of cash.\n\nIt also shows how sensitive the plan is. If next year's rate turns out to be 32% after all, only the delay is gained. If it rises to 35%, moving the bonus costs money.\n\nAnd timing has to be real. An employee cannot ask payroll to hold a bonus check that is ready in December. It is taxed this year anyway, so the arrangement has to be in place before the money is available.",
+          "text": "Knowing the prize is $2,800 keeps risks in proportion, such as leaving a bonus with a cash-short employer. The saving also depends on next year's rate: at 35%, moving the bonus costs money. And a bonus ready in December is taxed then, so arrange it early.",
           "followups": [
             "What is constructive receipt?",
             "How certain should next year's rate be?",
@@ -327,7 +327,7 @@
       "versions": {
         "tcp-year-end-tax-planning.tax-saved-by-timing.card-plain": 1,
         "tcp-year-end-tax-planning.tax-saved-by-timing.card-steps": 1,
-        "tcp-year-end-tax-planning.tax-saved-by-timing.card-matters": 1
+        "tcp-year-end-tax-planning.tax-saved-by-timing.card-matters": 2
       }
     },
     {
@@ -359,9 +359,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-year-end-tax-planning.surviving-spouse-timing.card-matters.v1",
+          "id": "tcp-year-end-tax-planning.surviving-spouse-timing.card-matters.v2",
           "preset": "card-matters",
-          "text": "The higher tax arrives when a household has just lost part of its income, and it surprises nearly everyone. The survivor sees roughly the same pension and IRA withdrawals and a larger tax bill, year after year.\n\nThe Social Security base amounts drop as well, from $32,000 and $44,000 on a joint return to $25,000 and $34,000 for a single filer, so more of the benefits can become taxable.\n\nThe window closes on December 31 of the year of death, which may be only weeks away. A grieving person will not think of it, so an adviser who stays silent out of tact may cost them a chance that does not come back.",
+          "text": "A grieving survivor often faces a higher tax bill on similar income. Social Security base amounts also drop, from $32,000 and $44,000 to $25,000 and $34,000, so more benefits can be taxed. The chance to use joint rates ends December 31 of the year of death, so advisers should speak up.",
           "followups": [
             "How much income should be accelerated?",
             "Who signs the joint return for that year?",
@@ -374,7 +374,7 @@
       "versions": {
         "tcp-year-end-tax-planning.surviving-spouse-timing.card-plain": 1,
         "tcp-year-end-tax-planning.surviving-spouse-timing.card-example": 1,
-        "tcp-year-end-tax-planning.surviving-spouse-timing.card-matters": 1
+        "tcp-year-end-tax-planning.surviving-spouse-timing.card-matters": 2
       }
     },
     {
@@ -394,9 +394,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-year-end-tax-planning.amt-year-timing.card-example.v1",
+          "id": "tcp-year-end-tax-planning.amt-year-timing.card-example.v2",
           "preset": "card-example",
-          "text": "Sam owes AMT this year because of a large ISO exercise. Sam itemizes, is under the SALT cap, and is in the 35% regular bracket both years. Suppose the 26% AMT rate applies and AMTI is below the exemption's phase-out threshold.\n\n- **Prepaying $8,000 of state tax in December:** the regular tax falls by 35% × $8,000 = $2,800, and the AMT rises by $2,800. Total saved: **$0**.\n- **Taking a $10,000 bonus in December rather than January:** it adds 26% × $10,000 = $2,600 this year, compared with $3,500 next year. Total saved: **$900**, as long as Sam still owes AMT after the bonus.\n\nIf Sam holds the $8,000 until January, it may save something next year.",
+          "text": "Sam itemizes, is under the SALT cap, owes AMT from an ISO exercise, and is in the 35% bracket both years. Assume a 26% AMT rate and no exemption phase-out.\n\n- **Prepay $8,000 of state tax:** AMT offsets the regular tax saving. **$0** saved.\n- **Take a $10,000 bonus now:** $2,600 versus $3,500 later, saving **$900** if AMT still applies.",
           "followups": [
             "What happens once the regular tax catches up?",
             "Does Sam get any of the AMT back?",
@@ -420,7 +420,7 @@
       ],
       "versions": {
         "tcp-year-end-tax-planning.amt-year-timing.card-plain": 1,
-        "tcp-year-end-tax-planning.amt-year-timing.card-example": 1,
+        "tcp-year-end-tax-planning.amt-year-timing.card-example": 2,
         "tcp-year-end-tax-planning.amt-year-timing.card-matters": 1
       }
     },
@@ -500,9 +500,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-year-end-tax-planning.state-tax-prepayments.card-matters.v1",
+          "id": "tcp-year-end-tax-planning.state-tax-prepayments.card-matters.v2",
           "preset": "card-matters",
-          "text": "Paying $5,000 of unassessed property tax in December leaves a client with $5,000 less cash and no deduction. If the preparer claims it anyway, $1,200 of tax at 24% has to be paid back with interest.\n\nPadding a state estimate has the same problem. A client who sends $20,000 while expecting to owe $4,000 cannot deduct the extra, because there was never a tax to pay.\n\nMost often, though, the payment is simply pointless: the client is over the cap, takes the standard deduction, or is in the AMT. Checking those three things takes a minute and may keep the money in the bank until it is due.",
+          "text": "Paying $5,000 of unassessed property tax ties up cash for nothing, and a client in the 24% bracket who deducts it must repay $1,200 of tax, plus interest. Overpaying a state estimate fails too. Often the payment is pointless anyway: over the SALT cap, standard deduction, or AMT.",
           "followups": [
             "Which year should the payment go in if rates change?",
             "How does a pass-through entity tax avoid the cap?",
@@ -515,7 +515,7 @@
       "versions": {
         "tcp-year-end-tax-planning.state-tax-prepayments.card-plain": 1,
         "tcp-year-end-tax-planning.state-tax-prepayments.card-example": 1,
-        "tcp-year-end-tax-planning.state-tax-prepayments.card-matters": 1
+        "tcp-year-end-tax-planning.state-tax-prepayments.card-matters": 2
       }
     },
     {
@@ -594,9 +594,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-year-end-tax-planning.prepaid-mortgage-interest.card-matters.v1",
+          "id": "tcp-year-end-tax-planning.prepaid-mortgage-interest.card-matters.v2",
           "preset": "card-matters",
-          "text": "People looking for a last-minute deduction sometimes send the bank three or four payments in December. Only one of them counts. On $1,500 of interest a month, a client who expected to deduct $6,000 gets $1,500, and has tied up a lot of cash at the time of year when it is often needed.\n\nEven the one that counts is modest: $360 at a 24% rate, and mostly a matter of timing, since next year will have a month less unless the client does it again.\n\nIt is worth doing when this is the year they itemize, as in a bunching plan. In a year when they take the standard deduction, it is wasted entirely.",
+          "text": "Sending several payments in December deducts only one. On $1,500 of monthly interest, a client expecting $6,000 gets $1,500. Even that saves just $360 at 24%, mostly timing. And it is wasted if the client takes the standard deduction.",
           "followups": [
             "What other deductions can be moved into December?",
             "How does bunching work with mortgage interest?",
@@ -609,7 +609,7 @@
       "versions": {
         "tcp-year-end-tax-planning.prepaid-mortgage-interest.card-plain": 1,
         "tcp-year-end-tax-planning.prepaid-mortgage-interest.card-example": 1,
-        "tcp-year-end-tax-planning.prepaid-mortgage-interest.card-matters": 1
+        "tcp-year-end-tax-planning.prepaid-mortgage-interest.card-matters": 2
       }
     },
     {
@@ -641,9 +641,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-year-end-tax-planning.mortgage-points.card-matters.v1",
+          "id": "tcp-year-end-tax-planning.mortgage-points.card-matters.v2",
           "preset": "card-matters",
-          "text": "For a buyer in the 24% bracket, $8,000 of points deducted at once saves $1,920, just when moving costs are highest. Spread over 30 years, the same points save $64 a year. A preparer who treats purchase points like refinance points makes the client wait decades for the money.\n\nThe opposite mistake, deducting refinance points in full, understates the tax and has to be paid back.\n\nThere is also a planning point. The deduction helps only if the buyer itemizes that year. Someone who closes in December, with a single month of interest, may be better off with the standard deduction, and the points then save nothing extra.",
+          "text": "At 24%, deducting $8,000 of purchase points at once saves $1,920, versus $64 a year over 30 years. Deducting refinance points in full understates tax. And points help only if the buyer itemizes that year, which a buyer who closes in December may not do.",
           "followups": [
             "Is paying points worth it in the first place?",
             "How do I know what is customary in my area?",
@@ -656,7 +656,7 @@
       "versions": {
         "tcp-year-end-tax-planning.mortgage-points.card-plain": 1,
         "tcp-year-end-tax-planning.mortgage-points.card-example": 1,
-        "tcp-year-end-tax-planning.mortgage-points.card-matters": 1
+        "tcp-year-end-tax-planning.mortgage-points.card-matters": 2
       }
     },
     {
@@ -782,9 +782,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-year-end-tax-planning.donor-advised-fund-timing.card-matters.v1",
+          "id": "tcp-year-end-tax-planning.donor-advised-fund-timing.card-matters.v2",
           "preset": "card-matters",
-          "text": "The fund is most valuable in a year of unusually high income, such as the sale of a business. The client can deduct years of future giving at a top rate now, and decide on the charities later. At 35% rather than 24%, $40,000 of gifts saves $4,400 more.\n\nTwo mistakes undo it. One is putting a few thousand dollars in the fund in a year when the client takes the standard deduction: nothing is deductible, while cash given straight to a charity would have counted up to $1,000, or $2,000 on a joint return. The other is deducting the grants when they are paid, which claims the same gift twice.",
+          "text": "A donor-advised fund helps in a high-income year: deduct now at a top rate, pick charities later. But a non-itemizer gets no deduction for it, while cash to a charity would count up to $1,000, or $2,000 joint. Do not deduct the later grants again.",
           "followups": [
             "How does the fund work with a bunching plan?",
             "What deadline applies to a December contribution?",
@@ -797,7 +797,7 @@
       "versions": {
         "tcp-year-end-tax-planning.donor-advised-fund-timing.card-plain": 1,
         "tcp-year-end-tax-planning.donor-advised-fund-timing.card-example": 1,
-        "tcp-year-end-tax-planning.donor-advised-fund-timing.card-matters": 1
+        "tcp-year-end-tax-planning.donor-advised-fund-timing.card-matters": 2
       }
     },
     {
@@ -829,9 +829,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-year-end-tax-planning.bunching-comparison.card-matters.v1",
+          "id": "tcp-year-end-tax-planning.bunching-comparison.card-matters.v2",
           "preset": "card-matters",
-          "text": "At a 24% rate, $7,000 of extra deductions is $1,680 of tax saved for changing the date on a check. A client who gives every year and never compares the two patterns leaves that behind every two years.\n\nThe comparison also shows when not to bother. The big year has to make up for the $2,000 lost in the off year, so here the plan pays only if Year 1's itemized total is more than $34,000: $64,000 - $30,000. A client whose bunched total would be $33,000 loses by it, even though $33,000 is more than the standard deduction. The two-year total is the figure to look at, not one good year.",
+          "text": "At 24%, $7,000 more deductions saves $1,680 just by shifting dates. But the big year must make up the lost $2,000, so Year 1's itemized total must exceed $34,000. A $33,000 total loses, though it beats the standard deduction. Compare two-year totals.",
           "followups": [
             "What if rates differ between the two years?",
             "Does a donor-advised fund help here?",
@@ -844,7 +844,7 @@
       "versions": {
         "tcp-year-end-tax-planning.bunching-comparison.card-plain": 1,
         "tcp-year-end-tax-planning.bunching-comparison.card-steps": 1,
-        "tcp-year-end-tax-planning.bunching-comparison.card-matters": 1
+        "tcp-year-end-tax-planning.bunching-comparison.card-matters": 2
       }
     },
     {
@@ -876,9 +876,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-year-end-tax-planning.give-stock-and-buy-back.card-matters.v1",
+          "id": "tcp-year-end-tax-planning.give-stock-and-buy-back.card-matters.v2",
           "preset": "card-matters",
-          "text": "Many donors write a check out of habit while sitting on stock with large gains. For the same deduction, they keep a tax bill they could have given away. On $20,000 of growth, that is $3,000 at 15%, or $3,760 with the 3.8% net investment income tax.\n\nThe usual objection is \"But I like that stock.\" Buying it back answers that at no tax cost. It has only small drawbacks: the new shares start a new holding period, and gifts of stock have a lower AGI limit than cash, 30% rather than 60%.\n\nIt has to be planned, though. The shares must reach the charity before year end.",
+          "text": "Writing a check while holding appreciated stock keeps a tax you could have avoided: $3,000 at 15% on $20,000 of gain, or $3,760 with the net investment income tax. Buying back keeps your position. The holding period restarts, and stock gifts have a 30% AGI limit, not 60%.",
           "followups": [
             "How early in December should the transfer start?",
             "Which of my shares should I give first?",
@@ -891,7 +891,7 @@
       "versions": {
         "tcp-year-end-tax-planning.give-stock-and-buy-back.card-plain": 1,
         "tcp-year-end-tax-planning.give-stock-and-buy-back.card-example": 1,
-        "tcp-year-end-tax-planning.give-stock-and-buy-back.card-matters": 1
+        "tcp-year-end-tax-planning.give-stock-and-buy-back.card-matters": 2
       }
     },
     {
@@ -970,9 +970,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-year-end-tax-planning.year-end-gift-dates.card-matters.v1",
+          "id": "tcp-year-end-tax-planning.year-end-gift-dates.card-matters.v2",
           "preset": "card-matters",
-          "text": "A late transfer can undo a whole plan. Suppose a client sells a business, faces the 35% bracket this year only, and gives $50,000 of stock to match. If the shares arrive on January 3, the deduction moves to a year taxed at 24%, where it is worth $12,000 instead of $17,500. The $5,500 difference comes from a few days of processing.\n\nA bunching plan suffers in the same way: the big year is not big enough, and the gift may land in the year meant for the standard deduction.\n\nStarting stock gifts in early December and confirming their arrival prevents it. If time runs out, a mailed check still works.",
+          "text": "A late transfer can undo a plan. If $50,000 of stock arrives January 3, the deduction moves from a 35% year to a 24% year: $12,000 instead of $17,500. Bunching plans break the same way. Start early in December and confirm arrival.",
           "followups": [
             "When should a stock transfer be started?",
             "Can the broker backdate the gift?",
@@ -985,7 +985,7 @@
       "versions": {
         "tcp-year-end-tax-planning.year-end-gift-dates.card-plain": 1,
         "tcp-year-end-tax-planning.year-end-gift-dates.card-example": 1,
-        "tcp-year-end-tax-planning.year-end-gift-dates.card-matters": 1
+        "tcp-year-end-tax-planning.year-end-gift-dates.card-matters": 2
       }
     },
     {
@@ -1017,9 +1017,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-year-end-tax-planning.qcd-requirements.card-matters.v1",
+          "id": "tcp-year-end-tax-planning.qcd-requirements.card-matters.v2",
           "preset": "card-matters",
-          "text": "Mistakes here generally cannot be repaired. Once the cash has reached the owner, it is taxable income, and giving it away brings at most an ordinary deduction. On $10,000, a single client who takes the standard deduction can deduct only $1,000 of the gift, and owes 22% × $9,000 = $1,980 because the check was made out to the wrong name.\n\nOrder matters too. The first dollars out of an IRA each year count as the required distribution, so a client who takes it in cash in January cannot use a QCD to cover it in December.\n\nPreparers have to ask, because the form that reports the withdrawal may not say that it went to charity.",
+          "text": "Mistakes usually cannot be fixed. If cash reaches the owner, it is income. On $10,000, a single non-itemizer deducts only $1,000, owing 22% × $9,000 = $1,980. And the year's first IRA dollars count as the required distribution, so a January cash withdrawal cannot be covered by a later QCD.",
           "followups": [
             "Can a QCD come from a 401(k)?",
             "What if I want to give more than the limit?",
@@ -1032,7 +1032,7 @@
       "versions": {
         "tcp-year-end-tax-planning.qcd-requirements.card-plain": 1,
         "tcp-year-end-tax-planning.qcd-requirements.card-example": 1,
-        "tcp-year-end-tax-planning.qcd-requirements.card-matters": 1
+        "tcp-year-end-tax-planning.qcd-requirements.card-matters": 2
       }
     },
     {
@@ -1193,9 +1193,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-year-end-tax-planning.choosing-stock-to-give.card-steps.v1",
+          "id": "tcp-year-end-tax-planning.choosing-stock-to-give.card-steps.v2",
           "preset": "card-steps",
-          "text": "Suppose the client is taxed at 24% on ordinary income and short-term gains and 15% on long-term gains. Compare the value of each choice, before the 0.5% floor:\n\n1. **Give X.** Deduction: 24% × $30,000 = $7,200. Tax avoided on the $25,000 gain: 15% × $25,000 = $3,750. Total: **$10,950**.\n2. **Give Y.** Held 8 months, so the deduction is its $20,000 basis: 24% × $20,000 = $4,800. Tax avoided on the $10,000 gain: $2,400. Total: $7,200.\n3. **Sell Z and give the cash.** Deduction: $7,200. Loss of $15,000 used against long-term gains: 15% × $15,000 = $2,250. Total: $9,450.\n\nX is best. Giving Z itself would be worth only $7,200, because the loss would be gone. That is the common slip: handing the charity the stock you would like to be rid of.",
+          "text": "Assume 24% on ordinary and short-term, 15% on long-term, and ignore the 0.5% floor.\n\n1. **Give X:** deduction saves $7,200, avoided gain tax $3,750, total **$10,950**.\n2. **Give Y:** basis deduction saves $4,800, avoided gain tax $2,400, total $7,200.\n3. **Sell Z, give cash:** deduction saves $7,200, the $15,000 loss saves $2,250, total $9,450.\n\nX wins. Giving Z itself wastes its loss.",
           "followups": [
             "What if the client had no gains to offset?",
             "What if X had been held for only 11 months?",
@@ -1205,9 +1205,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-year-end-tax-planning.choosing-stock-to-give.card-matters.v1",
+          "id": "tcp-year-end-tax-planning.choosing-stock-to-give.card-matters.v2",
           "preset": "card-matters",
-          "text": "Left alone, many people give the stock they are unhappy with. Here that is Z, and it throws away a $15,000 loss while the untaxed gain in X stays in the account, waiting to be taxed.\n\nThe dates matter as much as the prices. Y will pass the one-year mark in a little over four months. Given then, it would be deductible at its full value, so a donor who wants to use it should wait.\n\nSomeone who gives every year can work through a portfolio this way: the oldest and largest gains go to charity, and the losses are sold. Over time, that removes a great deal of tax at no cost to the charity.",
+          "text": "People often give the stock they dislike, here Z, which wastes its $15,000 loss and keeps X's gain waiting for tax. Dates matter too: Y passes one year in about four months, and then its full value is deductible. So give big old gains and sell losers.",
           "followups": [
             "How do I find the basis of each lot?",
             "What if I only own stocks with losses?",
@@ -1219,8 +1219,8 @@
       ],
       "versions": {
         "tcp-year-end-tax-planning.choosing-stock-to-give.card-plain": 1,
-        "tcp-year-end-tax-planning.choosing-stock-to-give.card-steps": 1,
-        "tcp-year-end-tax-planning.choosing-stock-to-give.card-matters": 1
+        "tcp-year-end-tax-planning.choosing-stock-to-give.card-steps": 2,
+        "tcp-year-end-tax-planning.choosing-stock-to-give.card-matters": 2
       }
     }
   ]

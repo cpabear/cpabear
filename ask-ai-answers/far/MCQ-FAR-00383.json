@@ -15,33 +15,33 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00383.mcq-concept.v1",
+      "id": "MCQ-FAR-00383.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question combines two rules and checks that the same counterparty does not blur them.\n\n**The loss.** A loss contingency is accrued when it is probable and reasonably estimable. With a range, the accrual is the best estimate when one amount is better than any other, and the minimum only when none is. Counsel names $400,000 as most likely, so Bear accrues $400,000 and discloses up to $200,000 more.\n\n**The counterclaim.** A gain contingency is never accrued, however likely. Bear's $150,000 counterclaim is probable, but it is recognized only when realized, through a final judgment or a settlement. Until then Bear may disclose it, with care not to mislead.\n\n**No netting.** Because the counterclaim is not an asset on the books, there is nothing to set against the liability. The asymmetry applies to each matter on its own, even though both involve the same distributor.\n\n| Matter | Likelihood | Recognized |\n|---|---|---|\n| Distributor's suit against Bear | Probable loss, best estimate $400,000 | $400,000 liability |\n| Bear's counterclaim | Probable gain of $150,000 | $0 |\n\n```journal\nDec 31, Year 1\nDr. Litigation loss[lo] 400,000\nCr. Litigation liability[l] 400,000\n```\n\nSo Bear reports a $400,000 litigation liability and no receivable for the counterclaim. See [Gain Contingencies](/far/liabilities/contingencies-and-commitments#gain-contingencies).",
+      "text": "Judge each matter on its own, even with the same party.\n\n- **The loss:** accrue it if probable and estimable. Use the best estimate in a range, or the minimum if there is none.\n- **The counterclaim:** a gain contingency, recorded only when realized, however likely.\n- **No netting:** there is no recorded asset to set against the liability.\n\nSo Bear records a $400,000 liability and no receivable. See [Gain Contingencies](/far/liabilities/contingencies-and-commitments#gain-contingencies).",
       "followups": [
         "Why are probable gains and probable losses treated differently?",
         "What would Bear accrue with no most likely amount?",
         "When would the counterclaim finally be recognized?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00383.mcq-steps.v1",
+      "id": "MCQ-FAR-00383.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Measure the loss.** The loss is probable, and counsel names $400,000 as the most likely amount in the $300,000 to $600,000 range. Accrue the best estimate: $400,000.\n2. **Measure the counterclaim.** It is a gain contingency. However probable, it is not recognized until realized. Receivable: $0.\n3. **Check for offsetting.** With no counterclaim receivable on the books, nothing can be netted against the liability. It stays at $400,000.\n4. **Check for insurance.** Neither matter is insured, so there is no other receivable.\n5. **Note the disclosures.** A reasonably possible additional loss of up to $600,000 - $400,000 = $200,000, and the counterclaim, described with care.\n6. **Answer in the order asked.** $400,000; $0.\n\nOn the exam, treat each lawsuit in a pair on its own: run the loss through the loss rules and the gain through the gain rules, even when the same two parties are involved.",
+      "text": "1. **Measure the loss.** It is probable, and counsel gives a best estimate, so accrue **$400,000**.\n2. **Judge the counterclaim.** It is a gain contingency, not recognized until realized however probable, so the receivable is **$0**.\n3. **Keep them separate.** Do not subtract the $150,000 counterclaim from the liability.\n4. **Disclose the rest.** Bear could lose up to $600,000 - $400,000 = $200,000 more, and it may describe the counterclaim.",
       "followups": [
         "What if Bear's insurer covered the distributor's suit?",
         "What if the counterclaim were only reasonably possible?",
         "What if the distributor paid the counterclaim in January?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-FAR-00383.mcq-explain-choices": 1,
-    "MCQ-FAR-00383.mcq-concept": 1,
-    "MCQ-FAR-00383.mcq-steps": 1
+    "MCQ-FAR-00383.mcq-concept": 2,
+    "MCQ-FAR-00383.mcq-steps": 2
   }
 }

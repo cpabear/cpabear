@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00610.mcq-concept.v1",
+      "id": "MCQ-AUD-00610.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the difference between the two kinds of risk that come with drawing a conclusion from a sample.\n\n| | Sampling risk | Nonsampling risk |\n|---|---|---|\n| What it is | The conclusion from the sample differs from what testing the entire population would show | A wrong conclusion for any other reason |\n| Examples | A sample that happens to look better or worse than the population | Choosing a procedure that cannot detect the problem, misreading the evidence, failing to recognize a deviation |\n| Does a larger sample help? | Yes; testing 100% of the items eliminates it | No |\n| What reduces it | Sample size | Adequate planning, supervision, and quality management |\n\nSampling risk exists only because the auditor looked at part of the population. Nonsampling risk comes from how the auditor designs and performs the work, so it is there whatever the sample size.\n\nAt Kodiak, three of the choices describe the luck of the draw: a sample deviation rate below the population's, a sample that makes a working control look ineffective, and a different sample of 60 reaching a different conclusion. All three come from examining only 60 disbursements, so they are sampling risk. A staff auditor who looks at a sampled disbursement and misses that the approval is absent would make the same mistake on any sample, of any size. That is nonsampling risk, and it is the answer. See [Sampling Risk and Nonsampling Risk](/aud/audit-sampling/audit-sampling-concepts#sampling-risk-and-nonsampling-risk).",
+      "text": "| | Sampling risk | Nonsampling risk |\n|---|---|---|\n| What it is | The conclusion from the sample differs from what testing the entire population would show | A wrong conclusion for any other reason |\n| Examples | A sample that happens to look better or worse than the population | Choosing a procedure that cannot detect the problem, misreading the evidence, failing to recognize a deviation |\n| Does a larger sample help? | Yes; testing 100% of the items eliminates it | No |\n| What reduces it | Sample size | Adequate planning, supervision, and quality management |\n\nSampling risk comes from looking at only part of the population. Nonsampling risk comes from how the work is done, such as missing an absent approval, so a bigger sample does not help. See [Sampling Risk and Nonsampling Risk](/aud/audit-sampling/audit-sampling-concepts#sampling-risk-and-nonsampling-risk).",
       "followups": [
         "What does choosing an inappropriate procedure look like?",
         "Does testing every item remove all risk?",
         "Why does a larger sample reduce sampling risk?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00610.mcq-explain-choices": 1,
-    "MCQ-AUD-00610.mcq-concept": 1,
+    "MCQ-AUD-00610.mcq-concept": 2,
     "MCQ-AUD-00610.mcq-remember": 1
   }
 }

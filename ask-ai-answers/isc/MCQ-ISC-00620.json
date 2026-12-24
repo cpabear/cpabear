@@ -3,33 +3,33 @@
   "hash": "ee1b17ddec1e",
   "answers": [
     {
-      "id": "MCQ-ISC-00620.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00620.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that Honeycomb & Hollow could accept if Bear Co. presents Kingfisher using the carve-out method. Independence from a subservice organization is required only when its controls are included in the examination.\n\n**If Bear Co. uses the carve-out method.** This is the answer. Under the carve-out method, Kingfisher's controls are excluded from the examination and not tested; Bear Co.'s description lists them as complementary subservice organization controls. Honeycomb & Hollow would not evaluate the physical access controls it designed, and independence from Kingfisher is not required. The firm is already independent of Bear Co., the service organization.\n\n**If Bear Co. uses the inclusive method.** Under the inclusive method, Kingfisher's controls are part of the subject matter, Kingfisher's management provides an assertion, and the service auditor tests its controls. The service auditor should then be independent of Kingfisher. Testing physical access controls the firm itself designed and implemented would be a self-review threat.\n\n**Under either method, since Bear Co. is its only attest client.** This overlooks what the inclusive method does: it brings the subservice organization's controls into the examination and so calls for independence from it as well.\n\n**Under neither method, since Kingfisher's controls are needed.** Kingfisher's controls being necessary is what makes it a subservice organization in the first place. That alone does not require independence from it; independence matters only when its controls are included in what the service auditor examines.",
+      "text": "The answer is that Honeycomb & Hollow could accept if Bear Co. presents Kingfisher using the carve-out method. Independence from a subservice organization is needed only when its controls are included in the examination.\n\n**If Bear Co. uses the carve-out method.** This is the answer. Kingfisher's controls are excluded and listed as complementary subservice organization controls, so the firm never tests the controls it designed.\n\n**If Bear Co. uses the inclusive method.** Here Kingfisher's controls are tested, so the firm should be independent of Kingfisher. Testing its own design is a self-review threat.\n\n**Under either method, since Bear Co. is its only attest client.** The inclusive method brings in the subservice organization's controls, so independence from it matters.\n\n**Under neither method, since Kingfisher's controls are needed.** Needing its controls makes Kingfisher a subservice organization, but independence matters only if they are included.",
       "followups": [
         "What must Bear Co.'s description say about a carved-out Kingfisher?",
         "What does the service auditor test under the carve-out method?",
         "Who provides assertions under the inclusive method?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00620.mcq-concept.v1",
+      "id": "MCQ-ISC-00620.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests whom the service auditor must be independent of, and how the presentation of a subservice organization changes the answer.\n\nThe idea is that independence protects the objectivity of the service auditor's conclusions, so it is required from the companies whose controls the service auditor examines and reports on:\n\n| Party | Independence required? |\n|---|---|\n| Service organization | Yes, under the AICPA Code of Professional Conduct |\n| User entities | No |\n| Subservice organization, inclusive method | Yes: its controls are included, tested, and covered by its own management's assertion |\n| Subservice organization, carve-out method | No: its controls are excluded and listed as CSOCs |\n\nHoneycomb & Hollow is independent of Bear Co., but last year it designed and implemented Kingfisher's physical access controls. If Bear Co. used the inclusive method, the firm would be testing controls it built, a self-review threat, and it should be independent of Kingfisher. Under the carve-out method, Kingfisher's controls are not tested at all; the service auditor tests Bear Co.'s own controls for monitoring Kingfisher instead. The firm's earlier consulting work never comes under review, so it can accept the engagement if Kingfisher is carved out. See [Independence](/isc/soc-engagements/planning-and-performing-soc-engagements#independence).",
+      "text": "Independence protects the service auditor's objectivity, so it is required from the companies whose controls are examined.\n\n| Party | Independence required? |\n|---|---|\n| Service organization | Yes, under the AICPA Code of Professional Conduct |\n| User entities | No |\n| Subservice organization, inclusive method | Yes: its controls are included, tested, and covered by its own management's assertion |\n| Subservice organization, carve-out method | No: its controls are excluded and listed as CSOCs |\n\nThe firm designed Kingfisher's physical access controls, so including them would mean testing its own work. Carving them out means they are not tested. The firm can then accept. See [Independence](/isc/soc-engagements/planning-and-performing-soc-engagements#independence).",
       "followups": [
         "Why isn't independence from user entities required?",
         "What are complementary subservice organization controls?",
         "Why is the carve-out method more common in practice?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00620.mcq-explain-choices": 1,
-    "MCQ-ISC-00620.mcq-concept": 1,
+    "MCQ-ISC-00620.mcq-explain-choices": 2,
+    "MCQ-ISC-00620.mcq-concept": 2,
     "MCQ-ISC-00620.mcq-remember": 1
   }
 }

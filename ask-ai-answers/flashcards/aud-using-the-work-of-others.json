@@ -77,9 +77,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-using-the-work-of-others.evaluating-internal-audit.card-matters.v1",
+          "id": "aud-using-the-work-of-others.evaluating-internal-audit.card-matters.v2",
           "preset": "card-matters",
-          "text": "Borrowed work saves hours, and that pull makes it easy to be generous about who did it. If the internal auditors answer to the people they check, the findings that would embarrass a boss may never have been written down. The external auditor inherits a clean file and a hidden problem.\n\nSuppose the hidden problem is a control that failed all year. The external auditor cuts back testing on the strength of the file, a misstatement goes unnoticed, and the lender gets a clean opinion on wrong numbers. \"Internal audit told us it was fine\" is not a defense, because the evaluation was the external auditor's to make.",
+          "text": "It is tempting to accept internal audit's work because it saves hours. But if internal auditors report to those they check, embarrassing findings may be missing. Relying on that file could cut testing, miss a failed control, and leave lenders with a clean opinion on wrong numbers.",
           "followups": [
             "What must the auditor document about the evaluation?",
             "How is internal audit's work tested before use?",
@@ -92,7 +92,7 @@
       "versions": {
         "aud-using-the-work-of-others.evaluating-internal-audit.card-plain": 1,
         "aud-using-the-work-of-others.evaluating-internal-audit.card-example": 1,
-        "aud-using-the-work-of-others.evaluating-internal-audit.card-matters": 1
+        "aud-using-the-work-of-others.evaluating-internal-audit.card-matters": 2
       }
     },
     {
@@ -265,9 +265,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-using-the-work-of-others.specialist-definition.card-matters.v1",
+          "id": "aud-using-the-work-of-others.specialist-definition.card-matters.v2",
           "preset": "card-matters",
-          "text": "The label decides which rules switch on. Once someone is a specialist, the auditor has to look into the person's qualifications and ties to the client, agree on the scope, and evaluate the assumptions and data behind the result.\n\nMiss that an estimate needs a specialist, and the audit team may nod through a mineral reserve or a pension liability that no one on the team is able to judge. Those can be the largest numbers on the balance sheet. Investors in a mining company are buying tons in the ground, and an auditor who cannot tell a good estimate from a bad one gives them no protection.",
+          "text": "Calling someone a specialist triggers duties: check their competence and objectivity, agree on the scope, and evaluate their assumptions and data. Missing that an estimate needs one, such as mineral reserves or pensions, can leave the team approving huge figures nobody on it can judge.",
           "followups": [
             "How does an auditor spot the need for a specialist?",
             "Which accounts most often involve specialists?",
@@ -280,7 +280,7 @@
       "versions": {
         "aud-using-the-work-of-others.specialist-definition.card-plain": 1,
         "aud-using-the-work-of-others.specialist-definition.card-example": 1,
-        "aud-using-the-work-of-others.specialist-definition.card-matters": 1
+        "aud-using-the-work-of-others.specialist-definition.card-matters": 2
       }
     },
     {
@@ -617,9 +617,9 @@
       "hash": "3a60187eab1f",
       "answers": [
         {
-          "id": "aud-using-the-work-of-others.making-reference-conditions.card-plain.v1",
+          "id": "aud-using-the-work-of-others.making-reference-conditions.card-plain.v2",
           "preset": "card-plain",
-          "text": "Making reference means resting part of your opinion on another firm's audit report. That works only if the report can bear the weight.\n\nSo the other firm must have done a real audit under recognized U.S. auditing standards, not a review or an audit under some unknown set of rules. Its report must be one that anyone may rely on, not one stamped \"for the parent company only\". And the subsidiary's numbers must be in the same accounting language as the group's, or the group auditor must check the translation.\n\nEven when all three are met, the group auditor may prefer to supervise the work instead.",
+          "text": "Referring to another auditor means relying on its report, so that report must be dependable.\n\nIt must come from an audit under GAAS or PCAOB standards, not be restricted, and involve the same reporting framework, or the group auditor checks the adjustments. Even then, the group auditor may choose to supervise the work instead.",
           "followups": [
             "Must the referred-to auditor also be independent?",
             "What if one of the conditions is not met?",
@@ -654,7 +654,7 @@
         }
       ],
       "versions": {
-        "aud-using-the-work-of-others.making-reference-conditions.card-plain": 1,
+        "aud-using-the-work-of-others.making-reference-conditions.card-plain": 2,
         "aud-using-the-work-of-others.making-reference-conditions.card-example": 1,
         "aud-using-the-work-of-others.making-reference-conditions.card-matters": 1
       }
@@ -758,9 +758,9 @@
       "hash": "dbf61c53434d",
       "answers": [
         {
-          "id": "aud-using-the-work-of-others.dividing-responsibility.card-plain.v1",
+          "id": "aud-using-the-work-of-others.dividing-responsibility.card-plain.v2",
           "preset": "card-plain",
-          "text": "Lots of people may help with an audit, but the opinion has one owner. When a contractor builds your house with an electrician and a plumber, you hold the contractor to account for all of it. An auditor who uses an appraiser, an IT auditor, or the client's internal auditors is in the contractor's position.\n\nThere is one exception. When a separate audit firm has audited a subsidiary and issued its own opinion, the group auditor may say in the report that it is relying on that opinion for that part. The other firm is another auditor signing its own name, which none of the other helpers do.",
+          "text": "Many people can help with an audit, but the auditor stays responsible for the opinion, just as a general contractor answers for the electrician's work.\n\nThe one exception is another firm that audited a component and issued its own report. The group auditor may then refer to it, sharing responsibility.",
           "followups": [
             "Why can't responsibility be divided with a specialist?",
             "How does the report show the division?",
@@ -770,9 +770,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-using-the-work-of-others.dividing-responsibility.card-example.v1",
+          "id": "aud-using-the-work-of-others.dividing-responsibility.card-example.v2",
           "preset": "card-example",
-          "text": "The audit of Polar Inc.'s group used four kinds of help:\n\n- an appraiser for land values\n- the firm's own IT auditor for system access\n- Polar's internal auditors for inventory counts\n- Oak Ridge CPAs, which audited a subsidiary with 18% of revenue and issued its own report\n\nLater the land proves overvalued. The group auditor answers for that, even though the number came from the appraiser. Had the error been in the subsidiary's books, and had the report made reference to Oak Ridge's audit, Oak Ridge would answer for the audit of that 18%. The group auditor would still have to show that it was right to rely on that firm.",
+          "text": "Polar Inc.'s group audit uses an appraiser, its own IT auditor, Polar's internal auditors, and Oak Ridge CPAs, which audited a subsidiary with 18% of revenue.\n\nIf the appraiser's land value is wrong, the group auditor answers for it. If the report refers to Oak Ridge, Oak Ridge answers for its audit of the subsidiary, though the group auditor must still justify relying on it.",
           "followups": [
             "What if the group auditor had not made reference?",
             "How does the group auditor vet a referred-to auditor?",
@@ -795,8 +795,8 @@
         }
       ],
       "versions": {
-        "aud-using-the-work-of-others.dividing-responsibility.card-plain": 1,
-        "aud-using-the-work-of-others.dividing-responsibility.card-example": 1,
+        "aud-using-the-work-of-others.dividing-responsibility.card-plain": 2,
+        "aud-using-the-work-of-others.dividing-responsibility.card-example": 2,
         "aud-using-the-work-of-others.dividing-responsibility.card-matters": 1
       }
     }

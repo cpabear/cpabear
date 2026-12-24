@@ -3,16 +3,16 @@
   "hash": "3e12f5cd8d70",
   "answers": [
     {
-      "id": "MCQ-TCP-01211.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-01211.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is 51.5%. Entity attribution multiplies through every link of a chain of ownership, and family attribution then adds all of a family member's shares.\n\n**31.5%.** This multiplies through the chain correctly, 70% × 60% × 75% = 31.5%, but leaves out Ellis's 20%. A spouse is family under §267, and all of a family member's shares are attributed, so Ellis's 20% is added in full.\n\n**51.5%.** This is the answer: 31.5% through the chain plus Ellis's 20%. It is more than 50%, so Avery and Sloth Security are related.\n\n**65%.** This treats Avery as owning all of Polar's holdings because she controls Polar, so it computes 60% × 75% = 45% and adds Ellis's 20%. Control does not change the math: each owner picks up only its share of the entity below, so Avery's 70% of Polar is a link like the others.\n\n**95%.** This attributes all of Cub's 75% stake to Avery because each corporation in the chain controls the next, then adds Ellis's 20%. Entity attribution is proportionate at every level, so the stake shrinks as it moves up: 75% becomes 45% at Polar and 31.5% at Avery.\n\n| Step | Computation | Result |\n|---|---|---:|\n| Cub's stake in Sloth | Owned directly | 75% |\n| Attributed to Polar | 60% × 75% | 45% |\n| Attributed to Avery | 70% × 45% | 31.5% |\n| Add Ellis's shares | 31.5% + 20% | 51.5% |",
+      "text": "The answer is 51.5%. Entity attribution multiplies down a chain, then family shares are added in full.\n\n**31.5%.** This is 70% × 60% × 75% but leaves out Ellis's 20%. A spouse's shares are attributed in full.\n\n**51.5%.** This is the answer: 31.5% through the chain plus Ellis's 20%, over 50%, so Avery and Sloth are related.\n\n**65%.** This gives Avery all of Polar's holdings because Avery controls it (60% × 75% + 20%). Control does not change the math; each owner gets only its proportion.\n\n**95%.** This gives Avery all of Cub's 75% plus 20%. Attribution is proportionate at every level.",
       "followups": [
         "What if Ellis owned only 15% of Sloth Security?",
         "Are Cub and Sloth Security related to each other?",
         "Is Ellis treated as owning Avery's 31.5% too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-01211.mcq-concept.v2",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-01211.mcq-explain-choices": 2,
+    "MCQ-TCP-01211.mcq-explain-choices": 3,
     "MCQ-TCP-01211.mcq-concept": 2,
     "MCQ-TCP-01211.mcq-steps": 2
   }

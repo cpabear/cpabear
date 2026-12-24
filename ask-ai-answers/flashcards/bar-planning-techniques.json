@@ -406,9 +406,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-planning-techniques.target-percentage-of-sales.card-matters.v1",
+          "id": "bar-planning-techniques.target-percentage-of-sales.card-matters.v2",
           "preset": "card-matters",
-          "text": "Many owners think in margins: \"we want to clear 10%.\" If someone turns that into a fixed dollar amount using last year's sales, the target is out of date as soon as sales grow. The company can beat the dollar figure and still earn a thinner margin than the owners asked for.\n\nThe method also shows when a goal is impossible. This product keeps 40 cents of each dollar before fixed costs, so no volume will ever produce 40% of sales as profit. Better to learn that from a calculation than from a year of chasing it with overtime and discounts, both of which make the margin worse.",
+          "text": "Turning \"earn 10% on sales\" into a fixed dollar target from last year's sales goes stale as sales grow. The method also shows impossible goals: with a 40% contribution margin, no volume yields 40% profit. Learning that early avoids chasing it with discounts and overtime that shrink margins.",
           "followups": [
             "Why can't volume alone reach a 40% margin?",
             "How would lower fixed costs change the answer?",
@@ -421,7 +421,7 @@
       "versions": {
         "bar-planning-techniques.target-percentage-of-sales.card-plain": 1,
         "bar-planning-techniques.target-percentage-of-sales.card-steps": 1,
-        "bar-planning-techniques.target-percentage-of-sales.card-matters": 1
+        "bar-planning-techniques.target-percentage-of-sales.card-matters": 2
       }
     },
     {
@@ -535,9 +535,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-planning-techniques.cost-structure-indifference-point.card-steps.v1",
+          "id": "bar-planning-techniques.cost-structure-indifference-point.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Extra fixed cost of automating:** $180,000 - $100,000 = $80,000.\n2. **Extra margin on each unit.** The price is the same for both lines, so the gain is the drop in variable cost: $12 - $8 = $4.\n3. **Volume that earns it back:** $80,000 ÷ $4 = **20,000 units**.\n4. **Check the total costs there.** Manual: $100,000 + 20,000 × $12 = $340,000. Automated: $180,000 + 20,000 × $8 = $340,000.\n\nTo pick a line above that point, look at the margin rather than the fixed costs. The **automated** line saves $4 on every added unit, so it pulls ahead. Choosing the line with the lower fixed costs at every volume is the common mistake.",
+          "text": "1. **Extra fixed cost of automating:** $180,000 - $100,000 = $80,000.\n2. **Savings per unit:** $12 - $8 = $4.\n3. **Volume to recover it:** $80,000 ÷ $4 = **20,000 units**.\n4. **Check the total costs there.** Manual: $100,000 + 20,000 × $12 = $340,000. Automated: $180,000 + 20,000 × $8 = $340,000.\n\nAbove 20,000, pick the **automated** line, since it saves $4 on every added unit. Lower fixed cost does not always win.",
           "followups": [
             "What is the difference in income at 15,000 units?",
             "What if the automated line's variable cost were $10?",
@@ -547,9 +547,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-planning-techniques.cost-structure-indifference-point.card-matters.v1",
+          "id": "bar-planning-techniques.cost-structure-indifference-point.card-matters.v2",
           "preset": "card-matters",
-          "text": "Cost structure is hard to undo. A company that automates and then sells 12,000 units earns 8,000 × $4 = $32,000 less than it would have with the old line, every year, and cannot send the equipment back. One that keeps the manual line while sales climb to 50,000 gives up $120,000 a year, and a rival with lower unit costs can undercut its price.\n\nThe calculation turns an argument about technology into a question about demand: are we confident of selling more than 20,000? If the sales forecast sits near that number, the choice is really about risk, and the two lines do not share it equally.",
+          "text": "Cost structure is hard to undo. An automated company selling 12,000 units earns 8,000 × $4 = $32,000 less than with the manual line. A manual company selling 50,000 gives up $120,000 a year. So the real question is whether demand will top 20,000, and near that point the choice is about risk.",
           "followups": [
             "Which line is safer if demand is uncertain?",
             "Does this point show when automating pays off?",
@@ -561,8 +561,8 @@
       ],
       "versions": {
         "bar-planning-techniques.cost-structure-indifference-point.card-plain": 1,
-        "bar-planning-techniques.cost-structure-indifference-point.card-steps": 1,
-        "bar-planning-techniques.cost-structure-indifference-point.card-matters": 1
+        "bar-planning-techniques.cost-structure-indifference-point.card-steps": 2,
+        "bar-planning-techniques.cost-structure-indifference-point.card-matters": 2
       }
     },
     {
@@ -735,9 +735,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-planning-techniques.cash-breakeven-point.card-matters.v1",
+          "id": "bar-planning-techniques.cash-breakeven-point.card-matters.v2",
           "preset": "card-matters",
-          "text": "In a slump, the two numbers support different decisions. An owner selling 14,000 units sees a loss and may close the business in a panic, although it brings in $50,000 more cash a year than it pays out. Closing would throw that away.\n\nThe opposite mistake is slower. An owner who watches only the bank balance feels fine at 13,000 units for years, until the machines wear out and there is nothing set aside to replace them. Whoever paid for the plant has earned nothing on it in the meantime. Cash breakeven tells you whether you can survive the year, not whether you should be in the business.",
+          "text": "At 14,000 units, the company shows a loss but brings in $50,000 more cash than it pays out, so closing in a panic would waste that. But watching only cash hides that owners earn nothing on the plant and nothing is set aside to replace it. Cash breakeven measures survival, not success.",
           "followups": [
             "How long can a company operate between the two points?",
             "Should a lender look at cash or accounting breakeven?",
@@ -750,7 +750,7 @@
       "versions": {
         "bar-planning-techniques.cash-breakeven-point.card-plain": 1,
         "bar-planning-techniques.cash-breakeven-point.card-steps": 1,
-        "bar-planning-techniques.cash-breakeven-point.card-matters": 1
+        "bar-planning-techniques.cash-breakeven-point.card-matters": 2
       }
     },
     {

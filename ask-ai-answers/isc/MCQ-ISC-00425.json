@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00425.mcq-concept.v1",
+      "id": "MCQ-ISC-00425.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how each of the chapter's frameworks scales to fit organizations of different sizes and risks.\n\nThe idea: no single set of controls fits every organization. Each framework has a built-in way to scale, and the method follows from what kind of framework it is.\n\n| Framework | Level | How it scales |\n|---|---|---|\n| NIST CSF 2.0 | Outcomes | Tiers 1 to 4; Current and Target Profiles |\n| NIST Privacy Framework | Outcomes | Implementation Tiers; Profiles |\n| **NIST SP 800-53 Rev. 5** | Controls | **Baselines (in SP 800-53B) and tailoring** |\n| **CIS Controls v8.1** | Controls | **Implementation Groups IG1 to IG3** |\n| COBIT 2019 | Governance | Design factors tailor the governance system |\n\nThe two control sources scale in opposite directions. The CIS Controls are a short, prioritized list, so they scale up: an organization starts with IG1's essential cyber hygiene and adds the IG2 and IG3 safeguards as its environment grows more complex and its data more sensitive. SP 800-53 is a comprehensive catalog, so it scales by selection: Revision 5 moved the control baselines to SP 800-53B as starting points, and each organization tailors them to its systems and risk tolerance, including by setting organization-defined parameters.\n\nBear asks which framework scales through Implementation Groups (the CIS Controls) and which through baselines and tailoring (SP 800-53), in that order. See [How the Frameworks Fit Together](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#how-the-frameworks-fit-together).",
+      "text": "Each framework has its own way of scaling.\n\n| Framework | How it scales |\n|---|---|\n| NIST CSF 2.0 | Tiers and Profiles |\n| **SP 800-53 Rev. 5** | **Baselines (in SP 800-53B) and tailoring** |\n| **CIS Controls v8.1** | **Implementation Groups IG1 to IG3** |\n| COBIT 2019 | Design factors |\n\nCIS is short and prioritized, so organizations add safeguards as risk grows. SP 800-53 is a large catalog, so they start from a baseline and tailor it. See [How the Frameworks Fit Together](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#how-the-frameworks-fit-together).",
       "followups": [
         "Why is SP 800-53 called a catalog rather than a list?",
         "What marks an organization as IG3?",
         "How do the CIS Controls map to CSF 2.0?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-ISC-00425.mcq-explain-choices": 1,
-    "MCQ-ISC-00425.mcq-concept": 1,
+    "MCQ-ISC-00425.mcq-concept": 2,
     "MCQ-ISC-00425.mcq-remember": 1
   }
 }

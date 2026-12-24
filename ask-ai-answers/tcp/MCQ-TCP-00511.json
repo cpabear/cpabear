@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00511.mcq-concept.v1",
+      "id": "MCQ-TCP-00511.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a new business deducts the costs of getting started, and the one kind of cost that is never deducted.\n\nThe idea: costs of creating an entity or preparing to open a business benefit its whole life, so they are capitalized, but the law lets a small amount be deducted at once and the rest be spread over 15 years.\n\n| Cost | Examples | Treatment |\n|---|---|---|\n| Organizational costs (§709 for a partnership) | Legal fees for the partnership agreement, state filing fees | Deduct up to $5,000 in the year the business begins, reduced dollar for dollar by costs above $50,000; amortize the rest over 180 months from the month the business begins |\n| Start-up costs (§195) | Market studies, training employees before opening | The same rule, figured separately |\n| Syndication costs | Brokerage commissions and offering documents to sell interests | Neither deducted nor amortized |\n\nHoney Bear's $32,000 of legal and filing fees are organizational costs. They are below $50,000, so the full $5,000 is deducted, and the other $27,000 is amortized at $27,000 / 180 = $150 a month for July through December, $900. The $18,000 of commissions to sell interests are syndication costs and are never deducted. The deduction is $5,000 + $900 = $5,900. See [Organizational, Start-Up, and Syndication Costs](/tcp/entity-tax-planning/formation-and-liquidation#organizational-start-up-and-syndication-costs).",
+      "text": "Costs of creating or opening a business are capitalized, but part may be deducted at once:\n\n| Cost | Examples | Treatment |\n|---|---|---|\n| Organizational costs (§709 for a partnership) | Legal fees for the partnership agreement, state filing fees | Deduct up to $5,000 in the year the business begins, reduced dollar for dollar by costs above $50,000; amortize the rest over 180 months from the month the business begins |\n| Start-up costs (§195) | Market studies, training employees before opening | The same rule, figured separately |\n| Syndication costs | Brokerage commissions and offering documents to sell interests | Neither deducted nor amortized |\n\nThe $32,000 of legal and filing fees are organizational: $5,000 is deducted now, plus $900 ($27,000 ÷ 180 × 6 months). The $18,000 of commissions is a syndication cost, never deducted. Total: $5,900. See [Organizational, Start-Up, and Syndication Costs](/tcp/entity-tax-planning/formation-and-liquidation#organizational-start-up-and-syndication-costs).",
       "followups": [
         "Do organizational and start-up costs share one $5,000 limit?",
         "Are offering documents syndication costs too?",
         "Does a corporation follow the same 180-month rule?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00511.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00511.mcq-explain-choices": 1,
-    "MCQ-TCP-00511.mcq-concept": 1,
+    "MCQ-TCP-00511.mcq-concept": 2,
     "MCQ-TCP-00511.mcq-steps": 1
   }
 }

@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-00278.mcq-concept.v1",
+      "id": "MCQ-ISC-00278.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how `CREATE TABLE` constraints enforce the three integrity rules in the database itself.\n\nA constraint is a rule the database checks on every row it saves, refusing any row that breaks it. The chapter's Invoices definition switches on all three integrity rules:\n\n| Constraint | Rule enforced | Refuses |\n|---|---|---|\n| `InvoiceID INTEGER PRIMARY KEY` | Entity integrity | A duplicate or missing InvoiceID |\n| `CustomerID ... REFERENCES Customers (CustomerID)` | Referential integrity | A customer that is not in Customers |\n| `NOT NULL` and `CHECK` | Domain integrity | A missing value, a zero or negative amount, or a status outside the list |\n\nApplied to the four new invoices:\n\n- Invoice 5008 for Kodiak Partners has a duplicate ID, so it is refused.\n- Invoice 5009 is for customer 199, who does not exist, so it is refused.\n- Invoice 5011 has a status of Void, which is not allowed, so it is refused.\n- Invoice 5010 for Sun Bear Sporting, $2,500, Open, passes every check.\n\nSun Bear's NULL credit limit sits in Customers, and none of these constraints looks at it, so the database accepts invoice 5010. Constraints are evidence that integrity rules are applied rather than merely intended, but they enforce only the rules they state. See [Commands That Change Data or Structure](/isc/data-management/sql-joins-and-query-review#commands-that-change-data-or-structure).",
+      "text": "A **constraint** is a rule the database checks on every row it saves, refusing rows that break it.\n\n| Constraint | Rule enforced | Refuses |\n|---|---|---|\n| `InvoiceID INTEGER PRIMARY KEY` | Entity integrity | A duplicate or missing InvoiceID |\n| `CustomerID ... REFERENCES Customers (CustomerID)` | Referential integrity | A customer that is not in Customers |\n| `NOT NULL` and `CHECK` | Domain integrity | A missing value, a zero or negative amount, or a status outside the list |\n\nSo invoice 5008 (duplicate ID), 5009 (no such customer), and 5011 (status Void) are refused. Invoice 5010 passes. A missing credit limit sits in Customers, and no constraint here looks at it, so billing such a customer is a credit control question. Constraints enforce only the rules they state. See [Commands That Change Data or Structure](/isc/data-management/sql-joins-and-query-review#commands-that-change-data-or-structure).",
       "followups": [
         "Why are constraints better evidence than a written policy?",
         "What does entity integrity require of a primary key?",
         "Which category of SQL command is CREATE TABLE?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-ISC-00278.mcq-explain-choices": 1,
-    "MCQ-ISC-00278.mcq-concept": 1,
+    "MCQ-ISC-00278.mcq-concept": 2,
     "MCQ-ISC-00278.mcq-remember": 1
   }
 }

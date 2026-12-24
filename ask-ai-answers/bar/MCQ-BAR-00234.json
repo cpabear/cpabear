@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00234.mcq-concept.v1",
+      "id": "MCQ-BAR-00234.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a choice of cost structure affects two different things: profit at a given volume and the risk around it.\n\nThe idea: automation trades variable cost for fixed cost. That raises the margin on every unit, so at a high enough volume the automated line earns more. But it also raises the fixed bill that must be paid whatever happens, so its income swings more when volume moves. Those are separate questions, and one line can earn less while carrying more leverage.\n\nThe rules:\n\n- Indifference point = Difference in fixed costs ÷ Difference in CM per unit. Below it, the lower-fixed-cost alternative earns more; above it, the higher-margin one does.\n- DOL = Contribution margin ÷ Operating income. The structure with more fixed cost usually has the higher DOL, but compute it to be sure.\n\nFor Grizzly, the indifference point is ($330,000 - $150,000) ÷ ($36 - $24) = $180,000 ÷ $12 = 15,000 units. At the expected 12,000 units:\n\n| | Manual | Automated |\n|---|---:|---:|\n| Operating income | $288,000 - $150,000 = $138,000 | $432,000 - $330,000 = $102,000 |\n| DOL | $288,000 ÷ $138,000 = 2.09 | $432,000 ÷ $102,000 = 4.24 |\n\nSo the manual line earns more and the automated line has the higher operating leverage: manual; automated. Bear Co.'s automated plant shows the same leverage pattern, with a DOL of 2.73 at 10,000 coolers against 2.50 for the current plant. See [Comparing Cost Structures: The Indifference Point](/bar/business-analysis-prospective/planning-techniques#comparing-cost-structures-the-indifference-point).",
+      "text": "Automation trades variable cost for fixed cost. That raises the margin per unit but also the fixed bill. So profit at a given volume and risk are separate questions.\n\n- Indifference point = difference in fixed costs ÷ difference in CM per unit. Below it, the lower-fixed-cost option earns more.\n- DOL = contribution margin ÷ operating income. More fixed cost usually means higher DOL.\n\nAt 12,000 units, below the 15,000 tie point, the manual line earns more but the automated line has more leverage.\n\nSee [Comparing Cost Structures: The Indifference Point](/bar/business-analysis-prospective/planning-techniques#comparing-cost-structures-the-indifference-point).",
       "followups": [
         "Why do higher fixed costs raise operating leverage?",
         "What would each line earn at 15,000 units?",
         "How do the two lines' margins of safety compare?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00234.mcq-explain-choices": 1,
-    "MCQ-BAR-00234.mcq-concept": 1,
+    "MCQ-BAR-00234.mcq-concept": 2,
     "MCQ-BAR-00234.mcq-remember": 1
   }
 }

@@ -15,20 +15,20 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00971.mcq-concept.v1",
+      "id": "MCQ-TCP-00971.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests how intercompany services, rent, and interest are handled.\n\n**The idea.** A loan between two divisions of one company produces no income: the interest one division pays the other is just money moving inside the business. A consolidated return gets the same answer automatically, because it adds both members' results together.\n\n**The rule.** When one member performs services for another, rents it property, or lends it money, the payee's income and the payer's deduction usually fall in the same year and cancel out in CTI. No adjustment is needed, but both sides must stay in. Removing only the income, or only the deduction, is a common error. The exception is a payment the payer capitalizes instead of deducting, such as a fee for work on a building it is constructing: then the payee's net profit is deferred and taken into account as the payer depreciates the asset.\n\n**Applied here.** Bear Co. reports $30,000 of interest income and Cub Supply deducts $30,000 of interest expense, both in 2026. Combined, they net to zero, so the group makes no adjustment. Taking out either side alone would misstate CTI by $30,000.\n\nThe chapter covers this in [Services, Rent, and Interest](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#services-rent-and-interest) and lists the one-sided elimination among its [Common Traps](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#common-traps).",
+      "text": "A loan between two divisions of one company produces no income. A consolidated return gets the same result by adding both members together.\n\nFor services, rent, and interest, the payee's income and the payer's deduction usually fall in the same year and offset. Both sides stay in. Removing only one is a common error. The exception is a payment the payer capitalizes: then the payee's net profit is deferred and taken into account as the payer depreciates the asset.\n\nHere Cub Supply deducts the $30,000 that Bear Co. reports, so no adjustment is needed.\n\nSee [Services, Rent, and Interest](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#services-rent-and-interest).",
       "followups": [
         "When is a fee paid between members deferred?",
         "How was the interest handled in the chapter's worked case?",
         "What if Bear Co. capitalized costs of doing the work?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-TCP-00971.mcq-explain-choices": 1,
-    "MCQ-TCP-00971.mcq-concept": 1
+    "MCQ-TCP-00971.mcq-concept": 2
   }
 }

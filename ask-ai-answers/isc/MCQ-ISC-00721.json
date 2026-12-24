@@ -3,33 +3,33 @@
   "hash": "201be193af72",
   "answers": [
     {
-      "id": "MCQ-ISC-00721.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00721.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a disclaimer of opinion, or withdrawal from the engagement. Declaring CC6.4 not relevant omits an applicable trust services criterion, which the chapter treats more severely than any misstatement of the description.\n\n**No effect, since Kingfisher's own report covers physical access.** Kingfisher's SOC 2® report gives users separate assurance about Kingfisher's controls, but CC6.4 still applies to Polar's system. Polar's own description relies on Kingfisher for physical access through a CSOC, so the criterion is met through Kingfisher, not irrelevant. Declaring it not relevant omits an applicable criterion.\n\n**A qualified opinion on the description only.** A qualified opinion on the description answers a material misstatement confined to one part of it, such as Polar's support tools left outside the boundaries. Omitting an applicable criterion leads to a more severe result.\n\n**An adverse opinion on the description only.** An adverse opinion on the description answers a material and pervasive misstatement. Omitting an applicable criterion is a different kind of problem, and it leads instead to a disclaimer or withdrawal. And if the description opinion were adverse, the SOC 2® guide says the other opinions should be adverse too, so \"only\" would not hold anyway.\n\n**A disclaimer of opinion, or withdrawal from the engagement.** This is the answer. Outsourcing an activity does not make its criterion irrelevant. When management omits an applicable trust services criterion and will not correct it, the service auditor disclaims an opinion or withdraws. That is far worse for Polar than the qualified opinion it received for leaving its support tools outside the boundaries.\n\nThe correction is simple: replace the \"not relevant\" statement with a note that CC6.4 is met through Kingfisher's CSOC.",
+      "text": "The answer is a disclaimer of opinion, or withdrawal from the engagement. Calling CC6.4 not relevant omits an applicable trust services criterion, which is more serious than a description misstatement.\n\n**No effect, since Kingfisher's own report covers physical access.** Polar relies on Kingfisher through a CSOC (a control assumed at the subservice organization). So CC6.4 is met through Kingfisher; it is not irrelevant.\n\n**A qualified opinion on the description only.** That answers a material misstatement confined to one part of the description. Omitting a criterion is more severe.\n\n**An adverse opinion on the description only.** That answers a material and pervasive misstatement. Also, when the description opinion is adverse, the SOC 2® guide says the others should be too.\n\n**A disclaimer of opinion, or withdrawal from the engagement.** This is the answer. Outsourcing an activity does not make its criterion irrelevant. When management omits an applicable criterion and will not correct it, this is the result.",
       "followups": [
         "How should Polar's description present CC6.4 instead?",
         "What does DC8 require for criteria that are not relevant?",
         "What replaced excerpt 10 in Polar's final description?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00721.mcq-concept.v1",
+      "id": "MCQ-ISC-00721.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the rule that a carved-out activity is still relevant, and the severe result of omitting an applicable criterion.\n\nThe idea: when a service organization hands an activity to a subservice organization, the risk does not disappear. Polar's customers' data still sits in data centers, and someone must restrict physical access to them. Under the carve-out method, Polar's description points to the subservice organization's controls (CSOCs) that meet the criterion. The criterion stays in the report; only who performs the control changes.\n\nThe rule: DC8 lets a description name criteria that are not relevant to the system, with the reasons. Outsourcing is not such a reason. A criterion met through a subservice organization's controls is still relevant, and the description points to the CSOCs.\n\nThe effect of refusing escalates with the kind of problem:\n\n| Uncorrected problem | Likely effect |\n|---|---|\n| Material misstatement confined to one part | Qualified opinion on the description |\n| Material and pervasive misstatement | Adverse opinion on the description |\n| An applicable trust services criterion omitted | Disclaimer of opinion, or withdrawal |\n\nPolar's draft says CC6.4 is not relevant because it operates no data centers, while the same draft relies on Kingfisher to restrict physical access, with a CSOC for it. If management refuses to treat CC6.4 as relevant, an applicable criterion is omitted, and the likely result is a disclaimer or withdrawal. See [Conclusions and Report Effect](/isc/soc-engagements/evaluating-the-system-description#conclusions-and-report-effect).",
+      "text": "Outsourcing an activity does not remove its risk. Under the carve-out method, the criterion stays in the report and the description points to the subservice organization's controls (CSOCs) that meet it.\n\nDC8 lets a description name criteria that are not relevant, with reasons, but outsourcing is not such a reason.\n\nThe more serious the uncorrected problem, the harsher the result:\n\n| Uncorrected problem | Likely effect |\n|---|---|\n| Material misstatement confined to one part | Qualified opinion on the description |\n| Material and pervasive misstatement | Adverse opinion on the description |\n| An applicable trust services criterion omitted | Disclaimer of opinion, or withdrawal |\n\nPolar calls CC6.4 (restricting physical access) not relevant while relying on Kingfisher for that very access. Refusing to fix this leads to a disclaimer or withdrawal.\n\nSee [Conclusions and Report Effect](/isc/soc-engagements/evaluating-the-system-description#conclusions-and-report-effect).",
       "followups": [
         "What did the worksheet conclude for DC8?",
         "How does Polar monitor Kingfisher under the carve-out method?",
         "What if Polar refused only to delete the advertising claim?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00721.mcq-explain-choices": 1,
-    "MCQ-ISC-00721.mcq-concept": 1,
+    "MCQ-ISC-00721.mcq-explain-choices": 2,
+    "MCQ-ISC-00721.mcq-concept": 2,
     "MCQ-ISC-00721.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "1a68cf4198e2",
   "answers": [
     {
-      "id": "MCQ-AUD-00985.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00985.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is obtain written representations from management about the RSI. The auditor does not audit RSI. It applies three limited procedures instead: inquiry, comparison, and written representations.\n\n**Obtain written representations from management about the RSI.** This is the answer. The representations cover the same matters as the auditor's inquiries: the methods used to prepare the information, whether it is measured and presented according to the prescribed guidelines, whether the methods changed from the prior period and why, and any significant assumptions or interpretations.\n\n**Recompute the actuarially determined amounts in the pension schedule.** Recomputation is an audit procedure aimed at supporting an opinion on the figures. The auditor gives no opinion on RSI, so it does not recompute the actuarial amounts.\n\n**Vouch the amounts in the budgetary comparison schedule to source documents.** Vouching tests amounts in detail, which goes beyond limited procedures. The auditor instead compares the RSI for consistency with management's responses, the basic financial statements, and other knowledge obtained during the audit.\n\n**Test the operating effectiveness of controls over preparing the MD&A.** Testing controls is not one of the limited procedures, which provide no assurance on the information.\n\nThe limited procedures are designed to catch RSI that is missing, inconsistent, or clearly not prepared according to the guidelines. They do not provide any assurance, which is why the report says the auditor does not express an opinion or provide any assurance on the RSI.",
+      "text": "The answer is obtain written representations from management about the RSI. The auditor does not audit RSI. It applies only inquiry, comparison, and written representations.\n\n**Obtain written representations from management about the RSI.** This is the answer. They cover the same matters as the inquiries, such as the methods used and whether the guidelines were followed.\n\n**Recompute the actuarially determined amounts in the pension schedule.** Recomputing supports an opinion on the figures, and the auditor gives none on RSI.\n\n**Vouch the amounts in the budgetary comparison schedule to source documents.** Detailed testing goes beyond limited procedures. The auditor compares for consistency instead.\n\n**Test the operating effectiveness of controls over preparing the MD&A.** Testing controls is not one of the limited procedures, which give no assurance.",
       "followups": [
         "What does the auditor report about RSI afterward?",
         "What if management refuses to answer the auditor's inquiries?",
         "What if the RSI departs from the GASB's guidelines?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00985.mcq-concept.v1",
+      "id": "MCQ-AUD-00985.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the work the auditor does on required supplementary information. The idea: the GASB requires RSI to accompany the statements, so the auditor should notice if it is missing or plainly wrong. But it is not part of the statements, so the auditor does not audit it.\n\nUnder AU-C 730, the auditor applies three limited procedures:\n\n1. **Inquire** of management about the methods used to prepare the information, including whether it is measured and presented according to the prescribed guidelines, whether the methods changed from the prior period (and why), and whether any significant assumptions or interpretations underlie it.\n2. **Compare** the information for consistency with management's responses, the basic financial statements, and other knowledge obtained during the audit.\n3. **Obtain written representations** from management about the RSI, covering the same matters as the inquiries.\n\nThese procedures catch information that is missing, inconsistent, or clearly not prepared according to the guidelines. They provide no assurance, so the report states that the auditor does not express an opinion or provide any assurance on the RSI.\n\nFor Bear City's MD&A, budgetary comparison schedule, and pension schedule, recomputing, vouching, and testing controls would all be audit work. The one limited procedure among the choices is obtaining written representations about the RSI. See [Limited Procedures](/aud/completing-the-audit-and-reporting/supplementary-information#limited-procedures).",
+      "text": "The GASB requires RSI to accompany the statements, so the auditor should notice if it is missing or plainly wrong. But it is not part of them, so it is not audited.\n\nUnder AU-C 730, the auditor:\n\n1. **Inquires** of management about the methods of preparing the information, whether it follows the prescribed guidelines, whether methods changed and why, and any significant assumptions or interpretations.\n2. **Compares** it with management's answers, the basic financial statements, and other audit knowledge.\n3. **Obtains written representations** on the same matters as the inquiries.\n\nThese give no assurance, and the report says so.\n\nSee [Limited Procedures](/aud/completing-the-audit-and-reporting/supplementary-information#limited-procedures).",
       "followups": [
         "How do these differ from procedures on supplementary information?",
         "Why does RSI get no assurance at all?",
         "What do the written representations about RSI cover?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00985.mcq-explain-choices": 1,
-    "MCQ-AUD-00985.mcq-concept": 1,
+    "MCQ-AUD-00985.mcq-explain-choices": 2,
+    "MCQ-AUD-00985.mcq-concept": 2,
     "MCQ-AUD-00985.mcq-remember": 1
   }
 }

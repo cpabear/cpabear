@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00458.mcq-steps.v1",
+      "id": "MCQ-REG-00458.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Set each spouse's limit.** Both are 40, so there is no catch-up: $7,500 each.\n2. **Find the couple's earned income.** Ken's wages, $11,000. Lia has none, and the $2,500 of interest is not earned income.\n3. **Apply the combined limit.** Combined contributions cannot exceed combined earned income, so the most they can deduct together is $11,000, less than 2 × $7,500 = $15,000.\n4. **Allocate it.** Ken's own contribution uses $7,500, leaving $11,000 - $7,500 = $3,500 to support Lia's spousal IRA contribution.\n5. **Check deductibility.** Neither is an active participant in an employer plan, so both contributions are fully deductible: $7,500 + $3,500 = $11,000.\n6. **Note the excess.** Lia's other $7,500 - $3,500 = $4,000 is an excess contribution.\n\nThe answer is $11,000. On the exam, cap a couple's IRA contributions twice: at the annual limit for each person, then at their combined earned income.",
+      "text": "1. **Set each spouse's limit.** Both are 40: $7,500 each.\n2. **Find their earned income.** Ken's $11,000 wages. The $2,500 of interest does not count.\n3. **Cap the total at earned income:** $11,000, less than $15,000.\n4. **Split it.** Ken uses $7,500, leaving $11,000 - $7,500 = $3,500 for Lia's spousal IRA.\n5. **Check deductibility.** Neither is in an employer plan, so all of it is deductible: **$11,000**. Lia's other $4,000 is excess.",
       "followups": [
         "What if Lia had $3,000 of self-employment income?",
         "How much excise tax applies to Lia's excess?",
         "What if both spouses were 50 or older?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-REG-00458.mcq-explain-choices": 1,
     "MCQ-REG-00458.mcq-concept": 1,
-    "MCQ-REG-00458.mcq-steps": 1
+    "MCQ-REG-00458.mcq-steps": 2
   }
 }

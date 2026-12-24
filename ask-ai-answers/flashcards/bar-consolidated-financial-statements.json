@@ -817,9 +817,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-consolidated-financial-statements.vie-reassessment-timing.card-example.v1",
+          "id": "bar-consolidated-financial-statements.vie-reassessment-timing.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co. invests in Den Holdings in Year 1 and concludes that Den is not a VIE.\n\n- **Year 2:** Den has unexpectedly heavy losses, and its equity falls from $900,000 to $300,000. Losses alone do not reopen the question.\n- **Year 3:** Den takes on a new and much riskier line of business, which raises its expected losses. That is a specified event. Bear Co. looks again and finds that Den is now a VIE, run by another company.\n- **Year 4:** the contract to direct Den's operations passes to Bear Co., which also guarantees its debt. Bear Co. has to notice this whenever it happens, and it consolidates Den from then on.",
+          "text": "Bear Co. invests in Den Holdings and concludes Den is not a VIE.\n\n- **Heavy losses in Year 2:** losses alone do not reopen the question.\n- **A much riskier new business line in Year 3:** this raises expected losses and is a specified event, so Bear Co. reassesses. Den is now a VIE, run by another company.\n- **Year 4:** Bear Co. gets the power to direct Den and guarantees its debt. Because primary beneficiary status is monitored continuously, Bear Co. consolidates Den from then on.",
           "followups": [
             "What if Den had raised new equity in Year 3?",
             "Who consolidated Den in Year 3?",
@@ -843,7 +843,7 @@
       ],
       "versions": {
         "bar-consolidated-financial-statements.vie-reassessment-timing.card-plain": 1,
-        "bar-consolidated-financial-statements.vie-reassessment-timing.card-example": 1,
+        "bar-consolidated-financial-statements.vie-reassessment-timing.card-example": 2,
         "bar-consolidated-financial-statements.vie-reassessment-timing.card-matters": 1
       }
     },
@@ -1252,9 +1252,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-consolidated-financial-statements.deconsolidation-gain-computation.card-matters.v1",
+          "id": "bar-consolidated-financial-statements.deconsolidation-gain-computation.card-matters.v2",
           "preset": "card-matters",
-          "text": "Of the $140,000, $50,000 comes from putting a new value on shares the parent still holds. No one paid for them. An investor who compares the gain with the $450,000 received should know that, or they will overrate the sale.\n\nThe fair value step has a lasting effect as well. The 30% starts at $290,000 instead of its share of book value, 30% × $800,000 = $240,000. If the company's value slips later, the parent has $50,000 more to lose on its books. Because the retained stake is often hard to price, a parent eager for a gain has a reason to value it high, and auditors look closely.",
+          "text": "Of the $140,000 gain, $50,000 comes from remeasuring shares the parent still holds. Its share of book value is 30% × $800,000 = $240,000, but it is recorded at $290,000. No one paid for that increase. If value later slips, there is more to write down, so auditors look closely at that fair value.",
           "followups": [
             "Why does keeping control produce no gain?",
             "What happens to the subsidiary's goodwill?",
@@ -1267,7 +1267,7 @@
       "versions": {
         "bar-consolidated-financial-statements.deconsolidation-gain-computation.card-plain": 1,
         "bar-consolidated-financial-statements.deconsolidation-gain-computation.card-steps": 1,
-        "bar-consolidated-financial-statements.deconsolidation-gain-computation.card-matters": 1
+        "bar-consolidated-financial-statements.deconsolidation-gain-computation.card-matters": 2
       }
     }
   ]

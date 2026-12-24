@@ -3,32 +3,32 @@
   "hash": "2131df3cf433",
   "answers": [
     {
-      "id": "MCQ-AUD-01474.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01474.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that each customer reviews its payroll register before payment. A complementary user entity control is one the service organization assumes each customer performs itself, and the service organization's controls achieve their objectives only if the customer does.\n\n**Each customer reviews its register.** This is the answer. The processor's system is designed on the assumption that customers check what it produces before money goes out. The description of the system lists such controls so that customers, and their auditors, know what is expected of them. Panda's auditor determines whether Panda performs this review and tests it if it plans to rely on the processor's related controls.\n\n**The processor reconciles its tax deposits.** This is the processor's own control, performed at the processor and covered by the service auditor's examination. It is not something Panda does.\n\n**The data center restricts physical access.** This is a control the processor assumes the data center performs. Under the carve-out method, the description identifies it as a complementary subservice organization control. The mistake is mixing up the two kinds of complementary controls: user entity controls are performed by customers, subservice organization controls by the subservice organization.\n\n**The service auditor tests payroll changes.** This is a test of controls by the service auditor in a Type 2 engagement, not a control at all. It is evidence about a control, gathered by the service auditor rather than performed by Panda.\n\n| Control | Performed by | Called |\n|---|---|---|\n| Register review before payment | Each customer | Complementary user entity control |\n| Tax deposit reconciliation | Processor | Service organization control |\n| Physical access at the data center | Data center | Complementary subservice organization control |",
+      "text": "The answer is that each customer reviews its payroll register before payment. A complementary user entity control (CUEC) is one the service organization assumes each customer performs itself.\n\n**Each customer reviews its register.** This is the answer. The processor's system assumes customers check the output before money goes out, so the description lists it.\n\n**The processor reconciles its tax deposits.** This is the processor's own control, not something a customer does.\n\n**The data center restricts physical access.** The processor assumes the data center does this. Under carve-out, it is a complementary subservice organization control, not a user entity one.\n\n**The service auditor tests payroll changes.** This is a test of controls by the service auditor, not a control.",
       "followups": [
         "What happens if Panda does not review its registers?",
         "Who designs and operates complementary user entity controls?",
         "How would the inclusive method treat the data center?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01474.mcq-concept.v1",
+      "id": "MCQ-AUD-01474.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests complementary user entity controls (CUECs). In plain English: a service organization cannot control everything from its side. It builds its system assuming each customer does certain things, and its controls work only when customers do them.\n\n**The rule.** Service organizations design their systems assuming that each customer will perform certain controls of its own. The system description lists these complementary user entity controls. The service organization's controls achieve their objectives only if the user entity's complementary controls are in place and working. The user auditor determines whether the user entity has them and tests them if it plans to rely on the related controls at the service organization. Separately, under the carve-out method, the description identifies complementary subservice organization controls: the controls the service organization assumes its subservice organization performs.\n\n**Applied here.** Of the four items, only the register review is something the processor expects each customer, such as Panda, to do. The tax deposit reconciliation is the processor's own control. Physical access at the data center is a complementary subservice organization control, because the processor assumes the data center performs it. The service auditor's sample of payroll changes is a test, not a control. So the register review is the one the description would list as a CUEC, and Panda's auditor would check that Panda performs it before relying on the processor's related controls.\n\nSee [Complementary User Entity Controls](/aud/internal-control/soc-reports#complementary-user-entity-controls).",
+      "text": "A service organization designs its system assuming each customer does certain things. These are complementary user entity controls, listed in the system description. The service organization's control objectives are met only if customers perform them.\n\nSo the user auditor checks that the user entity has them, and tests them if it relies on related controls. Under carve-out, the description also lists complementary subservice organization controls, which the subservice organization is assumed to perform.\n\nOnly the register review is something a customer such as Panda does. See [Complementary User Entity Controls](/aud/internal-control/soc-reports#complementary-user-entity-controls).",
       "followups": [
         "Does a clean SOC report cover Panda's own controls?",
         "What other CUECs might a payroll processor list?",
         "What if Panda stopped its register reviews midyear?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01474.mcq-explain-choices": 1,
-    "MCQ-AUD-01474.mcq-concept": 1
+    "MCQ-AUD-01474.mcq-explain-choices": 2,
+    "MCQ-AUD-01474.mcq-concept": 2
   }
 }

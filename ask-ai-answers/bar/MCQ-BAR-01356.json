@@ -3,16 +3,16 @@
   "hash": "5202674585ac",
   "answers": [
     {
-      "id": "MCQ-BAR-01356.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-01356.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is units produced during the period equal units sold. CVP treats all fixed costs as expenses of the period, which matches the absorption-costing income statement only when production equals sales.\n\n**The selling price is the same at every volume.** Kodiak sold at its budgeted price, so revenue was linear, as the model assumes. Nothing in the facts suggests a price change.\n\n**Units produced equal units sold.** This is the answer. Kodiak made 50,000 tents but sold 40,000. Under absorption costing, each tent made carries part of the fixed manufacturing overhead, so the 10,000 tents in ending inventory carry $90,000 of the year's fixed overhead onto the balance sheet instead of the income statement. That deferral, $9 a tent, is exactly the $90,000 of reported income at what the model calls breakeven.\n\n**The sales mix stays constant.** Kodiak makes a single tent model, so there is no mix to shift.\n\n**Volume is the only cost driver.** Variable cost per tent and total fixed costs matched the budget, so costs behaved as the model expects. The difference is not in what the costs were but in when the fixed overhead is expensed.\n\nThe broader point from the chapter: when a fact pattern breaks one of the CVP assumptions, recompute rather than adjust the old answer. Here, variable costing, which expenses all fixed overhead in the period, would show the zero operating income that CVP predicts at 40,000 tents.",
+      "text": "The answer is units produced during the period equal units sold. Kodiak made 50,000 tents but sold only 40,000.\n\n**The selling price is the same at every volume.** Kodiak sold its tents at the budgeted price, so revenue behaved as the model assumes.\n\n**Units produced equal units sold.** This is the answer. Absorption costing gives each tent a share of fixed overhead. The 10,000 unsold tents keep $90,000 of it in inventory, which explains income where breakeven predicts zero.\n\n**The sales mix stays constant.** Kodiak makes only one tent model, so it has no mix to change.\n\n**Volume is the only cost driver.** Variable and fixed costs matched the budget. Nothing points to another driver.",
       "followups": [
         "What would Kodiak report if it made only 40,000 tents?",
         "What happens when Kodiak later sells the extra tents?",
         "Which assumption breaks when a second shift is added?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01356.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01356.mcq-explain-choices": 1,
+    "MCQ-BAR-01356.mcq-explain-choices": 2,
     "MCQ-BAR-01356.mcq-concept": 1
   }
 }

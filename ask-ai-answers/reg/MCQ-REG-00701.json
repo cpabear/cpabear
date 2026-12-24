@@ -3,33 +3,33 @@
   "hash": "6c963c375761",
   "answers": [
     {
-      "id": "MCQ-REG-00701.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00701.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that Jordan includes the $8,000 in income and may deduct it as a medical expense. The premiums are a guaranteed payment, and because he could have joined his spouse's subsidized plan, the self-employed health insurance deduction is not available.\n\n**He excludes it from gross income as an employer-paid health benefit.** This treats Jordan as Kodiak's employee. A partner is not an employee, so the exclusion for employer-paid coverage does not apply. Premiums a partnership pays for a partner's services, without regard to its income, are a guaranteed payment: Kodiak deducts them, and Jordan includes them in gross income and in self-employment income.\n\n**He includes it in gross income and deducts it in computing AGI.** This is the right result for a partner with no other coverage available, through the self-employed health insurance deduction. But that deduction is not allowed for any month in which the partner could join a subsidized plan offered by an employer of his spouse. Bear Co. offered Jordan that plan all year, and declining it does not help: being eligible is enough to bar the deduction.\n\n**He includes it in gross income and may not deduct it in any way.** Losing the deduction in computing AGI does not make the premiums nondeductible. They pay for medical insurance, so they are a medical expense.\n\n**He includes it in income and may deduct it as a medical expense.** This is the answer. The $8,000 is included as a guaranteed payment. Jordan may add it to his other medical expenses, which are deductible as an itemized deduction to the extent they exceed 7.5% of his AGI. Whether that produces any deduction depends on whether he itemizes and on the size of his other medical expenses.",
+      "text": "The answer is that Jordan includes it in income and may deduct it as a medical expense. It is a guaranteed payment, and eligibility for the spouse's plan bars the self-employed health insurance deduction.\n\n**He excludes it from gross income as an employer-paid health benefit.** A partner is not an employee, so no exclusion applies.\n\n**He includes it in gross income and deducts it in computing AGI.** That deduction is barred for months the partner could join a spouse's subsidized plan, even if the partner declines it.\n\n**He includes it in gross income and may not deduct it in any way.** The premiums are still medical insurance, so they remain a medical expense.\n\n**He includes it in income and may deduct it as a medical expense.** This is the answer. It is deductible only if he itemizes, to the extent medical expenses exceed 7.5% of AGI.",
       "followups": [
         "What if Bear Co.'s family plan were not subsidized?",
         "Does the $8,000 still bear self-employment tax?",
         "What if Jordan were eligible for only part of 2026?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00701.mcq-concept.v1",
+      "id": "MCQ-REG-00701.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests two rules that work in sequence when a partnership pays a partner's health insurance.\n\n**The premiums are income.** A partner is not an employee of the partnership, so the exclusion an employee gets for employer-paid health coverage does not apply. Premiums paid for a partner's services, without regard to the partnership's income, are a guaranteed payment (Rev. Rul. 91-26). The partnership deducts them, and the partner includes them in gross income and self-employment income.\n\n**The deduction depends on other coverage.** The partner can recover the income tax in one of two ways:\n\n| Situation | Deduction for the premiums |\n|---|---|\n| No subsidized plan available through an employer of the partner or the partner's spouse | Self-employed health insurance deduction in computing AGI, up to earned income from the partnership |\n| Eligible for such a subsidized plan | Only as an itemized medical expense, to the extent medical expenses exceed 7.5% of AGI |\n\nThe test is eligibility, month by month, not enrollment. Jordan could have joined the subsidized plan at his spouse's employer, Bear Co., for all of 2026, so declining it does not help: he gets no deduction in computing AGI for any month. He still includes the $8,000 in income, and he may count it as a medical expense. That is why the answer is that he includes it in income and may deduct it as a medical expense. See [Health insurance premiums paid for a partner](/reg/taxation-of-entities/general-partnership#health-insurance-premiums-paid-for-a-partner).",
+      "text": "Premiums a partnership pays for a partner's services, without regard to its income, are a guaranteed payment, included in gross income and self-employment income.\n\nThe deduction depends on other coverage, month by month:\n\n| Situation | Deduction for the premiums |\n|---|---|\n| No subsidized plan available through an employer of the partner or the partner's spouse | Self-employed health insurance deduction in computing AGI, up to earned income from the partnership |\n| Eligible for such a subsidized plan | Only as an itemized medical expense, to the extent medical expenses exceed 7.5% of AGI |\n\nThe test is eligibility, not enrollment. Jordan could have joined the Bear Co. plan all year, so the $8,000 is only a medical expense.\n\nSee [Health insurance premiums paid for a partner](/reg/taxation-of-entities/general-partnership#health-insurance-premiums-paid-for-a-partner).",
       "followups": [
         "How do the premiums affect Kodiak's ordinary business income?",
         "Can the deduction in computing AGI exceed earned income?",
         "Do the premiums count as self-employment income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00701.mcq-explain-choices": 1,
-    "MCQ-REG-00701.mcq-concept": 1,
+    "MCQ-REG-00701.mcq-explain-choices": 2,
+    "MCQ-REG-00701.mcq-concept": 2,
     "MCQ-REG-00701.mcq-remember": 1
   }
 }

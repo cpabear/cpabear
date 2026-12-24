@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00418.mcq-concept.v1",
+      "id": "MCQ-AUD-00418.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question combines two ideas from the chapter: the risks in payroll, and the difference between preventive and detective controls.\n\n**The risks.** Pay can go to people who do not work for the entity, a fictitious employee or a terminated one never removed, which misstates the occurrence of payroll expense. Pay can also be wrong in amount, through unapproved hours or rates.\n\n**The timing.** Preventive controls stop an error before it is recorded. Detective controls find it afterward, in time to correct it.\n\nPut the four controls on that grid:\n\n| Control | Timing | Main risk addressed |\n|---|---|---|\n| Only HR adds employees to the master file | Preventive | People who do not work here |\n| Supervisors approve hours | Preventive | Amount (hours) |\n| Limit check on hours over 80 | Preventive | Amount (accuracy) |\n| Managers review the register for their staff | Detective | Both |\n\nOnly one control is both detective and aimed at people who do not work for Cub. A department manager reviewing the register after the pay run knows who works for her and roughly what each earns, so she would notice a name that does not belong. The chapter's other detective control for this risk is a periodic comparison of the payroll register with HR's list of active employees. See [Controls in the Payroll Process](/aud/internal-control/controls-in-business-processes#controls-in-the-payroll-process).",
+      "text": "Payroll can go wrong in two ways: paying people who do not work for the entity, or paying the wrong amount. **Preventive** controls stop errors before they are recorded. **Detective** controls find them afterward.\n\n| Control | Timing | Risk |\n|---|---|---|\n| Only HR adds employees | Preventive | Who is paid |\n| Supervisors approve hours | Preventive | Amount |\n| Limit on weekly hours | Preventive | Amount |\n| Managers review the register | Detective | Both |\n\nManagers know their own staff and roughly what they earn, so they can spot a name or amount that is wrong. Comparing the register with HR's active employee list is another detective control.\n\nSee [Controls in the Payroll Process](/aud/internal-control/controls-in-business-processes#controls-in-the-payroll-process).",
       "followups": [
         "How does comparing the register with HR's list work?",
         "Why does payroll get read-only access to the master file?",
         "Which control addresses unauthorized rate changes?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00418.mcq-explain-choices": 1,
-    "MCQ-AUD-00418.mcq-concept": 1,
+    "MCQ-AUD-00418.mcq-concept": 2,
     "MCQ-AUD-00418.mcq-remember": 1
   }
 }

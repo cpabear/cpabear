@@ -3,33 +3,33 @@
   "hash": "55362c52e192",
   "answers": [
     {
-      "id": "MCQ-ISC-00159.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00159.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to add a table whose key is the pair EmployeeID and ProjectID. A many-to-many relationship cannot be stored with a foreign key in either table, so the database uses a junction table with one row for each pairing.\n\n**Add a ProjectID foreign key to the Employees table.** A foreign key field holds one value, so each employee could belong to only one project. That is a one-to-many relationship (one project, many employees), not many-to-many.\n\n**Add Project1, Project2, and Project3 fields to the Employees table.** Numbered columns are a repeating group, which breaks first normal form, the rule that a table holds no repeating fields. An employee on a fourth project has nowhere to go, and there is no place for the hours worked on each project.\n\n**Add a table whose key is the pair EmployeeID and ProjectID.** This is the answer. A junction table, such as EmployeeProjects, has one row for each employee on each project. Its composite primary key (EmployeeID, ProjectID) identifies each pairing, each field is a foreign key to its own parent table, and a HoursWorked field records the fact that belongs to the pairing. The design turns one many-to-many relationship into two one-to-many relationships.\n\n**Add an EmployeeID foreign key to the Projects table.** This is the first mistake turned around: each project could have only one employee, a one-to-many relationship in the other direction (one employee, many projects).\n\nThe hours are the tell in the stem. They depend on both the employee and the project, so they cannot live in either table; they need a row for the pairing.",
+      "text": "The answer is to add a table whose key is the pair EmployeeID and ProjectID. A many-to-many relationship needs this junction table, with one row for each pairing.\n\n**Add a ProjectID foreign key to the Employees table.** A field holds one value, so each employee could have only one project. That is one-to-many.\n\n**Add Project1, Project2, and Project3 fields to the Employees table.** These repeating fields break first normal form. A fourth project has nowhere to go, and neither do the hours.\n\n**Add a table whose key is the pair EmployeeID and ProjectID.** This is the answer. Each row links one employee to one project, with a foreign key to each table. An HoursWorked field holds the hours for that pairing.\n\n**Add an EmployeeID foreign key to the Projects table.** Each project could then have only one employee, a one-to-many relationship the other way around.",
       "followups": [
         "What would the junction table's rows look like?",
         "Which tables are the parents of EmployeeProjects?",
         "How does InvoiceLines do the same job for Bear Co.?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00159.mcq-concept.v1",
+      "id": "MCQ-ISC-00159.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a relational database stores a many-to-many relationship.\n\nCardinality says how many records on each side of a relationship can be linked to one record on the other. One-to-many is the most common, and its foreign key goes on the many side. Many-to-many is harder: each employee works on many projects, and each project has many employees. A foreign key field holds one value, so a foreign key in either table could link each record to only one record in the other, and a field listing several projects would break the rule that every field holds one value.\n\nThe rule: use a **junction table** (also called a bridge or associative table) with one row for each pairing. For Panda:\n\n| EmployeeProjects field | Role |\n|---|---|\n| EmployeeID | Part of the primary key; foreign key to Employees |\n| ProjectID | Part of the primary key; foreign key to Projects |\n| HoursWorked | A fact about the pairing |\n\nThe junction table turns one many-to-many relationship into two one-to-many relationships: one employee, many rows; one project, many rows. It also gives the hours a home, since the hours depend on both the employee and the project. Bear Co.'s InvoiceLines works the same way for invoices and products, holding the quantity and price charged for each pairing.\n\nSo the relationship is implemented by adding a table whose key is the pair EmployeeID and ProjectID. See [Relationships and Cardinality](/isc/data-management/relational-databases#relationships-and-cardinality).",
+      "text": "In a many-to-many relationship, each record on either side can link to many on the other. A foreign key field holds only one value, so a key in either table cannot do it.\n\nInstead, add a **junction table** with one row for each pairing. Its primary key is the two foreign keys together, here EmployeeID and ProjectID. This turns one many-to-many relationship into two one-to-many relationships. Facts about the pairing, such as hours worked, go in the junction table. See [Relationships and Cardinality](/isc/data-management/relational-databases#relationships-and-cardinality).",
       "followups": [
         "When is a one-to-one table the right design?",
         "How does crow's foot notation draw the \"many\" end?",
         "Why do numbered columns break first normal form?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00159.mcq-explain-choices": 1,
-    "MCQ-ISC-00159.mcq-concept": 1,
+    "MCQ-ISC-00159.mcq-explain-choices": 2,
+    "MCQ-ISC-00159.mcq-concept": 2,
     "MCQ-ISC-00159.mcq-remember": 1
   }
 }

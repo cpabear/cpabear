@@ -359,9 +359,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-tax-exempt-organizations.private-inurement-vs-private-benefit.card-matters.v1",
+          "id": "tcp-tax-exempt-organizations.private-inurement-vs-private-benefit.card-matters.v2",
           "preset": "card-matters",
-          "text": "The money lost here was given for something else. Riley's $2,500 a month of cheap rent is $30,000 a year that donors meant for the arts.\n\nIf the problem is inurement, the penalty can fall on the whole organization. Losing the exemption punishes students and patients for what a director did, and that is why the law also has a lighter tool, an excise tax on the insider alone. Board members who approve the deal can owe tax too. The label matters: a deal with an outsider at a bad price may be only a poor bargain, while the same deal with a director calls for the board to document a fair value first.",
+          "text": "Money given for the mission ends up with someone else. Inurement can cost the whole organization its exemption, so the law also offers an excise tax on the insider, and sometimes on approving board members. With a director, document a fair value before agreeing.",
           "followups": [
             "What is an excess benefit transaction?",
             "How does a board show that pay is reasonable?",
@@ -374,7 +374,7 @@
       "versions": {
         "tcp-tax-exempt-organizations.private-inurement-vs-private-benefit.card-plain": 1,
         "tcp-tax-exempt-organizations.private-inurement-vs-private-benefit.card-example": 1,
-        "tcp-tax-exempt-organizations.private-inurement-vs-private-benefit.card-matters": 1
+        "tcp-tax-exempt-organizations.private-inurement-vs-private-benefit.card-matters": 2
       }
     },
     {
@@ -594,9 +594,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-tax-exempt-organizations.form-990-t-threshold.card-matters.v1",
+          "id": "tcp-tax-exempt-organizations.form-990-t-threshold.card-matters.v2",
           "preset": "card-matters",
-          "text": "The error comes from looking at profit. A treasurer sees that the parking lot made $400 after expenses and decides there is nothing to report, when the lot took in $12,000. The return is missing for every year it operated.\n\nFiling helps the organization, too. A loss that is reported can be carried forward against the same business's later profits, while one that was never put on a return is hard to prove. And a filed return starts the clock on how long the IRS can question it. Even a church, which is free of the annual information return, has to file this one if it runs an unrelated business.",
+          "text": "Looking at profit misleads. A lot that takes in $12,000 but nets $400 still needs a return. Filing lets a loss carry forward to the same business and starts the IRS time limit. Even a church must file if it runs an unrelated business.",
           "followups": [
             "What costs can be deducted on the form?",
             "What rate applies to the income?",
@@ -609,7 +609,7 @@
       "versions": {
         "tcp-tax-exempt-organizations.form-990-t-threshold.card-plain": 1,
         "tcp-tax-exempt-organizations.form-990-t-threshold.card-example": 1,
-        "tcp-tax-exempt-organizations.form-990-t-threshold.card-matters": 1
+        "tcp-tax-exempt-organizations.form-990-t-threshold.card-matters": 2
       }
     },
     {
@@ -758,9 +758,9 @@
       "hash": "5d917a3ee669",
       "answers": [
         {
-          "id": "tcp-tax-exempt-organizations.mixed-leases.card-plain.v1",
+          "id": "tcp-tax-exempt-organizations.mixed-leases.card-plain.v2",
           "preset": "card-plain",
-          "text": "Renting out a building is treated as passive investing, so a charity pays no tax on it. Renting out furniture and equipment looks more like running a business, so that is taxed. A furnished building is both at once, and the law needs a way to decide.\n\nIt looks at how much of the rent is for the equipment. A small part is ignored. A middling part is taxed by itself. If most of the rent is for equipment, the whole deal is really an equipment rental, and all of it is taxed. Rent tied to the tenant's profits is taxed too, because then the charity is sharing in a business.",
+          "text": "Rent for a building is passive and tax-free for a charity. Renting equipment looks like a business. A furnished building is both, so the law checks how much of the rent is for equipment: a little is ignored, a middling share taxed alone, a majority taxes everything. Profit-based rent is taxed too.",
           "followups": [
             "How is the personal property share measured?",
             "What if the building has a mortgage?",
@@ -795,7 +795,7 @@
         }
       ],
       "versions": {
-        "tcp-tax-exempt-organizations.mixed-leases.card-plain": 1,
+        "tcp-tax-exempt-organizations.mixed-leases.card-plain": 2,
         "tcp-tax-exempt-organizations.mixed-leases.card-example": 1,
         "tcp-tax-exempt-organizations.mixed-leases.card-matters": 1
       }
@@ -829,9 +829,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-tax-exempt-organizations.passive-income-exclusions.card-matters.v1",
+          "id": "tcp-tax-exempt-organizations.passive-income-exclusions.card-matters.v2",
           "preset": "card-matters",
-          "text": "A charity can be taxed on money it never saw. If a donor gives it S corporation stock, its share of the company's income is unrelated business income each year, distributed or not, and so is the gain when it sells. A gift worth $100,000 can come with a yearly tax bill, so the board should ask about it before accepting.\n\nWith a subsidiary, the choice of payment matters. Interest and rent save the company 21% and cost the charity 21%, so nothing is gained by calling a payment \"interest\". Charities that set up loans to their own companies expecting tax-free interest find that out on Form 990-T.",
+          "text": "A charity can owe tax on cash it never got. Donated S corporation stock brings taxable income yearly, paid out or not, and taxable gain on sale, so ask before accepting. Also, calling a subsidiary's payment \"interest\" saves nothing: the company deducts it, but the charity pays tax.",
           "followups": [
             "Why do dividends stay excluded from a controlled entity?",
             "Is a partnership share treated like S corporation income?",
@@ -844,7 +844,7 @@
       "versions": {
         "tcp-tax-exempt-organizations.passive-income-exclusions.card-plain": 1,
         "tcp-tax-exempt-organizations.passive-income-exclusions.card-example": 1,
-        "tcp-tax-exempt-organizations.passive-income-exclusions.card-matters": 1
+        "tcp-tax-exempt-organizations.passive-income-exclusions.card-matters": 2
       }
     },
     {
@@ -864,9 +864,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-tax-exempt-organizations.excluded-activities.card-example.v1",
+          "id": "tcp-tax-exempt-organizations.excluded-activities.card-example.v2",
           "preset": "card-example",
-          "text": "Bruin Animal Shelter runs a shop with two paid clerks, open six days a week.\n\n**At first** it sells only clothing and furniture that people have donated. The shop is a regular business and unrelated to animals, and it has paid staff, but it sells donated merchandise, so the income is **excluded**.\n\n**Later** the shelter starts buying new lamps and rugs from a wholesaler to resell. Those goods were not donated, the clerks are paid, and the customers are the general public. No exclusion fits, so the profit on the new goods is **taxed**. The shelter should keep the two lines of goods apart in its records, so the donated ones can still be shown to qualify.",
+          "text": "Bruin Animal Shelter runs a shop with two paid clerks. Selling only donated clothing and furniture, its income is **excluded**, even with paid staff.\n\nLater it buys new lamps wholesale to resell. These were not donated, so no exclusion fits, and that profit is **taxed**. Keep records of the two lines apart.",
           "followups": [
             "What if volunteers ran the whole shop?",
             "What if the shop sold only pet supplies?",
@@ -890,7 +890,7 @@
       ],
       "versions": {
         "tcp-tax-exempt-organizations.excluded-activities.card-plain": 1,
-        "tcp-tax-exempt-organizations.excluded-activities.card-example": 1,
+        "tcp-tax-exempt-organizations.excluded-activities.card-example": 2,
         "tcp-tax-exempt-organizations.excluded-activities.card-matters": 1
       }
     },
@@ -923,9 +923,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-tax-exempt-organizations.sponsorship-vs-advertising.card-matters.v1",
+          "id": "tcp-tax-exempt-organizations.sponsorship-vs-advertising.card-matters.v2",
           "preset": "card-matters",
-          "text": "The wording is usually written by a marketing person, not a tax person. One phrase, such as \"the best in town\", can turn a tax-free gift into a payment for advertising. On $50,000 of sponsorships that run all season, that could be up to $50,000 × 21% = $10,500 of tax that a plain \"sponsored by\" would have avoided.\n\nThe fix costs nothing if somebody looks before printing. It takes a simple rule for staff: name, logo, and where to find them are fine; praise, prices, and \"visit today\" are not. Sponsors may ask for more, and then the charity should price the advertising and keep the figure on file.",
+          "text": "One phrase like \"the best in town\" can turn a sponsorship into taxable advertising. On $50,000 of sponsorships, that could be $10,500 of tax. Give staff a rule before printing: names, logos, and locations are fine, but not praise, prices, or \"visit today.\"",
           "followups": [
             "How is the advertising's value determined?",
             "Can the charity deduct costs of the advertising?",
@@ -938,7 +938,7 @@
       "versions": {
         "tcp-tax-exempt-organizations.sponsorship-vs-advertising.card-plain": 1,
         "tcp-tax-exempt-organizations.sponsorship-vs-advertising.card-example": 1,
-        "tcp-tax-exempt-organizations.sponsorship-vs-advertising.card-matters": 1
+        "tcp-tax-exempt-organizations.sponsorship-vs-advertising.card-matters": 2
       }
     },
     {
@@ -1017,9 +1017,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-tax-exempt-organizations.separate-businesses.card-matters.v1",
+          "id": "tcp-tax-exempt-organizations.separate-businesses.card-matters.v2",
           "preset": "card-matters",
-          "text": "A charity that nets its businesses together underpays, here by $12,000 × 21% = $2,520 a year, and the error repeats for as long as the weak business keeps losing.\n\nIt also changes a decision. Before the rule, a money-losing magazine could look cheap to keep, because its loss cut the tax on the garage. Now it saves nothing until it earns a profit of its own, so the board sees its full cost. If the magazine is given up, the losses it built up may never be used. The records have to follow suit, with income, expenses, and carryforwards kept for each business, not in one pile.",
+          "text": "Netting the businesses underpays, here by $12,000 × 21% = $2,520 a year. A losing advertising business no longer cuts tax on the garage, so the board sees its full cost. If it closes, its losses may never be used. Keep records for each business separately.",
           "followups": [
             "What if the magazine starts earning a profit?",
             "Is advertising in a magazine always unrelated?",
@@ -1032,7 +1032,7 @@
       "versions": {
         "tcp-tax-exempt-organizations.separate-businesses.card-plain": 1,
         "tcp-tax-exempt-organizations.separate-businesses.card-steps": 1,
-        "tcp-tax-exempt-organizations.separate-businesses.card-matters": 1
+        "tcp-tax-exempt-organizations.separate-businesses.card-matters": 2
       }
     }
   ]

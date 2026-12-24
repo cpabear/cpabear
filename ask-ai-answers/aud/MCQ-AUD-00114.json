@@ -3,33 +3,33 @@
   "hash": "c18b2aa504a1",
   "answers": [
     {
-      "id": "MCQ-AUD-00114.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00114.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to consider the implications of the limited response in deciding whether to accept. The predecessor should respond promptly and fully unless unusual circumstances, such as pending litigation, prevent it, and if its response is limited, it should say so. The successor then weighs what the gap means for the acceptance decision.\n\n**Accept, because a limited response satisfies the required inquiry.** Making the inquiry is required, but a limited response leaves gaps. Honeycomb cannot treat the predecessor's partial answers as if they were a full response and move on.\n\n**Decline, because a limited response shows that management lacks integrity.** A limited response does not prove anything about management's integrity, especially when the reason is the predecessor's own fee dispute with Bear. Bear authorized a full response; the limit comes from the predecessor's side. The successor weighs it rather than declining automatically.\n\n**Consider the implications of the limited response in deciding whether to accept.** This is the answer. The lawsuit is the kind of unusual circumstance the standard anticipates, and the predecessor said its response was limited, as it should. Honeycomb considers what the missing answers could mean and documents the inquiries and the responses.\n\n**Obtain the missing answers by reviewing the predecessor's workpapers before deciding.** A review of the predecessor's workpapers normally comes after acceptance, if the predecessor allows it. It is not a way to complete the required inquiry.",
+      "text": "The answer is to consider the implications of the limited response in deciding whether to accept. A predecessor should respond fully unless unusual circumstances, such as pending litigation, prevent it, and should say if its response is limited.\n\n**Accept, because a limited response satisfies the required inquiry.** A limited response leaves gaps. Honeycomb cannot treat it as a full one.\n\n**Decline, because a limited response shows that management lacks integrity.** It proves nothing about integrity. Bear authorized a full response; the limit comes from the predecessor's fee lawsuit.\n\n**Consider the implications of the limited response in deciding whether to accept.** This is the answer. Honeycomb weighs what the missing answers could mean and documents the inquiries and responses.\n\n**Obtain the missing answers by reviewing the predecessor's workpapers before deciding.** A workpaper review normally comes after acceptance, if allowed. It does not complete the inquiry.",
       "followups": [
         "How is this different from management limiting the response?",
         "Must the successor document the predecessor's limited answers?",
         "What topics does the required inquiry cover?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00114.mcq-concept.v1",
+      "id": "MCQ-AUD-00114.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what happens when the predecessor auditor does not answer fully. It draws on the rules for communicating with the predecessor and for reviewing its documentation.\n\nThe required inquiry runs like this. The successor asks management to authorize the predecessor to respond fully, then inquires about matters bearing on the acceptance decision, from management's integrity to the reasons for the change. The predecessor should respond promptly and fully unless unusual circumstances, such as pending litigation, prevent it. If its response is limited, it should say so. The successor documents the inquiries and the responses.\n\nA limit can come from either side, and the response differs in tone:\n\n| Who limits the response | Successor's response |\n|---|---|\n| Management refuses or limits permission | Asks why and weighs the refusal heavily |\n| The predecessor limits its answer, citing unusual circumstances | Considers the implications in deciding whether to accept |\n\nEither way, the limit is a warning sign but not an automatic bar. And the gap cannot be closed with a workpaper review, which comes after acceptance and is optional.\n\nBear gave full permission. The predecessor, in a lawsuit with Bear over unpaid fees, answered some inquiries and said its response was limited because of the litigation. Honeycomb considers the implications of the limited response in deciding whether to accept. See [Communicating With the Predecessor Auditor](/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#communicating-with-the-predecessor-auditor).",
+      "text": "The successor asks management to authorize a full response, then inquires about matters bearing on acceptance. The predecessor should respond promptly and fully unless unusual circumstances, such as litigation, prevent it, and should say if its response is limited.\n\n| Who limits the response | Successor's response |\n|---|---|\n| Management | Asks why and weighs it heavily |\n| Predecessor, citing unusual circumstances | Considers the implications |\n\nEither way, the limit is a warning sign, not an automatic bar. A workpaper review cannot fill the gap, since it is optional and comes after acceptance.\n\nHere the predecessor's lawsuit caused the limit.\n\nSee [Communicating With the Predecessor Auditor](/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#communicating-with-the-predecessor-auditor).",
       "followups": [
         "Why might pending litigation limit a predecessor's answers?",
         "Does an unpaid fee dispute say anything about the client?",
         "When does the workpaper review happen?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00114.mcq-explain-choices": 1,
-    "MCQ-AUD-00114.mcq-concept": 1,
+    "MCQ-AUD-00114.mcq-explain-choices": 2,
+    "MCQ-AUD-00114.mcq-concept": 2,
     "MCQ-AUD-00114.mcq-remember": 1
   }
 }

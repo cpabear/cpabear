@@ -3,16 +3,16 @@
   "hash": "b3547fbfafbf",
   "answers": [
     {
-      "id": "MCQ-FAR-00419.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00419.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $22,464. Each installment first pays the interest on the balance outstanding during the year, and the rest repays principal, so Year 2 interest is 8% of the balance left after the first installment.\n\n**$19,867.** This subtracts the whole first installment from the loan, as if none of it were interest: ($405,800 - $157,464) × 8% = $248,336 × 8% = $19,867. Of the $157,464 paid in Year 1, $32,464 was interest, so principal fell by only $125,000.\n\n**$22,197.** This spreads total interest evenly over the three years. Total payments are 3 × $157,464 = $472,392, so total interest is $472,392 - $405,800 = $66,592, and $66,592 ÷ 3 = $22,197. Interest is the rate times the balance outstanding, and the balance falls every year, so interest is highest in Year 1 and lowest in Year 3.\n\n**$22,464.** This is the answer. Year 1 interest is $405,800 × 8% = $32,464, so the first installment repays $157,464 - $32,464 = $125,000 of principal and leaves $280,800. Year 2 interest is $280,800 × 8% = $22,464.\n\n**$32,464.** This is Year 1 interest, on the full $405,800. By Year 2 the balance is $125,000 lower, so interest is smaller.\n\nThe equipment's 10-year useful life is there to distract: it sets the equipment's depreciation, not the interest on the loan.\n\n```journal\nDec 31, Year 2\nDr. Interest expense[x] 22,464\nDr. Notes payable[l] 135,000\nCr. Cash[a] 157,464\n```",
+      "text": "The answer is $22,464. Each installment pays the interest on the balance first, then principal. So Year 2 interest is 8% of the balance left after Year 1.\n\n**$19,867.** This treats the whole first payment as principal. Part of it was interest.\n\n**$22,197.** This spreads total interest evenly over three years. Interest falls as the balance falls.\n\n**$22,464.** This is the answer. Year 1 interest is $405,800 × 8% = $32,464. Principal paid is $157,464 - $32,464 = $125,000, leaving $280,800. Then $280,800 × 8% = $22,464.\n\n**$32,464.** This is Year 1 interest, on the full loan.",
       "followups": [
         "How much interest falls in Year 3?",
         "How much of the loan is current after Year 1?",
         "Why does the principal part of each installment grow?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00419.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-00419.mcq-explain-choices": 1,
+    "MCQ-FAR-00419.mcq-explain-choices": 2,
     "MCQ-FAR-00419.mcq-concept": 1,
     "MCQ-FAR-00419.mcq-steps": 1
   }

@@ -3,33 +3,33 @@
   "hash": "9ef6a190554c",
   "answers": [
     {
-      "id": "MCQ-AUD-01097.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01097.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to make further inquiries or perform other procedures on the lawsuit. A settlement offer in the board minutes, a material amount, no recorded liability, and an unexplained \"not significant\" together suggest the interim information may not conform with the framework. When that happens, the auditor makes additional inquiries or performs other procedures until it has a basis for reporting.\n\n**Accept the CFO's statement, since inquiries in a review need not be corroborated.** The auditor need not corroborate management's responses, but it must consider whether they are reasonable and consistent with its other findings. Calling the case \"not significant\" conflicts with minutes showing that Polar offered a settlement material to the quarter.\n\n**Modify the review report to except an unrecorded liability for the lawsuit.** This jumps to the end. The auditor has not yet determined whether a liability should be recorded or disclosed. It first performs the procedures needed to reach that conclusion.\n\n**Withdraw from the review because the CFO's answer is unsupported.** One unsupported answer is not a reason to withdraw. The auditor follows up with additional inquiries and procedures.\n\n**Make further inquiries or perform other procedures on the lawsuit.** This is the answer. The auditor might read correspondence with Polar's lawyers or discuss the case with them. If it then concludes that a liability or disclosure is required and Polar will not make it, the auditor modifies the review report.",
+      "text": "The answer is to make further inquiries or perform other procedures on the lawsuit. The settlement offer, material amount, missing liability, and unexplained \"not significant\" suggest the interim information may not conform with the framework.\n\n**Accept the CFO's statement, since inquiries in a review need not be corroborated.** Answers must still be reasonable and consistent with other findings. A material settlement offer contradicts this one.\n\n**Modify the review report to except an unrecorded liability for the lawsuit.** This is premature. The auditor has not yet determined whether a liability or disclosure is required.\n\n**Withdraw from the review because the CFO's answer is unsupported.** One unsupported answer is not a reason to withdraw. The auditor follows up.\n\n**Make further inquiries or perform other procedures on the lawsuit.** This is the answer. The auditor might read lawyers' correspondence or talk with them, then modify the report if Polar will not make a required entry or disclosure.",
       "followups": [
         "What procedures might the auditor perform on the lawsuit?",
         "When would a modified review report follow?",
         "Who should the auditor tell if Polar still refuses?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01097.mcq-concept.v1",
+      "id": "MCQ-AUD-01097.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what the auditor does when management's answer does not hold up. The idea is that a review relies on inquiry, but it cannot rest on an answer that contradicts what the auditor can see.\n\nThe rule has two parts. First, the auditor is not required to corroborate management's responses, but it considers whether they are reasonable and consistent with the other review procedures and its knowledge of the entity. Second, when the auditor becomes aware of information that leads it to believe the interim information may not conform with the applicable framework in all material respects, it makes additional inquiries or performs other procedures it considers appropriate, enough to give it a basis for reporting whether it is aware of any material modifications. These may go beyond the usual inquiry and analysis, such as reading a contract or correspondence with lawyers, because the auditor cannot issue a review report over a problem it has seen and not resolved.\n\nAt Polar, reading the minutes, a normal review procedure, turned up an August offer to settle a customer's lawsuit for an amount material to the quarter. No liability is recorded, and the CFO's \"not significant\" does not square with an offer of that size. So the auditor makes further inquiries or performs other procedures, such as reading correspondence with Polar's lawyers or discussing the case with them. Only then can it decide whether the report needs an exception. See [Evaluating Management's Answers](/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#evaluating-managements-answers).",
+      "text": "A review relies on inquiry, but cannot rest on an answer that contradicts what the auditor can see.\n\nThe auditor need not corroborate management's responses, but it considers whether they are reasonable and consistent with the other review procedures and its knowledge. When information suggests the interim information may not conform with the framework in all material respects, it does enough additional work to have a basis for its report. That may include reading contracts or lawyers' correspondence.\n\nAt Polar, the minutes show a material settlement offer with no liability, so \"not significant\" is not enough. See [Evaluating Management's Answers](/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#evaluating-managements-answers).",
       "followups": [
         "Does doing extra procedures turn the review into an audit?",
         "What if the lawyers say a loss is only reasonably possible?",
         "Why can't the auditor issue a report with the issue open?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01097.mcq-explain-choices": 1,
-    "MCQ-AUD-01097.mcq-concept": 1,
+    "MCQ-AUD-01097.mcq-explain-choices": 2,
+    "MCQ-AUD-01097.mcq-concept": 2,
     "MCQ-AUD-01097.mcq-remember": 1
   }
 }

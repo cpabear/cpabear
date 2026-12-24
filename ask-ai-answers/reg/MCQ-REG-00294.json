@@ -15,33 +15,33 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-00294.mcq-concept.v2",
+      "id": "MCQ-REG-00294.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests the §1202 exclusion for qualified small business stock. The idea is to reward individuals who invest in small companies and stay invested: hold the stock long enough, and some or all of the gain never enters gross income.\n\nFor stock acquired **after July 4, 2025**, the exclusion steps up with the holding period:\n\n| Holding period | Gain excluded | Taxable part |\n|---|---:|---|\n| 3 years, less than 4 | 50% | Taxed at up to 28% |\n| 4 years, less than 5 | 75% | Taxed at up to 28% |\n| 5 years or more | 100% | None |\n\nStock acquired after September 27, 2010, and before July 5, 2025, works differently: it qualifies only if held more than 5 years, and then its gain is fully excluded. Under either set of rules, the exclusion is capped per issuing corporation.\n\nTwo dates decide Pat's result. Her acquisition date, August 2025, picks the newer tiered rules. Her holding period, August 2025 to October 2029, about 4 years and 2 months, picks the 75% tier. Her gain is $500,000 - $100,000 = $400,000, so she excludes 75% × $400,000 = $300,000, and the remaining $100,000 is a long-term capital gain in the 28% group.\n\nHer $180,000 of other taxable income plays no part in the test.",
+      "text": "The §1202 exclusion rewards individuals for holding stock in a qualified small business. For stock acquired **after July 4, 2025**, more of the gain is excluded the longer it is held:\n\n| Holding period | Gain excluded | Taxable part |\n|---|---:|---|\n| 3 years, less than 4 | 50% | Taxed at up to 28% |\n| 4 years, less than 5 | 75% | Taxed at up to 28% |\n| 5 years or more | 100% | None |\n\nOlder stock, acquired after September 27, 2010, and before July 5, 2025, must be held more than 5 years, and then all the gain is excluded. Either way, there is a cap per corporation.\n\nPat's August 2025 purchase puts Pat under the newer rules. A sale in October 2029 is about 4 years and 2 months later, so the 75% tier applies.",
       "followups": [
         "How would a $30,000 stock loss affect Pat's taxable gain?",
         "Which other gains share the 28% maximum rate?",
         "What exclusion would Pat get after 3 years?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00294.mcq-steps.v2",
+      "id": "MCQ-REG-00294.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Compute the gain.** $500,000 - $100,000 = $400,000.\n2. **Pick the rules by acquisition date.** August 2025 is after July 4, 2025, so the tiered exclusion applies: 50% after 3 years, 75% after 4, and 100% after 5.\n3. **Measure the holding period.** August 2025 to October 2029 is about 4 years and 2 months.\n4. **Pick the tier.** More than 4 years but less than 5: 75%.\n5. **Compute the exclusion.** 75% × $400,000 = $300,000.\n6. **Note what is left.** $400,000 - $300,000 = $100,000 is taxable, as a long-term capital gain at up to 28%.\n\nThe answer is $300,000. On a qualified small business stock question, read the acquisition date first. Before July 5, 2025, it is all or nothing at 5 years; after July 4, 2025, it is the 3, 4, 5 ladder.",
+      "text": "1. **Compute the gain.** $500,000 - $100,000 = $400,000.\n2. **Pick the rules.** Acquired after July 4, 2025, so the tiers are 50% at 3 years, 75% at 4, and 100% at 5.\n3. **Measure the holding period.** August 2025 to October 2029 is about 4 years and 2 months: 75%.\n4. **Compute the exclusion.** 75% × $400,000 = **$300,000**.\n\nThe other $100,000 is long-term gain taxed at up to 28%.",
       "followups": [
         "How much would Pat exclude if she sold in September 2030?",
         "Which netting group does the $100,000 fall into?",
         "What rates apply to most other long-term gains?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-REG-00294.mcq-explain-choices": 2,
-    "MCQ-REG-00294.mcq-concept": 2,
-    "MCQ-REG-00294.mcq-steps": 2
+    "MCQ-REG-00294.mcq-concept": 3,
+    "MCQ-REG-00294.mcq-steps": 3
   }
 }

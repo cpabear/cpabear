@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00727.mcq-concept.v1",
+      "id": "MCQ-REG-00727.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question combines two limited partner rules, self-employment tax and the passive activity limits, which treat the same $25,000 in different ways.\n\n**Self-employment tax.** A limited partner's distributive share of ordinary business income is generally not self-employment income (§1402(a)(13)), and interest is never self-employment income. Only a guaranteed payment for services would count, and Pat has none. So Pat's self-employment income from Kodiak is $0.\n\n**Passive activity limits.** A limited partner who does no work in the business has passive income or loss from it. Passive losses offset passive income from any passive activity, but not portfolio income or wages.\n\n| Pat's 2026 item | Character | Absorbs the Sun Bear loss? |\n|---|---|---|\n| Kodiak ordinary business income, $25,000 | Passive | Yes |\n| Kodiak interest, $7,000 | Portfolio | No |\n| Wages, $95,000 | Nonpassive | No |\n\nThe $40,000 Sun Bear loss offsets the $25,000 of passive income, and $15,000 is suspended.\n\nNotice the pairing: Pat's role as a hands-off limited partner both keeps the $25,000 out of self-employment income and makes it passive income that can absorb the passive loss. That is why the answer is $0; $25,000. See [Portfolio income is not passive income](/reg/taxation-of-entities/limited-partnership#portfolio-income-is-not-passive-income).",
+      "text": "A limited partner's distributive share is generally not self-employment income, and interest never is. Without a guaranteed payment for services, Pat has $0.\n\nA limited partner who does no work has passive income or loss. A passive loss offsets passive income from any activity, but not portfolio income or wages. So the $40,000 Sun Bear loss offsets only Kodiak's $25,000 business income, not the $7,000 interest or $95,000 wages, and $15,000 is suspended.\n\nThe same $25,000 is outside self-employment tax yet is passive income.\n\nSee [Portfolio income is not passive income](/reg/taxation-of-entities/limited-partnership#portfolio-income-is-not-passive-income).",
       "followups": [
         "What frees the $15,000 suspended loss later?",
         "Could Pat use the $25,000 rental allowance here?",
         "Why is Kodiak's income passive income to Pat?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00727.mcq-steps.v1",
+      "id": "MCQ-REG-00727.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Classify Pat's role.** Pat is a limited partner in both partnerships and does no work for either, so both are passive activities.\n2. **Self-employment income from Kodiak.** The $25,000 distributive share is excluded for a limited partner, and the $7,000 of interest is never self-employment income: $0.\n3. **Sort the income for the passive limit.** Kodiak's $25,000 of ordinary business income is passive. The $7,000 of interest is portfolio income, and the $95,000 of wages is nonpassive.\n4. **Apply the Sun Bear loss.** The $40,000 passive loss offsets the $25,000 of passive income, so $25,000 is deductible.\n5. **Suspend the rest.** $40,000 - $25,000 = $15,000 carries forward.\n6. **Answer in the order asked.** $0; $25,000.\n\nOn the exam, a two-part limited partner question often tests the same fact twice. Settle the partner's status first, then apply it to each part.",
+      "text": "1. **Classify Pat's role.** A nonworking limited partner, so both activities are passive.\n2. **Figure self-employment income.** The share is excluded, and interest never counts: $0.\n3. **Sort the income.** The $25,000 is passive. The $7,000 of interest is portfolio income.\n4. **Apply the loss.** $40,000 offsets $25,000, so $25,000 is deductible and $15,000 carries forward.\n5. **Answer in order.** **$0; $25,000**.",
       "followups": [
         "What if Kodiak's income share had been $50,000?",
         "What if Pat also had $5,000 of rental house income?",
         "What if Pat's Sun Bear loss were $20,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-REG-00727.mcq-explain-choices": 1,
-    "MCQ-REG-00727.mcq-concept": 1,
-    "MCQ-REG-00727.mcq-steps": 1
+    "MCQ-REG-00727.mcq-concept": 2,
+    "MCQ-REG-00727.mcq-steps": 2
   }
 }

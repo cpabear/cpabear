@@ -3,16 +3,16 @@
   "hash": "a9b224b6fa9c",
   "answers": [
     {
-      "id": "MCQ-FAR-01430.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-01430.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is 1.03. Buying inventory on account adds nothing to quick assets but adds a payable to current liabilities, so the quick ratio falls.\n\n**1.03.** Quick assets are cash, marketable securities, and net receivables: $90,000 + $60,000 + $150,000 = $300,000, unchanged by the purchase. Current liabilities rise from $250,000 to $290,000. $300,000 ÷ $290,000 = 1.03.\n\n**1.17.** This adds the $40,000 of new inventory to quick assets: $340,000 ÷ $290,000. Inventory is never a quick asset, because it must be sold, and often collected on, before it becomes cash.\n\n**1.20.** This is the ratio before the purchase, $300,000 ÷ $250,000. It reasons that inventory is excluded, so the purchase cannot matter. But the other side of the entry, the $40,000 account payable, is a current liability, and it enlarges the denominator.\n\n**1.86.** This is the current ratio after the purchase: current assets of $500,000 + $40,000 = $540,000, divided by $290,000. The current ratio counts inventory and prepaid expenses; the quick ratio keeps only the most liquid assets.\n\n| | Before | After |\n|---|---:|---:|\n| Quick assets | $300,000 | $300,000 |\n| Current assets | $500,000 | $540,000 |\n| Current liabilities | $250,000 | $290,000 |\n| Quick ratio | 1.20 | 1.03 |\n| Current ratio | 2.00 | 1.86 |\n\nBoth ratios fall here, because adding the same amount to both parts of a ratio above 1.0 pulls it toward 1.0.",
+      "text": "The answer is 1.03. The purchase adds a $40,000 payable but no quick assets. Quick assets stay at $90,000 + $60,000 + $150,000 = $300,000. Current liabilities become $250,000 + $40,000 = $290,000.\n\n**1.03.** This is the answer: $300,000 ÷ $290,000.\n\n**1.17.** This adds the new inventory to quick assets, making them $340,000. Inventory is never a quick asset, because it must still be sold.\n\n**1.20.** This is the ratio before the purchase, $300,000 ÷ $250,000. It misses that the new account payable raises current liabilities.\n\n**1.86.** This is the current ratio after the purchase. Current assets, including inventory and prepaids, become $540,000, and $540,000 ÷ $290,000 = 1.86.",
       "followups": [
         "What if Polar paid cash for the inventory instead?",
         "Would selling inventory at cost change the quick ratio?",
         "Why are prepaid expenses left out of quick assets?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-01430.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01430.mcq-explain-choices": 1,
+    "MCQ-FAR-01430.mcq-explain-choices": 2,
     "MCQ-FAR-01430.mcq-concept": 1,
     "MCQ-FAR-01430.mcq-steps": 1
   }

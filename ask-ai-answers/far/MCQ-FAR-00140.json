@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00140.mcq-concept.v1",
+      "id": "MCQ-FAR-00140.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the AOCI column of the statement of changes in stockholders' equity. AOCI is a running balance: it starts where last year ended, adds each period's OCI by type, and subtracts amounts reclassified into net income, all net of tax.\n\n| AOCI rollforward | Amount |\n|---|---:|\n| Beginning AOCI | $50,000 |\n| Unrealized holding gain on AFS debt securities ($40,000 × 75%) | 30,000 |\n| Reclassification of realized gain to net income ($12,000 × 75%) | (9,000) |\n| Foreign currency translation loss, net of tax | (9,000) |\n| Ending AOCI | $62,000 |\n\nThe reclassification is the line that keeps the realized gain from being counted twice. The $12,000 gain was in OCI when it arose; once the securities were sold, it was counted in net income, so it leaves AOCI in the same year. It leaves net of tax, the same way it went in.\n\nNet income of $210,000 flows to the retained earnings column, not here. The two columns tie to the statement of comprehensive income separately: net income to retained earnings, and the year's OCI, $30,000 - $9,000 - $9,000 = $12,000, to AOCI.\n\nThat is why AOCI is $62,000. See [The AOCI Column](/far/financial-statement-presentation/statement-of-changes-in-stockholders-equity#the-aoci-column).",
+      "text": "**AOCI** is a running balance:\n\nBeginning balance + OCI for the period - reclassifications into net income, all net of tax\n\nA reclassification removes a gain that now sits in net income, so it is not counted twice. Net income goes to retained earnings, not AOCI. So Polar's holding gain goes in net of tax and the reclassified gain comes out net of tax.\n\nSee [The AOCI Column](/far/financial-statement-presentation/statement-of-changes-in-stockholders-equity#the-aoci-column).",
       "followups": [
         "What if the translation loss were given before tax?",
         "Where does the $12,000 realized gain appear?",
         "Does the AOCI column ever feed retained earnings?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00140.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00140.mcq-explain-choices": 1,
-    "MCQ-FAR-00140.mcq-concept": 1,
+    "MCQ-FAR-00140.mcq-concept": 2,
     "MCQ-FAR-00140.mcq-steps": 1
   }
 }

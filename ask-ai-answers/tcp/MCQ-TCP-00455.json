@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00455.mcq-steps.v1",
+      "id": "MCQ-TCP-00455.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compare distributions with DNI.** $40,000 + $30,000 + $10,000 = $80,000, more than the $60,000 of DNI, so the tier rules apply.\n2. **Fill the first tier.** Dana's $40,000 is income required to be paid each year. It carries out $40,000 of DNI.\n3. **Find the DNI left.** $60,000 - $40,000 = $20,000.\n4. **Total the second tier.** Sam $30,000 + Pat $10,000 = $40,000.\n5. **Find Sam's share.** $30,000 / $40,000 = 75%.\n6. **Allocate.** $20,000 × 75% = $15,000, all taxable interest, because DNI is all interest.\n\nThe answer is $15,000. Pat gets $5,000, and the rest of Sam's and Pat's distributions is tax-free corpus.\n\nOn the exam, check first whether distributions exceed DNI. If they do not, each distribution carries out DNI equal to its full amount; if they do, fill the first tier before prorating anything.",
+      "text": "1. **Compare distributions with DNI.** $40,000 + $30,000 + $10,000 = $80,000 exceeds the $60,000 of DNI, so the tier rules apply.\n2. **Fill the first tier.** Dana's required $40,000 of income carries out $40,000 of DNI.\n3. **Find the DNI left.** $60,000 - $40,000 = $20,000.\n4. **Total the second tier.** The discretionary amounts are $30,000 to Sam and $10,000 to Pat, or $40,000.\n5. **Find Sam's share.** $30,000 ÷ $40,000 = 75%.\n6. **Allocate.** $20,000 × 75% = **$15,000** of taxable interest.",
       "followups": [
         "What if DNI had been $90,000 instead?",
         "How much tax-free corpus does Pat receive?",
         "Why does Dana's payment come ahead of Sam's?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-TCP-00455.mcq-explain-choices": 1,
     "MCQ-TCP-00455.mcq-concept": 1,
-    "MCQ-TCP-00455.mcq-steps": 1
+    "MCQ-TCP-00455.mcq-steps": 2
   }
 }

@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00803.mcq-concept.v1",
+      "id": "MCQ-AUD-00803.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests two parts of ASC 850's definition together: principal owners and immediate families.\n\nRelated parties include principal owners, those owning more than 10% of the voting interests, and their immediate families; management and their immediate families; affiliates and equity method investees; trusts for the benefit of employees managed by management; and any other party that can significantly influence the entity's policies. Family members are included because they may influence or be influenced by the owner or manager.\n\nSo a family tie makes someone a related party only through a person who already is one:\n\n| Person | Link to Polar | Related? |\n|---|---|---|\n| Spouse of a 12% investor | Family of a principal owner (over 10%) | Yes |\n| Brother of a 6% investor | Family of a holder below the threshold | No |\n| A supplier employing a clerk's cousin | Family of an employee who is not management | No |\n| Distributor selling 45% of output | Concentration, not influence | No |\n\nThe spouse of the 12% investor is the related party. The others may matter a great deal to Polar, but importance alone does not make a party related. See [Who Is a Related Party](/aud/auditing-specific-accounts-and-transactions/auditing-related-parties#who-is-a-related-party).",
+      "text": "ASC 850 treats these as related parties:\n\n- Principal owners, meaning owners of more than 10% of the voting interests, and their immediate families\n- Management and their immediate families\n- Affiliates and equity method investees\n- Employee benefit trusts managed by management\n- Any other party that can significantly influence the entity's policies\n\nFamily members count because they may influence, or be influenced by, the owner or manager. So a family tie matters only if it runs to someone who is already related.\n\nThe spouse of the 12% owner qualifies. The 6% owner's brother and the clerk's cousin do not, because neither family tie runs to a principal owner or manager. The 45% distributor is a concentration, not influence.\n\nSee [Who Is a Related Party](/aud/auditing-specific-accounts-and-transactions/auditing-related-parties#who-is-a-related-party).",
       "followups": [
         "What must Polar disclose about transactions with the spouse?",
         "Can a large customer ever become a related party?",
         "Which records show who owns more than 10%?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00803.mcq-explain-choices": 1,
-    "MCQ-AUD-00803.mcq-concept": 1,
+    "MCQ-AUD-00803.mcq-concept": 2,
     "MCQ-AUD-00803.mcq-remember": 1
   }
 }

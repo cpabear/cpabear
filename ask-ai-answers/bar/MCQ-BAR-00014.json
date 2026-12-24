@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00014.mcq-concept.v1",
+      "id": "MCQ-BAR-00014.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests return on investment (ROI) for a division and the two drivers behind it.\n\nThe idea: ROI asks how much operating income a division earns on the assets it uses. Splitting it into margin and turnover, the first two DuPont terms, shows the two ways to raise it: earn more on each dollar of sales, or make the same sales with fewer assets.\n\nThe rule:\n\nROI = (Operating income ÷ Sales) × (Sales ÷ Average operating assets)\n\nROI uses operating income, before interest and taxes, and operating assets, because a division manager controls operations but usually not how the company is financed or taxed. That is why the $200,000 interest charge on corporate debt stays out.\n\n| Driver | Year 2 | Year 3 |\n|---|---:|---:|\n| Operating margin | $800,000 ÷ $8,000,000 = 10% | 10% |\n| Asset turnover | $8,000,000 ÷ $5,000,000 = 1.6 | $8,000,000 ÷ $4,000,000 = 2.0 |\n| ROI | 16.0% | 20.0% |\n\nThe plan leaves the margin alone and works on turnover: holding less inventory and selling idle equipment take $1,000,000 out of operating assets with no loss of sales. Turnover rises from 1.6 to 2.0, and ROI from 16.0% to 20.0%, the answer. See [Return on Investment and Residual Income](/bar/business-analysis-historical/financial-statement-analysis#return-on-investment-and-residual-income).",
+      "text": "Return on investment (ROI) is what a division earns on the assets it uses. It has two drivers:\n\n**ROI = Operating margin × Asset turnover**\n\nSo a division can raise ROI by earning more on each sales dollar, or by making the same sales with fewer assets. Cutting idle assets here does the second.\n\nROI uses operating income, before interest and taxes. A division manager controls operations, but usually not financing, so corporate interest stays out.\n\nSee [Return on Investment and Residual Income](/bar/business-analysis-historical/financial-statement-analysis#return-on-investment-and-residual-income).",
       "followups": [
         "How does residual income differ from ROI?",
         "Why might a manager reject a project to protect ROI?",
         "What would ROI be if the margin also rose to 12%?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00014.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00014.mcq-explain-choices": 1,
-    "MCQ-BAR-00014.mcq-concept": 1,
+    "MCQ-BAR-00014.mcq-concept": 2,
     "MCQ-BAR-00014.mcq-steps": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00477.mcq-concept.v1",
+      "id": "MCQ-FAR-00477.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests dividends in arrears on cumulative preferred stock.\n\nThe idea: cumulative preferred stock carries a promise that no common dividend will be paid until every past preferred dividend has been made up. Each year's stated dividend that is not paid piles up as **dividends in arrears**.\n\nThe rules:\n\n- **Amount.** The stated dividend is the rate times par. Any part of it not declared for a year joins the arrears, including a partial shortfall.\n- **Classification.** Arrears are **not a liability** until the board declares them, because the company owes nothing until then. They must be **disclosed** in the notes.\n- **Priority.** When a dividend is declared, the arrears and the current year's preferred dividend are paid before any common dividend.\n- **Noncumulative stock** has no arrears; skipped dividends are lost permanently.\n\nFor Polar, the annual dividend is 10,000 × $50 × 6% = $30,000:\n\n| Year | Owed | Declared | Added to arrears |\n|---|---:|---:|---:|\n| Year 1 | $30,000 | $10,000 | $20,000 |\n| Year 2 | 30,000 | 0 | 30,000 |\n| **Arrears at December 31, Year 2** | | | **$50,000** |\n\nNet income does not change the arrears, since the board decides whether to declare dividends whatever the year's earnings. See [Allocating Dividends Between Preferred and Common](/far/equity/stockholders-equity#allocating-dividends-between-preferred-and-common).",
+      "text": "Cumulative preferred stockholders must get every past dividend before common gets any. Unpaid amounts, including partial ones, are **dividends in arrears**.\n\nArrears are **not a liability** until declared, but they are **disclosed** in the notes. Noncumulative stock has none, because skipped dividends are lost.\n\nPolar's preferred dividend is $30,000 a year, but it paid only $10,000 across two years, so $50,000 is in arrears. See [Allocating Dividends Between Preferred and Common](/far/equity/stockholders-equity#allocating-dividends-between-preferred-and-common).",
       "followups": [
         "Where in the financial statements are the arrears disclosed?",
         "What would noncumulative stock have in arrears here?",
         "How would a $100,000 declaration in Year 3 be allocated?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00477.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00477.mcq-explain-choices": 1,
-    "MCQ-FAR-00477.mcq-concept": 1,
+    "MCQ-FAR-00477.mcq-concept": 2,
     "MCQ-FAR-00477.mcq-steps": 1
   }
 }

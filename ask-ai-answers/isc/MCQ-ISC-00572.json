@@ -3,33 +3,33 @@
   "hash": "50438a6f9a1e",
   "answers": [
     {
-      "id": "MCQ-ISC-00572.mcq-explain-choices.v2",
+      "id": "MCQ-ISC-00572.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is CC7.4, responding to identified security incidents. CC7.4 calls for a defined incident response program that understands, contains, remediates, and communicates security incidents. Bear's control does three of those once an incident is declared: isolating the affected systems contains it, removing the cause remediates it, and notifying affected customers communicates it.\n\n**CC7.2, monitoring system components for anomalies.** CC7.2 is the first step on the path: watching systems for anomalies and analyzing them to find security events. Bear's control starts much later, after an incident has been declared.\n\n**CC7.3, evaluating security events to identify incidents.** CC7.3 covers deciding which security events are incidents, the ones that could cause, or have caused, the entity to miss its objectives. The control's trigger, \"when a security incident is declared,\" is the result of that evaluation. The control itself describes what the team does next.\n\n**CC7.4, responding to identified security incidents.** This is the answer, for the reasons above. A service auditor testing the control would trace declared incidents through isolation, removal of the cause, and customer notice.\n\n**CC7.5, recovering from identified security incidents.** CC7.5 covers recovery: restoring the affected environment, communicating about the incident and the recovery, finding the root cause, and preventing a recurrence. The customer notice could look like recovery communication, but isolating systems and removing the cause are containment and remediation, which come under CC7.4, and they make the control as a whole a response.",
+      "text": "The answer is CC7.4, responding to identified security incidents. Bear's control contains, remediates, and communicates a declared incident.\n\n**CC7.2, monitoring system components for anomalies.** This is monitoring to find events, long before an incident is declared.\n\n**CC7.3, evaluating security events to identify incidents.** This decides which events are incidents. That decision is the control's trigger, not its work.\n\n**CC7.4, responding to identified security incidents.** This is the answer. It calls for a response program that understands, contains, remediates, and communicates incidents.\n\n**CC7.5, recovering from identified security incidents.** This covers restoring systems, finding root causes, and preventing recurrence, which the control does not do.",
       "followups": [
         "What turns a security event into a security incident?",
         "What would a control mapped to CC7.5 look like?",
         "How would a service auditor test this control?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00572.mcq-concept.v2",
+      "id": "MCQ-ISC-00572.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests how the Trust Services Criteria follow a security incident from the first sign of trouble to recovery. Four common criteria form the path:\n\n| Criterion | Step | What it covers |\n|---|---|---|\n| CC7.2 | Monitor | Watching systems for anomalies and analyzing them to find security events |\n| CC7.3 | Evaluate | Deciding which security events could cause, or have caused, the entity to miss its objectives: its security incidents |\n| CC7.4 | Respond | A defined incident response program that understands, contains, remediates, and communicates incidents |\n| CC7.5 | Recover | Restoring the environment, communicating about the incident and the recovery, finding the root cause, and preventing a recurrence |\n\nIn the Trust Services Criteria's words, a security incident is \"a security event that requires action on the part of an entity in order to protect information assets and resources.\" CC7.3 decides that action is required; CC7.4 is the action.\n\nTo place a control on the path, look at where it starts and what it does. Bear's control starts \"when a security incident is declared,\" so the work of CC7.2 and CC7.3 is already done. It then isolates the affected systems (containment), removes the cause (remediation), and notifies affected customers (communication), the activities CC7.4 names. Restoring the environment and preventing a recurrence, the heart of CC7.5, are not in it.\n\nSo the control relates most directly to CC7.4, responding to identified security incidents. See [Security Events and Security Incidents](/isc/confidentiality-privacy-and-incident-response/incident-response#security-events-and-security-incidents).",
+      "text": "Four criteria follow an incident:\n\n| Criterion | Step | What it covers |\n|---|---|---|\n| CC7.2 | Monitor | Watching systems for anomalies and analyzing them to find security events |\n| CC7.3 | Evaluate | Deciding which security events could cause, or have caused, the entity to miss its objectives: its security incidents |\n| CC7.4 | Respond | A defined incident response program that understands, contains, remediates, and communicates incidents |\n| CC7.5 | Recover | Restoring the environment, communicating about the incident and the recovery, finding the root cause, and preventing a recurrence |\n\nTo place a control, see where it starts and what it does. Bear's starts once an incident is declared, so monitoring and evaluation are done. It isolates systems, removes the cause, and notifies customers, which is CC7.4. It does not restore systems or prevent recurrence.\n\nSee [Security Events and Security Incidents](/isc/confidentiality-privacy-and-incident-response/incident-response#security-events-and-security-incidents).",
       "followups": [
         "How do NIST's incident response phases line up with these criteria?",
         "What severity levels set how fast the team responds?",
         "How does the general definition of a security event differ?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00572.mcq-explain-choices": 2,
-    "MCQ-ISC-00572.mcq-concept": 2,
+    "MCQ-ISC-00572.mcq-explain-choices": 3,
+    "MCQ-ISC-00572.mcq-concept": 3,
     "MCQ-ISC-00572.mcq-remember": 2
   }
 }

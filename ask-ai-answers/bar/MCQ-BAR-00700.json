@@ -3,33 +3,33 @@
   "hash": "d7e4322a605e",
   "answers": [
     {
-      "id": "MCQ-BAR-00700.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00700.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Loss; gain.\" Cub Alpine's books are in francs, its functional currency is the euro, and Bear reports in U.S. dollars, so two steps apply: remeasure into euros, with the effect in net income, then translate into dollars, with the effect in OCI.\n\n**Gain; gain.** The translation gain is right, but the remeasurement effect is reversed. Cub Alpine owes more francs than it holds. When the franc strengthens against the euro, settling that net monetary liability takes more euros: a loss, not a gain.\n\n**Loss; no effect.** This remeasures the franc books straight into U.S. dollars, as if the dollar were the functional currency, so everything lands in net income. Cub Alpine's functional currency is the euro, so the euro statements are then translated, and that step's effect goes to OCI.\n\n**Loss; gain.** This is the answer. Step 1: under the temporal method, only monetary items take the current rate, and Cub Alpine has a net monetary liability in francs. A stronger franc makes it cost more euros, a remeasurement loss in net income. Step 2: under the current rate method, all assets and liabilities take the current rate, so the positive net assets in euros are worth more dollars after the euro strengthens, a translation gain in OCI.\n\n**No effect; gain.** This translates the franc books straight into U.S. dollars, as if the franc were the functional currency, and puts everything in OCI. Books kept in a currency other than the functional currency are first remeasured into it, with the gain or loss in net income.",
+      "text": "The answer is \"Loss; gain.\" First remeasure francs into euros, with the effect in net income. Then translate euros into dollars, with the effect in OCI.\n\n**Gain; gain.** The remeasurement effect is reversed. Cub Alpine owes net francs, so a stronger franc is a loss.\n\n**Loss; no effect.** This remeasures straight into dollars. The functional currency is the euro, so the euro statements are translated, with an OCI effect.\n\n**Loss; gain.** This is the answer. A net franc liability loses in step 1. Positive euro net assets gain in step 2 as the euro strengthens.\n\n**No effect; gain.** This translates francs straight into dollars. Books not in the functional currency are first remeasured into it.",
       "followups": [
         "What if the franc had weakened against the euro?",
         "Why does step 2 look at net assets, not monetary items?",
         "How does the Cub Entertainment example split the effects?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00700.mcq-concept.v1",
+      "id": "MCQ-BAR-00700.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the two-step case and the direction of each step's effect.\n\nThe idea: three currencies, two steps, and each step watches a different exchange rate and a different part of the balance sheet.\n\n| Step | Rate that matters | Exposed items | Effect here | Goes to |\n|---|---|---|---|---|\n| 1. Remeasure francs into euros (temporal) | Franc against euro | Net monetary position | Loss | Net income |\n| 2. Translate euros into dollars (current rate) | Euro against dollar | Net assets | Gain | OCI |\n\n**Step 1.** Under the temporal method, nonmonetary items keep historical rates, so only monetary items are exposed. Cub Alpine's monetary liabilities in francs exceed its monetary assets. The franc strengthens against the euro, so the net liability costs more euros to settle: a remeasurement loss in net income.\n\n**Step 2.** Under the current rate method, every asset and liability takes the current rate, so the exposure is net assets. Cub Alpine's total assets exceed its total liabilities, and the euro strengthens against the dollar, so its euro net assets are worth more dollars: a translation gain in OCI.\n\nSo converting Cub Alpine gives a loss in net income and a gain in OCI. The fact that total assets exceed total liabilities matters only for step 2, and the monetary position only for step 1. See [Two Steps: Local to Functional to Reporting Currency](/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#two-steps-local-to-functional-to-reporting-currency).",
+      "text": "Each step watches a different rate and a different part of the balance sheet.\n\n| Step | Rate | Exposed | Effect here | Goes to |\n|---|---|---|---|---|\n| Remeasure francs into euros | Franc against euro | Net monetary position | Loss | Net income |\n| Translate euros into dollars | Euro against dollar | Net assets | Gain | OCI |\n\nCub Alpine has a net monetary liability and the franc rose, so step 1 is a loss. It has positive net assets and the euro rose, so step 2 is a gain. See [Two Steps: Local to Functional to Reporting Currency](/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#two-steps-local-to-functional-to-reporting-currency).",
       "followups": [
         "What if Cub Alpine's functional currency were the franc?",
         "Why aren't nonmonetary items exposed in step 1?",
         "At what rate is the remeasurement loss translated?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00700.mcq-explain-choices": 1,
-    "MCQ-BAR-00700.mcq-concept": 1,
+    "MCQ-BAR-00700.mcq-explain-choices": 2,
+    "MCQ-BAR-00700.mcq-concept": 2,
     "MCQ-BAR-00700.mcq-remember": 1
   }
 }

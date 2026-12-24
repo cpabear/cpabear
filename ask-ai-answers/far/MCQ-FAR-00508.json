@@ -3,45 +3,45 @@
   "hash": "d1492c6f0667",
   "answers": [
     {
-      "id": "MCQ-FAR-00508.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00508.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $23,125. The 200 added units are distinct, but their $35 price is below the $45 standalone selling price, so the modification is not a separate contract. Because the units still to be delivered are distinct from the 400 already delivered, Polar accounts for the modification prospectively: it pools the consideration not yet recognized and spreads it over the 800 undelivered units.\n\n**$22,500.** This prices the 500 units at the $45 standalone selling price: 500 × $45. Revenue comes from the consideration in the contract. The standalone selling price decides whether the modification is a separate contract and helps allocate a price, but it is not the amount recognized.\n\n**$22,750.** This is a cumulative catch-up. The total price of $50,000 + $7,000 = $57,000 over 1,200 units is $47.50 each, and 900 units × $47.50 = $42,750, less the $20,000 already recognized for the first 400 units. A catch-up applies only when the remaining goods are not distinct from those already transferred. Each unit here is distinct.\n\n**$23,125.** This is the answer. The consideration not yet recognized is 600 × $50 = $30,000 still due under the original contract plus 200 × $35 = $7,000 for the added units, or $37,000 for 800 units: $46.25 each. Revenue for the 500 units is 500 × $46.25 = $23,125.\n\n**$25,000.** This keeps the original $50 price for the 500 units, as if the added units were a separate contract and the original contract went on unchanged. That treatment needs both distinct goods and a price increase equal to their standalone selling price, and $35 is below $45.\n\nUnder the prospective method, the $20,000 recognized for the first 400 units (400 × $50) is not adjusted.",
+      "text": "The answer is $23,125. The added units are distinct but priced below the $45 standalone selling price, so there is no separate contract. The unrecognized consideration is spread over all 800 undelivered units.\n\n**$22,500.** This uses the $45 standalone selling price for the 500 units. Revenue comes from the contract's consideration.\n\n**$22,750.** This is a cumulative catch-up: 900 units at $47.50, less the $20,000 already recognized. That applies only when the remaining goods are not distinct from those delivered.\n\n**$23,125.** This is the answer. The pool is $30,000 for the original units left plus 200 × $35 for the new ones, $37,000, or $46.25 a unit, times 500.\n\n**$25,000.** This keeps the $50 price, as if the added units were a separate contract.",
       "followups": [
         "What if the added units were priced at $45?",
         "When is a cumulative catch-up used instead?",
         "How much revenue remains for the last 300 units?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00508.mcq-concept.v1",
+      "id": "MCQ-FAR-00508.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "A contract modification changes the scope or price of a contract already under way. ASC 606 sorts modifications into three treatments, depending on what is added and what is left to deliver:\n\n| Situation | Treatment |\n|---|---|\n| Distinct goods added at their standalone selling price | Separate contract; the original contract is unchanged |\n| Not a separate contract, and the remaining goods are distinct from those transferred | Prospective: as if the old contract ended and a new one began |\n| Not a separate contract, and the remaining goods are not distinct | Cumulative catch-up adjustment to revenue on the existing contract |\n\nThe idea behind the first row: if the customer simply buys more at the normal price, nothing about the original deal changed. When the added goods come at a discount, the discount reflects the whole relationship, so it is shared with everything still to be delivered. Under the prospective method, the consideration not yet recognized under the original contract and the consideration added are pooled and allocated to the goods still to be delivered. Revenue already recognized stays as it is.\n\nPolar's added units are distinct but priced at $35, below the $45 standalone selling price, so the first row fails. The remaining units are distinct from those delivered, so the second row applies: ($30,000 + $7,000) ÷ 800 units = $46.25 a unit, and the 500 units delivered earn $23,125. See [Contract Modifications](/far/special-topics-and-transactions/revenue-recognition#contract-modifications).",
+      "text": "A contract modification has three possible treatments:\n\n| Situation | Treatment |\n|---|---|\n| Distinct goods added at their standalone selling price | Separate contract |\n| Not separate, remaining goods distinct from those transferred | Prospective: old contract ends, new one begins |\n| Not separate, remaining goods not distinct | Cumulative catch-up |\n\nPolar's $35 price is below the $45 standalone price, and the units left are distinct. So Polar pools the unrecognized consideration and spreads it over the undelivered units. Past revenue stays.\n\nSee [Contract Modifications](/far/special-topics-and-transactions/revenue-recognition#contract-modifications).",
       "followups": [
         "Why does the $20,000 already recognized stay unchanged?",
         "Why does a below-standalone price fail the separate contract test?",
         "What if Polar had delivered no units before the change?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00508.mcq-steps.v1",
+      "id": "MCQ-FAR-00508.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Test for a separate contract.** The 200 added units are distinct, but they are priced at $35, not the $45 standalone selling price. Both conditions must be met, so the modification is not a separate contract.\n2. **Choose the method.** Each unit is distinct from the 400 already delivered, so Polar accounts for the modification prospectively, not with a cumulative catch-up.\n3. **Find the consideration not yet recognized.** Original contract: 1,000 - 400 = 600 units × $50 = $30,000. Added units: 200 × $35 = $7,000. Total: $37,000.\n4. **Count the units still to deliver.** 600 + 200 = 800 units.\n5. **Compute the new price per unit.** $37,000 ÷ 800 = $46.25.\n6. **Apply it to the units delivered.** 500 × $46.25 = $23,125.\n\nThe $20,000 recognized for the first 400 units stays as it is.\n\nOn the exam, run the tests in order: first the separate contract test (distinct goods priced at standalone selling price), then whether the remaining goods are distinct (prospective) or not (cumulative catch-up).",
+      "text": "1. **Test for a separate contract.** The $35 price is below $45, so it is not one.\n2. **Choose the method.** The units are distinct, so account prospectively.\n3. **Pool the consideration.** The units left, 1,000 - 400 = 600, are worth $30,000. Adding 200 × $35 = $7,000 gives $37,000.\n4. **Price each unit.** There are 800 units to deliver, so $37,000 ÷ 800 = $46.25.\n5. **Recognize 500 units.** 500 × $46.25 = **$23,125**.",
       "followups": [
         "What revenue will Polar recognize for the final 300 units?",
         "How would a cumulative catch-up change Year 1 revenue?",
         "Why doesn't the $45 standalone price set the revenue?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-00508.mcq-explain-choices": 1,
-    "MCQ-FAR-00508.mcq-concept": 1,
-    "MCQ-FAR-00508.mcq-steps": 1
+    "MCQ-FAR-00508.mcq-explain-choices": 2,
+    "MCQ-FAR-00508.mcq-concept": 2,
+    "MCQ-FAR-00508.mcq-steps": 2
   }
 }

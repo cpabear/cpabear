@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01226.mcq-concept.v1",
+      "id": "MCQ-BAR-01226.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests when moving spending authority between appropriations needs legislative approval.\n\nThe idea: not every budget change adds money. Often a government simply shifts authority from one place that does not need it to another that does. Whether managers can make that shift on their own depends on where the legislature drew its legal limits. Inside one of those limits, moving money is a management decision. Across them, it changes the law the legislature passed, so the legislature must approve it.\n\nThe rule: the **legal level of budgetary control** is the level at which spending cannot exceed appropriations without legislative approval. Moving amounts between line items below that level is a management decision. Moving amounts across that level needs the same legislative approval as any other amendment. In the ledger, a transfer between appropriations debits one appropriation and credits another in the subsidiary ledger; total appropriations and Budgetary Fund Balance do not change.\n\n| Proposed move | Crosses a department line? | Board approval? |\n|---|---|---|\n| Police supplies to police overtime | No | No |\n| Fire equipment to fire supplies | No | No |\n| Fire supplies to police overtime | Yes | Yes |\n| Parks salaries to parks maintenance | No | No |\n\nOnly the move from fire to police changes the departments' appropriations, so only it needs the county board. See [Transfers Between Appropriations](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#transfers-between-appropriations).",
+      "text": "The **legal level of budgetary control** is the level at which spending cannot exceed appropriations without legislative approval.\n\nManagers may move money between lines below that level. Moving it across that level is an amendment that needs the legislature's approval, even if the total budget is unchanged.\n\nGrizzly's level is the department, so only the move from fire to police needs the board. See [Transfers Between Appropriations](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#transfers-between-appropriations).",
       "followups": [
         "Why doesn't a transfer between appropriations change Budgetary Fund Balance?",
         "What is an overexpenditure?",
         "Is Appropriations a control account?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-01226.mcq-explain-choices": 1,
-    "MCQ-BAR-01226.mcq-concept": 1,
+    "MCQ-BAR-01226.mcq-concept": 2,
     "MCQ-BAR-01226.mcq-remember": 1
   }
 }

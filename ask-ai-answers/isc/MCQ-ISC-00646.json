@@ -3,33 +3,33 @@
   "hash": "efb93efae6fd",
   "answers": [
     {
-      "id": "MCQ-ISC-00646.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00646.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that CC6.1 can be met, since points of focus are not requirements. Points of focus describe characteristics often relevant to a criterion and are offered as guidance; management need not address every one for the criterion to be met.\n\n**CC6.1 cannot be met until Polar adds a control for that point.** This treats a point of focus as a requirement. A point about a technology Polar does not use has nothing to apply to, and a control built for it would protect nothing.\n\n**CC6.1 can be met, since points of focus are not requirements.** This is the answer. The service auditor evaluates whether Polar's controls, taken together, meet CC6.1 itself. Polar's controls address every other point of focus and no deviations were found, so nothing here suggests the criterion is unmet.\n\n**CC6.1 is met only if the description lists the point as not relevant.** The description criteria call for an explanation when a whole criterion is not relevant to the system. They do not ask for a list of the points of focus a service organization leaves unaddressed. CC6.1 itself is relevant, and Polar's controls address it.\n\n**CC6.1 is not met, and the opinion must be qualified for that point.** An unaddressed point of focus is neither a deviation, since no control failed to operate as designed, nor a design deficiency, since nothing the criterion needs is missing. And opinions speak to whether criteria are met, not to points of focus.\n\nThe clean test results matter here: with no deviations, the only open question was the point of focus, and that is not a requirement.",
+      "text": "The answer is that CC6.1 can be met, since points of focus are not requirements. They are guidance, and not every one need be addressed.\n\n**CC6.1 cannot be met until Polar adds a control for that point.** This treats a point of focus as a requirement. A control for unused technology would protect nothing.\n\n**CC6.1 can be met, since points of focus are not requirements.** This is the answer. What matters is whether the controls together meet CC6.1.\n\n**CC6.1 is met only if the description lists the point as not relevant.** Explanations are called for when a whole criterion is not relevant, not for an unaddressed point of focus.\n\n**CC6.1 is not met, and the opinion must be qualified for that point.** An unaddressed point is neither a deviation nor a design deficiency, and opinions address criteria, not points of focus.",
       "followups": [
         "What would make CC6.1 itself not met?",
         "What do criteria CC6 through CC9 cover?",
         "When does a description explain that a criterion is not relevant?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00646.mcq-concept.v1",
+      "id": "MCQ-ISC-00646.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the status of points of focus in the Trust Services Criteria.\n\nThe idea: each criterion is stated broadly, such as logical access security for CC6.1. To help apply it, the AICPA lists points of focus, characteristics that are often relevant. They work like a list of ideas to consider, not boxes that must all be ticked, and a service organization's system may make some of them irrelevant.\n\nThe rule: each criterion comes with points of focus, revised in 2022, offered as guidance. They are not criteria themselves, and management need not address every point of focus for a criterion to be met. The question for the service auditor is whether the controls, taken together, meet the criterion.\n\n| | Criterion | Point of focus |\n|---|---|---|\n| What it is | The requirement controls are measured against | Guidance on characteristics often relevant to the criterion |\n| Must every one be addressed? | Yes, each applicable criterion must be met | No; a point that does not fit the system can be left aside |\n\nApplied to Polar: its controls address all of CC6.1's points of focus but one, which concerns a technology Polar does not use, and testing found no deviations in the controls for CC6.1. The unaddressed point is neither a deviation nor a design deficiency, and nothing else suggests a gap. So CC6.1 can be met. See [How the Criteria Are Organized](/isc/soc-engagements/planning-and-performing-soc-engagements#how-the-criteria-are-organized).",
+      "text": "Each Trust Services criterion is stated broadly. The AICPA lists points of focus, revised in 2022, as characteristics often relevant to each. They are guidance, not criteria.\n\nSo management need not address every point of focus. The question is whether the controls, taken together, meet the criterion. A point that does not fit the system can be left aside.\n\nPolar's controls cover every other point, and testing found no deviations, so CC6.1 can be met. See [How the Criteria Are Organized](/isc/soc-engagements/planning-and-performing-soc-engagements#how-the-criteria-are-organized).",
       "followups": [
         "Does every SOC 2® examination include CC6.1?",
         "Are the proposed 2026 revisions to the points of focus in effect?",
         "How do the common criteria relate to COSO's principles?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00646.mcq-explain-choices": 1,
-    "MCQ-ISC-00646.mcq-concept": 1,
+    "MCQ-ISC-00646.mcq-explain-choices": 2,
+    "MCQ-ISC-00646.mcq-concept": 2,
     "MCQ-ISC-00646.mcq-remember": 1
   }
 }

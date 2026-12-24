@@ -3,33 +3,33 @@
   "hash": "3ba4db19e62a",
   "answers": [
     {
-      "id": "MCQ-ISC-00778.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00778.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is operating deviations in the access review control. The control has two halves, the review and the removal of what it marks, and the second half failed for 3 accounts.\n\n**As neither, since the review was signed on time.** This tests only the first half. The review itself was done properly: an authorized manager, a complete system-generated list, signed on time. But the control also requires the identity team to remove marked access within 10 business days. Three accounts still active two months later mean the control did not finish its job.\n\n**As a design deficiency, since a review is only detective.** A detective review can be suitably designed when it leads to removal within a set time, and Bear's does: removal within 10 business days is written into the control. The design is fine; it was not carried out. A design deficiency would arise only if the control stopped at marking accounts, with no step for removing them.\n\n**As deviations in the control that removes departing users.** The 8 accounts belong to staff who moved to other jobs at Bear, not to people who left. The control that disables a departing user's accounts is not involved. Removing access the review marked is part of the review control.\n\n**As operating deviations in the access review control.** This is the answer. The control was designed to end with marked access removed by the deadline, and for 3 of the 8 accounts it did not. The service auditor found this by checking the payroll system itself, not just a ticket, and reports the 3 deviations with the number of marked accounts tested.",
+      "text": "The answer is operating deviations in the access review control. The control includes both the review and removing what it marks, and removal failed for 3 accounts.\n\n**As neither, since the review was signed on time.** The review was done, but removal within 10 business days was also required.\n\n**As a design deficiency, since a review is only detective.** A detective review is well designed if it leads to timely removal, as Bear's does.\n\n**As deviations in the control that removes departing users.** These people moved jobs; they did not leave. Removing marked access belongs to the review control.\n\n**As operating deviations in the access review control.** This is the answer. 3 of the 8 marked accounts stayed active past the deadline. The results report them with the number tested.",
       "followups": [
         "How does the service auditor know the review list was complete?",
         "What if the control had no removal deadline at all?",
         "How are the 3 deviations described in the results?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00778.mcq-concept.v1",
+      "id": "MCQ-ISC-00778.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what it takes for a periodic access review to operate effectively.\n\nThe idea: an access review is detective. A manager reads a list of who has access and marks what should not be there. Marking an account removes nothing, so until someone acts on the mark, the risk the review found is still open. A review that finds problems and leaves them in place has done only half its job.\n\nThe rule: as usually described, the control requires every marked account to be removed or changed within a set time. The service auditor therefore tests both halves:\n\n| Half | What the service auditor checks | Bear's third quarter |\n|---|---|---|\n| The review | The right person reviewed a complete, system-generated list on time | Done: authorized manager, complete list, signed on time |\n| The follow-through | In the system itself, each marked account was removed by the deadline | 3 of the 8 marked accounts still active two months later |\n\nA marked account still active after the deadline is an operating deviation in the review control: the control was designed to finish the job and did not. If the control as described stopped at marking, with no removal step, the gap would be in its design instead.\n\nBear's control includes the 10-business-day removal step, so the 3 accounts are operating deviations in the access review control. The chapter's Polar Inc. example works the same way: 6 accounts marked, 2 still active in September, reported as 2 deviations. See [Following Up an Access Review](/isc/soc-engagements/soc-2-control-cases#following-up-an-access-review).",
+      "text": "An access review is detective. Marking an account removes nothing, so the risk stays open until someone acts.\n\nThe control usually requires each marked account to be removed or changed within a set time. So the service auditor tests both halves.\n\n| Half | What is checked | Bear's third quarter |\n|---|---|---|\n| The review | The right person reviewed a complete, system-generated list on time | Done |\n| The follow-through | In the system itself, each marked account was removed by the deadline | 3 of 8 still active two months later |\n\nA late removal is an operating deviation. If the control stopped at marking, with no removal step, the gap would be in its design.\n\nSee [Following Up an Access Review](/isc/soc-engagements/soc-2-control-cases#following-up-an-access-review).",
       "followups": [
         "Why check the system rather than the removal ticket?",
         "Could this review replace automatic removal for terminations?",
         "How many marked accounts would the results say were tested?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00778.mcq-explain-choices": 1,
-    "MCQ-ISC-00778.mcq-concept": 1,
+    "MCQ-ISC-00778.mcq-explain-choices": 2,
+    "MCQ-ISC-00778.mcq-concept": 2,
     "MCQ-ISC-00778.mcq-remember": 1
   }
 }

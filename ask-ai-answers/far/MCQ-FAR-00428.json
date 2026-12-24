@@ -15,33 +15,33 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00428.mcq-concept.v1",
+      "id": "MCQ-FAR-00428.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the year-end accrual of bond interest. Interest is an expense of the time the money is borrowed, not of the day it is paid. When the fiscal year ends between interest dates, the interest for the months since the last payment has been incurred but not paid, so the issuer accrues it.\n\nThe rule: interest expense for the year covers every month the bonds were outstanding in the year. At year-end, accrue interest from the last payment date to year-end: face × stated rate × months/12. If the bonds carry a premium or discount, also amortize it for those months.\n\nFor Bear's Year 1:\n\n| Period | Months | Computation | Amount |\n|---|--:|---|--:|\n| March 1 to September 1 (paid) | 6 | $400,000 × 6% × 6/12 | $12,000 |\n| September 1 to December 31 (accrued) | 4 | $400,000 × 6% × 4/12 | 8,000 |\n| Year 1 interest expense | 10 | | $20,000 |\n\nThe $8,000 is also reported as interest payable at December 31, Year 1. On March 1, Year 2, Bear pays $12,000: $8,000 settles the payable, and $4,000 is Year 2 expense.\n\nThe bonds were issued at par, so no amortization is needed. That is why the answer is $20,000. See [Year-End Accrual](/far/liabilities/long-term-liabilities-and-bonds#year-end-accrual).",
+      "text": "Interest is an expense of the time the money is borrowed, not the day it is paid.\n\nSo expense covers every month the bonds are outstanding in the year. At year-end, accrue interest from the last payment date: face × stated rate × months/12. Also amortize any premium or discount.\n\nBear pays $12,000 on September 1 and accrues $8,000 for September through December. These bonds were issued at par.\n\nSee [Year-End Accrual](/far/liabilities/long-term-liabilities-and-bonds#year-end-accrual).",
       "followups": [
         "What if Bear's fiscal year ended on October 31?",
         "Why isn't interest expense just the cash paid?",
         "Where is the interest payable reported on the balance sheet?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00428.mcq-steps.v1",
+      "id": "MCQ-FAR-00428.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Count the months outstanding in Year 1.** March 1 to December 31 is 10 months.\n2. **Record the September 1 payment.** Six months, March through August: $400,000 × 6% × 6/12 = $12,000, all interest expense.\n3. **Accrue at year-end.** Four months, September through December: $400,000 × 6% × 4/12 = $8,000, debited to interest expense and credited to interest payable.\n4. **Add.** $12,000 + $8,000 = $20,000.\n5. **Check.** $400,000 × 6% × 10/12 = $20,000. The bonds were issued at par, so there is no amortization to add or subtract.\n\nBear's Year 1 interest expense is $20,000.\n\nOn the exam, count the months the bonds were outstanding during the year, not the months between payments. A quick timeline with the issue date, each payment date, and year-end makes the count easy.",
+      "text": "1. **Compute the interest paid September 1.** It covers six months: $400,000 × 6% × 6/12 = $12,000.\n2. **Accrue interest at year-end.** September through December: $400,000 × 6% × 4/12 = $8,000.\n3. **Add the two.** $12,000 + $8,000 = **$20,000** of interest expense for Year 1.",
       "followups": [
         "What if interest were paid annually on March 1?",
         "What entry records the September 1 payment?",
         "Is the year-end accrual based on the stated rate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-FAR-00428.mcq-explain-choices": 1,
-    "MCQ-FAR-00428.mcq-concept": 1,
-    "MCQ-FAR-00428.mcq-steps": 1
+    "MCQ-FAR-00428.mcq-concept": 2,
+    "MCQ-FAR-00428.mcq-steps": 2
   }
 }

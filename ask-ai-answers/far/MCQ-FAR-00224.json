@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00224.mcq-concept.v1",
+      "id": "MCQ-FAR-00224.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests which retail-side items reduce ending inventory at retail, and when. The ratio shows the normal relationship between cost and retail for the goods available, so it is computed first. Then everything that took goods off the shelves at retail comes out, like sales.\n\n| Item | Treatment in the retail method |\n|---|---|\n| Sales returns | Reduce sales, because the goods are back on hand |\n| Employee discounts | Subtract from retail, like sales, after the ratio |\n| Normal shrinkage | Subtract from retail, like sales, after the ratio |\n| Sales discounts | Ignore |\n\nEmployee discounts belong because an item tagged $100 and sold to an employee for $80 removes $100 of retail from the shelves, but only $80 shows up in sales, so the other $20 must come out too. Normal shrinkage is goods lost in the ordinary course, so it also comes out after the ratio. Sales discounts are different: they reduce the cash collected for goods already counted as sold at their full retail price, so they never touch the goods on hand.\n\nFor Panda, the ratio is 65%, ending inventory at retail is $300,000 - $12,000 - $232,000 - $4,000 - $2,000 = $50,000, and at cost it is $32,500. See [Returns, Discounts, and Shrinkage](/far/assets/inventory#returns-discounts-and-shrinkage).",
+      "text": "First compute the cost-to-retail ratio. Then remove, from retail, everything that took goods off the shelves.\n\n| Item | Treatment in the retail method |\n|---|---|\n| Sales returns | Reduce sales, because the goods are back on hand |\n| Employee discounts | Subtract from retail, like sales, after the ratio |\n| Normal shrinkage | Subtract from retail, like sales, after the ratio |\n| Sales discounts | Ignore |\n\nAn item tagged $100 and sold to an employee for $80 removes $100 of goods, but sales show only $80. So the $20 discount must come out too. See [Returns, Discounts, and Shrinkage](/far/assets/inventory#returns-discounts-and-shrinkage).",
       "followups": [
         "How does an abnormal shortage differ from normal shrinkage?",
         "Why are markdowns left out of the conventional ratio?",
         "Where do purchase returns go in the retail method?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00224.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00224.mcq-explain-choices": 1,
-    "MCQ-FAR-00224.mcq-concept": 1,
+    "MCQ-FAR-00224.mcq-concept": 2,
     "MCQ-FAR-00224.mcq-steps": 1
   }
 }

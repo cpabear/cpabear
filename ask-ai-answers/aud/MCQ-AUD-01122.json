@@ -3,33 +3,33 @@
   "hash": "406a917d0591",
   "answers": [
     {
-      "id": "MCQ-AUD-01122.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01122.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is an adverse opinion on GAAP and a separate opinion on the statutory basis. When regulatory-basis statements are intended for general use, the auditor reports on both frameworks.\n\n**An opinion on the statutory basis and an alert restricting use to the regulator.** A restricted-use alert fits regulatory-basis statements prepared only for filing with the regulator. Grizzly will also distribute these statements to policyholders and the public, so they are intended for general use, and an alert is not appropriate.\n\n**An opinion on the statutory basis only, with a Basis of Accounting paragraph.** That is the report for statements filed only with the regulator (with its alert). Statements intended for general use must also be measured against GAAP, and their report leaves out the Basis of Accounting paragraph, because the paragraph explaining the GAAP opinion already describes the regulatory basis and how it differs from GAAP.\n\n**An adverse opinion on GAAP and a separate opinion on the statutory basis.** This is the answer. The GAAP opinion is adverse because the differences between statutory accounting principles and GAAP are material and pervasive. The separate opinion on the statutory basis is unmodified, because the statements are fairly presented under it.\n\n**An adverse opinion on GAAP only, because the statements are for general use.** The auditor still reports on whether the statements follow the statutory basis, in a separate opinion, because that is the framework management used. Going public adds the GAAP opinion; it does not replace the opinion on the statutory basis.\n\nThe stem's statement that the differences are material and pervasive is what makes the GAAP opinion adverse rather than qualified.",
+      "text": "The answer is an adverse opinion on GAAP and a separate opinion on the statutory basis. Regulatory statements intended for general use get both.\n\n**An opinion on the statutory basis and an alert restricting use to the regulator.** That fits filing with the regulator only. These go to the public.\n\n**An opinion on the statutory basis only, with a Basis of Accounting paragraph.** That is also the regulator-only report. General use requires a GAAP opinion.\n\n**An adverse opinion on GAAP and a separate opinion on the statutory basis.** This is the answer. The pervasive differences make the GAAP opinion adverse, and the statutory opinion is unmodified.\n\n**An adverse opinion on GAAP only, because the statements are for general use.** The statutory opinion stays, since that is the framework used.",
       "followups": [
         "How are the two opinions headed in the report?",
         "Does the auditor need GAAP amounts to support the adverse opinion?",
         "What if Grizzly filed the statements only with the department?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01122.mcq-concept.v1",
+      "id": "MCQ-AUD-01122.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the report on regulatory-basis statements changes when the statements reach beyond the regulator.\n\nStatements prepared on a regulatory basis are usually meant for the regulator. The report then gives an opinion on the regulatory basis, includes a Basis of Accounting paragraph, and restricts use to the regulator and the entity's board and management. Sometimes, though, the same statements are filed publicly and distributed beyond the regulator as the entity's general-purpose statements. A wide range of users will then read them, so the auditor measures them against GAAP as well:\n\n| Feature | Filed only with the regulator | Intended for general use |\n|---|---|---|\n| Opinion on GAAP | None | Yes, usually adverse |\n| Opinion on the regulatory basis | Yes | Yes, separate |\n| Basis of Accounting paragraph | Yes | No |\n| Restricted-use alert | Yes | No |\n\nThe Basis of Accounting paragraph drops out because the paragraph explaining the GAAP opinion already describes the regulatory basis and how it differs from GAAP.\n\nGrizzly Mutual will file its statutory statements with the state insurance department and also distribute them to policyholders and the public as its general-purpose statements. The differences from GAAP are material and pervasive, so the GAAP opinion is adverse, and because the statements are fairly presented on the statutory basis, the separate opinion on that basis is unmodified. See [Regulatory-Basis Statements Intended for General Use](/aud/completing-the-audit-and-reporting/special-purpose-frameworks#regulatory-basis-statements-intended-for-general-use).",
+      "text": "Regulatory-basis statements are usually for the regulator. If they are also distributed as general-purpose statements, many users will read them, so the auditor also measures them against GAAP.\n\n| Feature | Regulator only | General use |\n|---|---|---|\n| GAAP opinion | None | Yes, usually adverse |\n| Regulatory-basis opinion | Yes | Yes, separate |\n| Basis of Accounting paragraph | Yes | No |\n| Restricted-use alert | Yes | No |\n\nThe paragraph drops out because the GAAP opinion's basis paragraph already explains the regulatory basis. Grizzly's differences are material and pervasive, so the GAAP opinion is adverse. See [Regulatory-Basis Statements Intended for General Use](/aud/completing-the-audit-and-reporting/special-purpose-frameworks#regulatory-basis-statements-intended-for-general-use).",
       "followups": [
         "Why is an alert not appropriate for general-use statements?",
         "Where does the report explain the adverse GAAP opinion?",
         "Would a utility's regulatory statements be reported on the same way?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01122.mcq-explain-choices": 1,
-    "MCQ-AUD-01122.mcq-concept": 1,
+    "MCQ-AUD-01122.mcq-explain-choices": 2,
+    "MCQ-AUD-01122.mcq-concept": 2,
     "MCQ-AUD-01122.mcq-remember": 1
   }
 }

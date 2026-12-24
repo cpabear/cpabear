@@ -3,33 +3,33 @@
   "hash": "9ea453659fe3",
   "answers": [
     {
-      "id": "MCQ-ISC-00653.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00653.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Polar's communication to customers about how to report incidents. Telling external users how to report is one of Polar's own controls, under CC2.3, while the customers' reporting is a complementary user entity control, which the service auditor does not test.\n\n**Polar's communication to customers about how to report incidents.** This is the answer. The subscription agreement and the support site are Polar's mechanisms for telling external users how to report suspected security incidents, which the communication criteria expect. The service auditor performs procedures on them: inspecting the agreement and the support site, asking how reports are received, and tracing reports to resolution.\n\n**Whether customers reported compromised credentials within 24 hours.** This is the CUEC. CUECs are assumed in the system's design, listed in the description, and performed by user entities, outside the scope of the examination. The service auditor does not test them.\n\n**Both Polar's communication and customers' timely reporting.** Only half of this is in scope. Polar's communication is tested, but the customers' part is a CUEC, listed in the description and not tested.\n\n**Neither, since incident reporting involves parties outside Polar.** Customers use the mechanisms, but Polar runs them: Polar writes the agreement and maintains the support site. A control aimed at outsiders is still Polar's control, so it is tested.\n\nThe two sentences in the stem look alike, since both involve customers and reporting. The difference is who performs each one: Polar tells, and customers report.",
+      "text": "The answer is Polar's communication to customers about how to report incidents. That is Polar's own control, while the customers' reporting is a CUEC.\n\n**Polar's communication to customers about how to report incidents.** This is the answer. The agreement and support site are Polar's mechanisms under CC2.3, and the service auditor tests them.\n\n**Whether customers reported compromised credentials within 24 hours.** This is the CUEC. It operates at the user entities, outside the examination.\n\n**Both Polar's communication and customers' timely reporting.** Only Polar's communication is in scope, because customers' reporting is a CUEC and is not tested.\n\n**Neither, since incident reporting involves parties outside Polar.** Polar writes the agreement and runs the support site, so they are its controls.",
       "followups": [
         "How does a CUEC affect the service auditor's opinion?",
         "Which criterion covers telling employees how to report?",
         "Who checks whether customers report within 24 hours?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00653.mcq-concept.v1",
+      "id": "MCQ-ISC-00653.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question brings together two parts of the chapter: the communication criteria and complementary user entity controls.\n\nThe idea: incident reporting between a service organization and its customers has two halves. The service organization has to tell customers how and where to report. Customers have to actually report when something goes wrong. The examination covers only the half the service organization performs.\n\nThe rules:\n\n| Item | Whose control | Tested by the service auditor? |\n|---|---|---|\n| Telling external users how to report failures, incidents, concerns, and complaints (CC2.3) | The service organization's | Yes: inspect the agreement and the support site, ask how reports are received, trace reports to resolution |\n| Customers reporting compromised credentials within 24 hours (a CUEC) | The user entities' | No: listed in the description, and the opinion is conditioned on customers performing it |\n\nApplied to Polar: the subscription agreement and the support site are Polar's mechanisms for telling customers how to report suspected security incidents. They are Polar's controls, so the service auditor tests them. The 24-hour reporting is something Polar's system design assumes customers do; it operates at the user entities, outside the scope of the examination, so the service auditor does not test it. Only Polar's communication is tested. See [Reporting Mechanisms for Failures, Incidents, Concerns, and Complaints](/isc/soc-engagements/planning-and-performing-soc-engagements#reporting-mechanisms-for-failures-incidents-concerns-and-complaints).",
+      "text": "Incident reporting has two halves. The service organization tells customers how to report. Customers actually report.\n\n| Item | Whose control | Tested by the service auditor? |\n|---|---|---|\n| Telling external users how to report failures, incidents, concerns, and complaints (CC2.3) | The service organization's | Yes: inspect the agreement and the support site, ask how reports are received, trace reports to resolution |\n| Customers reporting compromised credentials within 24 hours (a CUEC) | The user entities' | No: listed in the description, and the opinion is conditioned on customers performing it |\n\nThe first is Polar's control, so it is tested by inspecting the agreement and support site, asking how reports are received, and tracing reports. The second is assumed in Polar's design and listed in the description, but not tested. See [Reporting Mechanisms for Failures, Incidents, Concerns, and Complaints](/isc/soc-engagements/planning-and-performing-soc-engagements#reporting-mechanisms-for-failures-incidents-concerns-and-complaints).",
       "followups": [
         "What other CUECs might Polar's description list?",
         "What does CC7 cover once a report arrives?",
         "Who identifies the CUECs in the description?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00653.mcq-explain-choices": 1,
-    "MCQ-ISC-00653.mcq-concept": 1,
+    "MCQ-ISC-00653.mcq-explain-choices": 2,
+    "MCQ-ISC-00653.mcq-concept": 2,
     "MCQ-ISC-00653.mcq-remember": 1
   }
 }

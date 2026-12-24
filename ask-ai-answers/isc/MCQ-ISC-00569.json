@@ -3,33 +3,33 @@
   "hash": "944b7545163b",
   "answers": [
     {
-      "id": "MCQ-ISC-00569.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00569.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is collection (P3). Personal information is to be collected only for the purposes identified, and a date of birth and an employer's name serve none of Bear's stated purposes.\n\n**Notice (P1).** P1 covers telling people about the entity's privacy practices. It is tempting to see Bear's problem as a notice that does not mention the new fields, but adding them to the notice would not cure it. The data serves none of Bear's purposes, and collection should be limited to what those purposes need.\n\n**Collection (P3).** This is the answer. Bear's notice names one purpose, filling orders, which needs names, addresses, and payment details. Bear requires every customer to enter a date of birth and an employer's name, which it never uses and has no plan to use. Collecting data the identified purposes do not need fails the collection criteria; controls over personal data start at collection, by gathering only the data needed.\n\n**Use, retention, and disposal (P4).** Bear never uses the extra data, so there is no use for an unstated purpose, and it keeps the data no longer than the order records, so there is no over-retention. The failure happens earlier, at the moment of collection.\n\n**Access (P5).** Access covers people's ability to see and correct their personal information. Nothing in the facts concerns access.\n\nThe encryption and the limited retention are there to distract. They reduce the harm, but every unneeded field is one more that can be breached. Bear should stop requiring the fields and dispose of what it has collected.",
+      "text": "The answer is Collection (P3). Personal information should be collected only for identified purposes, and a birth date and employer's name serve none.\n\n**Notice (P1).** Adding the fields to the notice would not fix it. The data serves no stated purpose.\n\n**Collection (P3).** This is the answer. Filling orders needs names, addresses, and payment details. Bear requires two extra items it never uses and has no plan to use.\n\n**Use, retention, and disposal (P4).** The extra data is not misused or kept longer than the order records. The failure is at collection.\n\n**Access (P5).** Access is about people seeing and correcting their information, which is not at issue.",
       "followups": [
         "Would the answer change if Bear began using the birth dates?",
         "What collection controls does the chapter list?",
         "How should Bear dispose of the data it already collected?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00569.mcq-concept.v1",
+      "id": "MCQ-ISC-00569.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the collection criterion in privacy, and the principle behind it: collect only what the stated purposes need.\n\nControls over personal data start at collection. The chapter lists notice and consent where required, collecting only the data needed, input validation, and classifying data as it enters the system. Privacy criterion P3 makes the same point: personal information is collected only for the purposes identified.\n\nThe reason is risk. Data kept without a purpose adds cost and risk without adding value, since every extra record is one more that can be breached. Protecting unneeded data well is better than protecting it badly, but not collecting it is better still.\n\nTwo neighboring criteria are easy to confuse with P3:\n\n| Criteria | Question it asks | Bear |\n|---|---|---|\n| P1 Notice | Did the entity tell people about its practices? | The notice exists; its wording is not the problem |\n| P3 Collection | Is the entity collecting only for identified purposes? | No: birth dates and employers serve no purpose |\n| P4 Use, retention, and disposal | Is data used only as stated, and kept only as long as needed? | The extra data is unused, and kept no longer than order records |\n\nBear's notice names filling orders as its purpose. A date of birth and an employer's name do nothing for it, and Bear has no plan to use them. So the checkout page most directly fails the collection criteria, P3. See [Privacy (P1-P8)](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#privacy-p1-p8).",
+      "text": "Controls over personal data start at collection: collect only the data needed. Criterion P3 says personal information is collected only for the identified purposes. Every extra record is one more that can be breached.\n\nBear's purpose is filling orders. A birth date and employer's name do not serve it, so the checkout page most directly fails P3.\n\nSee [Privacy (P1-P8)](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#privacy-p1-p8).",
       "followups": [
         "Which criterion covers obtaining consent?",
         "What does P7 require of personal information?",
         "How does the GDPR's storage limitation principle relate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00569.mcq-explain-choices": 1,
-    "MCQ-ISC-00569.mcq-concept": 1,
+    "MCQ-ISC-00569.mcq-explain-choices": 2,
+    "MCQ-ISC-00569.mcq-concept": 2,
     "MCQ-ISC-00569.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "9eb08e19f3d0",
   "answers": [
     {
-      "id": "MCQ-AUD-00746.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00746.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a waiver of the lender's right to demand repayment until March 31, Year 3. Once a covenant violation lets the lender demand repayment, the note stays noncurrent only if the lender waives that right for more than a year from the balance sheet date, or the agreement allows a grace period and a cure within it is probable.\n\n**A waiver until June 30, Year 2.** This waiver lasts only six months from December 31, Year 1. The lender regains the right to demand repayment within the next year, so the note is current.\n\n**Management's plan to cure the violation by issuing stock in March, Year 2.** A probable cure keeps debt noncurrent only when the agreement provides a grace period for it. Grizzly's agreement provides none, so the lender can demand repayment now, whatever management plans.\n\n**Disclosure of the violation and its terms in the notes.** The violation should be disclosed, but disclosure does not change the classification. A note the lender can call within a year is a current liability.\n\n**A waiver until March 31, Year 3.** This is the answer. It runs 15 months from the balance sheet date, so the lender cannot demand repayment within the next 12 months, and the note keeps its noncurrent classification.\n\nGrizzly's record of paying interest on time is there to distract. A borrower can be current on every payment and still violate a ratio covenant, and it is the violation, not a missed payment, that gives the lender its right.",
+      "text": "The answer is a waiver until March 31, Year 3. After such a violation, the note stays noncurrent only with a waiver running more than a year from the balance sheet date, or a grace period with a probable cure.\n\n**A waiver until June 30, Year 2.** The waiver lasts only six months, so the lender regains its right within a year.\n\n**Management's plan to cure the violation by issuing stock in March, Year 2.** A probable cure helps only if the agreement provides a grace period. Grizzly's does not.\n\n**Disclosure of the violation and its terms in the notes.** Disclosure is required but does not change the classification.\n\n**A waiver until March 31, Year 3.** This is the answer. It runs 15 months from year-end, so repayment cannot be demanded within 12 months.",
       "followups": [
         "Would a grace period in the agreement change the answer?",
         "Does this violation raise a going concern question?",
         "Why recalculate the ratio instead of using management's figure?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00746.mcq-concept.v1",
+      "id": "MCQ-AUD-00746.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a covenant violation affects the classification of long-term debt.\n\nIn plain English, a liability is current if the creditor can make the company pay it within the next year. A note maturing in Year 5 is normally noncurrent, but a covenant violation that lets the lender demand repayment puts the money within the lender's reach now. So the rule is that long-term debt generally must be reclassified as current unless one of two things is true:\n\n| Exception | Grizzly's facts |\n|---|---|\n| The lender has waived its right to demand repayment for more than a year from the balance sheet date | A waiver to March 31, Year 3 qualifies; one to June 30, Year 2 does not |\n| The agreement allows a grace period and it is probable the violation will be cured within it | No grace period, so a planned cure does not help |\n\nDisclosure is required either way, but it does not change the classification.\n\nThe auditor's role has two parts. First, it recalculates each covenant ratio from the audited figures rather than relying on management's computation, which is how it found Grizzly's current ratio of 1.3 to 1 against the 1.5 required. Second, it evaluates the classification, and considers whether the violation signals liquidity problems that bear on the going concern evaluation.\n\nOnly the waiver through March 31, Year 3, takes the lender's right past December 31, Year 2, so it is the one that lets Grizzly keep the note noncurrent. See [Covenants and Classification](/aud/auditing-specific-accounts-and-transactions/auditing-debt-and-equity#covenants-and-classification).",
+      "text": "A liability is current if the creditor can make the company pay it within a year. A covenant violation that lets the lender demand repayment can turn long-term debt into current debt.\n\nThe debt generally is reclassified unless one of two things applies:\n\n- The lender has waived its right to demand repayment for more than a year from the balance sheet date.\n- The agreement has a grace period and a cure within it is probable.\n\nDisclosure does not change classification. The auditor recalculates the covenant ratios from audited figures, evaluates classification, and considers going concern.\n\nGrizzly has no grace period, and only the March 31, Year 3, waiver goes past December 31, Year 2. See [Covenants and Classification](/aud/auditing-specific-accounts-and-transactions/auditing-debt-and-equity#covenants-and-classification).",
       "followups": [
         "What if the waiver ran exactly to December 31, Year 2?",
         "Which loan terms does the auditor trace to the statements?",
         "Would the answer change if the ratio met the covenant?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00746.mcq-explain-choices": 1,
-    "MCQ-AUD-00746.mcq-concept": 1,
+    "MCQ-AUD-00746.mcq-explain-choices": 2,
+    "MCQ-AUD-00746.mcq-concept": 2,
     "MCQ-AUD-00746.mcq-remember": 1
   }
 }

@@ -3,45 +3,45 @@
   "hash": "eee5af503884",
   "answers": [
     {
-      "id": "MCQ-TCP-00699.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00699.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $90,000. Sam's loss on stock issued to him by a qualifying corporation is ordinary and fits within the $100,000 joint limit, while Priya's loss is capital because she did not buy her shares from the corporation.\n\n**$50,000.** This applies the $50,000 limit for single filers, head of household, and married filing separately. Sam and Priya file jointly, so their limit is $100,000.\n\n**$90,000.** This is the answer. Sam bought his shares directly from Cub for money, and Cub had received only $800,000 for its stock, within the $1,000,000 capitalization limit. The shares became worthless in 2027, so they are treated as sold on the last day of 2027, for a $90,000 loss. That is within the $100,000 joint limit, so all of it is ordinary.\n\n**$100,000.** This adds Priya's $40,000 - $5,000 = $35,000 loss to Sam's $90,000 and caps the $125,000 total at the joint limit. Only an original holder, who acquired the stock directly from the corporation, gets an ordinary loss under §1244. Priya bought from a founder.\n\n**$125,000.** This treats both losses as ordinary with no annual limit. Priya's shares do not qualify, and even qualifying losses are capped at $100,000 a year on a joint return.\n\nPriya's $35,000 is a long-term capital loss, since she held the shares from 2022 to 2027, deductible against capital gains and then up to $3,000 of ordinary income. That Sloth \"otherwise meets every Section 1244 requirement\" is there to make the purchase from a founder the one fact that decides her loss.",
+      "text": "The answer is $90,000. Sam's loss on stock issued to him is ordinary and within the $100,000 joint limit. Priya's loss is capital, because she did not buy her shares from the corporation.\n\n**$50,000.** This uses the limit for other filers. A joint return gets $100,000.\n\n**$90,000.** This is the answer. Sam bought from Cub for money, and Cub had raised only $800,000, within the $1,000,000 limit. Worthless shares are treated as sold at the end of 2027, so the whole $90,000 loss is ordinary.\n\n**$100,000.** This adds Priya's $40,000 - $5,000 = $35,000 loss and caps the total. Only an original holder gets §1244.\n\n**$125,000.** This treats both losses as ordinary with no limit.",
       "followups": [
         "What if Sam had received his shares for services?",
         "What if Cub had raised $1,200,000 for its stock?",
         "Would Priya qualify had she bought from Sloth directly?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00699.mcq-concept.v2",
+      "id": "MCQ-TCP-00699.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests §1244, which turns a loss on small business stock into an ordinary loss, and who qualifies for it.\n\nIn plain English, an investor whose small corporation fails would normally have a capital loss, usable only against capital gains plus $3,000 a year. Section 1244 lets the original investor deduct the loss against salary and other ordinary income right away, up to an annual limit. The benefit is aimed at the people who put money into the company, so it belongs to them alone.\n\nThe requirements the chapter lists:\n\n| Requirement | Sam (Cub) | Priya (Sloth) |\n|---|---|---|\n| Domestic corporation | Yes | Yes |\n| Capitalization of $1,000,000 or less when issued | Yes, $800,000 | Yes |\n| Issued for money or property, not services | Yes, $90,000 cash | Yes |\n| Original holder, acquired from the corporation | Yes | **No**, bought from a founder |\n| Active business | Yes, operating company | Yes |\n\nThe annual limit is $50,000, or $100,000 on a joint return; any loss above it is capital.\n\nSam's $90,000 loss is under $100,000, so all of it is ordinary. Priya's $35,000 loss is a capital loss. That is why the answer is $90,000. See [The Rule](/tcp/property-transactions/gains-and-losses-on-asset-disposition#the-rule-3).",
+      "text": "A failed investment normally gives a capital loss, usable only against capital gains plus $3,000 a year. Section 1244 lets the original investor deduct the loss against ordinary income, up to $50,000 a year, or $100,000 on a joint return. Any excess is capital.\n\nThe shares must be issued for money or property, not services, by a domestic operating company that had then received $1,000,000 or less for its stock. The holder must have acquired it from the corporation.\n\nSam meets all of this. Priya, who bought from a founder, does not. See [The Rule](/tcp/property-transactions/gains-and-losses-on-asset-disposition#the-rule-3).",
       "followups": [
         "Can an S corporation issue §1244 stock?",
         "Why does the original-holder rule exist?",
         "Does worthlessness count as a sale for §1244?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00699.mcq-steps.v2",
+      "id": "MCQ-TCP-00699.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Test Sam's shares.** Issued to Sam by a domestic operating company, for money, by a corporation that had received $800,000 for its stock, within $1,000,000: §1244 stock.\n2. **Measure Sam's loss.** Worthless stock is treated as sold for nothing on the last day of the year: $0 - $90,000 = a $90,000 loss in 2027.\n3. **Test Priya's shares.** She bought them from a founder, not from Sloth, so she is not an original holder. No §1244.\n4. **Measure Priya's loss.** $5,000 - $40,000 = a $35,000 long-term capital loss.\n5. **Apply the annual limit.** Joint return: $100,000. Sam's $90,000 is within it, so all of it is ordinary.\n\nAnswer: $90,000.\n\nOn §1244 questions, check how each shareholder got the shares before you add anything up. One fact, such as a purchase from another shareholder, knocks a loss out entirely.",
+      "text": "1. **Test Sam's shares.** Issued to Sam for money by a small domestic operating company, so §1244 applies.\n2. **Measure Sam's loss.** Worthless stock is sold for $0 at year-end: a $90,000 loss.\n3. **Test Priya's shares.** Bought from a founder, so no §1244.\n4. **Measure Priya's loss.** $5,000 - $40,000 = a $35,000 long-term capital loss.\n5. **Apply the limit.** Sam's $90,000 is within the $100,000 joint limit.\n\nAnswer: **$90,000**.",
       "followups": [
         "What if Sam's loss had been $120,000?",
         "How much of Priya's loss offsets ordinary income?",
         "What if Sam and Priya filed separately?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-TCP-00699.mcq-explain-choices": 2,
-    "MCQ-TCP-00699.mcq-concept": 2,
-    "MCQ-TCP-00699.mcq-steps": 2
+    "MCQ-TCP-00699.mcq-explain-choices": 3,
+    "MCQ-TCP-00699.mcq-concept": 3,
+    "MCQ-TCP-00699.mcq-steps": 3
   }
 }

@@ -3,33 +3,33 @@
   "hash": "0e6652c2f1a2",
   "answers": [
     {
-      "id": "MCQ-AUD-00841.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00841.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is an unmodified opinion with a separate section on the substantial doubt. When substantial doubt remains and the disclosure is adequate, the opinion is not modified, and a nonissuer's report under AU-C 570 adds a separate going concern section.\n\n**A qualified opinion, with the doubt described in the basis for opinion.** Substantial doubt that is adequately disclosed is neither a misstatement nor a scope limitation, so there is nothing to qualify. The statements are fairly presented, including the note about the doubt. A going concern section never turns an unmodified opinion into a qualified one.\n\n**An unmodified opinion with an emphasis-of-matter paragraph on the doubt.** That was the form under earlier AICPA standards. Under the current AU-C 570, substantial doubt gets its own section, with its own heading, rather than an emphasis-of-matter paragraph.\n\n**An unmodified opinion with a separate section on the substantial doubt.** This is the answer. The section is headed \"Substantial Doubt About the Entity's Ability to Continue as a Going Concern\" (the AICPA illustration says \"Company's\"), follows the Basis for Opinion section in the AICPA illustrations, uses the terms \"substantial doubt\" and \"going concern,\" refers to Sloth's note describing the conditions and management's plans, and states that the opinion is not modified.\n\n**An unmodified opinion with a section saying Sloth may be unable to continue.** The section must not use conditional language, such as saying the entity \"may\" be unable to continue. It states plainly that the conditions raise substantial doubt about the entity's ability to continue as a going concern.",
+      "text": "The answer is an unmodified opinion with a separate section on the substantial doubt. When doubt remains and disclosure is adequate, the opinion is not modified, and a nonissuer's report adds a going concern section.\n\n**A qualified opinion, with the doubt described in the basis for opinion.** Adequately disclosed doubt is neither a misstatement nor a scope limitation, so there is nothing to qualify.\n\n**An unmodified opinion with an emphasis-of-matter paragraph on the doubt.** That was the earlier form. AU-C 570 now requires a separate section with its own heading.\n\n**An unmodified opinion with a separate section on the substantial doubt.** This is the answer. The section refers to Sloth's note and says the opinion is not modified.\n\n**An unmodified opinion with a section saying Sloth may be unable to continue.** The section must not use conditional language such as \"may.\"",
       "followups": [
         "How would the report differ if Sloth were an issuer?",
         "What if Sloth's note on the doubt were inadequate?",
         "What exactly does the going concern section say?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00841.mcq-concept.v1",
+      "id": "MCQ-AUD-00841.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the auditor reports when substantial doubt remains after management's plans and the entity's disclosure is adequate.\n\nThe idea is that nothing in the statements is wrong. The entity has disclosed the doubt properly, so the opinion stays clean. But users need their attention drawn to an uncertainty this serious, so the auditor adds language to the report. The rules for that language:\n\n- It must use the terms \"substantial doubt\" and \"going concern.\"\n- It must not use conditional language, such as saying the entity \"may\" be unable to continue if financing is not obtained.\n\nWhere the language goes depends on the standards:\n\n| | Nonissuer (AU-C 570) | Issuer (AS 2415) |\n|---|---|---|\n| Form | A separate section headed \"Substantial Doubt About the Entity's Ability to Continue as a Going Concern\" | An explanatory paragraph with an appropriate title |\n| Placement | After the Basis for Opinion section, in the AICPA illustrations | Immediately following the opinion paragraph |\n| States the opinion is not modified? | Yes | No |\n\nThe opinion changes only if the disclosure is inadequate (qualified or adverse), the going concern basis is inappropriate (adverse), or the auditor cannot obtain enough evidence (qualified or disclaimer).\n\nSloth is a nonissuer, substantial doubt remains, its note is adequate, and nothing else calls for a modification. So the report gives an unmodified opinion with a separate going concern section. See [When Substantial Doubt Remains and Disclosure Is Adequate](/aud/completing-the-audit-and-reporting/going-concern#when-substantial-doubt-remains-and-disclosure-is-adequate).",
+      "text": "The entity disclosed the doubt properly, so the opinion stays clean, but users need their attention drawn to it. The language must use \"substantial doubt\" and \"going concern,\" and not conditional wording.\n\n| | Nonissuer (AU-C 570) | Issuer (AS 2415) |\n|---|---|---|\n| Form | A separate section headed \"Substantial Doubt About the Entity's Ability to Continue as a Going Concern\" | An explanatory paragraph with an appropriate title |\n| Placement | After the Basis for Opinion section, in the AICPA illustrations | Immediately following the opinion paragraph |\n| States the opinion is not modified? | Yes | No |\n\nThe opinion changes only if disclosure is inadequate, the going concern basis is inappropriate, or evidence is lacking.\n\nSloth is a nonissuer with adequate disclosure, so it gets a separate section.\n\nSee [When Substantial Doubt Remains and Disclosure Is Adequate](/aud/completing-the-audit-and-reporting/going-concern#when-substantial-doubt-remains-and-disclosure-is-adequate).",
       "followups": [
         "Does the section mention adjustments from the uncertainty?",
         "When could the auditor disclaim instead?",
         "Is the section needed if plans alleviated the doubt?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00841.mcq-explain-choices": 1,
-    "MCQ-AUD-00841.mcq-concept": 1,
+    "MCQ-AUD-00841.mcq-explain-choices": 2,
+    "MCQ-AUD-00841.mcq-concept": 2,
     "MCQ-AUD-00841.mcq-remember": 1
   }
 }

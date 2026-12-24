@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00145.mcq-steps.v1",
+      "id": "MCQ-BAR-00145.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Read which report the question asks about.** The internal report, which uses variable costing.\n2. **Drop the volume variance.** Variable costing applies no fixed overhead to units, so the $15 rate and the 7,400 standard hours do not come into it.\n3. **Compute the spending variance.** $122,500 actual - $120,000 budget = $2,500. Actual exceeds the budget, so unfavorable.\n\nThe answer is $2,500 unfavorable.\n\nFor contrast, the absorption costing report would show $122,500 - (7,400 × $15) = $122,500 - $111,000 = $11,500 underapplied: the same $2,500 spending variance plus a $9,000 production volume variance, (8,000 - 7,400) × $15.\n\nOn the exam, when a stem describes two reporting bases, mark the one the question asks about. Figures that exist only under the other basis are usually among the wrong choices.",
+      "text": "1. **Pick the report asked about.** The internal one, on variable costing.\n2. **Drop the volume variance.** Variable costing applies no fixed overhead to units, so the $15 rate is not needed.\n3. **Compute the spending variance.** $122,500 actual - $120,000 budget = **$2,500 unfavorable**.",
       "followups": [
         "What if output had allowed 8,000 standard hours?",
         "How is fixed overhead expensed under variable costing?",
         "What if actual fixed overhead had been $118,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00145.mcq-explain-choices": 1,
     "MCQ-BAR-00145.mcq-concept": 1,
-    "MCQ-BAR-00145.mcq-steps": 1
+    "MCQ-BAR-00145.mcq-steps": 2
   }
 }

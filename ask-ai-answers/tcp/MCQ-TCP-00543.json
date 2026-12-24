@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00543.mcq-concept.v1",
+      "id": "MCQ-TCP-00543.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how sales of goods are sourced for the sales factor, and what a throwback rule does with sales into a state that cannot tax the seller.\n\nIn plain English, under a single sales factor, a state's share of income is its share of sales. A sale of goods belongs to the state where the goods are delivered. But if the seller is not taxable there, that sale would be taxed nowhere. A throwback state closes the gap by pulling those sales back into its own numerator when the goods ship from it.\n\nThe rules:\n\n- **Destination sourcing:** sales of goods go to the state where the goods are delivered to the customer.\n- **Throwback:** sales shipped from the state into a state that cannot tax the seller are added to the origin state's numerator.\n- **Throwout:** such sales are removed from the denominator instead, which raises the share less.\n\n| State X sales factor | Numerator | Denominator | Share |\n|---|---:|---:|---:|\n| Neither rule | $3,000,000 | $12,000,000 | 25% |\n| Throwout | 3,000,000 | 9,000,000 | 33.33% |\n| Throwback (State X's rule) | 6,000,000 | 12,000,000 | 50% |\n\nState X's tax is 9% × 50% × $4,000,000 = $180,000. Panda could avoid the throwback by becoming taxable in State Z or by shipping from a state that has neither rule. See [Sourcing Sales for the Sales Factor](/tcp/entity-tax-planning/tax-planning-for-c-corporations#sourcing-sales-for-the-sales-factor).",
+      "text": "With a single sales factor, a state's share of income is its share of sales. Sales of goods are sourced where delivered. If the seller is not taxable there, those sales would be taxed nowhere.\n\n- **Throwback:** such sales shipped from the state are added to its numerator.\n- **Throwout:** they are removed from the denominator instead, which raises the share less.\n\nSo State X adds the $3,000,000 of State Z sales to its own $3,000,000, giving a factor of $6,000,000 ÷ $12,000,000 = 50%. Payroll is ignored. See [Sourcing Sales for the Sales Factor](/tcp/entity-tax-planning/tax-planning-for-c-corporations#sourcing-sales-for-the-sales-factor).",
       "followups": [
         "How could Panda avoid State X's throwback rule?",
         "How are receipts from services sourced instead?",
         "What protects a seller from a state's income tax?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00543.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00543.mcq-explain-choices": 1,
-    "MCQ-TCP-00543.mcq-concept": 1,
+    "MCQ-TCP-00543.mcq-concept": 2,
     "MCQ-TCP-00543.mcq-steps": 1
   }
 }

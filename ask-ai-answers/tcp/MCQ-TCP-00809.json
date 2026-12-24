@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00809.mcq-concept.v1",
+      "id": "MCQ-TCP-00809.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the breadth of the related party list, which reaches past family to trusts, estates, and partnerships, and the one exception written into it.\n\nIn plain English, the Code treats as insiders not just relatives but parties who sit close to both sides of a deal: a trustee selling to the trust's own beneficiary, an executor selling to the estate's beneficiary, a partnership selling to a controlling partner. A loss on a sale between insiders is disallowed, whatever the price.\n\n| Sale | Relationship | Seller's loss |\n|---|---|---|\n| Trust to its beneficiary | Fiduciary and beneficiary of the same trust (§267) | Disallowed |\n| Ellis to his granddaughter | Lineal descendant, family under §267 | Disallowed |\n| Estate, in satisfaction of a pecuniary bequest | Executor and beneficiary, but this sale is excepted | Deductible |\n| Partnership to a 60% partner | More-than-50% partner (§707(b)) | Disallowed |\n\nThe exception is written into the §267(b) definition itself: an executor and a beneficiary of the estate are related, except for a sale or exchange to satisfy a pecuniary bequest. Any other sale between them falls under the general rule.\n\nSo the estate's sale is the only one in which the seller deducts its loss. See [IRC §267(b)](/tcp/property-transactions/related-party-transactions#irc-267b).",
+      "text": "§267 reaches beyond family to trusts, estates, and partnerships. A loss between related parties is disallowed whatever the price.\n\n| Sale | Relationship | Loss |\n|---|---|---|\n| Trust to its beneficiary | Fiduciary and beneficiary | Disallowed |\n| Ellis to his granddaughter | Lineal descendant | Disallowed |\n| Estate, to satisfy a pecuniary bequest | Executor and beneficiary, excepted | Deductible |\n| Partnership to a 60% partner | Over-50% partner (§707(b)) | Disallowed |\n\nThe exception is in §267(b) itself: an executor and beneficiary are related, except for a sale to satisfy a pecuniary bequest (a gift of a set dollar amount). See [IRC §267(b)](/tcp/property-transactions/related-party-transactions#irc-267b).",
       "followups": [
         "Are a trust's grantor and its fiduciary related?",
         "Does §707(b) count constructive ownership?",
         "Is a niece a related party under §267?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-TCP-00809.mcq-explain-choices": 1,
-    "MCQ-TCP-00809.mcq-concept": 1,
+    "MCQ-TCP-00809.mcq-concept": 2,
     "MCQ-TCP-00809.mcq-remember": 1
   }
 }

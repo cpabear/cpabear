@@ -3,16 +3,16 @@
   "hash": "443208310afb",
   "answers": [
     {
-      "id": "MCQ-FAR-00259.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00259.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $120,000. After an impairment, the asset's fair value becomes its new cost basis, depreciated over its remaining useful life, and the loss is never reversed.\n\nFirst, the impairment at December 31, Year 2. Annual depreciation was $900,000 / 6 = $150,000, so the carrying amount was $900,000 - $300,000 = $600,000. Undiscounted cash flows of $520,000 are less than $600,000, so the equipment is impaired and written down to its $480,000 fair value, a $120,000 loss.\n\n**$80,000.** This spreads the new $480,000 basis over the original six-year life: $480,000 / 6. After an impairment, the new basis is depreciated over the remaining useful life, which is four years.\n\n**$110,000.** This writes the equipment down to fair value less costs to sell, $480,000 - $40,000 = $440,000, then divides by four. Costs to sell are deducted only for assets held for sale. Polar is keeping this equipment, so it is written down to fair value.\n\n**$120,000.** This is the answer: $480,000 / 4 = $120,000 a year.\n\n**$150,000.** This keeps depreciating the $600,000 carrying amount, $600,000 / 4, as if there were no impairment, or as if the Year 3 recovery undid it. An impairment loss on an asset held for use is never reversed under U.S. GAAP.\n\nThe Year 3 recovery in fair value to $500,000 is there to distract. The new cost basis stays at $480,000.",
+      "text": "The answer is $120,000. After an impairment, fair value becomes the new cost, depreciated over the remaining life.\n\nAt December 31, Year 2, the carrying amount was $600,000, more than the $520,000 of cash flows. So Polar wrote the equipment down to its $480,000 fair value, with four years left.\n\n**$80,000.** This spreads the new basis over the original six-year life. Only four years remain.\n\n**$110,000.** This deducts costs to sell, giving $440,000 to depreciate. That applies only to assets held for sale.\n\n**$120,000.** This is the answer: $480,000 / 4 = $120,000.\n\n**$150,000.** This depreciates the old $600,000 over four years, as if there were no impairment. A loss on an asset held for use is never reversed, even after fair value recovers.",
       "followups": [
         "What journal entry records the Year 2 impairment?",
         "What is the equipment's carrying amount at December 31, Year 3?",
         "What if the equipment had been held for sale instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00259.mcq-concept.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00259.mcq-steps.v1",
+      "id": "MCQ-FAR-00259.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the carrying amount at December 31, Year 2.** $900,000 / 6 = $150,000 a year; two years is $300,000; $900,000 - $300,000 = $600,000.\n2. **Test recoverability.** $520,000 of undiscounted cash flows is less than $600,000, so the equipment is impaired.\n3. **Write it down to fair value.** It is held for use, so fair value, not fair value less costs to sell: $480,000. The loss is $600,000 - $480,000 = $120,000.\n4. **Find the remaining life.** Six years less the two used: four years.\n5. **Depreciate the new basis.** $480,000 / 4 = $120,000.\n6. **Ignore the recovery.** The Year 3 rise in fair value to $500,000 is not recognized.\n\nThe answer is $120,000.\n\nAfter an impairment, treat the fair value as a fresh cost and divide by the years left, never by the original life.",
+      "text": "1. **Find the carrying amount.** Annual depreciation was $900,000 / 6 = $150,000. Two years total $300,000, leaving $900,000 - $300,000 = $600,000.\n2. **Test recoverability.** Cash flows of $520,000 are less, so it is impaired.\n3. **Write down to fair value,** $480,000.\n4. **Find the remaining life.** 6 - 2 = 4 years.\n5. **Depreciate the new basis.** $480,000 / 4 = **$120,000**.\n\nIgnore the Year 3 recovery.",
       "followups": [
         "What if fair value had been $400,000?",
         "What if undiscounted cash flows had been $650,000?",
         "Why are costs to sell left out here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-00259.mcq-explain-choices": 1,
+    "MCQ-FAR-00259.mcq-explain-choices": 2,
     "MCQ-FAR-00259.mcq-concept": 1,
-    "MCQ-FAR-00259.mcq-steps": 1
+    "MCQ-FAR-00259.mcq-steps": 2
   }
 }

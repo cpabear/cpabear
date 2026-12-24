@@ -3,28 +3,28 @@
   "hash": "46f8df80ae58",
   "answers": [
     {
-      "id": "MCQ-TCP-00723.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00723.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $100,000. Unrecaptured §1250 gain is not recapture, so it is spread over the payments, but the regulations treat it as received first, ahead of gain taxed at 0%, 15%, or 20%.\n\n**$0.** This treats the unrecaptured §1250 gain as received last, after all the regular-rate gain. The regulations take it into account first, so the earliest payments carry it.\n\n**$40,000.** This spreads the unrecaptured §1250 gain in proportion to the payments: $100,000 × $200,000 ÷ $500,000 = $40,000. That would be the result if every payment carried the same mix of gain, but the regulations treat the 25% gain as received first.\n\n**$100,000.** This is the answer. The adjusted basis is $500,000 - $200,000 = $300,000, so the gain is $800,000 - $300,000 = $500,000, with no §1250 recapture because the depreciation was straight-line. The gross profit percentage is $500,000 ÷ $800,000 = 62.5%, so Sasha recognizes 62.5% × $160,000 = $100,000 in 2027. Of the total gain, $200,000 (the lesser of the gain or the depreciation) is unrecaptured §1250 gain, and because it comes first, all $100,000 recognized in 2027 is unrecaptured §1250 gain.\n\n**$200,000.** This recognizes all of the unrecaptured §1250 gain in the year of sale, as if it were recapture. Only §1245 and §1250 recapture is accelerated; unrecaptured §1250 gain is reported as the payments arrive.\n\nThe 2028 payment brings the other $100,000 of unrecaptured §1250 gain, and the gain recognized in 2029 through 2031 is taxed at 0%, 15%, or 20%.",
+      "text": "The answer is $100,000. Unrecaptured §1250 gain is spread over the payments, but it is treated as received first, before gain taxed at 0%, 15%, or 20%.\n\n**$0.** This treats the unrecaptured §1250 gain as received last. It comes first.\n\n**$40,000.** This spreads the 25% gain in proportion to the payments: $200,000 × $160,000 ÷ $800,000 = $40,000. The regulations front-load it instead.\n\n**$100,000.** This is the answer. The basis is $500,000 - $200,000 = $300,000, so the gain is $800,000 - $300,000 = $500,000, with no §1250 recapture on straight-line depreciation. The gross profit percentage is $500,000 ÷ $800,000 = 62.5%, so 2027's gain is 62.5% × $160,000 = $100,000. The unrecaptured §1250 gain totals $200,000 (the depreciation), so all of this year's $100,000 comes from it.\n\n**$200,000.** This reports all of it in the year of sale, as if it were recapture. Only §1245 and §1250 recapture is accelerated.",
       "followups": [
         "What if the building had $50,000 of §1250 recapture?",
         "How much is taxed at up to 25% in 2029?",
         "Would a C corporation track a 25% layer here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00723.mcq-concept.v2",
+      "id": "MCQ-TCP-00723.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests how an installment sale of a building spreads its gain across rate layers.\n\nIn plain English, depreciation recapture is ordinary income and cannot wait; it is all taxed in the year of sale. Unrecaptured §1250 gain is different. It is still §1231 gain, just taxed at up to 25%, so it is spread over the payments like the rest of the gain. The remaining question is which payments carry it, and the regulations put it first, ahead of gain taxed at 0%, 15%, or 20%.\n\nThe rules:\n\n1. **§1245 and §1250 recapture** is recognized in full in the year of sale.\n2. **Unrecaptured §1250 gain** is not recapture, so it is spread over the payments.\n3. Within the installment gain, unrecaptured §1250 gain is **treated as received first**.\n\nSasha's sale:\n\n| Year | Payment | Gain recognized (62.5%) | Unrecaptured §1250 gain | 0%, 15%, or 20% gain |\n|---|---:|---:|---:|---:|\n| 2027 | $160,000 | $100,000 | $100,000 | $0 |\n| 2028 | 160,000 | 100,000 | 100,000 | 0 |\n| 2029 to 2031, each | 160,000 | 100,000 | 0 | 100,000 |\n| Total | $800,000 | $500,000 | $200,000 | $300,000 |\n\nThat is why the answer is $100,000. See [Depreciation Recapture Is Never Deferred](/tcp/property-transactions/gains-and-losses-on-asset-disposition#depreciation-recapture-is-never-deferred).",
+      "text": "An installment sale of a building treats two kinds of depreciation-related gain differently. Section 1245 and §1250 recapture is ordinary income, all taxed in the year of sale. Unrecaptured §1250 gain is not recapture: it is §1231 gain taxed at up to 25%, so it is spread over the payments.\n\nWithin the installment gain, the unrecaptured §1250 gain is **treated as received first**, ahead of gain taxed at 0%, 15%, or 20%. So Sasha's entire first-year gain of $100,000 comes out of the $200,000 layer. See [Depreciation Recapture Is Never Deferred](/tcp/property-transactions/gains-and-losses-on-asset-disposition#depreciation-recapture-is-never-deferred).",
       "followups": [
         "Why is unrecaptured §1250 gain not accelerated like recapture?",
         "How would equipment sold on installments differ?",
         "Does the 25% layer still cap at net §1231 gain?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00723.mcq-steps.v2",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00723.mcq-explain-choices": 2,
-    "MCQ-TCP-00723.mcq-concept": 2,
+    "MCQ-TCP-00723.mcq-explain-choices": 3,
+    "MCQ-TCP-00723.mcq-concept": 3,
     "MCQ-TCP-00723.mcq-steps": 2
   }
 }

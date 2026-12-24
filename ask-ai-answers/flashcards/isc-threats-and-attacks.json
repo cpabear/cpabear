@@ -1287,9 +1287,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-threats-and-attacks.race-condition-loss.card-steps.v1",
+          "id": "isc-threats-and-attacks.race-condition-loss.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **See what each order saw.** All four read the balance before any of them saved a deduction. Each saw $80, enough for its own $80 order, so all four were approved.\n2. **Add up the goods shipped.** 4 × $80 = $320.\n3. **Take off what the card really paid for.** It held $80, so one order was covered.\n4. **Find the loss.** $320 - $80 = **$240**.\n\nThe usual slip is to report the whole $320. The store did receive $80 when it sold the card, so only three of the four orders were given away: 3 × $80 = $240. With the record locked, the second order would have waited, read $0, and been refused.",
+          "text": "1. **See what each order saw:** all four read the $80 balance before any deduction was saved, so all were approved.\n2. **Goods shipped:** 4 × $80 = $320.\n3. **Loss:** the card paid for one order, so $320 - $80 = **$240**.\n\nDo not report $320. Locking the record makes later orders wait and be refused.",
           "followups": [
             "What balance does the card show afterward?",
             "How would a reconciliation reveal the loss?",
@@ -1313,7 +1313,7 @@
       ],
       "versions": {
         "isc-threats-and-attacks.race-condition-loss.card-plain": 1,
-        "isc-threats-and-attacks.race-condition-loss.card-steps": 1,
+        "isc-threats-and-attacks.race-condition-loss.card-steps": 2,
         "isc-threats-and-attacks.race-condition-loss.card-matters": 1
       }
     },

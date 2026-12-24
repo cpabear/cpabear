@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00226.mcq-concept.v1",
+      "id": "MCQ-BAR-00226.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the relevant range and step fixed costs, one of the assumptions behind breakeven.\n\nThe idea: fixed costs are fixed only within a range of activity. Panda's $180,000 covers one shift, which can make up to 10,000 units. To make more, Panda must add a second shift, and fixed costs jump to a new level. A CVP answer is valid only if it lands inside the range whose fixed costs it used.\n\nThe rule: the chapter assumes fixed costs stay fixed within the relevant range and notes that a second shift would add a step. When an answer falls outside the range its costs came from, recompute with the fixed costs of the range it falls in.\n\n| | Capacity | Fixed costs | Units for $50,000 of income | Within capacity? |\n|---|---:|---:|---:|---|\n| One shift | 10,000 | $180,000 | 11,500 | No |\n| Two shifts | 20,000 | $240,000 | 14,500 | Yes |\n\nWith one shift, the most Panda can earn is 10,000 × $20 - $180,000 = $20,000, short of the target. With two shifts, ($240,000 + $50,000) ÷ $20 = 14,500 units, which two shifts can make, so 14,500 is the answer. See [The Assumptions Behind Breakeven](/bar/business-analysis-prospective/planning-techniques#the-assumptions-behind-breakeven).",
+      "text": "Fixed costs stay fixed only within a relevant range of activity. A second shift adds a step: fixed costs jump from $180,000 to $240,000.\n\nA CVP answer is valid only if it falls within the range whose fixed costs you used. If it does not, recompute with the next range's fixed costs.\n\nOne shift would need 11,500 units but can make only 10,000. So use two shifts.\n\nSee [The Assumptions Behind Breakeven](/bar/business-analysis-prospective/planning-techniques#the-assumptions-behind-breakeven).",
       "followups": [
         "What other CVP assumptions could a stem break?",
         "Above what income target does Panda need the second shift?",
         "Does the second shift change Panda's breakeven?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00226.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00226.mcq-explain-choices": 1,
-    "MCQ-BAR-00226.mcq-concept": 1,
+    "MCQ-BAR-00226.mcq-concept": 2,
     "MCQ-BAR-00226.mcq-steps": 1
   }
 }

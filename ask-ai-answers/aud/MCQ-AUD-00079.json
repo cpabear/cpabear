@@ -3,33 +3,33 @@
   "hash": "e6ce7e921ef1",
   "answers": [
     {
-      "id": "MCQ-AUD-00079.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00079.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is SASs, issued by the ASB. Honeycomb audits Panda's annual financial statements and is reviewing Panda's interim financial information, prepared under the same framework, so the review follows AU-C 930, which is a SAS and part of GAAS.\n\n**SSARSs, issued by the ARSC.** This is the trap. The SSARSs' review standard, AR-C 90, covers reviews of a nonissuer's financial statements, so \"nonissuer plus review\" seems to point there. But AR-C 90 is for an accountant who is not the entity's auditor. When the auditor of the annual statements reviews the interim information, AU-C 930 applies instead.\n\n**SASs, issued by the ASB.** This is the answer. Honeycomb audited Panda's Year 1 statements and is engaged to audit Year 2, and the quarter's information uses the same framework as the annual statements. That is the case AU-C 930 covers, and AU-C 930 is a SAS issued by the Auditing Standards Board.\n\n**SSAEs, issued by the ASB.** The ASB issues the SSAEs too, so the standard-setter alone does not settle the question. The SSAEs cover attestation engagements on subject matter other than historical financial statements, such as compliance with a contract, and their review standard is AT-C 210. Quarterly financial information is historical financial information, so the SSAEs do not apply.\n\n**PCAOB auditing standards, issued by the PCAOB.** The PCAOB's interim review standard, AS 4105, applies to issuers. Panda is a nonissuer.\n\nThe bank's request is background: who asks for the review does not change which standards govern it.",
+      "text": "The answer is SASs, issued by the ASB. When the auditor of a nonissuer's annual statements reviews interim information under the same framework, AU-C 930, a SAS, applies.\n\n**SSARSs, issued by the ARSC.** Their review standard, AR-C 90, is for an accountant who is not the entity's auditor.\n\n**SASs, issued by the ASB.** This is the answer. The firm audits Panda, and the quarter uses the same framework.\n\n**SSAEs, issued by the ASB.** These cover attestation on subject matter other than historical financial statements. Quarterly financial information is historical.\n\n**PCAOB auditing standards, issued by the PCAOB.** AS 4105 applies to issuers. Panda is a nonissuer.",
       "followups": [
         "What if another firm audited Panda's annual statements?",
         "Does an interim review give the same assurance as an audit?",
         "Which standard would apply if Panda were an issuer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00079.mcq-concept.v1",
+      "id": "MCQ-AUD-00079.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the standards for a review are chosen. The chapter's starting rule is that the standards depend on two things: the kind of entity and the kind of engagement. A nonissuer's audit follows GAAS, and a nonissuer's review or compilation usually follows the SSARSs. Interim reviews add a third factor: who performs the review.\n\n| Who reviews the interim information | Standard | Issued by |\n|---|---|---|\n| The auditor of a nonissuer's annual statements, same framework | AU-C 930, a SAS | ASB |\n| An accountant who does not audit the nonissuer | AR-C 90, in the SSARSs | ARSC |\n| The auditor of an issuer | AS 4105 | PCAOB |\n\nThe reviews in the first two rows reach the same kind of result: limited assurance, expressed as a conclusion that the accountant is not aware of any material modifications that should be made. What differs is the rulebook, and when the entity's own auditor does the review, the rulebook stays within GAAS.\n\nPanda is a nonissuer. Honeycomb audited its Year 1 statements and is engaged to audit Year 2, and the information for the quarter ended March 31, Year 2, is prepared under the same framework as the annual statements. That puts the review under AU-C 930, so the answer is the SASs, issued by the ASB. See [Who Sets the Standards](/aud/ethics-professional-responsibilities-and-general-principles/nature-and-scope-of-engagements#who-sets-the-standards).",
+      "text": "Standards depend on the kind of entity and engagement. For interim reviews, who does the review matters too.\n\n| Who reviews the interim information | Standard | Issued by |\n|---|---|---|\n| The auditor of a nonissuer's annual statements, same framework | AU-C 930, a SAS | ASB |\n| An accountant who does not audit the nonissuer | AR-C 90, in the SSARSs | ARSC |\n| The auditor of an issuer | AS 4105 | PCAOB |\n\nThe first two rows both give limited assurance: a conclusion that the accountant is not aware of any material modifications needed. Only the rulebook differs.\n\nHere the firm audits Panda, and the March 31 quarter uses the same framework, so AU-C 930 applies.\n\nSee [Who Sets the Standards](/aud/ethics-professional-responsibilities-and-general-principles/nature-and-scope-of-engagements#who-sets-the-standards).",
       "followups": [
         "What does an interim review report conclude?",
         "Why does a different framework change the standard?",
         "Does the ASB also issue the SSARSs?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00079.mcq-explain-choices": 1,
-    "MCQ-AUD-00079.mcq-concept": 1,
+    "MCQ-AUD-00079.mcq-explain-choices": 2,
+    "MCQ-AUD-00079.mcq-concept": 2,
     "MCQ-AUD-00079.mcq-remember": 1
   }
 }

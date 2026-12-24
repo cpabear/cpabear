@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01011.mcq-concept.v1",
+      "id": "MCQ-BAR-01011.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the two dates behind a cost-sharing employer's pension RSI.\n\nThe idea: the liability comes from the plan, so GASB lets it be measured as of the plan's **measurement date**, which may be as much as a year before the employer's fiscal year-end. Contributions are the employer's own payments, which it knows as soon as its year closes, so that schedule is measured as of the employer's **fiscal year-end**.\n\n| Schedule | Measured as of | Polar's most recent year |\n|---|---|---|\n| Proportionate share of the net pension liability | The plan's measurement date | June 30, Year 4 |\n| Employer contributions | The employer's fiscal year-end | June 30, Year 5 |\n\nThe same split applies to a single employer: its schedule of changes in the net pension liability follows the measurement date, and its schedule of employer contributions follows the fiscal year-end.\n\nPolar's fiscal year ends June 30, Year 5, and its share of the collective liability is measured as of June 30 of the prior year. So the most recent year in the proportionate share schedule is June 30, Year 4, and in the contributions schedule, June 30, Year 5. See [Schedules for Cost-Sharing Employers](/bar/governmental-financial-statements/required-supplementary-information#schedules-for-cost-sharing-employers).",
+      "text": "A cost-sharing employer's pension RSI uses two dates:\n\n| Schedule | Measured as of | Polar |\n|---|---|---|\n| Proportionate share of net pension liability | Plan's measurement date | June 30, Year 4 |\n| Employer contributions | Employer's fiscal year-end | June 30, Year 5 |\n\nThe measurement date may be up to a year before the employer's year-end. Contributions are the employer's own payments, known when its year closes. See [Schedules for Cost-Sharing Employers](/bar/governmental-financial-statements/required-supplementary-information#schedules-for-cost-sharing-employers).",
       "followups": [
         "What does Polar's contributions schedule compare?",
         "Do both schedules cover ten years?",
         "Why does a cost-sharing employer report only a share?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-01011.mcq-explain-choices": 1,
-    "MCQ-BAR-01011.mcq-concept": 1,
+    "MCQ-BAR-01011.mcq-concept": 2,
     "MCQ-BAR-01011.mcq-remember": 1
   }
 }

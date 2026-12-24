@@ -6,9 +6,9 @@
       "hash": "90469521a1b8",
       "answers": [
         {
-          "id": "tcp-individual-compliance-and-tax-planning.iso-vs-nqso.card-plain.v1",
+          "id": "tcp-individual-compliance-and-tax-planning.iso-vs-nqso.card-plain.v2",
           "preset": "card-plain",
-          "text": "Both kinds of option let an employee buy company stock at a fixed price after its value has gone up. That discount is a benefit of the job. The question is whether the tax law treats it as pay on the day the employee uses the option.\n\nFor a nonqualified option it does: the discount is a bonus that happens to arrive in stock, so it goes on the W-2 and the employer deducts it.\n\nFor an ISO, the regular tax looks away until the shares are sold. That favor has two prices: the employer gets no deduction, and the AMT, a second tax computation with fewer breaks, still counts the discount.",
+          "text": "Both options let an employee buy stock below its value, a benefit of the job. A nonqualified option taxes that discount as pay at exercise, on the W-2, and the employer deducts it. An ISO skips regular tax until sale, but gives the employer no deduction, and AMT still counts the discount.",
           "followups": [
             "When is the gain on ISO shares finally taxed?",
             "What makes an option fail the ISO rules?",
@@ -43,7 +43,7 @@
         }
       ],
       "versions": {
-        "tcp-individual-compliance-and-tax-planning.iso-vs-nqso.card-plain": 1,
+        "tcp-individual-compliance-and-tax-planning.iso-vs-nqso.card-plain": 2,
         "tcp-individual-compliance-and-tax-planning.iso-vs-nqso.card-example": 1,
         "tcp-individual-compliance-and-tax-planning.iso-vs-nqso.card-matters": 1
       }
@@ -77,9 +77,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-individual-compliance-and-tax-planning.iso-exercise.card-matters.v1",
+          "id": "tcp-individual-compliance-and-tax-planning.iso-exercise.card-matters.v2",
           "preset": "card-matters",
-          "text": "An employee can owe real tax on a gain that never turns into money. Exercise at $15 when the stock is worth $40, watch it fall back to $15 the next spring, and the AMT is still figured on the $25 a share that has vanished.\n\nThe exercise is also easy to miss. It is not on the W-2, because it is not wages, so a preparer who does not ask about options files a return that is short by the AMT, and the client pays it later with interest.\n\nKnowing this ahead of time leaves choices: exercise in smaller amounts over several years, or sell in the year of exercise.",
+          "text": "An employee can owe AMT on gain that never becomes cash. Exercise at $15 when the stock is $40, then watch it fall: the AMT still counts the $25 a share. The exercise is not on the W-2, so ask about options. Smaller yearly exercises or a same-year sale can help.",
           "followups": [
             "Why does a same-year sale remove the adjustment?",
             "How does the minimum tax credit help afterward?",
@@ -92,7 +92,7 @@
       "versions": {
         "tcp-individual-compliance-and-tax-planning.iso-exercise.card-plain": 1,
         "tcp-individual-compliance-and-tax-planning.iso-exercise.card-example": 1,
-        "tcp-individual-compliance-and-tax-planning.iso-exercise.card-matters": 1
+        "tcp-individual-compliance-and-tax-planning.iso-exercise.card-matters": 2
       }
     },
     {
@@ -147,9 +147,9 @@
       "hash": "cbdf1e1917db",
       "answers": [
         {
-          "id": "tcp-individual-compliance-and-tax-planning.iso-disqualifying-disposition.card-plain.v1",
+          "id": "tcp-individual-compliance-and-tax-planning.iso-disqualifying-disposition.card-plain.v2",
           "preset": "card-plain",
-          "text": "The ISO deal is \"hold the shares long enough and the whole gain is taxed as an investment gain.\" Selling within the year breaks the deal, so the law goes back and splits the gain by where it came from.\n\nThe part that existed on the exercise day was a discount from the employer, so it is pay. The part that came afterward was the market moving, so it is a capital gain, and a short-term one because the shares were held less than a year.\n\nThe AMT has nothing left to do. It exists to count the discount early, and the regular tax has now counted it in the same year.",
+          "text": "Selling an ISO share within the same year breaks the long-hold deal. The gain that existed at exercise, a discount from the employer, is pay. The later rise is a market gain, short-term here. No AMT adjustment arises, because regular tax already counts the discount that year.",
           "followups": [
             "What if I sold the next year but too early?",
             "What would the result be at a lower sale price?",
@@ -159,9 +159,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-individual-compliance-and-tax-planning.iso-disqualifying-disposition.card-steps.v1",
+          "id": "tcp-individual-compliance-and-tax-planning.iso-disqualifying-disposition.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Find the bargain element.** 1,000 × ($45 - $30) = $15,000. The early sale turns this into ordinary income.\n2. **Find the total gain.** 1,000 × ($55 - $30) = $25,000. Ordinary income cannot exceed it. $15,000 is less than $25,000, so the full bargain element counts: **$15,000 ordinary**.\n3. **Assign the rest.** $25,000 - $15,000 = **$10,000 of capital gain**, short-term because the shares were sold later in the exercise year.\n4. **Check the AMT.** The sale is in the same year as the exercise, so there is no adjustment.\n\nTo see the limit work, suppose the price had fallen to $38. The total gain would be $8,000, so ordinary income would be only $8,000, with no capital gain or loss.\n\nThe usual slip is to report all $25,000 as capital gain.",
+          "text": "1. **Find the bargain element:** 1,000 × ($45 - $30) = $15,000.\n2. **Find the total gain:** 1,000 × ($55 - $30) = $25,000. Ordinary income cannot exceed it, so **$15,000** is ordinary.\n3. **Assign the rest:** $25,000 - $15,000 = **$10,000** of short-term capital gain.\n4. **Check AMT:** same-year sale, so no adjustment.\n\nDo not report all $25,000 as capital gain.",
           "followups": [
             "What if the shares sold for less than $30?",
             "What basis is used for the capital gain?",
@@ -184,8 +184,8 @@
         }
       ],
       "versions": {
-        "tcp-individual-compliance-and-tax-planning.iso-disqualifying-disposition.card-plain": 1,
-        "tcp-individual-compliance-and-tax-planning.iso-disqualifying-disposition.card-steps": 1,
+        "tcp-individual-compliance-and-tax-planning.iso-disqualifying-disposition.card-plain": 2,
+        "tcp-individual-compliance-and-tax-planning.iso-disqualifying-disposition.card-steps": 2,
         "tcp-individual-compliance-and-tax-planning.iso-disqualifying-disposition.card-matters": 1
       }
     },
@@ -265,9 +265,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-individual-compliance-and-tax-planning.iso-amt-adjustments.card-matters.v1",
+          "id": "tcp-individual-compliance-and-tax-planning.iso-amt-adjustments.card-matters.v2",
           "preset": "card-matters",
-          "text": "Two adjustments that cancel do not mean the cash comes back by itself. The employee pays any AMT in the exercise year, and recovers it only through the minimum tax credit, in years when regular tax is higher than tentative minimum tax. That can take a while.\n\nSo a client who exercises 500 shares needs money for the exercise price and possibly for AMT, with no sale to fund either. And in the sale year, someone has to remember the $10,000. If the preparer has only the sales statement, which shows a gain of $17,500, the subtraction is missed and the client gets the credit back later than necessary, or overpays.",
+          "text": "The reversal does not return cash automatically. AMT paid at exercise comes back only as a credit, in years when regular tax exceeds tentative minimum tax. So the client needs cash at exercise. In the sale year, don't forget the $10,000 subtraction, since the sales statement shows only a $17,500 gain.",
           "followups": [
             "How long does the minimum tax credit last?",
             "How is the credit computed for an ISO exercise?",
@@ -280,7 +280,7 @@
       "versions": {
         "tcp-individual-compliance-and-tax-planning.iso-amt-adjustments.card-plain": 1,
         "tcp-individual-compliance-and-tax-planning.iso-amt-adjustments.card-steps": 1,
-        "tcp-individual-compliance-and-tax-planning.iso-amt-adjustments.card-matters": 1
+        "tcp-individual-compliance-and-tax-planning.iso-amt-adjustments.card-matters": 2
       }
     },
     {
@@ -359,9 +359,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-individual-compliance-and-tax-planning.iso-100000-limit.card-matters.v1",
+          "id": "tcp-individual-compliance-and-tax-planning.iso-100000-limit.card-matters.v2",
           "preset": "card-matters",
-          "text": "The vesting schedule, not the size of the grant, decides how much of the break an employee keeps. Had the same 5,000 shares become exercisable over three years, as 2,000, 2,000, and 1,000, the yearly values would be $100,000, $100,000, and $50,000, and every share would be an ISO.\n\nMiss the limit and wages disappear from the return. If the exercise price is $50 and all 5,000 options are exercised at $80, the 3,000 nonqualified shares carry 3,000 × $30 = $90,000 of compensation income. An employer that treats them as ISOs fails to withhold on it, and the employee faces the tax later with no withholding to cover it.",
+          "text": "Vesting decides how much stays ISO. Had the 5,000 shares vested as 2,000, 2,000, and 1,000 over three years, all would qualify. With a $50 exercise price, exercising at $80 gives the 3,000 nonqualified shares $90,000 of compensation income. An employer treating them as ISOs fails to withhold on it.",
           "followups": [
             "Can a company grant more than $100,000 of options?",
             "How is the AMT figured on the 2,000 ISO shares?",
@@ -374,7 +374,7 @@
       "versions": {
         "tcp-individual-compliance-and-tax-planning.iso-100000-limit.card-plain": 1,
         "tcp-individual-compliance-and-tax-planning.iso-100000-limit.card-steps": 1,
-        "tcp-individual-compliance-and-tax-planning.iso-100000-limit.card-matters": 1
+        "tcp-individual-compliance-and-tax-planning.iso-100000-limit.card-matters": 2
       }
     },
     {
@@ -429,9 +429,9 @@
       "hash": "cdb9074660ec",
       "answers": [
         {
-          "id": "tcp-individual-compliance-and-tax-planning.restricted-stock-vs-rsu.card-plain.v1",
+          "id": "tcp-individual-compliance-and-tax-planning.restricted-stock-vs-rsu.card-plain.v2",
           "preset": "card-plain",
-          "text": "With restricted stock, the shares are already in the employee's name, but with a string attached: quit too soon and they go back. The tax waits until the string is cut, which is what vesting means.\n\nWith an RSU, the employee has no shares at all, only the company's promise to hand some over later. There is nothing to tax until they arrive.\n\nThe common idea is that people are taxed when they have something the company can no longer take back or hold back. For many plans, vesting and delivery fall on the same day, so the two look alike. When the dates differ, the tax date does too.",
+          "text": "Restricted stock is already in your name, but goes back if you leave too soon. So tax waits until vesting removes that risk. An RSU is only a promise of shares, so there is nothing to tax until they arrive. The two dates are often the same, but not always.",
           "followups": [
             "Can either one be taxed earlier by choice?",
             "What is the basis in shares from an RSU?",
@@ -466,7 +466,7 @@
         }
       ],
       "versions": {
-        "tcp-individual-compliance-and-tax-planning.restricted-stock-vs-rsu.card-plain": 1,
+        "tcp-individual-compliance-and-tax-planning.restricted-stock-vs-rsu.card-plain": 2,
         "tcp-individual-compliance-and-tax-planning.restricted-stock-vs-rsu.card-example": 1,
         "tcp-individual-compliance-and-tax-planning.restricted-stock-vs-rsu.card-matters": 1
       }
@@ -500,9 +500,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-individual-compliance-and-tax-planning.section-83b-election.card-matters.v1",
+          "id": "tcp-individual-compliance-and-tax-planning.section-83b-election.card-matters.v2",
           "preset": "card-matters",
-          "text": "For an early employee whose shares are worth almost nothing, the election can be the most valuable form they ever file. If $18,000 of growth is taxed at 15% rather than 35%, it saves $3,600, and startup shares can grow by far more than that.\n\nThe deadline is what hurts people. Thirty days from the transfer passes while a new hire is still settling in, and a late election does not count.\n\nThe advice turns around when the shares are already worth a lot at grant or the employee may well leave. Then the tax paid up front is large, certain, and lost if the shares are forfeited.",
+          "text": "For an early employee with nearly worthless shares, this election can be very valuable. Moving $18,000 of growth from a 35% to a 15% rate saves $3,600. But the 30-day deadline is strict. If shares are already valuable or may be forfeited, paying tax up front can be a loss.",
           "followups": [
             "What can I deduct if I forfeit the shares?",
             "How does the election change my basis?",
@@ -515,7 +515,7 @@
       "versions": {
         "tcp-individual-compliance-and-tax-planning.section-83b-election.card-plain": 1,
         "tcp-individual-compliance-and-tax-planning.section-83b-election.card-example": 1,
-        "tcp-individual-compliance-and-tax-planning.section-83b-election.card-matters": 1
+        "tcp-individual-compliance-and-tax-planning.section-83b-election.card-matters": 2
       }
     },
     {
@@ -664,9 +664,9 @@
       "hash": "b20bd10cc52c",
       "answers": [
         {
-          "id": "tcp-individual-compliance-and-tax-planning.espp-qualifying.card-plain.v1",
+          "id": "tcp-individual-compliance-and-tax-planning.espp-qualifying.card-plain.v2",
           "preset": "card-plain",
-          "text": "The plan let the employee buy stock below its value, and a small part of that discount is treated as pay even after a long hold. The law measures that part generously, using the discount on the first day of the offering, $6, rather than the much larger $16 on the day the shares were bought.\n\nEverything else is treated as the reward for being a patient investor and is taxed as long-term gain.\n\nThe \"lesser of\" test is there for bad outcomes. If the shares had sold for only $36, the employee would have earned $2, and could not be charged with $6 of pay.",
+          "text": "Buying stock below value is partly pay, even after a long hold. The law measures that part using the discount on the grant date, $6, not the $16 on the purchase date. The rest is long-term gain. Using the lesser amount means a sale at $36 would count only $2 as pay.",
           "followups": [
             "What holding periods make the sale qualifying?",
             "What if the shares were sold too early?",
@@ -701,7 +701,7 @@
         }
       ],
       "versions": {
-        "tcp-individual-compliance-and-tax-planning.espp-qualifying.card-plain": 1,
+        "tcp-individual-compliance-and-tax-planning.espp-qualifying.card-plain": 2,
         "tcp-individual-compliance-and-tax-planning.espp-qualifying.card-steps": 1,
         "tcp-individual-compliance-and-tax-planning.espp-qualifying.card-matters": 1
       }
@@ -735,9 +735,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-individual-compliance-and-tax-planning.espp-disqualifying.card-matters.v1",
+          "id": "tcp-individual-compliance-and-tax-planning.espp-disqualifying.card-matters.v2",
           "preset": "card-matters",
-          "text": "An employee can lose money on the shares and still owe tax on them. The discount is taxed in full now, while the matching capital loss first offsets capital gains and then only $3,000 of other income a year. After a large purchase and a sharp drop, that mismatch can last for years.\n\nEmployees who sell at a loss often assume there is nothing to report as pay, and leave it off. The IRS can then assess tax on the discount, and interest with it.\n\nThe employer has a stake too. If it does not keep track of early sales, it gives up deductions it is entitled to.",
+          "text": "An employee can lose money on the shares and still owe tax. The whole discount is taxed as pay, while the capital loss offsets gains and only $3,000 of other income a year. People who sell at a loss often leave the pay off, and owe tax plus interest.",
           "followups": [
             "How does the employer learn about an early sale?",
             "Would waiting longer avoid the ordinary income?",
@@ -750,7 +750,7 @@
       "versions": {
         "tcp-individual-compliance-and-tax-planning.espp-disqualifying.card-plain": 1,
         "tcp-individual-compliance-and-tax-planning.espp-disqualifying.card-example": 1,
-        "tcp-individual-compliance-and-tax-planning.espp-disqualifying.card-matters": 1
+        "tcp-individual-compliance-and-tax-planning.espp-disqualifying.card-matters": 2
       }
     },
     {
@@ -782,9 +782,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-individual-compliance-and-tax-planning.amt-formula.card-matters.v1",
+          "id": "tcp-individual-compliance-and-tax-planning.amt-formula.card-matters.v2",
           "preset": "card-matters",
-          "text": "While the AMT applies, some familiar moves stop working. Suppose a client who owes AMT prepays $10,000 of state tax in December to get the deduction this year. The regular tax goes down, the AMT adds the $10,000 back, and total tax stays exactly where it was. The cash is gone early for nothing.\n\nThe same goes for an estimate built on the regular tax alone. It can be thousands of dollars short after an ISO exercise, and the client pays the difference, perhaps with a penalty for underpaying during the year.\n\nRunning both computations before year end is the only way to see which one is in charge.",
+          "text": "When AMT applies, familiar moves can fail. Prepaying $10,000 of state tax in December lowers regular tax, but AMT adds it back. Total tax does not change. An estimate based only on regular tax can also fall thousands short after an ISO exercise. So run both before year end.",
           "followups": [
             "Which deductions still help under the AMT?",
             "Should income be accelerated into an AMT year?",
@@ -797,7 +797,7 @@
       "versions": {
         "tcp-individual-compliance-and-tax-planning.amt-formula.card-plain": 1,
         "tcp-individual-compliance-and-tax-planning.amt-formula.card-example": 1,
-        "tcp-individual-compliance-and-tax-planning.amt-formula.card-matters": 1
+        "tcp-individual-compliance-and-tax-planning.amt-formula.card-matters": 2
       }
     },
     {
@@ -970,9 +970,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-individual-compliance-and-tax-planning.amti-computation.card-matters.v1",
+          "id": "tcp-individual-compliance-and-tax-planning.amti-computation.card-matters.v2",
           "preset": "card-matters",
-          "text": "The gap between $200,000 and $275,000 is $75,000. At the 26% rate, that is $19,500 of tentative minimum tax that a look at taxable income alone would never suggest. Whether it becomes a bill depends on the exemption and the regular tax, but the client should hear about it before the return is due.\n\nThe makeup of the $75,000 counts as well. Only the $40,000 from the ISO is a matter of timing, so only the AMT it causes can come back as a credit. AMT caused by the other $35,000 is a permanent cost. A preparer who keeps just the total cannot work out that credit the next year.",
+          "text": "AMTI is $75,000 above taxable income, which at 26% is $19,500 of possible minimum tax. Its makeup matters too. Only AMT from the $40,000 ISO item is timing, so only it returns as a credit. The rest is permanent. Keep the parts, not just the total.",
           "followups": [
             "How is the credit split between these items?",
             "Would skipping the ISO exercise have avoided the AMT?",
@@ -985,7 +985,7 @@
       "versions": {
         "tcp-individual-compliance-and-tax-planning.amti-computation.card-plain": 1,
         "tcp-individual-compliance-and-tax-planning.amti-computation.card-steps": 1,
-        "tcp-individual-compliance-and-tax-planning.amti-computation.card-matters": 1
+        "tcp-individual-compliance-and-tax-planning.amti-computation.card-matters": 2
       }
     },
     {
@@ -1017,9 +1017,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-individual-compliance-and-tax-planning.deferral-vs-exclusion-items.card-matters.v1",
+          "id": "tcp-individual-compliance-and-tax-planning.deferral-vs-exclusion-items.card-matters.v2",
           "preset": "card-matters",
-          "text": "Two clients with the same AMT bill can be in very different positions. For one, $8,000 is close to an interest-free loan to the government. For the other, it is a cost.\n\nThat changes the advice. AMT from an ISO exercise may be acceptable if the client can wait for the credit. AMT caused by state taxes is worth avoiding outright, where the timing of the payment allows it.\n\nIt also changes the follow-up. A credit does not appear by itself: someone has to compute it the next year and carry it forward. If the preparer treats all AMT as gone, the client gives up money that is still theirs.",
+          "text": "The same AMT bill can mean different things. From an ISO exercise, it may return later as a credit. From state taxes, it is gone, so avoid it if payment timing allows. Someone must compute and carry forward the credit, or the client loses money that is still theirs.",
           "followups": [
             "What should I keep to support the credit later?",
             "How does an ISO sale speed up the credit?",
@@ -1032,7 +1032,7 @@
       "versions": {
         "tcp-individual-compliance-and-tax-planning.deferral-vs-exclusion-items.card-plain": 1,
         "tcp-individual-compliance-and-tax-planning.deferral-vs-exclusion-items.card-example": 1,
-        "tcp-individual-compliance-and-tax-planning.deferral-vs-exclusion-items.card-matters": 1
+        "tcp-individual-compliance-and-tax-planning.deferral-vs-exclusion-items.card-matters": 2
       }
     },
     {
@@ -1346,9 +1346,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-individual-compliance-and-tax-planning.feie-tests.card-matters.v1",
+          "id": "tcp-individual-compliance-and-tax-planning.feie-tests.card-matters.v2",
           "preset": "card-matters",
-          "text": "The test is all or nothing. Someone with 329 full days gets no exclusion under it, so a $120,000 salary that could have been left out becomes fully taxable because of one extra day at home. Days partly spent traveling to or from the United States are not full days abroad, and that is where careful planners get caught.\n\nPeople can protect themselves while there is still time: keep a log of travel dates, look for a different 12-month window that reaches 330, or put off a visit.\n\nIf the exclusion fails, foreign tax may still be credited, so a missed test costs most in a country with low taxes.",
+          "text": "The test is all or nothing: 329 full days gets no exclusion under physical presence, so a $120,000 salary becomes taxable. Days partly spent traveling to or from the U.S. do not count. So log travel, try another 12-month window, or delay a visit.",
           "followups": [
             "What records prove days abroad?",
             "Can the credit replace a failed exclusion?",
@@ -1361,7 +1361,7 @@
       "versions": {
         "tcp-individual-compliance-and-tax-planning.feie-tests.card-plain": 1,
         "tcp-individual-compliance-and-tax-planning.feie-tests.card-example": 1,
-        "tcp-individual-compliance-and-tax-planning.feie-tests.card-matters": 1
+        "tcp-individual-compliance-and-tax-planning.feie-tests.card-matters": 2
       }
     },
     {
@@ -1369,9 +1369,9 @@
       "hash": "b0cc7fe285d1",
       "answers": [
         {
-          "id": "tcp-individual-compliance-and-tax-planning.foreign-exclusion-vs-credit.card-plain.v1",
+          "id": "tcp-individual-compliance-and-tax-planning.foreign-exclusion-vs-credit.card-plain.v2",
           "preset": "card-plain",
-          "text": "The United States taxes its citizens wherever they work, and the other country usually taxes the same pay. Two tools keep that from doubling up.\n\nThe exclusion says, \"Leave this salary off the U.S. return, up to a limit.\" The credit says, \"Count it all, then subtract the tax already paid abroad.\" You cannot use both on the same dollars, since income that was never taxed here has no U.S. tax to offset.\n\nWhich one wins depends on the other country. If its rates are higher than ours, the tax paid there already covers the U.S. tax. If its rates are low, there is little to credit, and the exclusion does the work.",
+          "text": "The U.S. taxes citizens wherever they work, so two tools prevent double tax. The exclusion leaves salary off the return, up to a limit. The credit subtracts foreign tax paid. Excluded income gets no credit. High foreign tax favors the credit, and low foreign tax favors the exclusion.",
           "followups": [
             "Can I use the credit on income above the maximum?",
             "Does the credit help with self-employment tax?",
@@ -1406,7 +1406,7 @@
         }
       ],
       "versions": {
-        "tcp-individual-compliance-and-tax-planning.foreign-exclusion-vs-credit.card-plain": 1,
+        "tcp-individual-compliance-and-tax-planning.foreign-exclusion-vs-credit.card-plain": 2,
         "tcp-individual-compliance-and-tax-planning.foreign-exclusion-vs-credit.card-example": 1,
         "tcp-individual-compliance-and-tax-planning.foreign-exclusion-vs-credit.card-matters": 1
       }
@@ -1534,9 +1534,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-individual-compliance-and-tax-planning.feie-stacking-rule.card-matters.v1",
+          "id": "tcp-individual-compliance-and-tax-planning.feie-stacking-rule.card-matters.v2",
           "preset": "card-matters",
-          "text": "Taxpayers abroad regularly underestimate this. With $20,000 of other income, the difference between a 10% and a 24% rate is $2,800, and no employer is withholding it.\n\nIt reaches couples too. On a joint return, a spouse's salary in the United States can be taxed at higher rates from its first dollar, because the other spouse's excluded pay already fills the lower brackets.\n\nIt also affects the choice between the exclusion and the foreign tax credit. The exclusion saves tax only at the lowest rates, because the rest of the income keeps the higher ones. An adviser who ignores that overstates the saving and can recommend the wrong one.",
+          "text": "People abroad often underestimate their tax. On $20,000 of other income, a 24% rate instead of 10% costs $2,800 more, with no withholding. On a joint return, a spouse's U.S. salary is taxed at higher rates too. This rule also shrinks the exclusion's saving, which can tip the choice toward the foreign tax credit.",
           "followups": [
             "When is the foreign tax credit the better choice?",
             "How are estimated payments figured for someone abroad?",
@@ -1549,7 +1549,7 @@
       "versions": {
         "tcp-individual-compliance-and-tax-planning.feie-stacking-rule.card-plain": 1,
         "tcp-individual-compliance-and-tax-planning.feie-stacking-rule.card-example": 1,
-        "tcp-individual-compliance-and-tax-planning.feie-stacking-rule.card-matters": 1
+        "tcp-individual-compliance-and-tax-planning.feie-stacking-rule.card-matters": 2
       }
     },
     {

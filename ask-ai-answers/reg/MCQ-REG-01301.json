@@ -3,16 +3,16 @@
   "hash": "a902029086cb",
   "answers": [
     {
-      "id": "MCQ-REG-01301.mcq-explain-choices.v1",
+      "id": "MCQ-REG-01301.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $115,000. Item L reports the capital account on the tax basis, so contributed and distributed property enter at adjusted basis, never at fair market value, and a liability the partnership assumes reduces the contribution.\n\n**$115,000.** This is the answer: $40,000 + ($100,000 - $30,000) + $20,000 - $15,000. The building adds its $100,000 adjusted basis less the $30,000 mortgage Grizzly assumed, income adds $20,000, and the land subtracts Grizzly's $15,000 basis in it.\n\n**$130,000.** This leaves out the distribution of land. A property distribution reduces tax capital by the partnership's basis in the property, just as a cash distribution reduces it by the cash.\n\n**$145,000.** This adds the building's full $100,000 basis and ignores the mortgage. When the partnership assumes a liability on contributed property, the contribution to capital is the basis less the liability: $70,000.\n\n**$155,000.** This uses fair market values: $150,000 - $30,000 = $120,000 for the building and $25,000 for the land, giving $40,000 + $120,000 + $20,000 - $25,000. That is a book capital account. The tax basis method uses adjusted bases, so fair market values do not enter it.\n\n| Item | Tax capital |\n|---|---:|\n| Beginning balance | $40,000 |\n| Building contributed ($100,000 basis - $30,000 mortgage) | +$70,000 |\n| Share of ordinary business income | +$20,000 |\n| Land distributed, at the partnership's basis | -$15,000 |\n| Ending balance | $115,000 |\n\nSarah's share of partnership liabilities, including the mortgage, belongs in her outside basis, not in tax capital.",
+      "text": "The answer is $115,000. Item L uses the tax basis: property goes in or out at adjusted basis, not market value, and a liability the partnership assumes reduces the contribution.\n\n**$115,000.** This is the answer: $40,000 + ($100,000 - $30,000) + $20,000 - $15,000.\n\n**$130,000.** This leaves out the land distribution. Distributed property reduces capital by the partnership's $15,000 basis in it.\n\n**$145,000.** This ignores the mortgage. The contribution is $100,000 - $30,000 = $70,000.\n\n**$155,000.** This uses fair market values for the building and land. That is book capital, not tax capital.",
       "followups": [
         "How would Sarah's outside basis differ from her tax capital?",
         "Can a partner's tax capital account be negative?",
         "What if Grizzly had distributed cash instead of land?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-01301.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-01301.mcq-explain-choices": 1,
+    "MCQ-REG-01301.mcq-explain-choices": 2,
     "MCQ-REG-01301.mcq-concept": 1,
     "MCQ-REG-01301.mcq-steps": 1
   }

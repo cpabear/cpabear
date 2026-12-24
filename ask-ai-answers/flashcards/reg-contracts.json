@@ -1381,9 +1381,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-contracts.payment-after-assignment.card-steps.v1",
+          "id": "reg-contracts.payment-after-assignment.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **See who holds the right.** Cub's assignment to the bank took effect as soon as it was made, so the $15,000 belongs to the bank, whether or not Koala knows.\n2. **No notice.** Until Koala is told, paying Cub discharges the debt: $15,000 - $15,000 = **$0** still owed. The bank collects from Cub.\n3. **Notice first.** After notice, payment to Cub does not count. Koala still owes the bank **$15,000**, and has paid out $15,000 + $15,000 = $30,000 in all. It would have to recover the first payment from Cub.\n\nThe slip is to ask whether Koala **agreed** to the assignment. Its consent is not needed. What matters is whether notice arrived before the payment.",
+          "text": "1. **Who holds the right:** the assignment took effect when made, so the $15,000 belongs to the bank.\n2. **No notice:** paying Cub discharges the debt, so Koala owes the bank **$0**.\n3. **After notice:** paying Cub does not count, so Koala still owes **$15,000**, and must recover the first payment from Cub.\n\nKoala's consent is not needed.",
           "followups": [
             "What if Koala had paid only $5,000 before notice?",
             "What if Cub's work had been defective?",
@@ -1407,7 +1407,7 @@
       ],
       "versions": {
         "reg-contracts.payment-after-assignment.card-plain": 1,
-        "reg-contracts.payment-after-assignment.card-steps": 1,
+        "reg-contracts.payment-after-assignment.card-steps": 2,
         "reg-contracts.payment-after-assignment.card-matters": 1
       }
     },
@@ -1428,9 +1428,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-contracts.substantial-performance.card-steps.v1",
+          "id": "reg-contracts.substantial-performance.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Check that the rule applies.** This is a construction contract, so common law governs. The defects are minor and the builder acted in good faith, so it has **substantially performed**.\n2. **Start from the price.** The owner got what it bargained for in essence, so the builder is entitled to the $50,000 price.\n3. **Take off the damages.** Fixing the defects costs $2,000: $50,000 - $2,000 = **$48,000**.\n\nThis assumes that the owner has paid nothing yet. If it had already paid $30,000, the builder would collect the remaining $48,000 - $30,000 = $18,000.\n\nOne slip is to say that the builder gets nothing because the work is imperfect. That is closer to the perfect tender rule for sales of goods.",
+          "text": "1. **Rule:** construction is under common law. With minor defects and good faith, the builder has **substantially performed**.\n2. **Start from the price:** $50,000.\n3. **Subtract damages:** $50,000 - $2,000 = **$48,000**, assuming nothing has been paid.\n\nThe builder does not get nothing just because the work is imperfect.",
           "followups": [
             "What if the repairs would cost $30,000?",
             "What is the perfect tender rule?",
@@ -1454,7 +1454,7 @@
       ],
       "versions": {
         "reg-contracts.substantial-performance.card-plain": 1,
-        "reg-contracts.substantial-performance.card-steps": 1,
+        "reg-contracts.substantial-performance.card-steps": 2,
         "reg-contracts.substantial-performance.card-matters": 1
       }
     },

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00491.mcq-concept.v1",
+      "id": "MCQ-BAR-00491.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how software to be sold is amortized. The idea is that the cost should be expensed at least as fast as the product earns its revenue, and never more slowly than evenly over its life.\n\nThe rule: amortization begins at general release, and each year it is the **greater of**:\n\n1. **Revenue-based:** unamortized cost at the start of the year × current-year gross revenue ÷ (current + expected future gross revenue).\n2. **Straight-line:** unamortized cost at the start of the year ÷ remaining estimated economic life, including the current year.\n\nBoth work from the unamortized balance, which keeps total amortization equal to the capitalized cost.\n\n| | Year 1 | Year 2 |\n|---|--:|--:|\n| Unamortized cost, beginning of year | $900,000 | $540,000 |\n| Revenue ratio | $1,200,000 ÷ $3,000,000 = 40% | $360,000 ÷ $1,800,000 = 20% |\n| Revenue-based amount | $360,000 | $108,000 |\n| Straight-line amount | $900,000 ÷ 4 = $225,000 | $540,000 ÷ 3 = $180,000 |\n| Amortization (greater) | $360,000 | $180,000 |\n\nIn Year 1 the product earned 40% of its expected revenue, so the revenue-based amount won. In Year 2 it earned only 20% of what was still expected, less than the one-third that straight-line over 3 years takes, so the floor sets Year 2 amortization at $180,000. See [Amortization](/bar/technical-accounting-assets-and-revenue/internally-developed-software#amortization-1).",
+      "text": "Software to be sold is amortized from general release at the **greater of**:\n\n- unamortized cost × current revenue ÷ (current + expected future revenue), or\n- unamortized cost ÷ remaining economic life, including this year.\n\nIn Year 2 the product earned only 20% of the revenue still expected, less than the one-third straight-line takes. So straight-line wins, even though revenue won in Year 1. See [Amortization](/bar/technical-accounting-assets-and-revenue/internally-developed-software#amortization-1).",
       "followups": [
         "How would a lower revenue estimate change Year 2?",
         "How is internal-use software amortized by comparison?",
         "When must Polar test the asset for impairment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00491.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00491.mcq-explain-choices": 1,
-    "MCQ-BAR-00491.mcq-concept": 1,
+    "MCQ-BAR-00491.mcq-concept": 2,
     "MCQ-BAR-00491.mcq-steps": 1
   }
 }

@@ -3,28 +3,28 @@
   "hash": "4152c1540c7c",
   "answers": [
     {
-      "id": "MCQ-TCP-01072.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-01072.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $0; $400,000. Section 351 covers a transfer to an existing corporation whenever the transferors own at least 80% of the stock immediately afterward, and Alex alone owns exactly 80%.\n\n**$0; $400,000.** This is the answer. Panda has 100 + 400 = 500 shares afterward, and Alex owns 400 of them, 80%. Exactly 80% is enough, so he recognizes none of his $600,000 realized gain, and his stock takes the land's $400,000 basis.\n\n**$0; $1,000,000.** No gain is right, but stock received in a §351 exchange takes the basis of the property transferred, $400,000. An FMV basis would let the $600,000 deferred gain escape tax when Alex later sells.\n\n**$600,000; $400,000.** This mixes the two treatments. If the exchange were taxable, Alex would take a $1,000,000 FMV basis in the stock; if it qualifies, as it does, he recognizes no gain. Taxed gain and a carried-over basis do not go together.\n\n**$600,000; $1,000,000.** This is the result of a taxable exchange, which follows from assuming a newcomer to an existing corporation needs the old shareholder to join in. Kim's 100 shares do not count toward control because she transfers nothing, but Alex does not need them: his 400 shares are 80% on their own.\n\nThe trap in this area usually runs the other way. Had Alex received 300 shares, 75% of the 400 outstanding, he would have lacked control, and only a transfer by Kim of property worth at least 10% of her existing stock, $25,000 here, would have brought her into the control group.",
+      "text": "The answer is $0; $400,000. §351 applies when the transferors own at least 80% right after the transfer, and Alex alone owns exactly 80%.\n\n**$0; $400,000.** This is the answer. Alex owns 400 of 100 + 400 = 500 shares. The $600,000 realized gain is deferred, and the stock takes the land's $400,000 basis.\n\n**$0; $1,000,000.** A §351 exchange gives the stock the land's basis, not its FMV. Otherwise the deferred gain would never be taxed.\n\n**$600,000; $400,000.** This mixes two treatments. A taxable exchange would give an FMV basis; a qualifying one recognizes no gain.\n\n**$600,000; $1,000,000.** This assumes Kim must transfer property too. Alex's 400 shares meet the 80% test without Kim's.",
       "followups": [
         "What if Alex received only 300 shares?",
         "How does the 10% guideline for existing shareholders work?",
         "What is Panda's basis in the land?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-01072.mcq-concept.v1",
+      "id": "MCQ-TCP-01072.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how §351 applies when property goes to a corporation that already exists.\n\nThe idea: §351 is not limited to new corporations. It applies whenever property is transferred for stock and the transferors, as a group, control the corporation immediately afterward. The catch is that shareholders who do not transfer property in the same exchange are not in the group, so their shares do not help a newcomer.\n\nThe rule:\n\n- Control is at least 80% of the voting power and 80% of the shares of each other class of stock, held by the transferors immediately after the exchange. Exactly 80% is enough.\n- Existing shares count only if their owner is a transferor in the same exchange, and a token transfer does not count: under the IRS's ruling guidelines, the property must be worth at least 10% of the stock the shareholder already owns.\n- In a qualifying exchange with no boot, no gain is recognized, the stock takes the basis of the property, and the corporation takes the same basis.\n\nApplied to Alex: Kim transfers nothing, so Alex must have control alone. He receives 400 of the 500 shares outstanding afterward, exactly 80%. His $600,000 realized gain is deferred, his stock basis is $400,000, and Panda's basis in the land is $400,000.\n\nSee [Transfers to an Existing Corporation](/tcp/entity-tax-planning/formation-and-liquidation#transfers-to-an-existing-corporation).",
+      "text": "§351 also covers transfers to existing corporations. The transferors, as a group, must control the corporation right after the exchange:\n\n- Control is at least 80% of the voting power and of each other class of stock. Exactly 80% counts.\n- Existing shares count only if their owner also transfers property, worth at least 10% of the stock already owned (the IRS's ruling guideline). Token transfers do not count.\n- With no boot, no gain is recognized, and both the stock and the property keep the old basis.\n\nKim transfers nothing, so Alex must have control alone, and does. See [Transfers to an Existing Corporation](/tcp/entity-tax-planning/formation-and-liquidation#transfers-to-an-existing-corporation).",
       "followups": [
         "Why don't Kim's existing shares count toward control?",
         "How much would Kim need to transfer to join?",
         "Does a partnership have a similar control test?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-01072.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-01072.mcq-explain-choices": 1,
-    "MCQ-TCP-01072.mcq-concept": 1,
+    "MCQ-TCP-01072.mcq-explain-choices": 2,
+    "MCQ-TCP-01072.mcq-concept": 2,
     "MCQ-TCP-01072.mcq-steps": 1
   }
 }

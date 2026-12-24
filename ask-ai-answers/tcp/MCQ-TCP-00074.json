@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00074.mcq-concept.v1",
+      "id": "MCQ-TCP-00074.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the rule for giving **loss property**: sell it, deduct the loss, and give the cash.\n\nA gift of property that has fallen in value is deductible only at its current value. Dakota would deduct $10,000, and the $6,000 decline would never be deducted by anyone. Selling first separates the two benefits: the sale produces a capital loss, and the cash gift produces the same charitable deduction.\n\n| | Give the shares | Sell, then give the cash |\n|---|---:|---:|\n| Charitable deduction | $10,000 | $10,000 |\n| Capital loss recognized | $0 | $6,000 |\n| Tax saved by the loss at 15% | $0 | $900 |\n\nThe loss is long-term (held four years), and it offsets Dakota's $20,000 of long-term gains, which would otherwise be taxed at 15%. That is why it saves $900, not 24% of $6,000, and why the $3,000 limit on net capital losses never comes into play.\n\nThis is the mirror image of the usual advice. Appreciated long-term stock should be given, because the deduction is at full value and the gain is never taxed. Stock that has fallen should be sold, because the loss is worth something only in the donor's hands. See [Deductions: Itemize or Take the Standard Deduction](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#deductions-itemize-or-take-the-standard-deduction).",
+      "text": "When property has fallen in value, sell it, deduct the loss, and give the cash.\n\nGiving the property deducts only its current value, so the decline is never deducted. Selling first gets both a capital loss and the same charitable deduction.\n\nAppreciated long-term stock is the reverse: give it, because it is deducted at full value and the gain is never taxed. Dakota's shares have lost value, so selling wins.\n\nSee [Deductions: Itemize or Take the Standard Deduction](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#deductions-itemize-or-take-the-standard-deduction).",
       "followups": [
         "Could Dakota buy the shares back after selling them?",
         "How is short-term appreciated property treated as a gift?",
         "What other common traps involve charitable gifts?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00074.mcq-steps.v1",
+      "id": "MCQ-TCP-00074.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compare the deductions.** Giving the shares: deductible at their $10,000 value. Giving the cash from a sale: $10,000. The same either way, saving 24% × $10,000 = $2,400.\n2. **Compute the loss on a sale.** $16,000 basis - $10,000 value = a $6,000 loss, long-term (held four years).\n3. **Net it against Dakota's gains.** The loss offsets the $20,000 of long-term gains, leaving $14,000. The $3,000 limit does not apply, because Dakota has no net capital loss.\n4. **Price the loss.** It removes gain taxed at 15%: 15% × $6,000 = $900.\n5. **Check the gift alternative.** Giving the shares recognizes no loss, so the $6,000 decline goes unused.\n\nAnswer: $900.\n\nOn the exam, price a capital loss at the rate of the gain it offsets, not at the bracket rate. Only a loss that exceeds all the gains reaches ordinary income.",
+      "text": "1. **Compare the deductions.** Giving the shares or the sale cash deducts $10,000 either way.\n2. **Find the loss on sale.** The $16,000 basis less $10,000 of proceeds is a $6,000 long-term loss. A gift of the shares would never recognize it.\n3. **Net it against gains.** The loss cuts Dakota's $20,000 of long-term gains to $14,000. The $3,000 limit does not apply, because there is no net loss.\n4. **Value the loss.** Those gains are taxed at 15%: 15% × $6,000 = **$900**.",
       "followups": [
         "What if the shares were worth $18,000?",
         "What if Dakota's gains were only $4,000?",
         "What if Dakota took the standard deduction?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-TCP-00074.mcq-explain-choices": 1,
-    "MCQ-TCP-00074.mcq-concept": 1,
-    "MCQ-TCP-00074.mcq-steps": 1
+    "MCQ-TCP-00074.mcq-concept": 2,
+    "MCQ-TCP-00074.mcq-steps": 2
   }
 }

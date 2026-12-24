@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01051.mcq-concept.v1",
+      "id": "MCQ-BAR-01051.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the reconciliation of the net change in fund balances to the change in net position, the second reconciliation GASB 34 requires.\n\nEach reconciling item corrects something the funds recorded differently from the accrual basis. Ask one question of every item: did it change fund balance or net position more? If the funds recorded a decrease that is not an expense, add it back. If the funds recorded an increase that is not revenue, subtract it. If the government-wide statements have an expense the funds did not record, subtract it.\n\n| Item | Governmental funds | Government-wide | Reconciliation |\n|---|---|---|---|\n| Capital outlay, $3,000,000 | Expenditure | Capital asset | Add |\n| Depreciation, $1,100,000 | Not recorded | Expense | Subtract |\n| Bond proceeds, $2,500,000 | Other financing source | Liability | Subtract |\n| Principal repaid, $900,000 | Expenditure | Reduces the liability | Add |\n| Increase in accrued interest, $60,000 | Not recorded until due | Expense | Subtract |\n\n$3,200,000 + $3,000,000 - $1,100,000 - $2,500,000 + $900,000 - $60,000 = $3,440,000.\n\nKeep the two bond lines apart. The $2,500,000 borrowed raised fund balance and the $900,000 repaid lowered it, while neither changed net position, so one is subtracted and the other added. See [Example: Operating Statement Reconciliation](/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#example-operating-statement-reconciliation).",
+      "text": "Each reconciling item fixes a difference between the funds and the accrual basis:\n\n| Item | Reconciliation |\n|---|---|\n| Capital outlay (buys an asset, not an expense) | Add |\n| Depreciation (not recorded in funds) | Subtract |\n| Bond proceeds (a liability, not revenue) | Subtract |\n| Principal repaid (only reduces the liability) | Add |\n| Increase in accrued interest (not recorded until due) | Subtract |\n\nKeep the two bond lines apart. Borrowing raised fund balance and repaying lowered it, though neither changed net position.\n\nSee [Example: Operating Statement Reconciliation](/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#example-operating-statement-reconciliation).",
       "followups": [
         "How would premium amortization fit into this reconciliation?",
         "What if Kodiak had scrapped a building this year?",
         "Where does the accrued interest appear on the worksheet?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01051.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01051.mcq-explain-choices": 1,
-    "MCQ-BAR-01051.mcq-concept": 1,
+    "MCQ-BAR-01051.mcq-concept": 2,
     "MCQ-BAR-01051.mcq-steps": 1
   }
 }

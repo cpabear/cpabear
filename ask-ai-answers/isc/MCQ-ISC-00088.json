@@ -3,33 +3,33 @@
   "hash": "4c4efa0e04ae",
   "answers": [
     {
-      "id": "MCQ-ISC-00088.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00088.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to mask or anonymize the sensitive fields before the data is copied. Production data should not be copied into a test environment unless it has been masked or anonymized, and Polar's copy carries real Social Security and bank account numbers into staging.\n\n**Restrict the staging copy to the testers and remove developers' access.** Fewer people would see the data, but the testers would still have full Social Security and bank account numbers that testing does not need. Narrowing access reduces the exposure without removing it.\n\n**Refresh the staging copy every night so that it matches production.** A nightly refresh keeps the test data current, which can help testing, but it exposes even more real data, and more often. It does nothing to protect the sensitive fields.\n\n**Log every query that is run against the staging copy.** Logging records who looked at the data, after the fact. It may help investigate a leak, but it does not keep the numbers out of an environment that has no need for them.\n\n**Mask or anonymize the sensitive fields before the data is copied.** This is the answer. Masked records keep the format and volume of the real ones, so the payroll tests stay realistic, while fictitious values replace the Social Security and bank account numbers. The real numbers never leave production. Masking before the copy matters: data masked after it lands in staging has already been exposed.\n\nThe developers' wish for realistic data is legitimate. Masking meets it without the risk.",
+      "text": "The answer is to mask or anonymize the sensitive fields before the data is copied. Real Social Security and bank account numbers do not belong in a test environment.\n\n**Restrict the staging copy to the testers and remove developers' access.** Fewer people would see the data, but testers would still see real numbers they do not need.\n\n**Refresh the staging copy every night so that it matches production.** This keeps the data current, but copies real numbers into staging more often. It protects nothing.\n\n**Log every query that is run against the staging copy.** Logging shows who looked, after the fact. It does not protect the numbers.\n\n**Mask or anonymize the sensitive fields before the data is copied.** This is the answer. Fictitious values keep the records realistic for testing, and the real ones stay in production.",
       "followups": [
         "Who should have access to the staging environment?",
         "Does masking apply to copies in development too?",
         "Why does staging need to mirror production at all?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00088.mcq-concept.v1",
+      "id": "MCQ-ISC-00088.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the separation of environments as it applies to data, not just to code.\n\nThe idea in plain English: staging exists for testing, and more people can reach it than can reach production. Testers, QA staff, and often developers work there. Real sensitive data copied into staging is protected only as well as that wider, less controlled environment.\n\nThe rule: keeping development, staging, and production separate is a control in its own right, and production data should not be copied into development or test environments unless it has been masked or anonymized. Masking replaces sensitive values with fictitious ones that keep the same format, so tests still behave as they would on real records.\n\nApplied to Polar, the database administrator copied the full payroll database, including Social Security numbers and bank account numbers, into staging, where testers and several developers have access. The other responses each leave the real numbers in staging:\n\n| Response | Real numbers still in staging? |\n|---|---|\n| Limit access to testers | Yes, seen by fewer people |\n| Refresh nightly | Yes, and more of them |\n| Log queries | Yes, with a record of who looked |\n| Mask before copying | No |\n\nOnly masking or anonymizing the sensitive fields before the copy keeps the data out of an environment that does not need it, while still giving the developers the realistic data they want. See [Environments](/isc/information-systems/change-management#environments).",
+      "text": "Keeping development, staging, and production separate is a control. Staging is usually reachable by more people and is less controlled than production.\n\nSo production data should not be copied to development or test environments unless it is **masked** or **anonymized**, meaning sensitive values are replaced with fictitious ones. The format stays the same, so tests behave realistically.\n\nLimiting access or logging use leaves the real data in staging. Only masking before the copy removes the exposure.\n\nSee [Environments](/isc/information-systems/change-management#environments).",
       "followups": [
         "What does masked data look like compared with real data?",
         "Who should perform the masking before the copy?",
         "Should developers ever touch production data directly?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00088.mcq-explain-choices": 1,
-    "MCQ-ISC-00088.mcq-concept": 1,
+    "MCQ-ISC-00088.mcq-explain-choices": 2,
+    "MCQ-ISC-00088.mcq-concept": 2,
     "MCQ-ISC-00088.mcq-remember": 1
   }
 }

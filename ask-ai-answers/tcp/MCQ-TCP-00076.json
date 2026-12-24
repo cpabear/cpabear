@@ -3,33 +3,33 @@
   "hash": "d01dc818f48e",
   "answers": [
     {
-      "id": "MCQ-TCP-00076.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00076.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is accelerating income into 2026, the last year Ainsley can file jointly. With the same income in both years, the joint brackets make 2026 the lower-rate year.\n\n**Accelerating income into 2026.** This is the answer. A surviving spouse who has not remarried can file a joint return for the year of death. In 2027, with no dependent child, Ainsley files as single, with brackets about half as wide, so the same income meets a higher rate. Income such as a bonus, a capital gain, or a Roth conversion belongs in 2026.\n\n**Accelerating deductions into 2026.** This applies the usual year-end move without checking which year has the higher rate. A deduction saves the most in the higher-rate year, and that is 2027, when Ainsley files as single. Deductions should wait.\n\n**Deferring income into 2027 as head of household.** Head of household status requires a qualifying person, such as a dependent child, living with the taxpayer. Ainsley has none, so 2027 is a single return, and deferring income moves it into the higher-rate year.\n\n**Deferring income into 2027 as a qualifying surviving spouse.** That status can last two years after the death, but only for a survivor with a dependent child. Ainsley has none, so the joint brackets end with 2026.\n\nThe pattern is the reverse of the usual moves: pull income in and push deductions out, because next year's rate is higher.",
+      "text": "The answer is accelerating income into 2026. It is the last year Ainsley can file jointly, so the same income is taxed at a lower rate.\n\n**Accelerating income into 2026.** This is the answer. A joint return is allowed for the year of death. In 2027 Ainsley files as single, with brackets about half as wide.\n\n**Accelerating deductions into 2026.** Deductions save more when the rate is higher, which is 2027.\n\n**Deferring income into 2027 as head of household.** Ainsley has no dependent, so head of household is not available.\n\n**Deferring income into 2027 as a qualifying surviving spouse.** That status requires a dependent child. Ainsley has none.",
       "followups": [
         "What if Ainsley had a dependent child at home?",
         "Which other events make next year's rate higher?",
         "How much income should Ainsley pull into 2026?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00076.mcq-concept.v1",
+      "id": "MCQ-TCP-00076.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests when the usual year-end moves reverse. The basic principle is to put income in the lower-rate year and deductions in the higher-rate year. Usually that means deferring income and accelerating deductions. But when a client expects a **higher rate next year**, the moves flip: pull income into this year and push deductions into next year.\n\nA spouse's death is one of those cases, because filing status changes:\n\n| Year | Ainsley's filing status | Brackets |\n|---|---|---|\n| 2026, the year of death | Married filing jointly (not remarried) | Joint, about twice as wide |\n| 2027 and later, no dependent child | Single | About half as wide |\n\nA survivor with a dependent child could file as a qualifying surviving spouse for two years and keep the joint brackets, but Ainsley has no dependents, and head of household needs a qualifying person too.\n\nWith the same income and deductions in both years, Ainsley's marginal rate rises in 2027. So the right move is to accelerate income, such as a bonus, a capital gain, or a Roth conversion, into 2026, sized so it does not overshoot the room in the joint brackets, and to hold deductions for 2027. See [Timing Income and Deductions](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#timing-income-and-deductions).",
+      "text": "Put income in the lower-rate year and deductions in the higher-rate year. Usually that means deferring income. When next year's rate is higher, do the reverse.\n\nA spouse's death changes filing status. Ainsley files jointly for 2026 and as single afterward, with narrower brackets. A survivor with a dependent child could keep joint brackets two more years as a qualifying surviving spouse, but Ainsley has none.\n\nSo pull income such as a bonus or Roth conversion into 2026, and hold deductions for 2027.\n\nSee [Timing Income and Deductions](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#timing-income-and-deductions).",
       "followups": [
         "How would a promotion next year change the moves?",
         "Does the AMT also reverse the usual logic?",
         "What if Ainsley remarried before the end of 2026?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-TCP-00076.mcq-explain-choices": 1,
-    "MCQ-TCP-00076.mcq-concept": 1,
+    "MCQ-TCP-00076.mcq-explain-choices": 2,
+    "MCQ-TCP-00076.mcq-concept": 2,
     "MCQ-TCP-00076.mcq-remember": 1
   }
 }

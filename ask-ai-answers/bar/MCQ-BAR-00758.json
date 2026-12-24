@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00758.mcq-concept.v1",
+      "id": "MCQ-BAR-00758.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests three judgments a lessee makes when reading an agreement: the lease term, the components, and which variable payments count.\n\nThe idea: the lease liability should capture what Bear is committed to, or reasonably certain to, pay for the right to use the machine, over the period it is reasonably certain to use it. Payments that depend on how much Bear sells are not known in advance, so they stay out.\n\nThe rules:\n\n- **Lease term:** the noncancelable period, plus periods covered by an option to extend that the lessee is reasonably certain to exercise.\n- **Components:** separate lease and nonlease components (such as maintenance) on a relative standalone price basis, unless the lessee elects, by class of asset, to treat each lease and its related services as a single lease component.\n- **Variable payments:** those based on an index or rate are lease payments; those based on usage or performance, such as a percentage of sales, are excluded and expensed as incurred.\n\n| Item | Treatment | Effect |\n|---|---|---|\n| 5-year term plus 2-year renewal, reasonably certain | Lease term of 7 years | Use the 7-period factor |\n| $10,000 maintenance, with the election | Part of the lease payment | Payment is $60,000 |\n| 1% of sales | Performance-based | Excluded, expensed as incurred |\n\nThe liability is $60,000 × 5.206370 = $312,382, at the incremental borrowing rate because the implicit rate is not readily determinable. See [Interpreting a Lease Agreement (Lessee)](/bar/technical-accounting-combinations-and-reporting/leases#interpreting-a-lease-agreement-lessee).",
+      "text": "The lease liability covers what Bear is committed to, or reasonably certain to, pay over the lease term.\n\n- **Term:** the noncancelable period plus extensions the lessee is reasonably certain to exercise.\n- **Components:** maintenance and other nonlease parts are separated by relative standalone price, unless the lessee elects, by class of asset, to combine them with the lease.\n- **Variable payments:** those based on an index or rate are included. Those based on usage or performance are expensed as incurred.\n\nSo Bear uses seven years and the full $60,000, and leaves out the 1% of sales.\n\nSee [Interpreting a Lease Agreement (Lessee)](/bar/technical-accounting-combinations-and-reporting/leases#interpreting-a-lease-agreement-lessee).",
       "followups": [
         "What if the variable payment were tied to the CPI?",
         "How would Bear allocate the payment without the election?",
         "What right-of-use asset does Bear record at commencement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00758.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00758.mcq-explain-choices": 1,
-    "MCQ-BAR-00758.mcq-concept": 1,
+    "MCQ-BAR-00758.mcq-concept": 2,
     "MCQ-BAR-00758.mcq-steps": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "8a3c811e9dda",
   "answers": [
     {
-      "id": "MCQ-BAR-00845.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00845.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is expense and charges for services; eliminated. The water purchase is an interfund service provided and used, a real exchange at regular rates, so it is not eliminated. The transfer is between two governmental funds, both inside governmental activities, so it is eliminated.\n\n**Eliminated; eliminated.** This eliminates the water purchase, but interfund services provided and used are not eliminated. Bear City bought $150,000 of water at the rates other customers pay, so governmental activities report an expense and the water utility reports charges for services, as if an outside customer had bought the water.\n\n**Eliminated; reported as transfers.** This reverses the two treatments. The water purchase is a real service and stays. The transfer moves resources between two funds in the same activity column, so it disappears.\n\n**Expense and charges for services; eliminated.** This is the answer. The $150,000 is an expense of the function that used the water and charges for services of the water utility, in business-type activities. The $400,000 transfer to the capital projects fund is eliminated, because both funds are governmental.\n\n**Expense and charges for services; reported as transfers.** This handles the water purchase correctly but keeps the transfer. The transfers line reports only transfers between governmental and business-type activities, which net to zero in the total column. A transfer between two governmental funds never reaches it.",
+      "text": "The answer is expense and charges for services; eliminated. The water purchase is a real interfund service at regular rates, so it stays. The transfer is between two governmental funds, so it is eliminated.\n\n**Eliminated; eliminated.** This drops the water purchase. Interfund services provided and used are not eliminated.\n\n**Eliminated; reported as transfers.** This reverses both treatments. The purchase stays, and the transfer goes.\n\n**Expense and charges for services; eliminated.** This is the answer. Governmental activities report $150,000 of expense, and the water utility reports charges for services.\n\n**Expense and charges for services; reported as transfers.** This keeps the $400,000 transfer. The transfers line shows only transfers between governmental and business-type activities.",
       "followups": [
         "What if the general fund transferred money to the water utility?",
         "Why do interfund services stay in the statements?",
         "How are internal service fund charges handled?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00845.mcq-concept.v1",
+      "id": "MCQ-BAR-00845.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests which interfund transactions survive into the government-wide statement of activities.\n\nThe idea: the government-wide statements remove activity that only moves resources around inside one column, because counting it would inflate revenues and expenses. They keep transactions that are real exchanges, priced as they would be for an outsider, because those show what each activity actually costs and earns.\n\n| Transaction | Government-wide treatment |\n|---|---|\n| Interfund services provided and used (the general fund buys water at regular rates) | Not eliminated: an expense of the function, charges for services of the utility |\n| Transfer within the same activity type (the general fund to a capital projects fund) | Eliminated |\n| Transfer between activity types (the general fund to an enterprise fund) | Reported on the transfers line, netting to zero in the total column |\n\nBear City's $150,000 water purchase is an interfund service. Governmental activities report it as an expense of the function that used the water, and the water utility reports $150,000 of charges for services. The $400,000 transfer from the general fund to the capital projects fund stays inside governmental activities and is eliminated. So the answer is expense and charges for services; eliminated. See [Interfund Eliminations](/bar/governmental-financial-statements/government-wide-financial-statements#interfund-eliminations).",
+      "text": "The government-wide statements drop activity that only moves resources within one column. They keep real exchanges, priced as for an outsider.\n\n| Transaction | Government-wide treatment |\n|---|---|\n| Interfund services provided and used (the general fund buys water at regular rates) | Not eliminated: an expense of the function, charges for services of the utility |\n| Transfer within the same activity type (the general fund to a capital projects fund) | Eliminated |\n| Transfer between activity types (the general fund to an enterprise fund) | Reported on the transfers line, netting to zero in the total column |\n\nBear City's water purchase is such an exchange. The transfer stays inside governmental activities. See [Interfund Eliminations](/bar/governmental-financial-statements/government-wide-financial-statements#interfund-eliminations).",
       "followups": [
         "How are receivables between the two activity types reported?",
         "Where does the transfers line sit on the statement?",
         "Do loans between two governmental funds survive either?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00845.mcq-explain-choices": 1,
-    "MCQ-BAR-00845.mcq-concept": 1,
+    "MCQ-BAR-00845.mcq-explain-choices": 2,
+    "MCQ-BAR-00845.mcq-concept": 2,
     "MCQ-BAR-00845.mcq-remember": 1
   }
 }

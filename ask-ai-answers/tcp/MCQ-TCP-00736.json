@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00736.mcq-concept.v1",
+      "id": "MCQ-TCP-00736.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the two-basis rule for property converted from personal use to business or rental use.\n\nWhile Rowan lived in the house, its value fell from $380,000 to $300,000. A decline in the value of a home is a nondeductible personal loss. If Rowan could measure a rental loss from his original cost, that personal loss would slip into a deductible one. The conversion rule blocks it by giving the property two bases:\n\n| Purpose | Starting basis | Depreciation | Basis at sale |\n|---|---:|---:|---:|\n| Figuring a gain: adjusted basis | $380,000 | (26,000) | $354,000 |\n| Figuring a loss: lesser of FMV or adjusted basis at conversion | 300,000 | (26,000) | 274,000 |\n\nThen compare the price with each:\n\n- Above $354,000: a gain, measured from $354,000.\n- Below $274,000: a loss, measured from $274,000.\n- Between the two: neither gain nor loss.\n\nRowan sold for $290,000, between $274,000 and $354,000, so he reports the sale with neither gain nor loss. The draft measured the loss from original cost and overstated it. The reviewer needs the value at conversion, usually from an appraisal in the client's file.\n\nThe answer is $0. See [Mixed-Use and Converted Property](/tcp/property-transactions/how-to-review-asset-disposition-schedules#mixed-use-and-converted-property).",
+      "text": "A drop in a home's value while you live in it is a nondeductible personal loss. So a converted property has two bases, to stop that loss from becoming a rental deduction.\n\n| Purpose | Starting basis | Depreciation | Basis at sale |\n|---|---:|---:|---:|\n| Figuring a gain: adjusted basis | $380,000 | (26,000) | $354,000 |\n| Figuring a loss: lesser of FMV or adjusted basis at conversion | 300,000 | (26,000) | 274,000 |\n\nA price above $354,000 gives a gain from that figure. A price below $274,000 gives a loss from that figure. Between them, there is neither. Rowan sold for $290,000, so the answer is $0. See [Mixed-Use and Converted Property](/tcp/property-transactions/how-to-review-asset-disposition-schedules#mixed-use-and-converted-property).",
       "followups": [
         "What if the house was worth more than cost at conversion?",
         "How does this rule differ from the gift dual basis rule?",
         "Why does the depreciation come off both bases?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00736.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00736.mcq-explain-choices": 1,
-    "MCQ-TCP-00736.mcq-concept": 1,
+    "MCQ-TCP-00736.mcq-concept": 2,
     "MCQ-TCP-00736.mcq-steps": 1
   }
 }

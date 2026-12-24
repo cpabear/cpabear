@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00020.mcq-concept.v1",
+      "id": "MCQ-TCP-00020.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how §7872 recasts a below-market loan from a corporation to its shareholder.\n\nThe idea: a loan at less than market interest gives the borrower something of value, the use of money at a discount. Section 7872 makes that visible. It treats the lender as charging interest at the applicable federal rate (AFR), and treats the forgone interest as moving from the lender to the borrower and then back as interest. What the first transfer is called depends on why the lender gave the benefit.\n\n| Loan | Deemed transfer to borrower | Lender reports | Borrower reports |\n|---|---|---|---|\n| Employer to employee | Compensation | Interest income, plus a deduction for the compensation | Compensation income, plus deemed interest paid |\n| Corporation to shareholder | Dividend, to the extent of E&P | Interest income, with no deduction for the dividend | Dividend income, plus deemed interest paid |\n\nThe borrower's deemed interest is deductible only if it qualifies, as investment or home mortgage interest.\n\nBear Co.'s forgone interest is 4% × $200,000 = $8,000. Because Alex is a shareholder, Bear Co. reports $8,000 of interest income with no offsetting deduction. Alex reports an $8,000 dividend, and the deemed interest on a loan used for a personal boat is nondeductible personal interest. Both amounts rise by $8,000, which is why the answer is $8,000; $8,000. See [Imputed Interest on Below-Market Loans](/tcp/individual-compliance-and-tax-planning/#imputed-interest-on-below-market-loans).",
+      "text": "A below-market loan gives the borrower the use of money at a discount. Section 7872 treats the lender as charging the applicable federal rate (AFR). The forgone interest moves to the borrower and then back as interest.\n\nThe name of the first transfer depends on the relationship:\n\n| Loan | Deemed transfer | Lender's offsetting deduction? |\n|---|---|---|\n| Employer to employee | Compensation | Yes |\n| Corporation to shareholder | Dividend, to the extent of earnings and profits | No |\n\nThe borrower can deduct the deemed interest only if it qualifies, such as investment or home mortgage interest. Alex's boat does not.\n\nSee [Imputed Interest on Below-Market Loans](/tcp/individual-compliance-and-tax-planning/#imputed-interest-on-below-market-loans).",
       "followups": [
         "What if Alex had used the loan to buy his home?",
         "Why can't Bear Co. deduct the deemed dividend?",
         "What if Bear Co. had charged 2% interest instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00020.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00020.mcq-explain-choices": 1,
-    "MCQ-TCP-00020.mcq-concept": 1,
+    "MCQ-TCP-00020.mcq-concept": 2,
     "MCQ-TCP-00020.mcq-steps": 1
   }
 }

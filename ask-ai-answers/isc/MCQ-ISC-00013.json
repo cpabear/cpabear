@@ -3,33 +3,33 @@
   "hash": "6d1680a622f6",
   "answers": [
     {
-      "id": "MCQ-ISC-00013.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00013.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is IaaS; Grizzly. Grizzly rents only infrastructure and installs everything above it, which is infrastructure as a service, and under IaaS the operating system Grizzly installed is Grizzly's to patch.\n\n**IaaS; Grizzly.** This is the answer. The provider supplies virtual servers, storage, and networking. Grizzly installs its own operating system, database software, and general ledger application, and decides who may sign in. Under IaaS the provider's responsibility stops at the virtualization layer, so the operating system, and its patching, belong to Grizzly.\n\n**IaaS; the provider.** The model is right, but the patching duty is reversed. Under IaaS the provider secures the facilities, hardware, and virtualization layer. An operating system the customer installed sits above that line, so the provider is not the one to patch it.\n\n**PaaS; Grizzly.** Under PaaS the provider supplies the operating system and middleware as part of the platform. Grizzly brought its own operating system and database software, so this is not PaaS. The pair also contradicts itself: under PaaS, the provider, not Grizzly, would patch the operating system.\n\n**PaaS; the provider.** This pair is consistent, since the provider does patch the operating system under PaaS. But the model is wrong: Grizzly installing its own operating system and database software marks the arrangement as IaaS.\n\nGrizzly deciding which employees may sign in is true under every service model, so it does not help identify the model. Identity and access management always stays with the customer.",
+      "text": "The answer is IaaS; Grizzly. Grizzly rents only infrastructure and installs everything above it, which is infrastructure as a service (IaaS). The operating system it installed is its own to patch.\n\n**IaaS; Grizzly.** This is the answer. The provider supplies virtual servers, storage, and networking, and its duties stop at the virtualization layer. The operating system sits above that line, so Grizzly patches it.\n\n**IaaS; the provider.** The model is right, but the patching duty is not. The provider does not patch an operating system the customer installed.\n\n**PaaS; Grizzly.** Under platform as a service (PaaS), the provider supplies the operating system and patches it. Grizzly installed its own operating system, so this is not PaaS.\n\n**PaaS; the provider.** The provider does patch under PaaS, but the model is wrong. Grizzly installs its own operating system and database software.",
       "followups": [
         "Who patches the database software Grizzly installed?",
         "Would Grizzly patch anything under SaaS?",
         "What does security of the cloud cover under IaaS?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00013.mcq-concept.v1",
+      "id": "MCQ-ISC-00013.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests two linked skills: identifying the service model from the facts, then reading the shared responsibility model for that service model.\n\nThe shared responsibility model divides control duties between the provider and the customer. In the chapter's shorthand, the provider is responsible for security of the cloud (facilities, hardware, and the virtualization layer), and the customer for security in the cloud (its data, its users' access, and how it configures the services it uses). Where the line falls depends on the model:\n\n| Responsibility | IaaS | PaaS | SaaS |\n|---|---|---|---|\n| Physical security of data centers | Provider | Provider | Provider |\n| Physical network and virtualization layer | Provider | Provider | Provider |\n| Operating system patching | Customer | Provider | Provider |\n| Application security | Customer | Customer | Provider |\n| Data classification and protection | Customer | Customer | Customer |\n| Identity and access management | Customer | Customer | Customer |\n\nStep one, the model: Grizzly rents virtual servers, storage, and networking and installs its own operating system, database software, and application. Renting infrastructure and installing everything above it is IaaS.\n\nStep two, the duty: under IaaS, operating system patching sits on the customer's side of the line, because the provider's duties end at the virtualization layer.\n\nSo the answer is IaaS; Grizzly. The operating system row is where IaaS and PaaS part ways, which makes it the row to know cold. See [The Shared Responsibility Model](/isc/information-systems/it-infrastructure#the-shared-responsibility-model).",
+      "text": "First identify the service model, then see where it splits the duties. The provider handles security of the cloud: facilities, hardware, and virtualization. The customer handles security in the cloud: its data, users' access, and configuration.\n\n| Responsibility | IaaS | PaaS | SaaS |\n|---|---|---|---|\n| Physical security of data centers | Provider | Provider | Provider |\n| Physical network and virtualization layer | Provider | Provider | Provider |\n| Operating system patching | Customer | Provider | Provider |\n| Application security | Customer | Customer | Provider |\n| Data classification and protection | Customer | Customer | Customer |\n| Identity and access management | Customer | Customer | Customer |\n\nGrizzly rents virtual servers and installs its own software, so this is IaaS. Under IaaS, operating system patching falls to the customer. That row is where IaaS and PaaS differ. See [The Shared Responsibility Model](/isc/information-systems/it-infrastructure#the-shared-responsibility-model).",
       "followups": [
         "What are complementary user entity controls?",
         "How does Grizzly get assurance over the provider's layers?",
         "Which duties never move to the provider?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00013.mcq-explain-choices": 1,
-    "MCQ-ISC-00013.mcq-concept": 1,
+    "MCQ-ISC-00013.mcq-explain-choices": 2,
+    "MCQ-ISC-00013.mcq-concept": 2,
     "MCQ-ISC-00013.mcq-remember": 1
   }
 }

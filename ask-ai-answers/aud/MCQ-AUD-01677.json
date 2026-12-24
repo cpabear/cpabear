@@ -3,32 +3,32 @@
   "hash": "32068474e3d3",
   "answers": [
     {
-      "id": "MCQ-AUD-01677.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01677.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is March 5, Year 3; December 31, Year 2. Grizzly's management and its auditor measure from different starting points: management from the issuance date under ASC 205-40, and an issuer's auditor from the balance sheet date under AS 2415.\n\n**December 31, Year 2; December 31, Year 2.** The second date is right, but the first applies the auditor's limit to management. ASC 205-40 sets management's period at one year after the date the statements are issued, and it applies to an issuer's management as much as to any other.\n\n**December 31, Year 2; March 5, Year 3.** This reverses the two. Management uses the GAAP period, measured from the issuance date of March 5, Year 2. The auditor of an issuer uses the AS 2415 period, measured from the date of the financial statements, December 31, Year 1.\n\n**March 5, Year 3; December 31, Year 2.** This is the answer. Management looks ahead one year after the statements are issued, to March 5, Year 3. AS 2415 has the auditor look ahead a reasonable period, not to exceed one year beyond the date of the financial statements being audited, so at most to December 31, Year 2.\n\n**March 5, Year 3; March 5, Year 3.** The first date is right, but this applies the GAAP period to the auditor as well. That would be the auditor's period for a nonissuer under AU-C 570, which follows the framework's period. Grizzly is an issuer, so its auditor follows AS 2415.\n\nNeither period runs from the report date of February 25, Year 2. The auditor still evaluates whether management's disclosures, which follow the GAAP period, are adequate.",
+      "text": "The answer is March 5, Year 3; December 31, Year 2. Management measures from issuance under ASC 205-40. An issuer's auditor measures from the balance sheet date under AS 2415.\n\n**December 31, Year 2; December 31, Year 2.** The second date is right, but management's period runs from issuance, for issuers too.\n\n**December 31, Year 2; March 5, Year 3.** This gives each party the other's date. Management runs from the March 5 issuance, and the auditor from the December 31 statement date.\n\n**March 5, Year 3; December 31, Year 2.** This is the answer. Management looks one year past issuance. The auditor looks at most one year past the statement date.\n\n**March 5, Year 3; March 5, Year 3.** This applies the GAAP period to the auditor, as for a nonissuer under AU-C 570.",
       "followups": [
         "Why does an issuer's management still use the GAAP period?",
         "What if Grizzly issued its statements on April 15, Year 2?",
         "Does the auditor review disclosures beyond December 31, Year 2?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01677.mcq-concept.v2",
+      "id": "MCQ-AUD-01677.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests the look-ahead period, the stretch of future time over which going concern is judged, and the fact that it differs between management and an issuer's auditor.\n\n**The idea.** Substantial doubt is about whether the entity can pay its obligations as they come due within a future window. The standard setters start that window at different dates: some at the date the statements are issued, others at the balance sheet date.\n\n**The rule.**\n\n| Who or what | Look-ahead period |\n|---|---|\n| Management under U.S. GAAP (ASC 205-40) | One year after the date the statements are issued (or available to be issued) |\n| Nonissuer's auditor (AU-C 570) | The framework's period; under U.S. GAAP, the same as management's |\n| Issuer's auditor (AS 2415) | A reasonable period, not to exceed one year beyond the date of the financial statements |\n| Governmental entity (GASB) | Twelve months beyond the financial statement date, plus information already known shortly after |\n\nManagement of an issuer still applies the GAAP period in its own evaluation and disclosures, and the auditor evaluates whether those disclosures are adequate.\n\n**Applied here.** Grizzly's statements are dated December 31, Year 1, and issued March 5, Year 2. Management's evaluation runs to March 5, Year 3. The auditor's evaluation under AS 2415 runs at most to December 31, Year 2. The report date, February 25, Year 2, starts neither period.\n\nSee [The Look-Ahead Period](/aud/completing-the-audit-and-reporting/going-concern#the-look-ahead-period).",
+      "text": "Substantial doubt asks whether the entity can pay obligations as they come due within a future window, and standards start that window at different dates.\n\n- **Management (ASC 205-40):** one year after issuance or availability.\n- **Nonissuer's auditor (AU-C 570):** the framework's period, so the same under U.S. GAAP.\n- **Issuer's auditor (AS 2415):** at most one year beyond the statement date.\n\nAn issuer's management still uses the GAAP period, and the auditor evaluates whether those disclosures are adequate.\n\nSo Grizzly's management looks to March 5, Year 3, and its auditor at most to December 31, Year 2. The February 25 report date starts neither period.\n\nSee [The Look-Ahead Period](/aud/completing-the-audit-and-reporting/going-concern#the-look-ahead-period).",
       "followups": [
         "What period would apply if Grizzly were a nonissuer?",
         "How does the GASB measure a city's look-ahead period?",
         "Does the report date ever start the look-ahead period?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01677.mcq-explain-choices": 2,
-    "MCQ-AUD-01677.mcq-concept": 2
+    "MCQ-AUD-01677.mcq-explain-choices": 3,
+    "MCQ-AUD-01677.mcq-concept": 3
   }
 }

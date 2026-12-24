@@ -3,33 +3,33 @@
   "hash": "a8122a80e01f",
   "answers": [
     {
-      "id": "MCQ-BAR-00242.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00242.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that it creates value on average but has a 30% chance of a large loss. The expected NPV, 0.30 × (-$120,000) + 0.50 × $60,000 + 0.20 × $230,000 = -$36,000 + $30,000 + $46,000 = $40,000, is positive, but it is an average of very different outcomes.\n\n**It will create $40,000 of value.** An expected value is a probability-weighted average, not an outcome. The product line will turn out something like one of the three scenarios, -$120,000, $60,000, or $230,000, and none of them is $40,000.\n\n**It should be rejected because one scenario is negative.** One bad scenario does not make a project unacceptable. Bear Co.'s automation in the chapter also has a negative worst case, yet its positive expected NPV supports going ahead, with the downside stated plainly. The downside is a risk for management to weigh, not an automatic reason to reject.\n\n**It creates value on average but has a 30% chance of a large loss.** This is the answer. It states both halves of what the analysis shows: the positive expected NPV, and the 30% chance of losing about $120,000 in present value. Whether Sun Bear can accept that risk is a judgment the numbers inform but do not make.\n\n**Its base-case NPV of $60,000 is the best single estimate.** The base case is the most likely single scenario, but it ignores the other two. The expected value weights all three, and here the worst case (30%) is more likely than the best case (20%).",
+      "text": "The answer is that it creates value on average but has a 30% chance of a large loss. The expected NPV of $40,000 is positive, yet the outcomes are very different from each other.\n\n**It will create $40,000 of value.** An expected value is a weighted average. None of the three scenarios actually produces $40,000.\n\n**It should be rejected because one scenario is negative.** A possible loss is a risk for management to weigh. It does not by itself rule out a project.\n\n**It creates value on average but has a 30% chance of a large loss.** This is the answer. It reports the positive average and the $120,000 downside.\n\n**Its base-case NPV of $60,000 is the best single estimate.** This ignores the other two scenarios and their probabilities.",
       "followups": [
         "How would I measure how risky this product line is?",
         "Can the scenario probabilities themselves be wrong?",
         "When might management reject a positive expected NPV?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00242.mcq-concept.v1",
+      "id": "MCQ-BAR-00242.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how to read an expected value, not just compute one.\n\nThe idea: an expected NPV combines the scenarios into one number by weighting each by its probability. It is the average result if the same decision could be made many times. But Sun Bear makes this decision once, and it will get one outcome, something like one of the three scenarios.\n\nThe rule: expected NPV = the sum of probability × NPV across the scenarios.\n\n| Scenario | Probability | NPV | Probability × NPV |\n|---|---:|---:|---:|\n| Worst | 30% | ($120,000) | ($36,000) |\n| Base | 50% | 60,000 | 30,000 |\n| Best | 20% | 230,000 | 46,000 |\n| Expected NPV | | | $40,000 |\n\nA sound reading states two things. The positive expected NPV says the product line creates value on average. The spread says how much risk sits behind that average: a 30% chance of losing about $120,000 in present value. The wrong readings each keep only one piece: treating $40,000 as a forecast, rejecting the project because one scenario is negative, or falling back on the base case, which ignores the other two.\n\nAs the chapter says of Bear Co., whether the company can accept the downside is a judgment the numbers inform but do not make, and the probabilities are estimates too. That is why the answer is that the product line creates value on average but has a 30% chance of a large loss. See [Probability-Weighted Expected Value](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#probability-weighted-expected-value).",
+      "text": "Expected NPV is the sum of probability × NPV across scenarios. It is the average if the decision were made many times. Sun Bear makes it once and gets one outcome.\n\nSo a sound reading states two things: the $40,000 average is positive, and there is a 30% chance of losing about $120,000. Whether to accept that downside is a judgment, and the probabilities are themselves estimates.\n\nSee [Probability-Weighted Expected Value](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#probability-weighted-expected-value).",
       "followups": [
         "How does a standard deviation add to the expected value?",
         "How reliable are the scenario probabilities?",
         "Would a Monte Carlo simulation tell Sun Bear more?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00242.mcq-explain-choices": 1,
-    "MCQ-BAR-00242.mcq-concept": 1,
+    "MCQ-BAR-00242.mcq-explain-choices": 2,
+    "MCQ-BAR-00242.mcq-concept": 2,
     "MCQ-BAR-00242.mcq-remember": 1
   }
 }

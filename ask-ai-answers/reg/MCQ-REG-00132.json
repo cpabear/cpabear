@@ -3,33 +3,33 @@
   "hash": "f519c675d5e6",
   "answers": [
     {
-      "id": "MCQ-REG-00132.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00132.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that Cub remains liable to Polar, because Polar never agreed to release Cub. Cub was free to delegate the painting, but delegating a duty does not end the delegating party's own obligation. Only a novation would.\n\n**Cub could not delegate the job, because Polar never consented to the delegation.** Duties can be delegated without the other party's consent unless the contract prohibits it or the work requires personal skill. The contract says nothing about delegation, and painting an office interior is routine work, so the delegation was proper.\n\n**Cub is not liable, because Polar let Grizzly do the work without objecting.** Allowing the delegate to perform is not a novation. A novation requires Polar to agree to substitute Grizzly and release Cub. Letting Grizzly's crew in the door accepts the performance, not a release.\n\n**Cub remains liable to Polar, because Polar never agreed to release Cub.** This is the answer. A party that delegates its duties stays liable if the delegate fails to perform properly. Grizzly's work is defective, so Cub is liable to Polar for the $5,000 cost of fixing it.\n\n**Cub is not liable, because it chose a delegate as qualified as Cub itself.** A delegate's qualifications bear on whether a duty may be delegated at all. They do not release the delegating party when the delegate's work turns out defective.",
+      "text": "The answer is that Cub remains liable to Polar, because Polar never agreed to release Cub. Delegating a duty does not end the delegator's own obligation; only a novation does.\n\n**Cub could not delegate the job, because Polar never consented to the delegation.** Consent is needed only if the contract forbids delegation or the work needs personal skill. Painting offices does not.\n\n**Cub is not liable, because Polar let Grizzly do the work without objecting.** Accepting the work is not agreeing to release Cub.\n\n**Cub remains liable to Polar, because Polar never agreed to release Cub.** This is the answer. Grizzly's work is defective, so Cub owes the $5,000 to fix it.\n\n**Cub is not liable, because it chose a delegate as qualified as Cub itself.** Qualifications affect whether delegation is allowed, not Cub's liability for bad work.",
       "followups": [
         "Which duties can't be delegated?",
         "How would Polar agree to a novation?",
         "Can Cub assign its right to the $20,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00132.mcq-concept.v1",
+      "id": "MCQ-REG-00132.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the difference between handing off a duty and getting out of it.\n\nA delegation transfers contract duties to a third party. It needs no consent from the other party unless the contract prohibits it or the duty requires personal skill. But delegating does not end the delegating party's own obligation: if the delegate fails to perform, the delegating party is liable. The only way out is a novation, in which all parties agree to substitute the new party and release the original one.\n\n| | Delegation | Novation |\n|---|---|---|\n| Who must agree | The delegating party and the delegate | All parties, including the one owed the performance |\n| Original party's liability | Continues | Released |\n| New party's role | Performs the duty | Replaces the original party |\n\nCub's delegation was proper: the contract was silent, and office painting takes no special personal skill. Polar was told and let Grizzly's crew work, but it never agreed to release Cub and accept Grizzly in its place, so there was no novation. When Grizzly's work proved defective, Cub's original duty to paint the offices was still in force, and Cub is liable to Polar for the $5,000 cost of fixing it. See [Assignment and Delegation](/reg/business-law/contracts#assignment-and-delegation).",
+      "text": "**Delegation** passes a duty to a third party. It needs no consent unless the contract forbids it or the duty requires personal skill. The delegator stays liable if the delegate fails to perform. The way out is a **novation**: all parties agree to swap in the new party and release the original one.\n\nCub's delegation was proper, but Polar only let Grizzly's crew work and never agreed to release Cub. So Cub is liable for the defects.\n\nSee [Assignment and Delegation](/reg/business-law/contracts#assignment-and-delegation).",
       "followups": [
         "How does an assignment differ from a delegation?",
         "What if the contract had prohibited delegation?",
         "What if the job required Cub's own artistic skill?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00132.mcq-explain-choices": 1,
-    "MCQ-REG-00132.mcq-concept": 1,
+    "MCQ-REG-00132.mcq-explain-choices": 2,
+    "MCQ-REG-00132.mcq-concept": 2,
     "MCQ-REG-00132.mcq-remember": 1
   }
 }

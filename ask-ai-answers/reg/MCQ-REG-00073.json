@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00073.mcq-concept.v1",
+      "id": "MCQ-REG-00073.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the Tax Court's small tax case procedure and what a taxpayer gives up by electing it.\n\nIn plain English, the small tax case procedure is the Tax Court's simpler track for smaller disputes. It is informal, but the decision is the end of the road.\n\nThe rule: for disputes of **$50,000 or less for a year**, the taxpayer may elect the small tax case procedure. Its decisions **cannot be appealed**, and the summary opinions it produces are **not precedent** for any other case.\n\n| | Regular Tax Court case | Small tax case |\n|---|---|---|\n| Who may use it | Any taxpayer with a notice of deficiency | Disputes of $50,000 or less for a year |\n| Appeal | To the U.S. Court of Appeals for the taxpayer's circuit | None |\n| Precedent | Regular and memorandum opinions may be cited | Summary opinions are not precedent |\n\nTaylor's $35,000 dispute qualified, and she elected the procedure. When the Tax Court ruled against her, there was nowhere to go. A district court is a trial court, not an appellate one, and the Federal Circuit hears appeals from the Court of Federal Claims. See [Trial Courts](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#trial-courts).",
+      "text": "The **small tax case procedure** is the Tax Court's simpler, informal track for disputes of **$50,000 or less for a year**. The taxpayer elects it. The price of the simplicity is that the decision **cannot be appealed** and is **not precedent**.\n\nA regular Tax Court decision, by contrast, can be appealed to the taxpayer's circuit. Taylor elected the small case track, so her loss is final. See [Trial Courts](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#trial-courts).",
       "followups": [
         "Does the Tax Court require paying the tax first?",
         "Where do Court of Federal Claims appeals go?",
         "Can a Tax Court case be tried to a jury?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-REG-00073.mcq-explain-choices": 1,
-    "MCQ-REG-00073.mcq-concept": 1,
+    "MCQ-REG-00073.mcq-concept": 2,
     "MCQ-REG-00073.mcq-remember": 1
   }
 }

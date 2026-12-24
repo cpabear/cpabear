@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00187.mcq-concept.v1",
+      "id": "MCQ-TCP-00187.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the after-tax comparison of a traditional (pretax) and a Roth contribution, the core of a retirement plan comparison schedule.\n\nIn plain English, both accounts get one tax break, at opposite ends. The traditional account skips tax going in and pays it coming out; the Roth pays tax going in and skips it coming out. Growth multiplies whatever is invested either way, so the real question is which rate is lower: today's or the one at withdrawal.\n\nThe chapter's rule: if the rate at withdrawal will be **lower** than today's, the pretax account wins; if **higher**, the Roth wins; if the **same**, they come out equal.\n\n| Item | Traditional 401(k) | Roth 401(k) |\n|---|---:|---:|\n| Salary used | $10,000 | $10,000 |\n| Tax paid now (22%) | $0 | $2,200 |\n| Amount invested | $10,000 | $7,800 |\n| Value at withdrawal (× 2.5) | $25,000 | $19,500 |\n| Tax at withdrawal (32%) | $8,000 | $0 |\n| After-tax amount | $17,000 | $19,500 |\n\nThe question asks only for the traditional column: $17,000. The comparison shows the rule at work. Riley would deduct at 22% and pay 32% later, so the Roth comes out $2,500 ahead. See [Preparing a Retirement Plan Comparison Schedule](/tcp/personal-financial-planning/#preparing-a-retirement-plan-comparison-schedule).",
+      "text": "A traditional 401(k) and a Roth 401(k) each give one tax break, at opposite ends. The traditional account skips tax going in and taxes withdrawals. The Roth taxes the contribution going in and skips tax coming out.\n\nGrowth multiplies either amount the same way, so compare the rates:\n\n- Lower rate at withdrawal than today: traditional wins.\n- Higher rate at withdrawal: Roth wins.\n- Same rate: they tie.\n\nRiley's traditional account invests the full salary, then taxes the whole withdrawal at the retirement rate. Since that rate is higher, the Roth would come out ahead.\n\nSee [Preparing a Retirement Plan Comparison Schedule](/tcp/personal-financial-planning/#preparing-a-retirement-plan-comparison-schedule).",
       "followups": [
         "Why doesn't the growth rate change which account wins?",
         "What other rows belong in a comparison schedule?",
         "How does a Roth give tax diversification?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00187.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00187.mcq-explain-choices": 1,
-    "MCQ-TCP-00187.mcq-concept": 1,
+    "MCQ-TCP-00187.mcq-concept": 2,
     "MCQ-TCP-00187.mcq-steps": 1
   }
 }

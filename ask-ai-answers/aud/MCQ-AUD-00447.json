@@ -3,33 +3,33 @@
   "hash": "357d9cbc66c3",
   "answers": [
     {
-      "id": "MCQ-AUD-00447.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00447.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Test whether the listing is accurate and complete.\" Before using information produced by the entity, the auditor obtains evidence about its accuracy and completeness and evaluates whether it is precise and detailed enough for the procedure.\n\n**Test whether the listing is accurate and complete.** This is the answer. The auditor might test the report's logic or agree its $4,800,000 total to the general ledger. Because the listing will also support the allowance, the auditor considers whether its aging categories are fine enough for that purpose. Only then can it rely on the listing to select confirmations or evaluate the allowance.\n\n**Accept it, since the ERP system rather than a person produced it.** Information is not reliable just because software produced it. A report can leave out customers or misstate amounts if its logic or the underlying data are wrong, and the controller set up the report request, so the parameters themselves could be off.\n\n**Have the controller sign it as complete and accurate.** A signature adds management's word, not evidence. The person who requested the report vouching for it is not a test of it.\n\n**Send confirmation requests to every customer on it.** Confirmations give evidence about the balances that appear on the listing. A customer missing from the listing would never get a request, so confirming every line cannot show the listing is complete, and confirming every balance is not required anyway.\n\nThe two planned uses, selecting confirmations and evaluating the allowance, are why the listing matters so much: if it is wrong, both procedures inherit the error.",
+      "text": "The answer is \"Test whether the listing is accurate and complete.\" The auditor does this before using any report the entity produced, and checks that it is detailed enough for the purpose.\n\n**Test whether the listing is accurate and complete.** This is the answer. For example, the auditor could test the report's logic or agree the $4,800,000 total to the general ledger. Aging categories must also suit the allowance.\n\n**Accept it, since the ERP system rather than a person produced it.** Software output is not reliable just because software made it. Wrong logic, data, or report settings can omit or misstate balances.\n\n**Have the controller sign it as complete and accurate.** A signature only adds management's word. It does not test whether the listing is right.\n\n**Send confirmation requests to every customer on it.** Confirmations only test listed balances. A customer left off the list would never get a request.",
       "followups": [
         "How does agreeing the total to the ledger test completeness?",
         "What does \"precise and detailed enough\" mean for an aging?",
         "Do issuer audits under AS 1105 require the same testing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00447.mcq-concept.v1",
+      "id": "MCQ-AUD-00447.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the auditor's duty before using **information produced by the entity**, one of the most common sources of audit evidence.\n\nThe idea: a report the client hands over is only as good as the data and logic behind it. If the auditor selects confirmations from an aged listing that leaves out customers, or evaluates an allowance from an aging that puts balances in the wrong buckets, every conclusion built on it is wrong. So the auditor tests the report first.\n\nThe rule has two parts. Before using an entity-prepared report, the auditor:\n\n1. Obtains evidence about its **accuracy and completeness**, for example by testing the report's logic or agreeing its totals to the general ledger.\n2. Evaluates whether it is **precise and detailed enough** for the auditor's purpose.\n\nAS 1105 contains the same requirement for issuer audits.\n\nApplied to Grizzly, the auditor would test how the ERP system builds the listing and agree the $4,800,000 total to the receivables balance in the general ledger. It would also consider whether the aging categories are fine enough to support the allowance for credit losses. Neither the fact that software produced the report nor a signature from the controller replaces that work, and confirmations test only the balances that are listed.\n\nSo the auditor must test whether the listing is accurate and complete. See [Sources of Audit Evidence](/aud/audit-evidence-and-procedures/audit-evidence#sources-of-audit-evidence).",
+      "text": "A report the client hands over is only as good as its data and logic. If the listing leaves out customers or puts balances in the wrong aging buckets, the confirmations and allowance work built on it are wrong.\n\nSo before using an entity-prepared report, the auditor:\n\n1. gets evidence that it is **accurate and complete**, such as by testing the report logic or agreeing totals to the general ledger, and\n2. checks that it is **precise and detailed enough** for the purpose.\n\nAS 1105 sets the same requirement for issuers. Neither the software nor the controller's signature replaces this work. See [Sources of Audit Evidence](/aud/audit-evidence-and-procedures/audit-evidence#sources-of-audit-evidence).",
       "followups": [
         "What other sources of audit evidence does the blueprint list?",
         "How is a management's specialist's report evaluated instead?",
         "Why can't confirmations prove the listing is complete?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00447.mcq-explain-choices": 1,
-    "MCQ-AUD-00447.mcq-concept": 1,
+    "MCQ-AUD-00447.mcq-explain-choices": 2,
+    "MCQ-AUD-00447.mcq-concept": 2,
     "MCQ-AUD-00447.mcq-remember": 1
   }
 }

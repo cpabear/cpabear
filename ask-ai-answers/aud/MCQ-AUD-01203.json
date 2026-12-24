@@ -3,33 +3,33 @@
   "hash": "f646d6c14a35",
   "answers": [
     {
-      "id": "MCQ-AUD-01203.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01203.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to issue the report, describing the scope of testing and its results. Every GAGAS financial audit includes a report on internal control over financial reporting and on compliance, and it is issued even when the testing finds nothing to report.\n\n**Omit the report, because it is required only when there are findings.** The report is part of every GAGAS financial audit. When there are no findings, the report says so: it states that no material weaknesses or reportable noncompliance were identified. Readers learn as much from \"nothing found\" as from a list of findings, provided they know what was tested.\n\n**Issue the report, describing the scope of testing and its results.** This is the answer. The report describes the scope of the auditor's testing of internal control and compliance, states that the testing was not designed to provide an opinion on either, and reports what it found, which here is nothing that must be reported.\n\n**Issue the report with unmodified opinions on internal control and compliance.** The report gives no opinion on internal control or on compliance. The tests were performed as part of the financial statement audit, not to support separate opinions, and the report says so.\n\n**Omit the report, because Bear City is below the single audit threshold.** The single audit threshold, $1,000,000 of federal awards expended, decides whether a compliance audit of major federal programs is needed. It has nothing to do with the GAGAS report. Bear City's $600,000 of federal expenditures means no single audit, but the GAGAS report still comes with the GAGAS financial audit.",
+      "text": "The answer is to issue the report, describing the scope of testing and its results. Every GAGAS financial audit includes a report on internal control over financial reporting and on compliance, even when there is nothing to report.\n\n**Omit the report, because it is required only when there are findings.** With no findings, the report says no material weaknesses or reportable noncompliance were identified.\n\n**Issue the report, describing the scope of testing and its results.** This is the answer. The report also states that the testing did not provide an opinion on internal control or compliance.\n\n**Issue the report with unmodified opinions on internal control and compliance.** The report gives no opinion on either. The testing was part of the financial statement audit only.\n\n**Omit the report, because Bear City is below the single audit threshold.** The $1,000,000 threshold decides only whether a single audit is needed. The GAGAS report comes with every GAGAS financial audit.",
       "followups": [
         "What would the report include if there were a significant deficiency?",
         "Does the opinion on the statements mention this report?",
         "What changes if Bear City expended $1,200,000 of federal awards?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01203.mcq-concept.v1",
+      "id": "MCQ-AUD-01203.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the extra report that defines a GAGAS financial audit. Taxpayers and grantors care whether public money is controlled and spent as the rules require, so GAGAS has the auditor report on internal control and compliance alongside the opinion on the financial statements.\n\nBesides the opinion, the auditor reports on **internal control over financial reporting** and on **compliance with provisions of laws, regulations, contracts, and grant agreements**, usually in one separate report. The report:\n\n- Describes the scope of the testing of internal control and compliance\n- States that the testing did not provide an opinion on internal control or compliance\n- Reports significant deficiencies and material weaknesses\n- Reports identified or suspected fraud and noncompliance material to the financial statements\n- Includes the views of responsible officials on the findings\n\nTwo points are tested often. The report is issued **even when nothing is found**, and it gives **no opinion**. When the report is separate, the opinion on the financial statements refers to it and states that it is an integral part of a GAGAS audit.\n\nThe single audit is a separate layer. It applies when a non-federal entity expends $1,000,000 or more of federal awards, and it adds a compliance audit of major programs. Bear City's $600,000 is below that threshold, so there is no single audit, but the GAGAS report is still required, describing the scope of testing and stating that nothing reportable was found. See [Additional Reporting in a GAGAS Financial Audit](/aud/attestation-and-review-engagements/governmental-auditing#additional-reporting-in-a-gagas-financial-audit).",
+      "text": "Public money should be controlled and spent as the rules require. So besides the opinion on the financial statements, a GAGAS auditor reports on **internal control over financial reporting** and on **compliance** with laws, regulations, contracts, and grant agreements.\n\nThe report describes the scope of the testing and states that it did not provide an opinion on either. It includes any significant deficiencies, material weaknesses, material fraud or noncompliance, and the officials' views on them. It is issued **even when nothing is found**.\n\nThe single audit is a separate layer, triggered by expending $1,000,000 or more of federal awards. Bear City's $600,000 is below that, but the GAGAS report is still required. See [Additional Reporting in a GAGAS Financial Audit](/aud/attestation-and-review-engagements/governmental-auditing#additional-reporting-in-a-gagas-financial-audit).",
       "followups": [
         "How are less-than-material noncompliance matters communicated?",
         "What are the four elements of a finding?",
         "What reports does a single audit add?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01203.mcq-explain-choices": 1,
-    "MCQ-AUD-01203.mcq-concept": 1,
+    "MCQ-AUD-01203.mcq-explain-choices": 2,
+    "MCQ-AUD-01203.mcq-concept": 2,
     "MCQ-AUD-01203.mcq-remember": 1
   }
 }

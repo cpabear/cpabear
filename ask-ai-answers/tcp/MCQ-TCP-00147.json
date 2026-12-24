@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00147.mcq-concept.v1",
+      "id": "MCQ-TCP-00147.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how an installment sale releases suspended passive losses.\n\nIn plain English, a fully taxable sale of a whole interest to an unrelated buyer normally frees all the suspended losses at once, because the investment is over. An installment sale spreads the gain over the years the payments come in, so the release of the losses is spread the same way. Losses and gain come out in step.\n\nThe rule: on an installment sale of the entire interest to an unrelated party, suspended losses are released each year in proportion to the gain recognized that year, using the ratio of the year's recognized gain to the total gross profit.\n\n| Ellery, 2026 | Amount |\n|---|---:|\n| Gain recognized | $25,000 |\n| Gross profit | $100,000 |\n| Ratio | 25% |\n| Suspended losses | $60,000 |\n| Released: 25% × $60,000 | $15,000 |\n| Still suspended | $45,000 |\n\nThe other $45,000 is released in later years as the payments bring in the remaining $75,000 of gain. Released losses are then used like any released loss: first against passive income, including the gain on the sale, and the rest against any income. See [Disposition of a Passive Activity](/tcp/passive-activity-and-at-risk-loss-limitations/#disposition-of-a-passive-activity).",
+      "text": "A fully taxable sale of a whole interest to an unrelated buyer normally frees all suspended losses at once. An installment sale spreads the gain over the payment years, so the losses come out the same way.\n\nEach year, the share released is that year's recognized gain divided by the total gross profit. Released losses first offset passive income, including the sale gain, and then any income.\n\nEllery recognizes a quarter of the gross profit in 2026, so a quarter of the losses is released. See [Disposition of a Passive Activity](/tcp/passive-activity-and-at-risk-loss-limitations/#disposition-of-a-passive-activity).",
       "followups": [
         "How much is released over the four years in total?",
         "What if the buyer were Ellery's brother?",
         "How does death release suspended losses?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00147.mcq-steps.v1",
+      "id": "MCQ-TCP-00147.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Confirm a qualifying disposition.** Entire interest, unrelated buyer, reported on the installment method: the losses are released as the gain is recognized.\n2. **Compute the ratio.** Gain recognized in 2026 ÷ gross profit: $25,000 ÷ $100,000 = 25%.\n3. **Apply it to the suspended losses.** 25% × $60,000 = $15,000 released in 2026.\n4. **Carry the rest.** $60,000 - $15,000 = $45,000, released as the remaining $75,000 of gain is recognized.\n5. **Check the whole sale.** Over the four years the recognized gain adds up to the $100,000 gross profit, so the ratios add up to 100% and all $60,000 is released by the last payment.\n\nAnswer: $15,000.\n\nOn the exam, apply the ratio to the losses, not the gain. When the gross profit and the suspended losses differ, as here, a choice equal to the year's gain is the trap.",
+      "text": "1. **Confirm the sale qualifies.** It is the entire interest, to an unrelated buyer, on the installment method.\n2. **Find the ratio.** $25,000 ÷ $100,000 = 25% of the gross profit is recognized in 2026.\n3. **Apply it to the losses.** 25% × $60,000 = **$15,000** released.\n\nThe other $45,000 is released as the remaining gain is recognized.",
       "followups": [
         "How much is released if $50,000 of gain is recognized in 2027?",
         "Does the released $15,000 offset the $25,000 gain first?",
         "What if Ellery sold only half the interest?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-TCP-00147.mcq-explain-choices": 1,
-    "MCQ-TCP-00147.mcq-concept": 1,
-    "MCQ-TCP-00147.mcq-steps": 1
+    "MCQ-TCP-00147.mcq-concept": 2,
+    "MCQ-TCP-00147.mcq-steps": 2
   }
 }

@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00833.mcq-concept.v1",
+      "id": "MCQ-AUD-00833.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the look-ahead period, where the AICPA and the PCAOB start counting from different dates.\n\nSubstantial doubt is about whether the entity will be unable to meet its obligations as they become due within a set future period. Which period depends on the standards and the framework:\n\n| Framework or standard | Look-ahead period | With Grizzly's dates |\n|---|---|---|\n| Nonissuer under U.S. GAAP (AU-C 570, applying ASC 205-40) | One year after the date the statements are issued (or available to be issued) | March 10, Year 3 |\n| Issuer (AS 2415) | A reasonable period, not to exceed one year beyond the balance sheet date | December 31, Year 2, at most |\n| Governmental entity (GASB) | Twelve months beyond the financial statement date, plus information already known about conditions shortly after | Not applicable |\n\nNo standard counts from the auditor's report date. The report date matters for a different reason: it is the last date of evidence the auditor uses.\n\nOne wrinkle for issuers: management of an issuer still applies the GAAP period, one year after issuance, in its own evaluation and disclosures, and the auditor evaluates whether those disclosures are adequate. But the auditor's own look-ahead under AS 2415 stops at one year beyond the balance sheet date.\n\nGrizzly's balance sheet date is December 31, Year 1, so its auditor looks ahead through December 31, Year 2, at most. See [The Look-Ahead Period](/aud/completing-the-audit-and-reporting/going-concern#the-look-ahead-period).",
+      "text": "The AICPA and the PCAOB start the look-ahead period from different dates.\n\n- **Nonissuer under U.S. GAAP (AU-C 570):** one year after the statements are issued or available to be issued.\n- **Issuer (AS 2415):** a reasonable period, not to exceed one year beyond the balance sheet date.\n- **Governmental entity (GASB):** twelve months beyond the statement date, plus information already known about conditions shortly after.\n\nNo standard counts from the report date. It only marks the last date of evidence.\n\nAn issuer's management still uses the GAAP period for its own evaluation and disclosures. But the auditor's look-ahead stops at one year after the balance sheet date. So for Grizzly it extends, at most, through December 31, Year 2.\n\nSee [The Look-Ahead Period](/aud/completing-the-audit-and-reporting/going-concern#the-look-ahead-period).",
       "followups": [
         "How does the look-ahead period affect management's plans?",
         "How does a government's look-ahead period work?",
         "What does the auditor do if management's period is too short?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00833.mcq-explain-choices": 1,
-    "MCQ-AUD-00833.mcq-concept": 1,
+    "MCQ-AUD-00833.mcq-concept": 2,
     "MCQ-AUD-00833.mcq-remember": 1
   }
 }

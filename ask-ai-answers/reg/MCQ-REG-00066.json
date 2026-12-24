@@ -3,33 +3,33 @@
   "hash": "b42c68006188",
   "answers": [
     {
-      "id": "MCQ-REG-00066.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00066.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that she owes no penalty, but she owes interest from April 15 to October 1. Casey meets the conditions for presumed reasonable cause, which excuses the failure-to-pay penalty, but reasonable cause never excuses interest, which runs from the original due date until the tax is paid.\n\n**She owes neither a penalty nor interest, because she had reasonable cause.** This is half right. Reasonable cause excuses the penalty. But interest is not a penalty: it compensates the government for money it was owed and did not have, so reasonable cause does not excuse it.\n\n**She owes no penalty, but she owes interest from April 15 to October 1.** This is the answer. Casey paid 95% of her tax by April 15, at least the 90% required, and paid the $5,000 balance with a return filed within the extension. Reasonable cause is presumed, so no failure-to-pay penalty applies. Interest still runs on the $5,000 from April 15, the original due date, to October 1, when she paid.\n\n**She owes the failure-to-pay penalty and interest from April 15 to October 1.** This gets the interest right but misses the presumption. An individual with an automatic extension who paid at least 90% of the tax by the original due date, and the rest with a timely extended return, is presumed to have reasonable cause, so the penalty does not apply.\n\n**She owes no penalty and no interest, because she filed before the extended due date.** This treats the extension to file as an extension to pay. Filing by the extended due date avoids the failure-to-file penalty, but interest runs from the original due date, determined without regard to any extension.",
+      "text": "The answer is that she owes no penalty, but she owes interest from April 15 to October 1. Presumed reasonable cause excuses the penalty, but nothing about it excuses interest.\n\n**She owes neither a penalty nor interest, because she had reasonable cause.** Only the penalty is excused. Interest is not a penalty. It pays the government for the time it did not have the money.\n\n**She owes no penalty, but she owes interest from April 15 to October 1.** This is the answer. She paid 95% by April 15, above the 90% needed, and paid the rest with a timely extended return.\n\n**She owes the failure-to-pay penalty and interest from April 15 to October 1.** The interest is right, but the penalty is excused because she meets both conditions.\n\n**She owes no penalty and no interest, because she filed before the extended due date.** An extension to file is not an extension to pay. Interest runs from April 15.",
       "followups": [
         "What if Casey had paid only 85% by April 15?",
         "What rate does the IRS charge on underpayments?",
         "When can the IRS abate interest?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00066.mcq-concept.v1",
+      "id": "MCQ-REG-00066.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the difference between a penalty and interest, using the extension rules.\n\nIn plain English, a penalty punishes a failure, so a good excuse can wipe it out. Interest is the price of using money that belonged to someone else, so no excuse removes it: the government did not have the $5,000 Casey owed from April 15 to October 1, and interest pays it for that time.\n\nThe rules that apply:\n\n- **Extension to file, not to pay.** Form 4868 gives an individual 6 more months to file, but tax unpaid after the original due date draws interest and, ordinarily, the failure-to-pay penalty.\n- **The 90% presumption.** For an individual with an automatic extension, reasonable cause is presumed for the extension period if at least 90% of the tax was paid by the original due date and the balance is paid with a return filed by the extended due date.\n- **Interest.** It runs from the original due date, without regard to extensions, until the tax is paid. Reasonable cause does not excuse it, and the IRS may abate it only in narrow cases, such as an unreasonable IRS error or delay in a ministerial or managerial act.\n\n| Charge | Casey's result | Why |\n|---|---|---|\n| Failure-to-pay penalty | None | 95% paid by April 15, balance paid with a timely extended return |\n| Interest on $5,000 | April 15 to October 1 | Interest is not a penalty; reasonable cause does not excuse it |\n\nSee [Interest on Underpayments and Refunds](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#interest-on-underpayments-and-refunds).",
+      "text": "A **penalty** punishes a failure, so a good excuse can remove it. **Interest** is the charge for using money that belonged to the government, so reasonable cause does not remove it.\n\n- An extension gives more time to file, not to pay.\n- Reasonable cause is presumed, so no failure-to-pay penalty applies, if at least 90% of the tax was paid by the original due date and the balance is paid with a timely extended return.\n- Interest runs from the original due date until payment. The IRS may abate it only in narrow cases, such as its own unreasonable error or delay.\n\nCasey paid 95%, so she owes interest only. See [Interest on Underpayments and Refunds](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#interest-on-underpayments-and-refunds).",
       "followups": [
         "Does interest compound, and how often?",
         "Does a corporation get a similar 90% rule?",
         "Does the IRS pay interest on late refunds?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00066.mcq-explain-choices": 1,
-    "MCQ-REG-00066.mcq-concept": 1,
+    "MCQ-REG-00066.mcq-explain-choices": 2,
+    "MCQ-REG-00066.mcq-concept": 2,
     "MCQ-REG-00066.mcq-remember": 1
   }
 }

@@ -3,28 +3,28 @@
   "hash": "d474d56a4bc1",
   "answers": [
     {
-      "id": "MCQ-TCP-01036.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-01036.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $314,000. The excess business loss limit applies last, to losses that cleared the basis, at-risk, and passive limits, and it nets them only against income from a trade or business other than being an employee.\n\n**$164,000.** This counts the $150,000 of wages as business income: $600,000 - $30,000 - $150,000 = $420,000, less $256,000. Section 461(l) leaves out the trade or business of performing services as an employee, even when the wages come from Morgan's own S corporation. This is the error behind message 3 in Exercise 3.\n\n**$274,000.** This counts the $40,000 gain on publicly traded stock as business income: $600,000 - $70,000 = $530,000, less $256,000. The stock was held as an investment, so the gain is not attributable to a trade or business and cannot absorb business losses. Riley's $120,000 stock gain in Exercise 3 stays out of his computation the same way.\n\n**$314,000.** This is the answer. Business deductions of $600,000 less business income of $30,000 is a $570,000 net business loss, and $570,000 - $256,000 = $314,000.\n\n**$364,000.** This adds the $50,000 partnership loss to business deductions: $650,000 - $30,000 = $620,000, less $256,000. The passive rules suspend that loss under §469, and §461(l) applies after §469, so a suspended passive loss never reaches it. It waits for passive income instead.\n\n| §461(l) computation | Amount |\n|---|---:|\n| Business deductions after §469 | $600,000 |\n| Business income (consulting) | (30,000) |\n| Net business loss | $570,000 |\n| Threshold, single, 2026 | (256,000) |\n| Excess business loss | $314,000 |\n\nThe $314,000 is added back on Form 461 and becomes part of Morgan's net operating loss carryforward to 2027.",
+      "text": "The answer is $314,000. The excess business loss limit applies last, netting cleared losses only against business income other than wages.\n\n**$164,000.** This counts the $150,000 of wages as business income. Section 461(l) excludes employee wages, even from Morgan's own S corporation.\n\n**$274,000.** This counts the $40,000 investment stock gain. The stock was an investment, so the gain is not business income.\n\n**$314,000.** This is the answer. $600,000 - $30,000 consulting income = $570,000, less the $256,000 threshold.\n\n**$364,000.** This adds the $50,000 partnership loss. It is suspended by the passive rules first and never reaches this limit.",
       "followups": [
         "How much of the NOL can Morgan deduct in 2027?",
         "What would the excess be on a joint return?",
         "What if the partnership loss had been nonpassive?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-01036.mcq-concept.v2",
+      "id": "MCQ-TCP-01036.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests the excess business loss limit of §461(l), the last of the four loss limits.\n\nThe idea: even after a loss clears the basis, at-risk, and passive limits, an individual cannot use a very large business loss to wipe out wages and investment income in the same year. Business losses can offset business income plus a fixed threshold, and anything beyond that is pushed into the next year as a net operating loss.\n\nThe rule:\n\n- Compare business deductions with business income plus the threshold ($256,000 single, $512,000 joint, for 2026).\n- Count only deductions that cleared the basis, at-risk, and passive limits, because §461(l) applies after §469.\n- Business income leaves out wages, because being an employee does not count as a trade or business here, and it leaves out gains on investments that are not attributable to a trade or business.\n- The excess is added back on Form 461 and becomes part of the net operating loss carryforward.\n\nApplied to Morgan: business deductions are the $600,000 S corporation loss; the suspended $50,000 passive loss does not count. Business income is the $30,000 of consulting income; the wages and the stock gain do not count. The net business loss is $570,000, and $570,000 - $256,000 = $314,000 is the excess business loss.\n\nExercise 3 corrects the same kinds of mistakes in Riley's draft, in the [Solution](/tcp/entity-tax-compliance/reviewing-basis-schedules#solution-2).",
+      "text": "§461(l) stops an individual from using a very large business loss against wages and investment income in one year.\n\n- Count only deductions that cleared the basis, at-risk, and passive limits.\n- Business income excludes wages and investment gains not tied to a business.\n- The loss beyond business income plus the threshold ($256,000 single for 2026) is added back on Form 461 and joins the NOL carryforward.\n\nSo Morgan nets only consulting income against the S corporation loss. See the [Solution](/tcp/entity-tax-compliance/reviewing-basis-schedules#solution-2).",
       "followups": [
         "Why does §461(l) come after the passive activity rules?",
         "Is the NOL deduction limited to 80% of taxable income?",
         "Would rental income count as business income here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-01036.mcq-steps.v2",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-01036.mcq-explain-choices": 2,
-    "MCQ-TCP-01036.mcq-concept": 2,
+    "MCQ-TCP-01036.mcq-explain-choices": 3,
+    "MCQ-TCP-01036.mcq-concept": 3,
     "MCQ-TCP-01036.mcq-steps": 2
   }
 }

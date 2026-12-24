@@ -3,33 +3,33 @@
   "hash": "97bfd7465688",
   "answers": [
     {
-      "id": "MCQ-AUD-00965.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00965.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is as support for, not a substitute for, procedures on obsolescence. Written representations are audit evidence, but they complement other procedures and never replace evidence the auditor could obtain another way, and here that evidence is readily available.\n\n**As sufficient evidence, because the CEO and CFO sign it.** Signatures make the statement management's formal representation, but they do not make it sufficient evidence. The CEO and CFO are the people whose statements are being audited; their signing confirms what they told the auditor, it does not test it.\n\n**As sufficient evidence, if it appears as a numbered item in the letter.** Where the representation sits in the letter changes nothing about what it can prove. A numbered item is still management's own statement.\n\n**As support for, not a substitute for, procedures on obsolescence.** This is the answer. Inventory is material, no procedures on obsolescence have been performed, and Bear's sales and inventory turnover reports are available. The auditor performs procedures such as analyzing turnover and slow-moving items and noting the condition of goods at the count, and treats the representation as support for what those procedures show.\n\n**As no evidence at all, because management wrote it.** This goes too far the other way. Written representations are audit evidence. The problem is not that they are worthless, only that they are not sufficient on their own when other evidence can be obtained.",
+      "text": "The answer is as support for, not a substitute for, procedures on obsolescence. Representations complement other evidence and never replace evidence that is available.\n\n**As sufficient evidence, because the CEO and CFO sign it.** Signatures confirm what management said; they do not test it.\n\n**As sufficient evidence, if it appears as a numbered item in the letter.** Where it sits in the letter changes nothing; it is still management's own statement.\n\n**As support for, not a substitute for, procedures on obsolescence.** This is the answer. The auditor analyzes turnover and slow-moving items and notes the condition of goods at the count.\n\n**As no evidence at all, because management wrote it.** This goes too far. Representations are evidence, just not sufficient alone when other evidence exists.",
       "followups": [
         "What procedures test inventory obsolescence?",
         "Why can't a signed representation replace other evidence?",
         "What if the turnover analysis contradicts the representation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00965.mcq-concept.v1",
+      "id": "MCQ-AUD-00965.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what weight the auditor gives a written representation.\n\nThe representation letter confirms, in writing, what management has already told the auditor. That has value: it documents management's statements and has management take formal responsibility for them. But the statements come from the people whose financial statements are under audit, so they cannot stand in for independent evidence.\n\nThe chapter's rule has two halves:\n\n- **Representations are audit evidence.** They are not worthless and not ignored.\n- **They never replace evidence the auditor could obtain another way.** They complement other procedures.\n\nSo the auditor's approach to any representation is to look for the evidence that would corroborate it and obtain that evidence when it is available.\n\nBear's draft letter says management knows of no obsolete or slow-moving inventory at December 31, Year 1. Inventory is material, so obsolescence matters, and Bear's sales and inventory turnover reports make other evidence easy to get. Honeycomb & Hollow therefore performs procedures on obsolescence, such as analyzing turnover and slow-moving items and noting the condition of goods at the count, and treats the representation as support for what those procedures show. Signatures and placement in the letter do not make the representation sufficient, and its source does not make it worthless. See [Management Representation Letter](/aud/completing-the-audit-and-reporting/sample-audit-letters#management-representation-letter).",
+      "text": "A written representation documents what management told the auditor. It is audit evidence, but it comes from the people under audit. So it never replaces evidence the auditor could get another way.\n\nInventory is material, and sales and turnover reports make other evidence easy to get. So the auditor performs obsolescence procedures and treats the representation as support for the results. See [Management Representation Letter](/aud/completing-the-audit-and-reporting/sample-audit-letters#management-representation-letter).",
       "followups": [
         "Which numbered items does AU-C 580 require on every audit?",
         "Does the same logic apply to item 15 on litigation?",
         "What if management refused to give this representation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00965.mcq-explain-choices": 1,
-    "MCQ-AUD-00965.mcq-concept": 1,
+    "MCQ-AUD-00965.mcq-explain-choices": 2,
+    "MCQ-AUD-00965.mcq-concept": 2,
     "MCQ-AUD-00965.mcq-remember": 1
   }
 }

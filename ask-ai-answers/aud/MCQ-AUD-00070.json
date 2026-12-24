@@ -3,33 +3,33 @@
   "hash": "0f90e09cb78a",
   "answers": [
     {
-      "id": "MCQ-AUD-00070.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00070.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is yes; no. The AICPA Code allows bookkeeping for a nonissuer attest client when management oversees it and the Code's requirements are met, so the firm is independent for Panda's audit. The DOL's rules prohibit an accountant who maintains a plan's financial records from auditing the plan, so the firm is not independent for the plan's audit.\n\n**Yes; yes.** The first half is right. The second applies only the AICPA Code to the plan. The plan's audit is also subject to the DOL's rules, and the rules stack, so the stricter DOL prohibition governs.\n\n**Yes; no.** This is the answer. For Panda, a nonissuer, the firm meets the Code's conditions: a Panda manager with suitable skill, knowledge, and experience oversees the work, management takes responsibility for the records, and the Code's other requirements for nonattest services are met. For the plan, the DOL treats maintaining the plan's financial records as impairing independence, whatever the oversight.\n\n**No; yes.** This reverses the two rules. The Code permits the bookkeeping for Panda with management oversight, and the DOL forbids it for the plan.\n\n**No; no.** The second half is right, but the first applies the DOL's prohibition to Panda's own audit. The DOL's rules govern ERISA plan audits. Panda's financial statement audit is under the AICPA Code, which permits the service under the stated conditions.\n\nThe management oversight described in the stem is what makes the first half \"yes.\" It does nothing for the second half, because the DOL's prohibition does not depend on oversight.",
+      "text": "The answer is yes; no. The AICPA Code allows bookkeeping for a nonissuer with management oversight. DOL rules bar a firm that keeps a plan's records from auditing the plan.\n\n**Yes; yes.** The second half ignores the DOL rules, which also apply to the plan audit. The stricter prohibition governs.\n\n**Yes; no.** This is the answer. Panda's conditions under the Code are met. For the plan, no amount of oversight cures the DOL prohibition.\n\n**No; yes.** This swaps the two rules: the Code permits the bookkeeping for Panda, and the DOL forbids it for the plan.\n\n**No; no.** The second half is right. The DOL rules do not govern Panda's own financial statement audit.",
       "followups": [
         "Would bookkeeping be allowed if Panda were an issuer?",
         "What other ways are the DOL rules stricter?",
         "Can the firm still provide other services to Panda?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00070.mcq-concept.v1",
+      "id": "MCQ-AUD-00070.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the AICPA Code and the DOL's rules treat the same service differently.\n\nUnder the AICPA Code, many nonattest services are permitted for a nonissuer attest client if management assumes responsibility. Bookkeeping is one: the firm may maintain the records if management takes responsibility for them, a person with suitable skill, knowledge, and experience oversees the service, and the Code's other requirements for nonattest services are met.\n\nThe DOL's rules for ERISA plan audits are stricter in three ways: they apply during the period covered by the financial statements, they reach the plan sponsor, and they prohibit bookkeeping outright. An accountant who **maintained the financial records of the plan** is not independent of the plan, and no amount of oversight changes that.\n\n| Audit | Rules | Bookkeeping by the auditor |\n|---|---|---|\n| Panda Industries, a nonissuer | AICPA Code | Permitted with management oversight and the Code's conditions |\n| Panda Industries 401(k) plan, under ERISA | AICPA Code and DOL rules | Prohibited by the DOL |\n\nThe rules stack rather than replace each other, so the plan's audit must satisfy both the Code and the DOL, and the DOL's prohibition governs. Panda's own audit answers only to the Code.\n\nThe chapter's Bear Co. example makes the same point: bookkeeping for an attest client can be acceptable under the Code, but a firm that keeps a plan's accounting records cannot audit the plan's financial statements. So the firm is independent for Panda and not for the plan: yes; no. See [Department of Labor (ERISA Plan Audits)](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#department-of-labor-erisa-plan-audits).",
+      "text": "The AICPA Code permits bookkeeping for a nonissuer attest client if management takes responsibility, a person with suitable skill, knowledge, and experience oversees it, and the other requirements for nonattest services are met.\n\nDOL rules are stricter: an accountant who **maintained the financial records of the plan** is not independent of it.\n\nThe plan audit must satisfy both sets, so the prohibition governs. Panda's own audit answers only to the Code.\n\nSee [Department of Labor (ERISA Plan Audits)](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#department-of-labor-erisa-plan-audits).",
       "followups": [
         "Do the DOL rules allow services to the plan sponsor?",
         "Does the DOL rule reach the period before the engagement?",
         "What does management oversight require under the AICPA Code?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00070.mcq-explain-choices": 1,
-    "MCQ-AUD-00070.mcq-concept": 1,
+    "MCQ-AUD-00070.mcq-explain-choices": 2,
+    "MCQ-AUD-00070.mcq-concept": 2,
     "MCQ-AUD-00070.mcq-remember": 1
   }
 }

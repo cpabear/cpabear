@@ -3,16 +3,16 @@
   "hash": "6238824c6766",
   "answers": [
     {
-      "id": "MCQ-FAR-01080.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-01080.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is in Grizzly's separate statements, not in the consolidated statements. ASC 850 excuses transactions eliminated in preparing consolidated statements from disclosure in those statements, but the subsidiary's own statements still disclose them.\n\n**In both sets of statements.** This ignores the consolidation exclusion. In the consolidated statements, Panda and Grizzly are reported as one entity, and the $600,000 of sales is eliminated, so there is no transaction left to disclose there.\n\n**In the consolidated statements, not Grizzly's.** This reverses the rule. The elimination happens in consolidation. Grizzly's separate statements eliminate nothing, and they show $600,000 of purchases from its parent.\n\n**In Grizzly's separate statements, not the consolidated statements.** This is the answer. Grizzly's statements present Grizzly alone, so its purchases from Panda are transactions with a related party. Grizzly discloses the relationship, a description of the purchases, the $600,000 amount, and any amount it owes Panda at year-end.\n\n**In neither, because the prices were normal.** Related party transactions are disclosed whatever their terms. Normal prices matter only to a statement that the transactions were on terms equivalent to arm's length, which Grizzly may make only if it can support it, and the disclosure is still required.\n\n| Statements | Sales eliminated? | Disclose? |\n|---|---|---|\n| Panda's consolidated | Yes | No |\n| Grizzly's separate | No | Yes |",
+      "text": "The answer is that the sales are disclosed in Grizzly's separate statements, not in the consolidated statements. Consolidation treats parent and subsidiary as one entity and removes the sales between them. Grizzly's own statements still include them.\n\n**In both sets of statements.** Transactions eliminated in consolidation need not be disclosed in the consolidated statements.\n\n**In the consolidated statements, not Grizzly's.** This is backward. The sales disappear from the consolidated figures but remain in Grizzly's own.\n\n**In Grizzly's separate statements, not the consolidated statements.** This is the answer. Grizzly discloses $600,000 of purchases from its parent and any amount it still owes.\n\n**In neither, because the prices were normal.** Related party transactions are disclosed whatever their terms, so normal prices are no excuse.",
       "followups": [
         "Are officers' salaries disclosed as related party transactions?",
         "When must common control be disclosed without any transactions?",
         "Could Grizzly state the sales were at arm's length?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-01080.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01080.mcq-explain-choices": 1,
+    "MCQ-FAR-01080.mcq-explain-choices": 2,
     "MCQ-FAR-01080.mcq-concept": 1,
     "MCQ-FAR-01080.mcq-remember": 1
   }

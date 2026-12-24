@@ -265,9 +265,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-limited-liability-company.preferred-return-s-election.card-matters.v1",
+          "id": "reg-limited-liability-company.preferred-return-s-election.card-matters.v2",
           "preset": "card-matters",
-          "text": "The members believe they own an S corporation, file Form 1120-S, and pay themselves wages. If the election was never good, every one of those returns was filed under the wrong system and has to be redone. If the term is added *after* a valid election, S status ends. The LLC then becomes a C corporation and owes 21% of its profit, though the members never set that money aside.\n\nThe clause that does it is often a few lines in an agreement nobody reread. That is why the agreement should be amended *before* the form is filed, and why an investor who insists on being paid first should hear that it rules out S status.",
+          "text": "If the election was never valid, every return filed as an S corporation was wrong. If a preferred return is added later, S status ends and the company becomes a C corporation, owing 21% tax. So amend the operating agreement before filing the election.",
           "followups": [
             "Which members are not allowed in an S corporation?",
             "Are different voting rights really allowed?",
@@ -280,7 +280,7 @@
       "versions": {
         "reg-limited-liability-company.preferred-return-s-election.card-plain": 1,
         "reg-limited-liability-company.preferred-return-s-election.card-example": 1,
-        "reg-limited-liability-company.preferred-return-s-election.card-matters": 1
+        "reg-limited-liability-company.preferred-return-s-election.card-matters": 2
       }
     },
     {

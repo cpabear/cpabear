@@ -3,33 +3,33 @@
   "hash": "17ae5f232cae",
   "answers": [
     {
-      "id": "MCQ-ISC-00541.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00541.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the certificate authority revokes the old certificate. New keys protect Bear going forward, but the old certificate still vouches for the stolen key until it is revoked.\n\n**Bear keeps the old certificate, which holds only the public key.** It is true that the certificate holds only the public key, but that is the problem, not a comfort. The certificate binds Bear's name to the old public key, and the attacker now has the matching private key. With both, the attacker can present Bear's own certificate and pass a fake site off as Bear's for the next 14 months.\n\n**A registration authority verifies Bear's identity once again.** A registration authority checks identity before a certificate is issued. Verifying Bear again might support a new certificate for the new key pair, but it does nothing to the old certificate, which stays valid.\n\n**Bear publishes its new public key on its own website.** A key posted on a website proves nothing about who owns it, which is the reason certificates exist. Browsers do not trust a key because a site displays it; they trust a certificate signed by a certificate authority, and the old one would still pass.\n\n**The certificate authority revokes the old certificate.** This is the answer. Revocation puts the certificate on the certificate revocation list, so browsers and other relying parties reject it even though it has not expired. Bear then obtains a new certificate for its new key pair.\n\nThe 14 months left before expiry is the point of the question: waiting for the certificate to run out would give the attacker a long window.",
+      "text": "The answer is The certificate authority revokes the old certificate. Until then, the old certificate still vouches for the stolen key.\n\n**Bear keeps the old certificate, which holds only the public key.** The certificate binds Bear's name to the old public key, and the attacker holds the matching private key. So the attacker could pass off a fake site for 14 more months.\n\n**A registration authority verifies Bear's identity once again.** It checks identity before a certificate is issued. That might support a new certificate, but the old one stays valid.\n\n**Bear publishes its new public key on its own website.** A posted key proves nothing about its owner. The old certificate would still pass browser checks.\n\n**The certificate authority revokes the old certificate.** This is the answer. Revocation puts it on the certificate revocation list, so relying parties reject it before it expires. Bear then gets a new certificate.",
       "followups": [
         "What does a certificate revocation list contain?",
         "Who signs a website's digital certificate?",
         "What key management step should follow the theft?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00541.mcq-concept.v1",
+      "id": "MCQ-ISC-00541.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how public key infrastructure (PKI) creates trust in a public key, and how that trust is withdrawn.\n\nA public key on its own is only a claim: anyone can generate a key pair and say it is Bear's. PKI supplies the trust through **digital certificates**, electronic documents that bind a public key to an identity. A **certificate authority (CA)** verifies the identity, sometimes relying on a **registration authority (RA)** to do the checking, and signs the certificate. Browsers trust the CA, so they trust the key the certificate names.\n\nThat trust lasts until the certificate expires, unless it is cut off sooner. A certificate that is compromised or no longer valid is **revoked** and listed on the **certificate revocation list (CRL)**, and relying parties then reject it.\n\nApplied to Bear: the attacker holds the private key that matches the public key in Bear's certificate. The certificate still carries the CA's signature and has 14 months to run, so it vouches for whoever holds that private key, the attacker included. A new key pair protects Bear's future traffic but leaves the old certificate in force, and re-verifying Bear's identity or posting a new key does not touch it either.\n\nSo the certificate authority must revoke the old certificate, and Bear obtains a new one for its new key pair. See [Public Key Infrastructure (PKI)](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#public-key-infrastructure-pki).",
+      "text": "Anyone can create a key pair and claim it is Bear's. A **digital certificate** solves this by binding a public key to an identity. A **certificate authority (CA)** verifies the identity, sometimes through a **registration authority (RA)**, and signs the certificate.\n\nThat trust lasts until the certificate expires, unless it is **revoked** first. A compromised certificate goes on the **certificate revocation list (CRL)**, and relying parties reject it.\n\nThe attacker holds the private key matching Bear's certificate, which has 14 months to run. New keys do not cancel it, so the CA must revoke it.\n\nSee [Public Key Infrastructure (PKI)](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#public-key-infrastructure-pki).",
       "followups": [
         "What role does a registration authority play?",
         "How does a browser use the certificate during TLS?",
         "Why can't a key posted on a website be trusted?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00541.mcq-explain-choices": 1,
-    "MCQ-ISC-00541.mcq-concept": 1,
+    "MCQ-ISC-00541.mcq-explain-choices": 2,
+    "MCQ-ISC-00541.mcq-concept": 2,
     "MCQ-ISC-00541.mcq-remember": 1
   }
 }

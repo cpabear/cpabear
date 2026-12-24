@@ -3,28 +3,28 @@
   "hash": "26151d05dc50",
   "answers": [
     {
-      "id": "MCQ-TCP-00379.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00379.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $15,000; $35,000. Sam's amount realized includes the liabilities he is relieved of, and §751 carves his share of the inventory's appreciation out of the gain as ordinary income.\n\n**$0; $50,000.** This gets the total gain right but treats all of it as capital. Inventory is a hot asset, and the part of the gain that comes from Sam's share of its appreciation, 25% × ($100,000 - $40,000) = $15,000, is ordinary income under §751.\n\n**$15,000; $15,000.** This leaves the $20,000 of liabilities out of the amount realized, so the total gain is only $90,000 - $60,000 = $30,000, and the capital part $30,000 - $15,000 = $15,000. Sam's outside basis includes his share of the liabilities, and when Pat takes them over, Sam's relief from them is part of what he receives.\n\n**$15,000; $35,000.** This is the answer. Amount realized: $90,000 cash + $20,000 of liabilities = $110,000. Gain: $110,000 - $60,000 = $50,000. Ordinary under §751: 25% × $60,000 = $15,000. Capital: $50,000 - $15,000 = $35,000.\n\n**$25,000; $25,000.** This takes Sam's share of the inventory's value, 25% × $100,000 = $25,000, as the ordinary part. Section 751 reaches only the gain built into the hot assets, not their whole value, so the ordinary part is 25% of the $60,000 of appreciation.\n\nThe §754 election is there to distract. It gives Pat a §743(b) adjustment to his share of Kodiak's asset basis, but it does not change Sam's amount realized, basis, or the character of his gain.",
+      "text": "The answer is $15,000; $35,000. The amount realized includes the liability relief, and §751 makes Sam's share of the inventory's appreciation ordinary.\n\n**$0; $50,000.** The total is right, but inventory is a hot asset, so part is ordinary.\n\n**$15,000; $15,000.** This leaves the $20,000 of liabilities out of the amount realized. Sam's relief from them is part of what Sam receives.\n\n**$15,000; $35,000.** This is the answer. Amount realized: $90,000 + $20,000 = $110,000. Gain: $110,000 - $60,000 = $50,000. Ordinary: 25% × $60,000 of inventory appreciation = $15,000. Capital: $35,000.\n\n**$25,000; $25,000.** This takes 25% of the inventory's $100,000 value. §751 reaches only its built-in gain.",
       "followups": [
         "What other assets count as hot assets?",
         "What is Pat's outside basis after the purchase?",
         "How much of Pat's §743(b) adjustment goes to the inventory?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00379.mcq-concept.v2",
+      "id": "MCQ-TCP-00379.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests the seller's gain on a partnership interest, and how §751 splits it between ordinary income and capital gain.\n\nA partnership interest is a capital asset, so gain on its sale is generally capital. But a partner could then turn ordinary income into capital gain just by selling the interest instead of waiting for the partnership to sell its inventory. Section 751 prevents that: the part of the gain attributable to the partnership's hot assets (unrealized receivables, including depreciation recapture, and inventory) is ordinary income.\n\nThe rules:\n\n$$\\text{Gain} = \\text{Amount realized} - \\text{Outside basis}$$\n\n1. The amount realized includes cash, the FMV of property received, and the seller's share of partnership liabilities he is relieved of.\n2. The ordinary part is the seller's share of the hot assets' built-in gain.\n3. The rest of the gain is capital.\n\n| Sam's sale | Amount |\n|---|---:|\n| Cash | $90,000 |\n| Liabilities he is relieved of | 20,000 |\n| Amount realized | $110,000 |\n| Outside basis (including the liabilities) | (60,000) |\n| Total gain | $50,000 |\n| Ordinary under §751: 25% × ($100,000 - $40,000) | 15,000 |\n| Capital gain | $35,000 |\n\nIncluding liabilities on both sides keeps the computation consistent: they are in Sam's basis, so relief from them is in his amount realized. See [The Seller's Gain or Loss](/tcp/entity-tax-compliance/partnerships#the-sellers-gain-or-loss).",
+      "text": "Gain on a partnership interest is generally capital. But §751 stops a partner from turning ordinary income into capital gain by selling the interest: gain from the hot assets (unrealized receivables, including depreciation recapture, and inventory) is ordinary.\n\n$$\\text{Gain} = \\text{Amount realized} - \\text{Outside basis}$$\n\n1. The amount realized includes cash, the FMV of property, and the seller's share of liabilities relieved.\n2. The ordinary part is the seller's share of the hot assets' built-in gain.\n3. The rest is capital.\n\nSo Sam counts the liability relief as proceeds, and the inventory appreciation gives ordinary income. See [The Seller's Gain or Loss](/tcp/entity-tax-compliance/partnerships#the-sellers-gain-or-loss).",
       "followups": [
         "Is depreciation recapture really an unrealized receivable?",
         "What if Kodiak had no hot assets?",
         "Could Sam have a capital loss and ordinary income together?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00379.mcq-steps.v2",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00379.mcq-explain-choices": 2,
-    "MCQ-TCP-00379.mcq-concept": 2,
+    "MCQ-TCP-00379.mcq-explain-choices": 3,
+    "MCQ-TCP-00379.mcq-concept": 3,
     "MCQ-TCP-00379.mcq-steps": 2
   }
 }

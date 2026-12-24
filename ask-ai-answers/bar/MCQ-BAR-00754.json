@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00754.mcq-concept.v1",
+      "id": "MCQ-BAR-00754.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the buyer-lessor's side of a failed sale and leaseback.\n\nThe idea: the same control question decides both parties' accounting, and their answers always mirror each other. If Polar keeps control through a finance leaseback, Kodiak has not bought anything. It has lent Polar $500,000, with the equipment's title as part of the arrangement, and the \"rent\" is Polar repaying the loan with interest.\n\nThe rule: if the transfer is not a sale, the buyer-lessor does not recognize the asset, even though it may hold title. It records the cash it paid as a receivable, the mirror image of the seller-lessee's financial liability. Its \"lease\" receipts are split between interest income and collection of the receivable.\n\n| | Polar (seller-lessee) | Kodiak (buyer-lessor) |\n|---|---|---|\n| Equipment | Kept and depreciated | Not recognized |\n| $500,000 | Financial liability | Receivable |\n| Each payment | Interest expense and repayment | Interest income and collection |\n\nKodiak's entries:\n\n```journal\nJan 1, Year 1\nDr. Receivable from Polar[a] 500,000\nCr. Cash[a] 500,000\n```\n\n```journal\nDec 31, Year 1\nDr. Cash[a] 80,518\nCr. Interest Income[r] 30,000\nCr. Receivable from Polar[a] 50,518\n```\n\nThe receivable at December 31, Year 1, is $449,482. See [The Buyer-Lessor's Side](/bar/technical-accounting-combinations-and-reporting/leases#the-buyer-lessors-side).",
+      "text": "A buyer-lessor's accounting mirrors the seller-lessee's. If the leaseback is a finance lease for the seller, the transfer is not a sale.\n\nKodiak then does not recognize the equipment, even if it holds title. It has lent the money: it records a **receivable**, and splits each receipt into interest income and collection of the receivable.\n\nPolar, on the other side, keeps the equipment and records a financial liability.\n\nSee [The Buyer-Lessor's Side](/bar/technical-accounting-combinations-and-reporting/leases#the-buyer-lessors-side).",
       "followups": [
         "Why can't Kodiak record the equipment if it holds title?",
         "What if the transfer had qualified as a sale?",
         "What is Polar's financial liability at year-end?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00754.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00754.mcq-explain-choices": 1,
-    "MCQ-BAR-00754.mcq-concept": 1,
+    "MCQ-BAR-00754.mcq-concept": 2,
     "MCQ-BAR-00754.mcq-steps": 1
   }
 }

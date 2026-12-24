@@ -3,33 +3,33 @@
   "hash": "c90bd3975486",
   "answers": [
     {
-      "id": "MCQ-FAR-00038.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00038.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Materiality, because the amounts are too small to affect decisions.\" Expensing $12,000 of small equipment purchases cannot change a reasonable user's judgment about a company with $4,000,000 of pretax income and $30,000,000 of total assets.\n\n**Materiality, because the amounts are too small to affect decisions.** This is the answer. An omission or misstatement matters only if it is material: if, in light of the surrounding circumstances, its size makes it probable that the judgment of a reasonable person relying on the report would have been changed or influenced. The $12,000 is 0.3% of pretax income ($12,000 / $4,000,000), so expensing the items rather than capitalizing and depreciating them is acceptable.\n\n**Matching, because the cost is allocated to the periods the items benefit.** This describes the opposite of the policy. Systematic and rational allocation would capitalize the items and depreciate them over the several years they are used. Bear expenses them at once, which departs from that pattern.\n\n**Conservatism, because expensing the items reports lower assets.** The current framework does not include conservatism, and reporting lower assets for its own sake would conflict with neutrality. The policy is acceptable because the difference does not matter, not because the numbers are lower.\n\n**Periodicity, because the items are used up within a single period.** Most of the items last several years, so they are not used up in one period. Periodicity divides the entity's life into reporting periods; it does not justify expensing long-lived items.\n\nThe cost constraint points the same way: tracking and depreciating each small item would cost more than the information is worth.",
+      "text": "The answer is \"Materiality, because the amounts are too small to affect decisions.\" An item matters only if leaving it out or misstating it would probably change a reasonable user's judgment.\n\n**Materiality, because the amounts are too small to affect decisions.** This is the answer. The $12,000 is small next to $4,000,000 of pretax income and $30,000,000 of assets. Expensing it would not mislead anyone.\n\n**Matching, because the cost is allocated to the periods the items benefit.** Matching would have Bear capitalize the items and depreciate them over several years. The policy does the opposite.\n\n**Conservatism, because expensing the items reports lower assets.** The current framework does not include conservatism. Reporting low assets on purpose would also bias the statements.\n\n**Periodicity, because the items are used up within a single period.** Most of these items last several years, so they are not used up in one. Periodicity only divides the company's life into reporting periods.",
       "followups": [
         "Would the policy be acceptable for a much smaller company?",
         "How does the cost constraint support this policy?",
         "What would matching require for these items?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00038.mcq-concept.v1",
+      "id": "MCQ-FAR-00038.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how materiality lets an entity simplify its accounting for small items.\n\nStrictly, a piece of equipment that lasts several years should be capitalized and depreciated: that is systematic and rational allocation under the matching principle. But an omission or misstatement matters only if it is material. Under the framework, it is material if, in light of the surrounding circumstances, its size makes it probable that the judgment of a reasonable person relying on the report would have been changed or influenced. Materiality is entity specific, so there is no universal dollar threshold.\n\nBear's policy of expensing equipment that costs less than $1,000 passes that test easily:\n\n| Measure | Amount | $12,000 as a share |\n|---|---:|---:|\n| Pretax income | $4,000,000 | 0.3% |\n| Total assets | $30,000,000 | 0.04% |\n\nAt that scale, capitalizing and depreciating the $12,000 instead would not change anyone's view of Bear. Materiality is the justification, and the cost constraint backs it up: the benefits of tracking and depreciating each small item would not justify the cost of doing it. Conservatism plays no part, because the current framework does not include it. That is why the answer is materiality. See [Relevance](/far/introduction-and-conceptual-framework/conceptual-framework#relevance).",
+      "text": "Strictly, equipment that lasts several years should be capitalized and depreciated. But an item matters only if it is material: its size makes it probable that a reasonable person's judgment would change. Materiality is entity specific, so there is no universal dollar limit.\n\nBear's $12,000 is 0.3% of pretax income and 0.04% of total assets. Capitalizing it would change no one's view. The cost constraint agrees: tracking each small item costs more than it is worth.\n\nSee [Relevance](/far/introduction-and-conceptual-framework/conceptual-framework#relevance).",
       "followups": [
         "Is there a percentage that defines materiality?",
         "Which qualitative characteristic is materiality discussed with?",
         "Would the answer change if pretax income were $50,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-00038.mcq-explain-choices": 1,
-    "MCQ-FAR-00038.mcq-concept": 1,
+    "MCQ-FAR-00038.mcq-explain-choices": 2,
+    "MCQ-FAR-00038.mcq-concept": 2,
     "MCQ-FAR-00038.mcq-remember": 1
   }
 }

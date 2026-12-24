@@ -112,9 +112,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-sample-financial-statements.deferred-tax-expense-vs-oci.card-steps.v1",
+          "id": "far-sample-financial-statements.deferred-tax-expense-vs-oci.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Start with the change in the liability.** It grew by $12,000 in all.\n2. **Take out the part that belongs to OCI.** The tax on unrealized available-for-sale gains is $2,000.\n3. **The rest is expense.** $12,000 - $2,000 = **$10,000** of deferred tax expense.\n\nRoll it forward to check: $10,000 of deferred tax expense + $2,000 of tax charged to OCI = $12,000, the full increase.\n\nThe slip is to take the whole change in the balance sheet account as the expense. That shortcut works only when nothing in the account went to other comprehensive income. The $10,000 is also the figure to add back in the statement of cash flows, since none of it was paid.",
+          "text": "1. **Start with the change in the liability.** It grew by $12,000 in all.\n2. **Take out the part that belongs to OCI.** The tax on unrealized available-for-sale gains is $2,000.\n3. **The rest is expense.** $12,000 - $2,000 = **$10,000** of deferred tax expense.\n4. **Check.** $10,000 + $2,000 = $12,000.\n\nDo not expense the whole change in the liability when part of it went to OCI. The $10,000 is also the add-back on the cash flow statement.",
           "followups": [
             "What if the securities had lost value?",
             "How is total income tax expense found?",
@@ -138,7 +138,7 @@
       ],
       "versions": {
         "far-sample-financial-statements.deferred-tax-expense-vs-oci.card-plain": 1,
-        "far-sample-financial-statements.deferred-tax-expense-vs-oci.card-steps": 1,
+        "far-sample-financial-statements.deferred-tax-expense-vs-oci.card-steps": 2,
         "far-sample-financial-statements.deferred-tax-expense-vs-oci.card-matters": 1
       }
     },

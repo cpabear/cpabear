@@ -159,9 +159,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.control-gap-vs-deviation.card-example.v1",
+          "id": "isc-reconciling-and-improving-processes.control-gap-vs-deviation.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co. has two problems with refunds.\n\n**First:** the policy says that a supervisor approves refunds over $500. In June, two went out without approval, because the supervisor was on leave and no deputy had been named. The control is sound and was not performed: a **deviation**. Name a deputy, and look for other periods when it happened.\n\n**Second:** the system compares each refund with the *customer's name* on the sale, not with the amount paid. A clerk could refund $900 on a $90 sale, and the check would pass every time, although it works exactly as built. That is a **control gap**. Reminding people won't help. The check has to compare amounts.",
+          "text": "At Kodiak Co., refunds over $500 need supervisor approval. Two went out unapproved while the supervisor was on leave: a **deviation**, so name a deputy. Separately, the system checks the customer's name but not the amount paid, so a $900 refund on a $90 sale passes: a **control gap**, needing a new check.",
           "followups": [
             "What if the supervisor's approval was never set up at all?",
             "How would I find out how often it was skipped?",
@@ -185,7 +185,7 @@
       ],
       "versions": {
         "isc-reconciling-and-improving-processes.control-gap-vs-deviation.card-plain": 1,
-        "isc-reconciling-and-improving-processes.control-gap-vs-deviation.card-example": 1,
+        "isc-reconciling-and-improving-processes.control-gap-vs-deviation.card-example": 2,
         "isc-reconciling-and-improving-processes.control-gap-vs-deviation.card-matters": 1
       }
     },
@@ -194,9 +194,9 @@
       "hash": "a367468e1095",
       "answers": [
         {
-          "id": "isc-reconciling-and-improving-processes.classify-process-differences.card-plain.v1",
+          "id": "isc-reconciling-and-improving-processes.classify-process-differences.card-plain.v2",
           "preset": "card-plain",
-          "text": "Ask one question of each: was there a good control to perform?\n\nFor the bank reconciliations, yes. Comparing the books with the bank every month is a sound control, it is in the manual, and people did it most of the time. In two months they didn't. That is a failure to *do* it, so it is a deviation.\n\nFor the credit memos, no. A credit memo reduces what a customer owes, so a dishonest clerk could use one to hide stolen cash. Nobody checks them, and nobody was ever told to. You can't fail to do something that was never designed, so it is a gap.",
+          "text": "Ask whether there was a good control to perform. Monthly bank reconciliations are sound and documented, but were skipped twice: a **deviation**. Nobody reviews credit memos, which lower what a customer owes and could hide stolen cash. No control was ever designed there, so it is a **control gap**.",
           "followups": [
             "What could go wrong with unreviewed credit memos?",
             "What should be asked about the two missed months?",
@@ -231,7 +231,7 @@
         }
       ],
       "versions": {
-        "isc-reconciling-and-improving-processes.classify-process-differences.card-plain": 1,
+        "isc-reconciling-and-improving-processes.classify-process-differences.card-plain": 2,
         "isc-reconciling-and-improving-processes.classify-process-differences.card-example": 1,
         "isc-reconciling-and-improving-processes.classify-process-differences.card-matters": 1
       }
@@ -253,9 +253,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.differences-that-weaken-no-control.card-example.v1",
+          "id": "isc-reconciling-and-improving-processes.differences-that-weaken-no-control.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc.'s manual says that timesheets are signed on paper. Employees now clock in with a badge, and supervisors approve the hours in the system. Hours are still approved, by the same people and with a better record. **Documentation update.** The auditor also tests the new approval, since nobody has assessed it yet.\n\nThe payroll clerk also prints each approved timesheet and files it by name. Nobody ever opens the file, and the system keeps the records. **Inefficiency.**\n\nBut suppose supervisors had simply *stopped* approving when the badges came in. The change would look just as modern, and it would be no update at all, because a control was lost on the way.",
+          "text": "Polar Inc.'s manual says to sign paper timesheets. Now staff badge in and supervisors approve hours in the system: a **documentation update**, after testing the new approval. A clerk also prints each approved timesheet for a file nobody opens: an **inefficiency**. If approvals had stopped, it would be a lost control, not an update.",
           "followups": [
             "How would that lost approval be classified?",
             "What should be checked before the printing stops?",
@@ -279,7 +279,7 @@
       ],
       "versions": {
         "isc-reconciling-and-improving-processes.differences-that-weaken-no-control.card-plain": 1,
-        "isc-reconciling-and-improving-processes.differences-that-weaken-no-control.card-example": 1,
+        "isc-reconciling-and-improving-processes.differences-that-weaken-no-control.card-example": 2,
         "isc-reconciling-and-improving-processes.differences-that-weaken-no-control.card-matters": 1
       }
     },
@@ -347,9 +347,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.compensating-control-conditions.card-example.v1",
+          "id": "isc-reconciling-and-improving-processes.compensating-control-conditions.card-example.v2",
           "preset": "card-example",
-          "text": "At Bear Co., one clerk both receives customer checks and records them, so the clerk could keep a check and hide it. Could another control make up for that?\n\n- **The clerk's own daily review of deposits:** fails, since it isn't independent.\n- **The controller's yearly look at total sales:** independent, but too rare and too broad to notice one missing check.\n- **The treasurer's review of customer complaints about payments,** listed in the manual but never done: it doesn't operate.\n- **Monthly statements mailed to every customer by someone outside the department, who also handles the replies:** same risk, independent, detailed, and performed. A customer whose payment wasn't credited will say so.\n\nOnly the last one **compensates**.",
+          "text": "At Bear Co., one clerk receives and records customer checks and could keep one. The clerk's own daily review is not independent. The controller's yearly look at total sales is too broad. Someone outside the department mailing monthly statements to customers and handling replies **compensates**: same risk, independent, frequent and detailed, and actually performed.",
           "followups": [
             "Is the clerk's conflict still reported as a finding?",
             "How quickly would the statements reveal a theft?",
@@ -373,7 +373,7 @@
       ],
       "versions": {
         "isc-reconciling-and-improving-processes.compensating-control-conditions.card-plain": 1,
-        "isc-reconciling-and-improving-processes.compensating-control-conditions.card-example": 1,
+        "isc-reconciling-and-improving-processes.compensating-control-conditions.card-example": 2,
         "isc-reconciling-and-improving-processes.compensating-control-conditions.card-matters": 1
       }
     },
@@ -394,9 +394,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.compensating-control-effect.card-example.v1",
+          "id": "isc-reconciling-and-improving-processes.compensating-control-effect.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co.'s receiving clerks can edit quantities after a delivery is posted: a control gap. Each week the warehouse manager, who can't edit anything, gets a report of all edits and checks each one against the signed delivery slip.\n\nThe auditor writes up **the gap**, with the edit rights as the cause. The report also names the weekly review, which was tested and found to work, and rates the remaining risk as lower because of it. The recommendation stands: remove the edit rights.\n\nSix months later the manager leaves, and nobody takes over the report. If the gap had been dropped from the list, Kodiak would now have no protection and no record that it needs any.",
+          "text": "Kodiak Co.'s receiving clerks can edit posted quantities, a control gap. Each week, a warehouse manager who cannot edit checks every change against signed delivery slips. The auditor still reports the gap, notes the lower risk, and recommends removing the edit rights. If the manager leaves, the record shows Kodiak still needs protection.",
           "followups": [
             "What makes the manager's review strong enough?",
             "How would the auditor test the weekly review?",
@@ -420,7 +420,7 @@
       ],
       "versions": {
         "isc-reconciling-and-improving-processes.compensating-control-effect.card-plain": 1,
-        "isc-reconciling-and-improving-processes.compensating-control-effect.card-example": 1,
+        "isc-reconciling-and-improving-processes.compensating-control-effect.card-example": 2,
         "isc-reconciling-and-improving-processes.compensating-control-effect.card-matters": 1
       }
     },
@@ -488,9 +488,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.compensating-control-scenario.card-example.v1",
+          "id": "isc-reconciling-and-improving-processes.compensating-control-scenario.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co. has stopped matching invoices. It names two reviews that might make up for it.\n\n**Review 1:** the finance director compares each department's quarterly spending with its budget and asks about differences over 5%. Maintenance has a budget of $300,000, so anything below 5% × $300,000 = $15,000 passes without a question. A dozen false bills of $900 come to $10,800 and stay out of sight.\n\n**Review 2:** each week, someone outside accounts payable takes the list of paid invoices, compares every one with receiving records, and follows up on any with no receipt. That works at the level of single bills, is independent, and is frequent. It **could compensate**. The budget review could not.",
+          "text": "Cub Co. stopped matching invoices. A quarterly budget review asks about differences over 5%. On Maintenance's $300,000 budget, anything under $15,000 passes, so twelve false $900 bills ($10,800) slip through. A weekly, independent check of every paid invoice against receiving records works on single bills, so it **could compensate**.",
           "followups": [
             "Is review 2 better than restoring the match?",
             "Would a lower threshold rescue review 1?",
@@ -514,7 +514,7 @@
       ],
       "versions": {
         "isc-reconciling-and-improving-processes.compensating-control-scenario.card-plain": 1,
-        "isc-reconciling-and-improving-processes.compensating-control-scenario.card-example": 1,
+        "isc-reconciling-and-improving-processes.compensating-control-scenario.card-example": 2,
         "isc-reconciling-and-improving-processes.compensating-control-scenario.card-matters": 1
       }
     },
@@ -582,9 +582,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.event-log-fields.card-example.v1",
+          "id": "isc-reconciling-and-improving-processes.event-log-fields.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co. pulls this from its ERP system:\n\n| Invoice | Activity | Time | User |\n|---|---|---|---|\n| 801 | Recorded | May 3, 9:10 | lee |\n| 802 | Recorded | May 3, 9:25 | lee |\n| 801 | Paid | May 4, 14:00 | kim |\n| 802 | Approved | May 4, 15:30 | diaz |\n| 801 | Approved | May 6, 10:05 | diaz |\n| 802 | Paid | May 7, 14:00 | kim |\n\nGather the lines by invoice, and sort by time. Invoice 802 was recorded, approved, and paid. Invoice 801 was recorded, **paid, and then approved**, two days after the money had left. In the raw list that is easy to miss, and the three fields together bring it out.",
+          "text": "| Invoice | Activity | Time |\n|---|---|---|\n| 801 | Recorded | May 3, 9:10 |\n| 801 | Paid | May 4, 14:00 |\n| 801 | Approved | May 6, 10:05 |\n\nGrouping by the case ID (invoice 801) and sorting by timestamp shows the activities in order: it was **paid before it was approved**: approval came two days after the money left.",
           "followups": [
             "Which check would list invoice 801 automatically?",
             "What would the log miss about invoice 801?",
@@ -608,7 +608,7 @@
       ],
       "versions": {
         "isc-reconciling-and-improving-processes.event-log-fields.card-plain": 1,
-        "isc-reconciling-and-improving-processes.event-log-fields.card-example": 1,
+        "isc-reconciling-and-improving-processes.event-log-fields.card-example": 2,
         "isc-reconciling-and-improving-processes.event-log-fields.card-matters": 1
       }
     },
@@ -770,9 +770,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.order-of-improvements.card-example.v1",
+          "id": "isc-reconciling-and-improving-processes.order-of-improvements.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co. spends 30 hours a week building a sales report: clerks copy figures from the ERP system into a spreadsheet, format it, and email it to 12 managers. Someone suggests a bot.\n\nWorking down the list instead:\n\n1. **Eliminate:** nine of the managers say that they never open it. The spreadsheet checks nothing, so it isn't a control.\n2. **Configure:** the other three want one table, which the ERP system can email by itself every Monday.\n\nThe job is done at step 2, with no bot to build or maintain. Had Koala started at step 3, it would now own a machine that faithfully produces a report for nine people who don't read it.",
+          "text": "Koala Co. spends 30 hours a week building a sales report for 12 managers, and someone proposes a bot.\n\n1. **Eliminate:** nine managers never open it, and it checks nothing, so it is not a control. Drop their copies.\n2. **Configure:** the ERP system can email the other three a table every Monday.\n\nNo bot is needed.",
           "followups": [
             "What if the spreadsheet had caught errors?",
             "What controls does the ERP change need?",
@@ -796,7 +796,7 @@
       ],
       "versions": {
         "isc-reconciling-and-improving-processes.order-of-improvements.card-plain": 1,
-        "isc-reconciling-and-improving-processes.order-of-improvements.card-example": 1,
+        "isc-reconciling-and-improving-processes.order-of-improvements.card-example": 2,
         "isc-reconciling-and-improving-processes.order-of-improvements.card-matters": 1
       }
     },
@@ -864,9 +864,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.choosing-among-options.card-example.v1",
+          "id": "isc-reconciling-and-improving-processes.choosing-among-options.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co.'s web orders have to be retyped into its ERP system. Two fixes are offered.\n\n- **A bot** retypes them: $6,000 to build, saving $24,000 a year. Payback: $6,000 ÷ $24,000 × 12 = 3 months.\n- **A direct link** from the web shop, which the ERP system already supports: $12,000 to set up, saving $30,000 a year. Payback: $12,000 ÷ $30,000 × 12 = 4.8 months.\n\nThe bot pays back sooner. But over three years it is worth 3 × $24,000 - $6,000 = $66,000, and the link 3 × $30,000 - $12,000 = **$78,000**. The link also ends the retyping, while the bot would keep doing it, and would stop whenever the web page changed its layout.",
+          "text": "Cub Co. retypes web orders into its ERP system.\n\n- **Bot:** $6,000, saves $24,000 a year. Payback $6,000 ÷ $24,000 × 12 = 3 months.\n- **Direct link:** $12,000, saves $30,000 a year. Payback $12,000 ÷ $30,000 × 12 = 4.8 months.\n\nThe link wins: over three years it nets 3 × $30,000 - $12,000 = $78,000, against the bot's $66,000, and it ends the retyping.",
           "followups": [
             "What controls would the direct link need?",
             "What if the ERP system couldn't be linked?",
@@ -890,7 +890,7 @@
       ],
       "versions": {
         "isc-reconciling-and-improving-processes.choosing-among-options.card-plain": 1,
-        "isc-reconciling-and-improving-processes.choosing-among-options.card-example": 1,
+        "isc-reconciling-and-improving-processes.choosing-among-options.card-example": 2,
         "isc-reconciling-and-improving-processes.choosing-among-options.card-matters": 1
       }
     },
@@ -1099,9 +1099,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.partial-match-by-count-and-value.card-steps.v1",
+          "id": "isc-reconciling-and-improving-processes.partial-match-by-count-and-value.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Share by count.** Skipped invoices over all invoices: 900 ÷ 1,200 = **75%**.\n2. **Share by value.** Skipped dollars over all dollars: $500,000 ÷ $2,500,000 = **20%**.\n3. **Read them together.** The other 300 invoices hold $2,500,000 - $500,000 = $2,000,000, so the clerks check a quarter of the invoices and cover 80% of the money. That is why the shortcut seems reasonable.\n4. **See what it leaves open.** The unmatched $500,000 is never compared with an order or a receipt, so a made-up bill for $1,900 goes straight to payment.\n\nThe slip is to quote only one of the two. \"20%\" makes the risk sound small, and \"75%\" makes the loss sound larger than it could be.",
+          "text": "1. **Share by count:** 900 ÷ 1,200 = **75%** of invoices are unmatched.\n2. **Share by value:** $500,000 ÷ $2,500,000 = **20%** of dollars are unmatched.\n3. **Read both:** matching still covers 80% of the money, but no unmatched bill is compared with a receipt. A made-up $1,900 bill would be paid.\n\nDo not quote only one of the two shares.",
           "followups": [
             "Is this a deviation or a control gap?",
             "What if management had approved the $2,000 limit?",
@@ -1125,7 +1125,7 @@
       ],
       "versions": {
         "isc-reconciling-and-improving-processes.partial-match-by-count-and-value.card-plain": 1,
-        "isc-reconciling-and-improving-processes.partial-match-by-count-and-value.card-steps": 1,
+        "isc-reconciling-and-improving-processes.partial-match-by-count-and-value.card-steps": 2,
         "isc-reconciling-and-improving-processes.partial-match-by-count-and-value.card-matters": 1
       }
     }

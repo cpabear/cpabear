@@ -3,33 +3,33 @@
   "hash": "f414d55e0a92",
   "answers": [
     {
-      "id": "MCQ-AUD-01132.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01132.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is completeness. Complete criteria omit no relevant factors, and criteria that count electricity but leave out natural gas, 40% of the energy the plants use, omit a factor that could change a user's view of whether Panda met its energy-use target.\n\n**Relevance.** The criteria do relate to the subject matter: they measure the plants' energy use, which is what Panda's statement is about. The problem is not what they measure but what they leave out.\n\n**Objectivity.** Objective criteria are free from bias. An outside engineering firm with no stake in the results wrote them, and nothing in the facts suggests they lean toward a particular outcome.\n\n**Measurability.** Measurable criteria allow reasonably consistent measurements. These spell out how to measure each kilowatt-hour so that different measurers reach the same totals, which is exactly what measurability asks.\n\n**Completeness.** This is the answer. A statement that the plants met an energy-use target, measured by criteria that ignore 40% of the energy used, could tell users the target was met when the full picture says otherwise. Leaving out a relevant factor makes the criteria incomplete.\n\nThe fact that the criteria are published on Panda's website shows they are available to users, a separate requirement that they do meet. Because they are not suitable, the CPA may not accept the engagement as it stands; Panda would need to add natural gas or narrow its statement to electricity use.",
+      "text": "The answer is completeness. Complete criteria omit no relevant factors, and leaving out natural gas, 40% of the energy used, omits one.\n\n**Relevance.** The criteria do relate to the subject matter, the plants' energy use. The problem is what they leave out.\n\n**Objectivity.** Objective means free from bias, and an outside firm with no stake in the results wrote them.\n\n**Measurability.** Different measurers reach the same totals, which is exactly this trait.\n\n**Completeness.** This is the answer. The target could appear met because a large share of energy use is ignored.",
       "followups": [
         "How could Panda fix the criteria so the engagement can proceed?",
         "Why doesn't publishing the criteria make them suitable?",
         "What happens when suitable criteria are not public?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01132.mcq-concept.v1",
+      "id": "MCQ-AUD-01132.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the four characteristics of suitable criteria. Criteria are the benchmarks a subject matter is measured against, and a practitioner's opinion or conclusion means only as much as the benchmark behind it. So the SSAEs let a practitioner accept an attestation engagement only if the criteria are suitable:\n\n| Characteristic | The question it answers | Panda's criteria |\n|---|---|---|\n| Relevant | Do they relate to the subject matter? | Yes: they measure energy use |\n| Objective | Are they free from bias? | Yes: written by an outside firm with no stake in the results |\n| Measurable | Do they allow reasonably consistent measurements? | Yes: different measurers reach the same totals |\n| Complete | Do they omit no relevant factors? | No: natural gas, 40% of the energy, is left out |\n\nSeparately, the criteria must be available to the intended users. Panda's are published on its website, so that test is met too.\n\nThe four characteristics work as a set, and failing any one is enough. Panda's criteria pass three of them, which is what makes the question tricky, but a statement about meeting an energy-use target cannot ignore 40% of the energy the plants use. That omission could change a user's view of whether the target was met, so the criteria lack completeness. Until Panda adds natural gas or narrows its statement to electricity use, the engagement cannot proceed. See [The Building Blocks: Subject Matter, Criteria, and Assertions](/aud/attestation-and-review-engagements/attestation-engagements#the-building-blocks-subject-matter-criteria-and-assertions).",
+      "text": "A practitioner's conclusion means only as much as the benchmark behind it. So an engagement requires suitable criteria:\n\n| Characteristic | Question | Panda's criteria |\n|---|---|---|\n| Relevant | Do they relate to the subject? | Yes |\n| Objective | Are they free from bias? | Yes |\n| Measurable | Do they give consistent results? | Yes |\n| Complete | Do they omit no relevant factors? | No, natural gas is missing |\n\nThey must also be available to users; publishing them on the website does that. Failing any one characteristic is enough, so Panda must add natural gas or narrow its statement to electricity. See [The Building Blocks: Subject Matter, Criteria, and Assertions](/aud/attestation-and-review-engagements/attestation-engagements#the-building-blocks-subject-matter-criteria-and-assertions).",
       "followups": [
         "What if Panda's statement covered electricity use only?",
         "What is the difference between criteria and the subject matter?",
         "What criteria are used in a cybersecurity examination?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01132.mcq-explain-choices": 1,
-    "MCQ-AUD-01132.mcq-concept": 1,
+    "MCQ-AUD-01132.mcq-explain-choices": 2,
+    "MCQ-AUD-01132.mcq-concept": 2,
     "MCQ-AUD-01132.mcq-remember": 1
   }
 }

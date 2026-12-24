@@ -3,16 +3,16 @@
   "hash": "11e3fd983fb2",
   "answers": [
     {
-      "id": "MCQ-BAR-01441.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-01441.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $64,500. Just-in-time trades lower holding costs on a smaller inventory for higher prices, more frequent deliveries, and more stockouts, and the inventory freed is measured in days of cost of goods sold.\n\n**$64,500.** This is the answer. Polar's cost of goods sold is $18,250,000 ÷ 365 = $50,000 a day, so cutting 25 days cuts inventory by $1,250,000. Holding that inventory costs 15% a year (9% for the money and 6% for storage, insurance, and shrinkage), or $187,500. The added costs are $73,000 of higher prices, $30,000 of deliveries, and $20,000 of stockouts, $123,000 in all: $187,500 - $123,000 = $64,500.\n\n**$84,500.** This leaves out the $20,000 of added stockout costs. Holding less inventory means running short more often, and that cost belongs in the analysis; it is the estimate that deserves the closest look.\n\n**$132,500.** This charges the 0.4% price increase only on the $1,250,000 of inventory removed, $5,000. Suppliers raise prices on everything Polar buys: 0.4% × $18,250,000 = $73,000.\n\n**$139,500.** This converts the 25 days using sales per day, $25,550,000 ÷ 365 = $70,000, which makes the inventory cut $1,750,000. Inventory is carried at cost, so a day of inventory is a day of cost of goods sold, $50,000.\n\n| Item | Annual amount |\n|---|---:|\n| Cost of money saved (9% × $1,250,000) | $112,500 |\n| Storage, insurance, and shrinkage saved (6%) | 75,000 |\n| Higher prices (0.4% × $18,250,000) | (73,000) |\n| Orders and deliveries | (30,000) |\n| Added stockouts | (20,000) |\n| Net annual benefit | $64,500 |",
+      "text": "The answer is $64,500. Cutting 25 days of inventory frees $1,250,000, because a day of cost of goods sold is $50,000. At 9% plus 6%, that saves $187,500, against $123,000 of added costs.\n\n**$64,500.** This is the answer: $187,500 saved, less $73,000 of higher prices, $30,000 of deliveries, and $20,000 of stockouts.\n\n**$84,500.** This leaves out the $20,000 of added stockouts, a real cost of holding less inventory.\n\n**$132,500.** This applies the 0.4% price rise only to the $1,250,000 cut, or $5,000. Suppliers charge it on all $18,250,000 of purchases.\n\n**$139,500.** This values a day of inventory at daily sales of $70,000. Inventory is carried at cost, so use $50,000.",
       "followups": [
         "What conditions does just-in-time need to work?",
         "How much could stockouts rise before JIT stops paying?",
         "How does a lower DIO change the cash conversion cycle?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01441.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01441.mcq-explain-choices": 1,
+    "MCQ-BAR-01441.mcq-explain-choices": 2,
     "MCQ-BAR-01441.mcq-concept": 1,
     "MCQ-BAR-01441.mcq-steps": 1
   }

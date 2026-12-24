@@ -1099,9 +1099,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-risk-assessment-procedures.significant-risk-definition.card-example.v1",
+          "id": "aud-risk-assessment-procedures.significant-risk-definition.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries is a private company. The auditor finds two significant risks, each by a different route.\n\n**By judgment:** Panda values a patent at $9 million, using sales forecasts for a product that is not yet on the market. The amount is very uncertain and could be far off, so inherent risk is close to the top of the spectrum.\n\n**By rule:** in December, Panda sold a building to its president's sister, which is not something it normally does. The sale was simple, and nothing about it looked wrong. But it was a significant related party transaction outside the normal course of business, and such a transaction must be treated as a significant risk.\n\nBoth now get the extra procedures.",
+          "text": "Panda Industries, a private company, values a patent at $9 million using forecasts for an unlaunched product. Inherent risk is near the top, so by judgment it is significant.\n\nIt also sells a building to the president's sister, outside its normal business. Even though the sale looks simple, the rule makes a significant related party transaction like this a significant risk.",
           "followups": [
             "What procedures would address the building sale?",
             "Would a routine sale to a relative count?",
@@ -1125,7 +1125,7 @@
       ],
       "versions": {
         "aud-risk-assessment-procedures.significant-risk-definition.card-plain": 1,
-        "aud-risk-assessment-procedures.significant-risk-definition.card-example": 1,
+        "aud-risk-assessment-procedures.significant-risk-definition.card-example": 2,
         "aud-risk-assessment-procedures.significant-risk-definition.card-matters": 1
       }
     },
@@ -1569,9 +1569,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-risk-assessment-procedures.revised-detection-risk.card-steps.v1",
+          "id": "aud-risk-assessment-procedures.revised-detection-risk.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Before the test.** The company's part is 80% × 50% = 40%. Detection risk is 4% ÷ 40% = **10%**.\n2. **After the test.** The control failed, so control risk is 100%, and the company's part is 80% × 100% = 80%. Detection risk is 4% ÷ 80% = **5%**.\n3. **Read the change.** The auditor may now miss half as much as before. It needs more persuasive evidence: more reliable tests, closer to year-end, on more items.\n\nTwo things stay fixed: inherent risk, because a failed control does not change how hard the item is, and audit risk, because the auditor's goal is the same. The slip is to let audit risk rise and leave the testing alone.",
+          "text": "1. **Before the test:** detection risk = audit risk ÷ (inherent × control risk) = 4% ÷ (80% × 50%) = **10%**.\n2. **After the failed test:** control risk is 100%, so 4% ÷ (80% × 100%) = **5%**.\n3. **Respond:** lower detection risk calls for more persuasive substantive work, such as more reliable evidence, year-end timing, or larger samples.\n\nAudit risk stays 4%, and inherent risk does not change.",
           "followups": [
             "What would audit risk be if nothing changed?",
             "What if control risk rose only to 75%?",
@@ -1595,7 +1595,7 @@
       ],
       "versions": {
         "aud-risk-assessment-procedures.revised-detection-risk.card-plain": 1,
-        "aud-risk-assessment-procedures.revised-detection-risk.card-steps": 1,
+        "aud-risk-assessment-procedures.revised-detection-risk.card-steps": 2,
         "aud-risk-assessment-procedures.revised-detection-risk.card-matters": 1
       }
     }

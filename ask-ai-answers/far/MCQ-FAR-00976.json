@@ -15,33 +15,33 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00976.mcq-concept.v1",
+      "id": "MCQ-FAR-00976.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what an unrecorded liability does to the balance sheet, which depends on what the liability was for.\n\n**Each liability has an other side.** Recording a liability always takes a debit somewhere, and that debit decides the effect on current assets:\n\n| Unrecorded item | Debit | Current assets | Current liabilities |\n|---|---|---:|---:|\n| Inventory received December 30 | Inventory | +50,000 | +50,000 |\n| Legal fees for December services | Legal fees expense | | +25,000 |\n| **Total** | | **+50,000** | **+75,000** |\n\nBoth are Year 2 liabilities, because Grizzly received the goods and the services by December 31, whenever the invoices arrive. That is the rule behind the search for unrecorded liabilities.\n\n**The ratio effect.** The corrected ratio is $550,000 ÷ $325,000 = 1.69, down from $500,000 ÷ $250,000 = 2.00. Part of the drop comes from the inventory: adding the same amount to both sides pulls a ratio above 1 toward 1, even though working capital does not change. The rest comes from the legal fees, which add to liabilities alone and reduce working capital by $25,000.\n\nSo unrecorded liabilities flatter a company's liquidity in the draft, and finding them matters even when, like the inventory, they change working capital not at all. See [Review Findings](/far/accounting-basics/reconciling-inventory-ppe-and-payables#review-findings-4).",
+      "text": "Recording a liability also takes a debit, and that debit decides the effect on current assets:\n\n| Unrecorded item | Debit | Current assets | Current liabilities |\n|---|---|---:|---:|\n| Inventory received December 30 | Inventory | +50,000 | +50,000 |\n| Legal fees for December services | Legal fees expense | | +25,000 |\n| **Total** | | **+50,000** | **+75,000** |\n\nBoth belong in Year 2 because Grizzly received the goods and services by December 31, whenever the invoices arrive. Adding the same amount to current assets and liabilities also pulls a ratio above 1 down toward 1. See [Review Findings](/far/accounting-basics/reconciling-inventory-ppe-and-payables#review-findings-4).",
       "followups": [
         "Why does adding equally to both sides lower the ratio?",
         "What procedures would find these two items?",
         "How do held checks affect the current ratio instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00976.mcq-steps.v1",
+      "id": "MCQ-FAR-00976.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the other side of each item.** Inventory received: an asset and a liability. Legal fees for December services: an expense and a liability.\n2. **Correct current assets.** $500,000 + $50,000 = $550,000.\n3. **Correct current liabilities.** $250,000 + $50,000 + $25,000 = $325,000.\n4. **Compute the ratio.** $550,000 ÷ $325,000 = 1.69.\n5. **Check it against the draft.** The draft ratio was $500,000 ÷ $250,000 = 2.00. Working capital falls from $250,000 to $550,000 - $325,000 = $225,000, the $25,000 of legal fees; the inventory adds equally to both sides and leaves working capital alone, though it still pulls the ratio toward 1.\n\nThe answer is 1.69.\n\nOn the exam, before adding an unrecorded liability, ask what was debited. Goods received add to both current assets and current liabilities; services received add only to liabilities.",
+      "text": "1. **Correct current assets.** Add the inventory: $500,000 + $50,000 = $550,000.\n2. **Correct current liabilities.** Add both items: $250,000 + $50,000 + $25,000 = $325,000.\n3. **Compute the ratio.** $550,000 ÷ $325,000 = **1.69**.\n\nRemember that goods received add to assets and liabilities, but services received add only to liabilities.",
       "followups": [
         "What entries record the two corrections?",
         "What if the legal services were performed in January?",
         "How would the inventory affect the count reconciliation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-FAR-00976.mcq-explain-choices": 1,
-    "MCQ-FAR-00976.mcq-concept": 1,
-    "MCQ-FAR-00976.mcq-steps": 1
+    "MCQ-FAR-00976.mcq-concept": 2,
+    "MCQ-FAR-00976.mcq-steps": 2
   }
 }

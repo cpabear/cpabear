@@ -3,33 +3,33 @@
   "hash": "fe7e43bc0608",
   "answers": [
     {
-      "id": "MCQ-ISC-00400.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00400.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the bracketed text is a parameter whose value Kodiak sets for its systems. Each bracket is an assignment, an organization-defined parameter that asks Kodiak to supply a value, here the number of attempts and the time period.\n\n**It lets Kodiak choose one option from a list in the control.** That describes a selection, the other kind of organization-defined parameter. A selection gives a list of options and asks the organization to choose one or more. These brackets say \"Assignment,\" and they give no list: they ask Kodiak to supply values of its own.\n\n**It marks an optional control enhancement Kodiak may add.** Control enhancements are separate additions listed with a control that strengthen the base control. The bracketed text is a blank inside the base control's own statement.\n\n**It is a value NIST fixes for every system in a baseline.** The text says \"organization-defined,\" which is the point: NIST leaves the value to each organization, so that one catalog can serve federal agencies, state governments, and private companies with different risks and requirements.\n\n**It is a parameter whose value Kodiak sets for its systems.** This is the answer. Kodiak fills in both assignments, for example with five attempts in 15 minutes. Once set, the values become part of the control statement, and the control is assessed against the completed statement. Setting them is part of tailoring the control without changing the base control or adding an enhancement.\n\nThe shared data center's physical security is there to distract. It is a common control, an idea about how a control is implemented, and it has nothing to do with these parameters.",
+      "text": "The answer is that it is a parameter whose value Kodiak sets for its systems. An **assignment** asks the organization to supply a value, here the number of attempts and the time period.\n\n**It lets Kodiak choose one option from a list in the control.** That is a selection, the other kind of parameter. These brackets say \"Assignment\" and give no list.\n\n**It marks an optional control enhancement Kodiak may add.** Enhancements are separate additions. This text is a blank inside the base control.\n\n**It is a value NIST fixes for every system in a baseline.** The words \"organization-defined\" mean NIST leaves it to each organization.\n\n**It is a parameter whose value Kodiak sets for its systems.** This is the answer. For example, Kodiak might set five attempts in 15 minutes, and the control is assessed against the completed statement.",
       "followups": [
         "What would a selection look like in this control?",
         "How do Bear Co. and Grizzly Inc. fill in this control?",
         "Is setting a parameter the same as tailoring?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00400.mcq-concept.v1",
+      "id": "MCQ-ISC-00400.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests organization-defined parameters in NIST SP 800-53.\n\nThe idea: a catalog written for federal agencies, state governments, and private companies alike cannot fix every number in advance. A three-attempt lockout may suit one organization and frustrate another. So many controls leave blanks for each organization to fill in to fit its own risks and requirements.\n\nThe rule: these blanks, called **organization-defined parameters**, appear in brackets in two forms.\n\n| Form | What it asks | Example from the logon control |\n|---|---|---|\n| **Assignment** | Supply a value, such as a number, a time period, or a frequency | \"[Assignment: organization-defined number] consecutive invalid logon attempts\" |\n| **Selection** | Choose one or more options from a list the control provides | Lock the account, delay the next prompt, notify the administrator, and so on |\n\nOnce the organization sets the values, they become part of the control statement, and the control is assessed against the completed statement. Setting them tailors the control without changing the base control or adding an enhancement.\n\nThe chapter shows the same control filled in two ways. Bear Co. sets five attempts in 15 minutes and selects two actions; Grizzly Inc. sets three attempts in 10 minutes and a 30-minute lockout. Both implement the same control.\n\nKodiak's IT director is reading two assignments: a number of attempts and a time period. Kodiak sets both values for its billing system, so the bracketed text is a parameter whose value Kodiak sets. See [Organization-Defined Parameters](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#organization-defined-parameters).",
+      "text": "A catalog used by very different organizations cannot fix every number. So many controls leave blanks called **organization-defined parameters**, in two forms:\n\n| Form | What it asks |\n|---|---|\n| **Assignment** | Supply a value, such as a number, time period, or frequency |\n| **Selection** | Choose options from a list the control provides |\n\nOnce set, the values become part of the control statement, and the control is assessed against it. This tailors the control without changing the base control. Kodiak's logon limit has two assignments, which it fills in. See [Organization-Defined Parameters](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#organization-defined-parameters).",
       "followups": [
         "Who assesses the control once values are set?",
         "How is a parameter different from a control enhancement?",
         "Where are SP 800-53's control baselines published?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00400.mcq-explain-choices": 1,
-    "MCQ-ISC-00400.mcq-concept": 1,
+    "MCQ-ISC-00400.mcq-explain-choices": 2,
+    "MCQ-ISC-00400.mcq-concept": 2,
     "MCQ-ISC-00400.mcq-remember": 1
   }
 }

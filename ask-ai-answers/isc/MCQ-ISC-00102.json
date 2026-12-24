@@ -3,33 +3,33 @@
   "hash": "9f03bfcea45f",
   "answers": [
     {
-      "id": "MCQ-ISC-00102.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00102.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is exceptions in authorization, because approval must precede deployment. Bear's policy requires the application owner to approve each change before it is deployed. For 6 of the 25 changes, the approval is dated two to five days after deployment, so those changes reached production without authorization.\n\n**No exceptions, because every sampled change was approved and tested.** Every ticket carries the owner's signature, but the policy requires approval before deployment. An approval signed after the change is already live did not authorize it; it only acknowledged it. The dates are the evidence that matters here.\n\n**No exceptions, because after-the-fact approval is allowed for urgent fixes.** After-the-fact approval is acceptable only for genuine emergencies handled under the emergency change process, which has its own requirements and its own review. None of the 6 changes was logged as an emergency, so the normal rule applies to them.\n\n**Exceptions in testing, because the changes were tested before approval.** Testing a change before it is approved is the normal order: the approver typically relies on the test results. Every change passed its tests in staging, so testing is not where these changes failed.\n\n**Exceptions in authorization, because approval must precede deployment.** This is the answer. The authorization policy asks whether each change was approved by an appropriate person before deployment. Comparing the approval date with the deployment date is part of testing that control, and for 6 changes the approval came after. Each of the 6 is an exception in the authorization control, whatever its later sign-off.\n\nThe point is timing: an approval dated after deployment is an exception even when the signature is genuine and the change works.",
+      "text": "The answer is exceptions in authorization, because approval must precede deployment. For 6 changes the owner approved only after the change was live.\n\n**No exceptions, because every sampled change was approved and tested.** A signature after deployment did not authorize the change.\n\n**No exceptions, because after-the-fact approval is allowed for urgent fixes.** Only genuine emergencies under the emergency process qualify, and none of the 6 was logged as one.\n\n**Exceptions in testing, because the changes were tested before approval.** Testing before approval is normal, since approvers rely on test results.\n\n**Exceptions in authorization, because approval must precede deployment.** This is the answer. Each late approval is a failure of the authorization control.",
       "followups": [
         "What evidence shows when a change was deployed?",
         "What would make an after-the-fact approval acceptable?",
         "Which other change control policies should the auditor test?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00102.mcq-concept.v1",
+      "id": "MCQ-ISC-00102.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the authorization policy in change management, and how an auditor tests it.\n\nThe idea in plain English: authorization is permission to make a change. Permission only means something if it comes before the change. A signature after the change is live records that someone found out about it, not that anyone allowed it.\n\nThe rule: the authorization policy asks, \"Is each change approved by an appropriate person before deployment?\" Testing it takes two checks on each sampled change:\n\n1. Was it approved by an appropriate person?\n2. Was the approval dated before the deployment?\n\nOnly a genuine emergency change, handled under the emergency policy, may be approved after the fact, and that route has its own conditions: a definition of what qualifies, a designated approver, formal approval within a set period, and a review of whether it really was an emergency.\n\nApplied to Bear Co., the auditor's 25 changes all carry the application owner's approval and all passed testing in staging. That satisfies the first check for all 25. But for 6 of them, the approval is dated two to five days after deployment, so they fail the second check. None was logged as an emergency, so the emergency route does not rescue them. Testing is not the problem: testing before approval is the normal order. The 6 changes are exceptions in authorization. See [Testing Change Control Policies](/isc/information-systems/change-management#testing-change-control-policies).",
+      "text": "Authorization is permission given before a change. Testing it takes two checks on each sampled change:\n\n1. Did an appropriate person approve it?\n2. Is the approval dated before deployment?\n\nOnly a genuine emergency change, handled under the emergency policy, may be approved afterward, with its own conditions such as a set deadline and review.\n\nBear's 25 changes pass the first check. Six fail the second, and none was logged as an emergency.\n\nSee [Testing Change Control Policies](/isc/information-systems/change-management#testing-change-control-policies).",
       "followups": [
         "Who counts as an appropriate person to approve a change?",
         "How would the auditor confirm the deployment dates?",
         "What does the code review policy ask?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00102.mcq-explain-choices": 1,
-    "MCQ-ISC-00102.mcq-concept": 1,
+    "MCQ-ISC-00102.mcq-explain-choices": 2,
+    "MCQ-ISC-00102.mcq-concept": 2,
     "MCQ-ISC-00102.mcq-remember": 1
   }
 }

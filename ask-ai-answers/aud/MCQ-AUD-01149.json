@@ -3,33 +3,33 @@
   "hash": "8dd05b9bf88a",
   "answers": [
     {
-      "id": "MCQ-AUD-01149.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01149.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that it may be issued without an alert restricting its use. Under AT-C 215, as revised by SSAE 19, an agreed-upon procedures report includes a restricted-use alert only when the practitioner decides one is needed. The CPA sees no need here, so Panda's other lenders may read the report.\n\n**Its use must be restricted to Kodiak Bank, the engaging party.** An agreed-upon procedures report is not automatically restricted to the engaging party. Whether to restrict it is the practitioner's judgment.\n\n**It may be issued without an alert restricting its use.** This is the answer. The report still states that it may not be suitable for any other purpose and that users are responsible for deciding whether the procedures meet their needs, so the other lenders read it with that warning in front of them.\n\n**It must include an opinion so other lenders can rely on it.** An agreed-upon procedures report gives no opinion or conclusion, whoever reads it. Each reader draws its own conclusions from the findings.\n\n**It must be restricted to Kodiak Bank and Panda, the parties named in it.** The report does identify the engaging party and the responsible party, but naming them does not restrict its use.\n\nKodiak Bank's acknowledgment that the procedures are appropriate for its purpose is a required part of the engagement, and it is in place. It does not limit who else may read the report.",
+      "text": "The answer is that it may be issued without an alert restricting its use. An agreed-upon procedures (AUP) report includes a restricted-use alert only when the practitioner decides one is needed.\n\n**Its use must be restricted to Kodiak Bank, the engaging party.** Restriction is not automatic. It is the practitioner's judgment.\n\n**It may be issued without an alert restricting its use.** This is the answer. The CPA sees no need. The report still says it may not be suitable for any other purpose, and that users must decide whether the procedures meet their needs.\n\n**It must include an opinion so other lenders can rely on it.** An AUP report gives no opinion or conclusion, whoever reads it. Readers draw their own conclusions from the findings.\n\n**It must be restricted to Kodiak Bank and Panda, the parties named in it.** The report identifies the engaging party and the responsible party, but naming them does not restrict its use.",
       "followups": [
         "What must Panda's other lenders decide before relying on it?",
         "What statements must every AUP report include?",
         "Does the CPA need to be independent of Kodiak Bank?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01149.mcq-concept.v1",
+      "id": "MCQ-AUD-01149.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests whether an agreed-upon procedures report must be restricted. In an AUP engagement, the practitioner performs specific procedures the engaging party has agreed to and reports the findings, with no opinion or conclusion, and users draw their own conclusions. It is tempting to think such a report must stay with the party that chose the procedures, but under AT-C 215, as revised by SSAE 19, it need not:\n\n- The report includes an alert restricting its use only when the practitioner decides one is needed.\n- Every AUP report still states that the engaging party has agreed to the procedures and acknowledged that they are appropriate for its purpose, that the report may not be suitable for any other purpose, and that users are responsible for deciding whether the procedures meet their needs.\n\nThose statements put any reader on notice that the procedures were chosen for someone else's purpose, so a restriction is not automatic.\n\nCompare the cases in the chapter where a restriction is required: an examination or review report whose criteria are available only to specified parties, and an examination report on a projection.\n\nKodiak Bank has acknowledged the procedures, the CPA sees no need for a restriction, and Panda's other lenders want to read the report. So the report may be issued without an alert restricting its use. See [Agreed-Upon Procedures Engagements](/aud/attestation-and-review-engagements/attestation-engagements#agreed-upon-procedures-engagements).",
+      "text": "In an agreed-upon procedures (AUP) engagement, the practitioner performs specific procedures and reports the findings, with no opinion or conclusion. Under AT-C 215, as revised by SSAE 19, the report includes a restricted-use alert only when the practitioner decides one is needed.\n\nEvery AUP report still says that:\n\n- the engaging party agreed to the procedures and acknowledged they are appropriate for its purpose,\n- the report may not be suitable for any other purpose, and\n- users are responsible for deciding whether the procedures meet their needs.\n\nThose statements warn other readers, such as Panda's other lenders, so no alert is required here. See [Agreed-Upon Procedures Engagements](/aud/attestation-and-review-engagements/attestation-engagements#agreed-upon-procedures-engagements).",
       "followups": [
         "Does the report still mention the bank's acknowledgment?",
         "What makes an examination report need a restricted-use alert?",
         "Why must AUP procedures be specific?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01149.mcq-explain-choices": 1,
-    "MCQ-AUD-01149.mcq-concept": 1,
+    "MCQ-AUD-01149.mcq-explain-choices": 2,
+    "MCQ-AUD-01149.mcq-concept": 2,
     "MCQ-AUD-01149.mcq-remember": 1
   }
 }

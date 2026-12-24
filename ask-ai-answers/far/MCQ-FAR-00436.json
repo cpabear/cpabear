@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00436.mcq-concept.v1",
+      "id": "MCQ-FAR-00436.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the gain or loss when bonds are retired before maturity. Retiring bonds early means buying back a liability. If Polar pays more than the amount the bonds are carried at, it has a loss; if it pays less, a gain.\n\nThe rule: gain (loss) = net carrying amount - reacquisition price.\n\n- The **reacquisition price** is what Polar pays to retire the bonds, here the call price: $500,000 × 101% = $505,000.\n- The **net carrying amount** is face value plus any unamortized premium, or minus any unamortized discount and issue costs: $500,000 - $12,000 - $3,000 = $485,000.\n\nDebt issue costs are a direct deduction from the carrying amount, so they come off the books along with the discount. Polar pays $505,000 for debt carried at $485,000, a $20,000 loss. The gain or loss is reported in income from continuing operations; the extraordinary item classification no longer exists.\n\nBecause the call came immediately after an interest payment, the carrying amount is already current: there is no interest or amortization to bring up to date first. The 99 market price does not matter, because Polar paid the call price.\n\nThat is why the answer is $20,000. See [Extinguishment of Debt](/far/liabilities/long-term-liabilities-and-bonds#extinguishment-of-debt).",
+      "text": "Retiring bonds early means buying back a liability. Paying more than its carrying amount is a loss, and paying less is a gain.\n\n- **Reacquisition price:** what the issuer pays, here the 101 call price, not the market price.\n- **Net carrying amount:** face plus unamortized premium, or minus unamortized discount and issue costs.\n\nPolar pays $505,000 for debt carried at $485,000, a $20,000 loss in income from continuing operations. The call was right after an interest payment, so no amortization needs updating. See [Extinguishment of Debt](/far/liabilities/long-term-liabilities-and-bonds#extinguishment-of-debt).",
       "followups": [
         "How would a premium change the gain or loss?",
         "What if the call came between interest dates?",
         "Why are issue costs not written off when paid?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00436.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00436.mcq-explain-choices": 1,
-    "MCQ-FAR-00436.mcq-concept": 1,
+    "MCQ-FAR-00436.mcq-concept": 2,
     "MCQ-FAR-00436.mcq-steps": 1
   }
 }

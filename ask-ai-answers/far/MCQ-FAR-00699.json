@@ -3,33 +3,33 @@
   "hash": "307a3f7b968e",
   "answers": [
     {
-      "id": "MCQ-FAR-00699.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00699.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Prospectively, as a change in accounting estimate.\" A change in valuation technique made because it gives an equally or more representative measurement, here because reliable forecasts became available, is a change in accounting estimate. Polar reflects the lower value in Year 2 and later periods and does not restate earlier years.\n\n**Retrospectively, as a change in accounting principle.** Restating prior periods is the treatment for a change in accounting principle, a switch from one generally accepted method to another. Polar has not changed its principle: the shares are measured at fair value before and after. Only the way Polar estimates that fair value has changed.\n\n**Prospectively, as a change in accounting estimate.** This is the answer. New information made a different technique more representative, so the $300,000 lower value is part of Year 2's change in the shares' fair value, reported in net income with the rest of the year's change. Earlier years' amounts stand.\n\n**As the correction of an error in prior periods.** The earlier measurements were appropriate with the information available when they were made. New information that improves an estimate does not make the old estimate an error.\n\n**In other comprehensive income until the shares are sold.** Changes in the fair value of equity securities are reported in net income, and a change in technique does not move them to other comprehensive income.\n\nOne disclosure point goes with the answer: the disclosures normally required for a change in estimate are not required, but Polar's fair value disclosures describe the change in technique and the reason for it.",
+      "text": "The answer is \"Prospectively, as a change in accounting estimate.\" A change to an equally or more representative valuation technique is a change in estimate. Earlier years are not restated.\n\n**Retrospectively, as a change in accounting principle.** The principle, fair value, is unchanged. Only the way of estimating it changed.\n\n**Prospectively, as a change in accounting estimate.** This is the answer. The $300,000 lower value is part of Year 2's change in fair value.\n\n**As the correction of an error in prior periods.** Earlier values were sound on the information then available.\n\n**In other comprehensive income until the shares are sold.** Changes in equity securities' fair value go to net income.",
       "followups": [
         "What reasons justify switching valuation techniques?",
         "Can Polar average the two techniques' results instead?",
         "Which disclosures describe the change in technique?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00699.mcq-concept.v1",
+      "id": "MCQ-FAR-00699.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a change in valuation technique is accounted for.\n\nAn entity applies its valuation techniques consistently from period to period. It may change a technique, or how it applies one (such as new weights for several techniques), when the change gives a measurement that is equally or more representative of fair value. The chapter lists the usual reasons: new markets develop, new information becomes available, information used before is no longer available, techniques improve, or market conditions change.\n\nThe rule: the revised measurement is a **change in accounting estimate**, applied **prospectively**. It affects the period of the change and later periods, and prior periods are not restated. The disclosures normally required for a change in estimate are not required, but the fair value disclosures for Level 2 and Level 3 measurements describe the change in technique and the reason for it.\n\nThe logic is that the measurement objective never changed. Polar measured the shares at fair value before and after; only its way of estimating that value improved. That makes it an estimate change, not a change in principle and not an error.\n\nFor Polar, the $300,000 lower value from the discounted cash flow model is simply part of Year 2's change in the shares' fair value, reported in net income, and the prior years' amounts stand. See [Using and Changing Valuation Techniques](/far/special-topics-and-transactions/fair-value-measurement#using-and-changing-valuation-techniques).",
+      "text": "An entity applies valuation techniques consistently. It may change one when the new measurement is equally or more representative of fair value, for instance when new information becomes available.\n\nThe change is a **change in accounting estimate**, applied **prospectively**. The usual disclosures for a change in estimate are not required, but the fair value disclosures for Level 2 and 3 measurements describe the change and why. See [Using and Changing Valuation Techniques](/far/special-topics-and-transactions/fair-value-measurement#using-and-changing-valuation-techniques).",
       "followups": [
         "What if Polar switched techniques without any new information?",
         "How does Polar pick a value from several techniques?",
         "Does the $300,000 decline go to net income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-00699.mcq-explain-choices": 1,
-    "MCQ-FAR-00699.mcq-concept": 1,
+    "MCQ-FAR-00699.mcq-explain-choices": 2,
+    "MCQ-FAR-00699.mcq-concept": 2,
     "MCQ-FAR-00699.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "cd3c1df7049d",
   "answers": [
     {
-      "id": "MCQ-ISC-00522.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00522.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the test was performed by the network engineers who administer the systems tested. Penetration testers should be independent of the people who run the systems, and this is the only fact that fails one of the questions a CPA asks about a test.\n\n**It was performed by the network engineers who administer the systems tested.** This is the answer. Engineers testing their own work have a conflict of interest: a weakness they find is one they left in place. They also share the blind spots that let the weaknesses in. A test run by the people it evaluates is weak evidence.\n\n**It was performed by an outside firm that received a network diagram in advance.** Giving testers some information makes this a gray-box test, a legitimate approach that simulates an attacker with a foothold. It does not undermine the test, and an outside firm is independent of Polar's engineers.\n\n**It found two high-risk weaknesses, both fixed within the 30 days the policy allows.** Finding weaknesses is the point of a penetration test. Fixing them within the policy's deadline shows the remediation process working, which is what the auditor wants to see.\n\n**It was performed in November, eleven months after the prior year's test.** The policy requires an annual test, and eleven months after the prior one is within that frequency.",
+      "text": "The answer is that the test was performed by the network engineers who administer the systems tested. Penetration testers should be independent of the people who run the systems.\n\n**It was performed by the network engineers who administer the systems tested.** This is the answer. They have a conflict of interest and share the blind spots that let weaknesses in.\n\n**It was performed by an outside firm that received a network diagram in advance.** This is a legitimate gray-box test by independent testers.\n\n**It found two high-risk weaknesses, both fixed within the 30 days the policy allows.** Finding weaknesses is the point, and timely fixes show remediation working.\n\n**It was performed in November, eleven months after the prior year's test.** The policy requires a yearly test, and this timing meets it.",
       "followups": [
         "What four questions does a CPA ask about a test report?",
         "What if the high-risk findings took 45 days to fix?",
         "How would a black-box test change the evidence?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00522.mcq-concept.v1",
+      "id": "MCQ-ISC-00522.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a CPA uses an entity's own penetration test as evidence.\n\nThe idea: a CPA usually does not run penetration tests. The entity hires or assigns testers, and the CPA inspects the report. A report is only as good as the test behind it, so the CPA asks whether the test can be relied on before using its results.\n\nThe rule: the CPA asks four questions about any scan or penetration test. Did it cover the systems within the scope of the engagement? Was it performed as often as policy requires? Were the testers qualified and, for penetration tests, independent of the people who run the systems? Were the findings tracked and fixed, or formally accepted as a risk, within the policy's deadlines?\n\nPolar's candidate facts, against those questions:\n\n| Fact about the test | Question it bears on | Concern? |\n|---|---|---|\n| Performed by the network engineers who administer the systems | Were the testers independent? | Yes |\n| Performed by an outside firm that had a network diagram | Were the testers independent? | No: a gray-box test by outsiders |\n| Two high-risk weaknesses, both fixed within 30 days | Were findings fixed on time? | No |\n| November, eleven months after the prior test | Was it performed as often as required? | No |\n\nIndependence matters because the engineers who administer the systems would be grading their own work. A weakness they missed while running the systems is one they may miss again while testing them.\n\nSo the fact that should most concern the auditor is that the systems' own engineers performed the test. See [Using Vulnerability Scans and Penetration Tests](/isc/security/security-testing#using-vulnerability-scans-and-penetration-tests).",
+      "text": "A CPA usually inspects the entity's own test report, so first asks whether the test can be relied on. Four questions:\n\n- Did it cover the systems in scope?\n- Was it done as often as policy requires?\n- Were testers qualified and, for penetration tests, independent of those who run the systems?\n- Were findings fixed or formally accepted on time?\n\nOnly Polar's engineers testing their own systems fails one. They would be grading their own work. See [Using Vulnerability Scans and Penetration Tests](/isc/security/security-testing#using-vulnerability-scans-and-penetration-tests).",
       "followups": [
         "Which Trust Services Criteria point to penetration testing?",
         "How does a vulnerability scan differ from a penetration test?",
         "What does a gray-box test simulate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00522.mcq-explain-choices": 1,
-    "MCQ-ISC-00522.mcq-concept": 1,
+    "MCQ-ISC-00522.mcq-explain-choices": 2,
+    "MCQ-ISC-00522.mcq-concept": 2,
     "MCQ-ISC-00522.mcq-remember": 1
   }
 }

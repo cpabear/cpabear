@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00590.mcq-concept.v1",
+      "id": "MCQ-BAR-00590.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question reviews the edges of ASC 730 from several sections at once: the software line, prototypes, the alternative future use test, and costs that are not R&D.\n\nThe idea: R&D is expensed as incurred, and only a few related costs ever reach the balance sheet. Each of Grizzly's costs either falls inside ASC 730 and is expensed, falls under the software standards and is capitalized, or falls outside R&D entirely.\n\n| Cost | Rule | R&D expense |\n|---|---|--:|\n| Coding before technological feasibility | For software to be sold, pre-feasibility costs are R&D | $150,000 |\n| Coding after feasibility, before release | Capitalized under ASC 985-20 | 0 |\n| Preproduction prototypes | Typical R&D activity before commercial production | 120,000 |\n| Equipment for the sensor project only | No alternative future use, so full cost now | 80,000 |\n| Legal fees to defend patents | Legal work on patents is not R&D | 0 |\n| Total | | $350,000 |\n\nTwo of these are traps worth naming. The software is one product, but technological feasibility splits its coding into an R&D piece and a capitalized piece. And the equipment's 4-year physical life is irrelevant, because only an alternative future use earns capitalization. See [The General Rule](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#the-general-rule).",
+      "text": "R&D is expensed as incurred, with only a few related costs capitalized. Each Grizzly cost falls in one of three places:\n\n- **R&D expense:** coding before technological feasibility, preproduction prototypes, and equipment with no alternative future use (its physical life does not matter).\n- **Capitalized under software rules:** coding after feasibility and before release (ASC 985-20).\n- **Not R&D:** legal work on patents.\n\nSo technological feasibility splits one software product into two treatments. See [The General Rule](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#the-general-rule).",
       "followups": [
         "Why does technological feasibility split the software costs?",
         "How does a pilot plant fit into these rules?",
         "What other R&D-related items reach the balance sheet?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00590.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00590.mcq-explain-choices": 1,
-    "MCQ-BAR-00590.mcq-concept": 1,
+    "MCQ-BAR-00590.mcq-concept": 2,
     "MCQ-BAR-00590.mcq-steps": 1
   }
 }

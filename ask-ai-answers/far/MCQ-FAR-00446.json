@@ -3,28 +3,28 @@
   "hash": "a34cd4ac2930",
   "answers": [
     {
-      "id": "MCQ-FAR-00446.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00446.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $160,000. When a debtor in a troubled debt restructuring settles debt by issuing equity, it records the shares at their fair value on the settlement date, and the excess of the debt's carrying amount over that fair value is a gain on restructuring.\n\nCarrying amount, including accrued interest: $750,000 + $50,000 = $800,000. Fair value of the shares: 40,000 × $16 = $640,000.\n\n**$0.** This records the shares at the debt's carrying amount, as in a conversion of convertible bonds under their original terms. In a troubled debt restructuring settled with equity, the shares are recorded at fair value, and the excess of the debt over that amount is a gain.\n\n**$110,000.** This compares the shares' fair value with the principal alone: $750,000 - $640,000 = $110,000. The $50,000 of accrued interest is part of the debt settled.\n\n**$160,000.** This is the answer: $800,000 - $640,000 = $160,000.\n\n**$600,000.** This records the shares at their par value, 40,000 × $5 = $200,000, and computes $800,000 - $200,000 = $600,000. Par value only splits the fair value between common stock ($200,000) and additional paid-in capital ($440,000).\n\nThe $25 price a year earlier is there to distract: fair value is measured on the settlement date.\n\n```journal\nDr. Notes payable[l] 750,000\nDr. Interest payable[l] 50,000\nCr. Common stock[e] 200,000\nCr. Additional paid-in capital[e] 440,000\nCr. Gain on restructuring[g] 160,000\n```",
+      "text": "The answer is $160,000. A debtor settling a troubled debt with stock records the shares at their fair value on the settlement date. The gain is the debt's carrying amount, $800,000 with interest, less that value. The shares are worth $640,000 (40,000 × $16).\n\n**$0.** This records the shares at the debt's carrying amount, as when bonds are converted under their original terms. Here the lender is making a concession.\n\n**$110,000.** This compares the shares with the $750,000 principal alone. The $50,000 of interest is settled too.\n\n**$160,000.** This is the answer: $800,000 - $640,000.\n\n**$600,000.** This uses the shares' $200,000 par value. Par only splits the fair value between common stock and additional paid-in capital.\n\nThe $25 price from a year earlier is not used.",
       "followups": [
         "How would settling with land instead change the gains?",
         "What if the shares settled only part of the debt?",
         "Why is a bond conversion recorded differently from this?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00446.mcq-concept.v1",
+      "id": "MCQ-FAR-00446.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests a troubled debt restructuring settled with equity. Panda is in financial difficulty, and the bank accepts shares worth less than what Panda owes in full settlement. Panda gives up $640,000 of value to extinguish $800,000 of debt, and the $160,000 it no longer has to pay is a gain.\n\nThe rule: the debtor records the shares at their **fair value** on the settlement date. The difference between the carrying amount of the debt, including accrued interest, and the fair value of the shares is a gain on restructuring.\n\n| Item | Amount |\n|---|--:|\n| Note payable | $750,000 |\n| Accrued interest | 50,000 |\n| Carrying amount of debt | $800,000 |\n| Fair value of shares (40,000 × $16) | (640,000) |\n| Gain on restructuring | $160,000 |\n\nPar value plays no role in the gain. It only divides the $640,000 between common stock (40,000 × $5 = $200,000) and additional paid-in capital ($440,000). The price a year earlier does not matter either, because fair value is measured when the debt is settled.\n\nThis differs from a conversion of convertible bonds under their original terms, where the shares are recorded at the bonds' carrying amount with no gain or loss. Here the creditor makes a concession, and the gain reports it.\n\nThat is why the answer is $160,000. See [Equity Transfer](/far/liabilities/long-term-liabilities-and-bonds#equity-transfer).",
+      "text": "The bank makes a concession: it accepts stock worth less than it is owed. The debtor records the shares at **fair value** on the settlement date. The debt's carrying amount, including accrued interest, less that value is a gain on restructuring.\n\nPanda gives $640,000 of stock to wipe out $800,000 of debt, so it gains $160,000. Par value does not affect the gain.\n\nThis differs from converting bonds under their original terms, where there is no gain or loss. See [Equity Transfer](/far/liabilities/long-term-liabilities-and-bonds#equity-transfer).",
       "followups": [
         "How is a land transfer's gain split into two parts?",
         "Would the bank use TDR accounting for this?",
         "What if the accrued interest were $90,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00446.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-00446.mcq-explain-choices": 1,
-    "MCQ-FAR-00446.mcq-concept": 1,
+    "MCQ-FAR-00446.mcq-explain-choices": 2,
+    "MCQ-FAR-00446.mcq-concept": 2,
     "MCQ-FAR-00446.mcq-steps": 1
   }
 }

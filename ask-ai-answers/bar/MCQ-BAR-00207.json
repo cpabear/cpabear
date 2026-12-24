@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00207.mcq-concept.v1",
+      "id": "MCQ-BAR-00207.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests which balance sheet items move with sales under the percentage-of-sales method, and then reads a ratio from the projection.\n\nThe method projects the items that rise with sales at their historical percentage of sales: receivables and inventory (here, current assets as a group), fixed assets if the company is at full capacity, and the accounts payable and accrued liabilities that grow on their own as activity rises, the spontaneous liabilities. Notes payable, bonds, and stock stay where they are unless the plan changes them.\n\n| Item | Treatment | Projected |\n|---|---|--:|\n| Current assets | 30% of $6,000,000 | $1,800,000 |\n| Payables and accruals | 12% of $6,000,000 | 720,000 |\n| Note payable, due within a year | Held at its planned amount | 480,000 |\n| Current liabilities | | $1,200,000 |\n| Long-term debt | Not current | Excluded |\n\nThe note is the subtle item. It is current, because it is due within a year, so it belongs in current liabilities. But it is not spontaneous, because it does not rise with sales, so it stays at $480,000.\n\nThe current ratio is $1,800,000 ÷ $1,200,000 = 1.50. See [Projection Techniques: Pro Forma Financial Statements](/bar/business-analysis-prospective/budgeting-forecasting-and-projection#projection-techniques-pro-forma-financial-statements).",
+      "text": "The percentage-of-sales method grows items that rise with sales: current assets, fixed assets if at full capacity, and spontaneous liabilities such as payables and accruals. Notes, bonds, and stock stay unless the plan changes them.\n\nThe note is the subtle item. It is current, so it belongs in current liabilities, but it is not spontaneous, so it does not grow. Long-term debt is not current.\n\nSee [Projection Techniques: Pro Forma Financial Statements](/bar/business-analysis-prospective/budgeting-forecasting-and-projection#projection-techniques-pro-forma-financial-statements).",
       "followups": [
         "Which items stay fixed under the percentage-of-sales method?",
         "What would projected working capital be?",
         "How could turnover ratios project current assets more precisely?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00207.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00207.mcq-explain-choices": 1,
-    "MCQ-BAR-00207.mcq-concept": 1,
+    "MCQ-BAR-00207.mcq-concept": 2,
     "MCQ-BAR-00207.mcq-steps": 1
   }
 }

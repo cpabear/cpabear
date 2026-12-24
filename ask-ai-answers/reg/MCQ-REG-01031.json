@@ -3,16 +3,16 @@
   "hash": "9eba9d50390f",
   "answers": [
     {
-      "id": "MCQ-REG-01031.mcq-explain-choices.v1",
+      "id": "MCQ-REG-01031.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $0; $34,000. A transfer of property to a spouse produces no gain or loss, even when the spouse pays for it, and the spouse takes the transferor's adjusted basis.\n\n**$0; $7,000.** Ben's part is right, but this gives his wife a cost basis equal to the $45,000 she paid: $52,000 - $45,000 = $7,000. Between spouses, the transferor's basis carries over whether the property is given or sold, so her basis is Ben's $18,000.\n\n**$0; $34,000.** This is the answer. Ben recognizes nothing, and his wife's basis is his $18,000, so her sale for $52,000 gives a gain of $52,000 - $18,000 = $34,000.\n\n**$27,000; $7,000.** This treats the sale between spouses as an ordinary taxable sale: Ben recognizes $45,000 - $18,000 = $27,000, and his wife gets a $45,000 cost basis. The total gain, $34,000, is the same, but it is taxed too early and partly to the wrong spouse. A transfer between spouses is not a taxable event.\n\n**$27,000; $34,000.** This taxes the $27,000 of appreciation twice: Ben recognizes it on the transfer, and his wife recognizes it again because she carries over his basis. The two rules go together: Ben has no gain, so the appreciation stays in the carryover basis and is taxed once, when his wife sells.\n\nBen's holding period also tacks on to his wife's, so her gain is long-term if their combined holding period is more than a year.",
+      "text": "The answer is $0; $34,000. A transfer between spouses produces no gain or loss, even for cash, and the recipient takes the transferor's basis, here Ben's $18,000.\n\n**$0; $7,000.** This gives Ben's spouse a $45,000 cost basis: $52,000 - $45,000. Between spouses, the $18,000 basis carries over instead.\n\n**$0; $34,000.** This is the answer: $52,000 - $18,000 = $34,000.\n\n**$27,000; $7,000.** This treats it as a normal taxable sale, with a $45,000 - $18,000 gain to Ben. A transfer between spouses is not taxable.\n\n**$27,000; $34,000.** This taxes the $27,000 of appreciation twice, once to Ben and again through the carried-over basis.",
       "followups": [
         "What if the shares had been worth less than Ben's basis?",
         "Does the rule also cover transfers to a former spouse?",
         "How would a gift to Ben's son be treated instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-01031.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-01031.mcq-explain-choices": 1,
+    "MCQ-REG-01031.mcq-explain-choices": 2,
     "MCQ-REG-01031.mcq-concept": 1,
     "MCQ-REG-01031.mcq-steps": 1
   }

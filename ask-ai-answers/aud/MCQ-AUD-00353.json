@@ -3,33 +3,33 @@
   "hash": "035b7999257e",
   "answers": [
     {
-      "id": "MCQ-AUD-00353.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00353.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is testing and approving each new model version before it is used. A retrained model is a change to the program that codes Panda's invoices, and Panda puts each new version into use the same day without the change management that applies to other programs. This control closes exactly that gap.\n\n**Encrypting the invoice data.** Encryption protects the confidentiality of data, so outsiders cannot read it. It does nothing to show that a new version of the model codes invoices to the right accounts.\n\n**Backing up the model and training data nightly.** Backups are an IT operations control. They let Panda recover a model that is lost, but they would just as faithfully preserve a model that miscodes invoices. They do not stop an inaccurate version from being put into use.\n\n**Testing and approving each new model version before it is used.** This is the answer. Retraining changes how the model behaves, just as rewriting code changes how a program behaves. Testing each new version on invoices whose correct coding is known, and approving it before it goes live, applies change management to the model, the control the monthly retraining now skips.\n\n**Giving the data scientists direct access to production.** This is the opposite of a control. The data scientists build the changes, and giving them direct access to production removes the separation between development and production that change management depends on. It is close to what Panda already does.\n\nThe stakes are classification: a model that miscodes invoices would misstate expenses and assets.",
+      "text": "The answer is testing and approving each new model version before it is used. Retraining changes the program that codes invoices, yet it skips change management.\n\n**Encrypting the invoice data.** This protects confidentiality. It does not show that invoices are coded correctly.\n\n**Backing up the model and training data nightly.** This lets Panda recover a lost model. It would preserve a miscoding model too.\n\n**Testing and approving each new model version before it is used.** This is the answer. Testing on invoices with known coding catches a bad version before it goes live.\n\n**Giving the data scientists direct access to production.** This removes the separation between development and production, so it adds risk.",
       "followups": [
         "What other risks do AI tools bring to financial reporting?",
         "Which assertion do miscoded invoices put at risk?",
         "Does the auditor treat an AI tool as an IT application?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00353.mcq-concept.v1",
+      "id": "MCQ-AUD-00353.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how general IT controls apply to artificial intelligence. The blueprint lists an entity's adoption and use of technologies, including AI, among the factors that affect the risk of material misstatement. For the auditor, an AI tool is another IT application, and the same questions apply: what does it do in financial reporting, what could go wrong, and which controls address it?\n\nThe chapter names the risks that set AI tools apart:\n\n- Outputs depend on the quality and completeness of the data the tool uses.\n- A model can be changed or retrained without the formal change management that applies to ordinary programs.\n- Some outputs are hard to explain, and some are simply wrong while looking authoritative.\n- A model can carry bias from the data it learned from.\n\nThe controls follow the general IT control pattern: restricted access to models and data, change management over models, and monitoring of performance, plus management review of the tool's outputs before they are recorded.\n\nPanda's problem is the second risk. Its data science team retrains the model every month and puts each new version into use the same day, outside the IT change management process. A retrained model is a changed program, so the matching control is change management over the model: test each new version and approve it before use. Encryption protects confidentiality, backups protect availability, and direct production access for the developers makes the problem worse. See [Artificial Intelligence and Other Emerging Technologies](/aud/internal-control/information-technology-controls#artificial-intelligence-and-other-emerging-technologies).",
+      "text": "For the auditor, an AI tool is another IT application, so ask what it does in financial reporting, what could go wrong, and which controls address it.\n\nAI adds particular risks:\n\n- outputs depend on the data's quality and completeness;\n- a model can be retrained without formal change management;\n- outputs can be hard to explain, or wrong while looking authoritative; and\n- a model can carry bias from its data.\n\nThe controls are restricted access, change management over models, performance monitoring, and management review of outputs. Panda's monthly retraining skips change management. See [Artificial Intelligence and Other Emerging Technologies](/aud/internal-control/information-technology-controls#artificial-intelligence-and-other-emerging-technologies).",
       "followups": [
         "What could cause bias in an AI model's outputs?",
         "How should management review the tool's outputs?",
         "Who should be allowed to retrain the model?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00353.mcq-explain-choices": 1,
-    "MCQ-AUD-00353.mcq-concept": 1,
+    "MCQ-AUD-00353.mcq-explain-choices": 2,
+    "MCQ-AUD-00353.mcq-concept": 2,
     "MCQ-AUD-00353.mcq-remember": 1
   }
 }

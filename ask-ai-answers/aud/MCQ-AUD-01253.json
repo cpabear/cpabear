@@ -3,33 +3,33 @@
   "hash": "f2a8489ad2c3",
   "answers": [
     {
-      "id": "MCQ-AUD-01253.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01253.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a disclaimer of opinion. When the possible effects of a scope limitation are material and pervasive, AU-C 705 lets the auditor disclaim an opinion or withdraw, when practicable, and the choice is the auditor's. Honeycomb & Hollow chose to finish and report, so its report disclaims.\n\n**A qualified opinion for the possible effects.** A qualified opinion fits possible effects that are material but not pervasive, such as one warehouse or one investment. Panda's restriction covers the records of its two largest subsidiaries, which hold most of its assets. Possible effects that reach most of the balance sheet are pervasive, and \"except for\" could not convey how little the auditor could verify.\n\n**An adverse opinion on the financial statements.** An adverse opinion is for misstatements the auditor has found to be material and pervasive. Honeycomb & Hollow has not found that the statements are misstated; it has been prevented from finding out. A scope limitation is an evidence problem, which leads to a qualified opinion or a disclaimer, never an adverse opinion.\n\n**A disclaimer of opinion.** This is the answer. The firm followed the steps for a limitation management imposes: it asked management to lift it, the board was informed, and no alternative procedures were possible. With pervasive possible effects, an auditor that has substantially completed the audit may finish what it can, disclaim an opinion, and explain the restriction in the Basis for Disclaimer of Opinion section.\n\n**None, since withdrawal is required when practicable.** This is the international standard's rule, under which withdrawal comes first when it is practicable. AU-C 705 does not rank the two: it lets the auditor choose between disclaiming and withdrawing, even when withdrawal is practicable and permitted by law, as it is here.",
+      "text": "The answer is a disclaimer of opinion. With material and pervasive possible effects, AU-C 705 lets the auditor disclaim or, when practicable, withdraw. The firm chose to finish and report.\n\n**A qualified opinion for the possible effects.** That fits effects that are not pervasive. Here the restriction covers subsidiaries holding most of Panda's assets.\n\n**An adverse opinion on the financial statements.** An adverse opinion needs a known misstatement. The firm only lacks evidence.\n\n**A disclaimer of opinion.** This is the answer. Management refused to lift the limit, the board was told, and no alternative procedures are possible.\n\n**None, since withdrawal is required when practicable.** That is the international rule. AU-C 705 lets the auditor choose, even when withdrawal is practicable and legal.",
       "followups": [
         "What would the issuer rule say about this restriction?",
         "What does the Basis for Disclaimer of Opinion section say?",
         "What if the restricted subsidiaries held only a small share?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01253.mcq-concept.v1",
+      "id": "MCQ-AUD-01253.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests where a client-imposed scope limitation ends up for a nonissuer when its possible effects are pervasive.\n\nA scope limitation means the auditor does not know whether the statements are wrong, only that it cannot find out. AU-C 705 first has the auditor ask management to remove a limitation it imposes, tell those charged with governance if management refuses, and try alternative procedures. If those fail, the result follows the size and reach of the possible effects:\n\n| Possible effects | Result under AU-C 705 |\n|---|---|\n| Material but not pervasive | Qualified opinion (\"except for the possible effects\") |\n| Material and pervasive | Disclaimer of opinion, or withdrawal when practicable and permitted by law, at the auditor's choice |\n\nThe second row is where candidates slip. AU-C 705 does not make withdrawal the first option when it is practicable; it leaves the choice to the auditor. The stage of the audit often guides it: an auditor that has substantially completed the audit when management imposes the limitation may complete what it can, disclaim, and explain the limitation in the report. Issuers follow a different rule: under AS 3105, a client restriction that significantly limits the scope generally leads to a disclaimer.\n\nFor Panda, every step has been taken: management refused, the board was told, and no alternative procedures are possible. The restricted subsidiaries hold most of the assets, so the possible effects are pervasive and a qualification would not be enough. Honeycomb & Hollow could withdraw, but it chose to finish the work it can, so its report disclaims an opinion. See [Restrictions Imposed by the Client](/aud/completing-the-audit-and-reporting/sample-audit-reports#restrictions-imposed-by-the-client).",
+      "text": "A scope limitation means the auditor cannot find out whether the statements are wrong. If management imposes it, AU-C 705 has the auditor ask for it to be lifted, tell those charged with governance if refused, and try alternative procedures. If those fail:\n\n| Possible effects | Result under AU-C 705 |\n|---|---|\n| Material but not pervasive | Qualified opinion |\n| Material and pervasive | Disclaimer, or withdrawal when practicable and legal, at the auditor's choice |\n\nPanda's restriction reaches most of its assets, so it is pervasive. The firm could withdraw but chose to disclaim. See [Restrictions Imposed by the Client](/aud/completing-the-audit-and-reporting/sample-audit-reports#restrictions-imposed-by-the-client).",
       "followups": [
         "How does a disclaimer report open and close?",
         "Why is a client restriction treated more severely?",
         "When might withdrawing make more sense than disclaiming?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01253.mcq-explain-choices": 1,
-    "MCQ-AUD-01253.mcq-concept": 1,
+    "MCQ-AUD-01253.mcq-explain-choices": 2,
+    "MCQ-AUD-01253.mcq-concept": 2,
     "MCQ-AUD-01253.mcq-remember": 1
   }
 }

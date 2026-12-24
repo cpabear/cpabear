@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00765.mcq-concept.v1",
+      "id": "MCQ-AUD-00765.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a misstatement in an estimate is measured, and why it depends on what the auditor's own work produces.\n\nThe auditor's evidence can support either a range or a single amount, and the measurement follows:\n\n| The evidence supports | The misstatement is |\n|---|---|\n| A range of reasonable amounts | The difference between management's amount and the nearest end of the range, if it lies outside |\n| A point estimate | The whole difference between the auditor's point estimate and management's amount |\n\nThe logic is the same in both rows: the misstatement runs to the closest amount the evidence supports. When the evidence supports a range, every amount in it is reasonable, so only the distance to the nearest end is a misstatement. When the evidence supports one amount, that amount is the benchmark, and the full gap counts.\n\nPolar's facts add a twist: management's analysis produced its own range, from $150,000 to $250,000, and management booked the low end. That range is management's work, not audit evidence, so it does not set the measurement. Using January sales prices and its own analysis of the aging, the auditor developed a point estimate of $210,000 that the evidence supports.\n\nSo the misstatement is $210,000 - $150,000 = $60,000, an understatement of the obsolescence reserve, recorded on the summary of misstatements as a judgmental misstatement. Booking the low end of its own range, with evidence pointing higher, may also deserve a look as a possible sign of bias. See [When Management Has Not Addressed Estimation Uncertainty](/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates#when-management-has-not-addressed-estimation-uncertainty).",
+      "text": "The misstatement depends on what the auditor's evidence supports. With a range of reasonable amounts, it is the gap between management's amount and the nearest end, if the amount is outside. With a point estimate, it is the whole gap. Either way, it runs to the closest supported amount.\n\nPolar's $150,000 to $250,000 range is management's own work, not audit evidence. The auditor's supported point estimate of $210,000 sets the measure: $210,000 - $150,000 = $60,000, a judgmental misstatement. Booking the low end while evidence points higher may also suggest bias. See [When Management Has Not Addressed Estimation Uncertainty](/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates#when-management-has-not-addressed-estimation-uncertainty).",
       "followups": [
         "How do January sales prices support the point estimate?",
         "Is booking the low end of a range a bias indicator?",
         "Why does a point estimate count the whole difference?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-AUD-00765.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-AUD-00765.mcq-explain-choices": 1,
-    "MCQ-AUD-00765.mcq-concept": 1,
+    "MCQ-AUD-00765.mcq-concept": 2,
     "MCQ-AUD-00765.mcq-steps": 1
   }
 }

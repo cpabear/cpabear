@@ -3,33 +3,33 @@
   "hash": "fa51ed2a3178",
   "answers": [
     {
-      "id": "MCQ-AUD-00117.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00117.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is an experienced auditor with no prior connection to the audit. AU-C 230 measures documentation by whether that outsider could understand, from the file, the nature, timing, and extent of the procedures, their results and the evidence obtained, and the significant findings, conclusions, and professional judgments.\n\n**An experienced auditor with no prior connection to the audit.** This is the answer. \"Experienced\" means someone who understands audit processes, the standards, the entity's business environment, and the accounting and auditing issues of its industry. \"No previous connection\" is what makes the test demanding: this reader knows auditing but not this engagement, so the file has to tell the whole story of the warranty reserve work on its own.\n\n**The engagement partner, aided by the team's oral explanations.** This is the senior's argument in another form. The partner is part of the engagement, and oral explanations cannot on their own support work that is not documented; they can only clarify what the file already shows. A file that makes sense only to people who were there fails the test.\n\n**A reasonable user with knowledge of business, economics, and accounting.** This borrows the reference point from materiality. The reasonable user is the person whose decisions materiality protects. It has nothing to do with whether an audit file is sufficient.\n\n**Panda's audit committee, which oversees the audit.** The audit committee receives the auditor's required communications, but the audit file is the auditor's own record. The standard for it looks to an auditor outside the engagement, the kind of person who later reviews or inspects the work.\n\nThe senior's point that \"everyone on the team knows what was done\" is exactly the reasoning the standard rejects. The file is read later by people who cannot ask the team.",
+      "text": "The answer is an experienced auditor with no prior connection to the audit. AU-C 230 asks whether that outsider could understand, from the file, the procedures, results, evidence, and significant judgments.\n\n**An experienced auditor with no prior connection to the audit.** This is the answer. The reader knows auditing, industry issues, and the entity's business environment, but not this engagement, so the file must stand alone.\n\n**The engagement partner, aided by the team's oral explanations.** Oral explanations can clarify documentation but cannot replace it.\n\n**A reasonable user with knowledge of business, economics, and accounting.** That is the reference point for materiality, not documentation.\n\n**Panda's audit committee, which oversees the audit.** The committee receives required communications, but the file is judged by an auditor outside the engagement.",
       "followups": [
         "What counts as a significant professional judgment?",
         "Who actually reads the audit file after the audit?",
         "Does this standard change for an issuer audit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00117.mcq-concept.v1",
+      "id": "MCQ-AUD-00117.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the standard for sufficient audit documentation. In plain English, the file has to tell the story of the audit to a competent stranger, with no one from the team in the room to explain it. If it is not documented, it was not done.\n\nThe rule, in AU-C 230 for nonissuers (AS 1215 shares the same test for issuers), is that documentation must enable an **experienced auditor, having no previous connection with the engagement**, to understand:\n\n1. the nature, timing, and extent of the procedures performed;\n2. the results of those procedures and the evidence obtained; and\n3. the significant findings or issues, the conclusions reached, and the significant professional judgments made in reaching them.\n\nThe experienced auditor understands audit processes, the standards, the entity's business environment, and the relevant accounting and auditing issues. The bar is set at an outsider on purpose, because the people who rely on the file later, such as engagement quality reviewers, next year's team, peer reviewers, and inspectors, cannot ask the team what it remembers. Oral explanations may clarify what the file shows, but they cannot stand in for documentation.\n\nAt Panda, the warranty reserve file is brief because the team \"can explain it if asked.\" An outside auditor reading that file could not see what was done or why, so it fails. The documentation must be sufficient for an experienced auditor with no prior connection to the audit. See [The Experienced Auditor Standard](/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#the-experienced-auditor-standard).",
+      "text": "The file has to tell the audit's story to a competent stranger with no one from the team to explain it.\n\nUnder AU-C 230 (and AS 1215 for issuers), an **experienced auditor with no previous connection to the engagement** must be able to understand:\n\n1. the nature, timing, and extent of the procedures performed;\n2. the results of those procedures and the evidence obtained; and\n3. the significant findings or issues, the conclusions reached, and the significant professional judgments made in reaching them.\n\nThis auditor understands audit processes, standards, the business environment, and the relevant accounting and auditing issues. Later readers, such as peer reviewers and inspectors, cannot ask the team. So \"we can explain it\" fails.\n\nSee [The Experienced Auditor Standard](/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#the-experienced-auditor-standard).",
       "followups": [
         "Can oral explanations ever help support the file?",
         "How much does an \"experienced auditor\" need to know?",
         "Why must the file show judgments, not just conclusions?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00117.mcq-explain-choices": 1,
-    "MCQ-AUD-00117.mcq-concept": 1,
+    "MCQ-AUD-00117.mcq-explain-choices": 2,
+    "MCQ-AUD-00117.mcq-concept": 2,
     "MCQ-AUD-00117.mcq-remember": 1
   }
 }

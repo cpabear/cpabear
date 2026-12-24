@@ -3,33 +3,33 @@
   "hash": "584c5c06f1b1",
   "answers": [
     {
-      "id": "MCQ-AUD-01003.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01003.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is whether Bear maintained effective ICFR as of December 31, Year 2. The ICFR opinion speaks as of a point in time, the fiscal year-end, and it is an opinion on the controls themselves.\n\n**Whether ICFR operated effectively throughout the year.** This describes the reach of the other opinion. The financial statement opinion covers the period, the year ended December 31, Year 2, but the ICFR opinion is about one date. A control that failed in the spring and was replaced with an effective one before year-end does not make ICFR ineffective as of December 31.\n\n**Whether Bear maintained effective ICFR as of December 31, Year 2.** This is the answer. It matches the opinion section of the report, which states whether the company maintained, in all material respects, effective ICFR as of year-end, based on the criteria management used.\n\n**Whether management's assessment is fairly stated.** Under AS 2201, the auditor opines on the effectiveness of ICFR directly, not on management's assessment of it. The auditor does evaluate whether management's report contains the required elements and is properly presented, but the opinion is about the controls. Management's \"effective\" conclusion is in the stem to make this choice look natural.\n\n**Whether ICFR was effective as of the date of the auditor's report.** February 25, Year 3, is when the report is dated, not the date the opinion speaks to. The opinion addresses December 31, Year 2, the same balance sheet date the financial statements are built on.",
+      "text": "The answer is whether Bear maintained effective ICFR as of December 31, Year 2. The ICFR opinion speaks as of a single date, the year-end, and it is about the controls themselves.\n\n**Whether ICFR operated effectively throughout the year.** The financial statement opinion covers a period, but the ICFR opinion covers one date. A failed control fixed before year-end does not make ICFR ineffective as of December 31.\n\n**Whether Bear maintained effective ICFR as of December 31, Year 2.** This is the answer, matching the report's opinion section.\n\n**Whether management's assessment is fairly stated.** Under AS 2201, the auditor opines on effectiveness directly, not on management's assessment.\n\n**Whether ICFR was effective as of the date of the auditor's report.** February 25, Year 3, is only when the report is dated.",
       "followups": [
         "Why is the ICFR opinion as of a date, not a period?",
         "What does the auditor check in management's report on ICFR?",
         "Can a control fixed in November support an unqualified opinion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01003.mcq-concept.v1",
+      "id": "MCQ-AUD-01003.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what the auditor's opinion on internal control over financial reporting (ICFR) is about, and as of when.\n\nIn an integrated audit, the auditor gives two opinions that look alike but answer different questions:\n\n| Opinion | Question it answers | Time covered |\n|---|---|---|\n| Financial statements | Are the statements fairly presented? | The period: the year ended December 31, Year 2 |\n| ICFR | Did the company maintain effective ICFR? | A point in time: as of December 31, Year 2 |\n\nTwo features of the ICFR opinion matter here. First, it speaks as of the fiscal year-end, not over the year and not as of the report date. Second, under AS 2201 the auditor opines on the effectiveness of ICFR directly, not on management's assessment of it. Management's report sits beside the auditor's opinion, and the auditor evaluates whether it contains the required elements and is properly presented, but the auditor's own conclusion is about the controls.\n\nFor Bear, a large accelerated filer, the report is dated February 25, Year 3, and management has concluded that ICFR is effective. Neither fact changes the subject of the opinion: whether Bear maintained effective ICFR as of December 31, Year 2. See [When an Integrated Audit Is Required](/aud/completing-the-audit-and-reporting/reporting-on-internal-control#when-an-integrated-audit-is-required).",
+      "text": "An integrated audit gives two opinions that answer different questions:\n\n| Opinion | Question it answers | Time covered |\n|---|---|---|\n| Financial statements | Are the statements fairly presented? | The period: the year ended December 31, Year 2 |\n| ICFR | Did the company maintain effective ICFR? | A point in time: as of December 31, Year 2 |\n\nThe ICFR opinion speaks as of year-end, not over the year or as of the report date. And under AS 2201 the auditor opines on the controls directly. It checks that management's report contains the required elements and is properly presented, but its conclusion is its own.\n\nSee [When an Integrated Audit Is Required](/aud/completing-the-audit-and-reporting/reporting-on-internal-control#when-an-integrated-audit-is-required).",
       "followups": [
         "What happens if management concludes ICFR is effective but it isn't?",
         "Why does the timing of control tests matter for this opinion?",
         "Which criteria does the ICFR opinion say it is based on?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01003.mcq-explain-choices": 1,
-    "MCQ-AUD-01003.mcq-concept": 1,
+    "MCQ-AUD-01003.mcq-explain-choices": 2,
+    "MCQ-AUD-01003.mcq-concept": 2,
     "MCQ-AUD-01003.mcq-remember": 1
   }
 }

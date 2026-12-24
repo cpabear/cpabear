@@ -3,33 +3,33 @@
   "hash": "bc2c5b4a18b5",
   "answers": [
     {
-      "id": "MCQ-FAR-00016.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00016.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"It is entity specific, with no uniform quantitative threshold.\" What is material depends on the item in light of the entity's own circumstances, so the framework cannot set one threshold for everyone.\n\n**It is an enhancing qualitative characteristic, like comparability.** The enhancing characteristics are comparability, verifiability, timeliness, and understandability. Materiality is discussed with relevance, a fundamental characteristic, because both turn on what makes a difference to a decision maker.\n\n**It applies to recognition decisions but not to disclosure decisions.** Materiality applies to an omission or misstatement anywhere in the financial report, including the notes. Recognized amounts and disclosures are both subject to it.\n\n**It is any amount equal to at least 5% of pretax income.** Percentages like this are rules of thumb used in practice, not part of the framework. The framework sets no percentage, because the same amount can be material to one entity and immaterial to another.\n\n**It is entity specific, with no uniform quantitative threshold.** This is the answer. Under Chapter 3 as amended in 2018, an omission or misstatement is material if, in light of the surrounding circumstances, its size makes it probable that the judgment of a reasonable person relying on the report would have been changed or influenced by including or correcting it. That test depends on the entity, so an amount that is material for a small company like Kodiak Partners may be immaterial for a large public company.",
+      "text": "The answer is \"It is entity specific, with no uniform quantitative threshold.\" Whether an item is material depends on the entity's own circumstances.\n\n**It is an enhancing qualitative characteristic, like comparability.** Materiality is discussed with relevance, a fundamental characteristic. It is not an enhancing one.\n\n**It applies to recognition decisions but not to disclosure decisions.** It applies to the whole report, including the notes.\n\n**It is any amount equal to at least 5% of pretax income.** That is a rule of thumb from practice. The framework sets no percentage.\n\n**It is entity specific, with no uniform quantitative threshold.** This is the answer. The same amount can be material to a small company and immaterial to a large one.",
       "followups": [
         "Why doesn't the FASB set a percentage threshold?",
         "How does materiality differ from relevance?",
         "Does materiality apply to amounts in the notes?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00016.mcq-concept.v1",
+      "id": "MCQ-FAR-00016.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what materiality is and where it sits in the framework.\n\nIn plain English, an item is material if leaving it out or getting it wrong would change what a reasonable user decides. The precise rule, from Chapter 3 as amended in 2018: an omission or misstatement is material if, in light of the surrounding circumstances, its size makes it probable that the judgment of a reasonable person relying on the report would have been changed or influenced by including or correcting it.\n\nThree points follow from that rule:\n\n- **It sits with relevance.** Materiality is discussed alongside relevance, a fundamental characteristic, because both ask what makes a difference to a decision. The two can still be told apart: relevance is about what type of information is useful, while materiality is entity specific.\n- **There is no bright line.** Because the test depends on the entity's own circumstances, the FASB prescribes no dollar amount or percentage. Rules of thumb such as 5% of pretax income come from practice, not from the framework.\n- **It reaches the whole report.** An omission or misstatement can be material whether it is in a recognized amount or in the notes.\n\nSo an amount that is material for a small company like Kodiak Partners may be immaterial for a large public company. That is why the answer is that materiality is entity specific, with no uniform quantitative threshold. See [Relevance](/far/introduction-and-conceptual-framework/conceptual-framework#relevance).",
+      "text": "An item is material if, in light of the surrounding circumstances, its size makes it probable that a reasonable person's judgment would have been changed or influenced by including or correcting it.\n\n- **It sits with relevance:** both ask what makes a difference to a decision. But materiality is entity specific.\n- **There is no bright line:** the FASB sets no dollar amount or percentage.\n- **It reaches the whole report:** recognized amounts and notes alike.\n\nSee [Relevance](/far/introduction-and-conceptual-framework/conceptual-framework#relevance).",
       "followups": [
         "How does materiality justify expensing small equipment purchases?",
         "Who is the reasonable person in the materiality test?",
         "Are the recognition criteria subject to materiality?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-00016.mcq-explain-choices": 1,
-    "MCQ-FAR-00016.mcq-concept": 1,
+    "MCQ-FAR-00016.mcq-explain-choices": 2,
+    "MCQ-FAR-00016.mcq-concept": 2,
     "MCQ-FAR-00016.mcq-remember": 1
   }
 }

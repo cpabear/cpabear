@@ -3,16 +3,16 @@
   "hash": "d963b57ace04",
   "answers": [
     {
-      "id": "MCQ-FAR-01070.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-01070.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $1,208,000. Consolidated total equity includes both the equity attributable to the parent and the noncontrolling interest (NCI), each rolled forward in its own column.\n\n**$1,040,000.** This is only the equity attributable to Bear: $900,000 + $230,000 - $90,000. NCI is presented within equity, separately from the parent's equity, so its $168,000 belongs in the total.\n\n**$1,180,000.** This subtracts all $40,000 of Cub's dividends: $1,208,000 - $28,000. The 70% paid to Bear, $28,000, stays inside the consolidated group and is eliminated. Only the $12,000 paid to the noncontrolling shareholders reduces consolidated equity.\n\n**$1,208,000.** This is the answer. NCI's share of net income is 30% × $100,000 = $30,000, so $230,000 is attributable to Bear. Bear's column: $900,000 + $230,000 - $90,000 = $1,040,000. NCI: $150,000 + $30,000 - $12,000 = $168,000. Total: $1,040,000 + $168,000 = $1,208,000.\n\n**$1,220,000.** This leaves out the dividends paid to the noncontrolling shareholders: $1,208,000 + $12,000. Those dividends return part of the NCI's interest to them and reduce the NCI column.\n\n| | Attributable to Bear | NCI | Total |\n|---|---:|---:|---:|\n| January 1, Year 2 | $900,000 | $150,000 | $1,050,000 |\n| Net income | 230,000 | 30,000 | 260,000 |\n| Bear's dividends | (90,000) | | (90,000) |\n| Cub's dividends to NCI | | (12,000) | (12,000) |\n| December 31, Year 2 | $1,040,000 | $168,000 | $1,208,000 |",
+      "text": "The answer is $1,208,000. Total equity includes both Bear's equity and the noncontrolling interest (NCI), the outside owners' 30% stake in Cub.\n\n**$1,040,000.** This is only Bear's part. NCI is also equity, shown separately, and belongs in the total.\n\n**$1,180,000.** This subtracts all $40,000 of Cub's dividends. The part paid to Bear, 70% of them, is eliminated in consolidation.\n\n**$1,208,000.** This is the answer. Net income attributable to Bear is $230,000. Bear's equity is $900,000 + $230,000 - $90,000 = $1,040,000. NCI is $150,000 plus $30,000 of income less $12,000 of dividends, or $168,000.\n\n**$1,220,000.** This leaves out the $12,000 of dividends paid to NCI, which reduce its column.",
       "followups": [
         "How is net income attributable to NCI reported?",
         "What if Cub also reported other comprehensive income?",
         "Why are Cub's dividends to Bear eliminated?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-01070.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01070.mcq-explain-choices": 1,
+    "MCQ-FAR-01070.mcq-explain-choices": 2,
     "MCQ-FAR-01070.mcq-concept": 1,
     "MCQ-FAR-01070.mcq-steps": 1
   }

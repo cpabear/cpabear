@@ -3,33 +3,33 @@
   "hash": "88bf7221f30e",
   "answers": [
     {
-      "id": "MCQ-TCP-00093.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00093.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is rolling the rollover IRA into the 401(k) plan. The pro rata rule counts only the client's own traditional, SEP, and SIMPLE IRAs at December 31, plus the year's distributions and conversions, so moving the pretax money into an employer plan by year end takes it out of the calculation.\n\n**Moving the rollover IRA to a different IRA trustee.** All of Sterling's traditional IRAs are treated as one account wherever they are held. The $93,000 still counts, so the basis share stays $7,000 ÷ ($93,000 + $7,000) = 7%, and $6,510 of the conversion is taxable.\n\n**Converting the rollover IRA to a Roth IRA as well.** Conversions during the year go into the denominator, so the share is still $7,000 ÷ $100,000 = 7%. Every converted dollar carries that share: $6,510 of the $7,000 is still taxable, along with most of the $93,000.\n\n**Rolling the rollover IRA into a SEP-IRA.** A SEP-IRA is aggregated with traditional IRAs under the pro rata rule, so the $93,000 would still count.\n\n**Rolling the rollover IRA into the 401(k) plan.** This is the answer. Employer plan balances are left out of the pro rata calculation, and only pretax money can be rolled into the plan, so the basis stays behind. With no other IRA balance at December 31, the share is $7,000 ÷ $7,000 = 100%, and the whole conversion is nontaxable. Sterling's current plan accepts rollovers, so the move is available.",
+      "text": "The answer is rolling the rollover IRA into the 401(k) plan. The pro rata rule counts only the client's traditional, SEP, and SIMPLE IRAs, so money moved to an employer plan drops out.\n\n**Moving the rollover IRA to a different IRA trustee.** All traditional IRAs count as one, wherever held. $6,510 of the conversion stays taxable.\n\n**Converting the rollover IRA to a Roth IRA as well.** Conversions go into the denominator, so the basis share stays 7%. Most of the $93,000 is taxed too.\n\n**Rolling the rollover IRA into a SEP-IRA.** A SEP-IRA is aggregated with traditional IRAs, so the $93,000 still counts and the conversion stays mostly taxable.\n\n**Rolling the rollover IRA into the 401(k) plan.** This is the answer. Only the $7,000 remains, so the share is 100%. Sterling's plan accepts rollovers.",
       "followups": [
         "What if the 401(k) plan did not accept rollovers?",
         "Does a spouse's IRA count in the pro rata rule?",
         "Must the roll-in happen before the conversion date?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00093.mcq-concept.v1",
+      "id": "MCQ-TCP-00093.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how to clean up a backdoor Roth that the pro rata rule would otherwise make mostly taxable.\n\nThe idea: when a client converts a nondeductible contribution, the conversion carries basis only in proportion to how much of all the client's IRA money is basis. A large pretax IRA dilutes the basis. The fix is to get the pretax money out of the client's IRAs before the test date.\n\nThe rule: the basis share is the basis divided by the December 31 balance of all the client's traditional, SEP, and SIMPLE IRAs plus the year's distributions and conversions. Balances in a 401(k) or other employer plan, Roth IRAs, and a spouse's IRAs are left out. Only pretax dollars can be rolled into an employer plan, so the basis stays in the IRA to be converted.\n\n| Step by December 31 | Denominator | Nontaxable share of the $7,000 |\n|---|---:|---:|\n| None, a new trustee, or a SEP-IRA | $93,000 + $7,000 = $100,000 | 7% |\n| Convert the rollover IRA too | $93,000 + $7,000 of conversions = $100,000 | 7% |\n| Roll it into the 401(k) | $7,000 | 100% |\n\nOnly the roll-in to the 401(k) removes the $93,000 from the denominator, and Sterling's plan accepts rollovers, so it makes the conversion nontaxable. See [Converting Nondeductible IRA Contributions](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#converting-nondeductible-ira-contributions).",
+      "text": "A conversion carries basis only in the proportion that basis bears to all the client's IRA money. A large pretax IRA dilutes it, so move the pretax money out before December 31.\n\nThe share is basis ÷ (year-end IRA balances + distributions and conversions). 401(k)s, Roth IRAs, and a spouse's IRAs do not count. Only pretax money may roll into an employer plan, so the basis stays behind in the IRA.\n\nHere that move removes the $93,000 from the count.\n\nSee [Converting Nondeductible IRA Contributions](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#converting-nondeductible-ira-contributions).",
       "followups": [
         "Why can't the $7,000 of basis go into the 401(k)?",
         "What if Sterling rolled the IRA in during January 2027?",
         "How is unused basis tracked from year to year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-TCP-00093.mcq-explain-choices": 1,
-    "MCQ-TCP-00093.mcq-concept": 1,
+    "MCQ-TCP-00093.mcq-explain-choices": 2,
+    "MCQ-TCP-00093.mcq-concept": 2,
     "MCQ-TCP-00093.mcq-remember": 1
   }
 }

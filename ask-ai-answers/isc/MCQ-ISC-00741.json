@@ -3,33 +3,33 @@
   "hash": "221f2c09417b",
   "answers": [
     {
-      "id": "MCQ-ISC-00741.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00741.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is no, since it did not operate effectively. A second control can carry a criterion only if it is described, was tested and operated effectively, and acts in time, and the evening comparison fails the middle condition.\n\n**Yes, since it is in the description and runs every day.** Being in the description is only one of the three conditions. \"Runs every day\" is what the control is supposed to do, not what testing found: there was no evidence it was performed on 3 of the 25 days sampled, more than the methodology tolerates.\n\n**No, since a manual control cannot back up an automated one.** Nothing limits redundant controls by type. A manual control can carry a criterion if it is in the description, was tested and operated effectively, and addresses the risk in time.\n\n**No, since an evening check is too late for the commitment.** A comparison each evening of the terminations HR recorded that day would disable access the same day, well within 24 hours. Timing is not the problem.\n\n**No, since it did not operate effectively.** This is the answer. Three days in 25 with no evidence of the comparison are operating deviations, and they exceed what the methodology tolerates, so the comparison did not operate effectively. It cannot fill the gap left by the automated control.\n\nWith neither control operating effectively and nothing else in place, CC6.2 is not met. The service auditor reports the deviations in both controls in the results, and the opinion on operating effectiveness is modified for CC6.2.",
+      "text": "The answer is no, since it did not operate effectively. A second control counts only if it is described, was tested and operated effectively, and acts in time.\n\n**Yes, since it is in the description and runs every day.** Being described is only one condition. \"Every day\" is what it should do; testing found no evidence on 3 of the 25 days.\n\n**No, since a manual control cannot back up an automated one.** A manual control can carry a criterion if it meets the three conditions.\n\n**No, since an evening check is too late for the commitment.** Comparing that day's terminations each evening disables access well within 24 hours.\n\n**No, since it did not operate effectively.** This is the answer. The 3 missed days exceed what the methodology tolerates, so it cannot fill the gap left by the automated control.",
       "followups": [
         "Would the opinion be qualified or adverse here?",
         "What if the evening comparison had one miss in 40?",
         "How are deviations in two controls shown in the results?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00741.mcq-concept.v1",
+      "id": "MCQ-ISC-00741.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the second condition for relying on another control: it must itself have operated effectively.\n\nThe idea: when the main control fails, the service auditor looks for another control that covered the same risk. That backup is only as good as its own track record. A backup that was itself missing on too many days cannot vouch for the days the main control missed.\n\nThe rule: a redundant or compensating control counts only if it is in the description, was tested and operated effectively, and addresses the risk in time to meet the commitment. The conclusion that drives the opinion is reached for the criterion as a whole, considering every control that addresses it.\n\nApplied to Bear Co.'s evening comparison:\n\n| Condition | Evening comparison |\n|---|---|\n| In the description? | Yes |\n| Tested and operated effectively? | No: no evidence on 3 of 25 days, more than the methodology tolerates |\n| Addresses the risk in time? | Yes: same-day comparison, within 24 hours |\n\nWith both the automated removal (late for 4 of 25 departures) and the evening comparison (missing on 3 of 25 days) failing, and nothing else in place, nothing provides reasonable assurance that departing users lose access within 24 hours. CC6.2 is not met, and the deviations in both controls are reported.\n\nSo the evening comparison cannot support a conclusion that CC6.2 was met, because it did not operate effectively. See [Other Controls That Address the Criterion](/isc/soc-engagements/evaluating-soc-2-controls#other-controls-that-address-the-criterion).",
+      "text": "A backup control is only as good as its own record. One that was missing on too many days cannot vouch for what the main control missed.\n\nA redundant or compensating control counts only if it is in the description, was tested and operated effectively, and addresses the risk in time. The conclusion is reached for the criterion as a whole.\n\nBear Co.'s evening comparison is described and timely, but lacked evidence on 3 of 25 days. With both controls failing and nothing else in place, CC6.2 is not met, and both sets of deviations are reported.\n\nSee [Other Controls That Address the Criterion](/isc/soc-engagements/evaluating-soc-2-controls#other-controls-that-address-the-criterion).",
       "followups": [
         "Which opinion is modified when CC6.2 is not met here?",
         "Could a third control still rescue CC6.2?",
         "Does a manual backup need a sample of 25 days?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00741.mcq-explain-choices": 1,
-    "MCQ-ISC-00741.mcq-concept": 1,
+    "MCQ-ISC-00741.mcq-explain-choices": 2,
+    "MCQ-ISC-00741.mcq-concept": 2,
     "MCQ-ISC-00741.mcq-remember": 1
   }
 }

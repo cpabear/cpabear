@@ -3,33 +3,33 @@
   "hash": "d62bc7ca422a",
   "answers": [
     {
-      "id": "MCQ-BAR-00595.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00595.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the total R&D costs charged to expense. ASC 730 requires one disclosure: the total research and development costs charged to expense in each period for which an income statement is presented, on the face of the income statement or in the notes.\n\n**The total R&D costs charged to expense.** This is the answer. Because R&D is expensed as incurred, the balance sheet says little about a company's research effort. The disclosure fills that gap by showing how much the company spent, period by period.\n\n**R&D costs capitalized as assets during the period.** R&D costs within ASC 730 are expensed as incurred, so there is no capitalized R&D to disclose. Items with an alternative future use, such as multi-use equipment, are reported as ordinary assets, like property, plant, and equipment, not as capitalized R&D.\n\n**Expected future revenue from each R&D project.** ASC 730 does not require a forecast of revenue from research. The future benefits of R&D are too uncertain to measure, which is the very reason the costs are expensed.\n\n**Research costs and development costs separately.** Research and development are accounted for the same way, so the rule does not ask for a split. The required disclosure is a single total of R&D costs charged to expense.\n\nThe stem's note that Panda expenses all of its R&D does not change the disclosure. Every company with R&D within ASC 730 discloses the total charged to expense.",
+      "text": "The answer is the total R&D costs charged to expense. ASC 730 requires that total for each period with an income statement, on its face or in the notes.\n\n**The total R&D costs charged to expense.** This is the answer. The balance sheet shows little of a company's R&D, so this shows the effort.\n\n**R&D costs capitalized as assets during the period.** ASC 730 costs are expensed, so none are capitalized. Multi-use equipment is an ordinary asset.\n\n**Expected future revenue from each R&D project.** No forecast is required, since future benefits are too uncertain to measure.\n\n**Research costs and development costs separately.** Both are accounted for the same way, so one total suffices.",
       "followups": [
         "Can the total appear on the face of the income statement?",
         "Is depreciation on multi-use lab equipment included in the total?",
         "Why is R&D expensed rather than capitalized?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00595.mcq-concept.v1",
+      "id": "MCQ-BAR-00595.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the disclosure that goes with the expense-as-incurred rule.\n\nThe idea: because R&D is expensed as incurred, a reader cannot find a company's research effort on the balance sheet. A company that spends heavily on R&D and one that spends nothing could look alike there. The disclosure makes the effort visible through the income statement instead.\n\nThe rule: for each period for which an income statement is presented, the company discloses the total research and development costs charged to expense, either on the face of the income statement or in the notes.\n\nWhat the rule does and does not ask for:\n\n| Item | Required? | Why |\n|---|---|---|\n| Total R&D costs charged to expense, each period presented | Yes | The one ASC 730 disclosure |\n| R&D capitalized during the period | No | ASC 730 costs are expensed, so none is capitalized |\n| Forecast revenue from projects | No | Future benefits are too uncertain to measure |\n| Research and development shown separately | No | Both are accounted for the same way; one total suffices |\n\nPanda presents one total for each income statement period, which covers everything it charged to R&D expense, including any full-cost purchases with no alternative future use and depreciation on multi-use equipment. See [Presentation and Summary](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#presentation-and-summary).",
+      "text": "Because R&D is expensed as incurred, the balance sheet does not show a company's research effort. The disclosure does.\n\nFor each period with an income statement, the company discloses total R&D costs charged to expense, on the face of the statement or in the notes. No capitalized R&D, revenue forecast, or research-versus-development split is required.\n\nPanda's total includes full-cost purchases with no alternative future use and depreciation on multi-use equipment. See [Presentation and Summary](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#presentation-and-summary).",
       "followups": [
         "Does R&D performed for others count in the total?",
         "Is acquired in-process R&D part of the disclosed total?",
         "Does market research on a new product count in the total?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00595.mcq-explain-choices": 1,
-    "MCQ-BAR-00595.mcq-concept": 1,
+    "MCQ-BAR-00595.mcq-explain-choices": 2,
+    "MCQ-BAR-00595.mcq-concept": 2,
     "MCQ-BAR-00595.mcq-remember": 1
   }
 }

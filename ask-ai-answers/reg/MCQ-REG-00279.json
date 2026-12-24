@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00279.mcq-concept.v1",
+      "id": "MCQ-REG-00279.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the basis for depreciation when personal-use property is converted to rental use.\n\nWhile Jamie lived in the home, a decline in its value was a personal loss, which is not deductible. If she could depreciate her full original cost after converting the home to a rental, she would deduct that personal decline through depreciation. The basis rule prevents this: the basis for depreciation is the lesser of the property's adjusted basis or its fair market value on the date of conversion. Only the building counts, because land is never depreciated.\n\n| Building only | Amount |\n|---|---:|\n| Adjusted basis: $360,000 - $60,000 | $300,000 |\n| Value at conversion: $310,000 - $90,000 | $220,000 |\n| Basis for depreciation (the lesser) | $220,000 |\n\nA rental home is 27.5-year residential rental property, so a full year's depreciation is $220,000 ÷ 27.5 = $8,000. Residential rental property uses the mid-month convention: a rental placed in service in October is treated as placed in service in the middle of October, giving 2.5 months in 2026. The deduction is $8,000 × 2.5/12 = $1,667.\n\nThe land rose in value while the building fell. Each is measured on its own, and only the building's figures matter for depreciation. See [Property Converted from Personal to Business Use](/reg/property-transactions/determination-of-basis#property-converted-from-personal-to-business-use).",
+      "text": "A decline in value while you live in a home is a personal loss, not deductible. So when the home becomes a rental, depreciation starts from the **lesser** of adjusted basis or value at conversion. Land is left out.\n\n| Building only | Amount |\n|---|---:|\n| Adjusted basis: $360,000 - $60,000 | $300,000 |\n| Value at conversion: $310,000 - $90,000 | $220,000 |\n| Basis for depreciation (the lesser) | $220,000 |\n\nResidential rental property is depreciated over 27.5 years with the mid-month convention, which treats October placement as mid-October. That is 2.5 months in 2026. See [Property Converted from Personal to Business Use](/reg/property-transactions/determination-of-basis#property-converted-from-personal-to-business-use).",
       "followups": [
         "How is the basis for a later gain computed?",
         "Why does the mid-month convention give 2.5 months?",
         "What if Jamie had converted the home on January 1?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00279.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00279.mcq-explain-choices": 1,
-    "MCQ-REG-00279.mcq-concept": 1,
+    "MCQ-REG-00279.mcq-concept": 2,
     "MCQ-REG-00279.mcq-steps": 1
   }
 }

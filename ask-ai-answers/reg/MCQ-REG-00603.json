@@ -3,33 +3,33 @@
   "hash": "476519d623cf",
   "answers": [
     {
-      "id": "MCQ-REG-00603.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00603.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Dot, age 75, who has her IRA custodian send $5,000 directly to her church. A qualified charitable distribution must meet every condition: the owner is 70½ or older on the date of the transfer, the money comes from an IRA, and the custodian pays it directly to a qualifying public charity. Dot is the only one who meets all of them.\n\n**Ann, age 68, has her IRA custodian send $5,000 to her church.** The source and the route are right, but Ann is too young. The exclusion is available only to an owner who is 70½ or older on the date of the transfer.\n\n**Dot, age 75, has her IRA custodian send $5,000 to her church.** This is the answer. She is over 70½, the money comes from an IRA, and the custodian pays a public charity directly. The $5,000 is excluded from her income and counts toward her required minimum distribution.\n\n**Bob, age 75, withdraws $5,000 and writes a check to his church.** The money passed through Bob's hands. Only a transfer made directly from the custodian to the charity qualifies, so his withdrawal is taxable, and his gift is an ordinary charitable contribution he may deduct on Schedule A if he itemizes.\n\n**Cyd, age 75, has her 401(k) plan send $5,000 to her church.** The age and the route are right, but the source is not. A QCD must come from an IRA, not a 401(k) or other employer plan.\n\nEach wrong choice fails exactly one condition, which is how the exam usually tests a list of requirements: read every condition against every person.",
+      "text": "The answer is Dot, age 75, who has her IRA custodian send $5,000 to her church. A qualified charitable distribution needs all of this: an owner 70½ or older, money from an IRA, and direct payment by the custodian to a qualifying public charity.\n\n**Ann, age 68, has her IRA custodian send $5,000 to her church.** Ann is not yet 70½ on the date of the transfer.\n\n**Dot, age 75, has her IRA custodian send $5,000 to her church.** This is the answer. She meets every condition, so the $5,000 is excluded from income and counts toward her required minimum distribution.\n\n**Bob, age 75, withdraws $5,000 and writes a check to his church.** The money passed through Bob's hands. The withdrawal is taxable, and he may deduct the gift only if he itemizes.\n\n**Cyd, age 75, has her 401(k) plan send $5,000 to her church.** A 401(k) or other employer plan cannot make a QCD. It must be an IRA.",
       "followups": [
         "Does Dot's $5,000 count toward her RMD?",
         "Can a QCD go to a private foundation?",
         "How does Dot show the QCD on her Form 1040?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00603.mcq-concept.v1",
+      "id": "MCQ-REG-00603.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the conditions for a qualified charitable distribution. A QCD lets an IRA owner give to charity straight from the IRA, without the distribution ever entering income: the amount is excluded from gross income (up to $100,000 a year, indexed for inflation since 2024), counts toward the owner's required minimum distribution, and is not also deductible.\n\nBecause it is an exclusion, the conditions are strict, and a transfer must meet every one:\n\n| Condition | Ann | Dot | Bob | Cyd |\n|---|---|---|---|---|\n| Owner is 70½ or older on the date of the transfer | No (68) | Yes | Yes | Yes |\n| Money comes from an IRA, not an employer plan | Yes | Yes | Yes | No (401(k)) |\n| Custodian pays the charity directly | Yes | Yes | No | Yes |\n| Recipient is a public charity | Yes | Yes | Yes | Yes |\n\nA church is a public charity. The transfer would fail the last row if it went to a donor-advised fund, a supporting organization, or most private foundations.\n\nOnly Dot passes every row, so only her $5,000 is a QCD. The other three transfers are taxable distributions; Bob's check, for one, is an ordinary charitable contribution, deductible only if he itemizes. See [Qualified Charitable Distributions](/reg/taxation-of-individuals/how-to-review-form-1040#qualified-charitable-distributions).",
+      "text": "A qualified charitable distribution lets an IRA owner give straight from the IRA without reporting the money as income. The amount is excluded up to $100,000 a year, indexed for inflation since 2024. It counts toward the required minimum distribution and is not also deductible.\n\nEvery condition must be met:\n\n- The owner is 70½ or older on the date of the transfer.\n- The money comes from an IRA, not an employer plan.\n- The custodian pays the charity directly.\n- The recipient is a public charity, not a donor-advised fund, a supporting organization, or most private foundations.\n\nOnly Dot passes all four. See [Qualified Charitable Distributions](/reg/taxation-of-individuals/how-to-review-form-1040#qualified-charitable-distributions).",
       "followups": [
         "Would Ann qualify once she reaches 70½?",
         "Why does Bob's route make the withdrawal taxable?",
         "Is excluding a QCD better than deducting the gift?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00603.mcq-explain-choices": 1,
-    "MCQ-REG-00603.mcq-concept": 1,
+    "MCQ-REG-00603.mcq-explain-choices": 2,
+    "MCQ-REG-00603.mcq-concept": 2,
     "MCQ-REG-00603.mcq-remember": 1
   }
 }

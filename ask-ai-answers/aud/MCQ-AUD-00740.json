@@ -3,33 +3,33 @@
   "hash": "76eb8fb1bf1a",
   "answers": [
     {
-      "id": "MCQ-AUD-00740.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00740.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to find goods received before year-end with no recorded payable. Bear records a liability only after the invoice arrives and the match is done, so goods received in late December can be owed for at year-end with nothing recorded.\n\n**To test that recorded payables are supported by real purchases.** That is a test of existence, and it starts from the recorded payables and looks for support. These receiving reports have no recorded payable yet, so they run the other way: from evidence of goods received toward the records.\n\n**To confirm that the prices billed agree with the purchase orders.** Price agreement is checked in the three-way match, once the invoice arrives. These goods have not been billed, so there is no invoice price to compare.\n\n**To find goods received before year-end with no recorded payable.** This is the answer. A receiving report dated December 18 through December 31 shows that the goods arrived in Year 1, so Bear owed for them at December 31 whether or not the invoice had come. Every report in the unmatched file is a liability Bear has not recorded, and reviewing that file is one of the steps in the search for unrecorded liabilities.\n\n**To check that no vendor invoice has been paid more than once.** Duplicate payments involve invoices that have been recorded and paid. These receiving reports have no invoice recorded at all.",
+      "text": "The answer is to find goods received before year-end with no recorded payable. Bear records a liability only after the invoice arrives and is matched, so late December receipts may be owed but unrecorded.\n\n**To test that recorded payables are supported by real purchases.** That existence test starts from recorded payables. These reports have no recorded payable yet.\n\n**To confirm that the prices billed agree with the purchase orders.** Prices are checked in the three-way match once the invoice arrives. These goods have not been billed.\n\n**To find goods received before year-end with no recorded payable.** This is the answer. Reports dated December 18 through December 31 show that the goods arrived in Year 1, so Bear owed for them at year-end even without an invoice.\n\n**To check that no vendor invoice has been paid more than once.** Duplicate payments involve recorded, paid invoices. These reports have no invoice recorded.",
       "followups": [
         "How should Bear accrue a liability without the invoice?",
         "What other sources does the search for unrecorded liabilities use?",
         "How does this relate to the purchases cutoff test?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00740.mcq-concept.v1",
+      "id": "MCQ-AUD-00740.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests why the search for unrecorded liabilities includes unmatched receiving reports, and it brings together two parts of the chapter: the controls in the expenditure cycle and the search itself.\n\nBear's process is a normal one. Receiving counts the goods and prepares a receiving report. Accounts payable holds the report until the vendor's invoice arrives, then performs the three-way match and records the liability. The control works well for paying the right amount, but it has a timing side effect: between the day the goods arrive and the day the invoice is matched, Bear owes for goods that are not in its payables.\n\nAt year-end, that gap becomes a completeness problem. A liability exists once the goods are received, whatever the invoice date. So the file of unmatched receiving reports dated before year-end is a list of liabilities Bear owed at December 31 and did not record.\n\nThat is why reviewing unmatched receiving reports from before year-end is one of the steps in the search for unrecorded liabilities, alongside examining disbursements after year-end, unpaid invoices and vendor statements received after year-end, and inquiry. Each starts with evidence outside the payables ledger and works back to it, the only direction that can find something missing.\n\nSo the auditor examines Bear's reports dated December 18 through December 31 to find goods received before year-end with no recorded payable. See [The Search for Unrecorded Liabilities](/aud/auditing-specific-accounts-and-transactions/auditing-payables-and-expenses#the-search-for-unrecorded-liabilities).",
+      "text": "A liability exists once goods are received, whatever the invoice date. Bear waits for the invoice before recording, so between receipt and matching it owes for goods that are not in its payables.\n\nAt year-end, that gap is a completeness problem. That is why reviewing unmatched receiving reports dated before year-end is part of the search for unrecorded liabilities. Like the other steps in that search, it starts with evidence outside the payables ledger and works back to it, which is how missing items are found. For Bear, the reports dated December 18 through December 31 point to possible unrecorded payables. See [The Search for Unrecorded Liabilities](/aud/auditing-specific-accounts-and-transactions/auditing-payables-and-expenses#the-search-for-unrecorded-liabilities).",
       "followups": [
         "Why is completeness the main concern for payables?",
         "What entry would Bear record for these goods?",
         "Would the auditor also look at January receiving reports?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00740.mcq-explain-choices": 1,
-    "MCQ-AUD-00740.mcq-concept": 1,
+    "MCQ-AUD-00740.mcq-explain-choices": 2,
+    "MCQ-AUD-00740.mcq-concept": 2,
     "MCQ-AUD-00740.mcq-remember": 1
   }
 }

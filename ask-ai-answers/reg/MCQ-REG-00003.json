@@ -3,33 +3,33 @@
   "hash": "bc6d37992396",
   "answers": [
     {
-      "id": "MCQ-REG-00003.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00003.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to promptly advise Grizzly of the omission and its consequences. Under Circular 230 §10.21, a practitioner who learns that a client has made an error in or omission from a return must tell the client promptly and explain the consequences under the Code.\n\n**Report the omission to the IRS within 30 days.** Circular 230 has no duty to report a client's error to the IRS, so there is no deadline for doing it. The duty runs to the client, and disclosing Grizzly's return information without its consent could itself violate the disclosure rules.\n\n**Prepare and file an amended prior-year return.** Whether to amend is Grizzly's decision. The CPA may recommend an amended return, but it cannot file one on its own initiative.\n\n**Promptly advise Grizzly of the omission and its consequences.** This is the answer. The rule applies to any error the practitioner learns of, so it does not matter that another firm prepared the prior-year return. Grizzly's silence about the prior year does not excuse the CPA either; the duty to advise arises when the CPA learns of the omission.\n\n**Withdraw from the engagement.** Circular 230 does not require withdrawal. The CPA may keep the engagement, provided the $40,000 omission is not repeated on the current-year return it is preparing, which the return-position rules govern. Even under the AICPA's tax standards, a member only considers withdrawing if the client will not correct an error, and Grizzly has not refused anything.",
+      "text": "The answer is to promptly advise Grizzly of the omission and its consequences. Circular 230 requires this whenever a practitioner learns of an error in or omission from a client's return.\n\n**Report the omission to the IRS within 30 days.** Circular 230 has no duty to report a client's error to the IRS. Disclosing it without Grizzly's consent could itself break the disclosure rules.\n\n**Prepare and file an amended prior-year return.** Whether to amend is Grizzly's decision. The CPA may recommend it but cannot file on its own initiative.\n\n**Promptly advise Grizzly of the omission and its consequences.** This is the answer. The duty arises when the CPA learns of the omission, even though another firm prepared the return and Grizzly has not asked.\n\n**Withdraw from the engagement.** Withdrawal is not required. The CPA may continue, as long as the omission is not repeated on the current-year return.",
       "followups": [
         "What if Grizzly refuses to file an amended return?",
         "Must the CPA put the $40,000 on this year's return?",
         "Do the AICPA's tax standards add anything here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00003.mcq-concept.v1",
+      "id": "MCQ-REG-00003.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests a practitioner's duty on discovering a client's error. In plain English, the practitioner is the client's adviser, not the IRS's informant: on finding a problem, the practitioner tells the client what it is and what it means, and the client decides what to do.\n\nThe rule in Circular 230 §10.21 is that a practitioner who knows a client has not complied with the tax law, or has made an error in or omission from a return, must promptly advise the client of the problem and its consequences. The duty applies whoever prepared the return.\n\n| The CPA must | The CPA need not, or may not on its own |\n|---|---|\n| Promptly tell Grizzly about the omission | Report it to the IRS |\n| Explain the consequences under the Code | File an amended return without Grizzly's decision |\n| Keep the omission out of the current-year return | Withdraw from the engagement |\n\nThe AICPA's Statements on Standards for Tax Services point the same way: tell the client, explain the consequences, and recommend corrective action, without telling the taxing authority unless the client permits it or the law requires it.\n\nGrizzly's prior-year return left out $40,000 of taxable income, so the CPA must promptly advise Grizzly of the omission and its consequences. Amending is Grizzly's call. See [Duties of Every Practitioner](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#duties-of-every-practitioner).",
+      "text": "A practitioner who finds a client's error tells the client, and the client decides what to do.\n\nUnder Circular 230 §10.21, a practitioner who knows that a client has not complied with the tax law, or that a return has an error or omission, must promptly advise the client of the problem and its consequences. It does not matter who prepared the return.\n\nThe practitioner has no duty to tell the IRS and may not amend the return without the client's decision. So the CPA must tell Grizzly about the $40,000, and whether to amend is up to Grizzly. See [Duties of Every Practitioner](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#duties-of-every-practitioner).",
       "followups": [
         "When must a practitioner give information to the IRS?",
         "Can the CPA rely on Grizzly's numbers without checking them?",
         "When should an AICPA member consider withdrawing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00003.mcq-explain-choices": 1,
-    "MCQ-REG-00003.mcq-concept": 1,
+    "MCQ-REG-00003.mcq-explain-choices": 2,
+    "MCQ-REG-00003.mcq-concept": 2,
     "MCQ-REG-00003.mcq-remember": 1
   }
 }

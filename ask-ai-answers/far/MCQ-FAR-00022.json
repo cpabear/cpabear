@@ -15,33 +15,33 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00022.mcq-concept.v1",
+      "id": "MCQ-FAR-00022.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what \"present\" means in the definition of a liability: a present obligation of an entity to transfer an economic benefit.\n\nIn plain English, a liability exists at the balance sheet date only if the entity is already bound, usually because something has already happened: goods or services received, money borrowed, cash collected in advance, a dividend declared. A plan, a budget, or an expectation of future spending is not enough, because the entity can still change course and avoid the outflow. The obligation does not have to be due immediately, and its amount can be an estimate.\n\nSort Polar's items with that test:\n\n| Item | What has already happened | Liability? |\n|---|---|---|\n| Accrued interest, $6,000 | Polar borrowed the money, and interest has run since October 1 | Yes |\n| Customer's advance, $18,000 | Polar collected cash for services it still owes | Yes |\n| Declared dividend, $10,000 | The board declared it on December 15 | Yes |\n| Roof repairs, $40,000 | Only board approval; no contract and no work | No |\n| Expected store losses, $30,000 | Nothing yet; the losses depend on future operations | No |\n\nTotal liabilities are $6,000 + $18,000 + $10,000 = $34,000. When payment falls does not matter: interest payable next year and a dividend payable on January 10, Year 3, are still obligations at December 31, Year 2. See [When an Obligation Is Present](/far/introduction-and-conceptual-framework/conceptual-framework#when-an-obligation-is-present).",
+      "text": "A liability exists only if the entity is already bound at the balance sheet date, usually because something has happened: money borrowed, cash collected in advance, a dividend declared. A plan or forecast is not enough, because the entity can still avoid the outflow.\n\nThe obligation need not be due immediately, and its amount may be estimated.\n\nSo Polar's interest, advance, and dividend are liabilities. The board-approved repairs and expected losses are not.\n\nSee [When an Obligation Is Present](/far/introduction-and-conceptual-framework/conceptual-framework#when-an-obligation-is-present).",
       "followups": [
         "Can a liability's amount be an estimate?",
         "Why are expected future losses never accrued?",
         "Does the same present test apply to assets?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00022.mcq-steps.v1",
+      "id": "MCQ-FAR-00022.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **State the test.** A liability is a present obligation to transfer an economic benefit. For each item, ask whether Polar is already bound at December 31, Year 2, or could still avoid the outflow.\n2. **Accrued interest, $6,000.** Polar borrowed the money, and interest has accrued since October 1. It is payable next year, but it is owed now. Include it.\n3. **Customer's advance, $18,000.** Polar has the cash and must perform the services in Year 3 or refund it. Include it as unearned revenue.\n4. **Declared dividend, $10,000.** Declaring it on December 15 created the obligation; paying it on January 10, Year 3, only settles it. Include it.\n5. **Roof repairs, $40,000.** The board approved them, but no contract is signed and no work is done, so Polar can still cancel. Exclude it.\n6. **Expected store losses, $30,000.** Future operating losses are not a present obligation. Exclude them.\n7. **Add the liabilities.** $6,000 + $18,000 + $10,000 = $34,000.\n\nOn the exam, look for the event that has already happened. If an item rests only on a plan, a budget, or a forecast, it is not a liability yet.",
+      "text": "1. **Include accrued interest.** It has run since October 1: $6,000.\n2. **Include the advance.** Polar must perform or refund: $18,000.\n3. **Include the dividend.** Declared December 15: $10,000.\n4. **Exclude the roof repairs.** No contract or work yet.\n5. **Exclude the store losses.** Future losses are not an obligation.\n6. **Add.** $6,000 + $18,000 + $10,000 = **$34,000**.",
       "followups": [
         "What entry records the dividend declaration?",
         "What if the dividend were declared in January, Year 3?",
         "Where does unearned revenue appear on the balance sheet?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-FAR-00022.mcq-explain-choices": 1,
-    "MCQ-FAR-00022.mcq-concept": 1,
-    "MCQ-FAR-00022.mcq-steps": 1
+    "MCQ-FAR-00022.mcq-concept": 2,
+    "MCQ-FAR-00022.mcq-steps": 2
   }
 }

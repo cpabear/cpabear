@@ -3,28 +3,28 @@
   "hash": "8fee37b8e538",
   "answers": [
     {
-      "id": "MCQ-TCP-01128.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-01128.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $20,000 of ordinary income and $15,000 of long-term capital gain. Section 735 keeps distributed inventory ordinary for 5 years after the distribution, while other distributed property takes its character from how the partner holds it, with the partnership's holding period added to hers.\n\n**$0; $35,000.** This treats both gains as capital because Dana held both items as investments. That works for the land but not the inventory: she sold it four years after the distribution, inside the 5-year window, so its whole gain is ordinary.\n\n**$12,000; $23,000.** This makes only the $52,000 - $40,000 = $12,000 of gain that existed at the distribution ordinary and treats the $8,000 that arose afterward as capital. Section 735 applies to the whole gain on inventory sold within 5 years, so all $20,000 is ordinary.\n\n**$20,000; $0.** This gets the inventory right but treats the land gain as short-term because Dana sold two months after the distribution. A distributee partner's holding period includes the partnership's, so Bruin's six years count and the $15,000 gain is long-term.\n\n**$20,000; $15,000.** This is the answer. Inventory: $60,000 - $40,000 = $20,000, ordinary. Land: $45,000 - $30,000 = $15,000, long-term capital gain.\n\n| Item | Dana's basis | Sale price | Gain | Character |\n|---|---|---|---|---|\n| Inventory | $40,000 | $60,000 | $20,000 | Ordinary (sold within 5 years) |\n| Land | $30,000 | $45,000 | $15,000 | Long-term capital (holding period includes Bruin's) |",
+      "text": "The answer is $20,000; $15,000. Section 735 keeps distributed inventory ordinary for 5 years. Property other than inventory and receivables takes its character from the partner's use, and the partnership's holding period counts.\n\n**$0; $35,000.** This treats both gains as capital. The inventory was sold within 5 years, so it is ordinary.\n\n**$12,000; $23,000.** This makes only the gain existing at distribution ordinary. The whole gain on inventory is ordinary.\n\n**$20,000; $0.** This treats the land gain as short-term. Bruin's six years count, so it is long-term.\n\n**$20,000; $15,000.** This is the answer. Inventory: $60,000 - $40,000 = $20,000, ordinary. Land: $45,000 - $30,000 = $15,000, long-term capital.",
       "followups": [
         "What if Dana held the inventory for six years?",
         "How would distributed unrealized receivables be taxed?",
         "Why does Dana take Bruin's basis in both items?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-01128.mcq-concept.v2",
+      "id": "MCQ-TCP-01128.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests §735, the character of gain when a partner sells property the partnership distributed to her.\n\nThe idea: §735 is the distribution counterpart of §724. Without it, a partnership could distribute inventory to a partner who holds it as an investment and let her sell it for capital gain, converting what would have been the partnership's ordinary income.\n\nThe rule: gain or loss on distributed unrealized receivables is ordinary whenever the partner disposes of them. Gain or loss on distributed inventory items is ordinary if the partner disposes of them within 5 years after the distribution; after that, character depends on how the partner holds them. The partner's holding period includes the partnership's, except that the 5 years for inventory run only from the distribution.\n\nApplied here: Dana takes Bruin's bases, $40,000 in the inventory and $30,000 in the land. She sold the inventory four years after the distribution, within 5 years, so her $20,000 gain is ordinary even though she held it as an investment. The land was a capital asset in her hands, and her holding period includes Bruin's six years, so her $15,000 gain is long-term capital gain despite the two-month wait.\n\nSee [Character of Distributed Property (§735)](/tcp/entity-tax-planning/tax-planning-for-partnerships#character-of-distributed-property-735).",
+      "text": "Section 735 is the distribution counterpart of §724. It stops a partnership from handing inventory to a partner who holds it as an investment and can sell it for capital gain.\n\n- Unrealized receivables: ordinary whenever disposed of.\n- Inventory items: ordinary if disposed of within 5 years after distribution; later, depends on the partner's use.\n- The partner's holding period includes the partnership's, except that the 5 years run only from the distribution.\n\nSo the inventory sold at four years is ordinary, and the land sold after two months is long-term. See [Character of Distributed Property (§735)](/tcp/entity-tax-planning/tax-planning-for-partnerships#character-of-distributed-property-735).",
       "followups": [
         "How does §724 treat contributed inventory?",
         "Can Dana avoid ordinary income by waiting longer?",
         "Would a loss on the inventory also be ordinary?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-01128.mcq-steps.v2",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-01128.mcq-explain-choices": 2,
-    "MCQ-TCP-01128.mcq-concept": 2,
+    "MCQ-TCP-01128.mcq-explain-choices": 3,
+    "MCQ-TCP-01128.mcq-concept": 3,
     "MCQ-TCP-01128.mcq-steps": 2
   }
 }

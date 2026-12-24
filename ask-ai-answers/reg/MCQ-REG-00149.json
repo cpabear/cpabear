@@ -3,16 +3,16 @@
   "hash": "4ef2dad39de0",
   "answers": [
     {
-      "id": "MCQ-REG-00149.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00149.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that it has attached and is perfected, because Kodiak has possession of the painting. Possession does two jobs here: it takes the place of a signed security agreement for attachment, and it perfects the interest.\n\n**It has not attached, because Bear never signed a security agreement.** A signed security agreement is only one way to meet the third requirement for attachment. The other is the secured party's possession or control of the collateral, and Kodiak holds the painting.\n\n**It has attached but is unperfected, because Kodiak has not filed.** This treats filing as the only method of perfection. It is the most common one, but possession perfects a security interest in tangible collateral such as goods, so no filing is needed while Kodiak keeps the painting.\n\n**It is perfected by possession but has not attached, because the agreement was oral.** This gets the order wrong. Perfection can never come before attachment, so an interest that has not attached cannot be perfected. And here it has attached: possession makes an oral agreement enough.\n\n**It has attached and is perfected, because Kodiak has possession of the painting.** This is the answer. All three requirements for attachment are met: Kodiak gave value by lending $10,000, Bear has rights in the painting because it owns it, and Kodiak has possession. The same possession perfects the interest, for as long as Kodiak keeps the painting.\n\nThe painting's $15,000 value and the reason for the loan do not affect attachment or perfection.",
+      "text": "The answer is that it has attached and is perfected, because Kodiak has possession of the painting. Possession replaces a signed security agreement, and it also perfects.\n\n**It has not attached, because Bear never signed a security agreement.** The secured party's possession or control works instead of a signed agreement.\n\n**It has attached but is unperfected, because Kodiak has not filed.** Filing is not the only way. Possession perfects an interest in tangible goods.\n\n**It is perfected by possession but has not attached, because the agreement was oral.** An unattached interest cannot be perfected. This one attached, because possession makes an oral agreement enough.\n\n**It has attached and is perfected, because Kodiak has possession of the painting.** This is the answer. Kodiak lent $10,000, Bear owns the painting, and Kodiak holds it. Perfection lasts while Kodiak keeps it.",
       "followups": [
         "What happens if Kodiak returns the painting to Bear?",
         "Could Kodiak perfect by filing instead?",
         "What counts as giving value?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00149.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-00149.mcq-explain-choices": 1,
+    "MCQ-REG-00149.mcq-explain-choices": 2,
     "MCQ-REG-00149.mcq-concept": 1,
     "MCQ-REG-00149.mcq-remember": 1
   }

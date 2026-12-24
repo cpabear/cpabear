@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00654.mcq-concept.v1",
+      "id": "MCQ-REG-00654.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the tax timing rule for advance payments for goods and services (§451(c)) and the temporary difference it creates.\n\nOn the books, Bear defers the payment and recognizes revenue as it provides the service. The tax law allows less deferral. An accrual-method corporation either includes the whole payment when it is received (full inclusion) or uses the deferral method: it includes in the year of receipt the amount its financial statements recognize that year, and all the rest in the next tax year, however long the books spread it. Advance rent never qualifies for the deferral.\n\nBear's $24,000 is $24,000 ÷ 24 = $1,000 a month, starting October 1, 2026:\n\n| Year | Books | Tax, deferral method | Taxable minus book |\n|---|---:|---:|---:|\n| 2026 | $3,000 | $3,000 | $0 |\n| 2027 | 12,000 | 21,000 | 9,000 |\n| 2028 | 9,000 | 0 | (9,000) |\n| Total | $24,000 | $24,000 | $0 |\n\nBoth columns total $24,000, so the difference is temporary: taxable income exceeds book income by $9,000 in 2027 and falls short by the same amount in 2028. Because the tax comes first, Bear records a deferred tax asset at the end of 2027.\n\nThe amounts for 2026 and 2027 are $3,000 and $21,000. See [Temporary Differences](/reg/taxation-of-entities/book-tax-differences#temporary-differences).",
+      "text": "An accrual-method corporation that receives an advance payment for goods or services has two choices for tax. It can include it all when received (full inclusion). Or it can use the deferral method (§451(c)): include in that year what its financial statements recognize, and all the rest in the next year, however long the books spread it. Advance rent does not qualify.\n\nBear earns $1,000 a month from October 2026. It includes $3,000 in 2026 and $21,000 in 2027, though its books recognize only $12,000 in 2027. The difference is temporary and reverses in 2028.\n\nSee [Temporary Differences](/reg/taxation-of-entities/book-tax-differences#temporary-differences).",
       "followups": [
         "What would full inclusion do to the book-tax difference?",
         "Which other temporary differences make taxable income higher now?",
         "How is the 2027 difference shown on Schedule M-1?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00654.mcq-steps.v1",
+      "id": "MCQ-REG-00654.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the monthly revenue the books recognize.** $24,000 ÷ 24 months = $1,000 a month.\n2. **Find what the financial statements recognize in 2026.** October through December is 3 months: 3 × $1,000 = $3,000. The deferral method includes that amount in 2026.\n3. **Put everything else in the next tax year.** $24,000 - $3,000 = $21,000 is included in 2027, the most the deferral method allows.\n4. **Ignore the books' later schedule.** The books recognize $12,000 in 2027 and $9,000 in 2028, but the return cannot follow them into 2028.\n5. **Answer in the order asked.** 2026, then 2027: $3,000; $21,000.\n\nOn the exam, the deferral method never reaches beyond the year after receipt. Once you have the year-of-receipt amount from the books, the next year takes the whole remainder.",
+      "text": "1. **Find the monthly revenue.** $24,000 ÷ 24 months = $1,000.\n2. **Find the 2026 book revenue.** October through December: 3 × $1,000 = $3,000. The deferral method includes this in 2026.\n3. **Put the rest in the next year.** $24,000 - $3,000 = $21,000 goes in 2027, even though the books recognize some of it in 2028.\n4. **Answer in order.** 2026, then 2027: **$3,000; $21,000**.",
       "followups": [
         "What if the contract had begun on July 1, 2026?",
         "What if Bear used the full inclusion method?",
         "What if the payment were for goods instead of services?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-REG-00654.mcq-explain-choices": 1,
-    "MCQ-REG-00654.mcq-concept": 1,
-    "MCQ-REG-00654.mcq-steps": 1
+    "MCQ-REG-00654.mcq-concept": 2,
+    "MCQ-REG-00654.mcq-steps": 2
   }
 }

@@ -3,33 +3,33 @@
   "hash": "9dddf686a6ef",
   "answers": [
     {
-      "id": "MCQ-ISC-00028.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00028.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is adding new vendors and entering vendor invoices. Together, these two rights let one person invent a supplier and then bill Kodiak in its name, and the ERP system will schedule the invoices for payment like any others.\n\n**Adding new vendors and entering vendor invoices.** This is the answer. Master data is used by every transaction that draws on it, so the people who maintain it should not also process those transactions. An employee who can create a vendor record, with a name, address, and bank account of their choosing, and then enter invoices from that vendor controls both halves of a fictitious-vendor scheme. Nothing in the payables module would flag the invoices, because the vendor exists in the master file.\n\n**Entering vendor invoices and viewing the open payables report.** Entering invoices is a transaction right, but viewing a report is read-only. It adds no ability to create a vendor or redirect a payment, and an invoice clerk normally sees open payables anyway. Without the power to add vendors, this employee can enter invoices only from vendors someone else set up.\n\n**Entering sales orders and viewing customer credit limits.** These rights belong to the sales process. They involve customers, not vendors, and no payments go out through them, so they create no fictitious-vendor risk.\n\n**Approving purchase requisitions and viewing the vendor master file.** Read-only access to the vendor file cannot create a vendor, and approving a requisition starts a purchase but neither enters nor pays an invoice. This pairing gives the employee no way to set up a payee or bill the company.\n\nThe fix is to separate vendor master maintenance from invoice processing, and to have someone independent review the system's report of new and changed vendors.",
+      "text": "The answer is adding new vendors and entering vendor invoices. Together they let one person invent a supplier and then bill Kodiak in its name.\n\n**Adding new vendors and entering vendor invoices.** This is the answer. The employee could create a vendor with a bank account they choose, then enter its invoices. The system would schedule payment, since the vendor is in the master file.\n\n**Entering vendor invoices and viewing the open payables report.** A report is read-only. This person cannot create a vendor, only bill from ones someone else set up.\n\n**Entering sales orders and viewing customer credit limits.** These are sales rights. No payments to vendors go through them.\n\n**Approving purchase requisitions and viewing the vendor master file.** Viewing cannot create a vendor, and approving a requisition neither enters nor pays an invoice.",
       "followups": [
         "Who should be allowed to add new vendors?",
         "What does a master data change report show?",
         "How would a review of new vendors expose the scheme?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00028.mcq-concept.v1",
+      "id": "MCQ-ISC-00028.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests segregation of duties over master data.\n\nThe idea: master data is the relatively permanent set of records that every transaction draws on, such as vendors, customers, employees, products, and prices. A vendor record holds the name, address, and bank account that every payment to that vendor uses. Because one master record drives many transactions, controlling who can create and change it matters as much as controlling the transactions themselves.\n\nThe chapter's rule: only a small group, often a master data team, can add or change master records, and that group does not also process the transactions that use them. Each change needs approval and support, and someone independent reviews a system-generated report of master data changes and traces each change to its approval.\n\nAt Kodiak, the payment risk comes from combining two rights:\n\n| Right | What it lets the employee do |\n|---|---|\n| Adding vendors | Create a payee that does not exist, with a bank account the employee chooses |\n| Entering vendor invoices | Bill Kodiak in that payee's name, so the system schedules payment |\n\nEither right alone is limited. Someone who only enters invoices can bill only from vendors another person set up, and someone who only maintains vendors has no invoice to pay. Combined in one role, they complete the scheme. The other choices pair a transaction right with read-only access, or involve sales rather than payments, so none lets the employee both create a payee and bill the company. That is why adding new vendors and entering vendor invoices is the answer. See [Master Data Controls](/isc/information-systems/enterprise-and-accounting-information-systems#master-data-controls).",
+      "text": "Master data is the lasting records that every transaction draws on, such as vendors and prices. A vendor record holds the bank account that every payment to that vendor uses.\n\nSo only a small group, separate from those who process transactions, should add or change master records. Changes need approval, and someone independent reviews a system report of them.\n\nAdding vendors lets a person create a fake payee. Entering invoices lets them bill in its name. Together the two complete the scheme. See [Master Data Controls](/isc/information-systems/enterprise-and-accounting-information-systems#master-data-controls).",
       "followups": [
         "Why is one master data change like thousands of transactions?",
         "Who should review the master data change report?",
         "What other master records invite fraud?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00028.mcq-explain-choices": 1,
-    "MCQ-ISC-00028.mcq-concept": 1,
+    "MCQ-ISC-00028.mcq-explain-choices": 2,
+    "MCQ-ISC-00028.mcq-concept": 2,
     "MCQ-ISC-00028.mcq-remember": 1
   }
 }

@@ -3,32 +3,32 @@
   "hash": "8b6af5bee307",
   "answers": [
     {
-      "id": "MCQ-TCP-01145.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-01145.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is December 31, 2030. A principal residence destroyed in a federally declared disaster has a 4-year replacement period, counted from the close of the tax year in which the gain is first realized.\n\n**December 31, 2028.** This applies the general rule: 2 years after the close of the year the gain is realized. That is the period for most destroyed, stolen, or condemned property, but a principal residence in a federally declared disaster area gets twice as long.\n\n**December 31, 2029.** This uses the 3-year period, which belongs to condemned real property held for business or investment. Casey's home was destroyed, not condemned, and it was her residence, not business or investment property.\n\n**August 20, 2030.** This has the right length, 4 years, but counts from the date of the hurricane. Every §1033 replacement period ends a set number of years after the close of the first tax year in which any part of the gain is realized, so the count starts at the end of 2026.\n\n**December 31, 2030.** This is the answer. Casey received the insurance in November 2026, so 2026 is the year the gain was realized. Four years after the close of 2026 is December 31, 2030.\n\n| Situation | Period after the close of the year gain is realized |\n|---|---|\n| General rule | 2 years |\n| Condemned business or investment real property | 3 years |\n| Principal residence in a federally declared disaster area | 4 years |\n\nNote that §121 comes first: Casey excludes up to $250,000 of the gain, and only the rest needs §1033.",
+      "text": "The answer is December 31, 2030. A principal residence destroyed in a federally declared disaster gets 4 years, counted from the close of the year the gain is first realized.\n\n**December 31, 2028.** This applies the general 2-year period. A principal residence in a federally declared disaster area gets 4.\n\n**December 31, 2029.** The 3-year period belongs to condemned business or investment real property.\n\n**August 20, 2030.** The length is right, but this counts from the hurricane. The period is counted from the close of the tax year.\n\n**December 31, 2030.** This is the answer. Casey received the insurance in November 2026, so the gain was realized in 2026. Four years after the close of 2026 is December 31, 2030.",
       "followups": [
         "What replacement property would qualify for Casey's home?",
         "How do the §121 exclusion and §1033 work together?",
         "What if the insurer had paid in January 2027?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-01145.mcq-concept.v2",
+      "id": "MCQ-TCP-01145.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests how long an owner has to replace involuntarily converted property. Section 1033 defers gain only if the owner buys qualifying replacement property within the replacement period, and the period's length depends on what was lost.\n\nThe rule: the period ends a set number of years after the close of the first tax year in which any part of the gain is realized. It is 2 years in general, 3 years for condemned real property held for business or investment, and 4 years for a principal residence in a federally declared disaster area. The gain is realized in the year the owner receives proceeds exceeding the property's basis, which can be later than the casualty itself.\n\nApplied to Casey: the home was her principal residence, the hurricane was a federally declared disaster, and the insurer paid in 2026. So the period, which began on the day of the hurricane, ends 4 years after the close of 2026, on December 31, 2030. Because the home is a principal residence, the §121 exclusion applies first, covering up to $250,000 of the gain, and §1033 defers the rest if she reinvests enough. Her replacement must be similar or related in service or use, which means another home she lives in.\n\nThe periods are in [Replacement Property Requirements](/tcp/property-transactions/nontaxable-disposition-of-assets#replacement-property-requirements), and how they are counted is in [Timing of the Replacement and the Election](/tcp/property-transactions/nontaxable-disposition-of-assets#timing-of-the-replacement-and-the-election).",
+      "text": "The replacement period ends a set number of years after the close of the first tax year in which any part of the gain is realized. Gain is realized when proceeds exceed the property's basis, which can be later than the casualty.\n\n| Situation | Period |\n|---|---|\n| General rule | 2 years |\n| Condemned business or investment real property | 3 years |\n| Principal residence in a federally declared disaster area | 4 years |\n\nCasey's home gets 4 years from the end of 2026. The §121 exclusion applies first, up to $250,000, and §1033 can defer the rest if she reinvests enough in another home. See [Replacement Property Requirements](/tcp/property-transactions/nontaxable-disposition-of-assets#replacement-property-requirements) and [Timing of the Replacement and the Election](/tcp/property-transactions/nontaxable-disposition-of-assets#timing-of-the-replacement-and-the-election).",
       "followups": [
         "When does Casey's replacement period begin?",
         "What if Casey's rental house had been destroyed instead?",
         "Can Casey make the election before buying the new home?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-TCP-01145.mcq-explain-choices": 2,
-    "MCQ-TCP-01145.mcq-concept": 2
+    "MCQ-TCP-01145.mcq-explain-choices": 3,
+    "MCQ-TCP-01145.mcq-concept": 3
   }
 }

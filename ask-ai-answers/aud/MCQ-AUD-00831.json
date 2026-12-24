@@ -3,33 +3,33 @@
   "hash": "6bbbf1b58ffd",
   "answers": [
     {
-      "id": "MCQ-AUD-00831.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00831.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the auditor's evaluation rests on procedures performed for other objectives. Grizzly is an issuer, and AS 2415 bases the auditor's going concern evaluation on the procedures it performs for other audit objectives.\n\n**The auditor's evaluation rests on procedures performed for other objectives.** This is the answer. Under AS 2415, the auditor does not need to design procedures solely to look for going concern problems. Evidence from planning, from the work on the various audit objectives, and from completing the audit gives it what it needs to judge whether there is substantial doubt.\n\n**The auditor must design procedures solely to search for going concern problems.** AS 2415 does not require such procedures. This choice overstates the issuer auditor's duty; the evaluation draws on evidence the audit already produces.\n\n**Grizzly's management need not evaluate going concern, since the auditor does.** ASC 205-40 puts the evaluation on management. Management evaluates whether conditions and events, in the aggregate, raise substantial doubt, and it makes the disclosures. The auditor evaluates whether substantial doubt exists and whether the disclosures are adequate; it does not replace management's evaluation.\n\n**Substantial doubt exists if it is reasonably possible Grizzly cannot pay its debts.** The threshold is higher. Substantial doubt exists when it is probable that the entity will be unable to meet its obligations as they become due within the look-ahead period. \"Reasonably possible\" is a lower likelihood than probable.\n\nGrizzly's ten years of profits and lack of near-term maturities are there to distract. They make doubt unlikely, but the question asks how the evaluation works, not what it concludes.",
+      "text": "The answer is that the evaluation rests on procedures performed for other objectives. Grizzly is an issuer, so AS 2415 applies.\n\n**The auditor's evaluation rests on procedures performed for other objectives.** This is the answer. Evidence from planning, the audit objectives, and completion lets the auditor judge whether there is substantial doubt.\n\n**The auditor must design procedures solely to search for going concern problems.** This overstates the duty. AS 2415 requires no such procedures, since evidence the audit already produces serves.\n\n**Grizzly's management need not evaluate going concern, since the auditor does.** ASC 205-40 puts the evaluation and disclosures on management. The auditor does not replace them.\n\n**Substantial doubt exists if it is reasonably possible Grizzly cannot pay its debts.** The threshold is higher: it must be probable that the entity cannot meet its obligations within the look-ahead period.\n\nThe profits and debt maturities make doubt unlikely but do not change how the evaluation works.",
       "followups": [
         "How does a nonissuer's auditor approach going concern?",
         "What is the look-ahead period for Grizzly's auditor?",
         "Which procedures usually surface going concern problems?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00831.mcq-concept.v1",
+      "id": "MCQ-AUD-00831.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests who evaluates going concern and how the auditor's part works for an issuer.\n\nThe going concern assumption is that the entity will keep operating, selling its inventory in the ordinary course and paying its debts as they come due. Two parties look at whether that assumption is in doubt:\n\n- **Management**, under ASC 205-40, evaluates whether conditions and events, considered in the aggregate, raise substantial doubt about the entity's ability to continue, and makes the required disclosures. Substantial doubt exists when it is **probable** that the entity will be unable to meet its obligations as they become due within the look-ahead period.\n- **The auditor** evaluates whether substantial doubt exists and whether the disclosures are adequate.\n\nHow the auditor goes about it depends on the standards:\n\n| | Nonissuer (AU-C 570) | Issuer (AS 2415) |\n|---|---|---|\n| How the auditor gathers evidence | Considers going concern during risk assessment, evaluates management's evaluation, and stays alert throughout the audit | Relies on procedures performed for other audit objectives; no procedures designed solely to find going concern problems |\n\nIn both cases the auditor is not predicting the future. It judges whether the evidence available up to the report date points to probable trouble within the look-ahead period.\n\nGrizzly is an issuer, so the correct statement is that the auditor's evaluation rests on procedures performed for other objectives. See [Management's Evaluation and the Auditor's](/aud/completing-the-audit-and-reporting/going-concern#managements-evaluation-and-the-auditors).",
+      "text": "The going concern assumption is that the entity will keep operating and paying its debts as they come due.\n\nManagement, under ASC 205-40, evaluates whether conditions, in the aggregate, raise substantial doubt, and makes the disclosures. Substantial doubt means it is **probable** the entity cannot meet its obligations as they come due within the look-ahead period. The auditor evaluates whether that doubt exists and whether disclosure is adequate.\n\nA nonissuer auditor (AU-C 570) considers going concern in risk assessment, evaluates management's evaluation, and stays alert. An issuer auditor (AS 2415) relies on procedures performed for other objectives, with none designed solely for going concern.\n\nNeither predicts the future. Both judge the evidence available up to the report date.\n\nSee [Management's Evaluation and the Auditor's](/aud/completing-the-audit-and-reporting/going-concern#managements-evaluation-and-the-auditors).",
       "followups": [
         "What disclosures must Grizzly's management make?",
         "Why isn't the auditor predicting the future?",
         "What does \"in the aggregate\" mean here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00831.mcq-explain-choices": 1,
-    "MCQ-AUD-00831.mcq-concept": 1,
+    "MCQ-AUD-00831.mcq-explain-choices": 2,
+    "MCQ-AUD-00831.mcq-concept": 2,
     "MCQ-AUD-00831.mcq-remember": 1
   }
 }

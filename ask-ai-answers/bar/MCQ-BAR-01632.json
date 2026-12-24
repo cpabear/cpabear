@@ -3,32 +3,32 @@
   "hash": "b2b288227800",
   "answers": [
     {
-      "id": "MCQ-BAR-01632.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01632.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that Timber is an operating segment, though it sells only to other segments. A component is an operating segment if it has all three characteristics in ASC 280, and none of them requires external customers.\n\n**An operating segment, though it sells only to other segments.** This is the answer. Timber engages in business activities from which it earns revenues and incurs expenses, and the first characteristic expressly includes revenues and expenses from transactions with other parts of the same company. The CEO, Bear's CODM, regularly reviews Timber's results to decide how much to invest in it, and discrete monthly information is available. All three characteristics are met.\n\n**Not an operating segment, since it has no external customers.** This reads the first characteristic as requiring sales to outsiders. ASC 280 says the opposite: a component that sells mainly or only to other segments of the same company can be an operating segment.\n\n**Not an operating segment, since its sales are eliminated in consolidation.** Consolidation removes intersegment sales from the consolidated statements, but segments are identified by how the CODM manages the business, not by what survives consolidation. The eliminated sales show up later, as a reconciling item between total segment revenue and consolidated revenue.\n\n**An operating segment only if its revenue meets the 10% test.** This mixes up two steps. The three characteristics decide whether a component is an operating segment; the 10% tests then decide whether an operating segment is reportable. At about 6% of combined revenue, Timber may not be reportable, but it is an operating segment regardless.",
+      "text": "The answer is that Timber is an operating segment, though it sells only to other segments. ASC 280 does not require external customers.\n\n**An operating segment, though it sells only to other segments.** This is the answer. Timber earns revenue and incurs expenses, the CEO reviews its results to allocate capital, and discrete information exists.\n\n**Not an operating segment, since it has no external customers.** Revenue from other segments of the same company counts.\n\n**Not an operating segment, since its sales are eliminated in consolidation.** Segments follow how the CODM manages the business, not what survives consolidation.\n\n**An operating segment only if its revenue meets the 10% test.** The 10% tests decide whether an operating segment is **reportable**.",
       "followups": [
         "Is a corporate headquarters ever an operating segment?",
         "Can a start-up with no revenue be an operating segment?",
         "Who can serve as the chief operating decision maker?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-01632.mcq-concept.v2",
+      "id": "MCQ-BAR-01632.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests how ASC 280 identifies operating segments. Under the management approach, segments follow the way the chief operating decision maker (CODM) organizes the business internally, so the question is how management runs the company, not who its customers are.\n\nAn operating segment is a component of a public entity with all three of these characteristics:\n\n1. It engages in business activities from which it may earn revenues and incur expenses, including revenues and expenses from transactions with other parts of the same company.\n2. Its operating results are regularly reviewed by the CODM to make decisions about resources and assess performance.\n3. Discrete financial information is available for it.\n\nA corporate headquarters that earns no revenue, or only incidental revenue, fails the first characteristic. A component that sells mainly or only to other segments passes it.\n\nTimber sells all its lumber to Furniture, so its revenue comes entirely from inside Bear. That still counts. The CEO reviews Timber's discrete monthly results to decide how much capital to invest in it, which covers the second and third characteristics. Timber is therefore an operating segment. Whether it is reportable is a later step, and the 10% revenue test counts intersegment sales, so its revenue is tested in full.\n\nSee [The Management Approach](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#the-management-approach).",
+      "text": "Segments follow how the CODM manages the business, not who the customers are. A component is an operating segment if it has all three:\n\n1. Business activities from which it may earn revenues and incur expenses, **including** from other parts of the company.\n2. Results the CODM regularly reviews to allocate resources and assess performance.\n3. Discrete financial information.\n\nTimber has all three. Whether it is reportable is a separate step, and the revenue test counts its intersegment sales.\n\nSee [The Management Approach](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#the-management-approach).",
       "followups": [
         "Do intersegment sales count in the 75% test?",
         "What makes an operating segment reportable?",
         "Can an executive committee be the CODM?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-01632.mcq-explain-choices": 2,
-    "MCQ-BAR-01632.mcq-concept": 2
+    "MCQ-BAR-01632.mcq-explain-choices": 3,
+    "MCQ-BAR-01632.mcq-concept": 3
   }
 }

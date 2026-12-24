@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00430.mcq-concept.v1",
+      "id": "MCQ-FAR-00430.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how to check a debt covenant. Lenders write conditions into loan agreements, and a common one is minimum interest coverage: the borrower's earnings must cover its interest several times over. Violating a covenant is a technical default, which can make the debt callable and force it into current liabilities, so getting the ratio right matters.\n\nThe rule: compute each ratio with the **definitions in the agreement**, which may differ from textbook definitions, then compare the result with the required level.\n\nKodiak's agreement defines times interest earned as earnings before interest and taxes divided by interest expense. Net income is what is left after both interest and taxes, so build back up from it:\n\n| Item | Amount |\n|---|--:|\n| Net income | $180,000 |\n| Add income tax expense | 60,000 |\n| Add interest expense | 80,000 |\n| Earnings before interest and taxes | $320,000 |\n\nTimes interest earned = $320,000 ÷ $80,000 = 4.00, above the 3.0 minimum, so Kodiak complies. The dividends and the current ratio are not part of this computation.\n\nDividing net income by interest would give 2.25 and wrongly signal a violation. That is why the answer is 4.00. See [Debt Covenants](/far/liabilities/long-term-liabilities-and-bonds#debt-covenants).",
+      "text": "A loan covenant may require a minimum interest coverage. Compute each ratio using the **definitions in the agreement**, which may differ from textbook ones, then compare it with the minimum. A violation can make the debt current.\n\nHere the agreement uses earnings before interest and taxes. So add both back to net income. That gives 4.00, so Kodiak complies. Dividends and the current ratio do not enter.\n\nSee [Debt Covenants](/far/liabilities/long-term-liabilities-and-bonds#debt-covenants).",
       "followups": [
         "What exceptions keep callable debt noncurrent?",
         "Can a borrower be in default with every payment made?",
         "How is a debt-to-equity covenant computed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00430.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00430.mcq-explain-choices": 1,
-    "MCQ-FAR-00430.mcq-concept": 1,
+    "MCQ-FAR-00430.mcq-concept": 2,
     "MCQ-FAR-00430.mcq-steps": 1
   }
 }

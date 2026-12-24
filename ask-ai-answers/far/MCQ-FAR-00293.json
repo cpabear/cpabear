@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00293.mcq-concept.v1",
+      "id": "MCQ-FAR-00293.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the residual value of a finite-lived intangible, together with the rules for its cost and amortization period.\n\nThe idea: intangibles usually have nothing left at the end of their useful lives, and ASC 350-30 turns that habit into a requirement. A company may count on selling an intangible later only when something outside the company backs up the amount.\n\nThe rule: residual value is **zero** unless the asset is expected to be useful to another entity at the end of its useful life to the company **and** either:\n\n- a third party has committed to buy it at that time, or\n- its residual value can be determined from an existing market for the asset that is expected to still exist then.\n\nManagement's own estimate of what it could sell the asset for is not enough. When a residual value is allowed, it is deducted from cost before amortizing.\n\nApplied to Polar:\n\n- **Cost:** $360,000 + $20,000 of legal fees to transfer the license = $380,000.\n- **Period:** the shorter of the 16-year contract and the 8-year useful life, so 8 years.\n- **Residual value:** Polar expects to sell for about $60,000, but no buyer has committed and no market exists, so it is zero.\n- **Amortization:** $380,000 ÷ 8 = $47,500.\n\nIf a manufacturer had signed an agreement to buy the license for $60,000, amortization would be ($380,000 - $60,000) ÷ 8 = $40,000. See [Residual Value](/far/assets/intangible-assets#residual-value).",
+      "text": "A company may count on selling an intangible later only if something outside the company supports the amount.\n\nResidual value is **zero** unless the asset is expected to be useful to another entity at the end of its useful life to the company, **and** either:\n\n- a third party has committed to buy it at that time, or\n- an existing market, expected to still exist then, gives its value.\n\nPolar has only its own estimate, so the residual value is zero.\n\nSee [Residual Value](/far/assets/intangible-assets#residual-value).",
       "followups": [
         "Do disposal costs reduce an allowed residual value?",
         "What if licenses like this traded in an active market?",
         "Why is management's estimate not enough?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00293.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00293.mcq-explain-choices": 1,
-    "MCQ-FAR-00293.mcq-concept": 1,
+    "MCQ-FAR-00293.mcq-concept": 2,
     "MCQ-FAR-00293.mcq-steps": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00296.mcq-concept.v1",
+      "id": "MCQ-BAR-00296.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the EPS comparison between debt and equity financing.\n\nThe two plans hit EPS in different places. Debt adds fixed interest, which lowers net income (less the tax it saves), but adds no shares. New stock adds no interest but spreads net income over more shares. Which plan gives higher EPS depends on whether the earnings on the new funds exceed the cost of the debt.\n\nThe rule: EPS = (EBIT - Interest) × (1 - T) ÷ Shares outstanding.\n\n| | Borrow at 5% | Issue 200,000 shares |\n|---|--:|--:|\n| EBIT | $2,400,000 | $2,400,000 |\n| Interest | (200,000) | 0 |\n| Pretax income | $2,200,000 | $2,400,000 |\n| Tax at 25% | (550,000) | (600,000) |\n| Net income | $1,650,000 | $1,800,000 |\n| Shares | 1,000,000 | 1,200,000 |\n| EPS | $1.65 | $1.50 |\n\nAnother way to see it: borrowing costs 5% × (1 - 25%) = 3.75% after tax, while each new share sold at $20 gives away $1.50 of earnings, an earnings yield of 7.5%. At this level of EBIT, debt is the cheaper way to raise the money.\n\nThe plans tie at the indifference point, where (EBIT - $200,000) ÷ 1,000,000 = EBIT ÷ 1,200,000, or EBIT of $1,200,000. Above it, debt wins, at the price of more financial risk. See [Comparing Debt and Equity: EPS Analysis](/bar/business-analysis-prospective/capital-structure#comparing-debt-and-equity-eps-analysis).",
+      "text": "Debt adds interest, whose cost is partly offset by tax savings, but adds no shares. New stock adds no interest but spreads net income over more shares.\n\nEPS = (EBIT - Interest) × (1 - T) ÷ shares outstanding\n\nDebt gives higher EPS when EBIT is above the indifference point, where the plans tie, $1,200,000 here. That comes with more risk. Polar expects $2,400,000, so borrowing wins. See [Comparing Debt and Equity: EPS Analysis](/bar/business-analysis-prospective/capital-structure#comparing-debt-and-equity-eps-analysis).",
       "followups": [
         "Below what EBIT would the stock plan win?",
         "How does the debt plan affect times interest earned?",
         "Why does the earnings yield matter in this comparison?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00296.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00296.mcq-explain-choices": 1,
-    "MCQ-BAR-00296.mcq-concept": 1,
+    "MCQ-BAR-00296.mcq-concept": 2,
     "MCQ-BAR-00296.mcq-steps": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "eb4f8e31ee75",
   "answers": [
     {
-      "id": "MCQ-BAR-00589.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00589.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is property, plant, and equipment; a separate intangible asset. Equipment with an alternative future use is capitalized like any other equipment, and in-process R&D acquired in a business combination is an identifiable intangible asset of its own until the project is completed or abandoned.\n\n**Property, plant, and equipment; a separate intangible asset.** This is the answer. Equipment Polar uses in several research projects has an alternative future use, so it is reported with property, plant, and equipment, and its depreciation is R&D expense. The acquired project is recognized at fair value as an intangible asset, apart from goodwill, and stays indefinite-lived while it is under way.\n\n**Property, plant, and equipment; included in goodwill.** The equipment half is right. But in-process R&D acquired in a business combination is an identifiable intangible asset, recognized at fair value separately from goodwill. Goodwill is only what is left of the price after all identifiable assets are recognized.\n\n**Not an asset, because it was expensed; a separate intangible asset.** The project half is right. But equipment is expensed in full only when it has no alternative future use. Equipment used in several research projects is capitalized, and only its depreciation is R&D expense.\n\n**Property, plant, and equipment; not an asset, because it was expensed.** The equipment half is right. Immediate expensing applies to in-process R&D bought in an asset acquisition with no alternative future use. In-process R&D acquired in a business combination is capitalized, even if it has no alternative future use.",
+      "text": "The answer is property, plant, and equipment; a separate intangible asset. Equipment with other uses is capitalized, and in-process research from a business combination is its own intangible.\n\n**Property, plant, and equipment; a separate intangible asset.** This is the answer. The project stays indefinite-lived while under way.\n\n**Property, plant, and equipment; included in goodwill.** The equipment half is right. But identifiable research projects are recorded apart from goodwill, which is only the leftover price.\n\n**Not an asset, because it was expensed; a separate intangible asset.** Equipment used in several projects is capitalized. Only its depreciation is R&D expense.\n\n**Property, plant, and equipment; not an asset, because it was expensed.** Immediate expensing applies to research with no alternative future use bought in an asset acquisition, not in a business combination.",
       "followups": [
         "What happens to the project's asset when it is completed?",
         "Would single-use equipment appear on the balance sheet?",
         "How is the in-process project tested for impairment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00589.mcq-concept.v1",
+      "id": "MCQ-BAR-00589.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests which R&D items reach the balance sheet and where they appear.\n\nThe idea: ASC 730 sends almost all R&D straight to expense, so the balance sheet shows little of a company's research. Polar's two items reach it for different reasons: the equipment has a use beyond one uncertain project, and the project was bought as part of a business.\n\nThe rule, from the chapter's summary:\n\n| Item | Balance sheet | Income statement |\n|---|---|---|\n| Equipment with an alternative future use | Property, plant, and equipment | Depreciation is R&D expense |\n| Equipment with no alternative future use | Nothing | Full cost is R&D expense when acquired |\n| In-process R&D from a business combination | Separate intangible asset, indefinite-lived | Nothing until completed (then amortized) or abandoned (then written off) |\n| In-process R&D from an asset acquisition, no alternative future use | Nothing | Expensed immediately |\n\nPolar's equipment serves several projects, so it sits in property, plant, and equipment. Its project came in a business combination and is still under way, so it is a separate intangible asset, recognized apart from goodwill. Total R&D expense itself is shown on the face of the income statement or disclosed in the notes for each period. See [Presentation and Summary](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#presentation-and-summary).",
+      "text": "Almost all R&D goes straight to expense. Polar's two items are exceptions:\n\n| Item | Reported as |\n|---|---|\n| Equipment with an alternative future use | Property, plant, and equipment; depreciation is R&D expense |\n| Equipment without one | Expense when acquired |\n| In-process R&D from a business combination | Separate indefinite-lived intangible until completed or abandoned |\n| In-process R&D from an asset acquisition, no alternative future use | Expense |\n\nSo the equipment is PP&E and the project an intangible. See [Presentation and Summary](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#presentation-and-summary).",
       "followups": [
         "Why isn't the in-process project part of goodwill?",
         "Where does the equipment's depreciation appear on the income statement?",
         "What if Polar had bought the project in an asset acquisition?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00589.mcq-explain-choices": 1,
-    "MCQ-BAR-00589.mcq-concept": 1,
+    "MCQ-BAR-00589.mcq-explain-choices": 2,
+    "MCQ-BAR-00589.mcq-concept": 2,
     "MCQ-BAR-00589.mcq-remember": 1
   }
 }

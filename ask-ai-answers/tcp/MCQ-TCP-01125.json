@@ -3,16 +3,16 @@
   "hash": "7b45ffbecac5",
   "answers": [
     {
-      "id": "MCQ-TCP-01125.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-01125.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $90,000 of net earnings from self-employment and $60,000 of qualified business income. Only the part of a minimum that the percentage share does not cover is a guaranteed payment, and the label decides how each part is taxed.\n\n**$30,000; $60,000.** This gets the split right but applies the limited partner rule to self-employment income. A limited partner's self-employment income is limited to guaranteed payments for services. Morgan is a general partner, so her distributive share is self-employment income as well.\n\n**$90,000; $0.** This treats the whole $90,000 minimum as a guaranteed payment. Morgan's 20% share, 20% × $300,000 = $60,000, is her distributive share, and only the $30,000 shortfall is guaranteed. The distributive share is qualified business income.\n\n**$90,000; $60,000.** This is the answer. Self-employment income for a general partner is the $30,000 guaranteed payment plus the $60,000 distributive share. Qualified business income excludes guaranteed payments, so it is the $60,000 distributive share.\n\n**$90,000; $90,000.** This treats the whole minimum as distributive share. The 20% share falls $30,000 short, and that shortfall is a guaranteed payment, which is not qualified business income.\n\n| Part of Morgan's $90,000 | Amount | Self-employment income? | QBI? |\n|---|---|---|---|\n| Distributive share (20% × $300,000) | $60,000 | Yes, as a general partner | Yes |\n| Guaranteed payment (the shortfall) | $30,000 | Yes, for services | No |\n\nThe $50,000 cash distribution only reduces her outside basis.",
+      "text": "The answer is $90,000; $60,000. Only the part of a minimum not covered by the percentage share is a guaranteed payment, and the label decides the tax.\n\n**$30,000; $60,000.** This applies the limited partner rule. Morgan is a general partner, so the distributive share is self-employment income too.\n\n**$90,000; $0.** This treats all $90,000 as guaranteed. The 20% share, 20% × $300,000 = $60,000, is distributive share and QBI.\n\n**$90,000; $60,000.** This is the answer. Self-employment income is the $30,000 guaranteed payment plus the $60,000 share. QBI excludes the guaranteed payment.\n\n**$90,000; $90,000.** This treats the whole minimum as distributive share. The $30,000 shortfall is a guaranteed payment, not QBI.",
       "followups": [
         "What if Kodiak earned $500,000 instead?",
         "What if Morgan were a limited partner?",
         "How much ordinary income do the other partners report?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-01125.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-01125.mcq-explain-choices": 1,
+    "MCQ-TCP-01125.mcq-explain-choices": 2,
     "MCQ-TCP-01125.mcq-concept": 1,
     "MCQ-TCP-01125.mcq-steps": 1
   }

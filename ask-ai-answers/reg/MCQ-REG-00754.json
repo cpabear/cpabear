@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00754.mcq-concept.v1",
+      "id": "MCQ-REG-00754.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the deduction for organizational expenditures, the costs of creating the corporation itself.\n\nThe idea: these costs benefit the corporation for its whole life, so most are spread out, but a small business gets a modest first-year deduction. The rule:\n\n- A corporation may deduct up to $5,000 of organizational expenditures in the year it begins business.\n- The $5,000 is reduced by the amount by which organizational expenditures exceed $50,000.\n- The rest is amortized over 180 months, starting with the month the business begins.\n- Costs of issuing stock, such as underwriting commissions, are not organizational expenditures. They reduce paid-in capital and are never deductible.\n\n| Item | Amount |\n|---|---:|\n| Legal fees for the charter and bylaws | $30,000 |\n| State incorporation fees | 8,000 |\n| Organizational meetings | 15,000 |\n| Organizational expenditures | $53,000 |\n| First-year deduction: $5,000 - ($53,000 - $50,000) | 2,000 |\n| Amortization: ($53,000 - $2,000) ÷ 180 × 6 months | 1,700 |\n| 2026 deduction | $3,700 |\n\nKodiak began business on July 1, so 2026 has six months of amortization. The $40,000 of underwriting commissions stays out of the computation entirely. See [Organizational and start-up costs](/reg/taxation-of-entities/c-corporation#organizational-and-start-up-costs).",
+      "text": "Organizational expenditures are the costs of creating the corporation. A corporation may deduct up to $5,000 in the year it begins business, reduced by the amount the costs exceed $50,000. The rest is amortized over 180 months from the month business begins. Stock issue costs, such as underwriting commissions, are not included and are never deductible.\n\n| Item | Amount |\n|---|---:|\n| Legal fees for the charter and bylaws | $30,000 |\n| State incorporation fees | 8,000 |\n| Organizational meetings | 15,000 |\n| Organizational expenditures | $53,000 |\n| First-year deduction: $5,000 - ($53,000 - $50,000) | 2,000 |\n| Amortization: ($53,000 - $2,000) ÷ 180 × 6 months | 1,700 |\n| 2026 deduction | $3,700 |\n\nBusiness began July 1, so 2026 gets six months of amortization. See [Organizational and start-up costs](/reg/taxation-of-entities/c-corporation#organizational-and-start-up-costs).",
       "followups": [
         "Are start-up costs limited the same way?",
         "What if Kodiak's organizational costs exceeded $55,000?",
         "Which costs count as organizational expenditures?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00754.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00754.mcq-explain-choices": 1,
-    "MCQ-REG-00754.mcq-concept": 1,
+    "MCQ-REG-00754.mcq-concept": 2,
     "MCQ-REG-00754.mcq-steps": 1
   }
 }

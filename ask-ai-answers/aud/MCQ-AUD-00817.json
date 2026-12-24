@@ -3,33 +3,33 @@
   "hash": "1ed3922fca11",
   "answers": [
     {
-      "id": "MCQ-AUD-00817.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00817.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to audit the revision and dual date the report or date it later. When a fact comes to light after the report date but before release and management revises the statements, the auditor performs the necessary procedures on the revision and then chooses how to date the report.\n\n**Audit the revision and dual date the report or date it later.** This is the answer. The customer was already in financial difficulty at December 31, Year 1, so the uncollectible receivable is evidence about a year-end condition, and the allowance needed revision. Kodiak made it. The auditor now covers the revised amounts and note with procedures, then either dual dates the report, limiting its added responsibility to the revised matter, or dates the whole report later and extends its subsequent events procedures to that date.\n\n**Release the report as dated, because the search ended on March 4.** The report date ends the search for new information, but the statements the report covers have changed since March 4. A report dated March 4 would not reach the revision, so the auditor must cover it before the report goes out.\n\n**Modify the opinion, because the statements were misstated on March 4.** A modified opinion answers a refusal to make a necessary revision. Kodiak has revised the statements, so they are no longer misstated, and the opinion is judged on the statements as they will be released.\n\n**Add an emphasis-of-matter paragraph that refers to the earlier report.** A paragraph referring to the revision and to the earlier report belongs in a new report issued after the original report has been released. Kodiak's report has not been released, so there is no earlier report in users' hands to refer to.",
+      "text": "The answer is to audit the revision and dual date the report or date it later. Management revised the statements before release.\n\n**Audit the revision and dual date the report or date it later.** This is the answer. The customer was already in difficulty at year-end. Dual dating limits added responsibility to the revised matter. A later date for the whole report extends the subsequent events procedures to that date.\n\n**Release the report as dated, because the search ended on March 4.** The statements have changed since then, so a March 4 report would not cover the revision.\n\n**Modify the opinion, because the statements were misstated on March 4.** Modification is for a refusal to revise. Kodiak revised, so the released statements are not misstated.\n\n**Add an emphasis-of-matter paragraph that refers to the earlier report.** That belongs in a new report after the original was released. This one has not been.",
       "followups": [
         "Which is better here, dual dating or a later date?",
         "What procedures does the auditor perform on the revision?",
         "What if management had refused to revise?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00817.mcq-concept.v1",
+      "id": "MCQ-AUD-00817.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what happens when management cooperates with a fact found between the report date and the release date.\n\nThe report date ends the auditor's search for subsequent events. If a fact comes to light after that date but before the report release date, and it might have changed the report, the auditor discusses it with management, determines whether the statements need revision, and asks how management intends to address it.\n\nWhen management revises the statements, the auditor's report must reach the revision. So the auditor performs the necessary procedures on it and then dates the report one of two ways:\n\n| Dating | Auditor's added responsibility |\n|---|---|\n| Dual dating (\"March 4, Year 2, except for Note X, as to which the date is ...\") | Only the revised matter, through the later date |\n| A single later date for the entire report | All subsequent events through the new date, with procedures extended to it |\n\nFor Kodiak, the customer was in financial difficulty at December 31, Year 1, so the uncollectible receivable is a recognized event and the allowance needed revision. Management increased the allowance and revised the statements and note, so they are fairly stated. The auditor audits the revision and dual dates the report or dates it later.\n\nThe other responses belong to other situations: a modified opinion when management refuses before release, and a new report with a paragraph referring to the earlier report when the original report was already released. See [Dual Dating](/aud/completing-the-audit-and-reporting/subsequent-events#dual-dating).",
+      "text": "If management revises the statements for a fact learned between the report and release dates, the report must reach the revision. The auditor tests it, then dates the report one of two ways:\n\n| Dating | Auditor's added responsibility |\n|---|---|\n| Dual dating (\"March 4, Year 2, except for Note X, as to which the date is ...\") | Only the revised matter, through the later date |\n| A single later date for the entire report | All subsequent events through the new date, with procedures extended to it |\n\nKodiak's customer was already in difficulty at December 31, so this is a recognized event. Management increased the allowance, and the auditor audits the revision.\n\nA modified opinion applies to a refusal before release. A new report referring to the earlier one applies after release.\n\nSee [Dual Dating](/aud/completing-the-audit-and-reporting/subsequent-events#dual-dating).",
       "followups": [
         "Why is dual dating usually preferred?",
         "Does a later date require new written representations?",
         "What if Kodiak's report had already been released?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00817.mcq-explain-choices": 1,
-    "MCQ-AUD-00817.mcq-concept": 1,
+    "MCQ-AUD-00817.mcq-explain-choices": 2,
+    "MCQ-AUD-00817.mcq-concept": 2,
     "MCQ-AUD-00817.mcq-remember": 1
   }
 }

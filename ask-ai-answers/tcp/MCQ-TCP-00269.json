@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00269.mcq-concept.v1",
+      "id": "MCQ-TCP-00269.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests when a consolidated group must start paying estimated tax as a single corporation.\n\nThe idea: a group that has just begun filing consolidated returns gets a short transition. For two years it may keep paying estimated tax the old way, member by member, or switch to paying as one. Once it has filed two consecutive consolidated returns, it is treated as a single corporation for estimated tax too.\n\nThe rule: for its first two consolidated return years, a group may pay estimated tax either on a consolidated basis or member by member. Once it has filed consolidated returns for two consecutive years, it must pay estimated tax as if it were a single corporation for each later year, until it returns to separate returns.\n\n| Year | Consolidated return year | Estimated tax |\n|---|---|---|\n| 2026 | First | Either way |\n| 2027 | Second | Either way |\n| 2028 and later | Third and later | Consolidated basis |\n\nThe Panda group files its first consolidated return for 2026 and keeps filing them, so it may pay member by member for 2026 and 2027. Panda Retail's 2025 loss plays no part, since the rule counts consolidated years, not results. See [Extensions and Estimated Tax](/tcp/entity-tax-compliance/consolidated-returns#extensions-and-estimated-tax).",
+      "text": "A new consolidated group gets a two-year transition for estimated tax. In its first two consolidated return years, it may pay either member by member or as one. Once it has filed consolidated returns for two consecutive years, it must pay as a single corporation until it returns to separate returns.\n\nPanda's group first files consolidated for 2026, so it has the choice for 2026 and 2027. Members' losses or income, such as Panda Retail's 2025 loss, do not matter. See [Extensions and Estimated Tax](/tcp/entity-tax-compliance/consolidated-returns#extensions-and-estimated-tax).",
       "followups": [
         "Why does the regulation allow member-by-member payments at first?",
         "What if the group had first consolidated in 2025?",
         "Can Panda Retail's 2025 loss offset the group's 2026 income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00269.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00269.mcq-explain-choices": 1,
-    "MCQ-TCP-00269.mcq-concept": 1,
+    "MCQ-TCP-00269.mcq-concept": 2,
     "MCQ-TCP-00269.mcq-steps": 1
   }
 }

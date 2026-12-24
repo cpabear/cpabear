@@ -3,33 +3,33 @@
   "hash": "5e3f19fc1d9d",
   "answers": [
     {
-      "id": "MCQ-AUD-00931.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00931.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is disclaimer; no. The problem is still missing evidence, but now it reaches most of Bear's assets and net income, so the possible effects are pervasive, and a disclaimer drops the statement that the evidence is sufficient and appropriate.\n\n**Qualified; yes.** This is the sample's answer, and it fit the sample's facts: a limitation confined to one asset and one line of the income statement, material but not pervasive. Here the investment makes up most of total assets and its earnings most of net income. An effect confined to specific items is still pervasive when those items represent a substantial portion of the statements.\n\n**Adverse; yes.** An adverse opinion is for statements the auditor knows are materially and pervasively misstated. The auditor does not know whether the investment is misstated, only that Fjord Bear AB will not let it find out. An evidence problem never leads to an adverse opinion, however large it is.\n\n**Disclaimer; no.** This is the answer. An inability to obtain evidence whose possible effects are material and pervasive calls for a disclaimer. The report opens \"We were engaged to audit,\" states that the auditor does not express an opinion, and omits the sentence that the evidence obtained is sufficient and appropriate. In its place, it says the auditor has not been able to obtain sufficient appropriate audit evidence to provide a basis for an audit opinion.\n\n**Disclaimer; yes.** The opinion half is right, but the two halves contradict each other. A disclaimer exists because the evidence is not sufficient and appropriate, so the report cannot also say that it is.",
+      "text": "The answer is disclaimer; no. The problem is missing evidence, and it now reaches most of Bear's assets and net income, so it is pervasive. A disclaimer also drops the sufficient-evidence statement.\n\n**Qualified; yes.** That fit the sample, where the limitation was confined to one asset and one income line. Here those items are a substantial portion of the statements.\n\n**Adverse; yes.** An adverse opinion needs a known misstatement. The auditor only lacks evidence.\n\n**Disclaimer; no.** This is the answer. Material and pervasive possible effects from missing evidence call for a disclaimer. The report says \"We were engaged to audit\" and gives no opinion.\n\n**Disclaimer; yes.** The halves contradict each other. A disclaimer exists because the evidence is insufficient.",
       "followups": [
         "Why does a substantial portion make a confined effect pervasive?",
         "Does the cause of the limitation change the opinion here?",
         "What else does a nonissuer disclaimer leave out?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00931.mcq-concept.v1",
+      "id": "MCQ-AUD-00931.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how pervasiveness turns a qualified opinion into a disclaimer when the problem is missing evidence.\n\nIn plain English: if the auditor cannot verify a small corner of the statements, it can still vouch for the rest, with an exception. If it cannot verify most of what the statements contain, there is nothing left to vouch for, and the honest answer is to say no opinion at all.\n\nThe rule has two parts:\n\n- **Pervasive.** An effect is pervasive if it is not confined to specific elements, accounts, or items, or if it is confined but represents a substantial portion of the statements.\n- **The opinion.** A lack of evidence whose possible effects are material but not pervasive leads to a qualified opinion; material and pervasive, a disclaimer.\n\n| | Sample | This question |\n|---|---|---|\n| The investment | One asset among others | Most of total assets |\n| Equity in its earnings | One line of income | Most of net income |\n| Possible effects | Material, not pervasive | Material and pervasive |\n| Opinion | Qualified | Disclaimer |\n| States evidence is sufficient and appropriate | Yes | No |\n\nThe second half follows from the first. The sufficiency statement survives in qualified and adverse reports because the evidence supports some opinion. A disclaimer is the auditor's statement that it does not, so the report drops that sentence. See [Qualified Opinion: Scope Limitation](/aud/completing-the-audit-and-reporting/sample-audit-reports#qualified-opinion-scope-limitation).",
+      "text": "If the auditor cannot verify a small part of the statements, it can still give an opinion on the rest, with an exception. If it cannot verify most of them, it gives no opinion.\n\nA lack of evidence with material possible effects leads to:\n\n- a qualified opinion if the effects are not pervasive, or\n- a disclaimer if they are pervasive, including when confined items are a substantial portion of the statements.\n\nHere the investment is most of the assets and net income, so it is a disclaimer. A disclaimer says the evidence is not enough, so the sufficiency statement is dropped. See [Qualified Opinion: Scope Limitation](/aud/completing-the-audit-and-reporting/sample-audit-reports#qualified-opinion-scope-limitation).",
       "followups": [
         "How does the disclaimer's opening sentence change?",
         "What would the Basis for Disclaimer section describe?",
         "What does the nonissuer disclaimer keep from the standard report?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00931.mcq-explain-choices": 1,
-    "MCQ-AUD-00931.mcq-concept": 1,
+    "MCQ-AUD-00931.mcq-explain-choices": 2,
+    "MCQ-AUD-00931.mcq-concept": 2,
     "MCQ-AUD-00931.mcq-remember": 1
   }
 }

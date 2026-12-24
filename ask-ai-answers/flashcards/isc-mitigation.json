@@ -6,9 +6,9 @@
       "hash": "d69d04eaed3f",
       "answers": [
         {
-          "id": "isc-mitigation.segmentation-techniques.card-plain.v1",
+          "id": "isc-mitigation.segmentation-techniques.card-plain.v2",
           "preset": "card-plain",
-          "text": "A ship is built with sealed compartments so that one hole doesn't sink it. Segmentation does the same for a network: break it into parts, and trouble in one part stays there.\n\nThe three choices differ in how strong the wall is. Web servers have to meet strangers all day, so they go in a front room, the **DMZ**, with a second barrier before the company's own systems. Guests can share the building's cables and Wi-Fi equipment as long as their traffic is kept apart, which is what a **VLAN** does in software. And a system too dangerous to expose at all gets no connection to anything, an **air gap**.",
+          "text": "Like sealed compartments in a ship, segmentation keeps trouble in one part of a network. Web servers that meet the public go in a **DMZ**, separated from internal systems. Guest Wi-Fi can share equipment while a **VLAN** keeps its traffic apart in software. An **air-gapped** system has no connection to anything.",
           "followups": [
             "What is microsegmentation?",
             "Why does the database server stay out of the DMZ?",
@@ -18,9 +18,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-mitigation.segmentation-techniques.card-example.v1",
+          "id": "isc-mitigation.segmentation-techniques.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc. runs an online store, a visitor lounge, and a chemical plant.\n\n- The store's web servers sit in the **DMZ**. Customers reach them, but the database of orders is on the internal network behind another set of rules.\n- The lounge Wi-Fi is on its own **VLAN**. A visitor's infected laptop uses the same wireless equipment as the staff, yet it can't reach the accounting server.\n- The computers that control the chemical mixing are **air gapped**. No cable or wireless link joins them to anything else.\n\nOne month a hacker does take over a web server. They have a machine full of public web pages, and the way to the ledger is still closed.",
+          "text": "Polar Inc.'s store web servers sit in a **DMZ**, with the order database behind another set of rules. The lounge Wi-Fi is on its own **VLAN**, so an infected visitor laptop cannot reach accounting. The chemical-mixing computers are **air gapped**. A hacker who takes over a web server still cannot reach the ledger.",
           "followups": [
             "How could malware still reach an air-gapped system?",
             "Could a VLAN protect the accounting servers as well?",
@@ -43,8 +43,8 @@
         }
       ],
       "versions": {
-        "isc-mitigation.segmentation-techniques.card-plain": 1,
-        "isc-mitigation.segmentation-techniques.card-example": 1,
+        "isc-mitigation.segmentation-techniques.card-plain": 2,
+        "isc-mitigation.segmentation-techniques.card-example": 2,
         "isc-mitigation.segmentation-techniques.card-matters": 1
       }
     },
@@ -147,9 +147,9 @@
       "hash": "0058307aad78",
       "answers": [
         {
-          "id": "isc-mitigation.endpoint-security-tools.card-plain.v1",
+          "id": "isc-mitigation.endpoint-security-tools.card-plain.v2",
           "preset": "card-plain",
-          "text": "Two worries about the laptops and phones that staff carry around: is something bad happening on this device right now, and was the device set up safely in the first place?\n\n**EDR** answers the first. It sits on the machine like a guard who knows the usual routine, notices when a word processor suddenly starts changing hundreds of files, and can cut that machine off without waiting for a person.\n\n**MDM** answers the second. It is the company's remote control for phones and tablets: every one has a passcode, every one is encrypted, and if one is left in a taxi, the office can erase it.",
+          "text": "**EDR** asks whether something bad is happening on a device right now. It might notice a word processor suddenly changing hundreds of files and cut the machine off. **MDM** asks whether phones and tablets are set up safely. It can require a passcode and encryption, and erase a phone left in a taxi.",
           "followups": [
             "How does EDR differ from ordinary antivirus?",
             "What does remote wipe erase on a personal phone?",
@@ -184,7 +184,7 @@
         }
       ],
       "versions": {
-        "isc-mitigation.endpoint-security-tools.card-plain": 1,
+        "isc-mitigation.endpoint-security-tools.card-plain": 2,
         "isc-mitigation.endpoint-security-tools.card-example": 1,
         "isc-mitigation.endpoint-security-tools.card-matters": 1
       }
@@ -347,9 +347,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-mitigation.packet-filter-vs-stateful.card-example.v1",
+          "id": "isc-mitigation.packet-filter-vs-stateful.card-example.v2",
           "preset": "card-example",
-          "text": "An accountant at Polar Inc. opens the bank's website. The firewall sees the request go out, and a moment later the bank's page comes back.\n\nSeconds after that, a computer nobody at Polar has contacted sends a packet made to look like a web reply.\n\n- A **packet filter** checks the label against its rules. Replies from websites are allowed, and this looks like one, so it goes in.\n- A **stateful** firewall looks for the request that this answers. There isn't one, so it is dropped.\n\nThen the accountant downloads a file with malware from a site they chose to visit. Both firewalls let it in: it is a true reply, and neither looks inside.",
+          "text": "A Polar Inc. accountant visits a bank's website, and the reply comes back. Then an unknown computer sends a packet made to look like a web reply.\n\n- A **packet filter** sees that web replies are allowed and lets it in.\n- A **stateful** firewall finds no matching request and drops it.\n\nNeither would stop malware inside a file the accountant chose to download, because neither reads content.",
           "followups": [
             "What control would catch the infected download?",
             "How long does the firewall remember a connection?",
@@ -373,7 +373,7 @@
       ],
       "versions": {
         "isc-mitigation.packet-filter-vs-stateful.card-plain": 1,
-        "isc-mitigation.packet-filter-vs-stateful.card-example": 1,
+        "isc-mitigation.packet-filter-vs-stateful.card-example": 2,
         "isc-mitigation.packet-filter-vs-stateful.card-matters": 1
       }
     },
@@ -406,9 +406,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-mitigation.proxy-vs-next-generation.card-matters.v1",
+          "id": "isc-mitigation.proxy-vs-next-generation.card-matters.v2",
           "preset": "card-matters",
-          "text": "Nearly everything now travels as web traffic: email, payroll, file sharing, and the thief's stolen copy of your customer list. A firewall that sees only \"web traffic, allowed\" can't tell one from another, so the company either blocks useful tools or lets everything out.\n\nEach upgrade has a cost that somebody has to weigh. A slow proxy in front of a busy order system loses sales. An NGFW gathers several layers in one box, so if that box fails or is set up badly, several protections go at once. Know which one a company runs, and you know what its \"firewall\" can and cannot be relied on to stop.",
+          "text": "Email, payroll, file sharing, and a thief's copy of the customer list can all look like plain web traffic. A firewall that cannot tell them apart must block useful tools or let data out. A proxy that reads content may slow a busy order system, and an NGFW puts several protections in one box that can fail together.",
           "followups": [
             "Why is relying on one device risky?",
             "How does an NGFW differ from a separate IPS?",
@@ -421,7 +421,7 @@
       "versions": {
         "isc-mitigation.proxy-vs-next-generation.card-plain": 1,
         "isc-mitigation.proxy-vs-next-generation.card-example": 1,
-        "isc-mitigation.proxy-vs-next-generation.card-matters": 1
+        "isc-mitigation.proxy-vs-next-generation.card-matters": 2
       }
     },
     {
@@ -429,9 +429,9 @@
       "hash": "ebd8ac9f155c",
       "answers": [
         {
-          "id": "isc-mitigation.web-application-firewall.card-plain.v1",
+          "id": "isc-mitigation.web-application-firewall.card-plain.v2",
           "preset": "card-plain",
-          "text": "A web form asks for your name, and an attacker types an instruction to the database instead. If the website passes it along carelessly, the database obeys. That is SQL injection.\n\nThe network firewall can't help, because its job was to let the public reach the website, and that is all the attacker did: visit the site and fill in a form. What is wrong is the *words*, and it doesn't read those.\n\nA **WAF** stands in front of the site and reads every form and request before the site does. A box that should hold a name and holds a database command never gets through.",
+          "text": "An attacker types a database command into a form field where a name belongs. If the site passes it along, the database obeys. This is SQL injection. A network firewall lets the public reach the website, so it lets this through. A **WAF** reads each request and blocks the command.",
           "followups": [
             "What is cross-site scripting?",
             "Would an NGFW stop this too?",
@@ -466,7 +466,7 @@
         }
       ],
       "versions": {
-        "isc-mitigation.web-application-firewall.card-plain": 1,
+        "isc-mitigation.web-application-firewall.card-plain": 2,
         "isc-mitigation.web-application-firewall.card-example": 1,
         "isc-mitigation.web-application-firewall.card-matters": 1
       }
@@ -535,9 +535,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-mitigation.vulnerability-management-cycle.card-example.v1",
+          "id": "isc-mitigation.vulnerability-management-cycle.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. runs one round of the cycle.\n\n1. **Discover:** the inventory lists 210 devices. A network sweep finds 214, and one of the extra four is an old test server.\n2. **Scan:** the test server has a critical flaw, and so does a printer controller.\n3. **Prioritize:** the server holds a copy of customer data, so it goes first.\n4. **Remediate:** the server is patched. The printer's maker has no patch, so Grizzly blocks it from the rest of the network.\n5. **Verify:** a rescan still shows the flaw on the server. The patch needed a restart. After the restart, the scan is clean.\n\nWithout step 1 the server would never have been scanned, and without step 5 it would have been marked done.",
+          "text": "1. **Discover:** Grizzly Inc.'s sweep finds a test server missing from the inventory.\n2. **Scan:** it has a critical flaw, as does a printer controller.\n3. **Prioritize:** the server holds customer data, so it goes first.\n4. **Remediate:** patch the server, and cut off the printer, which has no patch.\n5. **Verify:** a rescan still shows the flaw until the server restarts.",
           "followups": [
             "Which remediation did the printer get?",
             "What if both flaws had the same score?",
@@ -561,7 +561,7 @@
       ],
       "versions": {
         "isc-mitigation.vulnerability-management-cycle.card-plain": 1,
-        "isc-mitigation.vulnerability-management-cycle.card-example": 1,
+        "isc-mitigation.vulnerability-management-cycle.card-example": 2,
         "isc-mitigation.vulnerability-management-cycle.card-matters": 1
       }
     },
@@ -570,9 +570,9 @@
       "hash": "4de4b2416efe",
       "answers": [
         {
-          "id": "isc-mitigation.scan-vs-penetration-test.card-plain.v1",
+          "id": "isc-mitigation.scan-vs-penetration-test.card-plain.v2",
           "preset": "card-plain",
-          "text": "One walks around the house with a checklist and notes that a window latch looks loose. The other climbs through the window and sees how far into the house it can get.\n\nA **scan** is the checklist. Software does it, it takes little effort, and it breaks nothing, so it can run every week. But it reports what *might* be a problem.\n\nA **penetration test** is the climb. Skilled people try the weak latch, then the inner door, then the safe. It shows what an attacker could really do, including by joining several small weaknesses together. It costs more and may disturb the systems, so it happens perhaps once a year.",
+          "text": "A **scan** is like walking around a house and noting that a window latch looks loose. Software does it cheaply and often, and it breaks nothing, but it reports only what might be wrong. A **penetration test** climbs through the window. Skilled people try to exploit weaknesses, so it costs more and happens less often.",
           "followups": [
             "What do black-box and white-box mean?",
             "Can a scan give a false positive?",
@@ -582,9 +582,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-mitigation.scan-vs-penetration-test.card-example.v1",
+          "id": "isc-mitigation.scan-vs-penetration-test.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co.'s monthly scan lists 60 possible weaknesses. Among them are an outdated web program, rated medium, and an old account that uses a common password, rated medium.\n\nIn October Bear hires testers. They use the outdated program to get onto the web server, find the old account there, sign in to the database with it, and copy a sample of customer records. It takes a day and a half.\n\nThe scan had listed both weaknesses, but separately, as two medium items far down a list. The penetration test showed that together they were a way to the customer data. Bear fixes both that week, and the next monthly scan checks that they stay fixed.",
+          "text": "Bear Co.'s monthly scan lists, among 60 items, an outdated web program and an old account with a common password, both rated medium. Hired testers use the program to reach the web server, sign in with the account, and copy customer records. The scan listed each weakness separately. The test showed that together they exposed customer data.",
           "followups": [
             "Who should perform a penetration test?",
             "Why not run a penetration test every month?",
@@ -607,8 +607,8 @@
         }
       ],
       "versions": {
-        "isc-mitigation.scan-vs-penetration-test.card-plain": 1,
-        "isc-mitigation.scan-vs-penetration-test.card-example": 1,
+        "isc-mitigation.scan-vs-penetration-test.card-plain": 2,
+        "isc-mitigation.scan-vs-penetration-test.card-example": 2,
         "isc-mitigation.scan-vs-penetration-test.card-matters": 1
       }
     },
@@ -641,9 +641,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-mitigation.cve-vs-cvss.card-matters.v1",
+          "id": "isc-mitigation.cve-vs-cvss.card-matters.v2",
           "preset": "card-matters",
-          "text": "A scan of a mid-sized company can return thousands of findings, and the staff can fix a few dozen a week. Without a common name, the same flaw gets logged three times under three descriptions, or a patch goes on for the wrong one. Without a common scale, whoever complains loudest gets served first.\n\nThe score has a trap of its own: it rates the flaw, not your company. A 9.8 on a machine that holds nothing may matter less than a 6.5 in front of the customer database. Teams that work strictly from the top of the list can leave the real door open while they polish the rest.",
+          "text": "Scans can return thousands of findings, more than staff can fix. A shared name (CVE) keeps one flaw from being logged or patched as something else, and a shared score (CVSS) helps rank them. But the score rates the flaw, not your company. A 6.5 on the customer database may matter more than a 9.8 on an empty machine.",
           "followups": [
             "What else goes into prioritizing a flaw?",
             "What does it mean to accept the risk?",
@@ -656,7 +656,7 @@
       "versions": {
         "isc-mitigation.cve-vs-cvss.card-plain": 1,
         "isc-mitigation.cve-vs-cvss.card-example": 1,
-        "isc-mitigation.cve-vs-cvss.card-matters": 1
+        "isc-mitigation.cve-vs-cvss.card-matters": 2
       }
     },
     {
@@ -958,9 +958,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-mitigation.zero-trust-ideas.card-example.v1",
+          "id": "isc-mitigation.zero-trust-ideas.card-example.v2",
           "preset": "card-example",
-          "text": "An engineer at Kodiak Co. asks for the production database at 9 a.m. from the office.\n\n**Verify explicitly:** the system checks the engineer's identity with a security key, sees that the laptop is company-managed and up to date, and only then goes on. Being in the office earns nothing.\n\n**Least privilege:** the engineer gets read access to one table, for four hours.\n\n**Assume breach:** the database sits in its own segment, the data is encrypted, and the queries are logged and watched. When the engineer's account suddenly asks for the whole customer table, the session is cut off and security gets an alert, as if the account had been stolen. This time it had been.",
+          "text": "A Kodiak Co. engineer asks for the production database from the office. The system checks a security key and a managed, updated laptop, since location earns no trust. The engineer gets read access to one table for four hours. Queries are watched, and when the account suddenly asks for the whole customer table, the session is cut off.",
           "followups": [
             "What if the laptop had been out of date?",
             "Which of the three ideas limited the damage most?",
@@ -984,7 +984,7 @@
       ],
       "versions": {
         "isc-mitigation.zero-trust-ideas.card-plain": 1,
-        "isc-mitigation.zero-trust-ideas.card-example": 1,
+        "isc-mitigation.zero-trust-ideas.card-example": 2,
         "isc-mitigation.zero-trust-ideas.card-matters": 1
       }
     },
@@ -1005,9 +1005,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-mitigation.zero-trust-vs-castle-and-moat.card-example.v1",
+          "id": "isc-mitigation.zero-trust-vs-castle-and-moat.card-example.v2",
           "preset": "card-example",
-          "text": "A thief gets one salesperson's password at Cub Co. and signs in through the VPN.\n\n*Castle and moat:* the thief is now \"inside\". The file server, the payroll share, and the test systems all trust the internal network, so they open. Three days later the thief has a copy of everything.\n\n*Zero trust:* the sign-in comes from a laptop the company doesn't manage, so most systems refuse it. The one that does answer shows the salesperson's own customers and nothing else, and the odd device raises an alert.\n\nA real salesperson at a desk in headquarters passes through the same checks that morning. Their laptop is healthy and managed, so they hardly notice.",
+          "text": "A thief signs in to Cub Co.'s VPN with a salesperson's password.\n\n- **Castle and moat:** the thief is now inside, so the file server, payroll share, and test systems all open.\n- **Zero trust:** the laptop is unmanaged, so most systems refuse it, and the odd device raises an alert. The one that answers shows only that salesperson's customers.",
           "followups": [
             "What if the thief had stolen the laptop as well?",
             "How would MFA have changed this story?",
@@ -1031,7 +1031,7 @@
       ],
       "versions": {
         "isc-mitigation.zero-trust-vs-castle-and-moat.card-plain": 1,
-        "isc-mitigation.zero-trust-vs-castle-and-moat.card-example": 1,
+        "isc-mitigation.zero-trust-vs-castle-and-moat.card-example": 2,
         "isc-mitigation.zero-trust-vs-castle-and-moat.card-matters": 1
       }
     },
@@ -1052,9 +1052,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-mitigation.acceptable-use-policy.card-example.v1",
+          "id": "isc-mitigation.acceptable-use-policy.card-example.v2",
           "preset": "card-example",
-          "text": "A designer at Panda Industries installs a free file-sharing program to send large drawings, and customer files end up on a public server.\n\nPanda's acceptable use policy says that only approved software may be installed, that company data stays in approved systems, that use may be monitored, and that violations can lead to discipline. The designer signed it in January.\n\nSo Panda can act: it issues a written warning, and the policy points to the approved tool the designer should have used. A second firm in the same building has no policy. When the same thing happens there, the employee says, truthfully, \"Nobody told me\", and the manager has nothing to point to.",
+          "text": "A Panda Industries designer installs unapproved file-sharing software, and customer files end up on a public server. Panda's policy, which the designer signed, allows only approved software and warns of discipline, so Panda can issue a warning and point to the approved tool. Without a policy, the employee could say nobody told them.",
           "followups": [
             "What technical control could have blocked the program?",
             "How would Panda show that the designer agreed?",
@@ -1078,7 +1078,7 @@
       ],
       "versions": {
         "isc-mitigation.acceptable-use-policy.card-plain": 1,
-        "isc-mitigation.acceptable-use-policy.card-example": 1,
+        "isc-mitigation.acceptable-use-policy.card-example": 2,
         "isc-mitigation.acceptable-use-policy.card-matters": 1
       }
     },
@@ -1134,9 +1134,9 @@
       "hash": "0c05043ecebc",
       "answers": [
         {
-          "id": "isc-mitigation.byod-policy-responses.card-plain.v1",
+          "id": "isc-mitigation.byod-policy-responses.card-plain.v2",
           "preset": "card-plain",
-          "text": "When an employee reads work email on their own phone, company data lives on something the company doesn't own, didn't choose, and can't see. So the policy sets conditions: use your own phone if you like, but here is the deal.\n\nEach condition answers one thing that can go wrong. The phone may be lost, so what is on it must be scrambled, locked, and erasable from a distance. It may be years out of date and full of known holes, so old software isn't let in. And some game or free scanner on it may be nosy, so work data opens only in apps the company has checked.",
+          "text": "A personal phone puts company data on a device the company doesn't own or control, so the company sets conditions for using it. A lost phone needs its data encrypted, locked, and erasable from a distance. An outdated phone has known security holes, so it is kept out. An unknown app might copy data, so work files open only in approved apps.",
           "followups": [
             "Can the company erase my personal photos?",
             "What does MDM do on a personal phone?",
@@ -1146,9 +1146,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-mitigation.byod-policy-responses.card-example.v1",
+          "id": "isc-mitigation.byod-policy-responses.card-example.v2",
           "preset": "card-example",
-          "text": "Three people at Grizzly Inc. ask to use their own phones.\n\nThe first has a new phone with a passcode and encryption, and agrees to remote wipe. **Allowed.**\n\nThe second has a six-year-old phone that no longer gets updates. Grizzly's minimum operating system version is newer than anything it can run. **Refused** until it is replaced.\n\nThe third has a suitable phone but wants to open contracts in a free PDF app from an unknown maker. **Allowed**, but contracts open only in Grizzly's approved app, and the free one can't reach them.\n\nA month later the first phone is left on a train. Grizzly wipes it that evening. Whoever finds it has a locked, empty phone.",
+          "text": "Grizzly Inc. employees want to use their own phones. One has a current phone with a passcode and encryption and agrees to remote wipe, so it is **allowed**. One has a phone below the minimum operating system version, so it is **refused**. One wants to open contracts in an unknown free PDF app. Contracts open **only in Grizzly's approved app**.",
           "followups": [
             "How would Grizzly check a phone's version?",
             "What about data mixed with personal files?",
@@ -1171,8 +1171,8 @@
         }
       ],
       "versions": {
-        "isc-mitigation.byod-policy-responses.card-plain": 1,
-        "isc-mitigation.byod-policy-responses.card-example": 1,
+        "isc-mitigation.byod-policy-responses.card-plain": 2,
+        "isc-mitigation.byod-policy-responses.card-example": 2,
         "isc-mitigation.byod-policy-responses.card-matters": 1
       }
     },
@@ -1181,9 +1181,9 @@
       "hash": "453c9322fb83",
       "answers": [
         {
-          "id": "isc-mitigation.byod-containerization.card-plain.v1",
+          "id": "isc-mitigation.byod-containerization.card-plain.v2",
           "preset": "card-plain",
-          "text": "Imagine lending a colleague a locked briefcase to keep in their house. The papers in it are yours. You can take the briefcase back, or destroy what is in it, without going through their drawers.\n\nA work container on a personal phone is that briefcase. Company email and files stay inside, under the company's rules, and can't be copied into the owner's own apps. The family photos are outside, where the company can't see or touch them.\n\nThat settles the usual argument. Staff don't want an employer who can erase their whole phone, and the employer doesn't need to. It needs to erase only what belongs to it.",
+          "text": "A work container is like a locked company briefcase kept on the employee's own phone. Company email and files stay inside, under company rules, and cannot be copied into personal apps. The company can erase what is inside without seeing or touching the owner's photos and apps.",
           "followups": [
             "How is a selective wipe different from a full wipe?",
             "Can the company see my personal messages?",
@@ -1193,9 +1193,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-mitigation.byod-containerization.card-example.v1",
+          "id": "isc-mitigation.byod-containerization.card-example.v2",
           "preset": "card-example",
-          "text": "A manager at Polar Inc. resigns and takes a job with a competitor. For three years they have used their own phone for work.\n\nThe work container holds 9,000 emails, a price list, and customer contacts. Outside it are 12,000 photos, a banking app, and years of family messages.\n\nOn the last day at 5 p.m., Polar sends a **selective wipe**. The container and everything in it is gone. The photos, the banking app, and the messages are untouched, and the manager keeps the phone.\n\nA colleague who was never given a container used the phone's ordinary mail app instead. For that one Polar must choose between erasing the whole phone and trusting the colleague to delete the mail.",
+          "text": "A manager at Polar Inc. resigns after three years of using a personal phone for work. Work emails, a price list, and customer contacts sit in the work container. Polar sends a **selective wipe**, which erases the container and everything in it. The manager's photos, banking app, and family messages stay, and the manager keeps the phone.",
           "followups": [
             "What if the phone is offline when the wipe is sent?",
             "Does this help if the phone is stolen?",
@@ -1218,8 +1218,8 @@
         }
       ],
       "versions": {
-        "isc-mitigation.byod-containerization.card-plain": 1,
-        "isc-mitigation.byod-containerization.card-example": 1,
+        "isc-mitigation.byod-containerization.card-plain": 2,
+        "isc-mitigation.byod-containerization.card-example": 2,
         "isc-mitigation.byod-containerization.card-matters": 1
       }
     },
@@ -1228,9 +1228,9 @@
       "hash": "00ad3e65bce6",
       "answers": [
         {
-          "id": "isc-mitigation.coso-cyber-erm-components.card-plain.v1",
+          "id": "isc-mitigation.coso-cyber-erm-components.card-plain.v2",
           "preset": "card-plain",
-          "text": "The five components are the questions a board would ask about any big risk, put in order.\n\n1. Who is in charge of this, and do our people take it seriously?\n2. How much of it are we willing to live with, given where we want to go?\n3. What could happen, how bad would it be, and what are we doing about it?\n4. Has anything changed since we last looked?\n5. Is the news getting to the people who need it?\n\nNothing in the list mentions firewalls. It is the way of running a company into which the firewalls fit, and it works the same for a flood, a lawsuit, or a hacker.",
+          "text": "The five components are questions about any big risk, including cyber risk:\n\n1. Who is in charge, and do people take it seriously?\n2. How much risk will we accept to reach our goals?\n3. What could go wrong, and what will we do about it?\n4. What has changed?\n5. Are the right people being told?",
           "followups": [
             "Which component covers choosing a risk response?",
             "What is risk appetite?",
@@ -1240,9 +1240,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-mitigation.coso-cyber-erm-components.card-example.v1",
+          "id": "isc-mitigation.coso-cyber-erm-components.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries plans to sell through a mobile app.\n\n- The board gives a committee charge of cyber risk (**governance and culture**).\n- It decides that Panda will accept a few hours of downtime a year but no exposure of card data (**strategy and objective-setting**).\n- The team lists what could go wrong, ranks a leak of card data first, and hands card processing to a specialist (**performance**).\n- Six months later Panda buys a rival with its own app, so the team goes over the list again (**review and revision**).\n- Each quarter the committee reads one page on incidents and open risks (**information, communication, and reporting**).\n\nTake away the second step, and nobody could say whether the plan in the third was enough.",
+          "text": "Panda Industries plans a mobile sales app.\n\n- The board assigns cyber risk to a committee (**governance and culture**).\n- It sets how much downtime and data exposure Panda will accept (**strategy and objective-setting**).\n- The team ranks the threats and decides how to respond (**performance**).\n- After Panda buys a rival, the team redoes the list (**review and revision**).\n- The committee gets quarterly risk reports (**information, communication, and reporting**).",
           "followups": [
             "Which risk response is using a specialist processor?",
             "What other changes should trigger a review?",
@@ -1265,8 +1265,8 @@
         }
       ],
       "versions": {
-        "isc-mitigation.coso-cyber-erm-components.card-plain": 1,
-        "isc-mitigation.coso-cyber-erm-components.card-example": 1,
+        "isc-mitigation.coso-cyber-erm-components.card-plain": 2,
+        "isc-mitigation.coso-cyber-erm-components.card-example": 2,
         "isc-mitigation.coso-cyber-erm-components.card-matters": 1
       }
     },
@@ -1346,9 +1346,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-mitigation.erm-or-internal-control.card-matters.v1",
+          "id": "isc-mitigation.erm-or-internal-control.card-matters.v2",
           "preset": "card-matters",
-          "text": "The Trust Services Criteria are built on the internal control framework, and COSO's cyber risk guide is built on ERM. Mix them up, and a company measures itself with the wrong ruler.\n\nA management team that has ticked off control activities and monitoring may tell its board that cyber risk is \"managed under COSO\". But nobody has asked how much of that risk the company wants, or whether a new product is worth it. The reverse happens too: a fine risk strategy is presented to a customer who asked for evidence that the controls work. In both cases someone relies on an answer to a question they didn't ask.",
+          "text": "The two frameworks answer different questions. Enterprise risk management (ERM) asks how much risk to accept in pursuing strategy. Internal control asks whether controls work to meet objectives. A company that mixes them up may tell its board that cyber risk is managed, though nobody set how much risk is acceptable.",
           "followups": [
             "How many principles does the internal control framework have?",
             "Does a company need both frameworks?",
@@ -1361,7 +1361,7 @@
       "versions": {
         "isc-mitigation.erm-or-internal-control.card-plain": 1,
         "isc-mitigation.erm-or-internal-control.card-example": 1,
-        "isc-mitigation.erm-or-internal-control.card-matters": 1
+        "isc-mitigation.erm-or-internal-control.card-matters": 2
       }
     },
     {
@@ -1416,9 +1416,9 @@
       "hash": "497f5a312910",
       "answers": [
         {
-          "id": "isc-mitigation.control-timing-classification.card-plain.v1",
+          "id": "isc-mitigation.control-timing-classification.card-plain.v2",
           "preset": "card-plain",
-          "text": "Place each control on a timeline of something going wrong.\n\n*Before:* training makes the person less likely to click, and encryption means that a stolen file is useless. *While or after:* a log stops nothing, but it shows what happened. *Afterward, to put things right:* quarantine locks the infected file away, and a patch repairs the hole.\n\nPatches feel like prevention, since you apply them so that you won't be attacked. But look at what the patch does. The flaw is already there, a mistake in the software, and the patch corrects it. That is why it is classed as corrective, even though being early also keeps attackers out.",
+          "text": "Ask when each control does its work. Training and encryption act before harm: they **prevent** it or make a theft useless. A log stops nothing but shows what happened, so it **detects**. Quarantine and patches **correct** a problem. A patch fixes a flaw already in the software, even if it is applied before any attack.",
           "followups": [
             "Can one control belong to two groups?",
             "Why is encryption preventive and not corrective?",
@@ -1453,7 +1453,7 @@
         }
       ],
       "versions": {
-        "isc-mitigation.control-timing-classification.card-plain": 1,
+        "isc-mitigation.control-timing-classification.card-plain": 2,
         "isc-mitigation.control-timing-classification.card-example": 1,
         "isc-mitigation.control-timing-classification.card-matters": 1
       }
@@ -1510,9 +1510,9 @@
       "hash": "f091f5da7837",
       "answers": [
         {
-          "id": "isc-mitigation.anti-malware-control-type.card-plain.v1",
+          "id": "isc-mitigation.anti-malware-control-type.card-plain.v2",
           "preset": "card-plain",
-          "text": "Most controls act at one moment. This one acts at three.\n\nWhen a file arrives, the software checks it and refuses to run it if it knows that the file is bad: that is *before*. It also searches what is already on the machine and finds things that slipped in earlier: that is *during or after*. And when it finds one, it locks the file away where it can't do more harm, which is putting things right *afterward*.\n\nSo there is no single correct label for the product. There is one for each thing it does, and the right one depends on which moment you are looking at.",
+          "text": "The software blocks known bad files before they run (**preventive**), finds ones already on the machine (**detective**), and locks them away (**corrective**). So no single label fits the whole product. Pick the one that matches the moment in the question.",
           "followups": [
             "What is its main purpose in most scenarios?",
             "Does it work against brand-new malware?",
@@ -1522,9 +1522,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-mitigation.anti-malware-control-type.card-example.v1",
+          "id": "isc-mitigation.anti-malware-control-type.card-example.v2",
           "preset": "card-example",
-          "text": "Three things happen at Panda Industries in one day, all handled by the same program.\n\nAt 9:00 a clerk downloads a file with well-known malware. The program recognizes it and won't let it open. In that moment it is **preventive**.\n\nAt noon the weekly scan of a designer's laptop finds a password-stealing program that has been there since last month, before it was on any list. That is **detective**.\n\nAt 12:01 it moves the file into quarantine, so that it can't run again. That is **corrective**.\n\nAn auditor who asks \"how does Panda find infections already on its machines?\" is asking about the noon event, so for that purpose the control is detective.",
+          "text": "At Panda Industries, a clerk downloads known malware and the program blocks it: **preventive**. A weekly scan finds a password stealer on a laptop: **detective**. It then quarantines the file: **corrective**.\n\nIf an auditor asks how Panda finds existing infections, the control is detective for that purpose.",
           "followups": [
             "What should Panda do about the stolen passwords?",
             "Why wasn't the program caught last month?",
@@ -1547,8 +1547,8 @@
         }
       ],
       "versions": {
-        "isc-mitigation.anti-malware-control-type.card-plain": 1,
-        "isc-mitigation.anti-malware-control-type.card-example": 1,
+        "isc-mitigation.anti-malware-control-type.card-plain": 2,
+        "isc-mitigation.anti-malware-control-type.card-example": 2,
         "isc-mitigation.anti-malware-control-type.card-matters": 1
       }
     },
@@ -1569,9 +1569,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-mitigation.siem-correlation.card-example.v1",
+          "id": "isc-mitigation.siem-correlation.card-example.v2",
           "preset": "card-example",
-          "text": "Four entries from one evening at Polar Inc.:\n\n| Time | System | Event |\n|---|---|---|\n| 6:40 | Badge reader | The controller leaves the building |\n| 7:15 | Sign-in server | The controller signs in at an office computer |\n| 7:20 | Payment system | A new vendor is created |\n| 7:31 | Payment system | The new vendor is paid $48,000 |\n\nEach line is normal in its own log: people leave, sign in, add vendors, and pay them. The SIEM has a rule that no one should sign in at the office after badging out, and it sees the money moving right after. It raises an alert at 7:32, and the bank is reached in time to hold the transfer.",
+          "text": "At Polar Inc., the controller badges out at 6:40, then \"signs in\" at an office computer at 7:15. At 7:20 a new vendor is created, and at 7:31 it is paid $48,000. Each event looks normal in its own log. The SIEM links them, sees an office sign-in by someone who has left, and raises an alert.",
           "followups": [
             "What if the clocks on these systems disagreed?",
             "What kind of control is this alert?",
@@ -1595,7 +1595,7 @@
       ],
       "versions": {
         "isc-mitigation.siem-correlation.card-plain": 1,
-        "isc-mitigation.siem-correlation.card-example": 1,
+        "isc-mitigation.siem-correlation.card-example": 2,
         "isc-mitigation.siem-correlation.card-matters": 1
       }
     },
@@ -1698,9 +1698,9 @@
       "hash": "f4d7e49d5988",
       "answers": [
         {
-          "id": "isc-mitigation.authentication-factors.card-plain.v1",
+          "id": "isc-mitigation.authentication-factors.card-plain.v2",
           "preset": "card-plain",
-          "text": "There are only three ways to show that you are you. Say something only you should know, like a password. Show something only you should hold, like a card. Or be measured, like a fingerprint.\n\nEach fails differently. A secret can be guessed, or coaxed out of you, and you won't notice that it's gone. An object can be stolen, but you will notice when it is. Your body can't be left in a taxi, but you can't get a new fingerprint if a copy of yours leaks. That is why combining two *kinds* works so well: a thief has to succeed in two unrelated ways.",
+          "text": "You can prove who you are with something you know (password), something you have (card), or something you are (fingerprint). Each fails differently: secrets get guessed, objects get stolen, and a copied fingerprint cannot be replaced. Combining two kinds makes a thief succeed in two unrelated ways.",
           "followups": [
             "Which factor is a one-time code from an app?",
             "What makes a combination multi-factor?",
@@ -1722,9 +1722,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-mitigation.authentication-factors.card-matters.v1",
+          "id": "isc-mitigation.authentication-factors.card-matters.v2",
           "preset": "card-matters",
-          "text": "The category tells you how a control will fail, so it tells you what to add. If staff keep falling for fake emails, a longer password is more of the same category, and it will be typed into the fake page as well. A key they must hold changes the attacker's problem.\n\nIt matters for recovery as well. A leaked password is changed in a minute, and a lost card is canceled. A stolen file of fingerprints can't be reissued, so the people in it carry that loss for life. A company that collects biometrics takes on a duty to those people that it doesn't have with a PIN.",
+          "text": "The factor shows how a control fails. If staff fall for fake emails, a longer password is still typed into the fake page, but a key they must hold changes the attacker's problem. Passwords and cards can be replaced; leaked fingerprints cannot, so collecting biometrics creates a lasting duty to the people measured.",
           "followups": [
             "Which factors resist phishing?",
             "What is SIM swapping?",
@@ -1735,9 +1735,9 @@
         }
       ],
       "versions": {
-        "isc-mitigation.authentication-factors.card-plain": 1,
+        "isc-mitigation.authentication-factors.card-plain": 2,
         "isc-mitigation.authentication-factors.card-example": 1,
-        "isc-mitigation.authentication-factors.card-matters": 1
+        "isc-mitigation.authentication-factors.card-matters": 2
       }
     },
     {
@@ -1757,9 +1757,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-mitigation.mfa-different-categories.card-example.v1",
+          "id": "isc-mitigation.mfa-different-categories.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co.'s insurer asks whether its payroll system uses MFA. The IT manager says yes: staff enter a password and then answer \"What city were you born in?\"\n\nThe insurer says no. Both are **something you know**, and a single fake sign-in page would collect both.\n\nCub changes the second step to a code from an app on the employee's phone, which is **something you have**. In April someone at Cub does type a password into a fake page. The next day the thief tries it on payroll, is asked for the current code, and has no phone to read it from.\n\nThe old setup had just as many steps, and the thief would have been in.",
+          "text": "Cub Co.'s payroll asks for a password and then \"What city were you born in?\" Both are **something you know**, and one fake sign-in page could collect both. So this is not MFA. Cub replaces the question with a code from a phone app, **something you have**. A thief with a stolen password now cannot get in without the phone.",
           "followups": [
             "What if the fake page had asked for the code too?",
             "Would a password and a fingerprint count?",
@@ -1783,7 +1783,7 @@
       ],
       "versions": {
         "isc-mitigation.mfa-different-categories.card-plain": 1,
-        "isc-mitigation.mfa-different-categories.card-example": 1,
+        "isc-mitigation.mfa-different-categories.card-example": 2,
         "isc-mitigation.mfa-different-categories.card-matters": 1
       }
     },
@@ -1792,9 +1792,9 @@
       "hash": "7b3fe4f811d2",
       "answers": [
         {
-          "id": "isc-mitigation.single-sign-on.card-plain.v1",
+          "id": "isc-mitigation.single-sign-on.card-plain.v2",
           "preset": "card-plain",
-          "text": "Twelve keys on a ring are a nuisance, so people label them, copy them, and leave them under the mat. One master key is easier to look after, and people do look after it. But if it is lost, every door is open.\n\nWith SSO you sign in once in the morning, and the email, the calendar, the expense tool, and the ledger all accept that. People who have one password to remember are less likely to reuse a weak one or write it on a note. The danger has been gathered into a single place, so that place deserves the best lock you have: a second factor.",
+          "text": "With SSO you sign in once, and email, calendar, expenses, and the ledger all accept it. With one password to remember, people are less likely to reuse a weak one or write it down. But one stolen login now opens everything, so protect it with a second factor.",
           "followups": [
             "Does SSO decide what I can do in each application?",
             "Which second factor is strongest here?",
@@ -1829,7 +1829,7 @@
         }
       ],
       "versions": {
-        "isc-mitigation.single-sign-on.card-plain": 1,
+        "isc-mitigation.single-sign-on.card-plain": 2,
         "isc-mitigation.single-sign-on.card-example": 1,
         "isc-mitigation.single-sign-on.card-matters": 1
       }
@@ -1839,9 +1839,9 @@
       "hash": "27706091daf0",
       "answers": [
         {
-          "id": "isc-mitigation.biometric-error-rates.card-plain.v1",
+          "id": "isc-mitigation.biometric-error-rates.card-plain.v2",
           "preset": "card-plain",
-          "text": "A fingerprint reader never says \"yes, that's exactly the same finger\". It says \"close enough\", and someone has to choose how close is enough.\n\nSo it can be wrong in two ways: letting a stranger in, or turning an employee away. Set it to be strict, and fewer strangers get by, but more staff are left at the door. Set it to be easy, and the reverse happens.\n\nAs one error falls, the other rises, and at some setting they meet. That meeting point is a fair way to compare two readers: the one where they meet at a lower error is simply better at telling people apart.",
+          "text": "A biometric reader only judges whether a fingerprint is close enough, so it can make two mistakes: letting a stranger in, or turning an employee away. A stricter setting cuts the first and raises the second. The error rate where the two are equal lets you compare readers; lower is better.",
           "followups": [
             "Which error is worse for a data center?",
             "Can the sensitivity be adjusted?",
@@ -1851,9 +1851,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-mitigation.biometric-error-rates.card-steps.v1",
+          "id": "isc-mitigation.biometric-error-rates.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **False acceptance: strangers let in.** Compare them with everyone who should have been refused, the unauthorized tries: 10 ÷ 1,000 = **1%**.\n2. **False rejection: staff kept out.** Compare them with everyone who should have been admitted, the authorized tries: 20 ÷ 500 = **4%**.\n3. **Crossover error rate.** This isn't something these counts give you. It is the error rate at the setting where the two are equal. Here they are 1% and 4%, so this reader isn't at that setting: it is on the strict side.\n\nThe usual slip is to divide both by all the attempts, 1,000 + 500 = 1,500. Each error can happen to only one group, so each has its own denominator. The other slip is to swap the names: *acceptance* is the one that lets the wrong person in.",
+          "text": "1. **False acceptance (strangers let in):** divide by the unauthorized tries, 10 ÷ 1,000 = **1%**.\n2. **False rejection (staff kept out):** divide by the authorized tries, 20 ÷ 500 = **4%**.\n3. **Crossover error rate:** these counts cannot give it. It is the rate at the setting where the two errors are equal. With 1% and 4%, this reader is set on the strict side.\n\nDo not divide both by all 1,000 + 500 = 1,500 tries. Each error can happen to only one group.",
           "followups": [
             "What happens to both rates if the reader is loosened?",
             "Which of two readers is better, by crossover rate?",
@@ -1863,9 +1863,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-mitigation.biometric-error-rates.card-matters.v1",
+          "id": "isc-mitigation.biometric-error-rates.card-matters.v2",
           "preset": "card-matters",
-          "text": "The two mistakes hurt different people. A false acceptance lets a stranger into the server room, and it is silent: nobody complains about being let in. A false rejection is loud, with a line of employees at the door at 8:55 and a guard who starts waving people through.\n\nThat second effect is why a strict reader can end up less safe than it looks. A buyer who hears only \"just 1% of strangers get in\" hasn't been told how often it stops staff, or that the seller chose the setting which made the first number look good. The crossover rate gives one figure to compare that no setting can flatter.",
+          "text": "A false acceptance silently lets a stranger into the server room. A false rejection leaves staff stuck at the door, and guards may start waving people through. A buyer who hears only the low acceptance rate may pick a reader set so strictly that people work around it.",
           "followups": [
             "Which error matters more for a phone unlock?",
             "What second factor could back up the reader?",
@@ -1876,9 +1876,9 @@
         }
       ],
       "versions": {
-        "isc-mitigation.biometric-error-rates.card-plain": 1,
-        "isc-mitigation.biometric-error-rates.card-steps": 1,
-        "isc-mitigation.biometric-error-rates.card-matters": 1
+        "isc-mitigation.biometric-error-rates.card-plain": 2,
+        "isc-mitigation.biometric-error-rates.card-steps": 2,
+        "isc-mitigation.biometric-error-rates.card-matters": 2
       }
     },
     {
@@ -1898,9 +1898,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-mitigation.shared-accounts.card-example.v1",
+          "id": "isc-mitigation.shared-accounts.card-example.v2",
           "preset": "card-example",
-          "text": "Five technicians at Panda Industries know the password of the router's built-in \"admin\" account. One night a firewall rule is changed, and the next morning customers can't order. The log says \"admin, 1:12 a.m.\" Five people, no answer.\n\nPanda can't delete the account, so it puts the password in a vault. A technician now checks it out under their own ID, uses it, and checks it in, and the vault then sets a new one.\n\nIn August another rule is changed at 2:40 a.m. The router's log still says only \"admin\". The vault's log says who had the password from 2:31 to 2:55. Now there is one person to ask, and it turns out they had an approved change request.",
+          "text": "Five Panda Industries technicians share the router's \"admin\" password. A firewall rule changes at 1:12 a.m., and the log shows only \"admin\", so no one can be identified. Panda moves the password to a vault. Now each technician checks it out under their own ID, and the vault changes it afterward. The vault log shows who held it.",
           "followups": [
             "What if two people had the password at once?",
             "How does the vault help when a technician leaves?",
@@ -1924,7 +1924,7 @@
       ],
       "versions": {
         "isc-mitigation.shared-accounts.card-plain": 1,
-        "isc-mitigation.shared-accounts.card-example": 1,
+        "isc-mitigation.shared-accounts.card-example": 2,
         "isc-mitigation.shared-accounts.card-matters": 1
       }
     },
@@ -1980,9 +1980,9 @@
       "hash": "a2a10a8ece5c",
       "answers": [
         {
-          "id": "isc-mitigation.dac-rbac-mac.card-plain.v1",
+          "id": "isc-mitigation.dac-rbac-mac.card-plain.v2",
           "preset": "card-plain",
-          "text": "All three answer the question \"who decides whether you get in?\"\n\nUnder **DAC**, it is whoever owns the thing, the way you decide who may borrow your car. Quick and friendly, and nobody checks your judgment.\n\nUnder **RBAC**, it is your job. All nurses can open the medicine room, and when you stop being a nurse, you can't. No one decides about you personally.\n\nUnder **MAC**, it is a fixed rule that nobody in the room can bend. The document says Secret, your clearance says Confidential, and even the author can't hand it to you.\n\nFrom first to last, freedom shrinks and control grows. Most businesses settle in the middle.",
+          "text": "All three answer \"who decides whether you get in?\" Under **DAC**, the owner of the file decides, as you decide who borrows your car. Under **RBAC**, your job decides: nurses can open the medicine room. Under **MAC**, a fixed system rule decides: a Confidential clearance cannot open a Secret file, even if its author wants to share it.",
           "followups": [
             "Why don't most businesses use mandatory access control?",
             "How does RBAC support segregation of duties?",
@@ -2004,9 +2004,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-mitigation.dac-rbac-mac.card-matters.v1",
+          "id": "isc-mitigation.dac-rbac-mac.card-matters.v2",
           "preset": "card-matters",
-          "text": "Choose too loose a model, and nobody is in charge. With owners deciding everything, an accounting system of 200 people ends up with thousands of private favors that no one can list, and an auditor asking \"who can approve payments?\" gets a shrug.\n\nChoose too tight a one, and work stops. A retailer that labels every file and clears every employee will find staff mailing things to each other to get around it, which is worse than having no labels.\n\nRoles suit most businesses because a few dozen can be read, questioned, and tested. That is what lets a company show that the person who creates a vendor can't pay one.",
+          "text": "If owners decide everything, permissions pile up and nobody can say who may approve payments. If every file and person needs labels, work can stall and staff find ways around the controls. Job roles are few enough to review and test, so a company can show that whoever creates a vendor cannot pay it.",
           "followups": [
             "How are roles reviewed over time?",
             "Can one company use all three models?",
@@ -2017,9 +2017,9 @@
         }
       ],
       "versions": {
-        "isc-mitigation.dac-rbac-mac.card-plain": 1,
+        "isc-mitigation.dac-rbac-mac.card-plain": 2,
         "isc-mitigation.dac-rbac-mac.card-example": 1,
-        "isc-mitigation.dac-rbac-mac.card-matters": 1
+        "isc-mitigation.dac-rbac-mac.card-matters": 2
       }
     },
     {
@@ -2145,9 +2145,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-mitigation.role-based-vs-rule-based.card-matters.v1",
+          "id": "isc-mitigation.role-based-vs-rule-based.card-matters.v2",
           "preset": "card-matters",
-          "text": "The two catch different trouble. Roles stop the clerk from doing the manager's work. They don't stop a thief who has the manager's password, since to the system that thief *is* the manager. A rule about hours or places can, because the thief signs in at 3 a.m. on a Sunday.\n\nBecause the initials can be the same, two people can agree to \"implement RBAC\" and mean different things. The company gets time limits and no segregation of duties, or roles and no limits, and finds out which one it was missing when a vendor payment goes out that no one person should have been able to make.",
+          "text": "Roles stop a clerk from doing a manager's work, but not a thief using the manager's password. A time rule can stop that thief signing in at 3 a.m. on a Sunday. Since both are sometimes called RBAC, a team may agree to \"implement RBAC\" and end up without the protection it meant.",
           "followups": [
             "What other conditions can a rule check?",
             "Which model is most common in business systems?",
@@ -2160,7 +2160,7 @@
       "versions": {
         "isc-mitigation.role-based-vs-rule-based.card-plain": 1,
         "isc-mitigation.role-based-vs-rule-based.card-example": 1,
-        "isc-mitigation.role-based-vs-rule-based.card-matters": 1
+        "isc-mitigation.role-based-vs-rule-based.card-matters": 2
       }
     },
     {
@@ -2168,9 +2168,9 @@
       "hash": "6dd358c831e5",
       "answers": [
         {
-          "id": "isc-mitigation.attribute-based-access.card-plain.v1",
+          "id": "isc-mitigation.attribute-based-access.card-plain.v2",
           "preset": "card-plain",
-          "text": "Some decisions can't be made from a job title alone. \"May this manager approve this invoice?\" depends on whose budget it is, how large it is, and whether they are asking from a safe computer.\n\nABAC lets the system ask all of that at the moment of the request, like a thoughtful supervisor who says \"it depends\" and then checks the facts. One written policy covers everybody, since the answer comes from the facts and not from a list of names.\n\nThe difficulty is the same as with the supervisor. The more it depends on, the harder it is to say in advance who can do what.",
+          "text": "Approving an invoice may depend on whose budget it is, its size, and whether the request comes from a safe computer. ABAC checks all of that at the moment, with one written policy for everyone. The downside: it is harder to know in advance who can do what.",
           "followups": [
             "What are examples of environment attributes?",
             "What happens if an attribute is wrong?",
@@ -2192,9 +2192,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-mitigation.attribute-based-access.card-matters.v1",
+          "id": "isc-mitigation.attribute-based-access.card-matters.v2",
           "preset": "card-matters",
-          "text": "When roles are the only tool, companies with many departments and limits either create hundreds of roles that nobody can review or give managers wider rights than they need, \"to keep it simple\". The second is how someone ends up able to approve invoices for a department they have never worked in.\n\nABAC closes that gap but moves the risk. Now the answer depends on data: if HR forgets to update a department or a limit, the policy faithfully makes the wrong decision. And since no list says who can approve what, an auditor has to test the policy itself, which is harder to do and easier to skip.",
+          "text": "With roles alone, companies either create hundreds of unreviewable roles or give managers too much access. ABAC fixes that but depends on data: if HR does not update a department or limit, the decision is wrong. Auditors must also test the policy itself, since no list shows who can approve what.",
           "followups": [
             "How does ABAC support zero trust?",
             "Can ABAC and roles be combined?",
@@ -2205,9 +2205,9 @@
         }
       ],
       "versions": {
-        "isc-mitigation.attribute-based-access.card-plain": 1,
+        "isc-mitigation.attribute-based-access.card-plain": 2,
         "isc-mitigation.attribute-based-access.card-example": 1,
-        "isc-mitigation.attribute-based-access.card-matters": 1
+        "isc-mitigation.attribute-based-access.card-matters": 2
       }
     },
     {
@@ -2215,9 +2215,9 @@
       "hash": "c3a54b1750f4",
       "answers": [
         {
-          "id": "isc-mitigation.segregation-through-roles.card-plain.v1",
+          "id": "isc-mitigation.segregation-through-roles.card-plain.v2",
           "preset": "card-plain",
-          "text": "The idea is that no one person should be able to do something wrong *and* hide it. If one employee can both invent a supplier and pay it, there is nobody to notice.\n\nBuilding that into roles takes two checks, because there are two ways to slip. A single role may contain both powers, so everyone who gets it can do both. Or each role is harmless by itself, but one person has been given two of them, and together they add up to the same thing.\n\nMany companies do the first check with care when the system is set up. The second is the one that decays, as people change jobs and collect roles.",
+          "text": "No one person should be able to do something wrong and hide it, such as creating a fake supplier and paying it. Roles can fail two ways. One role may contain both powers, or one person may hold two roles that combine them. So check the roles and also who holds which.",
           "followups": [
             "Which other duties should be kept apart?",
             "How does a person end up with two roles?",
@@ -2252,7 +2252,7 @@
         }
       ],
       "versions": {
-        "isc-mitigation.segregation-through-roles.card-plain": 1,
+        "isc-mitigation.segregation-through-roles.card-plain": 2,
         "isc-mitigation.segregation-through-roles.card-example": 1,
         "isc-mitigation.segregation-through-roles.card-matters": 1
       }
@@ -2274,9 +2274,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-mitigation.access-life-cycle.card-example.v1",
+          "id": "isc-mitigation.access-life-cycle.card-example.v2",
           "preset": "card-example",
-          "text": "A Koala Co. employee is hired in Year 1 as a buyer. The buying manager approves the request, and only then does IT set up access.\n\nIn Year 2 they move to accounts payable. IT adds the payables role and forgets to take away the buying role. For two months one person can order goods and process the bills for them.\n\nThe quarterly review catches it: the buying manager looks at the list, sees someone who no longer works in buying, and has the role removed.\n\nIn Year 3 they resign on a Friday. HR's system tells IT automatically, and the account is off by 6 p.m. That Sunday someone tries the old password from abroad, and nothing opens.",
+          "text": "A Koala Co. employee is hired as a buyer, with access set up after the manager approves. Later they move to accounts payable, but IT keeps the buying role, so one person can order and process bills. The quarterly review removes it. When they resign, HR tells IT, and the account is disabled that day.",
           "followups": [
             "Would a yearly review have been often enough?",
             "Which step failed when they changed jobs?",
@@ -2300,7 +2300,7 @@
       ],
       "versions": {
         "isc-mitigation.access-life-cycle.card-plain": 1,
-        "isc-mitigation.access-life-cycle.card-example": 1,
+        "isc-mitigation.access-life-cycle.card-example": 2,
         "isc-mitigation.access-life-cycle.card-matters": 1
       }
     },
@@ -2309,9 +2309,9 @@
       "hash": "33abe6593109",
       "answers": [
         {
-          "id": "isc-mitigation.privileged-accounts.card-plain.v1",
+          "id": "isc-mitigation.privileged-accounts.card-plain.v2",
           "preset": "card-plain",
-          "text": "If a clerk's account is stolen, the thief gets what the clerk could see. If an administrator's is stolen, they get everything: they can read every file, create new users, and even switch off the alarms.\n\nSo the few accounts with that power are used as little as possible, and never casually. An administrator reads email and browses with an ordinary account, and changes to the powerful one only for the work that needs it. A password alone won't open it. What is done with it is written down where someone else can read it. And the power is lent for the job at hand, then taken back.",
+          "text": "An administrator's account can read every file, create users, and switch off alarms, so stealing it is far worse than stealing a clerk's. Administrators therefore use it only for admin work, protect it with more than a password, have their actions logged, and hold the power only as long as the job needs.",
           "followups": [
             "Why shouldn't administrators read email with that account?",
             "Who should review the administrators' logs?",
@@ -2321,9 +2321,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-mitigation.privileged-accounts.card-example.v1",
+          "id": "isc-mitigation.privileged-accounts.card-example.v2",
           "preset": "card-example",
-          "text": "A systems administrator at Kodiak Co. has two accounts. The ordinary one is for mail and the web. The other, `adm-07`, can manage the servers.\n\nOn Tuesday they open a bad link while reading mail. The malware gets the rights of the ordinary account, which can't touch a server. Had they been signed in as `adm-07`, it would have had all of them.\n\nOn Wednesday a server needs repair. They ask for access, sign in to `adm-07` with a password and a security key, and have two hours. Each command goes to a log that administrators can't edit. At the end of the two hours the rights expire, and a password stolen from that session is of little use.",
+          "text": "A Kodiak Co. administrator has an ordinary account for mail and web, and a separate one for servers. Malware from a bad link in their mail gets only the ordinary account's rights. To fix a server, they sign in to the admin account with a password and security key. Their commands are logged, and access expires after two hours.",
           "followups": [
             "What if the repair takes longer than two hours?",
             "How does this differ from a shared \"admin\" account?",
@@ -2346,8 +2346,8 @@
         }
       ],
       "versions": {
-        "isc-mitigation.privileged-accounts.card-plain": 1,
-        "isc-mitigation.privileged-accounts.card-example": 1,
+        "isc-mitigation.privileged-accounts.card-plain": 2,
+        "isc-mitigation.privileged-accounts.card-example": 2,
         "isc-mitigation.privileged-accounts.card-matters": 1
       }
     }

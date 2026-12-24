@@ -3,33 +3,33 @@
   "hash": "fe041a500df8",
   "answers": [
     {
-      "id": "MCQ-ISC-00194.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00194.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Payments.Method, which has been Check, ACH, or Wire for years. A short list that rarely changes suits a `CHECK`; the other three fields have lists that change often, which suits a lookup table.\n\n**Invoices.SalesRegion, whose regions are reorganized every year.** A yearly change would mean a database administrator changing the table definition every year. A lookup table lets the data's owner add and retire regions as rows, with no schema change.\n\n**JournalLines.AccountCode, with new accounts added several times a year.** This is the chapter's classic case for a lookup table: a chart of accounts is long and grows, and the lookup table also stores each account's description and type once.\n\n**Orders.ProductCategory, with categories added each selling season.** A list that grows each season belongs in a lookup table, so that adding a category is a change to data, not to the schema.\n\n**Payments.Method, which has been Check, ACH, or Wire for years.** This is the answer. Three values that rarely change suit a `CHECK`, such as `CHECK (Method IN ('Check', 'ACH', 'Wire'))`, which applies the list in the table definition with nothing more to maintain. It is the same kind of list as Bear Co.'s three invoice statuses.\n\nBoth designs apply domain integrity; the choice turns on how long the list is and how often it changes. With a lookup table, whoever can add rows decides what the database accepts, so that right must be limited.",
+      "text": "The answer is Payments.Method, which has been Check, ACH, or Wire for years. A short, stable list suits a `CHECK`; changing lists suit a lookup table.\n\n**Invoices.SalesRegion, whose regions are reorganized every year.** Each change would mean altering the table definition. A lookup table just takes new rows.\n\n**JournalLines.AccountCode, with new accounts added several times a year.** A long, growing chart of accounts is the classic lookup table.\n\n**Orders.ProductCategory, with categories added each selling season.** A list that grows each season belongs in a lookup table.\n\n**Payments.Method, which has been Check, ACH, or Wire for years.** This is the answer. Three values that rarely change fit a `CHECK` in the table definition.",
       "followups": [
         "What if Grizzly added a new payment method?",
         "Does a CHECK on Method stop a NULL?",
         "Why must the right to add lookup rows be limited?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00194.mcq-concept.v1",
+      "id": "MCQ-ISC-00194.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the two tools for domain integrity on a coded field, and how to choose between them.\n\nBoth refuse values that are not on the list. They differ in where the list is kept:\n\n| | `CHECK` listing values | Lookup table with a foreign key |\n|---|---|---|\n| Where the list lives | In the table definition | As rows in a separate table |\n| Adding a value | A database administrator changes the schema | The data's owner adds a row |\n| Descriptions and other attributes | Not stored | Stored once per code |\n| Best for | A short list that rarely changes | A long list, or one that changes often |\n\nIn plain English, a `CHECK` is cheap to set up and costly to change. A lookup table costs a second table and access controls over it, but it makes change routine.\n\nSort Grizzly's four fields by how often their lists change:\n\n- SalesRegion: reorganized every year.\n- AccountCode: accounts added several times a year.\n- ProductCategory: categories added each season.\n- Method: Check, ACH, or Wire for years.\n\nOnly Method has a short, stable list, like Bear Co.'s three invoice statuses, so it is the field where a `CHECK` fits better than a lookup table. See [Lookup Tables](/isc/data-management/relational-databases#lookup-tables).",
+      "text": "Both a `CHECK` list and a lookup table refuse values not on the list. A `CHECK` keeps the list in the table definition, so changing it takes a database administrator. A lookup table keeps one row per value, which the data's owner can add, and can store descriptions.\n\nUse a `CHECK` for a short list that rarely changes, and a lookup table for a long or changing one. Only Method is short and stable. A lookup table costs a second table and access controls, but it makes change routine. See [Lookup Tables](/isc/data-management/relational-databases#lookup-tables).",
       "followups": [
         "What does a lookup table's RESTRICT rule protect?",
         "Who should own the SalesRegion lookup table?",
         "Should Method be NOT NULL as well?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00194.mcq-explain-choices": 1,
-    "MCQ-ISC-00194.mcq-concept": 1,
+    "MCQ-ISC-00194.mcq-explain-choices": 2,
+    "MCQ-ISC-00194.mcq-concept": 2,
     "MCQ-ISC-00194.mcq-remember": 1
   }
 }

@@ -15,21 +15,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00704.mcq-concept.v1",
+      "id": "MCQ-FAR-00704.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests which items are eligible for the fair value option.\n\nThe option lets an entity measure a financial asset or financial liability at fair value, with changes in fair value reported in earnings. It is elected instrument by instrument, at specified events such as initial recognition, and it is irrevocable.\n\n**Eligible:** most recognized financial assets and financial liabilities, including investments in debt securities, loans and notes receivable, bonds and notes payable, and investments that would otherwise be accounted for by the equity method. Firm commitments that involve only financial instruments qualify too.\n\n**Excluded,** mostly because other standards already set how these items are measured:\n\n- An investment in a subsidiary (or variable interest entity) that the entity must consolidate\n- Pension and other postretirement benefit obligations and other deferred compensation\n- Financial assets and financial liabilities recognized under leases\n- Deposit liabilities of banks and similar institutions\n- Financial instruments the issuer classifies, in whole or in part, as equity\n\nThree of Bear's items are on the excluded list: the consolidated subsidiary, the pension obligation, and the finance lease liability. The customer note is an ordinary recognized financial asset, so Bear may elect the option for it. See [Eligible Items and Election Dates](/far/special-topics-and-transactions/fair-value-measurement#eligible-items-and-election-dates).",
+      "text": "The fair value option applies to most recognized financial assets and liabilities, elected item by item and irrevocably.\n\nThe main exclusions:\n\n- An investment in a subsidiary (or variable interest entity) that the entity must consolidate\n- Pension and other postretirement benefit obligations and other deferred compensation\n- Financial assets and financial liabilities recognized under leases\n- Deposit liabilities of banks and similar institutions\n- Financial instruments the issuer classifies, in whole or in part, as equity\n\nOnly the customer note is outside these. See [Eligible Items and Election Dates](/far/special-topics-and-transactions/fair-value-measurement#eligible-items-and-election-dates).",
       "followups": [
         "Can an issuer elect the option for its preferred stock?",
         "Why are lease liabilities excluded from the option?",
         "Is a firm commitment ever eligible?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-FAR-00704.mcq-explain-choices": 1,
-    "MCQ-FAR-00704.mcq-concept": 1,
+    "MCQ-FAR-00704.mcq-concept": 2,
     "MCQ-FAR-00704.mcq-remember": 1
   }
 }

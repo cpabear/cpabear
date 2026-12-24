@@ -3,33 +3,33 @@
   "hash": "e5c4aa8fd57d",
   "answers": [
     {
-      "id": "MCQ-ISC-00513.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00513.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is record management's response and treat the risk as accepted. A recommendation is the CPA's advice, and management decides what to do with it. Open items are tracked until they are fixed or the risk is formally accepted, and the CIO's written acceptance is a formal acceptance.\n\n**Record management's response and treat the risk as accepted.** This is the answer. Management's response, here a decision not to encrypt and to accept the risk, is recorded beside the finding. Once the risk is formally accepted, the finding no longer needs to be tracked as an open item. It stays in the report, and its medium rating still describes the risk.\n\n**Remove it from the report, since management will not act on it.** The finding stays in the report. Management's decision is recorded beside it, not in place of it. Removing it would hide a known risk from anyone who reads the report.\n\n**Keep it open until the laptops have been encrypted.** A finding leaves the open list in one of two ways: it is fixed, or its risk is formally accepted. The CIO's written acceptance resolves the item without the fix.\n\n**Lower its rating to low to match management's decision not to act.** The rating reflects the finding's impact and likelihood. Deciding not to act leaves the laptops just as exposed, so the risk is no smaller.\n\nThe planned switch to tablets is management's reason for accepting the risk. It belongs in the recorded response, but it does not change the rating or where the finding sits.",
+      "text": "The answer is record management's response and treat the risk as accepted. Open findings are tracked until fixed or formally accepted, and the CIO accepted this one in writing.\n\n**Record management's response and treat the risk as accepted.** This is the answer. The finding and its medium rating stay in the report, with the response beside it, but it is no longer open.\n\n**Remove it from the report, since management will not act on it.** A decision not to act does not erase the finding. Removing it would hide a known risk from readers.\n\n**Keep it open until the laptops have been encrypted.** Fixing is one way to resolve a finding. Formal acceptance is another.\n\n**Lower its rating to low to match management's decision not to act.** The rating reflects likelihood and impact. The laptops are just as exposed.",
       "followups": [
         "What does management's response to a finding usually include?",
         "What if management had promised to fix it next year?",
         "Why doesn't the CPA decide how the finding is handled?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00513.mcq-concept.v1",
+      "id": "MCQ-ISC-00513.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests who decides what happens to a finding, and how a finding is closed.\n\nThe idea: the CPA identifies issues and recommends fixes, but the CPA does not run the entity. Management decides what to do. Sometimes it fixes the issue; sometimes it decides that living with the risk makes more sense, for example because the problem will soon go away for other reasons.\n\nThe rule, as the chapter states it: management's response to each finding (the action it will take, who owns it, and a target date, or a decision to accept the risk) is usually recorded beside the finding. Open items are tracked until they are fixed or the risk is formally accepted.\n\nApplied to Grizzly:\n\n| Question | Answer |\n|---|---|\n| Does the finding stay in the report? | Yes, with management's response beside it |\n| Is it still tracked as open? | No: the CIO formally accepted the risk in writing |\n| Does its rating change? | No: medium still describes the risk of unencrypted laptops |\n| Must the laptops be encrypted to close it? | No: acceptance is the other way an item is resolved |\n\nSo the CPA records management's response and treats the risk as accepted. The finding remains part of the record, so anyone reading the report sees both the risk and management's decision about it. See [Writing Recommendations](/isc/security/security-testing#writing-recommendations).",
+      "text": "The CPA identifies problems and recommends fixes, but management decides what to do. Its response, either an action with an owner and date or a decision to accept the risk, is usually recorded beside the finding.\n\nOpen items are tracked until they are fixed or the risk is formally accepted. The CIO's written acceptance is formal, so Grizzly's item is no longer open. The finding and its medium rating stay in the report. See [Writing Recommendations](/isc/security/security-testing#writing-recommendations).",
       "followups": [
         "How should the recommendation have addressed the cause?",
         "What would close the finding if Grizzly encrypted instead?",
         "How is a finding rated medium in a typical scheme?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00513.mcq-explain-choices": 1,
-    "MCQ-ISC-00513.mcq-concept": 1,
+    "MCQ-ISC-00513.mcq-explain-choices": 2,
+    "MCQ-ISC-00513.mcq-concept": 2,
     "MCQ-ISC-00513.mcq-remember": 1
   }
 }

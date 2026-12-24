@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00351.mcq-concept.v1",
+      "id": "MCQ-FAR-00351.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This review question tests how ASC 420 measures and times two kinds of exit costs.\n\nIn plain English: once Panda stops using the office, the data service contract gives it nothing, but Panda still has to pay for it. That cost is part of exiting the office, and Panda owes it now. Moving the equipment is different: Panda has not done it yet, so nothing is owed.\n\nThe rules:\n\n| Cost | Recognized | Measured |\n|---|---|---|\n| Contract costs that continue with no economic benefit | At the cease-use date | Fair value, generally the present value of the remaining payments, less expected recoveries |\n| Other associated costs, such as relocation | When incurred | Fair value, in the period incurred |\n\nApplied to Panda at December 31, Year 1, the cease-use date:\n\n- **Contract.** Three $40,000 payments, the first a year away, form an ordinary annuity: $40,000 × 2.624316 = $104,973.\n- **Relocation.** Incurred in March, Year 2: nothing at year-end.\n\nAfter recognition, the liability grows by accretion expense as the payment dates draw closer: $104,973 × 7% = $7,348 in Year 2, before the first payment. The exit cost liability at December 31, Year 1, is $104,973. See [Exit or Disposal Activities (ASC 420)](/far/liabilities/current-liabilities-and-contingencies#exit-or-disposal-activities-asc-420).",
+      "text": "Exit costs under ASC 420 are timed by type:\n\n| Cost | Recognized | Measured |\n|---|---|---|\n| Contract costs that continue with no economic benefit | At the cease-use date | Fair value, generally the present value of the remaining payments, less expected recoveries |\n| Other associated costs, such as relocation | When incurred | Fair value, in the period incurred |\n\nThe data service contract is the first kind. Its payments start one year after December 31, Year 1, so they form an ordinary annuity. The equipment move is the second kind, so nothing is recorded for it yet. See [Exit or Disposal Activities (ASC 420)](/far/liabilities/current-liabilities-and-contingencies#exit-or-disposal-activities-asc-420).",
       "followups": [
         "How would expected sublease income affect the liability?",
         "What if the payment estimate changes later?",
         "Why don't leases use this ASC 420 measurement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00351.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00351.mcq-explain-choices": 1,
-    "MCQ-FAR-00351.mcq-concept": 1,
+    "MCQ-FAR-00351.mcq-concept": 2,
     "MCQ-FAR-00351.mcq-steps": 1
   }
 }

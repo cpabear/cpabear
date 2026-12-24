@@ -3,33 +3,33 @@
   "hash": "1386df7bfe72",
   "answers": [
     {
-      "id": "MCQ-AUD-00486.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00486.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is management bias. Susceptibility to management bias is the degree to which management could influence the data, and overrides that consistently push the lease liability in one direction, all approved by one manager, suggest that management may be shaping the output.\n\n**Management bias.** This is the answer. In 27 of the 30 overrides, 90%, staff shortened the lease term, each time reducing the lease liability, and the same manager approved all 30. Corrections of a tool's misreadings would not ordinarily all run one way. A one-directional pattern under one approver is the kind of pattern the auditor looks for.\n\n**Completeness of the data.** Completeness asks whether every contract was processed. The overrides change terms on contracts that were processed, so nothing is missing.\n\n**Accuracy of the data.** The auditor will agree the overridden terms to the signed contracts, and some may turn out to be wrong. But the pattern itself, nearly all overrides in one direction, approved by one person, points to management's influence over the data rather than to random errors in particular terms.\n\n**Authenticity of the data.** Authenticity asks whether the data are what they claim to be, for example whether the schedule was altered after the tool produced it. These overrides are recorded and approved, so they are part of the official output, not a hidden change.\n\nThe next steps follow from the concern: agree the overridden terms to the contracts, and ask why the tool's readings were changed.",
+      "text": "The answer is management bias. The overrides mostly push the lease liability one way, and one manager approved them all. That suggests management may be shaping the output.\n\n**Management bias.** This is the answer. In 27 of 30 overrides, or 90%, staff shortened the lease term and so lowered the liability. Honest corrections of the tool's mistakes would not ordinarily all run one way.\n\n**Completeness of the data.** Completeness asks whether every contract was processed. Overrides change terms on contracts that were processed, so they do not show anything missing.\n\n**Accuracy of the data.** Some overridden terms may be wrong, and the auditor will check them against the contracts. But the one-sided pattern points to influence, not random errors.\n\n**Authenticity of the data.** Authenticity asks whether the data were fabricated or altered outside the process. These overrides are recorded and approved, not hidden changes.",
       "followups": [
         "What other signs of bias apply to AI-generated schedules?",
         "Which attributes does the auditor still test here?",
         "What if the overrides had gone both ways?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00486.mcq-concept.v1",
+      "id": "MCQ-AUD-00486.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests **susceptibility to management bias** as it applies to an AI-generated schedule.\n\nThe idea in plain English: an AI tool may read the contracts, but management still controls much of the process. Management writes the prompts, chooses the settings, and decides which outputs to override. Each of those is an opportunity to shape the result. The auditor's question is whether the data could have been influenced, and the evidence it looks for is a pattern.\n\nThe chapter's procedure for bias in an AI-generated schedule is to read the prompts and settings, and to review the manual overrides: who approved them, and whether they consistently push the liability in one direction, for example toward shorter lease terms.\n\n| Bear Co.'s overrides | What it suggests |\n|---|---|\n| 27 of 30 shortened the lease term | A consistent direction |\n| Each one reduced the lease liability | A direction that favors a lower liability |\n| One manager approved all 30 | Concentrated control over the changes |\n\nRandom corrections would scatter. These lean one way, under one person's approval, which is what bias looks like in data. Completeness concerns whether every contract was processed, accuracy whether terms match the contracts, and authenticity whether the schedule was altered after the tool produced it. The auditor will test accuracy too, by agreeing the overridden terms to the signed contracts, but the pattern is what calls bias into question.\n\nSo the attribute mainly in question is management bias. See [Applying the Four Attributes to an AI-Generated Schedule](/aud/audit-evidence-and-procedures/reliability-of-data-and-information#applying-the-four-attributes-to-an-ai-generated-schedule).",
+      "text": "An AI tool may read the contracts, but management still controls much of the process. It writes the prompts, chooses the settings, and decides which outputs to override. Each is a chance to shape the result.\n\nSo for bias, the auditor reads the prompts and settings and reviews the overrides: who approved them, and whether they mostly push one way.\n\nBear's overrides show that pattern. Of the 30, 27 shortened the lease term and lowered the liability, and one manager approved them all. Random corrections would go in both directions. The auditor will also check the overridden terms against the contracts.\n\nSee [Applying the Four Attributes to an AI-Generated Schedule](/aud/audit-evidence-and-procedures/reliability-of-data-and-information#applying-the-four-attributes-to-an-ai-generated-schedule).",
       "followups": [
         "How do opportunity and incentive apply to these overrides?",
         "Why read the prompts and settings management chose?",
         "Which procedure tests the accuracy of the overridden terms?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00486.mcq-explain-choices": 1,
-    "MCQ-AUD-00486.mcq-concept": 1,
+    "MCQ-AUD-00486.mcq-explain-choices": 2,
+    "MCQ-AUD-00486.mcq-concept": 2,
     "MCQ-AUD-00486.mcq-remember": 1
   }
 }

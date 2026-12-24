@@ -3,33 +3,33 @@
   "hash": "f771ef20b361",
   "answers": [
     {
-      "id": "MCQ-FAR-00695.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00695.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"A restriction on resale that is part of the shares and passes to any buyer.\" Fair value is measured for the unit of account, here the individual share, so only characteristics of the shares themselves affect it.\n\n**A restriction on resale that is part of the shares and passes to any buyer.** This is the answer. The restriction is a characteristic of the security: whoever buys the shares gets them with the restriction attached, so a market participant would pay less for them, and fair value reflects that.\n\n**A discount because its block is large compared with daily trading volume.** This is a blockage factor. The size of the holding is a characteristic of Polar, the holder, not of the shares, so no blockage factor is allowed at Level 1 or any other level. Fair value is the quoted price times the number of shares held.\n\n**A 180-day lock-up period that Polar agreed to with the offering's underwriter.** This is a contractual sale restriction, a separate agreement Polar entered into, not part of the unit of account. It would not pass to a buyer of the shares, so it is not considered in measuring fair value.\n\n**The commissions Polar would pay a broker to sell the shares on the exchange.** Commissions are transaction costs. They belong to the sale, not to the shares, so they are not deducted in measuring fair value.\n\nThe test for each item is whether it would travel with the share to a new owner. Only the restriction that is part of the shares does.",
+      "text": "The answer is \"A restriction on resale that is part of the shares and passes to any buyer.\" Only characteristics of the shares themselves affect their fair value.\n\n**A restriction on resale that is part of the shares and passes to any buyer.** This is the answer. A buyer would inherit it and pay less.\n\n**A discount because its block is large compared with daily trading volume.** A blockage factor reflects the size of Polar's holding, not the shares. It is not allowed.\n\n**A 180-day lock-up period that Polar agreed to with the offering's underwriter.** This is Polar's separate contract. It would not pass to a buyer.\n\n**The commissions Polar would pay a broker to sell the shares on the exchange.** These are transaction costs. They belong to the sale, not the shares, so they are not deducted.",
       "followups": [
         "Will investment companies treat lock-ups differently later?",
         "What is Polar's fair value if shares close at $30?",
         "Why is no blockage factor allowed at Level 3 either?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00695.mcq-concept.v1",
+      "id": "MCQ-FAR-00695.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the unit of account: the level at which an asset is measured, such as a single share, a block of shares, or a group of assets. Other standards set the unit of account, and ASC 820 measures the fair value of that unit.\n\nFor securities with a quoted price in an active market, the unit of account is the individual security, so fair value is the quoted price times the quantity held. From that follows a simple test: a factor affects fair value only if it is a characteristic of the share itself, one that would pass to any buyer.\n\n| Item | A characteristic of | Reflected in fair value? |\n|---|---|---|\n| Resale restriction that is part of the shares | The shares | Yes |\n| Blockage discount for a large holding | Polar, the holder | No |\n| Lock-up Polar agreed to with the underwriter | A separate contract of Polar's | No |\n| Broker's commissions | The sale transaction | No |\n\nA buyer of the Kodiak shares would inherit a restriction built into them and would pay less, so that restriction lowers fair value. The block size, the lock-up, and the commissions would not follow the shares to a new owner, so they are ignored. See [Unit of Account](/far/special-topics-and-transactions/fair-value-measurement#unit-of-account).",
+      "text": "The **unit of account** is the level at which an asset is measured. For securities quoted in an active market, it is the individual share. Fair value is the quoted price times the number held.\n\nSo ask whether a factor is part of the share itself and would pass to any buyer. A built-in restriction would. The block size, Polar's lock-up, and broker commissions would not. See [Unit of Account](/far/special-topics-and-transactions/fair-value-measurement#unit-of-account).",
       "followups": [
         "Who sets the unit of account for an asset?",
         "Are commissions ever used in fair value decisions?",
         "How is a large block of listed shares valued?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-00695.mcq-explain-choices": 1,
-    "MCQ-FAR-00695.mcq-concept": 1,
+    "MCQ-FAR-00695.mcq-explain-choices": 2,
+    "MCQ-FAR-00695.mcq-concept": 2,
     "MCQ-FAR-00695.mcq-remember": 1
   }
 }

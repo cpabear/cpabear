@@ -3,16 +3,16 @@
   "hash": "d5c067e98ef0",
   "answers": [
     {
-      "id": "MCQ-FAR-01443.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-01443.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is an increase in times interest earned. Each ratio has a direction that generally signals strength, and for times interest earned that direction is up.\n\n**An increase in days sales outstanding.** DSO is the average number of days it takes to collect a credit sale. More days means customers are paying more slowly and cash is tied up longer, so a lower DSO is better.\n\n**A decrease in inventory turnover.** Inventory turnover is cost of goods sold ÷ average inventory. A lower turnover means goods sit longer before they sell, which ties up cash and raises the risk of obsolete inventory. Higher turnover is generally better.\n\n**An increase in the equity multiplier.** The equity multiplier is average assets ÷ average equity, so a higher multiplier means more of the assets are financed with debt. It can raise ROE, but it adds financial risk, which is why the chapter's summary table lists lower as the better direction.\n\n**An increase in times interest earned.** TIE is EBIT ÷ interest expense. A higher ratio means operating profit covers interest more times over, leaving more cushion if earnings fall. Lenders read a rising TIE as a stronger ability to pay.\n\nOne caution: \"better\" is a general direction, not a rule without limits. The summary table marks a higher DPO as better only within reason, and the chapter notes that an excessively high current ratio may signal assets that are not being used efficiently.",
+      "text": "The answer is an increase in times interest earned. It means operating profit covers interest more times over.\n\n**An increase in days sales outstanding.** This means customers take longer to pay, which ties up cash. A lower figure is better.\n\n**A decrease in inventory turnover.** Goods sit longer before they sell. Higher turnover is generally better.\n\n**An increase in the equity multiplier.** More assets are financed with debt. That can raise ROE, but it adds risk.\n\n**An increase in times interest earned.** This is the answer. TIE is EBIT ÷ interest expense, so a higher figure leaves more cushion if earnings fall.",
       "followups": [
         "Is a higher DPO always better?",
         "Why can a very high current ratio be a concern?",
         "What direction is good for the P/E ratio?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-01443.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01443.mcq-explain-choices": 1,
+    "MCQ-FAR-01443.mcq-explain-choices": 2,
     "MCQ-FAR-01443.mcq-concept": 1,
     "MCQ-FAR-01443.mcq-remember": 1
   }

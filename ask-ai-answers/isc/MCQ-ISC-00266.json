@@ -3,33 +3,33 @@
   "hash": "f90014cf2207",
   "answers": [
     {
-      "id": "MCQ-ISC-00266.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00266.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is not relevant; complete. Every unpaid December invoice is returned, so nothing is missing, but invoices from November and January come back too, so the data set is not the population the procedure needs.\n\nStart from the objective: unpaid invoices dated in December. In the sample, those are 5003, 5004, 5005, 5006, and 5007. The query returns every invoice that is not Paid: 5002 through 5008.\n\n**Relevant; complete.** The completeness half is right, but the result also holds invoice 5002 (November 15) and invoice 5008 (January 4), which fall outside the period. A data set with rows that do not belong is not relevant.\n\n**Relevant; incomplete.** Both halves are wrong. Nothing that belongs is missing, and rows that do not belong were added.\n\n**Not relevant; complete.** This is the answer. With no date condition, the result includes 5002 and 5008, so it is not relevant. All five unpaid December invoices are there, so it is complete.\n\n**Not relevant; incomplete.** The relevance half is right, but `Status <> 'Paid'` keeps disputed invoice 5004 along with the open ones, and no status in the table is NULL, so no unpaid December invoice is lost.\n\nExtra rows are not harmless: totals and samples drawn from the result include invoices that do not belong. Adding a December date range in the half-open form, `InvoiceDate >= '2026-12-01' AND InvoiceDate < '2027-01-01'`, makes the data set both relevant and complete.",
+      "text": "The answer is not relevant; complete. Every unpaid December invoice is returned, but so are November and January invoices.\n\nThe population needed is unpaid December invoices: 5003 through 5007. The query returns every unpaid invoice, 5002 through 5008.\n\n**Relevant; complete.** The result also holds 5002 (November 15) and 5008 (January 4), which are outside the period, so it is not relevant.\n\n**Relevant; incomplete.** Both are wrong. Nothing needed is missing, and rows that do not belong are included.\n\n**Not relevant; complete.** This is the answer. There is no date condition, so extra invoices come in, but all five December invoices are there.\n\n**Not relevant; incomplete.** The relevance half is right. But `Status <> 'Paid'` keeps disputed invoice 5004, and no status is NULL, so nothing is lost.",
       "followups": [
         "Why is the half-open date range better than BETWEEN?",
         "Would Status = 'Open' have made the result incomplete?",
         "How would a NULL status affect this query?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00266.mcq-concept.v1",
+      "id": "MCQ-ISC-00266.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the two tests the chapter applies to every data set, and why they are separate.\n\n- **Relevant:** the data set is the population the procedure needs: the right table, columns, period, and kind of transaction. Extra rows make it not relevant.\n- **Complete:** nothing that belongs in that population was left out. Missing rows make it incomplete.\n\nA query can fail either test, or both, and the fix differs, so the chapter's checklist starts from the objective written in words, before reading the SQL.\n\n| Invoice | Date | Status | Belongs? | Returned? |\n|---:|---|---|---|---|\n| 5001 | 2026-11-03 | Paid | No | No |\n| 5002 | 2026-11-15 | Open | No (November) | Yes |\n| 5003 | 2026-12-02 | Open | Yes | Yes |\n| 5004 | 2026-12-10 | Disputed | Yes | Yes |\n| 5005 | 2026-12-18 | Open | Yes | Yes |\n| 5006 | 2026-12-31 | Open | Yes | Yes |\n| 5007 | 2026-12-20 | Open | Yes | Yes |\n| 5008 | 2027-01-04 | Open | No (January) | Yes |\n\nEvery invoice that belongs is returned, so the data set is complete. Two invoices that do not belong are returned, so it is not relevant. That is why the answer is not relevant; complete. See [Examining a Query for Relevance and Completeness](/isc/data-management/sql-joins-and-query-review#examining-a-query-for-relevance-and-completeness).",
+      "text": "Every data set must pass two separate tests:\n\n- **Relevant:** it is the right population (table, columns, period, type of transaction). Extra rows make it not relevant.\n- **Complete:** nothing in that population is missing.\n\nSo write the objective in words before reading the SQL. Here it is unpaid invoices dated in December. All of them are returned, but November's 5002 and January's 5008 are too. Adding `InvoiceDate >= '2026-12-01' AND InvoiceDate < '2027-01-01'` makes it relevant and keeps it complete. See [Examining a Query for Relevance and Completeness](/isc/data-management/sql-joins-and-query-review#examining-a-query-for-relevance-and-completeness).",
       "followups": [
         "What are the six steps of the chapter's checklist?",
         "Why reconcile the output if the query looks right?",
         "Does orphan invoice 5007 belong in this population?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00266.mcq-explain-choices": 1,
-    "MCQ-ISC-00266.mcq-concept": 1,
+    "MCQ-ISC-00266.mcq-explain-choices": 2,
+    "MCQ-ISC-00266.mcq-concept": 2,
     "MCQ-ISC-00266.mcq-remember": 1
   }
 }

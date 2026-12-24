@@ -15,20 +15,20 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-01019.mcq-concept.v1",
+      "id": "MCQ-REG-01019.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a seller disclaims the implied warranties of quality, and why the two warranties are treated differently.\n\n**The idea.** Implied warranties arise by law, so the UCC makes a seller who wants to exclude them do it in a way the buyer will notice. The requirements are stricter for fitness for a particular purpose, the warranty that arises from the buyer trusting the seller's judgment.\n\n**The rule.**\n\n| Warranty | How to disclaim it |\n|---|---|\n| Merchantability | The disclaimer must mention \"merchantability\" and, if written, must be conspicuous |\n| Fitness for a particular purpose | The disclaimer must be in writing and conspicuous |\n\nBecause only a written disclaimer of merchantability must be conspicuous, an oral one that mentions merchantability can work. A disclaimer of fitness, by contrast, must be in writing.\n\n**Applied here.** Polar is an appliance dealer, so it gave the warranty of merchantability, and because Ava explained her need and let the salesperson pick the freezer, it also gave the warranty of fitness. The salesperson's spoken disclaimer named merchantability, so that warranty is gone. The disclaimer of fitness was spoken, not written, so it had no effect. The answer is yes; no.\n\nSee [Disclaimers](/reg/business-law/sales-article-of-the-ucc#disclaimers).",
+      "text": "Implied warranties arise by law, so a seller must disclaim them in ways a buyer will notice:\n\n| Warranty | How to disclaim it |\n|---|---|\n| Merchantability | The disclaimer must mention \"merchantability\" and, if written, must be conspicuous |\n| Fitness for a particular purpose | The disclaimer must be in writing and conspicuous |\n\nPolar gave both warranties: it deals in appliances, and Ava relied on the salesperson to pick a freezer for her need. The spoken words removed merchantability but not fitness. See [Disclaimers](/reg/business-law/sales-article-of-the-ucc#disclaimers).",
       "followups": [
         "Does \"as is\" disclaim the warranty of title?",
         "What if Polar had handed Ava a conspicuous written disclaimer?",
         "Who besides Ava could sue on these warranties?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-REG-01019.mcq-explain-choices": 1,
-    "MCQ-REG-01019.mcq-concept": 1
+    "MCQ-REG-01019.mcq-concept": 2
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01103.mcq-concept.v1",
+      "id": "MCQ-BAR-01103.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a government accounts for additions to a collection it does not capitalize.\n\nThe idea: choosing not to capitalize a collection keeps it off the statement of net position, but the statement of activities still shows what the collection gained during the year. Purchases and gifts both appear.\n\nThe rules:\n\n- **A purchased item** for a noncapitalized collection is an expense in the government-wide statements, charged to the function that holds the collection, usually culture and recreation. (In the governmental fund that pays for it, it is an expenditure, as usual.)\n- **A donated item** is contribution revenue at its acquisition value on the date of the gift, as for any donated asset. Because it joins a noncapitalized collection, the government also recognizes a program expense equal to that revenue.\n\n| Addition | Revenue | Expense |\n|---|--:|--:|\n| Donated painting, at acquisition value | $250,000 | $250,000 |\n| Purchased sculpture | 0 | 40,000 |\n| Total | $250,000 | $290,000 |\n\nThe gift leaves net position unchanged, because its revenue and expense offset, but both appear in the statement of activities. The donor's $90,000 cost plays no part. If Polar capitalized its collection, the painting would instead be a capital asset at $250,000, with contribution revenue and no expense. See [Donated Items for Noncapitalized Collections](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#donated-items-for-noncapitalized-collections).",
+      "text": "Leaving a collection uncapitalized keeps it off the statement of net position. Its additions still show in the statement of activities:\n\n- A **purchased** item is an expense of the function that holds the collection.\n- A **donated** item is contribution revenue at its acquisition value on the gift date. The government also records an equal program expense, because the item goes straight into the collection.\n\nSo the gift adds to revenue and expense equally and leaves net position unchanged. The donor's cost does not matter. See [Donated Items for Noncapitalized Collections](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#donated-items-for-noncapitalized-collections).",
       "followups": [
         "Why record revenue and expense that cancel out?",
         "What three conditions allow a collection to stay uncapitalized?",
         "How is acquisition value different from fair value?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01103.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01103.mcq-explain-choices": 1,
-    "MCQ-BAR-01103.mcq-concept": 1,
+    "MCQ-BAR-01103.mcq-concept": 2,
     "MCQ-BAR-01103.mcq-steps": 1
   }
 }

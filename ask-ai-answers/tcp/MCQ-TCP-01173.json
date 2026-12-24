@@ -3,28 +3,28 @@
   "hash": "6cb421eece06",
   "answers": [
     {
-      "id": "MCQ-TCP-01173.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-01173.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $70,000. Under the installment method, each payment of principal brings gain equal to the payment times the gross profit percentage. Interest on the note is separate ordinary income, not part of the gain.\n\n**$70,000.** This is the answer. Gross profit is $400,000 - $120,000 = $280,000, the contract price is $400,000 (there is no mortgage), and the gross profit percentage is 70%. The $100,000 installment received in 2028 brings 70% × $100,000 = $70,000 of gain.\n\n**$88,000.** This adds the $18,000 of interest to the $70,000 of gain. Interest pays Logan for waiting to be paid. It is not part of the selling price, so it is ordinary interest income reported on its own, not gain on the sale.\n\n**$100,000.** This treats the whole installment as gain. Each payment is partly a recovery of Logan's $120,000 basis: 30% of every dollar of principal is basis coming back, and only 70% is gain.\n\n**$118,000.** This treats every dollar Logan received in 2028, principal and interest, as gain on the sale. It combines both of the mistakes above.\n\n| 2028 receipt | Amount | Treatment |\n|---|---|---|\n| Principal | $100,000 | $70,000 gain, $30,000 recovery of basis |\n| Interest (6% × $300,000) | $18,000 | Ordinary interest income |\n\nOver the life of the note, Logan recognizes $70,000 in each of 2027, 2028, 2029, and 2030, for the full $280,000 gain.",
+      "text": "The answer is $70,000. Each principal payment brings gain equal to the payment times the gross profit percentage. Interest is separate ordinary income.\n\n**$70,000.** This is the answer. Gross profit is $400,000 - $120,000 = $280,000, and $280,000 ÷ $400,000 = 70%. So the gain is 70% × $100,000 = $70,000.\n\n**$88,000.** This adds the $18,000 of interest, which is not part of the price.\n\n**$100,000.** This treats the whole installment as gain. 30% of it is a recovery of basis.\n\n**$118,000.** This treats principal and interest alike as gain, combining both mistakes.",
       "followups": [
         "What is the character of the $70,000 gain?",
         "How would selling expenses change the gross profit percentage?",
         "What if Logan elected out of the installment method?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-01173.mcq-concept.v1",
+      "id": "MCQ-TCP-01173.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests the basic installment method. An installment sale is a sale in which at least one payment is received after the year of sale. The method matches tax to cash: instead of reporting the whole gain when the sale closes, the seller reports it in proportion to the payments received. It applies automatically unless the seller elects out.\n\nThe rule uses three figures. Gross profit is the selling price less adjusted basis and selling expenses. The contract price is the selling price less any mortgage the buyer assumes, plus any excess of that mortgage over basis. The gross profit percentage is gross profit divided by the contract price, and the gain recognized in a year is the principal received times that percentage. Interest on the buyer's note is not principal; it is ordinary income, reported separately.\n\nApplied to Logan: gross profit is $400,000 - $120,000 = $280,000, and with no mortgage the contract price is $400,000, so the gross profit percentage is 70%. In 2028 Logan receives $100,000 of principal, so the gain is $70,000. The $18,000 of interest is ordinary interest income on top of that. Over the four payments, Logan recognizes $280,000, exactly the gross profit.\n\nSee [Basic Installment Sale](/tcp/property-transactions/gains-and-losses-on-asset-disposition#basic-installment-sale) and [The Rule](/tcp/property-transactions/gains-and-losses-on-asset-disposition#the-rule-4).",
+      "text": "An installment sale, one with at least one payment after the year of sale, reports gain as cash arrives. It applies unless the seller elects out.\n\n**Gross profit** is the selling price less basis and selling expenses. The **contract price** is the selling price less any mortgage the buyer assumes, plus any excess of that mortgage over basis. Gain for a year is principal received × (gross profit ÷ contract price). Interest is ordinary income, reported separately.\n\nLogan's percentage is 70%, so 2028's $100,000 of principal gives $70,000 of gain. See [Basic Installment Sale](/tcp/property-transactions/gains-and-losses-on-asset-disposition#basic-installment-sale) and [The Rule](/tcp/property-transactions/gains-and-losses-on-asset-disposition#the-rule-4).",
       "followups": [
         "When is the installment method not available?",
         "How does an assumed mortgage change the contract price?",
         "What happens if Logan sells the note before it is paid?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-01173.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-01173.mcq-explain-choices": 1,
-    "MCQ-TCP-01173.mcq-concept": 1,
+    "MCQ-TCP-01173.mcq-explain-choices": 2,
+    "MCQ-TCP-01173.mcq-concept": 2,
     "MCQ-TCP-01173.mcq-steps": 1
   }
 }

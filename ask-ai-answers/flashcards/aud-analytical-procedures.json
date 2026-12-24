@@ -6,9 +6,9 @@
       "hash": "cec7f3480df8",
       "answers": [
         {
-          "id": "aud-analytical-procedures.types-ranked-by-precision.card-plain.v1",
+          "id": "aud-analytical-procedures.types-ranked-by-precision.card-plain.v2",
           "preset": "card-plain",
-          "text": "You want to guess what a friend's electric bill should be this month.\n\nYou could say, \"About the same as last month.\" You could compare it with the neighbors' bills for houses of the same size. You could count the appliances and hours and multiply by the price of power. Or you could take five years of bills and temperatures and work out how the bill moves with the weather.\n\nEach guess uses more of what actually drives the bill, so each comes closer. A close guess can notice a small error. A rough one notices only a huge one, and the difference between $140 and $160 passes without a second look.",
+          "text": "To guess an electric bill, you could use last month's, compare similar homes, multiply usage by price, or model years of bills and weather. Each uses more of what drives the bill, so it can catch smaller errors. The same order applies to the four procedures.",
           "followups": [
             "What does precision mean for an expectation?",
             "Is regression always worth the extra effort?",
@@ -43,7 +43,7 @@
         }
       ],
       "versions": {
-        "aud-analytical-procedures.types-ranked-by-precision.card-plain": 1,
+        "aud-analytical-procedures.types-ranked-by-precision.card-plain": 2,
         "aud-analytical-procedures.types-ranked-by-precision.card-example": 1,
         "aud-analytical-procedures.types-ranked-by-precision.card-matters": 1
       }
@@ -300,9 +300,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-analytical-procedures.planning-analytics-purpose.card-example.v1",
+          "id": "aud-analytical-procedures.planning-analytics-purpose.card-example.v2",
           "preset": "card-example",
-          "text": "Planning the audit of Honey Entertainment, the auditor puts two years side by side:\n\n| | Year 1 | Year 2 |\n|---|---:|---:|\n| Revenue | $20 million | $21 million |\n| Repairs expense | $1.5 million | $0.4 million |\n| Equipment | $8 million | $10 million |\n\nNothing here is a finding. But repairs fell by $1.1 million, while equipment grew by $2 million and no new venue opened. The auditor writes down a risk: repair costs may have been recorded as equipment. It plans to vouch the larger additions and read what each invoice was for. Without the table, repairs would have looked like a small, quiet account.",
+          "text": "In planning Honey Entertainment's audit, the auditor sees:\n\n| | Year 1 | Year 2 |\n|---|---:|---:|\n| Revenue | $20 million | $21 million |\n| Repairs expense | $1.5 million | $0.4 million |\n| Equipment | $8 million | $10 million |\n\nRepairs fell $1.1 million while equipment rose $2 million with no new venue. The auditor records a risk that repairs were capitalized and plans to vouch the larger additions.",
           "followups": [
             "What would capitalizing repairs do to profit?",
             "Which assertion is at risk for equipment?",
@@ -326,7 +326,7 @@
       ],
       "versions": {
         "aud-analytical-procedures.planning-analytics-purpose.card-plain": 1,
-        "aud-analytical-procedures.planning-analytics-purpose.card-example": 1,
+        "aud-analytical-procedures.planning-analytics-purpose.card-example": 2,
         "aud-analytical-procedures.planning-analytics-purpose.card-matters": 1
       }
     },
@@ -382,9 +382,9 @@
       "hash": "425affa409a3",
       "answers": [
         {
-          "id": "aud-analytical-procedures.sales-above-capacity.card-plain.v1",
+          "id": "aud-analytical-procedures.sales-above-capacity.card-plain.v2",
           "preset": "card-plain",
-          "text": "A baker with one oven can bake 500 loaves a day. If the books say that 600 were sold, you do not need to study the books. Something in them is not true.\n\nThe factory sets a limit that no accountant can change. Goods sold must have been made, bought, or taken from the stock on hand. Grizzly bought none, and its stock did not go down. So everything it sold had to come out of its own plant, and the plant could not have made that many. The sales that go beyond the limit have no goods behind them, and that suggests that they never happened.",
+          "text": "Goods sold must be made, bought, or taken from stock. Grizzly bought none and its stock did not fall, so it could sell only what its plant made. Sales beyond that have no goods behind them and likely never happened.",
           "followups": [
             "What innocent explanations should be ruled out?",
             "Where does the auditor get the capacity figure?",
@@ -394,9 +394,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-analytical-procedures.sales-above-capacity.card-steps.v1",
+          "id": "aud-analytical-procedures.sales-above-capacity.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Work out how many units Grizzly could have sold.** Units come from production, purchases, or a drop in inventory: 50,000 + 0 + 0 = 50,000 at most.\n2. **Compare with the units that revenue implies.** 60,000 - 50,000 = **10,000 units** that cannot have existed.\n3. **Read the result.** That is 10,000 ÷ 60,000, or about 17% of recorded sales, with no goods behind it. It suggests **fictitious sales**, so the auditor treats the **occurrence** of revenue as a fraud risk.\n\nThe slip is to forget the other two sources. Had Grizzly bought 10,000 units, or drawn its inventory down by that many, the figures would fit. The question works only because both are ruled out.",
+          "text": "1. **Find the most units it could sell:** 50,000 made + 0 bought + 0 from inventory = 50,000.\n2. **Compare with revenue:** 60,000 - 50,000 = **10,000 units** too many.\n3. **Conclude:** the excess suggests **fictitious sales**, so treat the **occurrence** of revenue as a fraud risk.\n\nThis works only because purchases and an inventory drop are both ruled out.",
           "followups": [
             "What if the average selling price was estimated wrong?",
             "What records would show the shipments?",
@@ -419,8 +419,8 @@
         }
       ],
       "versions": {
-        "aud-analytical-procedures.sales-above-capacity.card-plain": 1,
-        "aud-analytical-procedures.sales-above-capacity.card-steps": 1,
+        "aud-analytical-procedures.sales-above-capacity.card-plain": 2,
+        "aud-analytical-procedures.sales-above-capacity.card-steps": 2,
         "aud-analytical-procedures.sales-above-capacity.card-matters": 1
       }
     },
@@ -429,9 +429,9 @@
       "hash": "b0410eaa92f0",
       "answers": [
         {
-          "id": "aud-analytical-procedures.substantive-analytic-steps.card-plain.v1",
+          "id": "aud-analytical-procedures.substantive-analytic-steps.card-plain.v2",
           "preset": "card-plain",
-          "text": "Say that you want to check a contractor's bill by estimating it. First, is this the sort of thing that you can estimate at all? Then, are the facts you would use, such as hours and prices, any good? Next, work out your own figure. Decide how far off the bill may be before you complain. Then compare, and if it is too far off, ask why.\n\nThe order is there for a reason. You make up your own mind before you study the bill, and you fix your limit before you see the gap. Otherwise it is very human to find that whatever the bill says is \"about what I expected\".",
+          "text": "First check that the account can be estimated and that your data are good. Then make your own estimate and decide how big a gap you will accept. Only then compare and ask about big gaps. This order stops the books from shaping your expectation or limit.",
           "followups": [
             "What happens if the data fails step 2?",
             "How is the threshold chosen?",
@@ -441,9 +441,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-analytical-procedures.substantive-analytic-steps.card-example.v1",
+          "id": "aud-analytical-procedures.substantive-analytic-steps.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co. records $468,000 of interest on a $6,000,000 loan.\n\n1. **Suits?** Interest is balance × rate, low risk. Yes.\n2. **Data?** The rate comes from the signed loan agreement, 7%. The balance was confirmed by the bank and did not change all year.\n3. **Expectation:** $6,000,000 × 7% = $420,000.\n4. **Threshold:** $15,000, set beforehand. The difference is $468,000 - $420,000 = **$48,000**.\n5. **Investigate:** Bear says that it includes a late fee. The auditor finds the bank's notice for a $48,000 penalty in May.\n\nThe number was real, and it was not interest. It may need its own description, and a penalty raises a new question: why did Bear pay late?",
+          "text": "Bear Co. records $468,000 of interest on a $6,000,000 loan.\n\n1. **Suits?** Yes, interest is balance × rate, and risk is low.\n2. **Data?** A signed agreement shows 7%, and the bank confirmed the unchanged balance.\n3. **Expectation:** $6,000,000 × 7% = $420,000.\n4. **Threshold:** $15,000, set beforehand. The gap is $468,000 - $420,000 = $48,000.\n5. **Investigate:** a bank notice shows a $48,000 penalty, not interest.",
           "followups": [
             "Could the late payment signal a covenant problem?",
             "What if the loan balance had changed during the year?",
@@ -466,8 +466,8 @@
         }
       ],
       "versions": {
-        "aud-analytical-procedures.substantive-analytic-steps.card-plain": 1,
-        "aud-analytical-procedures.substantive-analytic-steps.card-example": 1,
+        "aud-analytical-procedures.substantive-analytic-steps.card-plain": 2,
+        "aud-analytical-procedures.substantive-analytic-steps.card-example": 2,
         "aud-analytical-procedures.substantive-analytic-steps.card-matters": 1
       }
     },
@@ -758,9 +758,9 @@
       "hash": "4b04e4131964",
       "answers": [
         {
-          "id": "aud-analytical-procedures.investigating-differences.card-plain.v1",
+          "id": "aud-analytical-procedures.investigating-differences.card-plain.v2",
           "preset": "card-plain",
-          "text": "There is a gap between what you expected and what the books say. You ask why, and someone gives you a perfectly good reason. It is tempting to write it down and go home.\n\nBut the reason came from the people whose number is in question. It might be true, half true, or a guess. So treat it as a lead: \"If that is why, what would I be able to see?\" A price rise leaves a notice and invoices. A strike leaves empty time sheets. If what should be there is there, you are done. If it is not, find another way to test the account.",
+          "text": "When the books differ from your expectation, asking why is only the start. The answer comes from the people whose numbers are in question. So check it against evidence you should be able to find, such as invoices. If that fails, test the account another way.",
           "followups": [
             "What counts as good corroborating evidence?",
             "What if the reason explains only half the gap?",
@@ -795,7 +795,7 @@
         }
       ],
       "versions": {
-        "aud-analytical-procedures.investigating-differences.card-plain": 1,
+        "aud-analytical-procedures.investigating-differences.card-plain": 2,
         "aud-analytical-procedures.investigating-differences.card-example": 1,
         "aud-analytical-procedures.investigating-differences.card-matters": 1
       }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00263.mcq-concept.v1",
+      "id": "MCQ-BAR-00263.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what-if scenario analysis: changing several assumptions together around one coherent story, here a recession.\n\nThe idea: in a recession, fewer customers buy, and those who do lean toward the cheaper model. Sensitivity analysis would move one of those assumptions at a time and hold the other at its base value, which understates the damage when both move at once. A scenario moves them together.\n\nThe rule for a company with more than one product: operating income = units × weighted-average contribution margin - fixed costs, with the weighted margin computed at the scenario's mix.\n\n| | Base case | Mix shift only | Volume drop only | Worst case |\n|---|---:|---:|---:|---:|\n| Lamps | 10,000 | 10,000 | 8,000 | 8,000 |\n| Weighted margin | $40 | $30 | $40 | $30 |\n| Contribution margin | $400,000 | $300,000 | $320,000 | $240,000 |\n| Fixed costs | (250,000) | (250,000) | (250,000) | (250,000) |\n| Operating income | $150,000 | $50,000 | $70,000 | ($10,000) |\n\nEach change alone leaves a profit. Together they turn a $150,000 profit into a $10,000 loss, because the lower margin applies to fewer lamps while fixed costs stay put. That is the case for scenario analysis: real conditions move several assumptions at once. The chapter's Bear Co. worst case pairs the same two changes, lower volume and a shift toward the cheaper Standard cooler. The answer is ($10,000). See [Base, Best, and Worst Cases](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#base-best-and-worst-cases).",
+      "text": "Scenario analysis changes several assumptions together to tell one story, here a recession. Customers buy fewer lamps, and more of them choose the cheaper one. Sensitivity analysis moves one assumption at a time, so it understates the damage.\n\nWith more than one product, operating income = units × weighted-average contribution margin - fixed costs. Use the mix in the scenario to weight the margin.\n\nFor Panda, each change alone still leaves a profit. Together they cause a loss. See [Base, Best, and Worst Cases](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#base-best-and-worst-cases).",
       "followups": [
         "How does a scenario differ from a sensitivity test?",
         "What would a best case look like for Panda?",
         "Why does the mix change the weighted margin?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00263.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00263.mcq-explain-choices": 1,
-    "MCQ-BAR-00263.mcq-concept": 1,
+    "MCQ-BAR-00263.mcq-concept": 2,
     "MCQ-BAR-00263.mcq-steps": 1
   }
 }

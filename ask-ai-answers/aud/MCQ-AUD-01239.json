@@ -3,33 +3,33 @@
   "hash": "c175c0031e98",
   "answers": [
     {
-      "id": "MCQ-AUD-01239.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01239.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the covenant to keep its ratio of total debt to equity at 2.0 or less. AU-C 806 lets the auditor give negative assurance only on terms that relate to accounting matters subjected to audit procedures, and a debt-to-equity ratio is computed from audited balance sheet amounts.\n\n**Maintain casualty insurance on all inventory and equipment.** Insurance coverage is not an accounting matter subjected to audit procedures, so the auditor cannot comment on it in an AU-C 806 report. The chapter names a requirement to maintain insurance as its example of a nonaccounting covenant.\n\n**Keep the chief executive officer in office for the loan term.** This is a nonaccounting covenant about management, not about amounts in the financial statements. AU-C 806 negative assurance covers only accounting matters tested in the audit.\n\n**Hold valid environmental permits for each of its plants.** Permits are outside the accounting records. Reporting on them would take an engagement aimed at compliance, such as an examination under AT-C 315.\n\n**Keep its ratio of total debt to equity at 2.0 or less.** This is the answer. Total debt and equity both come from the audited balance sheet, so the covenant relates to accounting matters the audit tested. Polar's unmodified opinion meets the other condition, so if nothing has come to the auditor's attention indicating a violation, its report can say so.",
+      "text": "The answer is the covenant to keep its ratio of total debt to equity at 2.0 or less. AU-C 806 allows negative assurance only on terms tied to accounting matters the audit tested.\n\n**Maintain casualty insurance on all inventory and equipment.** Insurance coverage is not an accounting matter the audit tests, so no assurance can be given on it.\n\n**Keep the chief executive officer in office for the loan term.** This is about management, not amounts in the financial statements.\n\n**Hold valid environmental permits for each of its plants.** Permits are outside the accounting records. An examination under AT-C 315 would be needed.\n\n**Keep its ratio of total debt to equity at 2.0 or less.** This is the answer. Both amounts come from the audited balance sheet, and Polar's unmodified opinion permits the report.",
       "followups": [
         "What if the audited ratio turned out to be 2.3?",
         "Who may use the AU-C 806 report?",
         "How could the bank get assurance on the permits?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01239.mcq-concept.v1",
+      "id": "MCQ-AUD-01239.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the two conditions for negative assurance under AU-C 806, a report on compliance given in connection with a financial statement audit. Lenders often want the auditor's comfort that the borrower complied with covenants measured from the financial statements. Because the auditor relies only on the evidence from the audit, it can comment only on what the audit covered.\n\nThe negative assurance is available only when:\n\n- **The opinion allows it:** the auditor has issued an unmodified or qualified opinion on the financial statements, not an adverse opinion or a disclaimer.\n- **The covenant is an accounting matter:** it relates to accounting matters that were subjected to audit procedures. Nonaccounting covenants, such as a requirement to maintain insurance, are out.\n\nThe report then states that nothing came to the auditor's attention that caused it to believe the entity failed to comply with the specified terms insofar as they relate to accounting matters, notes that the audit was not directed primarily toward obtaining knowledge of compliance, describes any noncompliance found, and restricts its use.\n\nPolar's unmodified opinion meets the first condition. Of the four covenants, only the debt-to-equity ratio is built from audited amounts; insurance, keeping a chief executive, and environmental permits are not accounting matters. So the auditor may give negative assurance on the debt-to-equity covenant only. See [Reports in Connection With an Audit (AU-C 806)](/aud/attestation-and-review-engagements/reporting-on-compliance#reports-in-connection-with-an-audit-au-c-806).",
+      "text": "Lenders often want comfort that a borrower kept covenants measured from the financial statements. AU-C 806 lets the auditor give it, but only from evidence the audit already gathered.\n\nNegative assurance is available only when:\n\n- **The opinion allows it:** unmodified or qualified, not adverse or a disclaimer.\n- **The covenant is an accounting matter** that was subjected to audit procedures. A requirement to maintain insurance is not.\n\nThe report then says nothing came to the auditor's attention indicating noncompliance, and restricts its use. Of the four covenants, only the debt-to-equity ratio rests on audited amounts. See [Reports in Connection With an Audit (AU-C 806)](/aud/attestation-and-review-engagements/reporting-on-compliance#reports-in-connection-with-an-audit-au-c-806).",
       "followups": [
         "Where else can the negative assurance appear?",
         "What does the report say if a covenant was broken?",
         "Is negative assurance available after a qualified opinion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01239.mcq-explain-choices": 1,
-    "MCQ-AUD-01239.mcq-concept": 1,
+    "MCQ-AUD-01239.mcq-explain-choices": 2,
+    "MCQ-AUD-01239.mcq-concept": 2,
     "MCQ-AUD-01239.mcq-remember": 1
   }
 }

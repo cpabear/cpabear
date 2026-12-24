@@ -3,33 +3,33 @@
   "hash": "0c1b90c18750",
   "answers": [
     {
-      "id": "MCQ-AUD-00338.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00338.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is evaluating the business rationale for significant unusual transactions. It is one of the three procedures required on every audit, whatever the assessed level of override risk, along with testing journal entries and reviewing estimates for bias.\n\n**Evaluating the business rationale for significant unusual transactions.** This is the answer. Because the risk of management override is present in every entity, AU-C 240 and AS 2401 require all three procedures on every engagement. A normal assessed risk does not remove any of them.\n\n**Moving receivables testing from an interim date to year-end.** Changing the timing of procedures is a response the auditor adds when the risk of override is elevated. It is not required when the risk is normal.\n\n**Testing more journal entries than last year, at more of Polar's locations.** Expanding the extent of testing is a response to heightened override risk. Journal entry testing itself is required on every audit, but testing more than last year is not.\n\n**Engaging a forensic specialist to review the year's journal entries.** Nothing in the standards requires a forensic specialist on every audit. The auditor decides whether one is needed based on the assessed risks.\n\nPolar's long-tenured management, active board, and lack of pressure to meet targets explain why the risk is normal. They decide whether the auditor goes beyond the three procedures, not whether it performs them.",
+      "text": "The answer is evaluating the business rationale for significant unusual transactions. Every audit requires it, along with testing journal entries and reviewing estimates for bias.\n\n**Evaluating the business rationale for significant unusual transactions.** This is the answer. Management override is a risk in every entity, so AU-C 240 and AS 2401 require all three procedures even when the assessed risk is normal.\n\n**Moving receivables testing from an interim date to year-end.** Changing the timing of a test is an extra response to elevated override risk. Polar's risk is normal.\n\n**Testing more journal entries than last year, at more of Polar's locations.** Journal entry testing is required every year, but expanding it is a response to heightened risk.\n\n**Engaging a forensic specialist to review the year's journal entries.** No standard requires a specialist on every audit. The auditor decides that from the assessed risks.",
       "followups": [
         "What conditions would raise Polar's override risk?",
         "Does a normal risk change how many entries get tested?",
         "Is the retrospective review part of the required procedures?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00338.mcq-concept.v1",
+      "id": "MCQ-AUD-00338.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the idea that the three override procedures are a floor, not a ceiling.\n\nThe idea: because management override can happen in any entity, the standards set a minimum response that every audit gets, however comfortable the auditor feels. Above that minimum, the response grows with the risk.\n\nThe rule: AU-C 240 and AS 2401 require three procedures on every engagement, whatever the auditor's assessment of other fraud risks:\n\n1. test the appropriateness of journal entries and other adjustments;\n2. review accounting estimates for bias, including a retrospective review;\n3. evaluate the business rationale for significant unusual transactions.\n\nWhen the risk is higher than usual, for example because of new management, intense pressure to meet targets, or weak oversight by the board, the auditor also changes the nature, timing, and extent of procedures.\n\n| Assessed override risk | The three procedures | Added changes in nature, timing, and extent |\n|---|---|---|\n| Normal | Required | Not required |\n| Elevated | Required | Yes |\n\nPolar's risk is normal. Moving receivables work to year-end is a change in timing, and testing more entries at more locations is a change in extent; both are added only when the risk is elevated. Nothing requires a forensic specialist on every audit. Evaluating the business rationale for significant unusual transactions is one of the floor procedures, so the auditor must still perform it. See [Required Audit Procedures](/aud/internal-control/limitations-of-controls-and-management-override#required-audit-procedures).",
+      "text": "Management can override controls in any entity, so the standards set a minimum response that every audit gets. It is a floor, not a ceiling.\n\nAU-C 240 and AS 2401 always require the auditor to:\n\n1. test journal entries and other adjustments;\n2. review accounting estimates for bias, including a retrospective review (a look back at prior-year estimates); and\n3. evaluate the business rationale for significant unusual transactions.\n\nWhen override risk is elevated, such as with intense pressure to meet targets or a weak board, the auditor also changes the nature, timing, and extent of procedures.\n\nPolar's risk is normal, so those extra changes are not required. The third procedure still is. See [Required Audit Procedures](/aud/internal-control/limitations-of-controls-and-management-override#required-audit-procedures).",
       "followups": [
         "Can the auditor skip a procedure if management seems trustworthy?",
         "How does elevated risk change the nature of procedures?",
         "Why is override risk present in every entity?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00338.mcq-explain-choices": 1,
-    "MCQ-AUD-00338.mcq-concept": 1,
+    "MCQ-AUD-00338.mcq-explain-choices": 2,
+    "MCQ-AUD-00338.mcq-concept": 2,
     "MCQ-AUD-00338.mcq-remember": 1
   }
 }

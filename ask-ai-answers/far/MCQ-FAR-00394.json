@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00394.mcq-concept.v1",
+      "id": "MCQ-FAR-00394.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the one exception to the rule that unexecuted commitments are not recorded.\n\nNormally a purchase commitment is disclosed, not recorded, because neither party has performed. But Panda is locked into paying $20 for material now worth $16, so it has already lost value: the goods will be worth less than their cost the moment they arrive. When the market price of goods under a firm, noncancelable purchase commitment falls below the contract price, the buyer recognizes the expected loss and a liability in the current period, measured the way inventory losses are. It does not wait for delivery.\n\nThe loss is recognized only to the extent it is not protected. Units that a firm, noncancelable sales contract will sell at a price recovering their full cost have lost no value to the buyer, so they are not written down.\n\n| Units | Protected? | Loss |\n|---|---|---:|\n| 4,000 for the sales contract | Yes | $0 |\n| 6,000 with no sales contract | No | 6,000 × ($20 - $16) = $24,000 |\n\nThe rule runs one way only: a commitment priced below market produces no gain.\n\nSo the answer is $24,000, recorded as a loss on purchase commitment and a matching liability at December 31, Year 1. See [Losses on Firm Purchase Commitments](/far/liabilities/commitments-and-warranties#losses-on-firm-purchase-commitments).",
+      "text": "Purchase commitments are normally not recorded. The exception: if the market price falls below a firm, noncancelable contract price, the buyer records the expected loss and a liability now. It does not wait for delivery.\n\nUnits that a firm sales contract will sell at a price recovering their full cost have lost no value. So only Panda's other 6,000 units are written down, by $4 each.\n\nThe rule works one way only: a price below market gives no gain.\n\nSee [Losses on Firm Purchase Commitments](/far/liabilities/commitments-and-warranties#losses-on-firm-purchase-commitments).",
       "followups": [
         "Why is the loss recognized before the goods arrive?",
         "How is the liability cleared at delivery?",
         "What if the sales contract covered all 10,000 units?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00394.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00394.mcq-explain-choices": 1,
-    "MCQ-FAR-00394.mcq-concept": 1,
+    "MCQ-FAR-00394.mcq-concept": 2,
     "MCQ-FAR-00394.mcq-steps": 1
   }
 }

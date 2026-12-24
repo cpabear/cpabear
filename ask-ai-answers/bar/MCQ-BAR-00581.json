@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00581.mcq-concept.v1",
+      "id": "MCQ-BAR-00581.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests R&D performed for others.\n\nThe idea: R&D expense reports what a company spends on its own future. When Grizzly does research for Bear, Bear owns what comes out of it and pays a fee for the work. For Grizzly, that is not an investment in its own uncertain future; it is a service sold to a customer.\n\nThe rule: when a company performs R&D under contract for someone else, and the other party owns the results, the work is not the company's own R&D. Its costs are contract costs, cost of services, matched with the contract revenue under the revenue guidance. They are not reported as R&D expense.\n\n| Cost | Own research: R&D expense | Contract for Bear: cost of contract services |\n|---|--:|--:|\n| Personnel | $260,000 | $140,000 |\n| Materials consumed | 70,000 | 50,000 |\n| Depreciation on shared equipment | 30,000 | 10,000 |\n| Single-use contract equipment | 0 | 40,000 |\n| Total | $360,000 | $240,000 |\n\nThe depreciation on the shared equipment splits the same way, by the work it serves. The contract column is matched against the $300,000 fee, and the own-research column is R&D expense of $360,000. See [R&D Performed for Others and Funded R&D](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#rd-performed-for-others-and-funded-rd).",
+      "text": "When a company does research under contract and the other party owns the results, it is selling a service, not investing in its own future.\n\nSo those costs are contract costs (cost of services), matched with the contract revenue, not R&D expense. The split applies to shared items too, such as depreciation, by the work each serves.\n\nGrizzly's $240,000 for Bear goes against the $300,000 fee, and only its own research is R&D. See [R&D Performed for Others and Funded R&D](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#rd-performed-for-others-and-funded-rd).",
       "followups": [
         "How does funded R&D differ from contract R&D?",
         "What journal entry records the contract costs?",
         "What if investors funded Grizzly's own project instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00581.mcq-steps.v1",
+      "id": "MCQ-BAR-00581.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Split the costs by whose research it is.** Bear owns the results of the contract project, so that column is Grizzly's cost of contract services. Only the own-research column can be R&D.\n2. **Add the own-research costs.** Personnel $260,000 + materials consumed $70,000 + depreciation on shared equipment $30,000 = $360,000. The own-research column has no single-use equipment.\n3. **Set aside the contract column.** $140,000 + $50,000 + $10,000 + $40,000 = $240,000, cost of contract services.\n4. **Keep the fee out of R&D.** Bear's $300,000 is contract revenue, matched with the $240,000 of contract costs. It does not reduce R&D expense.\n\nThe answer is $360,000.\n\nOn the exam, ask \"who owns the results?\" before anything else. If another party owns them, the costs leave R&D entirely, and the alternative future use test never comes into play for that work.",
+      "text": "1. **Split by who owns the results.** Bear owns the contract results, so those costs are not R&D.\n2. **Add own-research costs.** $260,000 + $70,000 + $30,000 = **$360,000**.\n\nThe $300,000 fee is contract revenue, not a reduction of R&D expense.",
       "followups": [
         "What if the contract costs had exceeded the fee?",
         "How much gross profit does the Bear contract produce?",
         "What if Grizzly's own research also bought single-use equipment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00581.mcq-explain-choices": 1,
-    "MCQ-BAR-00581.mcq-concept": 1,
-    "MCQ-BAR-00581.mcq-steps": 1
+    "MCQ-BAR-00581.mcq-concept": 2,
+    "MCQ-BAR-00581.mcq-steps": 2
   }
 }

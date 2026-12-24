@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00128.mcq-concept.v1",
+      "id": "MCQ-TCP-00128.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the $25,000 allowance for active participation, the main exception to the rule that rental losses are passive.\n\nIn plain English, landlords of modest income who help run their rentals may use some rental losses against wages and other income. The help needed is modest, making management decisions, and the benefit fades as income rises.\n\nThe rule: an individual who actively participates in a rental real estate activity, and owns at least 10% of it, may deduct up to $25,000 a year of rental losses against nonpassive income. Active participation requires bona fide involvement in management decisions, such as approving tenants, setting rents, and approving repairs, and can be met while a property manager handles daily operations. The allowance is reduced by 50% of MAGI (AGI before passive losses) above $100,000 and is gone at $150,000. These amounts are fixed in the statute and not indexed.\n\n| Sam | Amount |\n|---|---:|\n| Maximum allowance | $25,000 |\n| Reduction: 50% × ($110,000 - $100,000) | (5,000) |\n| Allowance | $20,000 |\n| Rental loss | $28,000 |\n| Deductible against nonpassive income, the lesser | $20,000 |\n| Suspended | $8,000 |\n\nSam approves tenants, sets the rent, and approves repairs, so Sam actively participates, and the deduction is the lesser of the $20,000 allowance and the $28,000 loss. See [Exception 1: The $25,000 Allowance for Active Participation](/tcp/passive-activity-and-at-risk-loss-limitations/#exception-1-the-25000-allowance-for-active-participation).",
+      "text": "Rental losses are passive, but an individual who actively participates and owns at least 10% may deduct up to $25,000 of them against other income. Making real management decisions, such as approving tenants, is enough.\n\nThe allowance falls by 50% of MAGI over $100,000 and is gone at $150,000. These figures are not indexed. Here MAGI means AGI before passive losses.\n\nSam's deduction is the lesser of the reduced allowance and the loss. See [Exception 1: The $25,000 Allowance for Active Participation](/tcp/passive-activity-and-at-risk-loss-limitations/#exception-1-the-25000-allowance-for-active-participation).",
       "followups": [
         "How does active participation differ from material participation?",
         "What if Sam were married filing separately?",
         "Would passive income change how much Sam deducts?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00128.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00128.mcq-explain-choices": 1,
-    "MCQ-TCP-00128.mcq-concept": 1,
+    "MCQ-TCP-00128.mcq-concept": 2,
     "MCQ-TCP-00128.mcq-steps": 1
   }
 }

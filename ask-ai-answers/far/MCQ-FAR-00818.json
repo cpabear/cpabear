@@ -3,33 +3,33 @@
   "hash": "ca8be1eb8286",
   "answers": [
     {
-      "id": "MCQ-FAR-00818.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00818.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Non-accelerated filer; no.\" Kodiak's public float alone would make it an accelerated filer, but its revenue makes it a smaller reporting company under the revenue test, and that settles its category.\n\n**Non-accelerated filer; no.** This is the answer. Public float counts only the common equity held by nonaffiliates on the last business day of the second fiscal quarter: $500 million. Kodiak's Year 1 revenue of $80 million is below $100 million, and its float is below $700 million, so it qualifies as a smaller reporting company under the revenue test. A company that qualifies that way is a non-accelerated filer even when its float is $75 million or more. A non-accelerated filer includes management's report on internal control in its 10-K, but no auditor's attestation on it.\n\n**Non-accelerated filer; yes.** The category is right, but the second half is not. The auditor's attestation on internal control over financial reporting is required only of accelerated and large accelerated filers.\n\n**Accelerated filer; yes.** This applies only the public float test. A float of $500 million falls between $75 million and $700 million, which would ordinarily mean an accelerated filer. It misses the revenue test, which makes a company with revenue below $100 million and float below $700 million a non-accelerated filer.\n\n**Large accelerated filer; yes.** This adds the officers' and directors' $300 million to reach $800 million. Officers and directors are affiliates, and their shares are left out of public float.\n\nThe fact that Kodiak has filed annual reports for several years matters for one thing only: this is not its first 10-K, so management's own report on internal control is required.",
+      "text": "The answer is \"Non-accelerated filer; no.\" Kodiak's float suggests accelerated filer, but its low revenue overrides that.\n\n**Non-accelerated filer; no.** This is the answer. Float held by nonaffiliates is $500 million, below $700 million, and revenue of $80 million is below $100 million. So Kodiak is a smaller reporting company under the revenue test, which makes it a non-accelerated filer. No auditor's attestation on internal control is needed.\n\n**Non-accelerated filer; yes.** Only accelerated and large accelerated filers need the auditor's attestation.\n\n**Accelerated filer; yes.** This applies only the float test, $75 million to under $700 million. It misses the revenue test.\n\n**Large accelerated filer; yes.** This adds the insiders' $300 million. Officers and directors are affiliates, so their shares are not public float.",
       "followups": [
         "What if Kodiak's revenue had been $150 million?",
         "What if Kodiak's public float had been $750 million?",
         "When is public float measured each year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00818.mcq-concept.v1",
+      "id": "MCQ-FAR-00818.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the SEC sorts registrants, and how that sorting decides whether the auditor must attest to internal control.\n\nThe SEC classifies a registrant by its **public float**: the market value of its common equity held by nonaffiliates, measured on the last business day of its second fiscal quarter. Shares held by affiliates, such as officers and directors, are left out.\n\n| Filer type | Public float |\n|---|---|\n| Large accelerated filer | $700 million or more |\n| Accelerated filer | $75 million or more, but below $700 million |\n| Non-accelerated filer | Below $75 million |\n\n**Smaller reporting company** status is a separate label that allows scaled disclosures. A company qualifies with public float below $250 million, or with annual revenue below $100 million and float below $700 million. The two labels overlap in one way: a company that qualifies as a smaller reporting company under the revenue test is a non-accelerated filer even if its float is $75 million or more.\n\nThe category matters because only accelerated and large accelerated filers need an auditor's attestation on internal control over financial reporting.\n\nFor Kodiak, float is $500 million, not $800 million. That alone points to accelerated filer. But revenue of $80 million and float below $700 million meet the revenue test, so Kodiak is a non-accelerated filer, and its 10-K needs no auditor's attestation. See [Filer Categories](/far/specialized-reporting/public-company-reporting#filer-categories).",
+      "text": "Filer category starts with **public float**: the market value of common equity held by nonaffiliates, on the last business day of the second fiscal quarter.\n\n| Filer type | Public float |\n|---|---|\n| Large accelerated filer | $700 million or more |\n| Accelerated filer | $75 million or more, but below $700 million |\n| Non-accelerated filer | Below $75 million |\n\nA **smaller reporting company** has float below $250 million, or revenue below $100 million and float below $700 million. One that qualifies under the revenue test is a non-accelerated filer, even with float of $75 million or more.\n\nOnly accelerated and large accelerated filers need an auditor's attestation on internal control. Kodiak meets the revenue test, so it needs none. See [Filer Categories](/far/specialized-reporting/public-company-reporting#filer-categories).",
       "followups": [
         "Is smaller reporting company status the same as a filer category?",
         "Does a non-accelerated filer still need management's internal control report?",
         "What are the 10-K deadlines for each filer category?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-00818.mcq-explain-choices": 1,
-    "MCQ-FAR-00818.mcq-concept": 1,
+    "MCQ-FAR-00818.mcq-explain-choices": 2,
+    "MCQ-FAR-00818.mcq-concept": 2,
     "MCQ-FAR-00818.mcq-remember": 1
   }
 }

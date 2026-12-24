@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00002.mcq-concept.v1",
+      "id": "MCQ-BAR-00002.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests trend indexes, a form of horizontal analysis built for three or more periods.\n\nThe idea: a string of year-to-year percentages is hard to read, because each one has a different base. An index fixes one year, usually the first one shown, at 100 and states every other year against it. Then you can read growth since the base at a glance and compare lines with each other.\n\nThe rule: Trend index = Current year amount ÷ Base year amount × 100.\n\nFor Panda, with Year 1 as the base:\n\n| Item | Year 1 | Year 2 | Year 3 |\n|---|---:|---:|---:|\n| Sales | 100.0 | 112.0 | 128.0 |\n| Operating expenses | 100.0 | 118.0 | 135.0 |\n\nOperating expenses in Year 3 are $270,000 ÷ $200,000 × 100 = 135.0, so 135.0 is the answer. Because both lines share one base, the table also shows the finding an analyst is after: operating expenses outgrew sales in both years.\n\nOne caution: a change in an index is measured in points of the base year. Operating expenses rose 17 points from Year 2 to Year 3, but their growth that year was $34,000 ÷ $236,000 = 14.4%. Only a change from the base year reads directly as a percentage. See [Trend Indexes and a Base Year](/bar/business-analysis-historical/financial-statement-analysis#trend-indexes-and-a-base-year).",
+      "text": "A trend index shows several years against one starting point. The base year is set at 100, so you can see growth since then at a glance and compare one line with another.\n\n**Trend index = Current year amount ÷ Base year amount × 100**\n\nThe base here is Year 1, so an index of 135.0 means operating expenses are 35% above Year 1.\n\nOne caution: the gap between two later years is in index points, not percent. Only a change from the base year reads directly as a percentage.\n\nSee [Trend Indexes and a Base Year](/bar/business-analysis-historical/financial-statement-analysis#trend-indexes-and-a-base-year).",
       "followups": [
         "What happens to operating income when expenses outgrow sales?",
         "Why not use Year 2 as the base year?",
         "How does a trend index differ from a common-size percentage?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00002.mcq-steps.v1",
+      "id": "MCQ-BAR-00002.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Identify the base year.** The question names Year 1: operating expenses of $200,000.\n2. **Find the current year's amount.** Year 3 operating expenses: $270,000.\n3. **Divide by the base.** $270,000 ÷ $200,000 = 1.35.\n4. **Multiply by 100.** 1.35 × 100 = 135.0.\n5. **Compare with sales, if useful.** Sales index: $640,000 ÷ $500,000 × 100 = 128.0, so operating expenses grew faster than sales.\n\nThe answer is 135.0.\n\nCheck it: an index of 135.0 means operating expenses are 35% above the base year. If the result came out under 100 for an item that grew, the base and current amounts were swapped.\n\nOn the exam, read whether the choices are indexes or percentage changes. An index keeps the base's 100; a percentage change subtracts it. Here 35.0 and 135.0 differ by exactly that.",
+      "text": "1. **Take the base year amount.** Year 1 operating expenses are $200,000.\n2. **Take the current year amount.** Year 3 operating expenses are $270,000.\n3. **Divide by the base.** $270,000 ÷ $200,000 = 1.35.\n4. **Multiply by 100.** 1.35 × 100 = **135.0**.\n\nWatch the choices: 35.0 is the percentage change since Year 1, and 135.0 is the index.",
       "followups": [
         "What is the Year 3 trend index for sales?",
         "Can I compare indexes built on two different base years?",
         "How do I find the growth rate for Year 3?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00002.mcq-explain-choices": 1,
-    "MCQ-BAR-00002.mcq-concept": 1,
-    "MCQ-BAR-00002.mcq-steps": 1
+    "MCQ-BAR-00002.mcq-concept": 2,
+    "MCQ-BAR-00002.mcq-steps": 2
   }
 }

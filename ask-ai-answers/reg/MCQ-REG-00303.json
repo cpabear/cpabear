@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00303.mcq-concept.v1",
+      "id": "MCQ-REG-00303.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The nonqualified use rule closes a gap in the home sale exclusion. Without it, a couple could own a vacation house for years, move in for the last 2 years, and exclude all of the appreciation, including the part earned while the house was not their home. The rule taxes that part.\n\nGain is taxed to the extent it belongs to periods of **nonqualified use** after 2008: time when neither spouse used the property as a principal residence, such as years as a vacation home or rental before the owners moved in. The gain, apart from any depreciation, is allocated by time: the gain times nonqualified use after 2008, divided by the total period of ownership.\n\nTwo kinds of time do not count as nonqualified use: time after the owner moves out, if it falls within the 5 years before the sale, and temporary absences of up to 2 years for work or health.\n\nFor Robin and Sam:\n\n| Period | Years |\n|---|---:|\n| Vacation home, 2019 and 2020 (nonqualified use) | 2 |\n| Principal residence, 2021 through 2026 | 6 |\n| Total ownership | 8 |\n\nTaxed: $400,000 × 2/8 = $100,000. The other $300,000 qualifies for the exclusion, because they meet the 2-of-5-year tests and $300,000 is under the $500,000 joint limit. They never claimed depreciation, so no other gain is carved out, and they recognize $100,000.",
+      "text": "Without this rule, owners could use a house for vacations for years, move in briefly, and exclude all the gain.\n\nGain for **nonqualified use** after 2008 is taxed. That is time when neither spouse used the property as a principal residence, such as vacation or rental years before moving in. Split the gain (apart from depreciation) by time: nonqualified years divided by all years owned.\n\nTwo kinds of time do not count: time after moving out, within the 5 years before the sale, and temporary absences of up to 2 years for work or health.\n\nHere 2 of 8 years are nonqualified, so a quarter of the gain is taxed.",
       "followups": [
         "How does depreciation interact with nonqualified use?",
         "What if their total gain had been $800,000?",
         "Does the same rule apply to a single owner?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00303.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00303.mcq-explain-choices": 1,
-    "MCQ-REG-00303.mcq-concept": 1,
+    "MCQ-REG-00303.mcq-concept": 2,
     "MCQ-REG-00303.mcq-steps": 1
   }
 }

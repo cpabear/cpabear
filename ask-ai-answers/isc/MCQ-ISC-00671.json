@@ -3,33 +3,33 @@
   "hash": "0e85e277a11e",
   "answers": [
     {
-      "id": "MCQ-ISC-00671.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00671.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Bear Co.'s payroll platform is the most secure in the industry.\" It is an advertising claim that cannot be objectively evaluated, and a description that contains such statements is not presented in accordance with the description criteria.\n\n**Payroll data is encrypted at rest using keys managed by the security team.** This is a specific statement about a control. The service auditor can check it against evidence, such as the encryption settings and who manages the keys. If it is accurate, it belongs in the description.\n\n**The billing system that invoices clients is outside the system boundaries.** This is what DC3 asks for. Invoicing user entities is one of the criteria's own examples of a function that may lie outside the system, and when users might assume it is covered, the description should say clearly that it is not.\n\n**Client user accounts are locked after five failed sign-in attempts.** This is a precise, testable description of a control, the kind DC5 asks for. The service auditor could inspect the setting and observe a lockout.\n\n**Bear Co.'s payroll platform is the most secure in the industry.** This is the answer. No criterion and no evidence could confirm \"most secure in the industry,\" because it is a comparison with every competitor stated as marketing, not a fact about Bear Co.'s system. DC section 200 says a description that contains statements that cannot be objectively evaluated, such as advertising claims, is not presented in accordance with the criteria, so the sentence should come out.\n\nThe other three statements could still be problems if they turned out to be false, but that would depend on the evidence. Only the advertising claim fails by its nature, which is what the question asks.",
+      "text": "The answer is \"Bear Co.'s payroll platform is the most secure in the industry.\" An advertising claim cannot be objectively evaluated, so a description containing it does not meet the criteria.\n\n**Payroll data is encrypted at rest using keys managed by the security team.** This control statement can be checked against encryption settings and key management.\n\n**The billing system that invoices clients is outside the system boundaries.** DC3 asks for this clarity when users might assume a function is covered. Invoicing is one of the criteria's own examples.\n\n**Client user accounts are locked after five failed sign-in attempts.** This precise control can be tested, such as by inspecting the setting.\n\n**Bear Co.'s payroll platform is the most secure in the industry.** This is the answer. No evidence could confirm a comparison with every competitor, so the sentence should come out.",
       "followups": [
         "What other statements keep a description out of accordance?",
         "What are the three signs a description is in accordance?",
         "What if the lockout setting were really ten attempts?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00671.mcq-concept.v1",
+      "id": "MCQ-ISC-00671.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what makes a SOC 2® description presented in accordance with the description criteria, and what keeps it from being so.\n\nThe idea: the description is a subject matter the service auditor gives an opinion on, so everything in it must be something that can be checked. A report that carried marketing language would lend the service auditor's opinion to claims nobody tested.\n\nUnder DC section 200, a description is ordinarily presented in accordance with the description criteria when it:\n\n1. describes the system actually implemented,\n2. includes information about each criterion, to the extent relevant, and\n3. does not inadvertently or intentionally omit or distort information likely to be relevant to users' decisions.\n\nIt is **not** in accordance if it:\n\n- states or implies that IT components exist when they do not,\n- states or implies that processes and controls have been implemented when they are not being performed, or\n- contains statements that cannot be objectively evaluated, such as advertising claims.\n\nApplied to Bear Co.'s draft: encryption at rest and the five-attempt lockout are specific controls the service auditor can test, and the statement that billing is outside the boundaries is the clarity DC3 asks for. \"The most secure in the industry\" is an advertising claim. Nothing in the criteria or the evidence could show it to be true or false, so it falls into the third \"not in accordance\" category by its nature. See [The SOC 2® Description Criteria, One by One](/isc/soc-engagements/the-system-description#the-soc-2-description-criteria-one-by-one).",
+      "text": "The service auditor gives an opinion on the description, so everything in it must be checkable.\n\nA description is ordinarily presented in accordance with DC section 200 when it:\n\n- describes the system actually implemented,\n- covers each criterion to the extent relevant, and\n- does not omit or distort information likely to matter to users.\n\nIt is not if it implies IT components or performed controls that do not exist, or contains statements that cannot be objectively evaluated, such as advertising claims. \"The most secure in the industry\" is such a claim.\n\nSee [The SOC 2® Description Criteria, One by One](/isc/soc-engagements/the-system-description#the-soc-2-description-criteria-one-by-one).",
       "followups": [
         "What if a described control is not actually performed?",
         "Why must billing be called out as outside the system?",
         "What happens if management refuses to remove the claim?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00671.mcq-explain-choices": 1,
-    "MCQ-ISC-00671.mcq-concept": 1,
+    "MCQ-ISC-00671.mcq-explain-choices": 2,
+    "MCQ-ISC-00671.mcq-concept": 2,
     "MCQ-ISC-00671.mcq-remember": 1
   }
 }

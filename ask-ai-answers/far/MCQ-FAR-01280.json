@@ -3,16 +3,16 @@
   "hash": "b2a60ab191c0",
   "answers": [
     {
-      "id": "MCQ-FAR-01280.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-01280.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $265,379. Because Panda elected the practical expedient to combine lease and non-lease components, the whole $63,000 it pays each year, including the fixed amount for the lessor's property taxes, is a single lease payment.\n\n**$225,572.** This splits the $63,000 between the space and the maintenance by their standalone prices: $63,000 × $51,000 ÷ $60,000 = $53,550, and $53,550 × 4.212364 = $225,572. That is the right method without the practical expedient. Panda elected it for this class of asset, so it does not separate the maintenance.\n\n**$252,742.** This discounts only the $60,000 and leaves out the $3,000 for the lessor's property taxes. Costs of the lessor such as property taxes are not a separate component; a payment for them is part of the consideration in the contract. Under the expedient, all of it is a lease payment.\n\n**$265,379.** This is the answer: $63,000 × 4.212364 = $265,378.93, or $265,379.\n\n**$281,302.** This uses the annuity due factor: $63,000 × 4.465106. That factor is for payments at the start of each period. Panda pays at the end of each year, so the ordinary annuity factor applies.\n\n| Payment | Without the expedient | With the expedient |\n|---|---|---|\n| Space and maintenance, $60,000 | Split by standalone prices | All a lease payment |\n| Property taxes, $3,000 | Split with the rest | All a lease payment |",
+      "text": "The answer is $265,379. Panda elected to combine lease and non-lease components, so the whole $63,000 it pays each year is one lease payment.\n\n**$225,572.** This splits out the maintenance by standalone prices. That is the method only if Panda had not made the election.\n\n**$252,742.** This discounts only $60,000. A payment toward the lessor's property taxes is part of the contract price, so it is a lease payment here too.\n\n**$265,379.** This is the answer: ($60,000 + $3,000) × 4.212364.\n\n**$281,302.** This uses the annuity due factor, for payments at the start of each year. Panda pays at the end.",
       "followups": [
         "How would Panda account for the maintenance without the expedient?",
         "Can Panda elect the expedient for one lease only?",
         "Does combining the components change the right-of-use asset too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-01280.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01280.mcq-explain-choices": 1,
+    "MCQ-FAR-01280.mcq-explain-choices": 2,
     "MCQ-FAR-01280.mcq-concept": 1,
     "MCQ-FAR-01280.mcq-steps": 1
   }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00662.mcq-concept.v1",
+      "id": "MCQ-BAR-00662.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how to read an exchange rate quote before using it.\n\nA rate can be quoted two ways, and each flips both the arithmetic and the meaning of a change:\n\n| Quote | States | To get dollars | A rising quote means |\n|---|---|---|---|\n| Direct | Dollars per unit of foreign currency, such as $1.25 per pound | Multiply | The foreign currency strengthened |\n| Indirect | Foreign currency per dollar, such as £0.80 per dollar | Divide | The foreign currency weakened |\n\nThe two are reciprocals: £0.80 per dollar is 1 ÷ 0.80 = $1.25 per pound. Converting indirect quotes to direct ones before you start avoids both mistakes.\n\nHere the quotes are pounds per dollar, so they are indirect. At January 1, £720,000 ÷ 0.72 = $1,000,000. At December 31, £720,000 ÷ 0.80 = $900,000, the same as £720,000 × $1.25. The quote rose, so the pound weakened, and Polar Holdings' unchanged pounds are worth $100,000 less.\n\nUnder the current rate method, that change in the dollar value of the net assets is the translation adjustment. Polar Holdings had no income, dividends, or stock issued, so nothing else explains the change, and the full $100,000 is a loss in OCI. See [Reading and Choosing Exchange Rates](/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#reading-and-choosing-exchange-rates).",
+      "text": "An exchange rate can be quoted two ways:\n\n| Quote | States | To get dollars | A rising quote means |\n|---|---|---|---|\n| Direct | Dollars per foreign unit | Multiply | The foreign currency strengthened |\n| Indirect | Foreign currency per dollar | Divide | The foreign currency weakened |\n\nHere the quotes are indirect, and they rose, so the pound weakened. With no income, dividends, or stock issued, the whole change in dollar value is the translation adjustment, a loss in OCI. See [Reading and Choosing Exchange Rates](/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#reading-and-choosing-exchange-rates).",
       "followups": [
         "Is the year-end rate here the same as $1.25 per pound?",
         "How does a weaker pound affect Bear's AOCI balance?",
         "How would I translate income using indirect quotes?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00662.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00662.mcq-explain-choices": 1,
-    "MCQ-BAR-00662.mcq-concept": 1,
+    "MCQ-BAR-00662.mcq-concept": 2,
     "MCQ-BAR-00662.mcq-steps": 1
   }
 }

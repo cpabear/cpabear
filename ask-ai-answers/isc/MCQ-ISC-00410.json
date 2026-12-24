@@ -3,33 +3,33 @@
   "hash": "6df25f42142b",
   "answers": [
     {
-      "id": "MCQ-ISC-00410.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00410.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is culture, ethics, and behavior. Polar's employees know the rule and know how to follow it, but they choose not to, because managers have publicly criticized staff who reported their mistakes. That is a problem of behavior and culture, the component COBIT says is often underestimated as a success factor.\n\n**Culture, ethics, and behavior.** This is the answer. This component is the behavior of individuals and of the enterprise. The policy, procedures, and training are all sound, yet incidents go unreported because reporting is punished. Fixing it takes leadership action, such as thanking people who report incidents, rather than another policy.\n\n**Principles, policies, and procedures.** Polar's security policy already requires employees to report suspected incidents at once, and its procedures are clear and current. The rules are not the problem.\n\n**People, skills, and competencies.** Every employee has been trained to recognize and report phishing, so the skill is there. The survey shows the problem is the willingness to use it, not the ability.\n\n**Organizational structures.** Organizational structures are the key decision-making bodies, such as the board and its committees. Nothing in the facts points to a missing or failing body. The managers who criticize staff are a source of the culture problem, but the issue is how they behave, not whether a decision-making body exists.\n\nThe stem lists three strong components on purpose, so that the weak one stands out. When the rules and the skills are both in place and people still do not act, look at culture.",
+      "text": "The answer is culture, ethics, and behavior. Employees know the rule and how to follow it, but managers' criticism stops them from reporting.\n\n**Culture, ethics, and behavior.** This is the answer. It covers the behavior of individuals and the enterprise. Leaders need to welcome reports instead of punishing them.\n\n**Principles, policies, and procedures.** The policy and procedures already require prompt reporting and are clear.\n\n**People, skills, and competencies.** Everyone is trained. The problem is willingness, not ability.\n\n**Organizational structures.** These are decision-making bodies, such as committees. Nothing shows one missing or failing.",
       "followups": [
         "How should Polar's leaders fix the reporting culture?",
         "What does the information component include?",
         "Why does COBIT call culture often underestimated?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00410.mcq-concept.v1",
+      "id": "MCQ-ISC-00410.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests COBIT 2019's seven components of a governance system, and in particular the one that is easiest to overlook.\n\nThe idea: a governance system is only as strong as its weakest component, because the components have to work together. Policies say what to do, training gives people the ability, and structures make decisions. But if the culture discourages the behavior the policy asks for, people will not act, however good the rest is.\n\n| Component | At Polar |\n|---|---|\n| Principles, policies, and procedures | Sound: prompt reporting required; procedures clear and current |\n| People, skills, and competencies | Sound: everyone trained to recognize and report phishing |\n| Organizational structures | No problem indicated |\n| **Culture, ethics, and behavior** | Weak: managers criticize staff who report mistakes, so staff keep quiet |\n\nCOBIT describes culture, ethics, and behavior as the behavior of individuals and of the enterprise, and notes that it is often underestimated as a success factor. Polar's case shows why. The internal survey finds that most employees keep quiet after clicking a suspicious link, not because they do not know they should report or how, but because reporting brings public criticism. The weakest component is culture, ethics, and behavior, and the fix is a change in how leaders respond to reports. See [Components of a Governance System (Seven)](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#components-of-a-governance-system-seven).",
+      "text": "COBIT's seven components must work together. Policies say what to do, training gives the ability, and structures decide. But if the culture discourages the behavior, people will not act.\n\nCOBIT calls **culture, ethics, and behavior** the behavior of individuals and the enterprise, and notes it is often underestimated. Polar's rules and training are sound, yet staff stay quiet because reporting brings public criticism. See [Components of a Governance System (Seven)](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#components-of-a-governance-system-seven).",
       "followups": [
         "What are the seven COBIT components?",
         "How does the holistic principle relate to the components?",
         "Which CIS Control covers security awareness training?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00410.mcq-explain-choices": 1,
-    "MCQ-ISC-00410.mcq-concept": 1,
+    "MCQ-ISC-00410.mcq-explain-choices": 2,
+    "MCQ-ISC-00410.mcq-concept": 2,
     "MCQ-ISC-00410.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "ebe7fe49f4dd",
   "answers": [
     {
-      "id": "MCQ-AUD-00157.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00157.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a review of an issuer's interim financial information. PCAOB AS 1220 requires an engagement quality review of every issuer audit and every review of an issuer's interim financial information, whatever the firm's own policies say. Each of the other three engagements needs a review only if law or regulation or the firm's policies call for one.\n\n**An audit of a nonissuer with significant going concern doubt.** Significant going concern doubt is one of the common triggers firms write into their policies. But for a nonissuer, SQMS 1 requires a review only when law or regulation requires one or the firm decides a review is an appropriate response to its quality risks. The trigger is the firm's to set.\n\n**An audit of a nonissuer that has many outside lenders.** Significant public interest, such as an entity with many outside lenders or investors, is another factor a firm may build into its policies. No standard requires a review of a nonissuer audit just because the entity has many lenders.\n\n**A compilation of a nonissuer's financial statements.** A compilation provides no assurance, and nothing requires an engagement quality review of one unless the firm's policies or a law do.\n\n**A review of an issuer's interim financial information.** This is the answer. For issuers, the PCAOB does not leave the choice to the firm: every audit and every interim review gets an engagement quality review, so this one is required even if the firm's policies would not have called for it.\n\nThe phrase \"even if the firm's own policies do not call for one\" is the key. It rules out every engagement where the requirement depends on the firm's own judgment.",
+      "text": "The answer is a review of an issuer's interim financial information. PCAOB AS 1220 requires an engagement quality review of every issuer audit and interim review, whatever the firm's policies say.\n\n**An audit of a nonissuer with significant going concern doubt.** Firms often make this a trigger, but only law or the firm's own policies require a review.\n\n**An audit of a nonissuer that has many outside lenders.** Public interest may be a firm trigger. No standard requires it.\n\n**A compilation of a nonissuer's financial statements.** It gives no assurance, and only firm policy or law would require a review.\n\n**A review of an issuer's interim financial information.** This is the answer. The PCAOB leaves the firm no choice.",
       "followups": [
         "Could a state law require a review of a nonissuer audit?",
         "Can the reviewer on an issuer audit come from outside the firm?",
         "Is an engagement quality review the same as a second audit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00157.mcq-concept.v1",
+      "id": "MCQ-AUD-00157.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests who decides whether an engagement gets an engagement quality review, and the answer depends on whether the client is an issuer.\n\nAn engagement quality review is an objective evaluation of the significant judgments the engagement team made and the conclusions it reached, performed by someone outside the team before the report goes out. It is a backstop for the engagements where a wrong conclusion is most likely or most costly. The two standard-setters decide which engagements those are in different ways:\n\n| Client | Standard | When a review is required |\n|---|---|---|\n| Nonissuer | AICPA: SQMS 1 sets which engagements, SQMS 2 governs the review | When law or regulation requires one, and for any other engagement the firm's policies select as a response to its quality risks |\n| Issuer | PCAOB AS 1220 | Every audit and every review of interim financial information |\n\nFor nonissuers, the firm decides. Common triggers in firms' policies include significant public interest (many outside lenders or investors), unusual circumstances or new industries, significant going concern doubt, and complex estimates. Because those triggers come from the firm's own policies, a nonissuer audit with going concern doubt or many lenders needs a review only if the firm's policies (or a law) say so. The same goes for a compilation.\n\nFor issuers, the PCAOB sets the rule itself. A review of an issuer's interim financial information needs an engagement quality review regardless of the firm's policies, so it is the answer. See [Which Engagements Need One](/aud/ethics-professional-responsibilities-and-general-principles/quality-management#which-engagements-need-one).",
+      "text": "An engagement quality review is an objective look, before the report goes out, at the team's significant judgments and conclusions, by someone outside the team.\n\n- **Nonissuer (SQMS 1 and 2):** required when law or regulation says so, or when the firm's policies select the engagement as a response to quality risks (such as many outside lenders or going concern doubt).\n- **Issuer (PCAOB AS 1220):** required for every audit and every interim review.\n\nSo only the issuer's interim review is required regardless of firm policy. See [Which Engagements Need One](/aud/ethics-professional-responsibilities-and-general-principles/quality-management#which-engagements-need-one).",
       "followups": [
         "What does the reviewer do once a review is required?",
         "How does the Panda Records example apply these triggers?",
         "Must a former engagement partner wait before reviewing an issuer audit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00157.mcq-explain-choices": 1,
-    "MCQ-AUD-00157.mcq-concept": 1,
+    "MCQ-AUD-00157.mcq-explain-choices": 2,
+    "MCQ-AUD-00157.mcq-concept": 2,
     "MCQ-AUD-00157.mcq-remember": 1
   }
 }

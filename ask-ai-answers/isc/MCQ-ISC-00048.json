@@ -3,33 +3,33 @@
   "hash": "58c8f02f7b8a",
   "answers": [
     {
-      "id": "MCQ-ISC-00048.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00048.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is matching 3,000 monthly vendor invoices to purchase orders and receipts. The task is high in volume, repetitive, rule-based, and drawn from stable data, which is exactly what RPA suits.\n\n**Estimating the allowance for credit losses on overdue customer accounts.** The estimate requires judgment about each customer's ability to pay. A bot follows fixed rules, so it cannot make that judgment.\n\n**Negotiating payment terms with new suppliers by email.** Negotiation is judgmental and differs from supplier to supplier. There are no fixed rules for a bot to follow.\n\n**Matching 3,000 monthly vendor invoices to purchase orders and receipts.** This is the answer. Matching invoices to purchase orders and receiving reports is the chapter's first example of an RPA task: the same comparison, thousands of times, by fixed rules. The bot matches the invoices that agree and routes the rest to a clerk.\n\n**Pulling data from a legacy billing system scheduled for replacement next month.** The task may be rule-based, but a bot reads screens and files the way a person does, so it breaks when the system it reads from changes. Building one for a system that disappears next month wastes the effort.\n\nEven for the right task, Bear would need the bot's own controls: approval and testing of its matching rules under change management, a bot account with only the access the task requires, and someone who monitors its output and works its exceptions every day.",
+      "text": "The answer is matching 3,000 monthly vendor invoices to purchase orders and receipts. It is high in volume, rule-based, and repetitive, which suits RPA.\n\n**Estimating the allowance for credit losses on overdue customer accounts.** This needs judgment about each customer. A bot only follows fixed rules.\n\n**Negotiating payment terms with new suppliers by email.** Negotiation differs by supplier and has no fixed rules.\n\n**Matching 3,000 monthly vendor invoices to purchase orders and receipts.** This is the answer. The bot matches those that agree and sends exceptions to a clerk.\n\n**Pulling data from a legacy billing system scheduled for replacement next month.** A bot breaks when the system it reads changes, so this effort would be wasted.",
       "followups": [
         "Why does a bot need its own credentials?",
         "Who handles the invoices the bot cannot match?",
         "Could the ERP system match invoices without a bot?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00048.mcq-concept.v1",
+      "id": "MCQ-ISC-00048.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what makes a task a good candidate for robotic process automation.\n\nRPA uses software bots to perform repetitive, rule-based tasks that people used to do by hand: matching invoices to purchase orders and receiving reports, comparing bank transactions to the ledger, posting recurring journal entries, and compiling standard reports. Bots work quickly, around the clock, and consistently, and they log what they do. But a bot automates whatever process it is given, flaws included, and it breaks when the systems it reads from change.\n\nSo a good candidate is repetitive and high in volume, follows fixed rules with no judgment, and draws on stable systems. Missing any one of those rules a task out:\n\n| Task | Fits RPA? | Why |\n|---|---|---|\n| Estimating the allowance for credit losses | No | Needs judgment about each customer |\n| Negotiating terms with suppliers | No | Judgmental and different every time |\n| Pulling data from a system replaced next month | No | The bot breaks when the system changes |\n| Matching 3,000 invoices a month | Yes | High volume, fixed rules, stable systems |\n\nThe chapter's Grizzly Inc. example shows the payoff: 2,000 invoices a month at about 6 minutes each is 200 hours of work, and if the bot matches 90% automatically, clerks review only 200 exceptions, about 20 hours.\n\nBear's invoice matching has every trait, which is why it is the best candidate. It still needs the bot's own controls: change management over its rules, monitoring of its output, and least-privilege access. See [Improving the Performance of an AIS](/isc/information-systems/enterprise-and-accounting-information-systems#improving-the-performance-of-an-ais).",
+      "text": "Robotic process automation (RPA) uses software bots to do repetitive, rule-based tasks. A good candidate is high in volume, follows fixed rules with no judgment, and reads stable systems.\n\nInvoice matching has all three. In the chapter's Grizzly Inc. example, 2,000 invoices a month at 6 minutes each take 200 hours, and if a bot matches 90%, clerks review only 200 exceptions, about 20 hours. A bot also needs its own controls: tested rule changes, limited access, and monitoring. See [Improving the Performance of an AIS](/isc/information-systems/enterprise-and-accounting-information-systems#improving-the-performance-of-an-ais).",
       "followups": [
         "What other accounting tasks suit RPA?",
         "Why do bots break when systems change?",
         "What does least-privilege access mean for a bot?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00048.mcq-explain-choices": 1,
-    "MCQ-ISC-00048.mcq-concept": 1,
+    "MCQ-ISC-00048.mcq-explain-choices": 2,
+    "MCQ-ISC-00048.mcq-concept": 2,
     "MCQ-ISC-00048.mcq-remember": 1
   }
 }

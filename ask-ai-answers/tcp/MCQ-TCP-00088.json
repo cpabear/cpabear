@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00088.mcq-concept.v1",
+      "id": "MCQ-TCP-00088.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how much room is left in an HSA at year end.\n\nThe idea: the HSA limit is one annual cap, and it does not care who puts the money in. Whatever the employer contributes, and whatever the employee puts in by salary reduction through a cafeteria plan, uses up the same limit. The room left is the limit minus everything already contributed.\n\n| Piece | Riley's 2027 amount |\n|---|---:|\n| Family limit (family HDHP coverage) | $9,000 |\n| Catch-up at 55 or older | 1,000 |\n| Riley's limit | $10,000 |\n| Employer contribution | (2,500) |\n| Salary reduction | (4,000) |\n| Room left | $3,500 |\n\nTo contribute at all, Riley needs HDHP coverage and no disqualifying coverage, which Riley has all year. A direct contribution for 2027 can be made until April 15, 2028, and is deductible for AGI. A contribution through payroll is excluded from wages and also escapes FICA, so if the employer still allows one, a December payroll contribution saves a little more. Eligibility ends when Medicare begins, so the year before enrollment is the last full year to contribute, catch-up included.\n\nThat is why the answer is $3,500. See [Retirement and Health Accounts](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#retirement-and-health-accounts).",
+      "text": "An HSA has one annual cap, whoever puts in the money. Employer contributions and salary reductions through a cafeteria plan use it up, so the room left is the limit minus all of them.\n\nTo contribute, Riley needs HDHP coverage and no disqualifying coverage. A direct contribution for 2027 can be made until April 15, 2028, and is deductible for AGI. A payroll contribution also escapes FICA. Eligibility ends when Medicare begins.\n\nSee [Retirement and Health Accounts](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#retirement-and-health-accounts).",
       "followups": [
         "Why does a payroll HSA contribution beat a direct one?",
         "Can Riley contribute after enrolling in Medicare?",
         "How is an HSA different from a health FSA?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00088.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00088.mcq-explain-choices": 1,
-    "MCQ-TCP-00088.mcq-concept": 1,
+    "MCQ-TCP-00088.mcq-concept": 2,
     "MCQ-TCP-00088.mcq-steps": 1
   }
 }

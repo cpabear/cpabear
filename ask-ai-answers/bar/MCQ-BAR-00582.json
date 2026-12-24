@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00582.mcq-concept.v1",
+      "id": "MCQ-BAR-00582.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests R&D funding arrangements under ASC 730-20.\n\nThe idea: outside money for a research project is either a loan or a payment for services, and the difference is who loses if the project fails. If Polar must pay the money back anyway, Polar bears the risk, and it has borrowed to fund its own research. If the investors lose their money when the project fails, they bear the risk, and Polar is doing research for them.\n\nThe rule:\n\n| Funding terms | Substance | Polar records |\n|---|---|---|\n| Repay regardless of outcome (Gamma) | Borrowing | A liability for the repayment; project costs are R&D expense |\n| Repay only if the project succeeds (Delta) | R&D performed for others | A contract to perform services; costs are not R&D expense |\n\nThe borrowing does not change the R&D. Polar records the cash and the obligation:\n\n```journal\nDr. Cash[a] 350,000\nCr. Obligation Under R&D Funding Arrangement[l] 350,000\n```\n\nGamma's $500,000 of costs are charged to R&D expense as incurred, with nothing netted against them. Delta's $300,000 are costs of Polar's contract with its investors. R&D expense is $400,000 + $500,000 = $900,000. See [Example: Contract R&D Alongside the Company's Own Projects](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#example-contract-rd-alongside-the-companys-own-projects).",
+      "text": "Outside research funding is either a loan or payment for services. The difference is who loses if the project fails.\n\n| Funding terms | Substance | Polar records |\n|---|---|---|\n| Repay regardless of outcome (Gamma) | Borrowing | A liability; project costs are R&D expense |\n| Repay only if successful (Delta) | R&D performed for others | A service contract; costs are not R&D expense |\n\nNothing is netted against Gamma's R&D. So Polar's expense covers its own project and Gamma. See [Example: Contract R&D Alongside the Company's Own Projects](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#example-contract-rd-alongside-the-companys-own-projects).",
       "followups": [
         "Can written terms alone keep funding off the balance sheet?",
         "What if Polar had essentially finished Delta before the funding?",
         "Why isn't the repayable funding netted against Gamma's costs?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00582.mcq-steps.v1",
+      "id": "MCQ-BAR-00582.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Polar's own project.** No outside funding, so its $400,000 of costs are R&D expense.\n2. **Project Gamma: who bears the risk?** Polar must repay the $350,000 with interest whether or not the project succeeds. Polar bears the risk, so the funding is a borrowing, recorded as a liability. Gamma's $500,000 of costs are R&D expense, with nothing netted.\n3. **Project Delta: who bears the risk?** Polar repays the $400,000 only if the project succeeds, so the investors bear the risk. Polar is performing R&D for others and accounts for Delta as a contract to perform services. Its $300,000 of costs are not R&D expense.\n4. **Add the R&D expense.** $400,000 + $500,000 = $900,000.\n\nThe answer is $900,000.\n\nOn the exam, find the repayment terms for each funded project and ask one question: does the company repay even if the project fails? Yes means a liability and R&D expense; no means a contract for others.",
+      "text": "1. **Own project.** $400,000 is R&D.\n2. **Gamma.** Polar repays regardless, so it bears the risk. The $350,000 is a liability, and the $500,000 is R&D.\n3. **Delta.** Repayment depends on success, so the $300,000 is contract work, not R&D.\n4. **Add.** $400,000 + $500,000 = **$900,000**.",
       "followups": [
         "What if Gamma's funding exceeded its costs?",
         "What if Polar had to repay only half of Gamma's funding?",
         "How would Delta's costs appear in Polar's income statement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00582.mcq-explain-choices": 1,
-    "MCQ-BAR-00582.mcq-concept": 1,
-    "MCQ-BAR-00582.mcq-steps": 1
+    "MCQ-BAR-00582.mcq-concept": 2,
+    "MCQ-BAR-00582.mcq-steps": 2
   }
 }

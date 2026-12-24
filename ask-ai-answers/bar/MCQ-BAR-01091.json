@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01091.mcq-concept.v1",
+      "id": "MCQ-BAR-01091.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests two ideas together: unassigned fund balance is the residual, and a minimum fund balance policy is not a classification.\n\nThe idea: many governments want a cushion, such as fund balance of at least 10% of next year's spending. That policy describes how large the whole general fund should stay. It does not earmark any particular dollars for any particular purpose, so it gives no reason to pull money out of unassigned.\n\nThe rule: start with total fund balance, remove the nonspendable, restricted, committed, and assigned amounts, and what remains is unassigned. A minimum fund balance policy moves nothing out of unassigned fund balance; the government describes the policy in the notes instead.\n\n| Classification | Item | Amount |\n|---|---|--:|\n| Nonspendable | Supplies inventory | $200,000 |\n| Restricted | State public health grant | 1,000,000 |\n| Committed | Fire station, board ordinance | 800,000 |\n| Assigned | Finance director's earmark | 500,000 |\n| Unassigned | Residual | 3,500,000 |\n| Total | | $6,000,000 |\n\nThe policy's floor is 10% × $30,000,000 = $3,000,000. That $3,000,000 sits inside the $3,500,000 of unassigned fund balance, and the policy appears only in the note. See [Minimum Fund Balance Policies and Disclosures](/bar/governmental-transactions-and-items/fund-balances-and-components#minimum-fund-balance-policies-and-disclosures).",
+      "text": "Unassigned fund balance is the residual: total fund balance less the nonspendable, restricted, committed, and assigned amounts.\n\nA **minimum fund balance policy** sets how large the fund should stay. It sets no dollars aside for a purpose, so it moves nothing out of unassigned. The government describes it in the notes.\n\nHere the $3,000,000 floor stays inside unassigned. The policy describes the size of the whole cushion, not any particular dollars. See [Minimum Fund Balance Policies and Disclosures](/bar/governmental-transactions-and-items/fund-balances-and-components#minimum-fund-balance-policies-and-disclosures).",
       "followups": [
         "How is a minimum policy different from a stabilization arrangement?",
         "What other fund balance disclosures does GASB 54 require?",
         "Where does a rainy day amount with no conditions go?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01091.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01091.mcq-explain-choices": 1,
-    "MCQ-BAR-01091.mcq-concept": 1,
+    "MCQ-BAR-01091.mcq-concept": 2,
     "MCQ-BAR-01091.mcq-steps": 1
   }
 }

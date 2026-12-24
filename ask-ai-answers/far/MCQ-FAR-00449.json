@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00449.mcq-concept.v1",
+      "id": "MCQ-FAR-00449.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what stockholders' equity is made of and which balances add to it or come off it. Equity is the owners' residual claim on the company's net assets: what owners paid in, what the company earned and kept, and a few adjustments.\n\nThe book's formula is:\n\n$$\\text{Stockholders' equity} = \\text{Capital stock} + \\text{APIC} + \\text{Retained earnings} + \\text{AOCI} - \\text{Treasury stock}$$\n\nApplied to Kodiak's balances:\n\n| Component | Amount | Effect |\n|---|---:|---|\n| Common stock, $1 par | $100,000 | Adds |\n| Additional paid-in capital | 900,000 | Adds |\n| Retained earnings | 600,000 | Adds |\n| AOCI, debit balance | (40,000) | Subtracts: accumulated losses |\n| Treasury stock, at cost | (150,000) | Subtracts: contra-equity |\n| **Total stockholders' equity** | **$1,410,000** | |\n\nTwo signs need care. AOCI usually has a credit balance; a debit balance is a net accumulated loss, such as unrealized losses on AFS debt securities, and it lowers equity. Treasury stock is the cost of the company's own shares bought back, a deduction because a company cannot own itself.\n\nDividends payable are not part of equity at all. The declaration moved that amount out of retained earnings and into liabilities, so the $600,000 of retained earnings is already net of it. That leaves $1,410,000. See [Components of Equity](/far/equity/stockholders-equity#components-of-equity).",
+      "text": "Equity is the owners' claim on net assets: what owners paid in, what the company earned and kept, and a few adjustments.\n\n$$\\text{Equity} = \\text{Capital stock} + \\text{APIC} + \\text{Retained earnings} + \\text{AOCI} - \\text{Treasury stock}$$\n\nAOCI normally has a credit balance, so a **debit** balance is a net loss that reduces equity. Treasury stock also reduces it, because a company cannot own itself. Dividends payable is a liability. That gives Kodiak $1,410,000. See [Components of Equity](/far/equity/stockholders-equity#components-of-equity).",
       "followups": [
         "How is earned capital different from contributed capital?",
         "What would a deficit in retained earnings do here?",
         "Is treasury stock under the par value method shown differently?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00449.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00449.mcq-explain-choices": 1,
-    "MCQ-FAR-00449.mcq-concept": 1,
+    "MCQ-FAR-00449.mcq-concept": 2,
     "MCQ-FAR-00449.mcq-steps": 1
   }
 }

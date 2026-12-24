@@ -15,21 +15,21 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00475.mcq-concept.v2",
+      "id": "MCQ-TCP-00475.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests which annual information return a public charity files, and when it must also file the return for unrelated business income.\n\nThe IRS asks for more detail from larger organizations, and it measures size two ways: gross receipts for the year and total assets at year-end. An organization files the shorter form only if it is small on both measures. Form 990-T is a separate matter: it reports unrelated business income, and the amount of gross unrelated business income decides whether it is required.\n\n| Form | Who files |\n|---|---|\n| Form 990 | Gross receipts of $200,000 or more, or total assets of $500,000 or more |\n| Form 990-EZ | Gross receipts under $200,000 and total assets under $500,000 |\n| Form 990-N | Gross receipts normally $50,000 or less |\n| Form 990-PF | Private foundations, regardless of size |\n| Form 990-T | $1,000 or more of gross unrelated business income |\n\nBruin's $180,000 of receipts is under the Form 990-EZ limit, but its $620,000 of total assets is not. Either measure at or above its threshold sends an organization to Form 990, so Bruin files Form 990. Its $800 of advertising income is unrelated business income, but it is under $1,000, so there is no Form 990-T. That gives \"Form 990; no.\" See [Annual Filing Requirements](/tcp/entity-tax-compliance/tax-exempt-organizations#annual-filing-requirements).",
+      "text": "A public charity's annual return depends on both gross receipts and total assets at year-end. It may file the shorter form only if it is under both limits. Form 990-T depends only on gross unrelated business income.\n\n| Form | Who files |\n|---|---|\n| Form 990 | Gross receipts of $200,000 or more, or total assets of $500,000 or more |\n| Form 990-EZ | Gross receipts under $200,000 and total assets under $500,000 |\n| Form 990-N | Gross receipts normally $50,000 or less |\n| Form 990-PF | Private foundations, regardless of size |\n| Form 990-T | $1,000 or more of gross unrelated business income |\n\nBruin's $180,000 of receipts is under $200,000, but its $620,000 of assets is not under $500,000, so it files Form 990. Its $800 of advertising income is under $1,000, so no Form 990-T. See [Annual Filing Requirements](/tcp/entity-tax-compliance/tax-exempt-organizations#annual-filing-requirements).",
       "followups": [
         "What happens if Bruin skips its return three years running?",
         "Do churches file an annual information return?",
         "Why would Bruin owe no tax on the $800?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-TCP-00475.mcq-explain-choices": 2,
-    "MCQ-TCP-00475.mcq-concept": 2,
+    "MCQ-TCP-00475.mcq-concept": 3,
     "MCQ-TCP-00475.mcq-remember": 1
   }
 }

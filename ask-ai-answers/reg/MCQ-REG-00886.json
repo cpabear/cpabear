@@ -3,45 +3,45 @@
   "hash": "90f1191f515b",
   "answers": [
     {
-      "id": "MCQ-REG-00886.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00886.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $2,000,000. Sarah bought the stock after July 4, 2025, and held it at least 4 years but not 5, so she excludes 75% of the gain and includes the other 25%: 25% × $8,000,000 = $2,000,000.\n\n**$0.** This applies the 100% exclusion, which requires holding the stock for at least 5 years. Sarah held it from September 2, 2025, to October 15, 2029, just over 4 years.\n\n**$2,000,000.** This is the answer. For stock acquired after July 4, 2025, OBBBA allows a 50% exclusion after 3 years, 75% after 4 years, and 100% after 5 years. At just over 4 years, Sarah excludes 75% × $8,000,000 = $6,000,000 and includes $8,000,000 - $6,000,000 = $2,000,000. The gain is well under the $15 million per-company cap, so the cap does not limit the exclusion.\n\n**$4,000,000.** This applies the 50% exclusion for stock held at least 3 years: 50% × $8,000,000 = $4,000,000. Sarah passed the 4-year mark, which raises the exclusion to 75%.\n\n**$8,000,000.** This applies the rule for stock acquired before July 5, 2025, which allows no exclusion unless the stock is held more than 5 years. Sarah bought in September 2025, so the newer tiered exclusion applies.\n\nThe $2,000,000 she includes is not ordinary long-term capital gain. Gain left in income only because the exclusion is 50% or 75% is taxed at a maximum rate of 28%.",
+      "text": "The answer is $2,000,000. Sarah bought after July 4, 2025, and held at least 4 years but not 5. She excludes 75% and includes 25% × $8,000,000 = $2,000,000.\n\n**$0.** The 100% exclusion needs at least 5 years. She held just over 4.\n\n**$2,000,000.** This is the answer. The exclusion is 75% × $8,000,000 = $6,000,000, well under the $15 million cap, leaving $2,000,000. That gain is taxed at no more than 28%.\n\n**$4,000,000.** This uses the 50% tier for 3 years: 50% × $8,000,000 = $4,000,000. She passed 4 years.\n\n**$8,000,000.** This uses the rule for stock bought before July 5, 2025, which needs more than 5 years for any exclusion. Sarah bought in September 2025.",
       "followups": [
         "What if Sarah had sold in 2031 instead?",
         "Which companies' stock can qualify for the exclusion?",
         "Why does stock bought in 2024 follow a different rule?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00886.mcq-concept.v2",
+      "id": "MCQ-REG-00886.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests the holding-period tiers of the qualified small business stock (QSBS) exclusion under §1202, as OBBBA changed them.\n\nIn plain English, the Code lets an investor who buys stock directly from a small C corporation and holds it for years leave some or all of the gain out of income. The longer the stock is held, the more of the gain is excluded, and which schedule applies depends on when the stock was acquired.\n\n| Stock acquired | Exclusion |\n|---|---|\n| After July 4, 2025 | 50% after 3 years, 75% after 4 years, 100% after 5 years |\n| After September 27, 2010, and before July 5, 2025 | Nothing unless held more than 5 years; then 100% |\n\nGain left in income only because the exclusion is 50% or 75% is taxed at a maximum rate of 28%. The exclusion is also subject to a per-company cap: the greater of a dollar cap ($15 million for stock acquired after July 4, 2025) or 10 times the basis of the shares sold.\n\nApply it to Sarah. She acquired the stock on September 2, 2025, so the tiered schedule applies. She sold on October 15, 2029, just over 4 years later, so she excludes 75% of the $8,000,000 gain, or $6,000,000, well under the cap. She includes the other $2,000,000, taxed at no more than 28%. See [Portfolio company structure](/reg/taxation-of-entities/venture-capital-and-emerging-growth-structures#portfolio-company-structure).",
+      "text": "The §1202 exclusion for qualified small business stock (QSBS) grows with the holding period. The acquisition date picks the schedule.\n\n| Stock acquired | Exclusion |\n|---|---|\n| After July 4, 2025 | 50% after 3 years, 75% after 4, 100% after 5 |\n| After September 27, 2010, and before July 5, 2025 | None unless held more than 5 years; then 100% |\n\nGain left taxable because the exclusion is 50% or 75% is taxed at up to 28%. A per-company cap applies: the greater of $15 million (for newer stock) or 10 times basis. Sarah's September 2025 stock, held just over 4 years, gets 75%.\n\nSee [Portfolio company structure](/reg/taxation-of-entities/venture-capital-and-emerging-growth-structures#portfolio-company-structure).",
       "followups": [
         "What does \"original issuance\" mean for QSBS?",
         "How does the 10-times-basis part of the cap work?",
         "Why do venture investors care so much about QSBS?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00886.mcq-steps.v2",
+      "id": "MCQ-REG-00886.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Find the acquisition date.** September 2, 2025, is after July 4, 2025, so the OBBBA tiers apply: 50% after 3 years, 75% after 4, and 100% after 5.\n2. **Measure the holding period.** September 2, 2025, to October 15, 2029, is just over 4 years: past the 4-year mark and short of 5.\n3. **Pick the exclusion percentage.** At least 4 years but less than 5 gives 75%.\n4. **Compute the gain.** $9,000,000 - $1,000,000 = $8,000,000.\n5. **Compute the exclusion.** 75% × $8,000,000 = $6,000,000.\n6. **Check the cap.** The cap is the greater of $15 million or 10 × $1,000,000 = $10,000,000, so $15 million. The gain is well under it.\n7. **Compute the included gain.** $8,000,000 - $6,000,000 = $2,000,000.\n\nOn the exam, look at the acquisition date before the holding period. The same 4-year holding gives a 75% exclusion for stock bought after July 4, 2025, and nothing at all for stock bought before July 5, 2025.",
+      "text": "1. **Pick the schedule.** September 2, 2025, is after July 4, 2025.\n2. **Measure the holding.** To October 15, 2029, is just over 4 years, so 75%.\n3. **Gain:** $9,000,000 - $1,000,000 = $8,000,000.\n4. **Exclusion:** 75% × $8,000,000 = $6,000,000, under the $15 million cap.\n5. **Include:** $8,000,000 - $6,000,000 = **$2,000,000**.",
       "followups": [
         "What if Sarah had sold on August 1, 2029?",
         "What rate applies to the $2,000,000 she includes?",
         "Would a higher basis change the cap here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00886.mcq-explain-choices": 2,
-    "MCQ-REG-00886.mcq-concept": 2,
-    "MCQ-REG-00886.mcq-steps": 2
+    "MCQ-REG-00886.mcq-explain-choices": 3,
+    "MCQ-REG-00886.mcq-concept": 3,
+    "MCQ-REG-00886.mcq-steps": 3
   }
 }

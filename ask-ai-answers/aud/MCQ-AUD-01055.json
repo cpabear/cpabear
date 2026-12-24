@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-01055.mcq-concept.v1",
+      "id": "MCQ-AUD-01055.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question combines two steps in evaluating uncorrected misstatements: reassessing materiality, and adding up the misstatements that change pretax income.\n\n**Reassess materiality first.** Materiality is set at the planning stage, often from estimated or interim results. Before evaluating the uncorrected misstatements, the auditor reassesses whether it is still appropriate in light of the entity's actual results, and revises it if necessary. Kodiak's planning amount came from an estimate of $9,000,000; actual pretax income is $6,000,000. Using the same benchmark and percentage, 5% × $6,000,000 = $300,000.\n\n**Then evaluate in the aggregate.** The auditor considers uncorrected misstatements individually and in the aggregate, and each misstatement is evaluated against the totals it affects:\n\n| Misstatement | Effect on pretax income | In the total |\n|---|---|---|\n| Inventory overstated, $180,000 | Overstated | $180,000 |\n| Accrued liabilities understated, $150,000 | Overstated (expense omitted) | $150,000 |\n| Selling vs. G&A misclassification, $200,000 | None | Evaluated against the two lines |\n\nThe aggregate overstatement is $180,000 + $150,000 = $330,000.\n\n**Compare.** $330,000 exceeds the revised $300,000, so the uncorrected misstatements are material in the aggregate. Had Honeycomb kept the $450,000 planning amount, it would have reached the wrong conclusion. If Kodiak will not correct them, Honeycomb modifies its opinion. See [First, Reassess Materiality](/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#first-reassess-materiality).",
+      "text": "Materiality is set in planning, often from estimated results. Before evaluating uncorrected misstatements, the auditor reassesses it against actual results. Kodiak's actual pretax income gives 5% × $6,000,000 = $300,000.\n\nThen the auditor adds the misstatements that change pretax income:\n\n| Misstatement | Effect on pretax income | In the total |\n|---|---|---|\n| Inventory overstated, $180,000 | Overstated | $180,000 |\n| Accrued liabilities understated, $150,000 | Overstated (expense omitted) | $150,000 |\n| Selling vs. G&A misclassification, $200,000 | None | Evaluated against the two lines |\n\nThe $180,000 + $150,000 = $330,000 total exceeds $300,000, so it is material in the aggregate. Keeping the $450,000 planning figure would have given the wrong answer. If Kodiak will not correct them, the opinion is modified. See [First, Reassess Materiality](/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#first-reassess-materiality).",
       "followups": [
         "What if actual income had exceeded the estimate?",
         "Do prior-period misstatements join this aggregate?",
         "Should Honeycomb revisit its planned procedures too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01055.mcq-steps.v1",
+      "id": "MCQ-AUD-01055.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Reassess materiality for actual results.** Planning materiality was 5% of estimated income of $9,000,000, or $450,000. Using actual pretax income: 5% × $6,000,000 = $300,000.\n2. **Find each misstatement's effect on pretax income.**\n   - Inventory overstated by $180,000: cost of goods sold is too low, so pretax income is overstated by $180,000.\n   - Accrued liabilities understated by $150,000: an expense is missing, so pretax income is overstated by $150,000.\n   - $200,000 moved between selling and G&A expenses: both are expenses, so pretax income is unchanged.\n3. **Add the misstatements that change pretax income.** $180,000 + $150,000 = $330,000.\n4. **Compare.** $330,000 against $300,000: the uncorrected misstatements are material in the aggregate.\n\nHoneycomb compares $300,000 and $330,000.\n\nOn the exam, when a stem gives both estimated and actual results, the actual results set the materiality used to evaluate uncorrected misstatements.",
+      "text": "1. **Reassess materiality.** Use actual income: 5% × $6,000,000 = $300,000.\n2. **Find the income effects.** Overstated inventory adds $180,000 of pretax income. Understated accrued liabilities omit $150,000 of expense. The $200,000 reclassification between expense lines changes nothing.\n3. **Add.** $180,000 + $150,000 = $330,000.\n4. **Compare.** $330,000 exceeds $300,000, so the misstatements are material. Answer: **$300,000; $330,000**.",
       "followups": [
         "Would the misclassification ever be added to the income total?",
         "What if Kodiak corrected the accrual but not inventory?",
         "How does Honeycomb decide between qualified and adverse?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-01055.mcq-explain-choices": 1,
-    "MCQ-AUD-01055.mcq-concept": 1,
-    "MCQ-AUD-01055.mcq-steps": 1
+    "MCQ-AUD-01055.mcq-concept": 2,
+    "MCQ-AUD-01055.mcq-steps": 2
   }
 }

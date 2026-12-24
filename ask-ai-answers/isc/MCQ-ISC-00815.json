@@ -3,33 +3,33 @@
   "hash": "67582bd9a665",
   "answers": [
     {
-      "id": "MCQ-ISC-00815.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00815.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Observed the guard checking badges at entry on several days.\" The badge checks leave no record, so watching the guard perform them on several occasions across the year is the evidence available that the control operated.\n\n**Inspected the badge access policy for the payroll processing room.** A policy shows how the control is meant to work, which supports its design. It is no evidence that the guard actually checked anyone's badge during the year.\n\n**Inquired of the guards about how badges are checked at the door.** Inquiry alone is never enough to conclude that a control operated. The guards can describe the procedure, but that is their account, not evidence that they followed it. Inquiry must be combined with observation, inspection, or reperformance.\n\n**Observed the guard checking badges at entry on several days.** This is the answer. Observation is watching the control being performed. For a control with no documentary trail, it is the main evidence of operation, combined with inquiry and repeated on several occasions across the period so it speaks to the whole year rather than one day. The test performed column might read: \"Observed the security guard checking badges at the entrance to the payroll processing room on six days during the period.\"\n\n**Reperformed the badge checks for a sample of the period's entries.** Reperformance needs something to redo, such as a reconciliation or a comparison with its inputs. The past badge checks left no record of who entered or whose badge was checked, so there is nothing to sample and redo. It sounds like the strongest test, but it is not possible here.\n\nOn the exam, let the control's evidence trail pick the test: no record rules out inspection and reperformance of past instances.",
+      "text": "The answer is \"Observed the guard checking badges at entry on several days.\" The checks leave no record, so watching them is the available evidence that the control operated.\n\n**Inspected the badge access policy for the payroll processing room.** A policy shows design, not that the guard checked anyone.\n\n**Inquired of the guards about how badges are checked at the door.** Inquiry alone is never enough to conclude a control operated.\n\n**Observed the guard checking badges at entry on several days.** This is the answer. With no paper trail, observation is the main evidence, combined with inquiry and repeated across the period.\n\n**Reperformed the badge checks for a sample of the period's entries.** Past checks left no record of entries or badges, so there is nothing to redo.",
       "followups": [
         "Why must observation be repeated across the period?",
         "How would an exception from observation be reported?",
         "What if the room used badge readers with access logs?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00815.mcq-concept.v1",
+      "id": "MCQ-ISC-00815.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This review question tests how to choose a test of controls that fits the control.\n\nThe idea: a test of operating effectiveness needs evidence that the control actually ran during the period. Where that evidence comes from depends on what the control leaves behind. A control that produces a record, such as a sign-off or a reconciliation, can be checked after the fact. A control that leaves no record, such as a guard checking badges, can only be seen while it happens.\n\nThe four tests, and what each needs:\n\n| Test | What it needs | Fits a guard's badge check? |\n|---|---|---|\n| Inquiry | Personnel to ask | Only combined with another test |\n| Observation | The control performed in front of the service auditor | Yes |\n| Inspection | Documents, records, or settings | Only the policy, which shows design |\n| Reperformance | Inputs the service auditor can process itself | No past record to redo |\n\nThe rule behind the table: inquiry alone never supports a conclusion that a control operated. For a control without a documentary trail, observation, combined with inquiry and repeated on several occasions across the period, is the main evidence.\n\nBear Co.'s guard checks every person entering the payroll processing room, and the checks leave no record. The examination covers a full year. The service auditor cannot inspect or reperform past checks, so it watches the guard on several days through the year. That is why observing the guard checking badges at entry on several days provides the best evidence. See [What Each Entry Contains](/isc/soc-engagements/reporting-on-soc-engagements#what-each-entry-contains).",
+      "text": "The test must fit what the control leaves behind. A record, such as a sign-off, can be checked later. A guard's check with no record can only be seen while it happens.\n\n| Test | What it needs | Fits the badge check? |\n|---|---|---|\n| Inquiry | Personnel to ask | Only with another test |\n| Observation | The control performed | Yes |\n| Inspection | Documents or settings | Only the policy, which shows design |\n| Reperformance | Inputs to process | No record to redo |\n\nObservation, with inquiry and repeated across the year, is the main evidence.\n\nSee [What Each Entry Contains](/isc/soc-engagements/reporting-on-soc-engagements#what-each-entry-contains).",
       "followups": [
         "Does observation still need to be combined with inquiry?",
         "How would the test performed entry be worded?",
         "Which test fits a weekly sign-off control instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00815.mcq-explain-choices": 1,
-    "MCQ-ISC-00815.mcq-concept": 1,
+    "MCQ-ISC-00815.mcq-explain-choices": 2,
+    "MCQ-ISC-00815.mcq-concept": 2,
     "MCQ-ISC-00815.mcq-remember": 1
   }
 }

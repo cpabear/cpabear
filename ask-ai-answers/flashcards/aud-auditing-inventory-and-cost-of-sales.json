@@ -218,9 +218,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-auditing-inventory-and-cost-of-sales.after-the-count.card-matters.v1",
+          "id": "aud-auditing-inventory-and-cost-of-sales.after-the-count.card-matters.v2",
           "preset": "card-matters",
-          "text": "Someone who wants to inflate inventory knows that the auditor will be in the warehouse, so the safer time to do it is afterward. Writing up an unused tag at a desk creates goods out of nothing, and it is hard to catch unless someone knows which tags were blank.\n\nIf the auditor leaves after a good count and never comes back to the listing, the opinion rests on a number that was never compared with what was seen. Lenders with a claim on the inventory rely on goods that exist only on tags 871 to 873. The follow-up is what connects the visit to the balance sheet.",
+          "text": "A good count proves little if the final listing is never compared with it. Someone can write up an unused tag after the auditor leaves and create inventory that does not exist. Lenders who count on that inventory are then misled. The follow-up ties the count to the balance sheet.",
           "followups": [
             "What should the auditor record about tags on count day?",
             "Can data analytics test the listing?",
@@ -233,7 +233,7 @@
       "versions": {
         "aud-auditing-inventory-and-cost-of-sales.after-the-count.card-plain": 1,
         "aud-auditing-inventory-and-cost-of-sales.after-the-count.card-example": 1,
-        "aud-auditing-inventory-and-cost-of-sales.after-the-count.card-matters": 1
+        "aud-auditing-inventory-and-cost-of-sales.after-the-count.card-matters": 2
       }
     },
     {

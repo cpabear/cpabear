@@ -6,9 +6,9 @@
       "hash": "1fea0dd87e14",
       "answers": [
         {
-          "id": "bar-capital-assets-and-infrastructure.assets-not-depreciated.card-plain.v1",
+          "id": "bar-capital-assets-and-infrastructure.assets-not-depreciated.card-plain.v2",
           "preset": "card-plain",
-          "text": "Depreciation spreads the cost of something over the years it takes to use it up. These five are not being used up, at least not yet.\n\nLand does not wear out. A famous painting that is properly cared for lasts. A permanent right to cross someone's land never runs out. An unfinished building has not started working, so there is no use to charge for. And a road network under the modified approach is kept in the same condition year after year, with the upkeep charged as a cost instead.\n\nSo the test is not what kind of thing it is but whether its usefulness is running down on a clock.",
+          "text": "Depreciation spreads cost over use. These five are not being used up.\n\nLand does not wear out, and preserved art and permanent rights do not expire. Unfinished construction is not yet in use. Modified-approach infrastructure is kept in condition, with upkeep expensed instead.",
           "followups": [
             "When does depreciation of a finished project begin?",
             "Are parking lots depreciated?",
@@ -18,9 +18,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-capital-assets-and-infrastructure.assets-not-depreciated.card-example.v1",
+          "id": "bar-capital-assets-and-infrastructure.assets-not-depreciated.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak City buys a site for $800,000 and builds a museum on it. By the end of Year 1 it has spent $3,000,000 on construction, and the museum opens at the start of Year 2 with a 50-year life and no salvage value.\n\n- **Year 1:** no depreciation at all. The land never has any, and the $3,000,000 is construction in progress.\n- **Year 2 on:** the museum is a building in service, so depreciation is $3,000,000 ÷ 50 = $60,000 a year. The land stays at $800,000.\n\nIf the city also leases the building next door for five years, that lease asset is amortized, because its usefulness ends on a known date.",
+          "text": "Kodiak City pays $800,000 for land and spends $3,000,000 building a museum, which opens in Year 2 with a 50-year life and no salvage.\n\nIn Year 1, neither is depreciated. From Year 2, the museum depreciates $3,000,000 ÷ 50 = $60,000 a year. The land is never depreciated.",
           "followups": [
             "What entry moves the museum out of construction in progress?",
             "Is the museum's art collection depreciated?",
@@ -43,8 +43,8 @@
         }
       ],
       "versions": {
-        "bar-capital-assets-and-infrastructure.assets-not-depreciated.card-plain": 1,
-        "bar-capital-assets-and-infrastructure.assets-not-depreciated.card-example": 1,
+        "bar-capital-assets-and-infrastructure.assets-not-depreciated.card-plain": 2,
+        "bar-capital-assets-and-infrastructure.assets-not-depreciated.card-example": 2,
         "bar-capital-assets-and-infrastructure.assets-not-depreciated.card-matters": 1
       }
     },
@@ -194,9 +194,9 @@
       "hash": "af6728055b33",
       "answers": [
         {
-          "id": "bar-capital-assets-and-infrastructure.lease-asset-measurement.card-plain.v1",
+          "id": "bar-capital-assets-and-infrastructure.lease-asset-measurement.card-plain.v2",
           "preset": "card-plain",
-          "text": "The county has not bought the property, but it has bought the right to use it for some years. The lease asset is the cost of that right.\n\nMost of the cost is the promise to make payments, which is the $200,000 liability. The county also handed over $15,000 on day one and spent $5,000 getting the property ready to use, so both add to the cost. The landlord gave back $10,000 as an incentive, like a rebate, so that comes off.\n\nBusinesses sort leases into two types and treat them differently. A government does not have to: apart from short-term leases, there is one method.",
+          "text": "The lease asset is what it costs the county to get the right to use the property. Start with the $200,000 promise of payments. Add the $15,000 paid on day one and the $5,000 of initial direct costs. Subtract the $10,000 incentive, which works like a rebate. That gives $210,000. A government uses this one method, apart from short-term leases.",
           "followups": [
             "Over what period is the lease asset amortized?",
             "Which leases are exempt from this?",
@@ -231,7 +231,7 @@
         }
       ],
       "versions": {
-        "bar-capital-assets-and-infrastructure.lease-asset-measurement.card-plain": 1,
+        "bar-capital-assets-and-infrastructure.lease-asset-measurement.card-plain": 2,
         "bar-capital-assets-and-infrastructure.lease-asset-measurement.card-steps": 1,
         "bar-capital-assets-and-infrastructure.lease-asset-measurement.card-matters": 1
       }
@@ -429,9 +429,9 @@
       "hash": "07a2992ef8fb",
       "answers": [
         {
-          "id": "bar-capital-assets-and-infrastructure.impairment-trigger.card-plain.v1",
+          "id": "bar-capital-assets-and-infrastructure.impairment-trigger.card-plain.v2",
           "preset": "card-plain",
-          "text": "Everything wears out, and depreciation covers that. Impairment is for the day something happens that nobody planned: a flood, a new law, a technology that makes the asset pointless.\n\nFor a government, the question is not whether the asset can still earn money, since most never did. It is whether the asset can still do its job. \"Service utility\" just means how useful it is: how many students, patients, or cars it can handle.\n\nBoth parts are needed. A small loss does not count, and neither does a large one that was coming all along, such as an old truck reaching the end of its life.",
+          "text": "Depreciation covers normal wear. Impairment covers something unplanned, such as a flood or new technology, that leaves the asset much less able to do its job. \"Service utility\" means how much useful service it can give, such as how many students a school can hold. The drop must be both large and outside the normal life cycle.",
           "followups": [
             "How is the loss measured for physical damage?",
             "What if the decline is only temporary?",
@@ -466,7 +466,7 @@
         }
       ],
       "versions": {
-        "bar-capital-assets-and-infrastructure.impairment-trigger.card-plain": 1,
+        "bar-capital-assets-and-infrastructure.impairment-trigger.card-plain": 2,
         "bar-capital-assets-and-infrastructure.impairment-trigger.card-example": 1,
         "bar-capital-assets-and-infrastructure.impairment-trigger.card-matters": 1
       }

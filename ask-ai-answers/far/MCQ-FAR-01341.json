@@ -3,28 +3,28 @@
   "hash": "e24d3280a68b",
   "answers": [
     {
-      "id": "MCQ-FAR-01341.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-01341.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $147,000. Inventory bought on account in a foreign currency is recorded at the spot rate on the transaction date and stays at that dollar cost; only the payable moves with the rate.\n\n**$147,000.** This is the answer. The goods cost ¥30,000,000 × $0.0070 = $210,000, and Bear sold 70% of them: $210,000 × 70% = $147,000.\n\n**$149,100.** This prices the goods at the January 15 payment rate: ¥30,000,000 × $0.0071 = $213,000, and 70% of that is $149,100. Payment settles the payable; it does not reach back and change the cost of goods already recorded. The payment also falls in Year 2, after the balance sheet date.\n\n**$155,400.** This remeasures the goods at the year-end rate: ¥30,000,000 × $0.0074 = $222,000, and 70% of that is $155,400. That rate does apply at December 31, but only to the payable, which is monetary. Inventory is nonmonetary.\n\n**$159,000.** This adds the $12,000 loss on the payable ($222,000 - $210,000) to the cost of the goods sold: $147,000 + $12,000. The transaction loss is real, but it is reported on its own as a foreign currency transaction loss, not as part of the cost of inventory.\n\n| Item | Year 1 amount |\n|---|---:|\n| Cost of goods sold | $147,000 |\n| Inventory on hand (30%) | $63,000 |\n| Accounts payable at December 31 | $222,000 |\n| Foreign currency transaction loss | $12,000 |",
+      "text": "The answer is $147,000. Inventory is recorded at the transaction date rate and stays at that cost. Only the payable moves with the rate.\n\n**$147,000.** This is the answer. Cost is ¥30,000,000 × $0.0070 = $210,000, and 70% was sold: $210,000 × 70% = $147,000.\n\n**$149,100.** This uses the January 15 payment rate: ¥30,000,000 × $0.0071 = $213,000, times 70%. Paying the bill does not change the cost of the goods.\n\n**$155,400.** This uses the year-end rate: ¥30,000,000 × $0.0074 = $222,000, times 70%. That rate applies only to the payable, which is monetary.\n\n**$159,000.** This adds the payable's $12,000 loss to cost of goods sold. The loss is reported separately as a foreign currency loss.",
       "followups": [
         "What gain or loss does Bear report when it pays on January 15?",
         "Would a periodic inventory system change the answer?",
         "How would a lower net realizable value affect the inventory?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-01341.mcq-concept.v1",
+      "id": "MCQ-FAR-01341.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests how a foreign currency payable and the inventory bought with it are measured.\n\nThe idea: when Bear buys inventory on account in yen, two items appear. The inventory is something Bear owns, with a cost fixed when it was bought. The payable is a promise to pay yen, and its dollar amount moves with the rate. Only the promise is exposed.\n\nThe rule: on the transaction date, record both the asset and the payable at the spot rate. After that, the payable is a monetary item, remeasured at each balance sheet date, with the change reported as a transaction gain or loss in net income. The inventory is nonmonetary and stays at its historical dollar cost, so the cost of goods sold drawn from it uses that cost too.\n\nApplied to Bear: the goods and the payable are recorded at ¥30,000,000 × $0.0070 = $210,000. Bear sold 70%, so cost of goods sold is $147,000, and $63,000 stays in inventory. At December 31, the payable rises to ¥30,000,000 × $0.0074 = $222,000, a separate $12,000 transaction loss. That loss does not flow into cost of goods sold or inventory.\n\nThe chapter walks through the same pattern in [A Foreign Currency Payable](/far/special-topics-and-transactions/foreign-currency-issues#a-foreign-currency-payable).",
+      "text": "Buying inventory on account in yen creates two items, measured differently.\n\n- **The inventory** is nonmonetary. Its dollar cost is fixed at the transaction date spot rate, and cost of goods sold uses that cost.\n- **The payable** is monetary. It is remeasured at each balance sheet date, with the change reported as a transaction gain or loss in net income.\n\nSo Bear's $12,000 year-end loss on the payable does not touch cost of goods sold or inventory. See [A Foreign Currency Payable](/far/special-topics-and-transactions/foreign-currency-issues#a-foreign-currency-payable).",
       "followups": [
         "Why does a stronger yen cause a loss on the payable?",
         "What is Bear's gross profit on the goods sold?",
         "Where does the $12,000 loss go in the income statement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-01341.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01341.mcq-explain-choices": 1,
-    "MCQ-FAR-01341.mcq-concept": 1,
+    "MCQ-FAR-01341.mcq-explain-choices": 2,
+    "MCQ-FAR-01341.mcq-concept": 2,
     "MCQ-FAR-01341.mcq-steps": 1
   }
 }

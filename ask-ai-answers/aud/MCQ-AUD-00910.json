@@ -3,33 +3,33 @@
   "hash": "97f63d3f9360",
   "answers": [
     {
-      "id": "MCQ-AUD-00910.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00910.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is in a paragraph immediately after the opinion paragraph. AS 3105 places the reasons for a qualification right next to the opinion, and the opinion points to them with \"as discussed in the following paragraph.\"\n\n**In a paragraph immediately after the opinion paragraph.** This is the answer. In the issuer sample, the opinion reads \"except for the effects of not stating inventories at the lower of cost and net realizable value, as discussed in the following paragraph.\" The next paragraph, still under the heading Opinion on the Financial Statements, describes the departure and quantifies it: inventories, retained earnings net of tax, net income, and earnings per share.\n\n**In a section titled Basis for Qualified Opinion.** That is the nonissuer format under AU-C 705, which renames the first section Qualified Opinion and gives the reasons a section of their own. The issuer report keeps its standard section titles, including Basis for Opinion, which reads the same as in the unqualified report.\n\n**In the critical audit matters section.** A critical audit matter is a matter that involved especially challenging, subjective, or complex auditor judgment. Describing a matter there is never a substitute for a modified opinion, and the reason for a qualification belongs with the opinion itself. The qualified issuer report still has its critical audit matters section, but for its usual purpose.\n\n**In an emphasis paragraph after the Basis for Opinion section.** An emphasis paragraph draws attention to a matter that is appropriately presented in the statements. Bear's inventories are not appropriately presented: GAAP requires the lower of cost and net realizable value. A departure from GAAP calls for a modified opinion with its reasons explained, not an emphasis paragraph.",
+      "text": "The answer is in a paragraph immediately after the opinion paragraph. AS 3105 puts the reasons for a qualification right next to the opinion.\n\n**In a paragraph immediately after the opinion paragraph.** This is the answer. The opinion says \"except for the effects\" of the departure, \"as discussed in the following paragraph.\" That paragraph describes the departure and quantifies its effects.\n\n**In a section titled Basis for Qualified Opinion.** That is the nonissuer format under AU-C 705. An issuer report keeps its standard section titles, including Basis for Opinion.\n\n**In the critical audit matters section.** That section covers matters that took especially challenging, subjective, or complex judgment. It never replaces a modified opinion or the reasons for it.\n\n**In an emphasis paragraph after the Basis for Opinion section.** An emphasis paragraph draws attention to a matter that is properly presented. Bear's inventories are not, because GAAP requires the lower of cost and net realizable value.",
       "followups": [
         "How does the nonissuer qualified report quantify the departure?",
         "Does the issuer qualified report still include critical audit matters?",
         "What does the issuer report's opinion sentence add for a qualification?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00910.mcq-concept.v1",
+      "id": "MCQ-AUD-00910.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests where each set of standards puts the explanation of a qualified opinion. Both require the report to explain why the opinion is qualified, and both describe and quantify a departure from GAAP. They differ in layout.\n\n**Nonissuer (AU-C 705).** The first section is renamed Qualified Opinion, and the reason gets its own section, Basis for Qualified Opinion, which describes the departure and its effects. The usual GAAS paragraph follows in that section, now ending \"our qualified audit opinion.\"\n\n**Issuer (AS 3105).** The report keeps the standard section titles. The opinion sentence adds \"except for the effects of..., as discussed in the following paragraph,\" and a separate paragraph immediately after the opinion paragraph explains and quantifies the departure. The Basis for Opinion and critical audit matters sections then follow unchanged, because a qualified issuer report must include the same basic elements as an unqualified one.\n\n| | Nonissuer | Issuer |\n|---|---|---|\n| First section's heading | Qualified Opinion | Opinion on the Financial Statements |\n| Where the reason goes | Basis for Qualified Opinion section | Paragraph after the opinion paragraph |\n\nApplied to Bear as an issuer, the inventory departure is explained in the paragraph right after the opinion paragraph. A critical audit matter or an emphasis paragraph cannot carry that explanation, because neither is a way to modify an opinion. See [Qualified Opinion: Material Misstatement](/aud/completing-the-audit-and-reporting/sample-audit-reports#qualified-opinion-material-misstatement).",
+      "text": "Both sets of standards require the report to explain why an opinion is qualified. They differ in where the explanation goes.\n\n| | Nonissuer (AU-C 705) | Issuer (AS 3105) |\n|---|---|---|\n| First section's heading | Qualified Opinion | Opinion on the Financial Statements |\n| Where the reason goes | Basis for Qualified Opinion section | Paragraph after the opinion paragraph |\n\nBear is an issuer here, so the inventory departure is explained right after the opinion paragraph. Critical audit matters and emphasis paragraphs cannot do this job, because neither modifies an opinion. See [Qualified Opinion: Material Misstatement](/aud/completing-the-audit-and-reporting/sample-audit-reports#qualified-opinion-material-misstatement).",
       "followups": [
         "Does the issuer report quantify earnings per share effects?",
         "Does the issuer report quantify both years' effects?",
         "Where does an adverse issuer report explain its reason?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00910.mcq-explain-choices": 1,
-    "MCQ-AUD-00910.mcq-concept": 1,
+    "MCQ-AUD-00910.mcq-explain-choices": 2,
+    "MCQ-AUD-00910.mcq-concept": 2,
     "MCQ-AUD-00910.mcq-remember": 1
   }
 }

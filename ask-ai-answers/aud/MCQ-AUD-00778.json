@@ -3,33 +3,33 @@
   "hash": "d0b4c16e54dd",
   "answers": [
     {
-      "id": "MCQ-AUD-00778.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00778.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is examining the invoices charged to legal expense during the year. Legal invoices come from every firm that billed Kodiak, whatever management chose to list, so an invoice from a firm not on the list points to a lawyer who should also receive a letter of audit inquiry.\n\n**Examining the invoices charged to legal expense.** This is the answer. The legal expense account records the firms that actually worked for Kodiak during the year, and the invoice descriptions often name the matters too. When a new firm turns up, the auditor asks management about it and sends that firm a letter.\n\n**Sending letters to the lawyers on management's list.** The letters reach only the lawyers the auditor already knows about. They corroborate the matters those lawyers handle, but they cannot reach a firm left off the list.\n\n**Obtaining management's written representation.** The representation comes from the same management that prepared the list. It supplements the other evidence but is not an independent check on whether the list is complete.\n\n**Reading the litigation note in the draft statements.** Management prepares the note from the same information as the list, so a matter handled by an omitted firm is likely to be missing from the note as well.\n\nThe wrong choices share one flaw: each starts from management's own information, which is exactly what the auditor is trying to test.",
+      "text": "The answer is examining the invoices charged to legal expense during the year. Every firm that billed Kodiak appears there, whatever management listed.\n\n**Examining the invoices charged to legal expense.** This is the answer. Invoices often name the matters too. The auditor asks management about any new firm and sends it a letter.\n\n**Sending letters to the lawyers on management's list.** These cannot reach a firm left off the list.\n\n**Obtaining management's written representation.** It comes from the same management and is not an independent completeness check.\n\n**Reading the litigation note in the draft statements.** Management prepares it from the same information, so an omitted firm's matter is likely missing too.",
       "followups": [
         "What does the auditor do after finding an unlisted firm?",
         "Which procedure finds matters no lawyer has handled?",
         "Why might management leave a law firm off the list?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00778.mcq-concept.v1",
+      "id": "MCQ-AUD-00778.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the auditor checks that management's information about legal matters is complete.\n\nManagement may not volunteer unfavorable legal matters, so the auditor does not rely on management's list alone. It combines several procedures:\n\n- Inquire of management, including in-house counsel, framing the questions broadly.\n- Obtain management's description and evaluation of each matter, with a representation that the list is complete.\n- Read minutes of meetings of the board and its committees.\n- Examine legal expense accounts and lawyers' invoices.\n- Read contracts, loan agreements, and correspondence with regulators and taxing authorities.\n\nThe key to this question is direction. A procedure that starts from management's list, such as sending letters to the listed lawyers or reading management's note, can only confirm what is on it. To find something missing, the auditor needs a source management did not compile. For lawyers, the legal expense account is that source: every firm that worked for Kodiak during the year billed for it, so the invoices name the firms whatever management chose to list, and their descriptions often name the matters.\n\nSo examining the invoices charged to legal expense is the procedure most likely to identify an unlisted firm, which then receives its own letter of audit inquiry. See [Procedures to Detect Litigation](/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#procedures-to-detect-litigation).",
+      "text": "Management may not volunteer unfavorable legal matters, so the auditor does not rely on its list alone. Procedures include inquiring of management and in-house counsel, getting a description and representation, reading board and committee minutes, examining legal expense and invoices, and reading contracts and correspondence.\n\nDirection is key. A procedure starting from management's list can only confirm what is on it. Legal expense is a source management did not compile, so it can reveal a firm missing from Kodiak's list, which then gets its own letter. See [Procedures to Detect Litigation](/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#procedures-to-detect-litigation).",
       "followups": [
         "What do the minutes of board meetings reveal?",
         "Can a bank confirmation reveal contingent liabilities?",
         "How broadly should the auditor frame inquiries of management?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00778.mcq-explain-choices": 1,
-    "MCQ-AUD-00778.mcq-concept": 1,
+    "MCQ-AUD-00778.mcq-explain-choices": 2,
+    "MCQ-AUD-00778.mcq-concept": 2,
     "MCQ-AUD-00778.mcq-remember": 1
   }
 }

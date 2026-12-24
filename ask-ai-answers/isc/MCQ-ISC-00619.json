@@ -3,33 +3,33 @@
   "hash": "1ae130b924a8",
   "answers": [
     {
-      "id": "MCQ-ISC-00619.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00619.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to decline unless Polar grants access to its administrators. Management's agreement to provide unrestricted access to the personnel from whom the service auditor determines it needs evidence is a condition of accepting the engagement.\n\n**Accept and rely on inspection of records in place of inquiry.** Inquiry and observation of the people who run the controls are part of the evidence the service auditor needs. Polar's administrators operate most of the access and change controls, so asking them how the controls work and watching them work cannot be replaced by records. Inspection cannot make up for what the restriction removes.\n\n**Accept and plan to qualify the opinion for the scope limitation.** Access to the personnel the service auditor needs is something management must agree to before the engagement begins. Accepting with a restriction already known, and planning to qualify the opinion, skips that condition.\n\n**Decline unless Polar grants access to its administrators.** This is the answer. Before accepting, the service auditor confirms that management accepts its responsibilities, including providing access to all relevant information and unrestricted access to the personnel from whom the service auditor determines it needs evidence. Polar's CEO offers the first and refuses the second for the very people who run the controls. Honeycomb & Hollow should explain what is missing and decline unless Polar agrees.\n\n**Accept if Polar's assertion discloses the restriction on access.** Disclosing a restriction does not remove it. The condition is management's agreement to provide access, not a description of where access is denied.\n\nThe 1,850 customers waiting for the report add pressure, but they do not change the requirement.",
+      "text": "The answer is to decline unless Polar grants access to its administrators. Unrestricted access to the people from whom the service auditor needs evidence is a condition of acceptance.\n\n**Accept and rely on inspection of records in place of inquiry.** Asking the administrators how controls work and watching them work cannot be replaced by records.\n\n**Accept and plan to qualify the opinion for the scope limitation.** Access must be agreed before the engagement begins. A known restriction cannot be accepted and qualified later.\n\n**Decline unless Polar grants access to its administrators.** This is the answer. The CEO offers records but refuses access to the very people who run the controls.\n\n**Accept if Polar's assertion discloses the restriction on access.** Disclosing the restriction does not remove it, and the condition is that management agrees to give access.",
       "followups": [
         "What other responsibilities must Polar's management accept?",
         "Why isn't inquiry alone enough to test a control?",
         "What if Polar later refuses to give written representations?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00619.mcq-concept.v1",
+      "id": "MCQ-ISC-00619.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the conditions a service auditor confirms before accepting a SOC engagement, in particular management's agreement to provide access to its people.\n\nThe service auditor accepts only if:\n\n- It has the competence and capabilities to perform the engagement, including the IT knowledge the system calls for.\n- The criteria will be suitable and available to the report's users.\n- It expects to have access to sufficient appropriate evidence.\n- The scope and the description will not be so limited that the report is unlikely to be useful.\n- Management acknowledges and accepts its responsibilities, including providing access to all relevant information and unrestricted access to the personnel from whom the service auditor determines it needs evidence.\n\nIf a condition is not met, the service auditor explains what is missing and declines unless management fixes it.\n\nAccess to people matters because a SOC 2® Type 2 opinion covers whether controls operated effectively throughout the period, and the evidence for that comes partly from asking the people who run the controls how they work and watching them work, not only from documents. Polar's system administrators operate most of the access and change controls. The CEO's offer of any records but no access to the administrators fails the last condition, and it undercuts the evidence condition as well. Honeycomb & Hollow should decline unless Polar agrees. See [Accepting the Engagement](/isc/soc-engagements/planning-and-performing-soc-engagements#accepting-the-engagement).",
+      "text": "The service auditor accepts a SOC engagement only if:\n\n- It has the needed competence, including IT knowledge.\n- The criteria will be suitable and available to users.\n- It expects sufficient appropriate evidence.\n- The scope is not so limited that the report is unlikely to be useful.\n- Management accepts its responsibilities, including unrestricted access to needed personnel.\n\nOtherwise it declines unless management fixes the gap. Effectiveness evidence partly comes from asking and watching the people who run controls, which Polar refuses. See [Accepting the Engagement](/isc/soc-engagements/planning-and-performing-soc-engagements#accepting-the-engagement).",
       "followups": [
         "Who decides which personnel the service auditor needs?",
         "Must the service auditor test controls for the whole period?",
         "How does a refused assertion differ from refused access?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00619.mcq-explain-choices": 1,
-    "MCQ-ISC-00619.mcq-concept": 1,
+    "MCQ-ISC-00619.mcq-explain-choices": 2,
+    "MCQ-ISC-00619.mcq-concept": 2,
     "MCQ-ISC-00619.mcq-remember": 1
   }
 }

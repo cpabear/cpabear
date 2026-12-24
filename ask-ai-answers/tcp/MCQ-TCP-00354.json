@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00354.mcq-concept.v1",
+      "id": "MCQ-TCP-00354.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the election to close the books when a shareholder sells his entire interest, and how the allocation sets the seller's basis.\n\nBy default, an S corporation allocates income per share, per day, which spreads the year's income evenly. When the seller's entire interest ends, the corporation and all affected shareholders, here Taylor and Jamie, can instead elect to close the books as of the sale date and allocate actual results to each period. That matters when income is uneven, as it is here: Bear Co. earned only $100,000 of its $730,000 through April 30.\n\nEither way, the income allocated to the shares sold adjusts their basis immediately before the sale, along with any distributions received on them earlier in the year.\n\n| Taylor | Per-day method | Books closed |\n|---|---:|---:|\n| Income allocated | $96,000 | $40,000 |\n| Basis: $100,000 + income - $12,000 | $184,000 | $128,000 |\n| Gain on the $250,000 sale | $66,000 | $122,000 |\n\nEvery dollar of income allocated to Taylor raises his basis and lowers his gain by a dollar, so his total is the same either way: $96,000 + $66,000 = $162,000, and $40,000 + $122,000 = $162,000. What changes is the mix of ordinary income and capital gain.\n\nThey elected to close the books, so the answer is $122,000. See [Allocating Income After a Shareholder Sells](/tcp/entity-tax-compliance/s-corporations#allocating-income-after-a-shareholder-sells).",
+      "text": "By default, an S corporation allocates income per share, per day, which spreads the year's income evenly. When a shareholder's entire interest ends, the corporation and the affected shareholders (here Taylor and Jamie) can elect to close the books instead. Actual results are then allocated to each period, which matters when income is uneven.\n\nEither way, the income allocated to the shares raises their basis just before the sale, and earlier distributions lower it.\n\nBear Co. earned only $100,000 of its $730,000 through April 30, so closing the books gives Taylor less income and a lower basis, hence a larger gain. The total of ordinary income and gain is unchanged; only the mix differs. See [Allocating Income After a Shareholder Sells](/tcp/entity-tax-compliance/s-corporations#allocating-income-after-a-shareholder-sells).",
       "followups": [
         "Could Taylor close the books if he sold only half?",
         "How is Jamie's share of the year figured?",
         "What if the distribution had been paid after the sale?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00354.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00354.mcq-explain-choices": 1,
-    "MCQ-TCP-00354.mcq-concept": 1,
+    "MCQ-TCP-00354.mcq-concept": 2,
     "MCQ-TCP-00354.mcq-steps": 1
   }
 }

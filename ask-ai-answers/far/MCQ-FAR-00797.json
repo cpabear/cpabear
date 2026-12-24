@@ -15,21 +15,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00797.mcq-concept.v1",
+      "id": "MCQ-FAR-00797.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the fund statements and the government-wide statements line up. The two sets of statements group a government's funds differently:\n\n| Fund | Fund statements | Government-wide statements |\n|---|---|---|\n| Governmental funds | Governmental fund statements | Governmental activities |\n| Enterprise funds | Proprietary fund statements | Business-type activities |\n| Internal service funds | Proprietary fund statements | Generally governmental activities |\n| Fiduciary funds | Fiduciary fund statements | Excluded |\n\nInternal service funds are the one category that changes sides. In the fund statements they are proprietary funds, reported beside the enterprise funds, because they charge for goods and services and keep business-style books on the economic resources focus and the accrual basis. In the government-wide statements, which show the government as a whole, what matters is whom the fund serves. An internal service fund exists to supply the government's own departments, and those departments are mostly governmental activities, so its assets and liabilities are generally folded into governmental activities. Only one that mainly serves enterprise funds goes to business-type activities.\n\nBear City's warehouse buys supplies in bulk and sells them at cost to the police, fire, and parks departments. All three are governmental activities, so the warehouse's assets and liabilities are reported in governmental activities in the statement of net position. See [Government-Wide and Fund Financial Statements](/far/specialized-reporting/governmental-accounting#government-wide-and-fund-financial-statements).",
+      "text": "The two sets of statements group funds differently:\n\n| Fund | Fund statements | Government-wide statements |\n|---|---|---|\n| Governmental funds | Governmental fund statements | Governmental activities |\n| Enterprise funds | Proprietary fund statements | Business-type activities |\n| Internal service funds | Proprietary fund statements | Generally governmental activities |\n| Fiduciary funds | Fiduciary fund statements | Excluded |\n\nInternal service funds change sides. In fund statements they are proprietary, but government-wide, what matters is whom they serve. This warehouse serves governmental departments. See [Government-Wide and Fund Financial Statements](/far/specialized-reporting/governmental-accounting#government-wide-and-fund-financial-statements).",
       "followups": [
         "What if the warehouse sold mostly to other towns?",
         "Why are fiduciary funds left out of the government-wide statements?",
         "How do internal service funds differ from enterprise funds?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-FAR-00797.mcq-explain-choices": 1,
-    "MCQ-FAR-00797.mcq-concept": 1,
+    "MCQ-FAR-00797.mcq-concept": 2,
     "MCQ-FAR-00797.mcq-remember": 1
   }
 }

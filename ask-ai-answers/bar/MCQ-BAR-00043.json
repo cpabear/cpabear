@@ -3,33 +3,33 @@
   "hash": "e92c38fb76b4",
   "answers": [
     {
-      "id": "MCQ-BAR-00043.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00043.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that labor productivity rose, but purchased doors replaced some of the labor. Labor productivity is a partial measure, so it captures the hours saved but not the cost of the doors that saved them.\n\n**Labor productivity rose, but purchased doors replaced some of the labor.** This is the answer. Output per labor hour rose from 24,000 ÷ 12,000 = 2.0 cabinets to 24,000 ÷ 9,600 = 2.5 cabinets, a 25% increase. But the plant now buys doors its employees used to build. Part or all of the gain comes from substituting a purchased input for labor, not from working faster.\n\n**Labor productivity fell, because each cabinet now needs a purchased part.** Labor productivity divides output by labor hours. Output was unchanged and hours fell, so the measure rose. A purchased part does not enter the formula at all.\n\n**The plant became 25% more efficient in using all of its inputs.** This reads a partial measure as if it covered every input. The 25% is output per labor hour only. Panda now pays a supplier for doors, a cost that labor productivity ignores, so the plant may be no more efficient overall.\n\n**Total factor productivity must have risen by the same 25%.** Total factor productivity counts every input, including the purchased doors, at their prices. Whether it rose depends on what the doors cost compared with the labor and materials they replaced. It could rise by more or less than 25%, or even fall.\n\nThe unchanged defect rate is there to distract. Quality did not change, but that says nothing about which inputs produced the gain in labor productivity.",
+      "text": "The answer is that labor productivity rose, but purchased doors replaced some of the labor. Labor productivity counts only labor hours.\n\n**Labor productivity rose, but purchased doors replaced some of the labor.** This is the answer. Cabinets per hour rose from 2.0 to 2.5, partly because a supplier now does work employees used to do.\n\n**Labor productivity fell, because each cabinet now needs a purchased part.** Output was unchanged and hours fell, so it rose. Purchased parts are not in the measure.\n\n**The plant became 25% more efficient in using all of its inputs.** The 25% covers labor only. It ignores what the doors cost.\n\n**Total factor productivity must have risen by the same 25%.** That depends on the cost of the doors. It could even have fallen.",
       "followups": [
         "How would Panda compute total factor productivity here?",
         "What if the doors cost more than the labor saved?",
         "Why are partial productivity measures still useful?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00043.mcq-concept.v1",
+      "id": "MCQ-BAR-00043.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the difference between partial and total factor productivity.\n\n**Partial productivity** divides output by a single input. Labor productivity, output per labor hour, is the common one. It is easy to compute and to benchmark, but it can mislead when one input replaces another: a plant that starts buying a part it used to make needs fewer hours for the same output, so labor productivity rises even if the total cost of its inputs does not fall.\n\n**Total factor productivity** looks at all the inputs together. Because inputs come in different units, it adds them up at their prices and divides output by the cost of all inputs used, with both periods' inputs measured at the same prices so the change reflects quantities used rather than price changes.\n\n| Measure | Inputs it counts | Panda's result |\n|---|---|---|\n| Labor productivity | Labor hours only | Up 25%, from 2.0 to 2.5 cabinets per hour |\n| Total factor productivity | All inputs at the same prices, including the purchased doors | Unknown without the cost of the doors |\n\nPanda's 25% gain in labor productivity is exactly the case the chapter warns about: the doors moved work from Panda's employees to a supplier. To know whether the plant is more efficient overall, Panda needs total factor productivity. That is why the best-supported conclusion is that labor productivity rose, but purchased doors replaced some of the labor. See [Partial and Total Factor Productivity](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#partial-and-total-factor-productivity).",
+      "text": "**Partial productivity** divides output by one input. Labor productivity is output per labor hour. It can mislead when one input replaces another: buying a part you used to make saves hours, even if total cost does not fall.\n\n**Total factor productivity** divides output by the cost of all inputs, pricing both periods' inputs at the same prices.\n\nPanda's labor productivity rose 25%, but without the cost of the doors, you cannot tell whether the plant is more efficient overall.\n\nSee [Partial and Total Factor Productivity](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#partial-and-total-factor-productivity).",
       "followups": [
         "Why measure both years at the same prices?",
         "Would a new machine distort labor productivity the same way?",
         "Is labor productivity ever measured in revenue?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00043.mcq-explain-choices": 1,
-    "MCQ-BAR-00043.mcq-concept": 1,
+    "MCQ-BAR-00043.mcq-explain-choices": 2,
+    "MCQ-BAR-00043.mcq-concept": 2,
     "MCQ-BAR-00043.mcq-remember": 1
   }
 }

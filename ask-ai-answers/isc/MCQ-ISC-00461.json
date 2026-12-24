@@ -3,33 +3,33 @@
   "hash": "04c1374276b6",
   "answers": [
     {
-      "id": "MCQ-ISC-00461.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00461.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is covert channel. The engineer hid the design files in the timing between ordinary network messages, a path not meant for communication, in violation of security policy.\n\n**Mobile code.** Mobile code is code downloaded from a remote source and run on a user's device, such as scripts in a web page or email. The engineer wrote and ran his own program to send data out; nothing was downloaded and run on anyone's device.\n\n**Race condition.** A race condition exploits the gap between when a system checks a condition and when it acts on it. Timing matters in this attack, but only as the carrier for the data. Nothing here involves a check and an action racing each other.\n\n**Return-oriented programming.** ROP chains together short pieces of code already in a program's memory to get around defenses that block injected code. Nothing here involves running code inside another program's memory.\n\n**Covert channel.** This is the answer. A covert channel moves information through a path not intended for communication, such as timing patterns. Each message the workstation sent was ordinary; the data was in the gaps between them. So the transfer did not look like a transfer at all.\n\nThe data loss prevention tool shows why covert channels are dangerous: it inspects email attachments and file uploads, and this channel used neither, so the tool saw nothing. Undetected data exfiltration, often by insiders like this engineer, is the typical impact.",
+      "text": "The answer is covert channel. The engineer hid files in the timing between ordinary messages, a path not meant for communication.\n\n**Mobile code.** This is code downloaded from a remote source and run on a user's device. Nothing was downloaded and run; the engineer ran his own program.\n\n**Race condition.** This exploits the gap between a system's check and its action. Here timing only carried data.\n\n**Return-oriented programming.** This chains code already in a program's memory to get around defenses. No memory attack occurred.\n\n**Covert channel.** This is the answer. It moves information through a path not intended for it, such as timing. The messages looked ordinary.",
       "followups": [
         "What kind of threat agent is the departing engineer?",
         "Why didn't the data loss prevention tool catch this?",
         "What is mobile code, and why is it risky?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00461.mcq-concept.v1",
+      "id": "MCQ-ISC-00461.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the covert channel, one of the cyber-attack techniques the blueprint lists.\n\nIn plain English, a covert channel is a hiding place for data that nobody thinks of as a place for data. Normal channels, such as email, file transfers, and uploads, are meant to carry information, so they are where monitoring tools look. A covert channel uses something that is not meant to carry information at all, such as the timing of ordinary messages, and encodes data in it in violation of security policy. The messages themselves look normal; the information is in the pattern.\n\nThe chapter's techniques table gives its typical impact as undetected data exfiltration, and the reason is plain: tools that inspect content find nothing, because the content is ordinary.\n\nIt helps to keep the timing-related techniques apart:\n\n| Technique | Role of timing |\n|---|---|\n| Covert channel | Timing is the carrier: data is encoded in it |\n| Race condition | Timing is the gap: requests race between a check and an action |\n\nThe Grizzly engineer wrote a program that hid design files in the timing between the ordinary network messages his workstation sent all day. The data loss prevention tool inspects email attachments and file uploads, so it had nothing to see, and the files reached a server he controls. Nothing was downloaded and run (mobile code), nothing raced a check (race condition), and no code in memory was chained (return-oriented programming). Moving information through a path not meant for communication is a covert channel. See [Cyber-Attack Techniques](/isc/security/threats-and-attacks#cyber-attack-techniques).",
+      "text": "A covert channel hides data where no one expects data. Email and uploads are meant to carry information, so tools watch them. A covert channel uses something not meant to carry it, such as the timing of messages, against security policy.\n\nThe typical impact is undetected data exfiltration. Here the data loss prevention tool inspected only attachments and uploads, so it saw nothing.\n\nDo not confuse it with a race condition, where timing is a gap between a check and an action rather than a carrier.\n\nSee [Cyber-Attack Techniques](/isc/security/threats-and-attacks#cyber-attack-techniques).",
       "followups": [
         "What does return-oriented programming get around?",
         "How does a buffer overflow work?",
         "Is this engineer an internal or external threat?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00461.mcq-explain-choices": 1,
-    "MCQ-ISC-00461.mcq-concept": 1,
+    "MCQ-ISC-00461.mcq-explain-choices": 2,
+    "MCQ-ISC-00461.mcq-concept": 2,
     "MCQ-ISC-00461.mcq-remember": 1
   }
 }

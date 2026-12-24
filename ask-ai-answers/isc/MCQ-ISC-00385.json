@@ -3,16 +3,16 @@
   "hash": "8cd2bcbbe4f4",
   "answers": [
     {
-      "id": "MCQ-ISC-00385.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00385.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Identify; Respond. CSF 2.0 gathers improvement into one Category under Identify, and disconnecting the infected servers to stop the spread is incident mitigation, a Respond activity.\n\n**Govern; Respond.** The second half is right. But the review's improvements are not strategy, policy, or oversight. CSF 2.0 places the Improvement Category in Identify, where improvements to risk management processes, procedures, and activities are identified across all six Functions. Assigning an owner and a deadline to each change does not make it governance.\n\n**Identify; Respond.** This is the answer. The lessons-learned review identifies improvements to asset tracking, access, and incident handling, which is the Improvement Category in Identify, alongside asset management and risk assessment. Disconnecting the servers contains the ransomware so it cannot spread, which is incident mitigation under Respond.\n\n**Identify; Recover.** The first half is right, but containment is not recovery. Recover covers executing the recovery plan and communicating during recovery, such as Bear's restore from backups. Cutting the servers off the network happens while the incident is being handled, which is Respond.\n\n**Respond; Respond.** Containment is Respond, but improvement is not. This choice reflects CSF 1.1, which listed improvements separately under Respond and under Recover. CSF 2.0 moved them into a single Category in Identify, which suits Bear's review: its lessons reach well beyond incident handling, into asset tracking and access control.\n\nThe restore from backups is in the stem to tempt a candidate toward Recover. It is a Recover activity, but the question asks about the disconnection.",
+      "text": "The answer is Identify; Respond. Improvement is a Category under Identify, and disconnecting infected servers is incident mitigation under Respond.\n\n**Govern; Respond.** The second half is right, but the review's improvements are not strategy, policy, or oversight.\n\n**Identify; Respond.** This is the answer. The review's changes belong to the Improvement Category, and disconnecting the servers contains the ransomware.\n\n**Identify; Recover.** Containment is not recovery. Recover covers carrying out the recovery plan, such as restoring from backups.\n\n**Respond; Respond.** Containment is Respond, but CSF 2.0 moved improvements out of Respond and Recover into Identify.",
       "followups": [
         "Where do improvements come from besides lessons learned?",
         "What Categories make up the Respond Function?",
         "What would the restore from backups fall under?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-ISC-00385.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-ISC-00385.mcq-explain-choices": 1,
+    "MCQ-ISC-00385.mcq-explain-choices": 2,
     "MCQ-ISC-00385.mcq-concept": 1,
     "MCQ-ISC-00385.mcq-remember": 1
   }

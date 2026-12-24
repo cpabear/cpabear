@@ -3,33 +3,33 @@
   "hash": "06f9792a9ac3",
   "answers": [
     {
-      "id": "MCQ-ISC-00292.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00292.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the callback and the credit report, activating after both are done. A gateway marked O is inclusive: it takes every path whose condition is true, and the matching inclusive merge waits for every path that was started.\n\n**All three activities, activating after all three are done.** This reads the O as a parallel gateway, marked +, which takes every path with no conditions. An inclusive gateway checks each condition. The vendor is domestic, so \"Foreign vendor\" is false and the tax forms review never starts.\n\n**The callback and credit report, activating after both are done.** This is the answer. Two of the three conditions are true: the vendor supplied a bank account, and its expected annual spend of $250,000 is over $100,000. So Panda calls back to verify the bank account and obtains a credit report. The inclusive merge waits for both paths that were started before \"Activate vendor\" can begin.\n\n**The callback and credit report, activating after either is done.** The split is read correctly, but the merge is not. Passing each arrival straight through is how an exclusive merge behaves. An inclusive merge waits until every path that was started has arrived, so activating after only one would let the vendor go live before one of Panda's own checks is finished.\n\n**Only the callback to verify the bank account.** This reads the O as an exclusive gateway, marked X, which takes exactly one path. An inclusive gateway takes every path whose condition is true, one or more, so the credit report runs too.",
+      "text": "The answer is the callback and the credit report, activating after both are done. A gateway marked O is **inclusive**: it takes every path whose condition is true, and its merge waits for all of them.\n\n**All three activities, activating after all three are done.** This reads O as parallel (+). The vendor is domestic, so no tax forms review starts.\n\n**The callback and credit report, activating after both are done.** This is the answer. A bank account was supplied, and spend of $250,000 exceeds $100,000.\n\n**The callback and credit report, activating after either is done.** An exclusive merge would do that. An inclusive merge waits for both.\n\n**Only the callback to verify the bank account.** This reads O as exclusive (X), which takes one path. O takes every true path.",
       "followups": [
         "What if the vendor were foreign with no bank account?",
         "How would a + gateway change this process?",
         "Why does the merge type matter for controls?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00292.mcq-concept.v1",
+      "id": "MCQ-ISC-00292.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the three BPMN gateway types and how each splits and merges the flow.\n\nThe idea: a gateway's diamond carries a marker, and the marker says how many paths the flow takes and what the merge waits for.\n\n| Gateway | Marker | When the flow splits | When flows merge |\n|---|---|---|---|\n| Exclusive | X (or none) | Exactly one path, chosen by its condition | Each arriving flow passes straight through |\n| Parallel | + | Every path, with no conditions | Waits until every incoming path arrives |\n| Inclusive | O | Every path whose condition is true, one or more | Waits for every path that was started |\n\nApplied to Panda's vendor setup, the split is marked O, so each condition is tested:\n\n- Foreign vendor: false, so no tax forms review.\n- Bank account supplied: true, so a callback to verify the bank account.\n- Expected annual spend over $100,000: true, since $250,000 is over the line, so a credit report.\n\nThe merge is also marked O, so it waits for both paths that were started. Panda performs the callback and the credit report and activates the vendor only when both are done.\n\nReading the gateway right is reading the controls right. An exclusive gateway would mean one check per vendor, and a parallel one would send every vendor through all three. See [Gateway Types](/isc/data-management/business-process-models#gateway-types).",
+      "text": "A gateway's marker says how many paths the flow takes and what the merge waits for:\n\n| Gateway | Marker | When the flow splits | When flows merge |\n|---|---|---|---|\n| Exclusive | X (or none) | Exactly one path, chosen by its condition | Each arriving flow passes straight through |\n| Parallel | + | Every path, with no conditions | Waits until every incoming path arrives |\n| Inclusive | O | Every path whose condition is true, one or more | Waits for every path that was started |\n\nPanda's split is marked O. \"Foreign vendor\" is false, while the bank account and spend conditions are true. So it performs the callback and credit report, and the O merge waits for both before \"Activate vendor.\" See [Gateway Types](/isc/data-management/business-process-models#gateway-types).",
       "followups": [
         "What does a parallel merge wait for?",
         "How does a parallel split affect total elapsed time?",
         "Why can mistaking an X for a + misread the controls?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00292.mcq-explain-choices": 1,
-    "MCQ-ISC-00292.mcq-concept": 1,
+    "MCQ-ISC-00292.mcq-explain-choices": 2,
+    "MCQ-ISC-00292.mcq-concept": 2,
     "MCQ-ISC-00292.mcq-remember": 1
   }
 }

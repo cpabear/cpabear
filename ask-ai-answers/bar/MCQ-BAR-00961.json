@@ -3,33 +3,33 @@
   "hash": "8d77d0c453f5",
   "answers": [
     {
-      "id": "MCQ-BAR-00961.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00961.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Apply limited procedures, such as inquiries, and express no opinion.\" MD&A is required supplementary information (RSI): GASB requires it, but it is not part of the basic financial statements, so the auditor's opinion does not cover it.\n\n**Audit it as part of the basic financial statements covered by the opinion.** MD&A sits outside the basic financial statements. The opinion covers the government-wide statements, the fund statements, and the notes, not MD&A.\n\n**Express an opinion on it in relation to the basic statements as a whole.** An \"in relation to\" opinion is for supplementary information, such as the combining statements for nonmajor funds in Grizzly County's report. MD&A is RSI, and no opinion is expressed on RSI.\n\n**Read it only to identify material inconsistencies with the statements.** That is the auditor's responsibility for other information, such as the letter of transmittal. RSI gets more than a reading: the auditor also makes inquiries and compares it with the statements.\n\n**Apply limited procedures, such as inquiries, and express no opinion.** This is the answer. Honeycomb & Hollow LLP inquires of management about the methods used to prepare MD&A; compares it for consistency with management's answers, the basic financial statements, and other knowledge obtained in the audit; and obtains written representations. The auditor's report describes these procedures in a separate section on RSI and expresses no opinion on MD&A.\n\nThe stem lists three items besides the basic statements for a reason: MD&A, the letter of transmittal, and the combining statements each get a different level of auditor involvement.",
+      "text": "The answer is \"Apply limited procedures, such as inquiries, and express no opinion.\" MD&A is required supplementary information (RSI), outside the basic financial statements.\n\n**Audit it as part of the basic financial statements covered by the opinion.** This assumes required means audited. The opinion covers only the statements and notes.\n\n**Express an opinion on it in relation to the basic statements as a whole.** That level applies to supplementary information, such as combining statements.\n\n**Read it only to identify material inconsistencies with the statements.** That is for other information, such as the transmittal letter. RSI gets more work.\n\n**Apply limited procedures, such as inquiries, and express no opinion.** This is the answer. The auditor also compares MD&A with the statements and gets written representations.",
       "followups": [
         "What if the county left MD&A out entirely?",
         "Which other items in the report are RSI?",
         "Why isn't the letter of transmittal RSI?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00961.mcq-concept.v1",
+      "id": "MCQ-BAR-00961.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what kind of information MD&A is, and what that means for the audit.\n\nThe idea: an annual comprehensive financial report holds several kinds of information, and the auditor's work on each depends on its kind. The basic financial statements get an opinion. Everything else gets less, in steps.\n\nThe rule: MD&A is required supplementary information. GASB requires it, but it is not part of the basic financial statements. The auditor applies limited procedures to RSI (inquiries of management about how it was prepared, comparison with the basic statements and with what the audit found, and written representations) and does not express an opinion on it.\n\n| Item in Grizzly County's report | Kind of information | Auditor's work |\n|---|---|---|\n| Government-wide and fund statements, with notes | Basic financial statements | Audit and opinion |\n| Combining statements for nonmajor funds | Supplementary information | May report \"in relation to\" the basic statements as a whole |\n| MD&A | Required supplementary information | Limited procedures, no opinion |\n| Letter of transmittal | Other information | Read for material inconsistencies |\n\nMD&A falls in the third row, so the answer is to apply limited procedures, such as inquiries, and express no opinion. See [Purpose and Nature of MD&A](/bar/governmental-financial-statements/managements-discussion-and-analysis#purpose-and-nature-of-mda).",
+      "text": "MD&A is **required supplementary information**: GASB requires it, but it is not part of the basic financial statements. The auditor's work depends on the kind of information.\n\n| Item | Kind | Auditor's work |\n|---|---|---|\n| Statements and notes | Basic | Audit and opinion |\n| Combining statements | Supplementary | May report \"in relation to\" |\n| MD&A | RSI | Limited procedures, no opinion |\n| Transmittal letter | Other information | Read for inconsistencies |\n\nSee [Purpose and Nature of MD&A](/bar/governmental-financial-statements/managements-discussion-and-analysis#purpose-and-nature-of-mda).",
       "followups": [
         "Where does MD&A sit in the annual report?",
         "Who is responsible for preparing MD&A?",
         "Does a problem with MD&A change the audit opinion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00961.mcq-explain-choices": 1,
-    "MCQ-BAR-00961.mcq-concept": 1,
+    "MCQ-BAR-00961.mcq-explain-choices": 2,
+    "MCQ-BAR-00961.mcq-concept": 2,
     "MCQ-BAR-00961.mcq-remember": 1
   }
 }

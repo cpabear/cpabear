@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00616.mcq-concept.v1",
+      "id": "MCQ-BAR-00616.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests full goodwill: how goodwill is shared between the parent and the noncontrolling interest.\n\nThe idea: Polar controls Kodiak with 75%, so it records 100% of Kodiak's identifiable assets and liabilities and records the 25% it does not own as a noncontrolling interest in equity. U.S. GAAP measures that NCI at its acquisition-date fair value, usually from the market price of the shares Polar did not buy. Because the NCI comes in at fair value rather than at its share of the net assets, part of the goodwill belongs to it. This is often called full goodwill.\n\nThe rule: each party's goodwill is its own fair value less its share of the identifiable net assets.\n\n| | Polar (75%) | NCI (25%) | Total |\n|---|---:|---:|---:|\n| Fair value | $1,200,000 | $350,000 | $1,550,000 |\n| Share of $1,240,000 net assets | (930,000) | (310,000) | (1,240,000) |\n| Goodwill | $270,000 | $40,000 | $310,000 |\n\nWhy not 75% and 25%? Polar paid $16 a share, which includes a premium for control, while the noncontrolling shares trade at $14. The premium is Polar's alone, so Polar's portion of goodwill is larger than its ownership share. See [Noncontrolling Interest](/bar/technical-accounting-combinations-and-reporting/business-combinations#noncontrolling-interest).",
+      "text": "Polar controls Kodiak, so it records 100% of the net assets and shows the other 25% as a noncontrolling interest at fair value. Part of goodwill therefore belongs to the NCI (full goodwill).\n\nEach party's goodwill is its own fair value less its share of net assets:\n\n| | Polar (75%) | NCI (25%) | Total |\n|---|---:|---:|---:|\n| Fair value | $1,200,000 | $350,000 | $1,550,000 |\n| Share of $1,240,000 net assets | (930,000) | (310,000) | (1,240,000) |\n| Goodwill | $270,000 | $40,000 | $310,000 |\n\nPolar's $16 price includes a control premium, so its goodwill share exceeds its 75% ownership.\n\nSee [Noncontrolling Interest](/bar/technical-accounting-combinations-and-reporting/business-combinations#noncontrolling-interest).",
       "followups": [
         "How would IFRS's proportionate method change goodwill?",
         "Why might NCI shares be worth less per share?",
         "What entry records this acquisition?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00616.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00616.mcq-explain-choices": 1,
-    "MCQ-BAR-00616.mcq-concept": 1,
+    "MCQ-BAR-00616.mcq-concept": 2,
     "MCQ-BAR-00616.mcq-steps": 1
   }
 }

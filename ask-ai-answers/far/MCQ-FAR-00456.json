@@ -3,33 +3,33 @@
   "hash": "0f6f2c6d92f6",
   "answers": [
     {
-      "id": "MCQ-FAR-00456.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00456.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Preferred stock that Panda must redeem for cash on June 30, Year 6.\" Preferred stock becomes a liability only when the issuer is unconditionally obligated to redeem it by transferring assets on a specified or determinable date, or on an event certain to occur.\n\n**Preferred stock that Panda must redeem for cash on June 30, Year 6.** This is the answer. Mandatorily redeemable preferred stock leaves Panda no choice: it must pay cash on a fixed date. Under ASC 480 that makes it a liability, and the dividends on it are reported as interest expense.\n\n**Preferred stock that Panda may call at its option at $105 a share.** A call feature gives Panda the right to redeem the shares, not a duty. Panda may never call them, so redemption is not certain and the stock stays in equity. The $105 call price matters for other purposes, such as book value per share, but not for classification.\n\n**Preferred stock that holders may convert into common stock at any time.** Conversion would settle the stock in Panda's own shares, not in cash, and the holders may never convert. Nothing obligates Panda to give up assets, so the stock stays in equity.\n\n**Two years of undeclared dividends on its cumulative preferred stock.** Dividends in arrears accumulate, but they are not a liability until the board declares them. Panda discloses them in the notes.\n\nThe test running through all four: a liability is an obligation to transfer assets that Panda cannot avoid. Only the fixed redemption date creates one.",
+      "text": "The answer is \"Preferred stock that Panda must redeem for cash on June 30, Year 6.\" Preferred stock is a liability when the issuer must redeem it by transferring assets on a set date or on an event certain to occur.\n\n**Preferred stock that Panda must redeem for cash on June 30, Year 6.** This is the answer. Panda has no choice, and the dividends are interest expense.\n\n**Preferred stock that Panda may call at its option at $105 a share.** A call gives Panda a right to redeem, not a duty, so it stays in equity.\n\n**Preferred stock that holders may convert into common stock at any time.** Conversion is settled in shares, if it happens at all. No assets are owed.\n\n**Two years of undeclared dividends on its cumulative preferred stock.** These are not owed until declared. They are disclosed in the notes.",
       "followups": [
         "How are dividends on mandatorily redeemable stock reported?",
         "What if holders could demand redemption at their option?",
         "When do dividends in arrears become a liability?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00456.mcq-concept.v1",
+      "id": "MCQ-FAR-00456.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests where the line falls between preferred stock that is equity and preferred stock that is really debt.\n\nIn plain English, equity is an ownership claim the company is never forced to pay off, while a liability is an obligation it cannot avoid. Most preferred stock is equity, because the board decides whether to pay dividends and the company decides whether to redeem. One feature changes that.\n\nThe rule: under ASC 480, **mandatorily redeemable** preferred stock, which the issuer must redeem by transferring assets on a specified or determinable date or on an event certain to occur, is a **liability**, and its dividends are **interest expense**. Callable and convertible preferred stock remain equity, because redemption or conversion is not certain.\n\n| Item | Must Panda give up assets? | Report as |\n|---|---|---|\n| Must redeem for cash on June 30, Year 6 | Yes, on a fixed date | Liability |\n| Callable at Panda's option at $105 | Only if Panda chooses | Equity |\n| Convertible at the holders' option | No; settled in shares, if ever | Equity |\n| Undeclared cumulative dividends | Not until declared | Note disclosure |\n\nSo only the stock with the fixed redemption date is a liability. Dividends in arrears are a separate trap: they are owed to preferred stockholders before any common dividend, but no obligation exists until the board declares a dividend. See [Preferred Stock](/far/equity/stockholders-equity#preferred-stock).",
+      "text": "A liability is an obligation the company cannot avoid. Equity is a claim it is never forced to pay off. Most preferred stock is equity.\n\n**Mandatorily redeemable** preferred stock is the exception. The issuer must redeem it by transferring assets on a specified or determinable date, or on an event certain to occur. It is a **liability**, and its dividends are **interest expense**.\n\nCallable and convertible stock stay in equity, because redemption or conversion is not certain. Dividends in arrears are not owed until declared. See [Preferred Stock](/far/equity/stockholders-equity#preferred-stock).",
       "followups": [
         "How does an SEC registrant present puttable preferred stock?",
         "How are dividends in arrears disclosed?",
         "Why does settling in shares keep convertible stock in equity?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-00456.mcq-explain-choices": 1,
-    "MCQ-FAR-00456.mcq-concept": 1,
+    "MCQ-FAR-00456.mcq-explain-choices": 2,
+    "MCQ-FAR-00456.mcq-concept": 2,
     "MCQ-FAR-00456.mcq-remember": 1
   }
 }

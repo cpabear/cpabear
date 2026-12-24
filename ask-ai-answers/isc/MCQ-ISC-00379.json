@@ -3,33 +3,33 @@
   "hash": "02127bc6b77b",
   "answers": [
     {
-      "id": "MCQ-ISC-00379.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00379.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is yes, because it transmits account data for merchants. PCI DSS applies to every entity that stores, processes, or transmits account data, and passing card numbers from checkout pages to acquiring banks is transmitting them.\n\n**Yes, because it transmits account data for merchants.** This is the answer. Cub receives card numbers from merchants' checkout pages and passes them to the merchants' acquiring banks for authorization. That is transmitting account data, one of the three activities that bring an entity within PCI DSS. Because Cub does it for other businesses, it must comply as a service provider.\n\n**No, because it never stores account data.** Storage is only one of three activities, and they are joined by \"or\": an entity that stores, processes, **or** transmits account data is in scope. Transmitting alone is enough.\n\n**No, because it does not accept cards for its own sales.** PCI DSS reaches more than merchants. It applies to processors, acquirers, issuers, and service providers too, which is to say anyone handling account data, whether for its own sales or for others'.\n\n**No, because its merchants are responsible for the card data.** Merchants do remain responsible for their own compliance, and they must manage Cub as a third-party service provider. But that does not lift Cub's own obligation. A service provider that handles account data for others must meet PCI DSS too.\n\nThat Cub sells nothing to cardholders is the detail meant to mislead: it shows that Cub is not a merchant, not that Cub is outside PCI DSS.",
+      "text": "The answer is yes, because it transmits account data for merchants. PCI DSS applies to every entity that stores, processes, or transmits account data.\n\n**Yes, because it transmits account data for merchants.** This is the answer. Passing card numbers from checkout pages to acquiring banks is transmitting them. Doing it for other businesses makes Cub a service provider.\n\n**No, because it never stores account data.** Storage is only one of the three activities, and they are joined by \"or\". Transmitting alone is enough.\n\n**No, because it does not accept cards for its own sales.** PCI DSS reaches more than merchants, including processors, acquirers, issuers, and service providers.\n\n**No, because its merchants are responsible for the card data.** Merchants remain responsible and must manage Cub as a third-party service provider. That does not lift Cub's own obligation.",
       "followups": [
         "What must Cub's merchants do to manage it?",
         "How can Cub show its compliance to merchants?",
         "Are systems connected to Cub's gateway in scope too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00379.mcq-concept.v1",
+      "id": "MCQ-ISC-00379.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests who PCI DSS applies to.\n\nThe idea: card data is only as safe as the weakest party that touches it. A merchant can protect its own systems perfectly and still lose its customers' card numbers if the gateway in the middle is careless. So PCI DSS does not stop at merchants; it follows the card data wherever it goes.\n\nThe rule: PCI DSS applies to every entity that stores, processes, or transmits account data, including:\n\n- merchants, which accept cards for their own goods or services;\n- processors and acquirers, which handle and settle card payments;\n- issuers, which issue the cards; and\n- service providers, which store, process, or transmit account data for other businesses,\n\nand to any system that could affect the security of that data.\n\nEach of the three activities is enough on its own. An entity that only transmits account data, and never stores it, is still in scope.\n\nCub Payments receives card numbers from merchants' checkout pages and passes them to acquiring banks. It stores nothing and sells nothing to cardholders, so it is neither a storer nor a merchant. But it transmits account data, and it does so for other businesses, so it is in scope as a service provider. Its merchants, in turn, must manage Cub as a third-party service provider under Requirement 12.8. See [Scope](/isc/regulations-standards-and-frameworks/#scope-1).",
+      "text": "Card data is only as safe as the weakest party that touches it, so PCI DSS follows the data. It applies to every entity that stores, processes, or transmits account data, including:\n\n- merchants, which accept cards for their own goods or services;\n- processors and acquirers, which handle and settle payments;\n- issuers, which issue the cards; and\n- service providers, which handle account data for other businesses.\n\nIt also covers any system that could affect that data's security. Each activity is enough on its own. Cub stores nothing and sells nothing, but it transmits card numbers for merchants, so it is in scope as a service provider. See [Scope](/isc/regulations-standards-and-frameworks/#scope-1).",
       "followups": [
         "What does Requirement 12.9 ask of service providers?",
         "What counts as account data under PCI DSS?",
         "Does a payment gateway count as a processor or a service provider?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00379.mcq-explain-choices": 1,
-    "MCQ-ISC-00379.mcq-concept": 1,
+    "MCQ-ISC-00379.mcq-explain-choices": 2,
+    "MCQ-ISC-00379.mcq-concept": 2,
     "MCQ-ISC-00379.mcq-remember": 1
   }
 }

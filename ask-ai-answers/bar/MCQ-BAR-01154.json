@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01154.mcq-steps.v1",
+      "id": "MCQ-BAR-01154.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Test the plan.** It is not administered through a trust meeting the GASB criteria, so GASB 73 applies: Grizzly reports the total pension liability.\n2. **Pick the measurement.** Without plan assets, the municipal bond rate applies to all periods: $6,000,000. The $5,000,000 figure at the 7% expected return does not apply.\n3. **Subtract nothing.** The $1,500,000 reserve is not plan assets; it stays on the county's books as an asset.\n4. **Take the governmental share.** $6,000,000 × 80% = $4,800,000.\n5. **Place the rest.** The water utility's 20%, $1,200,000, goes to the enterprise fund and business-type activities.\n\nThe answer is $4,800,000.\n\nOn the exam, a \"no qualifying trust\" fact settles two things before any arithmetic: the municipal bond rate for every period and no plan assets to subtract. Then apply any split between activities.",
+      "text": "1. **Test the plan.** No qualifying trust, so report the total liability.\n2. **Pick the rate.** The 4% municipal rate gives $6,000,000.\n3. **Subtract nothing.** The reserve is not plan assets.\n4. **Take the governmental share.** $6,000,000 × 80% = $4,800,000.\n\nThe answer is $4,800,000.",
       "followups": [
         "What amount goes into total indebtedness?",
         "How does the county's reserve appear on its statements?",
         "What would change if the plan had a qualifying trust?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-01154.mcq-explain-choices": 1,
     "MCQ-BAR-01154.mcq-concept": 1,
-    "MCQ-BAR-01154.mcq-steps": 1
+    "MCQ-BAR-01154.mcq-steps": 2
   }
 }

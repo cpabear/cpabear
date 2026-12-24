@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00966.mcq-concept.v1",
+      "id": "MCQ-BAR-00966.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the layout of the financial section of the annual comprehensive financial report, and the difference between required supplementary information and supplementary information.\n\nThe idea: GASB requires certain information to accompany the basic financial statements without making it part of them. That is RSI, and it brackets the statements: MD&A before them, and the required schedules after the notes. Anything presented after that, such as the combining statements, is supplementary information.\n\n| Position in the financial section | Item | Classification |\n|---|---|---|\n| Start | Independent auditor's report | Auditor's report |\n| Before the basic statements | MD&A | RSI |\n| Middle | Government-wide statements, fund statements, notes | Basic financial statements |\n| After the notes | Budgetary comparisons, pension and OPEB schedules, modified approach information | RSI |\n| After the RSI | Combining statements for nonmajor funds | Supplementary information |\n\nThe difference also shows in the audit. The auditor applies limited procedures to RSI and expresses no opinion, while supplementary information such as combining statements may be reported on in relation to the basic statements as a whole.\n\nOf Panda City's four items, only the combining statements fall in the last row. That is why the answer is combining statements for nonmajor funds. See [Where MD&A Fits in the ACFR](/bar/governmental-financial-statements/managements-discussion-and-analysis#where-mda-fits-in-the-acfr).",
+      "text": "RSI is required by GASB but is not part of the basic statements. It sits on both sides of them. What follows the RSI, such as combining statements, is supplementary information.\n\n| Position | Item | Kind |\n|---|---|---|\n| Before statements | MD&A | RSI |\n| After notes | Budgetary, pension, and OPEB schedules | RSI |\n| After RSI | Combining statements | Supplementary |\n\nAuditors give RSI limited procedures and no opinion, but may report on supplementary information \"in relation to\" the basic statements.\n\nSee [Where MD&A Fits in the ACFR](/bar/governmental-financial-statements/managements-discussion-and-analysis#where-mda-fits-in-the-acfr).",
       "followups": [
         "What are the three sections of the ACFR?",
         "Is the statistical section RSI or supplementary information?",
         "Why does MD&A come before the basic statements?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00966.mcq-explain-choices": 1,
-    "MCQ-BAR-00966.mcq-concept": 1,
+    "MCQ-BAR-00966.mcq-concept": 2,
     "MCQ-BAR-00966.mcq-remember": 1
   }
 }

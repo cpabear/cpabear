@@ -3,33 +3,33 @@
   "hash": "521ea53cae22",
   "answers": [
     {
-      "id": "MCQ-AUD-00637.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00637.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to stop sampling and investigate it as possible fraud. Discovery sampling supports its conclusion only if the sample contains no deviations, so one deviation rules that conclusion out. And this deviation, an unauthorized transfer to an account in the name of the assistant treasurer's brother, points to fraud.\n\n**Stop sampling and investigate it as possible fraud.** This is the answer. Once a deviation appears, the auditor typically stops sampling and investigates it directly. Here it also considers the effect on its assessed risks of material misstatement due to fraud, and does not rely on the control as planned.\n\n**Finish the sample and conclude the rate is below 3%.** Even if no other deviation turned up, one in 99 would be a sample rate of 1 ÷ 99 ≈ 1%. But discovery sampling supports a conclusion that the rate is below the critical rate only when the sample contains no deviations. Comparing a sample rate with the critical rate is not how a discovery sample is evaluated.\n\n**Replace the transfer and continue sampling.** Replacement is only for items never subject to the control, such as a voided transfer. This transfer was sent without authorization, so it is a deviation.\n\n**Rely on the control, since it is an isolated error.** A single deviation that suggests fraud matters because of its nature, not its frequency. It calls for investigation, not reliance.",
+      "text": "The answer is to stop sampling and investigate it as possible fraud. Discovery sampling supports its conclusion only if there are no deviations. This one, sent to an account in the name of the assistant treasurer's brother, also points to fraud.\n\n**Stop sampling and investigate it as possible fraud.** This is the answer. The auditor also considers the effect on the assessed fraud risks and does not rely on the control as planned.\n\n**Finish the sample and conclude the rate is below 3%.** Even one deviation in 99, a rate of 1 ÷ 99 ≈ 1%, rules out that conclusion. A discovery sample is not evaluated by comparing its rate with the critical rate.\n\n**Replace the transfer and continue sampling.** Replacement is only for items never subject to the control, such as a voided transfer.\n\n**Rely on the control, since it is an isolated error.** A deviation that suggests fraud matters for its nature, not its frequency.",
       "followups": [
         "How does a fraud indicator change the risk assessment?",
         "What if the deviation looked like a clerical slip?",
         "Why was 99 the planned sample size?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00637.mcq-concept.v1",
+      "id": "MCQ-AUD-00637.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This review question combines discovery sampling with the nature of deviations.\n\n**Discovery sampling** is designed to find at least one deviation if deviations occur at or above the critical rate. Kodiak's sample of 99 transfers is sized for 95% confidence and a 3% critical rate. The only conclusion it can support is that, at 95% confidence, the rate is below 3%, and only if the sample contains no deviations. Once one appears, that conclusion is impossible, so there is no point in finishing the sample: the auditor typically stops and investigates the deviation directly.\n\n**The nature of the deviation** matters as much as the fact of it. A single deviation that points to fraud calls for investigation far beyond what any deviation rate would suggest. Here the 40th transfer lacks authorization and went to an account in the name of the assistant treasurer's brother, and an unauthorized transfer to a relative's account suggests fraud.\n\nPut together, the auditor stops sampling, investigates the transfer as possible fraud, considers its effect on the assessed risks of material misstatement due to fraud, and does not rely on the control as planned. Finishing the sample, replacing the transfer, or calling it isolated would each ignore one of these rules. See [Discovery Sampling](/aud/audit-sampling/sampling-for-tests-of-controls#discovery-sampling).",
+      "text": "Discovery sampling is sized to find at least one deviation if deviations occur at or above the critical rate. Its only conclusion is that the rate is below that critical rate, and only if no deviations appear. Once one does, there is no point finishing the sample. The auditor typically stops and investigates.\n\nThe nature of a deviation matters too. One that points to fraud calls for far more investigation than any rate would suggest.\n\nKodiak's unauthorized transfer to a relative's account suggests fraud. So the auditor investigates, considers the effect on the assessed fraud risks, and does not rely on the control as planned. See [Discovery Sampling](/aud/audit-sampling/sampling-for-tests-of-controls#discovery-sampling).",
       "followups": [
         "What if all 99 transfers had been authorized?",
         "How does this differ from ordinary attribute sampling?",
         "What is a critical rate, exactly?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00637.mcq-explain-choices": 1,
-    "MCQ-AUD-00637.mcq-concept": 1,
+    "MCQ-AUD-00637.mcq-explain-choices": 2,
+    "MCQ-AUD-00637.mcq-concept": 2,
     "MCQ-AUD-00637.mcq-remember": 1
   }
 }

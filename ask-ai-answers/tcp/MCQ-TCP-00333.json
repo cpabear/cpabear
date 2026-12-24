@@ -3,28 +3,28 @@
   "hash": "c642c1cd63a4",
   "answers": [
     {
-      "id": "MCQ-TCP-00333.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00333.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $50,000. The loss uses stock basis first, then debt basis, and Kim's debt basis comes from two sources: her direct loan and the amount she has actually paid on her guarantee.\n\n**$15,000.** This stops at stock basis. Once stock basis reaches zero, losses reduce debt basis, and Kim has debt basis from her $10,000 loan and from her $25,000 payment to the bank.\n\n**$25,000.** This counts stock basis and the direct loan, $15,000 + $10,000, but not the payment on the guarantee. When Kim paid the bank $25,000, Cub became indebted to her for that amount, which creates debt basis when the payment is made.\n\n**$50,000.** This is the answer: $15,000 of stock basis + $10,000 of debt basis from the loan + $25,000 of debt basis from the payment = $50,000. The other $70,000 - $50,000 = $20,000 is suspended and carries forward.\n\n**$70,000.** This counts the whole $60,000 guarantee as debt basis, which would give Kim $15,000 + $10,000 + $60,000 = $85,000 of basis, enough for the whole loss. A guarantee alone is not an economic outlay; it creates debt basis only to the extent Kim actually pays. The $35,000 she has not paid adds nothing.\n\nThe $50,000 is the limit under the basis rules. The deduction must then also clear the at-risk and passive activity limits.",
+      "text": "The answer is $50,000. Losses use stock basis first, then debt basis, which includes her direct loan and what she has actually paid on the guarantee.\n\n**$15,000.** This stops at stock basis. Kim also has debt basis.\n\n**$25,000.** This counts stock basis and the $10,000 loan but not the $25,000 she paid the bank, which made Cub indebted to her.\n\n**$50,000.** This is the answer: $15,000 + $10,000 + $25,000 = $50,000. The other $20,000 carries forward.\n\n**$70,000.** This counts the whole $60,000 guarantee. Only amounts actually paid create debt basis.",
       "followups": [
         "What if Kim pays the rest of the guarantee next year?",
         "How would a partner treat the same bank loan?",
         "Which basis does next year's income restore first?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00333.mcq-concept.v1",
+      "id": "MCQ-TCP-00333.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests debt basis, the second layer of basis an S shareholder can use for losses, and the place where S corporations differ most from partnerships.\n\nA partner's basis includes a share of the partnership's debts. An S shareholder gets no basis from the corporation's debts, even debts the shareholder guarantees. Only a debt the corporation owes the shareholder directly counts, because only that puts the shareholder's own money at stake.\n\n| Source of debt | Effect on basis |\n|---|---|\n| Corporation borrows from a bank | None, even if the shareholder guarantees it |\n| Shareholder lends directly to the corporation | Debt basis equal to the loan |\n| Shareholder pays on a guarantee | Debt basis only when, and to the extent, paid |\n\nLosses reduce stock basis first. Once it is zero, they reduce debt basis, and anything beyond both is suspended until basis is restored.\n\n| Kim's basis | Amount |\n|---|---:|\n| Stock basis | $15,000 |\n| Debt basis: direct loan | 10,000 |\n| Debt basis: payment on the guarantee | 25,000 |\n| Total available for the loss | $50,000 |\n\nKim deducts $50,000 of the $70,000 loss and carries $20,000 forward. The $35,000 of the bank loan she has not paid adds nothing until she pays it. See [Using Debt Basis to Deduct Losses](/tcp/entity-tax-compliance/s-corporations#using-debt-basis-to-deduct-losses).",
+      "text": "S shareholders get no basis from the corporation's debts, even ones they guarantee. This differs from partnerships. Only debt owed directly to the shareholder counts, because it puts the shareholder's own money at stake.\n\nA direct loan creates debt basis. A guarantee creates it only when, and to the extent that, the shareholder pays. Losses reduce stock basis first, then debt basis. Any excess is suspended.\n\nSo Kim deducts $50,000 of the $70,000 loss.\n\nSee [Using Debt Basis to Deduct Losses](/tcp/entity-tax-compliance/s-corporations#using-debt-basis-to-deduct-losses).",
       "followups": [
         "Does Kim's suspended $20,000 loss ever expire?",
         "What other limits apply after the basis limit?",
         "Why does a guarantee create no basis until paid?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00333.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00333.mcq-explain-choices": 1,
-    "MCQ-TCP-00333.mcq-concept": 1,
+    "MCQ-TCP-00333.mcq-explain-choices": 2,
+    "MCQ-TCP-00333.mcq-concept": 2,
     "MCQ-TCP-00333.mcq-steps": 1
   }
 }

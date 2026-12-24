@@ -3,28 +3,28 @@
   "hash": "16b99ff129f2",
   "answers": [
     {
-      "id": "MCQ-BAR-01305.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-01305.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $22,500. Operation costing traces each work order's own materials to it and charges conversion cost at a rate per unit for each operation the order goes through.\n\n**$11,100.** This averages all of March's costs over all 12,000 pairs, ($180,000 + $264,000) ÷ 12,000 = $37 a pair, then charges 300 pairs. That is process costing. It hides that the boots use far costlier materials ($45 a pair against a $15 average) and go through an extra operation.\n\n**$18,900.** This leaves out Finishing: $13,500 + 300 × ($6 + $12) = $18,900. Leather boots go through Finishing, so they carry its $12 a pair too.\n\n**$20,100.** This spreads Finishing's $48,000 over all 12,000 pairs, $4 a pair: $13,500 + 300 × ($6 + $12 + $4). Only the 4,000 pairs that went through Finishing share its cost, so its rate is $12 a pair.\n\n**$22,500.** This is the answer: $13,500 of materials plus 300 × ($6 + $12 + $12) = $9,000 of conversion cost.\n\n| Operation | Rate per pair | Work Order 8 (300 pairs) |\n|---|---:|---:|\n| Cutting | $72,000 ÷ 12,000 = $6 | $1,800 |\n| Stitching | $144,000 ÷ 12,000 = $12 | $3,600 |\n| Finishing | $48,000 ÷ 4,000 = $12 | $3,600 |\n| Conversion cost | | $9,000 |\n| Direct materials | | $13,500 |\n| Total | | $22,500 |",
+      "text": "The answer is $22,500. A work order gets its own materials, $13,500, plus a conversion rate for each operation it uses: $6 Cutting, $12 Stitching, and $12 Finishing for each of 300 pairs.\n\n**$11,100.** This averages all of March's costs over 12,000 pairs, $37 a pair. It hides that boots use costlier materials and an extra operation.\n\n**$18,900.** This leaves out Finishing. Boots go through it, so they carry $12 a pair more.\n\n**$20,100.** This spreads Finishing's $48,000 over all 12,000 pairs, $4 each. Only 4,000 pairs went through Finishing, so the rate is $12.\n\n**$22,500.** This is the answer. $13,500 of materials plus 300 × $30 of conversion is $22,500.",
       "followups": [
         "How is a batch that skips Finishing costed?",
         "How does operation costing differ from job order costing?",
         "Why compute conversion cost by operation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-01305.mcq-concept.v1",
+      "id": "MCQ-BAR-01305.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests operation costing, the hybrid of job order and process costing.\n\nThe idea: some products are made in batches that differ in their materials but share the same standard operations. Every shoe is cut and stitched the same way, but leather boots use costlier materials and get an extra finishing step. Averaging everything, as process costing does, would hide those differences; tracking labor and overhead batch by batch, as job order costing does, would be more record keeping than identical operations need.\n\nThe rule: trace direct materials to each batch or work order, as in job order costing. Accumulate conversion costs (direct labor and overhead) by operation, compute one conversion cost per unit for each operation, and charge it to every unit that passes through. A batch's cost is its own materials plus the conversion cost of each operation it goes through.\n\nApplied to Sun Bear: the conversion rates are $72,000 ÷ 12,000 = $6 in Cutting, $144,000 ÷ 12,000 = $12 in Stitching, and $48,000 ÷ 4,000 = $12 in Finishing. Each rate uses the pairs that actually went through that operation. Work Order 8 goes through all three, so it costs $13,500 + 300 × $30 = $22,500, or $75 a pair. March's $180,000 of total materials plays no part, because each order carries only its own.\n\nThe chapter's section on [Operation Costing](/bar/business-analysis-historical/activity-based-and-variable-costing#operation-costing) works the same method for Panda's jackets.",
+      "text": "**Operation costing** suits batches that differ in materials but share standard operations. It is a hybrid:\n\n- **Materials** are traced to each work order, as in job order costing.\n- **Conversion costs** are pooled by operation. Each rate is the operation's cost ÷ the units that went through it.\n\nA work order costs its own materials plus the rate of each operation it passes through. Boots go through all three. March's total materials of $180,000 plays no part.\n\nSee [Operation Costing](/bar/business-analysis-historical/activity-based-and-variable-costing#operation-costing).",
       "followups": [
         "When would process costing be good enough here?",
         "Which costs count as conversion costs?",
         "What would one pair from Work Order 8 cost?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01305.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01305.mcq-explain-choices": 1,
-    "MCQ-BAR-01305.mcq-concept": 1,
+    "MCQ-BAR-01305.mcq-explain-choices": 2,
+    "MCQ-BAR-01305.mcq-concept": 2,
     "MCQ-BAR-01305.mcq-steps": 1
   }
 }

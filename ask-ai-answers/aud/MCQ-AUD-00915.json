@@ -3,33 +3,33 @@
   "hash": "f353cbdc8f75",
   "answers": [
     {
-      "id": "MCQ-AUD-00915.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00915.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"except for the possible effects of the matter described.\" The fire left the auditor without evidence about the remote warehouse's quantities, so it does not know whether inventory is misstated, and the word \"possible\" says exactly that.\n\n**\"except for the effects of the matter described.\"** This is the wording for a qualified opinion caused by a misstatement, as in the chapter's inventory write-down sample. There the auditor knows the statements are wrong and can describe and quantify the effects. Here the auditor's other procedures found no misstatements, and it cannot tell whether the warehouse counts would have revealed one.\n\n**\"except for the possible effects of the matter described.\"** This is the answer. A scope limitation whose possible effects are material but not pervasive leads to a qualified opinion, and the nonissuer opinion reads \"except for the possible effects of the matter described in the Basis for Qualified Opinion section of our report.\" The basis section then describes the lost count sheets and ends by saying the auditor was unable to determine whether any adjustments were necessary.\n\n**\"except for the limitation on the scope of our audit described.\"** This qualifies the opinion for the limitation itself. The qualification always attaches to the possible effects on the financial statements, never to the limitation, so wording such as \"except for the above-mentioned limitation on the scope of our audit\" is not acceptable.\n\n**\"we do not express an opinion on the inventory described.\"** The standards do not provide for disclaiming on one account while giving an opinion on the rest. Possible effects that are material but not pervasive call for a qualified opinion on the statements as a whole. A disclaimer (\"We do not express an opinion on the accompanying financial statements of Bear Co.\") is for possible effects that are pervasive.\n\nThat the fire, not management, caused the limitation does not change the wording. A limitation from circumstances is judged by its possible effects.",
+      "text": "The answer is \"except for the possible effects of the matter described.\" Without the count sheets, the auditor does not know whether inventory is misstated.\n\n**\"except for the effects of the matter described.\"** This is for a known misstatement, whose effects the auditor can describe. Here the auditor found none and cannot tell whether one exists.\n\n**\"except for the possible effects of the matter described.\"** This is the answer. A scope limitation whose possible effects are material but not pervasive leads to a qualified opinion with this wording.\n\n**\"except for the limitation on the scope of our audit described.\"** The qualification attaches to the possible effects on the financial statements, never to the limitation itself.\n\n**\"we do not express an opinion on the inventory described.\"** The auditor cannot disclaim on one account and give an opinion on the rest. A disclaimer of the statements as a whole is for pervasive possible effects.",
       "followups": [
         "How would the issuer version word this qualification?",
         "What does the basis section's last sentence say?",
         "Would a management-imposed limitation change the wording?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00915.mcq-concept.v1",
+      "id": "MCQ-AUD-00915.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a qualified opinion's wording shows the difference between a known misstatement and a lack of evidence.\n\nIn plain English: both kinds of qualification say \"except for,\" but they mean different things. After a misstatement, the auditor is saying, \"the statements are fair except for this error, which we found.\" After a scope limitation, it is saying, \"the statements are fair except for whatever we might have found if we could have looked.\" The report has to make that difference visible.\n\nThe rule in a nonissuer report:\n\n| Cause of the qualification | Opinion wording |\n|---|---|\n| Material misstatement, not pervasive | \"except for the effects of the matter described in the Basis for Qualified Opinion section of our report\" |\n| Scope limitation, possible effects material but not pervasive | \"except for the possible effects of the matter described in the Basis for Qualified Opinion section of our report\" |\n\nThe qualification always attaches to the effects on the financial statements, never to the limitation itself. The issuer version says the same thing at greater length: \"except for the effects of the adjustments, if any, as might have been determined to be necessary.\"\n\nApplied to Bear: the count sheets burned, no other procedure can verify the quantities, and the auditor's other work found nothing wrong. It does not know whether inventory is misstated, and the possible effects are material but not pervasive. So the opinion says \"except for the possible effects of the matter described.\" See [Qualified Opinion: Scope Limitation](/aud/completing-the-audit-and-reporting/sample-audit-reports#qualified-opinion-scope-limitation).",
+      "text": "Both kinds of qualified opinion say \"except for,\" but they mean different things.\n\n| Cause of the qualification | Opinion wording |\n|---|---|\n| Material misstatement, not pervasive | \"except for the effects of the matter described...\" |\n| Scope limitation, possible effects material but not pervasive | \"except for the possible effects of the matter described...\" |\n\nThe qualification always attaches to effects on the financial statements, not to the limitation.\n\nFor Bear, the count sheets burned and no other procedure can verify the quantities. That is a scope limitation, even though a fire caused it, not management. See [Qualified Opinion: Scope Limitation](/aud/completing-the-audit-and-reporting/sample-audit-reports#qualified-opinion-scope-limitation).",
       "followups": [
         "What does \"pervasive\" mean for a scope limitation?",
         "Why can't the opinion refer to the limitation itself?",
         "Does the GAAS paragraph change in this report?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00915.mcq-explain-choices": 1,
-    "MCQ-AUD-00915.mcq-concept": 1,
+    "MCQ-AUD-00915.mcq-explain-choices": 2,
+    "MCQ-AUD-00915.mcq-concept": 2,
     "MCQ-AUD-00915.mcq-remember": 1
   }
 }

@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-01154.mcq-concept.v1",
+      "id": "MCQ-AUD-01154.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests where a preparation engagement ends and a consulting engagement begins. Accountants who provide advisory services often produce financial statements along the way, and the question is whether those statements bring in the SSARS rules for preparation engagements, with the no-assurance statement on each page.\n\nSSARS 27, issued in April 2025, answers with a primary-objective test:\n\n| Primary objective of the engagement | Standards for the statements |\n|---|---|\n| Something else, such as building a cash flow model, under the consulting standards (CS 100) | The consulting standards; AR-C 70 does not apply |\n| Preparing the financial statements | AR-C 70, whatever the engagement is called |\n\nSSARS 27 is effective for periods ending on or after December 15, 2026, and is eligible for testing starting January 1, 2027.\n\nGrizzly hired the CPA under the consulting standards to build a model that forecasts its cash flows. The monthly statements were prepared to test the model, and preparing them is not the engagement's primary objective. That Grizzly's managers also use the statements does not change the objective. So the AICPA consulting standards govern the CPA's work, including the monthly statements. See [Statements Prepared During a Consulting Engagement (SSARS 27)](/aud/attestation-and-review-engagements/accounting-and-review-services#statements-prepared-during-a-consulting-engagement-ssars-27).",
+      "text": "Advisory work often produces financial statements along the way. SSARS 27, issued in April 2025, uses a primary-objective test to decide which rules apply:\n\n| Primary objective of the engagement | Standards for the statements |\n|---|---|\n| Something else, such as building a cash flow model, under the consulting standards (CS 100) | The consulting standards; AR-C 70 does not apply |\n| Preparing the financial statements | AR-C 70, whatever the engagement is called |\n\nSSARS 27 is effective for periods ending on or after December 15, 2026, and eligible for testing starting January 1, 2027.\n\nGrizzly's primary objective is a cash flow model, and the statements only test it. Managers also using them does not change that, so the consulting standards govern. See [Statements Prepared During a Consulting Engagement (SSARS 27)](/aud/attestation-and-review-engagements/accounting-and-review-services#statements-prepared-during-a-consulting-engagement-ssars-27).",
       "followups": [
         "What does a preparation engagement require on each page?",
         "Does calling the work consulting always avoid AR-C 70?",
         "Could the monthly statements ever need a compilation report?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-01154.mcq-explain-choices": 1,
-    "MCQ-AUD-01154.mcq-concept": 1,
+    "MCQ-AUD-01154.mcq-concept": 2,
     "MCQ-AUD-01154.mcq-remember": 1
   }
 }

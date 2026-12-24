@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00475.mcq-concept.v1",
+      "id": "MCQ-REG-00475.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what a volunteer can deduct. A charitable deduction is for what the donor gives up, and a volunteer gives up two things: time and money. Only the money counts. Time is not property, so the value of services donated to a charity is never deductible, however much the volunteer could have earned. The out-of-pocket costs of volunteering are different: they are unreimbursed spending for the charity's work, so they are contributions.\n\n| Cost of volunteering | Deductible? |\n|---|---|\n| Value of the hours worked | No |\n| Supplies bought for the charity's work | Yes |\n| Uniform the charity requires, not suitable for everyday wear | Yes |\n| Driving a personal car | Yes: actual gas and oil, or 14 cents a mile |\n| Parking and tolls | Yes, on top of either car method |\n\nFelipe's costs all fall on the deductible side, and none was reimbursed:\n\n- Car: 2,000 miles × $0.14 = $280\n- Parking: $40\n- Supplies: $150\n- Uniform: $80\n\nThey total $550. His 100 hours at $30 would be worth $3,000, but they add nothing. The question stops before any AGI floor or limit. In 2026, an itemizer deducts the year's charitable total only to the extent it exceeds 0.5% of AGI. See [Benefits Received and Services Donated](/reg/taxation-of-individuals/adjustments-and-deductions#benefits-received-and-services-donated).",
+      "text": "Volunteers give time and money, and only the money counts. The value of services is never deductible. Unreimbursed costs for the charity's work are deductible, including:\n\n- supplies and required uniforms not fit for everyday wear,\n- driving a personal car (actual gas and oil, or 14 cents a mile), and\n- parking and tolls, on top of either method.\n\nFelipe's $280 mileage, $40 parking, $150 supplies, and $80 uniform total $550. In 2026, itemizers deduct only the amount above 0.5% of AGI. See [Benefits Received and Services Donated](/reg/taxation-of-individuals/adjustments-and-deductions#benefits-received-and-services-donated).",
       "followups": [
         "How much of a charity dinner ticket is deductible?",
         "Are tolls treated the same way as parking?",
         "How does the 0.5% floor affect Felipe's deduction?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00475.mcq-steps.v1",
+      "id": "MCQ-REG-00475.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Leave out the time.** The 100 hours at $30 an hour are services, and the value of services is never deductible. Set the $3,000 aside.\n2. **Value the driving.** Felipe uses the standard rate for charitable driving: 2,000 miles × $0.14 = $280.\n3. **Add the parking.** Parking and tolls are deductible on top of the mileage rate: $40.\n4. **Add the supplies.** He bought them for the charity's meal program and was not reimbursed: $150.\n5. **Add the uniform.** The charity requires it, and it is not suitable for everyday wear: $80.\n6. **Total.** $280 + $40 + $150 + $80 = $550.\n\nThe answer is $550. On the exam, test each cost of volunteering with two questions: was it spent for the charity's work, and was it left unreimbursed? Then drop anything that is the value of time.",
+      "text": "1. **Leave out the time.** The 100 hours are services, not deductible.\n2. **Value the driving:** 2,000 × $0.14 = $280.\n3. **Add parking:** $40.\n4. **Add supplies:** $150.\n5. **Add the required uniform:** $80.\n6. **Total:** $280 + $40 + $150 + $80 = **$550**.",
       "followups": [
         "What if Felipe drove 5,000 miles instead?",
         "What if the charity paid for the supplies?",
         "Would the answer change if he earned $100 an hour?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-REG-00475.mcq-explain-choices": 1,
-    "MCQ-REG-00475.mcq-concept": 1,
-    "MCQ-REG-00475.mcq-steps": 1
+    "MCQ-REG-00475.mcq-concept": 2,
+    "MCQ-REG-00475.mcq-steps": 2
   }
 }

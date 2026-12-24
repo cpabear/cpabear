@@ -65,9 +65,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-written-representations.value-as-evidence.card-example.v1",
+          "id": "aud-written-representations.value-as-evidence.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries keeps $600,000 of inventory in a warehouse 400 miles away. Time is short, and the CFO offers to add a line to the letter: \"All inventory at the Denver warehouse exists and is in good condition.\"\n\nThe auditor says no to the shortcut. The goods can be checked, by counting them or by other procedures, such as confirming with the warehouse and inspecting records, so they have to be. The line may still go in the letter afterward, as support.\n\nIt would be different for a statement such as \"We intend to keep this product line.\" Little evidence exists outside management's head, so the letter carries more weight, though the auditor still compares it with the budget and past behavior.",
+          "text": "Panda Industries has $600,000 of inventory in a distant warehouse, and the CFO offers to put its existence in the representation letter. The auditor still must check it, by counting or by confirming and inspecting records. The letter only supports that.\n\nFor plans, such as keeping a product line, the letter carries more weight.",
           "followups": [
             "How does past behavior support a stated intent?",
             "What if the count cannot be performed?",
@@ -91,7 +91,7 @@
       ],
       "versions": {
         "aud-written-representations.value-as-evidence.card-plain": 1,
-        "aud-written-representations.value-as-evidence.card-example": 1,
+        "aud-written-representations.value-as-evidence.card-example": 2,
         "aud-written-representations.value-as-evidence.card-matters": 1
       }
     },

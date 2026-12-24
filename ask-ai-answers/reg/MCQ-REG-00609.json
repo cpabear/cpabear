@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00609.mcq-concept.v1",
+      "id": "MCQ-REG-00609.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the ordering rule for a Roth IRA distribution and how it differs from the pro rata rule for a traditional IRA.\n\nA Roth IRA is funded with after-tax money. When a distribution is not qualified, as here because Rae is under 59½ and not disabled, the ordering rules decide what is taxable, and they favor the owner: contributions come out first, tax free, and earnings come out only after every dollar of contributions has.\n\n| Account | How basis comes out |\n|---|---|\n| Traditional IRA | Pro rata: each distribution is part basis, part taxable, in the ratio of basis to all IRAs |\n| Roth IRA | Contributions first, tax free; earnings after, taxable in a distribution that is not qualified |\n\nRae contributed $20,000 and withdrew $26,000:\n\n- The first $20,000 is a return of contributions, tax free.\n- The next $6,000 comes from earnings and is taxable.\n\nSo $6,000 is taxable, not the $26,000 the draft reported. Because she is under 59½, the $6,000 also bears the 10% additional tax, 10% × $6,000 = $600.\n\nThe account's $32,000 value would matter only under the pro rata rule, and that rule is for traditional IRAs. Applying it here gives the $9,750 trap. See [Nondeductible IRA Contributions and Form 8606](/reg/taxation-of-individuals/how-to-review-form-1040#nondeductible-ira-contributions-and-form-8606).",
+      "text": "A Roth IRA is funded with after-tax money, so a distribution that is not qualified follows ordering rules. Contributions come out first, tax free. Earnings come out only after all contributions, and they are taxable.\n\nRae is under 59½ and not disabled, so her withdrawal is not qualified. The part above her $20,000 of contributions is earnings, taxable and also subject to the 10% additional tax.\n\nThe account value matters only under the traditional IRA pro rata rule, not here. See [Nondeductible IRA Contributions and Form 8606](/reg/taxation-of-individuals/how-to-review-form-1040#nondeductible-ira-contributions-and-form-8606).",
       "followups": [
         "How would a traditional IRA with $20,000 of basis differ?",
         "What if Rae's contributions had been $30,000?",
         "Is the $600 additional tax figured on the whole withdrawal?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00609.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00609.mcq-explain-choices": 1,
-    "MCQ-REG-00609.mcq-concept": 1,
+    "MCQ-REG-00609.mcq-concept": 2,
     "MCQ-REG-00609.mcq-steps": 1
   }
 }

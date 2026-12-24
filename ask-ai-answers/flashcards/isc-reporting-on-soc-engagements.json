@@ -253,9 +253,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-reporting-on-soc-engagements.cause-and-soc-opinion.card-example.v1",
+          "id": "isc-reporting-on-soc-engagements.cause-and-soc-opinion.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc.'s service auditor meets four situations in four different years:\n\n| What happened | Spread | Opinion |\n|---|---|---|\n| Leavers kept access; one criterion unmet | Confined | Qualified |\n| Most controls were never performed | Pervasive | Adverse |\n| Tickets for one control were lost | Confined | Qualified |\n| Almost all records were lost | Pervasive | Disclaimer |\n\nThe first two are known failures. The last two are unknowns. \"Qualified\" appears in both pairs, but the paragraph before the opinion reads differently: in one it describes the effects of what went wrong, and in the other the *possible* effects of what could not be seen.",
+          "text": "| What happened | Spread | Opinion |\n|---|---|---|\n| Leavers kept access; one criterion unmet | Confined | Qualified |\n| Most controls never performed | Pervasive | Adverse |\n| Tickets for one control lost | Confined | Qualified |\n| Almost all records lost | Pervasive | Disclaimer |\n\nThe first two are known failures. The last two are scope limitations, where the auditor cannot tell what happened.",
           "followups": [
             "What if other evidence replaced the lost tickets?",
             "Where is the reason for modification explained?",
@@ -279,7 +279,7 @@
       ],
       "versions": {
         "isc-reporting-on-soc-engagements.cause-and-soc-opinion.card-plain": 1,
-        "isc-reporting-on-soc-engagements.cause-and-soc-opinion.card-example": 1,
+        "isc-reporting-on-soc-engagements.cause-and-soc-opinion.card-example": 2,
         "isc-reporting-on-soc-engagements.cause-and-soc-opinion.card-matters": 1
       }
     },
@@ -770,9 +770,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-reporting-on-soc-engagements.prospective-customer-as-user.card-example.v1",
+          "id": "isc-reporting-on-soc-engagements.prospective-customer-as-user.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co. offers payroll services and has both reports. Three requests come in on the same day.\n\n- **Panda Industries**, a client for two years, asks for something for its auditor. It gets the **SOC 1** report.\n- **Koala Co.** is comparing payroll providers and has a security manager who will study the reports. It may receive the **SOC 2** report, not the SOC 1.\n- A **student** wants either one for a class project. The student gets neither, and can be pointed to a SOC 3 report if Bear Co. has one.\n\nOnce Koala signs and its payroll runs at Bear Co., it becomes a user entity and may have the SOC 1 as well.",
+          "text": "Bear Co. offers payroll services and has both reports. Its client Panda Industries gets the **SOC 1** report for its auditor. Koala Co., a prospective customer with a knowledgeable security manager, may get the **SOC 2** report but not the SOC 1. A student gets neither.",
           "followups": [
             "May a former client receive the SOC 1 report?",
             "Why is a SOC 1 report restricted so narrowly?",
@@ -796,7 +796,7 @@
       ],
       "versions": {
         "isc-reporting-on-soc-engagements.prospective-customer-as-user.card-plain": 1,
-        "isc-reporting-on-soc-engagements.prospective-customer-as-user.card-example": 1,
+        "isc-reporting-on-soc-engagements.prospective-customer-as-user.card-example": 2,
         "isc-reporting-on-soc-engagements.prospective-customer-as-user.card-matters": 1
       }
     },
@@ -1005,9 +1005,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-reporting-on-soc-engagements.type-1-on-operation.card-example.v1",
+          "id": "isc-reporting-on-soc-engagements.type-1-on-operation.card-example.v2",
           "preset": "card-example",
-          "text": "Cub Co. receives its first SOC 1 report, a Type 1 as of June 30. Its client Panda Industries passes it to Panda's auditor, who was hoping to do less testing of the transactions that Cub Co. processes.\n\nThe auditor turns to the section with the controls and finds a list of objectives and controls, with no tests. In the service auditor's report it reads that no procedures were performed on operating effectiveness and that no opinion is given.\n\nSo the report helps the auditor understand how Cub Co. processes the transactions, and nothing more. It cannot support relying on the controls. For that, the auditor needs a Type 2 report covering a good part of Panda's year.",
+          "text": "Panda Industries' auditor hopes a Type 1 SOC 1 report from Cub Co. will reduce testing. It lists controls but no tests, and says no opinion is given on operating effectiveness. So it helps the auditor understand the process, but relying on controls needs a Type 2 report.",
           "followups": [
             "What other evidence could Panda's auditor obtain?",
             "Would a SOC 2 Type 2 report help Panda's auditor?",
@@ -1031,7 +1031,7 @@
       ],
       "versions": {
         "isc-reporting-on-soc-engagements.type-1-on-operation.card-plain": 1,
-        "isc-reporting-on-soc-engagements.type-1-on-operation.card-example": 1,
+        "isc-reporting-on-soc-engagements.type-1-on-operation.card-example": 2,
         "isc-reporting-on-soc-engagements.type-1-on-operation.card-matters": 1
       }
     },

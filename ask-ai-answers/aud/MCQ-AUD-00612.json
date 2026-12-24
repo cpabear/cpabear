@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00612.mcq-concept.v1",
+      "id": "MCQ-AUD-00612.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what a confidence level measures. The confidence level, also called the reliability level, describes how sure the auditor wants to be that the sample will not lead to the dangerous kind of wrong conclusion: the kind that makes things look better than they are.\n\nThe rule: confidence level + acceptable sampling risk = 100%, where the sampling risk is the effectiveness risk.\n\n| Procedure | Effectiveness risk that sets the confidence level | Efficiency risk, which does not |\n|---|---|---|\n| Test of details | Risk of incorrect acceptance | Risk of incorrect rejection |\n| Test of controls | Risk of assessing control risk too low | Risk of assessing control risk too high |\n\nBear's receivables test is a test of details, so the confidence level comes from the 10% risk of incorrect acceptance: 100% - 10% = 90%. The 25% risk of incorrect rejection only affects how much extra work a misleading sample might cause, so it plays no part.\n\nThe confidence level also drives the sample size. At a 90% confidence level, the auditor accepts more risk than at 95%, so it can use a smaller sample; moving to 99% would require a larger one. See [Confidence Level](/aud/audit-sampling/audit-sampling-concepts#confidence-level).",
+      "text": "The **confidence level** (or reliability level) is how sure the auditor wants to be that the sample will not mislead in the dangerous direction, making things look better than they are.\n\nConfidence level + acceptable effectiveness risk = 100%.\n\n| Procedure | Effectiveness risk that sets the confidence level | Efficiency risk, which does not |\n|---|---|---|\n| Test of details | Risk of incorrect acceptance | Risk of incorrect rejection |\n| Test of controls | Risk of assessing control risk too low | Risk of assessing control risk too high |\n\nSo for Bear's test of details, only the 10% risk of incorrect acceptance counts: 100% - 10% = 90%. A higher confidence level means a larger sample. See [Confidence Level](/aud/audit-sampling/audit-sampling-concepts#confidence-level).",
       "followups": [
         "What drives the acceptable risk of incorrect acceptance?",
         "Why does a higher confidence level need a larger sample?",
         "Is reliability level just another name for confidence level?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-AUD-00612.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-AUD-00612.mcq-explain-choices": 1,
-    "MCQ-AUD-00612.mcq-concept": 1,
+    "MCQ-AUD-00612.mcq-concept": 2,
     "MCQ-AUD-00612.mcq-steps": 1
   }
 }

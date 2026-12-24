@@ -3,32 +3,32 @@
   "hash": "681ab928b3d9",
   "answers": [
     {
-      "id": "MCQ-REG-00942.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00942.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that no privilege protects the notes in this criminal investigation. The §7525 privilege does not apply in criminal matters, and the attorney-client privilege reaches a CPA only when an attorney engages the CPA to help give legal advice.\n\n**No privilege protects the notes.** This is the answer. Kodiak engaged the CPA itself, before it had an attorney, and its officers spoke to her to get her own advice. That rules out a Kovel arrangement. The matter is now criminal, which rules out §7525. Federal law has no general accountant-client privilege to fall back on.\n\n**Section 7525 protects the notes.** The notes do relate to tax advice, but §7525 applies only in noncriminal tax matters before the IRS and noncriminal federal tax proceedings. It gives no protection once the matter is criminal.\n\n**Attorney-client privilege, since Kodiak later hired an attorney.** Under a Kovel arrangement, the attorney engages the CPA, and the communications are made in confidence for the purpose of obtaining legal advice from the attorney. Hiring an attorney a month later does not reach back to statements made to a CPA the client hired directly for her own advice.\n\n**The Fifth Amendment.** The privilege against self-incrimination is personal. It protects a person from being compelled to testify against himself, and requiring the CPA to produce her notes compels nothing from Kodiak's officers.\n\nThe order of hiring is the whole point. Had Kodiak retained an attorney first, and had the attorney engaged the CPA to help advise Kodiak, the officers' statements would most likely have been privileged, even in a criminal case.",
+      "text": "The answer is that no privilege protects the notes in this criminal investigation. Section 7525 does not apply to criminal matters, and the attorney-client privilege reaches a CPA only when an attorney engages the CPA to help give legal advice.\n\n**No privilege protects the notes.** This is the answer. Kodiak hired the CPA itself, to get the CPA's own advice, before it had an attorney. Federal law has no general accountant-client privilege to fall back on.\n\n**The tax practitioner privilege protects the notes, because they relate to tax advice.** They relate to tax advice, but this matter is criminal.\n\n**Attorney-client privilege, since Kodiak later hired an attorney.** This needs a *Kovel* arrangement: the attorney engages the CPA to help give legal advice. Hiring an attorney a month later does not reach back to earlier statements to a CPA Kodiak hired directly.\n\n**The Fifth Amendment.** The right against self-incrimination is personal. Making the CPA produce her notes does not force Kodiak's officers to testify.",
       "followups": [
         "Would §7525 protect the notes in a civil examination?",
         "Can Kodiak's return preparer serve as the Kovel accountant?",
         "What three points decide whether a Kovel arrangement applies?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00942.mcq-concept.v2",
+      "id": "MCQ-REG-00942.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests the Kovel arrangement: how the attorney-client privilege can extend to an accountant. The idea comes from *United States v. Kovel*. An attorney who needs help understanding a client's finances may engage an accountant to interpret them, much as the attorney might hire a translator. Communications made in confidence to obtain legal advice from the attorney stay privileged even though an accountant takes part.\n\nThree points decide whether the privilege applies:\n\n- **Who engages the CPA.** The attorney does, usually in a separate engagement letter, and the CPA works at the attorney's direction.\n- **What the CPA does.** The CPA helps the attorney give legal advice. Accounting work or the CPA's own advice, such as return preparation, is not covered.\n- **Where it applies.** In criminal as well as civil matters, which is its great advantage over §7525.\n\nKodiak fails the first two points. It engaged the CPA directly, before any attorney was involved, and its officers explained the transactions to get the CPA's own advice. Hiring an attorney later does not change who engaged the CPA or why. Because the matter is now criminal, §7525 offers nothing either, so the notes are unprotected.\n\nThe practical rule: a taxpayer who may face a criminal tax investigation should hire an attorney first and let the attorney engage the CPA.\n\nSee [Privilege Through the Client's Attorney](/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#privilege-through-the-clients-attorney) in the chapter.",
+      "text": "Under *United States v. Kovel*, the attorney-client privilege can extend to an accountant who helps an attorney understand a client's finances, much like a translator. The communications must be confidential and made to get legal advice from the attorney.\n\n- **Who engages the CPA.** The attorney does, and the CPA works at the attorney's direction.\n- **What the CPA does.** The CPA helps the attorney give legal advice. Return preparation or the CPA's own advice is not covered.\n- **Where it applies.** Criminal as well as civil matters, unlike §7525.\n\nKodiak engaged the CPA directly to get the CPA's own advice. Hiring an attorney later changes neither fact. A taxpayer who may face a criminal investigation should hire an attorney first.\n\nSee [Privilege Through the Client's Attorney](/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#privilege-through-the-clients-attorney).",
       "followups": [
         "Does a Kovel arrangement hold up against an IRS summons?",
         "Why can't the return preparer be inside the arrangement?",
         "Do state accountant privileges help in a federal case?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00942.mcq-explain-choices": 2,
-    "MCQ-REG-00942.mcq-concept": 2
+    "MCQ-REG-00942.mcq-explain-choices": 3,
+    "MCQ-REG-00942.mcq-concept": 3
   }
 }

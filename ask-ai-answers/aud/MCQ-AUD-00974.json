@@ -3,33 +3,33 @@
   "hash": "2cf996cbfecf",
   "answers": [
     {
-      "id": "MCQ-AUD-00974.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00974.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Bear City presents MD&A as required supplementary information. The test is where the matter lives: inside the financial statements, or outside them. Required supplementary information accompanies the basic financial statements but is not part of them, so the paragraph about it is an other-matter paragraph.\n\n**Polar Inc. changed its inventory method, with a material effect.** A change in accounting principle is disclosed in the notes, and AU-C 708 requires an emphasis-of-matter paragraph that points to that note. The paragraph is required, but it is emphasis, not other matter.\n\n**Kodiak Corp. prepares its statements on the cash basis of accounting.** AU-C 800 requires an emphasis-of-matter paragraph that refers to the note describing the special-purpose framework. The basis is disclosed in the statements, so the paragraph points inward.\n\n**Bear City presents MD&A as required supplementary information.** This is the answer. The GASB requires the MD&A to accompany the basic financial statements, but it is not part of them. Under AU-C 730, the auditor's report includes an other-matter paragraph stating that the auditor applied limited procedures to the information and does not express an opinion or provide any assurance on it.\n\n**Grizzly Industries discloses a fire after year-end that shut its main plant.** A properly disclosed subsequent event is in the financial statements, so a paragraph pointing to it is an emphasis-of-matter paragraph. Here the paragraph is the auditor's choice, for an unusually important subsequent event.\n\nAll four reports carry unmodified opinions, which fits: neither kind of paragraph modifies the opinion.",
+      "text": "The answer is Bear City presents MD&A as required supplementary information. MD&A accompanies the basic financial statements but is not part of them, so it takes an other-matter paragraph.\n\n**Polar Inc. changed its inventory method, with a material effect.** The change is disclosed in the notes, and AU-C 708 requires an emphasis-of-matter paragraph pointing to that note.\n\n**Kodiak Corp. prepares its statements on the cash basis of accounting.** AU-C 800 requires an emphasis-of-matter paragraph referring to the note that describes the framework.\n\n**Bear City presents MD&A as required supplementary information.** This is the answer. Under AU-C 730, an other-matter paragraph says the auditor applied limited procedures and gives no opinion or assurance on it.\n\n**Grizzly Industries discloses a fire after year-end that shut its main plant.** A disclosed subsequent event is in the statements, so the auditor may point to it with an emphasis-of-matter paragraph.",
       "followups": [
         "What exactly does the paragraph on RSI say?",
         "Is an emphasis paragraph on Grizzly's fire ever required?",
         "What if Bear City omitted its MD&A entirely?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00974.mcq-concept.v1",
+      "id": "MCQ-AUD-00974.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the line between the two kinds of paragraph. Both add information without changing the opinion, but they point in opposite directions: an emphasis-of-matter paragraph points into the statements, and an other-matter paragraph tells readers about something outside them.\n\n| Feature | Emphasis of matter | Other matter |\n|---|---|---|\n| Subject | A matter disclosed in the financial statements | A matter not in the financial statements |\n| Purpose | Point readers to a properly disclosed matter that is fundamental to understanding the statements | Explain something about the audit, the auditor's responsibilities, or the report |\n| Typical examples | Change in accounting principle, restatement, special-purpose framework | Predecessor auditor, prior period reviewed, supplementary information, required supplementary information, restricted use |\n\nApplying the test to each client:\n\n- Polar's change in inventory method is disclosed in a note: emphasis of matter, required by AU-C 708.\n- Kodiak's cash basis is described in a note: emphasis of matter, required by AU-C 800.\n- Grizzly's fire is a disclosed subsequent event: emphasis of matter, at the auditor's choice.\n- Bear City's MD&A is required supplementary information, which accompanies the statements but is not part of them: other matter.\n\nSo Bear City's MD&A is the matter reported in an other-matter paragraph, which says the auditor applied limited procedures and expresses no opinion or assurance on it. See [When an Other-Matter Paragraph Is Required](/aud/completing-the-audit-and-reporting/emphasis-of-matter-and-other-matter-paragraphs#when-an-other-matter-paragraph-is-required).",
+      "text": "Both paragraphs add information without changing the opinion. An emphasis-of-matter paragraph points into the statements. An other-matter paragraph covers something outside them.\n\n| Feature | Emphasis of matter | Other matter |\n|---|---|---|\n| Subject | A matter disclosed in the financial statements | A matter not in the financial statements |\n| Purpose | Point readers to a properly disclosed matter that is fundamental to understanding the statements | Explain something about the audit, the auditor's responsibilities, or the report |\n| Typical examples | Change in accounting principle, restatement, special-purpose framework | Predecessor auditor, prior period reviewed, supplementary information, required supplementary information, restricted use |\n\nSo required supplementary information, such as Bear City's MD&A, goes in an other-matter paragraph, while Polar's, Kodiak's, and Grizzly's matters are disclosed in the statements.\n\nSee [When an Other-Matter Paragraph Is Required](/aud/completing-the-audit-and-reporting/emphasis-of-matter-and-other-matter-paragraphs#when-an-other-matter-paragraph-is-required).",
       "followups": [
         "Where does a letter to shareholders get reported?",
         "Why does a reviewed prior year get an other-matter paragraph?",
         "Do issuer reports use other-matter paragraphs?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00974.mcq-explain-choices": 1,
-    "MCQ-AUD-00974.mcq-concept": 1,
+    "MCQ-AUD-00974.mcq-explain-choices": 2,
+    "MCQ-AUD-00974.mcq-concept": 2,
     "MCQ-AUD-00974.mcq-remember": 1
   }
 }

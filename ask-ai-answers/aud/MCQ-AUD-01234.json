@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-01234.mcq-concept.v1",
+      "id": "MCQ-AUD-01234.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the cap in Step 3 of major program determination. After classifying programs (Step 1) and identifying low-risk Type A programs (Step 2), the auditor looks for high-risk Type B programs. Two limits keep that step manageable:\n\n- **Which Type B programs are assessed:** only those that exceed 25% of the Type A threshold. Smaller ones are not risk-assessed.\n- **How many must be identified as high risk:** no more than **one-fourth of the number of low-risk Type A programs**.\n\nThe cap ties the count back to Step 2. For Bear County:\n\n| Fact | Count |\n|---|---:|\n| Type A programs | 12 |\n| Low-risk Type A programs | 8 |\n| Type B programs risk-assessed (over 25% of the threshold) | 6 |\n| Type B programs that could be high risk | 5 |\n| Maximum high-risk Type B programs required: 8 ÷ 4 | 2 |\n\nIn Step 4, the four Type A programs that are not low risk become major programs, the high-risk Type B programs identified join them, and the coverage rule adds programs if needed. The chapter's worked example applies the same cap: four low-risk Type A programs, so no more than one high-risk Type B program.\n\nSo the auditor is required to identify at most 2 high-risk Type B programs, even though five could qualify. See [Step 3: Identify High-Risk Type B Programs](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#step-3-identify-high-risk-type-b-programs).",
+      "text": "Step 3 finds high-risk Type B programs, after Step 2 finds the low-risk Type A ones. Two limits keep it manageable. The auditor assesses only Type B programs above 25% of the Type A threshold, and need not identify more high-risk Type B programs than **one-fourth the number of low-risk Type A programs**.\n\n| Fact | Count |\n|---|---:|\n| Low-risk Type A programs | 8 |\n| Type B programs that could be high risk | 5 |\n| Maximum required: 8 ÷ 4 | 2 |\n\nSo the auditor need identify at most 2, even though five could qualify. See [Step 3: Identify High-Risk Type B Programs](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#step-3-identify-high-risk-type-b-programs).",
       "followups": [
         "What happens to Type B programs under the 25% floor?",
         "What if all 12 Type A programs were low risk?",
         "Do the high-risk Type B programs count toward coverage?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-AUD-01234.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-AUD-01234.mcq-explain-choices": 1,
-    "MCQ-AUD-01234.mcq-concept": 1,
+    "MCQ-AUD-01234.mcq-concept": 2,
     "MCQ-AUD-01234.mcq-steps": 1
   }
 }

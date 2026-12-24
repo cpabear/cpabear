@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00491.mcq-steps.v1",
+      "id": "MCQ-FAR-00491.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Read how the bonus is measured.** 25% of net income after the bonus.\n2. **Set up the equation.** B = 25% × ($150,000 - B).\n3. **Solve it.** B + 0.25B = $37,500, so 1.25B = $37,500 and B = $30,000. Shortcut: $150,000 × 0.25 ÷ 1.25 = $30,000.\n4. **Check the bonus.** $150,000 - $30,000 = $120,000, and 25% × $120,000 = $30,000.\n5. **Divide the rest 60:40.** Bear 60% × $120,000 = $72,000. Polar 40% × $120,000 = $48,000.\n6. **Add Polar's bonus.** $30,000 + $48,000 = $78,000.\n7. **Leave out the drawings.** The $50,000 and $70,000 withdrawals do not affect the division.\n\nCheck: $30,000 + $72,000 + $48,000 = $150,000, which is net income.\n\nOn the exam, \"after the bonus\" means divide by 1 plus the rate; \"before the bonus\" means multiply net income by the rate.",
+      "text": "1. **Set up the bonus.** B = 25% × ($150,000 - B).\n2. **Solve.** 1.25B = $37,500, so B = $30,000.\n3. **Divide the rest.** $150,000 - $30,000 = $120,000, and Polar's 40% is $48,000.\n4. **Add the bonus.** $30,000 + $48,000 = **$78,000**.\n\nThe drawings are not used.",
       "followups": [
         "What if net income were $100,000?",
         "How much did Polar's capital change during Year 2?",
         "Does the bonus appear on Kodiak's income statement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-FAR-00491.mcq-explain-choices": 1,
     "MCQ-FAR-00491.mcq-concept": 1,
-    "MCQ-FAR-00491.mcq-steps": 1
+    "MCQ-FAR-00491.mcq-steps": 2
   }
 }

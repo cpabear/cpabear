@@ -3,33 +3,33 @@
   "hash": "f02142b4548a",
   "answers": [
     {
-      "id": "MCQ-REG-00084.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00084.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the CPA is not liable, because detecting theft was outside the engagement and nothing hinted at it. A CPA's duty reaches only as far as the work she agreed to do, and she noticed nothing that would have required her to speak up.\n\n**Not liable, because detecting theft was outside the engagement and nothing hinted at it.** This is the answer. The signed letter limited the engagement to preparing the return from the bookkeeper's trial balance and said the CPA would not audit or verify the information. A CPA in a limited engagement must tell the client about signs of a problem she actually notices, but nothing in the trial balance or Polar's answers suggested one. She breached no duty, so the negligence claim fails.\n\n**Liable, because a CPA must detect any material fraud in a client's records.** No such general duty exists. A CPA's duty is defined by the engagement, and a CPA hired only to prepare a return has not undertaken to audit the books or to search for fraud.\n\n**Liable, because the theft passed through accounts on the return she prepared.** Preparing a return from a client's trial balance is not an audit of the accounts behind it. The $70,000 ran through accounts the CPA never examined, and she was entitled to rely on the client's information because nothing suggested a problem.\n\n**Not liable, because a signed engagement letter bars every negligence claim the client could bring.** This reaches the right result for the wrong reason. An engagement letter defines the CPA's duties; it does not excuse negligence in performing them. Had the CPA made a careless error in the return itself, Polar could still sue. She wins here only because the theft fell outside her duties and she saw no sign of it.",
+      "text": "The answer is that the CPA is not liable, because detecting theft was outside the engagement and nothing hinted at it. A CPA's duty reaches as far as the work she agreed to do.\n\n**Not liable, because detecting theft was outside the engagement and nothing hinted at it.** This is the answer. The letter ruled out auditing or verifying, and she saw no warning signs.\n\n**Liable, because a CPA must detect any material fraud in a client's records.** There is no such general duty. Preparing a return is not an audit.\n\n**Liable, because the theft passed through accounts on the return she prepared.** She never examined those accounts and could rely on Polar's information.\n\n**Not liable, because a signed engagement letter bars every negligence claim the client could bring.** A letter defines duties. It does not excuse careless work within them.",
       "followups": [
         "What if the CPA had noticed unexplained payments?",
         "What should an engagement letter say the CPA won't do?",
         "What happens when there is no written engagement letter?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00084.mcq-concept.v1",
+      "id": "MCQ-REG-00084.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the scope of the engagement: how far a CPA's duty to a client reaches.\n\nIn plain English, a CPA is responsible for the job she took on, not for every job she could have done. That is why the written engagement letter matters. It states the services, the returns and periods covered, what the client must provide, and what the CPA will not do.\n\nThe rule has a limit and an exception:\n\n| What the CPA encountered | Her duty |\n|---|---|\n| Nothing that suggested a problem | No duty to search for errors or theft beyond what the return work involves |\n| Signs of a problem, such as missing invoices or unexplained payments | Must tell the client, even if investigating is outside the engagement |\n\nPolar's letter limited the work to preparing the return from the bookkeeper's trial balance, with no audit or verification. The trial balance and Polar's answers to her questions suggested nothing wrong, and the theft ran through accounts she never examined. So she falls in the first row: she had no duty to find the $70,000, and without a breach of duty, Polar's negligence claim fails. Notice that the letter wins the case by defining her duties, not by excusing careless work. See [The Scope of the Engagement](/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#the-scope-of-the-engagement).",
+      "text": "A CPA is responsible for the job she agreed to do. The written engagement letter shows what that was.\n\n- If nothing suggests a problem, she has no duty to search for errors or theft beyond what the work involves.\n- If she notices signs of a problem, such as missing invoices or unexplained payments, she must tell the client, even if investigating is outside the engagement.\n\nNothing here suggested a problem, so she breached no duty. See [The Scope of the Engagement](/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#the-scope-of-the-engagement).",
       "followups": [
         "What did the 1136 Tenants case decide?",
         "Must a CPA investigate the problems she notices?",
         "May the CPA rely on the client's trial balance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00084.mcq-explain-choices": 1,
-    "MCQ-REG-00084.mcq-concept": 1,
+    "MCQ-REG-00084.mcq-explain-choices": 2,
+    "MCQ-REG-00084.mcq-concept": 2,
     "MCQ-REG-00084.mcq-remember": 1
   }
 }

@@ -3,16 +3,16 @@
   "hash": "1a15cceae7a3",
   "answers": [
     {
-      "id": "MCQ-FAR-01441.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-01441.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the market expects Bear to grow faster. With the same EPS and the same dividend, the only difference between the two companies is the price investors pay, and a higher price per dollar of earnings usually reflects expected growth.\n\n**The market expects Bear to grow faster.** Bear's P/E ratio is $50 ÷ $2.00 = 25.0, and Polar's is $20 ÷ $2.00 = 10.0. Investors pay $25 for each dollar of Bear's current earnings, which makes sense when they expect those earnings to grow.\n\n**Bear's payout ratio is higher.** The payout ratio is dividends per share ÷ EPS, and it is $0.60 ÷ $2.00 = 30% for both companies. The share price does not enter the payout ratio at all, so it cannot explain the difference.\n\n**Bear's dividend yield is higher.** The yield divides the dividend by the price, so the same $0.60 on a higher price gives a lower yield: $0.60 ÷ $50 = 1.2% for Bear and $0.60 ÷ $20 = 3.0% for Polar. A company with a high P/E usually has the lower yield, as Bear does here.\n\n**Bear's stock is cheaper relative to earnings.** This reads the P/E ratio upside down. A P/E of 25.0 means Bear's stock costs more per dollar of earnings than Polar's at 10.0.\n\n| Ratio | Bear | Polar |\n|---|---:|---:|\n| P/E ratio | 25.0 | 10.0 |\n| Dividend payout ratio | 30% | 30% |\n| Dividend yield | 1.2% | 3.0% |",
+      "text": "The answer is that the market expects Bear to grow faster. EPS and dividends match, but investors pay far more for Bear's stock.\n\n**The market expects Bear to grow faster.** This is the answer. Bear's P/E is $50 ÷ $2.00 = 25.0, against Polar's $20 ÷ $2.00 = 10.0. A high P/E usually signals expected growth.\n\n**Bear's payout ratio is higher.** Both pay out $0.60 ÷ $2.00 = 30% of earnings. The share price does not enter this ratio.\n\n**Bear's dividend yield is higher.** It is lower, because the same dividend is divided by a higher price: 1.2% for Bear against 3.0% for Polar.\n\n**Bear's stock is cheaper relative to earnings.** It is more expensive: investors pay $25 per dollar of earnings, against $10 for Polar.",
       "followups": [
         "How is dividend yield related to payout and P/E?",
         "What does a low P/E ratio usually suggest?",
         "How is EPS computed when there is preferred stock?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-01441.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01441.mcq-explain-choices": 1,
+    "MCQ-FAR-01441.mcq-explain-choices": 2,
     "MCQ-FAR-01441.mcq-concept": 1,
     "MCQ-FAR-01441.mcq-remember": 1
   }

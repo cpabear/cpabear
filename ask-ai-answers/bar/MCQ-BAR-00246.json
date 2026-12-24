@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00246.mcq-concept.v1",
+      "id": "MCQ-BAR-00246.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the expected value of perfect information, which puts a price on a forecast.\n\nThe idea: information is worth paying for only because it could change the decision. Without the study, Grizzly builds, since the expected NPV is positive, and it accepts a 60% chance of losing $300,000. A study that reveals demand in advance lets Grizzly build only when demand will be strong and walk away when it will be weak.\n\nThe rule: EVPI = expected value of deciding after learning the outcome - expected value of deciding now.\n\n| Decision | Strong (40%) | Weak (60%) | Expected NPV |\n|---|---:|---:|---:|\n| Decide now: build | $800,000 | ($300,000) | $140,000 |\n| Decide after the study | $800,000 (build) | $0 (do not build) | $320,000 |\n| EVPI | | | $180,000 |\n\nThe whole gain comes from the weak-demand branch, where the study turns a $300,000 loss into $0. So EVPI also equals the expected loss avoided: 0.60 × $300,000 = $180,000. It is the most Grizzly should pay for a perfectly reliable study, and since real studies are never perfect, a ceiling on what any study is worth. The answer is $180,000. See [Decision Trees and the Value of Information](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#decision-trees-and-the-value-of-information).",
+      "text": "Information is worth paying for only if it could change the decision. Without the study, Grizzly builds. With it, Grizzly builds only when demand will be strong.\n\nEVPI = expected value after learning the outcome - expected value deciding now\n\n| Decision | Strong (40%) | Weak (60%) | Expected NPV |\n|---|---:|---:|---:|\n| Decide now: build | $800,000 | ($300,000) | $140,000 |\n| Decide after the study | $800,000 (build) | $0 (do not build) | $320,000 |\n| EVPI | | | $180,000 |\n\nIt is the most to pay for a perfectly reliable study. Real studies are imperfect, so it is a ceiling.\n\nSee [Decision Trees and the Value of Information](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#decision-trees-and-the-value-of-information).",
       "followups": [
         "How would a decision tree lay out Grizzly's choice?",
         "What if Grizzly would not build without the study?",
         "Should Grizzly buy the study for $200,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00246.mcq-steps.v1",
+      "id": "MCQ-BAR-00246.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Value deciding now.** 0.40 × $800,000 + 0.60 × (-$300,000) = $320,000 - $180,000 = $140,000. That beats the $0 of not building, so without the study Grizzly builds.\n2. **Value deciding with perfect information.** If the study shows strong demand, build: 0.40 × $800,000 = $320,000. If it shows weak demand, do not build: 0.60 × $0 = $0. Total: $320,000.\n3. **Subtract.** EVPI = $320,000 - $140,000 = $180,000.\n4. **Check with the loss avoided.** The study helps only on the weak branch, where it avoids the $300,000 loss: 0.60 × $300,000 = $180,000.\n\nThe answer is $180,000.\n\nOn the exam, the check in step 4 is also a shortcut. When the best choice without information is to go ahead, and walking away is worth $0, EVPI is the probability of the bad outcome times the loss it avoids.",
+      "text": "1. **Value deciding now.** 0.40 × $800,000 + 0.60 × (-$300,000) = $140,000. It is positive, so Grizzly would build.\n2. **Value deciding with the study.** Build only when demand is strong: 0.40 × $800,000 = $320,000. Weak demand means no plant and $0.\n3. **Take the difference.** $320,000 - $140,000 = $180,000.\n\nGrizzly should pay at most **$180,000**.",
       "followups": [
         "What if strong demand had only a 20% probability?",
         "Why is EVPI an upper limit for a real study?",
         "What is the expected NPV if the study costs $60,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00246.mcq-explain-choices": 1,
-    "MCQ-BAR-00246.mcq-concept": 1,
-    "MCQ-BAR-00246.mcq-steps": 1
+    "MCQ-BAR-00246.mcq-concept": 2,
+    "MCQ-BAR-00246.mcq-steps": 2
   }
 }

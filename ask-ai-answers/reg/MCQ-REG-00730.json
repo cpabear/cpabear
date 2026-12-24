@@ -3,33 +3,33 @@
   "hash": "ad26adcb3070",
   "answers": [
     {
-      "id": "MCQ-REG-00730.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00730.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is on Taylor's Schedule C through March 31, then on a Form 1065. Cub Catering's default classification follows its number of members, and that number changed on April 1, when Riley became a second member.\n\n**On Taylor's Schedule C through March 31, then on a Form 1065.** This is the answer. Through March 31, Cub Catering had one member and no election, so it was a disregarded entity and its income belonged on Taylor's Schedule C. On April 1 it gained a second member and became a partnership by default. Its results from April 1 through December 31 go on its first Form 1065, with K-1s for Taylor and Riley.\n\n**On Taylor's Schedule C for all of 2026, as Taylor still owns 75%.** This looks at the size of the largest interest. Default classification counts members, not percentages. A 75% owner with one other member is a member of a two-member LLC, which is a partnership.\n\n**On Taylor's Schedule C for all of 2026, as no Form 8832 was filed.** This assumes a change in classification needs an election. Form 8832 is for choosing a classification other than the default. When the number of members changes, the default classification changes by itself, with no form.\n\n**On a Form 1065 for all of 2026, as it has two members at year-end.** This tests the member count once, at year-end. The classification changes on the date the second member joins, so the first three months stay on Taylor's Schedule C.\n\nBecause Riley contributed $50,000 of cash to the LLC, rather than buying part of Taylor's interest, Taylor is treated as contributing all of the LLC's assets to the new partnership and Riley as contributing the cash. Neither recognizes gain under §721.",
+      "text": "The answer is on Taylor's Schedule C through March 31, then on a Form 1065. Riley became the second member on April 1.\n\n**On Taylor's Schedule C through March 31, then on a Form 1065.** This is the answer. With one member, the LLC was disregarded. From April 1 it is a partnership, which reports the rest of 2026 on Form 1065 with K-1s for both members.\n\n**On Taylor's Schedule C for all of 2026, as Taylor still owns 75%.** Default classification counts members, not ownership percentages. Two members make a partnership, even if one owns 75%.\n\n**On Taylor's Schedule C for all of 2026, as no Form 8832 was filed.** The default changes by itself when the member count changes. No form is needed.\n\n**On a Form 1065 for all of 2026, as it has two members at year-end.** The change happens when the second member joins, not for the whole year.",
       "followups": [
         "What if Riley bought part of Taylor's interest instead?",
         "What happens if Riley later leaves the LLC?",
         "Who receives a K-1 from Cub Catering for 2026?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00730.mcq-concept.v1",
+      "id": "MCQ-REG-00730.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what happens to an LLC's default classification when its number of members changes.\n\nThe default rule turns only on the head count: one member is a disregarded entity, two or more a partnership. So the classification moves on its own whenever the head count moves. No Form 8832 or other filing is needed, and the change happens on the date the membership changes, not at the start or end of the year.\n\nCub Catering's 2026 therefore splits in two:\n\n| Period | Members | Classification | Reported on |\n|---|---|---|---|\n| January 1 to March 31 | Taylor | Disregarded entity | Taylor's Schedule C |\n| April 1 to December 31 | Taylor and Riley | Partnership | Cub Catering's Form 1065, with K-1s |\n\nHow the new member comes in decides whether the change is taxed. Riley contributed cash to the LLC, so Taylor is treated as contributing all of the LLC's assets to a new partnership and Riley as contributing the cash, and neither recognizes gain or loss under §721. Had Riley instead bought 25% of the LLC from Taylor, Taylor would have been treated as selling that share of each LLC asset, a taxable sale, before both contributed their shares to the partnership.\n\nEither way, the reporting is the same: Taylor's Schedule C through March 31, and a Form 1065 from April 1. See [When the number of members changes](/reg/taxation-of-entities/limited-liability-company#when-the-number-of-members-changes).",
+      "text": "By default, an LLC with one member is a disregarded entity, and one with two or more is a partnership. The classification changes by itself on the date the member count changes. No Form 8832 is needed.\n\n| Period | Members | Classification | Reported on |\n|---|---|---|---|\n| January 1 to March 31 | Taylor | Disregarded entity | Taylor's Schedule C |\n| April 1 to December 31 | Taylor and Riley | Partnership | Cub Catering's Form 1065, with K-1s |\n\nRiley contributed cash to the LLC. Taylor is treated as contributing the LLC's assets to the new partnership, and neither recognizes gain or loss. Had Riley bought the 25% from Taylor, Taylor would have had a taxable sale of that share of each asset. See [When the number of members changes](/reg/taxation-of-entities/limited-liability-company#when-the-number-of-members-changes).",
       "followups": [
         "Why is Riley's cash contribution tax free?",
         "What if the LLC had already elected corporate status?",
         "What happens when a partnership LLC drops to one member?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00730.mcq-explain-choices": 1,
-    "MCQ-REG-00730.mcq-concept": 1,
+    "MCQ-REG-00730.mcq-explain-choices": 2,
+    "MCQ-REG-00730.mcq-concept": 2,
     "MCQ-REG-00730.mcq-remember": 1
   }
 }

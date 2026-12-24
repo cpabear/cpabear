@@ -3,33 +3,33 @@
   "hash": "b33d54796a8a",
   "answers": [
     {
-      "id": "MCQ-REG-00783.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00783.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the corporation that converted in 2023 and sells land it bought in 2010. It is the only one whose gain both arose while it was a C corporation and is recognized within five years after the conversion, so it owes the built-in gains tax.\n\n**Always an S corporation; sells land it bought in 2016.** This corporation never had C corporation years, so none of its appreciation arose under the corporate tax. The built-in gains tax applies only to former C corporations. The gain passes through to the shareholders, and the corporation pays no tax.\n\n**Converted in 2018; sells land it bought in 2010.** The land did carry appreciation from C corporation years, but the tax reaches only gain recognized within five years after the conversion. That period ran from January 1, 2018, through December 31, 2022. A 2026 sale falls outside it, so the gain simply passes through.\n\n**Converted in 2023; sells land it bought in 2024.** The sale falls within the five years, but land bought after the conversion carries no appreciation from C corporation years. All of its gain arose while the corporation was an S corporation, so the built-in gains tax does not reach it.\n\n**Converted in 2023; sells land it bought in 2010.** This is the answer. The land was worth more than its basis on January 1, 2023, when the election took effect, and the 2026 sale falls within the five years that began that day. The corporation pays tax on the built-in gain at the corporate level.\n\nThe tax exists to keep a C corporation from avoiding corporate tax on gains from its C years by electing S status just before a sale.",
+      "text": "The answer is the corporation that converted in 2023 and sells land it bought in 2010. Its gain arose while it was a C corporation and is recognized within five years after conversion, so it owes the built-in gains tax.\n\n**Always an S corporation; sells land it bought in 2016.** It never had C corporation years, so the tax does not apply.\n\n**Converted in 2018; sells land it bought in 2010.** The five-year period ran through 2022, so this 2026 gain simply passes through.\n\n**Converted in 2023; sells land it bought in 2024.** Land bought after conversion has no appreciation from C years.\n\n**Converted in 2023; sells land it bought in 2010.** This is the answer. The land was appreciated on January 1, 2023, and the sale is within five years.",
       "followups": [
         "Why does land bought after conversion escape the tax?",
         "What if the 2023 converter waited until 2028 to sell?",
         "What if the land was worth less than basis at conversion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00783.mcq-concept.v1",
+      "id": "MCQ-REG-00783.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the built-in gains tax, one of the few times an S corporation pays federal income tax itself.\n\nIn plain English: appreciation that built up while a corporation was a C corporation should bear corporate tax. If a C corporation could elect S status and then sell its appreciated assets the next day, that appreciation would escape the corporate level entirely. The built-in gains tax closes that door for a limited time.\n\nThe rule has two conditions, and both must be met:\n\n| Condition | Question to ask |\n|---|---|\n| Built-in gain | Did the corporation own the asset at conversion, when it was worth more than its basis? |\n| Recognition period | Is the gain recognized within five years after the conversion? |\n\nApply them to the four corporations selling land in 2026:\n\n| Corporation | Built-in gain? | Within five years? | Corporate tax? |\n|---|---|---|---|\n| Always an S corporation | No | Not applicable | No |\n| Converted 2018, land from 2010 | Yes | No (ended 2022) | No |\n| Converted 2023, land from 2024 | No | Yes | No |\n| Converted 2023, land from 2010 | Yes | Yes | Yes |\n\nOnly the last meets both conditions. The other three pass their gains through to the shareholders, as an S corporation normally does. See [Ordinary business income and separately stated items](/reg/taxation-of-entities/s-corporation#ordinary-business-income-and-separately-stated-items).",
+      "text": "The built-in gains tax stops a C corporation from electing S status and then selling appreciated assets without corporate tax. It applies only if both are true:\n\n| Condition | Question to ask |\n|---|---|\n| Built-in gain | Did the corporation own the asset at conversion, when it was worth more than its basis? |\n| Recognition period | Is the gain recognized within five years after the conversion? |\n\nOnly the corporation that converted in 2023 and sells 2010 land meets both. The others pass their gains through to shareholders. See [Ordinary business income and separately stated items](/reg/taxation-of-entities/s-corporation#ordinary-business-income-and-separately-stated-items).",
       "followups": [
         "When does the excess net passive income tax apply?",
         "Does an always-S corporation ever pay corporate tax?",
         "How does the 2018 converter's gain reach its shareholders?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00783.mcq-explain-choices": 1,
-    "MCQ-REG-00783.mcq-concept": 1,
+    "MCQ-REG-00783.mcq-explain-choices": 2,
+    "MCQ-REG-00783.mcq-concept": 2,
     "MCQ-REG-00783.mcq-remember": 1
   }
 }

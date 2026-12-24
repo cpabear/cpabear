@@ -312,9 +312,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-reviewing-a-depreciation-schedule.corporate-business-income-limit.card-matters.v1",
+          "id": "reg-reviewing-a-depreciation-schedule.corporate-business-income-limit.card-matters.v2",
           "preset": "card-matters",
-          "text": "A return that shows a loss after a Section 179 deduction has almost surely broken this limit. Here the corporation would report a $70,000 loss it does not have, and might use it to reduce tax in other years. All of that has to be undone when it is found.\n\nThe limit also moves whenever another number does. If a reviewer finds $20,000 of depreciation that should not be there, the limit rises by $20,000, and so does the deduction. That is why Section 179 is fixed last. A reviewer who settles it first has to do it again after every other correction, or files a number that is already out of date.",
+          "text": "A Section 179 deduction can't create a loss. Deducting it all here would report a $70,000 loss that does not exist. The limit also moves: finding $20,000 of extra depreciation raises it by $20,000. So fix Section 179 last, after other corrections.",
           "followups": [
             "How do I track the carryforward on Form 4562?",
             "Which income is left out of the limit?",
@@ -327,7 +327,7 @@
       "versions": {
         "reg-reviewing-a-depreciation-schedule.corporate-business-income-limit.card-plain": 1,
         "reg-reviewing-a-depreciation-schedule.corporate-business-income-limit.card-steps": 1,
-        "reg-reviewing-a-depreciation-schedule.corporate-business-income-limit.card-matters": 1
+        "reg-reviewing-a-depreciation-schedule.corporate-business-income-limit.card-matters": 2
       }
     }
   ]

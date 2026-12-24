@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00097.mcq-concept.v1",
+      "id": "MCQ-BAR-00097.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the split between normal and abnormal spoilage in process costing, and where each one's cost goes.\n\nSome units fail inspection. An efficient process always loses a few, and that **normal spoilage** is part of what good units cost to make, so its cost is added to the good units that pass inspection. Spoilage beyond that level, from a breakdown or careless work, is **abnormal spoilage**. It is not part of what a good unit should cost, so U.S. GAAP charges it to expense in the period as a loss rather than carrying it in inventory.\n\nTwo rules set the numbers:\n\n- Normal spoilage is usually stated as a percentage of the **good units** that pass inspection, not of all units inspected.\n- Spoiled units carry the work done on them up to the inspection point. With inspection at the end, they are complete.\n\n| Grizzly, March | Units | Cost at $12.00 | Goes to |\n|---|---:|---:|---|\n| Normal spoilage: 2.5% × 25,000 | 625 | $7,500 | Cost of the good units |\n| Abnormal spoilage: 1,000 - 625 | 375 | $4,500 | Loss from abnormal spoilage |\n\n```journal\nMarch 31, Year 2\nDr. Loss from Abnormal Spoilage[lo] 4,500\nCr. Work in Process (Finishing)[a] 4,500\n```\n\nUnits still in process at March 31 have not reached inspection, so they carry no spoilage cost. The loss is $4,500. See [Spoiled Units in Process Costing](/bar/business-analysis-historical/costing-methods#spoiled-units-in-process-costing).",
+      "text": "- **Normal spoilage** happens even in an efficient process. Its cost is added to the good units.\n- **Abnormal spoilage** is anything beyond that. It is charged to a loss in the period.\n\nNormal spoilage is usually a percentage of **good** units that pass inspection. Spoiled units carry the work done up to the inspection point, so with inspection at the end, they are complete. Units not yet inspected carry no spoilage cost.\n\n```journal\nMarch 31, Year 2\nDr. Loss from Abnormal Spoilage[lo] 4,500\nCr. Work in Process (Finishing)[a] 4,500\n```\n\nSee [Spoiled Units in Process Costing](/bar/business-analysis-historical/costing-methods#spoiled-units-in-process-costing).",
       "followups": [
         "How is the normal spoilage cost spread per good unit?",
         "Why base normal spoilage on good units only?",
         "Do spoiled units count in equivalent units?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00097.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00097.mcq-explain-choices": 1,
-    "MCQ-BAR-00097.mcq-concept": 1,
+    "MCQ-BAR-00097.mcq-concept": 2,
     "MCQ-BAR-00097.mcq-steps": 1
   }
 }

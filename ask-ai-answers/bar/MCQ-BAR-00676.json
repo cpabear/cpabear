@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00676.mcq-concept.v1",
+      "id": "MCQ-BAR-00676.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what comprehensive income from a translated subsidiary includes.\n\nThe idea: comprehensive income is every change in equity except transactions with owners. For a foreign subsidiary, that means its translated net income plus its translation adjustment in OCI. Dividends paid to Bear are a transaction with the owner, so they reduce net assets but not comprehensive income.\n\nThe rule: net income is translated at the average rate, dividends at the declaration-date rate, and net assets at the year-end rate. The translation adjustment is the figure that reconciles the change in translated net assets.\n\n| | Dollars |\n|---|--:|\n| Opening net assets, €900,000 × $1.10 | $990,000 |\n| Net income, €150,000 × $1.13 | 169,500 |\n| Translation adjustment (OCI) | 46,500 |\n| **Comprehensive income** | **216,000** |\n| Dividends, €50,000 × $1.12 | (56,000) |\n| Ending net assets, €1,000,000 × $1.15 | $1,150,000 |\n\nThe euro strengthened during the year, so the adjustment is a gain. By pieces: €900,000 × $0.05 = $45,000 on the opening net assets, plus €150,000 × $0.02 = $3,000 on the income, less €50,000 × $0.03 = $1,500 on the dividends paid out before the last rise: $46,500.\n\nThe table shows why the change in net assets ($160,000) is the wrong answer: it sits below the dividend line. Comprehensive income is the figure above it. See [Presenting the Translation Adjustment](/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#presenting-the-translation-adjustment).",
+      "text": "Comprehensive income is every change in equity except transactions with owners. For a foreign subsidiary, that is translated net income plus the translation adjustment. Dividends to Bear reduce net assets but not comprehensive income.\n\nTranslate net income at the average rate, dividends at the declaration rate, and net assets at the year-end rate. The adjustment reconciles the change in translated net assets, with dividends added back. See [Presenting the Translation Adjustment](/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#presenting-the-translation-adjustment).",
       "followups": [
         "Is the translation gain shown net of tax?",
         "How would a weakening euro change comprehensive income?",
         "Where does the $46,500 accumulate on the balance sheet?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00676.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00676.mcq-explain-choices": 1,
-    "MCQ-BAR-00676.mcq-concept": 1,
+    "MCQ-BAR-00676.mcq-concept": 2,
     "MCQ-BAR-00676.mcq-steps": 1
   }
 }

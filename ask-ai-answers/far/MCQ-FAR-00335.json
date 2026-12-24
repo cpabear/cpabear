@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00335.mcq-concept.v1",
+      "id": "MCQ-FAR-00335.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests when a paid sabbatical is accrued in advance.\n\nIn plain English: the answer depends on what the leave pays for. If the employee can spend the months however they like, the pay is a reward for the years already worked. If the employee must do research or service for the employer during the leave, the pay is for that future work.\n\nThe rule (ASC 710-10):\n\n| Kind of sabbatical | What it pays for | Accounting |\n|---|---|---|\n| No duties during the leave | Past service | Treated as accumulating: accrued over the required service period, when the other compensated absence conditions are met and the benefit does not grow with more service |\n| Granted only for research or service that benefits the employer | Future work during the leave | Nothing accrued in advance; expensed as the work is done |\n\nApplied to Bear:\n\n- **Manager.** No duties, a fixed benefit, payment probable and estimable. Sabbatical pay is $90,000 × 4/12 = $30,000, accrued over five years at $6,000 a year. After three years the liability is $18,000.\n- **Research engineer.** The leave exists only so the engineer can do research for Bear's product development. Nothing is accrued before the leave.\n\n```journal\nDec 31, Year 3\nDr. Compensation expense[x] 6,000\nCr. Sabbatical liability[l] 6,000\n```\n\nThe sabbatical liability at December 31, Year 3, is $18,000. See [Sabbatical Leave](/far/liabilities/current-liabilities-and-contingencies#sabbatical-leave).",
+      "text": "It depends on what the leave pays for. Under ASC 710-10:\n\n| Kind of sabbatical | What it pays for | Accounting |\n|---|---|---|\n| No duties during the leave | Past service | Treated as accumulating: accrued over the required service period, when the other compensated absence conditions are met and the benefit does not grow with more service |\n| Granted only for research or service that benefits the employer | Future work during the leave | Nothing accrued in advance; expensed as the work is done |\n\nThe manager has no duties, so the leave rewards past service. The engineer may only do research for Bear, so it pays for future work.\n\nSee [Sabbatical Leave](/far/liabilities/current-liabilities-and-contingencies#sabbatical-leave).",
       "followups": [
         "How does vesting differ from accumulating for a sabbatical?",
         "What happens to the liability when the manager takes the leave?",
         "What if the manager's leave required teaching duties?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00335.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00335.mcq-explain-choices": 1,
-    "MCQ-FAR-00335.mcq-concept": 1,
+    "MCQ-FAR-00335.mcq-concept": 2,
     "MCQ-FAR-00335.mcq-steps": 1
   }
 }

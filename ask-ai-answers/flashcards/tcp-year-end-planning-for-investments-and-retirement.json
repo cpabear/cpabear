@@ -124,9 +124,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.wash-sale-purchases.card-matters.v1",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.wash-sale-purchases.card-matters.v2",
           "preset": "card-matters",
-          "text": "The purchase that spoils a harvest is often one nobody was watching: a dividend reinvested automatically, a spouse's account at another broker, or a regular IRA contribution that buys the same fund. The client counted on, say, a $10,000 loss against gains taxed at 18.8%, and the $1,880 saving disappears.\n\nAn IRA purchase is the worst case. A disallowed loss is normally added to the basis of the new shares and recovered later, but basis added inside an IRA does the owner no good, so that loss is gone for good. That is why a preparer asks about every account in the household before relying on a harvested loss.",
+          "text": "An overlooked purchase, such as a dividend reinvestment or a spouse's trade, can erase a $10,000 loss worth $1,880. An IRA purchase is worst, because the loss is gone for good. So ask about every household account before relying on a harvested loss.",
           "followups": [
             "How do I harvest a loss and stay invested?",
             "When is a disallowed loss recovered?",
@@ -139,7 +139,7 @@
       "versions": {
         "tcp-year-end-planning-for-investments-and-retirement.wash-sale-purchases.card-plain": 1,
         "tcp-year-end-planning-for-investments-and-retirement.wash-sale-purchases.card-example": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.wash-sale-purchases.card-matters": 1
+        "tcp-year-end-planning-for-investments-and-retirement.wash-sale-purchases.card-matters": 2
       }
     },
     {
@@ -335,9 +335,9 @@
       "hash": "6e79f9484698",
       "answers": [
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.which-loss-to-harvest.card-plain.v1",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.which-loss-to-harvest.card-plain.v2",
           "preset": "card-plain",
-          "text": "Gains and losses are sorted into two boxes, held a year or less and held longer, and each loss first cancels gains in its own box. The two boxes are taxed very differently. Here the short-term box costs 32 cents on the dollar and the long-term box 15 cents.\n\nSo two losses of the same size are not worth the same. The short-term loss knocks out the expensive gain. The long-term loss is stuck canceling the cheap one, as long as there is any cheap gain left for it to cancel. If only one losing investment will be sold, the one held for a year or less does more good.",
+          "text": "Gains and losses sit in two boxes: held a year or less, and held longer. Each loss cancels gains in its own box first. Short-term gain is taxed at 32%, long-term at 15%. So a short-term loss is worth more, since it removes the expensive gain.",
           "followups": [
             "Can I choose which gain a loss offsets?",
             "What if I had no short-term gains?",
@@ -347,9 +347,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.which-loss-to-harvest.card-steps.v1",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.which-loss-to-harvest.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Short-term loss.** It nets against the short-term gain first: $10,000 - $10,000 = $0. That gain would have been taxed at 32%, so the saving is 32% × $10,000 = **$3,200**.\n2. **Long-term loss.** It nets against the long-term gain first: $30,000 - $10,000 = $20,000. The gain removed would have been taxed at 15%, so the saving is 15% × $10,000 = **$1,500**.\n3. **Compare.** $3,200 - $1,500 = $1,700 more from the short-term loss.\n\nThe common slip is to give both losses the 32% rate, as if a loss always offset the most expensive gain. A long-term loss reaches the short-term gain only after it has used up all $30,000 of long-term gain.",
+          "text": "1. **Short-term loss:** offsets short-term gain, saving 32% × $10,000 = **$3,200**.\n2. **Long-term loss:** offsets long-term gain, saving 15% × $10,000 = **$1,500**.\n3. **Compare:** the short-term loss saves $1,700 more.\n\nA long-term loss reaches short-term gain only after using up all $30,000 of long-term gain.",
           "followups": [
             "What would a $40,000 long-term loss save?",
             "What if the short-term gain were only $4,000?",
@@ -372,8 +372,8 @@
         }
       ],
       "versions": {
-        "tcp-year-end-planning-for-investments-and-retirement.which-loss-to-harvest.card-plain": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.which-loss-to-harvest.card-steps": 1,
+        "tcp-year-end-planning-for-investments-and-retirement.which-loss-to-harvest.card-plain": 2,
+        "tcp-year-end-planning-for-investments-and-retirement.which-loss-to-harvest.card-steps": 2,
         "tcp-year-end-planning-for-investments-and-retirement.which-loss-to-harvest.card-matters": 1
       }
     },
@@ -406,9 +406,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.gift-shares-to-family.card-matters.v1",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.gift-shares-to-family.card-matters.v2",
           "preset": "card-matters",
-          "text": "For a family that already plans to help an adult child, giving shares instead of cash can be worth thousands. Selling first and giving the cash would cost these parents $2,632, money that could have gone to the child.\n\nThe details decide whether it works. If the child is a 20-year-old full-time student who does not earn more than half of their own support, the kiddie tax applies the parents' rate to most of the gain, and the saving mostly disappears. A large gift may need a gift tax return. And if the parents quietly take the proceeds back, the gift was not real, and the gain is theirs to report.",
+          "text": "Giving shares to an adult child can save this family $2,632 that selling first would cost. But a full-time student of 20 who does not earn over half their own support may face the kiddie tax. A large gift may need a gift tax return, and the parents must not take the money back.",
           "followups": [
             "How does the kiddie tax figure the tax?",
             "Can this work for an elderly parent instead?",
@@ -421,7 +421,7 @@
       "versions": {
         "tcp-year-end-planning-for-investments-and-retirement.gift-shares-to-family.card-plain": 1,
         "tcp-year-end-planning-for-investments-and-retirement.gift-shares-to-family.card-steps": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.gift-shares-to-family.card-matters": 1
+        "tcp-year-end-planning-for-investments-and-retirement.gift-shares-to-family.card-matters": 2
       }
     },
     {

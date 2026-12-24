@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00265.mcq-concept.v1",
+      "id": "MCQ-REG-00265.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests adjusted basis: how an asset's basis changes after it is bought.\n\nBasis starts at cost, which for a machine is the price plus sales tax, delivery, and installation, everything it took to acquire the machine and get it ready for use. From there, basis tracks the part of the investment the taxpayer has not yet recovered. Capital improvements add to it. Every deduction that recovers the cost takes away from it: depreciation, amortization, casualty losses, and Section 179 expensing.\n\n$$\\text{Adjusted Basis} = \\text{Cost} + \\text{Capital Improvements} - \\text{Depreciation and Other Recoveries}$$\n\nApplied to Bear's machine:\n\n| Item | Amount |\n|---|---:|\n| Price, sales tax, delivery and installation | $70,000 |\n| Section 179 expensing | (20,000) |\n| MACRS depreciation, 2025 | (7,145) |\n| MACRS depreciation, 2026 | (12,245) |\n| Adjusted basis, December 31, 2026 | $30,610 |\n\nThe $3,000 of routine maintenance is not in the table. It keeps the machine running as it was, so it is deducted as a repair and basis does not change. Section 179 is the item most often missed: it deducts part of the cost now, so that part has already been recovered and cannot stay in basis. See [Adjusted Basis](/reg/property-transactions/determination-of-basis#adjusted-basis).",
+      "text": "Basis starts at cost: price plus sales tax, delivery, and installation. Then it changes:\n\n$$\\text{Adjusted Basis} = \\text{Cost} + \\text{Capital Improvements} - \\text{Depreciation and Other Recoveries}$$\n\nThe deductions that recover cost include depreciation, amortization, casualty losses, and Section 179 expensing. Routine maintenance keeps the machine as it was, so it is deducted and leaves basis alone. Section 179 is easy to miss. See [Adjusted Basis](/reg/property-transactions/determination-of-basis#adjusted-basis).",
       "followups": [
         "Why does Section 179 reduce basis like depreciation?",
         "What kinds of costs count as capital improvements?",
         "How does adjusted basis affect gain on a sale?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00265.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00265.mcq-explain-choices": 1,
-    "MCQ-REG-00265.mcq-concept": 1,
+    "MCQ-REG-00265.mcq-concept": 2,
     "MCQ-REG-00265.mcq-steps": 1
   }
 }

@@ -3,16 +3,16 @@
   "hash": "d73d3f23412a",
   "answers": [
     {
-      "id": "MCQ-FAR-01442.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-01442.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is 1.58. Under ASC 842, the operating lease goes on the balance sheet, and the split between current and noncurrent is what moves the current ratio: the right-of-use asset is noncurrent, while the part of the lease liability due within a year is current.\n\n**1.00.** This classifies the whole $400,000 lease liability as current: $900,000 ÷ $900,000. A lease liability is split like other debt. Only the $70,000 due within the next year is current; the other $330,000 is noncurrent.\n\n**1.58.** The right-of-use asset is noncurrent, so current assets stay at $900,000. Current liabilities rise by the $70,000 current portion to $570,000. $900,000 ÷ $570,000 = 1.58.\n\n**1.80.** This is the ratio before the lease, $900,000 ÷ $500,000, as if the operating lease stayed off the balance sheet. Under ASC 842, a lessee records a right-of-use asset and a lease liability for every lease longer than 12 months, finance or operating.\n\n**2.28.** This counts the $400,000 right-of-use asset as a current asset: $1,300,000 ÷ $570,000. The asset is the right to use equipment over five years, so it is noncurrent, as the equipment itself would be.\n\nThe lease also adds $400,000 to both total assets and total liabilities, which raises the debt-to-assets and debt-to-equity ratios. The $3,000,000 of total assets matters for those ratios but not for the current ratio.",
+      "text": "The answer is 1.58. The right-of-use asset is noncurrent, and only the $70,000 due within a year is current. Current liabilities become $500,000 + $70,000 = $570,000.\n\n**1.00.** This treats the whole $400,000 liability as current: $900,000 ÷ $900,000. The other $330,000 is noncurrent.\n\n**1.58.** This is the answer: $900,000 ÷ $570,000.\n\n**1.80.** This is the ratio before the lease, $900,000 ÷ $500,000. An operating lease longer than 12 months goes on the balance sheet too.\n\n**2.28.** This counts the right-of-use asset as current, making current assets $1,300,000. A five-year right to use equipment is noncurrent.",
       "followups": [
         "Does the lease change Kodiak's working capital?",
         "Would a finance lease change the current ratio differently?",
         "How does an operating lease affect EBITDA?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-01442.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01442.mcq-explain-choices": 1,
+    "MCQ-FAR-01442.mcq-explain-choices": 2,
     "MCQ-FAR-01442.mcq-concept": 1,
     "MCQ-FAR-01442.mcq-steps": 1
   }

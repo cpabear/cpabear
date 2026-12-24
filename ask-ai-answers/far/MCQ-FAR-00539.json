@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00539.mcq-steps.v1",
+      "id": "MCQ-FAR-00539.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Test customer X for the practical expedient.** Delivered January 1, Year 1, paid December 31, Year 1: one year or less apart. No adjustment, so revenue is $90,000.\n2. **Test customer Y.** Paid two years after delivery, with a significant financing component: discount the payment.\n3. **Pick the right factor.** Two periods at 10%: 0.826446.\n4. **Compute customer Y's revenue.** $605,000 × 0.826446 = $500,000 (rounded).\n5. **Add the two sales.** $90,000 + $500,000 = $590,000.\n6. **Keep interest separate.** Year 1 interest on customer Y's receivable is 10% × $500,000 = $50,000, reported as interest income, not as revenue from the machines.\n\nOn the exam, a question often gives both the one-period and two-period factors. Use each only where the timing calls for it, and skip discounting altogether for payments due within a year.",
+      "text": "1. **Test customer X.** Payment is within one year of delivery, so revenue is $90,000.\n2. **Discount customer Y.** Use the two-period factor: $605,000 × 0.826446 = $500,000 (rounded).\n3. **Add.** $90,000 + $500,000 = **$590,000**.\n\nY's $50,000 of Year 1 interest (10% × $500,000) is interest income, not machine revenue.",
       "followups": [
         "What is customer Y's receivable at December 31, Year 1?",
         "What entry records collection of the $605,000?",
         "Would the expedient apply to a 13-month payment term?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-FAR-00539.mcq-explain-choices": 1,
     "MCQ-FAR-00539.mcq-concept": 1,
-    "MCQ-FAR-00539.mcq-steps": 1
+    "MCQ-FAR-00539.mcq-steps": 2
   }
 }

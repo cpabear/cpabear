@@ -3,33 +3,33 @@
   "hash": "9f9f0b65f9e9",
   "answers": [
     {
-      "id": "MCQ-ISC-00725.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00725.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to have its own basis for spotting omissions in the draft. An omission cannot be seen by reading the draft alone, so the service auditor first forms its own expectations of what the description should contain.\n\n**To choose the controls to test for operating effectiveness.** Selecting controls to test belongs to planning the tests of controls. These expectations are about what the description should disclose: the vendors under DC7, the incidents under DC4, and the changes under DC9.\n\n**To draft the sections that management's description leaves out.** The description is management's, and the service auditor does not write it. Drafting it would make the service auditor the author of what it reports on. When the comparison finds an omission, the service auditor asks management to correct it.\n\n**To have its own basis for spotting omissions in the draft.** This is the answer. The comparison begins by setting expectations from the service auditor's own understanding of the system. Only then does it map the draft to the criteria, corroborate statements of fact, and look for omissions by comparing the draft with those expectations. Nothing in a draft points to what it leaves out, so independently formed expectations are how omissions come to light.\n\n**To set a numerical materiality threshold for the description.** Materiality for the description is mostly qualitative and is judged on the misstatements found, not set as a number at the start.\n\nThe draft's 60 pages are there to distract. Length does not change why the comparison starts with expectations.",
+      "text": "The answer is to have its own basis for spotting omissions in the draft. An omission cannot be seen by reading the draft alone.\n\n**To choose the controls to test for operating effectiveness.** That belongs to planning the tests of controls. These expectations are about what the description should disclose, such as vendors, incidents, and changes.\n\n**To draft the sections that management's description leaves out.** The description is management's. The service auditor asks management to correct an omission and does not write it.\n\n**To have its own basis for spotting omissions in the draft.** This is the answer. Nothing in a draft points to what it leaves out. So the service auditor forms independent expectations first, then compares the draft with them.\n\n**To set a numerical materiality threshold for the description.** Materiality for the description is mostly qualitative and is judged on the misstatements found.",
       "followups": [
         "What are the other steps of the comparison worksheet?",
         "Why did Sun Bear belong in Polar's description?",
         "What does the service auditor do with an omission it finds?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00725.mcq-concept.v1",
+      "id": "MCQ-ISC-00725.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests why the comparison of a description with its criteria starts with the service auditor's own expectations.\n\nThe idea: errors in a draft come in two kinds. Some are things the draft says that are wrong, and reading it carefully against the evidence will catch them. Others are things the draft does not say at all. Those cannot be found by reading the draft, because there is nothing on the page to read. The only way to notice a missing vendor, incident, or change is to know beforehand that it should be there.\n\nThe rule: the comparison works through six steps, in order.\n\n1. Set expectations from the service auditor's understanding: the vendors under DC7, the incidents under DC4, the changes under DC9.\n2. Map the draft to the criteria; a criterion with no passage is already a finding.\n3. Corroborate each statement of fact.\n4. Look for omissions by comparing the draft with the expectations.\n5. Look for overstatements.\n6. Conclude on each row, ask management to correct each misstatement, and accumulate those not corrected.\n\nStep 4 depends on step 1. Kodiak Corp.'s service auditor reviews the vendor list, incident log, and change log before reading the draft closely, so it has its own list to check the draft against. In the chapter's Polar Inc. case, the draft's omissions were exactly that kind: a vendor (Sun Bear Security, DC7), an incident (the March outage, DC4), and a change (the July pipeline, DC9). See [Comparing the Description to the Criteria](/isc/soc-engagements/evaluating-the-system-description#comparing-the-description-to-the-criteria).",
+      "text": "Some errors are things a draft says wrongly, which checking against evidence can catch. Others are things it never says. Nothing on the page reveals those, so the service auditor must know beforehand what should be there.\n\nSo the comparison starts by setting expectations from the service auditor's own understanding: the vendors (DC7), incidents (DC4), and changes (DC9) the draft should present. It then maps the draft to the criteria, corroborates statements, and compares the draft with those expectations to find omissions.\n\nKodiak's vendor list, incident log, and change log give the auditor that checklist.\n\nSee [Comparing the Description to the Criteria](/isc/soc-engagements/evaluating-the-system-description#comparing-the-description-to-the-criteria).",
       "followups": [
         "Which kind of misstatement is hardest to find?",
         "What counts as an overstatement in a description?",
         "Why does a criterion with no passage count as a finding?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00725.mcq-explain-choices": 1,
-    "MCQ-ISC-00725.mcq-concept": 1,
+    "MCQ-ISC-00725.mcq-explain-choices": 2,
+    "MCQ-ISC-00725.mcq-concept": 2,
     "MCQ-ISC-00725.mcq-remember": 1
   }
 }

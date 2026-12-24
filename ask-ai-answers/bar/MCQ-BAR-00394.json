@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00394.mcq-concept.v1",
+      "id": "MCQ-BAR-00394.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the EOQ responds when one of its inputs changes.\n\nBecause the EOQ is a square root, it moves less than its inputs. When demand grows, a company orders somewhat more at a time and somewhat more often, rather than scaling either one up in full.\n\n$$EOQ = \\sqrt{\\frac{2DS}{H}}$$\n\nHere D is annual demand, S the cost per order, and H the holding cost per unit. The EOQ rises with the square root of D and of S, and falls with the square root of H:\n\n| Change | Effect on the EOQ |\n|---|---|\n| Demand or cost per order doubles | Rises about 41% (the square root of 2 is about 1.414) |\n| Demand or cost per order quadruples | Doubles |\n| Holding cost doubles | Falls about 29% |\n\nFor Polar, S and H are unchanged, and D rises from 50,000 to 200,000, a factor of 4. The new EOQ is 2,000 × the square root of 4 = 2,000 × 2 = 4,000 units. Orders a year double from 25 to 50, and average inventory doubles from 1,000 to 2,000 units, while demand rises fourfold. That is one reason a growing company's inventory can rise more slowly than its sales. See [How the EOQ Responds to Change](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#how-the-eoq-responds-to-change).",
+      "text": "$$EOQ = \\sqrt{\\frac{2DS}{H}}$$\n\nD is annual demand, S the cost per order, and H the holding cost per unit. EOQ rises with the square root of D and S, and falls with the square root of H. So it moves less than its inputs.\n\n| Change | Effect on EOQ |\n|---|---|\n| D or S doubles | Up about 41% |\n| D or S quadruples | Doubles |\n| H doubles | Down about 29% |\n\nHere only demand changes, fourfold. See [How the EOQ Responds to Change](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#how-the-eoq-responds-to-change).",
       "followups": [
         "How does a lower cost per order support just-in-time?",
         "What happens to total ordering cost when demand quadruples?",
         "Can I solve this without knowing S and H?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00394.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00394.mcq-explain-choices": 1,
-    "MCQ-BAR-00394.mcq-concept": 1,
+    "MCQ-BAR-00394.mcq-concept": 2,
     "MCQ-BAR-00394.mcq-steps": 1
   }
 }

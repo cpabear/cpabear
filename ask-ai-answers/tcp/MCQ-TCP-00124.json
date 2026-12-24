@@ -3,33 +3,33 @@
   "hash": "6b463292c000",
   "answers": [
     {
-      "id": "MCQ-TCP-00124.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00124.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is nonpassive, because Lane materially participated in 3 prior years. An accounting practice is a personal service activity, and test 6 needs only 3 prior years of material participation.\n\n**Passive, because Lane worked no hours in 2026.** Two of the seven tests look back to earlier years, so a taxpayer can materially participate in a year without working in it.\n\n**Passive, because Lane participated in fewer than 5 of the past 10 years.** This applies only test 5, which Lane does fail with 3 years. Because the firm performs personal services, test 6 also applies, and it asks for only 3.\n\n**Nonpassive, because Lane is a general partner.** Being a general partner does not establish material participation by itself. It only frees Lane from the rule that holds a limited partner to tests 1, 5, and 6. Lane still has to meet one of the seven tests.\n\n**Nonpassive, because Lane materially participated in 3 prior years.** This is the answer. Under test 6, a taxpayer who materially participated in a personal service activity in any 3 prior years, whether or not consecutive, materially participates in every later year. Lane worked full time in 2018, 2019, and 2020, so Lane's 2026 share of the firm's income is nonpassive.\n\nThe practical effect: passive losses from Lane's other activities cannot offset this income.",
+      "text": "The answer is nonpassive, because Lane materially participated in 3 prior years. An accounting practice is a personal service activity, so test 6 applies.\n\n**Passive, because Lane worked no hours in 2026.** Two tests look back, so no hours this year can still mean material participation.\n\n**Passive, because Lane participated in fewer than 5 of the past 10 years.** This applies only test 5. A service firm also gets test 6, which needs just 3.\n\n**Nonpassive, because Lane is a general partner.** Being a general partner is not a test. It only removes the limited partner restriction.\n\n**Nonpassive, because Lane materially participated in 3 prior years.** This is the answer. Lane worked full time in 2018, 2019, and 2020, and the years need not be consecutive.",
       "followups": [
         "Could a limited partner in the firm use test 6?",
         "What if Lane had worked only in 2018 and 2019?",
         "Does test 6 ever stop applying after retirement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00124.mcq-concept.v1",
+      "id": "MCQ-TCP-00124.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the two material participation tests that look back to earlier years, and how the kind of business decides which one applies.\n\nIn plain English, a business does not turn passive the moment its owner stops working in it. Material participation built up in earlier years carries forward. For most businesses the lookback is 5 of the last 10 years. For a personal service business, where the owner's own work produces the income, it takes only 3 prior years, with no 10-year window.\n\n| | Test 5 | Test 6 |\n|---|---|---|\n| Applies to | Any trade or business | Personal service activities only |\n| Requirement | Material participation in any 5 of the 10 preceding years | Material participation in any 3 prior years |\n| Lane | 3 years: fails | 3 years: meets |\n\nAn accounting practice is a personal service activity, so test 6 is open alongside test 5. Lane's 3 years of full-time work in 2018 through 2020 fail test 5 but meet test 6, so Lane materially participates in 2026 without working that year, and Lane's share of the firm's income is nonpassive. Being a general partner is not itself a test; it only means Lane is not limited to tests 1, 5, and 6. See [Material Participation Tests](/tcp/passive-activity-and-at-risk-loss-limitations/#material-participation-tests).",
+      "text": "A business does not turn passive just because its owner stops working. Two tests look back:\n\n| | Test 5 | Test 6 |\n|---|---|---|\n| Applies to | Any trade or business | Personal service activities only |\n| Requirement | Material participation in any 5 of the 10 preceding years | Material participation in any 3 prior years |\n| Lane | 3 years: fails | 3 years: meets |\n\nIn a personal service business, the owner's own work produces the income, so 3 years suffice, with no 10-year window. Lane's income is nonpassive, and passive losses from other activities cannot offset it. See [Material Participation Tests](/tcp/passive-activity-and-at-risk-loss-limitations/#material-participation-tests).",
       "followups": [
         "What if the firm were a retail store instead?",
         "Do Lane's 3 years under test 6 need to be consecutive?",
         "How would a limited partner's position differ here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-TCP-00124.mcq-explain-choices": 1,
-    "MCQ-TCP-00124.mcq-concept": 1,
+    "MCQ-TCP-00124.mcq-explain-choices": 2,
+    "MCQ-TCP-00124.mcq-concept": 2,
     "MCQ-TCP-00124.mcq-remember": 1
   }
 }

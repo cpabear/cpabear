@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00056.mcq-concept.v1",
+      "id": "MCQ-TCP-00056.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a year-end projection is built. A projection is a draft of this year's return prepared while there is still time to act, and each line comes from three layers:\n\n1. **Year-to-date data**: pay stubs, statements, and the business books through the latest month.\n2. **Known events** through December 31: remaining paychecks, a scheduled bonus, expected receipts and payments.\n3. **Judgment items**: amounts not yet fixed, such as a fund's estimated capital gain distribution, included and flagged as estimates.\n\nItems that arrive evenly can be annualized; lumpy items need their actual pattern.\n\n| Line | Year to date | Through December 31 | Projection |\n|---|---:|---|---:|\n| Wages | $88,000 | December paycheck, $8,000 | $96,000 |\n| Bonus | 0 | Paid December 20 | 12,000 |\n| Business profit | 44,000 | $30,000 receipts less $6,000 expenses | 68,000 |\n| Fund distribution | 0 | Estimate, flagged | 4,000 |\n| Total income | | | $180,000 |\n\nHayden's salary is even, but the business is not: a December with $30,000 coming in is far from an average month, so annualizing the $44,000 would understate it. The 2025 total income is not an input to this year's projection. See [Building the Projection](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#building-the-projection).",
+      "text": "A year-end projection is a draft of this year's return, made while there is still time to act. Build each line from:\n\n1. **Year-to-date data:** pay stubs, statements, and business books.\n2. **Known events** through December 31: remaining paychecks, bonuses, expected receipts and payments.\n3. **Judgment items:** estimates, such as a fund distribution, included and flagged.\n\nEven income can be annualized. Uneven income, like Hayden's business, needs its actual pattern. Last year's $165,000 total is not an input here.\n\nSee [Building the Projection](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#building-the-projection).",
       "followups": [
         "What makes a projection fragile?",
         "How far should a projection look into next year?",
         "Where does pass-through income come from before the K-1 arrives?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00056.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00056.mcq-explain-choices": 1,
-    "MCQ-TCP-00056.mcq-concept": 1,
+    "MCQ-TCP-00056.mcq-concept": 2,
     "MCQ-TCP-00056.mcq-steps": 1
   }
 }

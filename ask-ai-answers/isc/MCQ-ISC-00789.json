@@ -3,33 +3,33 @@
   "hash": "aae295948c4e",
   "answers": [
     {
-      "id": "MCQ-ISC-00789.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00789.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is both the CUECs and the CSOCs assumed at Kingfisher. A carve-out opinion says Bear Co.'s controls meet the criteria if user entities apply the CUECs and Kingfisher applies the CSOCs assumed in the design.\n\n**Only the CUECs that Bear Co.'s user entities perform.** This leaves out half the condition. Under the carve-out method, Kingfisher's controls are excluded from the examination, but Bear Co.'s controls still depend on Kingfisher's physical access and environmental protections to meet the criteria. So the opinion is conditioned on the CSOCs as well.\n\n**Both the CUECs and the CSOCs assumed at Kingfisher.** This is the answer. Each kind of complementary control is listed in the description, not tested, and written into the opinion as a condition: the CUECs at Bear Co.'s customers, and the CSOCs at Kingfisher.\n\n**Only the CSOCs assumed at Kingfisher.** The carve-out method adds the CSOCs to the conditions; it does not replace the CUECs. Every opinion on a description that lists CUECs is conditioned on them, whatever method is used for a subservice organization.\n\n**Neither, since both kinds operate outside Bear Co.** This turns the logic around. Operating outside Bear Co. is why the service auditor does not test them, and it is also why the opinion is conditioned on them: Bear Co.'s controls meet the criteria only together with controls performed by others.\n\nNeither condition modifies the opinion. Honeycomb & Hollow's opinion stays unmodified, and Bear Co.'s customers must check that they perform the CUECs and obtain separate assurance about Kingfisher, usually from Kingfisher's own SOC report.",
+      "text": "The answer is both the CUECs and the CSOCs assumed at Kingfisher. A carve-out opinion holds only if both sets of complementary controls are applied.\n\n**Only the CUECs that Bear Co.'s user entities perform.** This leaves out the CSOCs. Bear Co.'s controls still depend on Kingfisher's physical access and environmental protections.\n\n**Both the CUECs and the CSOCs assumed at Kingfisher.** This is the answer. Both are listed in the description, not tested, and written into the opinion as conditions.\n\n**Only the CSOCs assumed at Kingfisher.** The carve-out method adds CSOCs; it does not replace the CUECs.\n\n**Neither, since both kinds operate outside Bear Co.** Operating outside Bear Co. is why they are not tested, and also why the opinion depends on them.",
       "followups": [
         "What would change under the inclusive method?",
         "What does Honeycomb & Hollow test about Kingfisher under carve-out?",
         "Where do Bear Co.'s customers get assurance about Kingfisher?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00789.mcq-concept.v1",
+      "id": "MCQ-ISC-00789.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what a carve-out opinion depends on.\n\nThe idea: Bear Co.'s system does not stand on its own. It relies on its customers to do some things (complementary user entity controls, or CUECs) and on its hosting provider, Kingfisher, to do others (complementary subservice organization controls, or CSOCs). CSOCs work like CUECs, one level over: controls Bear Co. assumes another organization performs, disclosed but not tested.\n\n| | CUECs | CSOCs |\n|---|---|---|\n| Performed by | Bear Co.'s customers | Kingfisher, the subservice organization |\n| In the description | Listed | Listed, under the carve-out method |\n| Tested by Honeycomb & Hollow | No | No |\n| Effect on the opinion | A condition | A condition |\n\nThe rule: under the carve-out method, the opinion is conditioned on the CSOCs operating as assumed, as well as on user entities applying the CUECs. The opinion says, in effect, that Bear Co.'s controls were suitably designed and operated effectively if both sets of complementary controls were in place. Neither condition is a modification.\n\nApplied here, Bear Co.'s description lists CSOCs for Kingfisher's physical access and environmental protections and CUECs for its customers. Both kinds sit outside the examination and both are needed for Bear Co.'s controls to meet the criteria, so the opinion is conditioned on both the CUECs and the CSOCs. See [Reporting Under the Carve-Out and Inclusive Methods](/isc/soc-engagements/reporting-on-soc-engagements#reporting-under-the-carve-out-and-inclusive-methods).",
+      "text": "Bear Co.'s system relies on its customers to do some things (complementary user entity controls, or CUECs) and on Kingfisher to do others (complementary subservice organization controls, or CSOCs).\n\n| | CUECs | CSOCs |\n|---|---|---|\n| Performed by | Bear Co.'s customers | Kingfisher |\n| In the description | Listed | Listed, under carve-out |\n| Tested by Honeycomb & Hollow | No | No |\n| Effect on the opinion | A condition | A condition |\n\nNeither condition modifies the opinion.\n\nSee [Reporting Under the Carve-Out and Inclusive Methods](/isc/soc-engagements/reporting-on-soc-engagements#reporting-under-the-carve-out-and-inclusive-methods).",
       "followups": [
         "Why don't the conditions make the opinion qualified?",
         "Does the inclusive method use CSOCs at all?",
         "Why do large cloud providers prefer the carve-out method?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00789.mcq-explain-choices": 1,
-    "MCQ-ISC-00789.mcq-concept": 1,
+    "MCQ-ISC-00789.mcq-explain-choices": 2,
+    "MCQ-ISC-00789.mcq-concept": 2,
     "MCQ-ISC-00789.mcq-remember": 1
   }
 }

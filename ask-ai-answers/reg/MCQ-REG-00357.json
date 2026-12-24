@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00357.mcq-concept.v1",
+      "id": "MCQ-REG-00357.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how purchased software is recovered. Drafts often treat software as 5-year property, like the computer it runs on, which is wrong however the software was acquired.\n\n| Software | Treatment |\n|---|---|\n| Off-the-shelf software, however acquired, and other software bought on its own | Depreciated straight-line over 36 months, beginning with the month placed in service |\n| Other software acquired as part of buying a business | A Section 197 intangible, amortized over 180 months from the month acquired |\n\nOff-the-shelf software means software that is readily available to the general public, licensed on a nonexclusive basis, and not substantially modified. It is never a Section 197 intangible, even when it comes with the purchase of a business. Software depreciated over 36 months qualifies for bonus depreciation, and off-the-shelf software also qualifies for Section 179.\n\nBear's accounting software is off-the-shelf: bought under a nonexclusive license and installed without modification. Bear elected out of bonus depreciation for computer software, which is a class of its own for the election, and made no Section 179 election. That leaves 36-month straight-line from May: $27,000 ÷ 36 × 8 = $6,000. The laptops it runs on are 5-year MACRS property, but the software is not. See [Computer Software](/reg/property-transactions/how-to-review-a-depreciation-schedule#computer-software).",
+      "text": "Drafts often treat software as 5-year property, like the computer it runs on. That is wrong.\n\n| Software | Treatment |\n|---|---|\n| Off-the-shelf software, however acquired, and other software bought on its own | Straight-line over 36 months from the month placed in service |\n| Other software acquired as part of buying a business | Section 197: 180 months from the month acquired |\n\nOff-the-shelf software is readily available to the public, licensed on a nonexclusive basis, and not substantially modified. It qualifies for bonus depreciation and Section 179.\n\nBear's software is off-the-shelf, and Bear claimed neither deduction. So it takes 36-month straight-line from May: $27,000 ÷ 36 × 8 = $6,000.\n\nSee [Computer Software](/reg/property-transactions/how-to-review-a-depreciation-schedule#computer-software).",
       "followups": [
         "Does Bear's election out cover the new laptops too?",
         "How is custom software from a business purchase treated?",
         "What would 2027's depreciation on the software be?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00357.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00357.mcq-explain-choices": 1,
-    "MCQ-REG-00357.mcq-concept": 1,
+    "MCQ-REG-00357.mcq-concept": 2,
     "MCQ-REG-00357.mcq-steps": 1
   }
 }

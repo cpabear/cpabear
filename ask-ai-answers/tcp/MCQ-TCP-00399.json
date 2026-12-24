@@ -3,33 +3,33 @@
   "hash": "c8abbd46d30b",
   "answers": [
     {
-      "id": "MCQ-TCP-00399.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00399.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Jordan borrows $50,000 from Polar and lends it to Bear Co.\" Debt basis comes only from bona fide indebtedness of the S corporation that runs directly to the shareholder. The question is who Bear Co. owes.\n\n**A bank lends Bear Co. $50,000, and Jordan guarantees the loan.** Bear Co. owes the bank. A guarantee is not an economic outlay: Jordan has put no money in. He gets debt basis only when, and to the extent, he pays the bank on the guarantee.\n\n**Polar lends Bear Co. $50,000 on a note that Bear Co. signs.** Bear Co. owes Polar, a separate corporation. A loan from a related company gives Jordan no debt basis, even though he owns all of Polar and controls the lender.\n\n**Jordan's brother lends Bear Co. $50,000 on a written note.** Bear Co. owes the brother. Debt basis comes only from debt the corporation owes the shareholder himself, and a family member's loan does not count.\n\n**Jordan borrows $50,000 from Polar and lends it to Bear Co.** This is the answer. In this back-to-back loan, Jordan is Polar's debtor on his own note and Bear Co.'s creditor on Bear Co.'s note. Bear Co. owes him $50,000 directly, so he has $50,000 of debt basis even though the money came from Polar.\n\nThe same $50,000 reaches Bear Co. in three of the four arrangements, and the money comes from Polar in two of them. Only the documents decide the result. A reviewer ties the back-to-back loan to both notes and to the bank records showing that the money passed through Jordan.",
+      "text": "The answer is \"Jordan borrows $50,000 from Polar and lends it to Bear Co.\" Debt basis comes only from a genuine debt the S corporation owes the shareholder directly. So ask whom Bear Co. owes.\n\n**A bank lends Bear Co. $50,000, and Jordan guarantees the loan.** Bear Co. owes the bank. Jordan gets debt basis only when, and to the extent, he pays on the guarantee.\n\n**Polar lends Bear Co. $50,000 on a note that Bear Co. signs.** Bear Co. owes Polar. Owning all of Polar does not make its loan Jordan's.\n\n**Jordan's brother lends Bear Co. $50,000 on a written note.** Bear Co. owes the brother. A family member's loan gives Jordan no basis.\n\n**Jordan borrows $50,000 from Polar and lends it to Bear Co.** This is the answer. In this back-to-back loan, Jordan owes Polar, and Bear Co. owes Jordan directly. The money's source does not matter.",
       "followups": [
         "What makes a shareholder loan bona fide?",
         "What if Jordan later pays the bank on the guarantee?",
         "Would the guarantee help if Bear Co. were an LLC?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00399.mcq-concept.v1",
+      "id": "MCQ-TCP-00399.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests where S corporation debt basis comes from. The rule looks at who is owed, not where the money came from.\n\nDebt basis comes only from bona fide indebtedness of the S corporation that runs directly to the shareholder. Two separate tests follow from that:\n\n- **Bona fide** is decided under general tax principles, from the facts: a written note, stated interest, a repayment schedule, and actual payments support it.\n- **Runs directly to the shareholder** is decided by the documents: the corporation must owe the money to the shareholder personally.\n\n| Arrangement | Bear Co. owes | Jordan's debt basis |\n|---|---|---:|\n| Bank loan, Jordan guarantees | The bank | $0 until he pays |\n| Polar lends to Bear Co. | Polar | $0 |\n| Brother lends to Bear Co. | The brother | $0 |\n| Polar lends to Jordan, Jordan lends to Bear Co. | Jordan | $50,000 |\n\nBecause the rule looks at the creditor, two arrangements that put the same Polar money in Bear Co. come out differently. A direct loan from Polar leaves Bear Co. owing Polar, even though Jordan controls Polar. In the back-to-back loan, Jordan borrows on his own note and lends to Bear Co., so Bear Co. owes Jordan.\n\nThat is why the back-to-back loan is the arrangement that gives Jordan $50,000 of debt basis. See [The Lender on the Note](/tcp/entity-tax-compliance/how-to-review-basis-schedules#the-lender-on-the-note).",
+      "text": "S corporation debt basis depends on whom the corporation owes, not where the money came from. The debt must be **bona fide** and must run **directly to the shareholder**.\n\nWhether it is bona fide depends on the facts, such as a written note, interest, a repayment schedule, and actual payments. A loan from a related company runs to that company, not to its owner, and a guarantee creates no basis until the shareholder pays.\n\nSo only the back-to-back loan, where Jordan borrows on his own note and relends, leaves Bear Co. owing him. See [The Lender on the Note](/tcp/entity-tax-compliance/how-to-review-basis-schedules#the-lender-on-the-note).",
       "followups": [
         "Which documents should a reviewer ask for here?",
         "How does a partner's guarantee differ from a shareholder's?",
         "Can a reviewer accept debt basis without seeing the note?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-TCP-00399.mcq-explain-choices": 1,
-    "MCQ-TCP-00399.mcq-concept": 1,
+    "MCQ-TCP-00399.mcq-explain-choices": 2,
+    "MCQ-TCP-00399.mcq-concept": 2,
     "MCQ-TCP-00399.mcq-remember": 1
   }
 }

@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00753.mcq-concept.v1",
+      "id": "MCQ-REG-00753.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests which dividends qualify for the dividends-received deduction.\n\nThe DRD exists to keep corporate profits from being taxed in full again each time they pass from one corporation to another. A corporation that has paid tax on its income and then pays a dividend to a corporate shareholder would otherwise see the same income taxed at the corporate level twice before any individual receives it. So the DRD is for dividends paid out of income another domestic corporation has already been taxed on, and dividends whose income never bore corporate tax do not qualify.\n\n| Payer | Was its income taxed at the corporate level? | Qualifies? |\n|---|---|---|\n| Domestic manufacturer | Yes | Yes, at 50% for Grizzly's 3% stake |\n| REIT | No: it deducts the dividends it pays | No |\n| Tax-exempt farmers' cooperative | No: it is exempt from tax | No |\n| Bond mutual fund | No: its dividends come from interest | No |\n\nA mutual fund's dividends qualify only to the extent the fund itself received qualifying dividends. A bond fund receives interest, not dividends, so none of what it pays qualifies.\n\nGrizzly has held each stock for several years, so the holding period test is met in every case. Only the manufacturer's dividend qualifies. See [Dividends that do not qualify](/reg/taxation-of-entities/c-corporation#dividends-that-do-not-qualify).",
+      "text": "The DRD keeps corporate profits from being taxed in full again each time they pass between corporations. So it covers dividends paid from income that was already taxed to a domestic corporation.\n\n| Payer | Was its income taxed at the corporate level? | Qualifies? |\n|---|---|---|\n| Domestic manufacturer | Yes | Yes, at 50% for Grizzly's 3% stake |\n| REIT | No: it deducts the dividends it pays | No |\n| Tax-exempt farmers' cooperative | No: it is exempt from tax | No |\n| Bond mutual fund | No: its dividends come from interest | No |\n\nA mutual fund's dividends qualify only to the extent the fund received qualifying dividends, and a bond fund receives interest. Only the manufacturer's dividend qualifies. See [Dividends that do not qualify](/reg/taxation-of-entities/c-corporation#dividends-that-do-not-qualify).",
       "followups": [
         "What DRD rate applies to a 90% subsidiary's dividend?",
         "How long must Grizzly hold stock to qualify?",
         "Is a REIT dividend fully taxable to Grizzly?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-REG-00753.mcq-explain-choices": 1,
-    "MCQ-REG-00753.mcq-concept": 1,
+    "MCQ-REG-00753.mcq-concept": 2,
     "MCQ-REG-00753.mcq-remember": 1
   }
 }

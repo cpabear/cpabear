@@ -3,33 +3,33 @@
   "hash": "2f1396007886",
   "answers": [
     {
-      "id": "MCQ-REG-00829.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00829.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the 50% limit on deductions for business meals. A limit on the business's own deductions applies at the entity level, before ordinary business income is computed. A limit that depends on the owner's own situation applies on the owner's return.\n\n**The limit on deductions for investment interest expense.** Investment interest is separately stated on Schedule K, and each shareholder may deduct it only up to his or her own net investment income. Grizzly cannot apply that limit, because it depends on each shareholder's other investments.\n\n**The percentage-of-AGI limits on charitable contributions.** An S corporation takes no charitable deduction of its own. Contributions are separately stated, and each shareholder applies his or her own AGI limits.\n\n**The passive activity loss limits on rental real estate.** The passive activity rules depend on each shareholder's own situation, such as his or her participation and other passive income, so they apply on the shareholders' returns. That is why rental real estate income or loss is separately stated on Schedule K, line 2.\n\n**The 50% limit on deductions for business meals.** This is the answer. The meals limit shapes the business's own deduction. Grizzly applies it on page 1, deducting half of its client meals, and reports the disallowed half on Schedule K, line 16c, as a nondeductible expense.\n\nEach wrong choice names a limit that needs facts only the shareholder has: AGI, net investment income, or participation in other activities. The meals limit needs only Grizzly's own records.",
+      "text": "The answer is the 50% limit on deductions for business meals. Limits on the business's own deductions apply at the entity. Limits that depend on the owner apply on the owner's return.\n\n**The limit on deductions for investment interest expense.** It depends on each shareholder's net investment income, so Grizzly states the interest separately.\n\n**The percentage-of-AGI limits on charitable contributions.** AGI is a shareholder's figure, so contributions are separately stated.\n\n**The passive activity loss limits on rental real estate.** They depend on each shareholder's participation and other passive income.\n\n**The 50% limit on deductions for business meals.** This is the answer. Grizzly deducts half and reports the other half on Schedule K, line 16c, as nondeductible.",
       "followups": [
         "Which other limits does Grizzly apply on page 1?",
         "Where does Grizzly report the disallowed half of the meals?",
         "Why do §179 limits apply at both levels?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00829.mcq-concept.v1",
+      "id": "MCQ-REG-00829.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests where each limit on deductions is applied for a pass-through entity: on the entity's return, or on each owner's.\n\nIn plain English, the entity can apply a limit only if it has the facts the limit needs. A limit on what the business itself may deduct needs only the business's own records, so the entity applies it before computing ordinary business income. A limit that turns on the owner's income, investments, or activities can only be applied by the owner.\n\n| Applied by Grizzly, on page 1 | Applied by each shareholder |\n|---|---|\n| 50% limit on business meals | Percentage-of-AGI limits on charitable contributions |\n| Disallowance of entertainment | Investment interest limit |\n| Limit on business interest expense | Basis, at-risk, passive activity, and excess business loss limits |\n\nThe §179 limits are the exception that sits on both sides: they apply at the entity level and again for each owner.\n\nA reviewer uses this split as a test of the return. Page 1 should already reflect the entity-level limits, and the owner-level items should pass through in full, on Schedule K, for each owner to limit. So Grizzly applies the meals limit itself and reports the disallowed half as a nondeductible expense. See [Elections and limits: entity or owner](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#elections-and-limits-entity-or-owner).",
+      "text": "The entity applies a limit when its own records are enough. A limit that turns on the owner's income, investments, or activities belongs to the owner.\n\n| Applied by the entity | Applied by each shareholder |\n|---|---|\n| 50% limit on meals | AGI limits on contributions |\n| No deduction for entertainment | Investment interest limit |\n| Business interest limit | Basis, at-risk, passive, and excess business loss limits |\n\nThe §179 limits apply at both levels. So Grizzly applies the meals limit itself. See [Elections and limits: entity or owner](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#elections-and-limits-entity-or-owner).",
       "followups": [
         "Where do charitable contributions go on Form 1120-S?",
         "Who makes the §179 election for an S corporation?",
         "Is entertainment ever deductible on page 1?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00829.mcq-explain-choices": 1,
-    "MCQ-REG-00829.mcq-concept": 1,
+    "MCQ-REG-00829.mcq-explain-choices": 2,
+    "MCQ-REG-00829.mcq-concept": 2,
     "MCQ-REG-00829.mcq-remember": 1
   }
 }

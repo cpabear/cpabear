@@ -3,16 +3,16 @@
   "hash": "3c708d4ab565",
   "answers": [
     {
-      "id": "MCQ-FAR-00232.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00232.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $214,000. The machine's cost is every cost necessary to acquire it and get it ready for its intended use, and nothing else.\n\n**$214,000.** This is the answer. Start with the invoice price net of the cash discount, $200,000 - $4,000 = $196,000, then add freight ($6,000), installation ($9,000), and the test runs before production ($3,000): $196,000 + $6,000 + $9,000 + $3,000 = $214,000. Each of those was needed to get the machine to the factory and working.\n\n**$216,400.** This adds the $2,400 maintenance contract. The contract buys service over the year that starts March 1, Year 2, so it is a prepaid expense, recognized as expense over that year. It does nothing to get the machine ready for use.\n\n**$218,000.** This records the $200,000 invoice price without subtracting the $4,000 cash discount. The purchase price is the invoice amount less trade and cash discounts, so Polar's price is $196,000.\n\n**$219,000.** This adds the $5,000 repair. Polar's workers dropped the machine, and fixing damage caused by careless installation was not necessary to prepare it for use. The repair is an expense of Year 2.\n\nEvery item gets the same test: was this cost needed to get the asset ready? The price, net of the discount, and the freight, installation, and testing pass. The repair and the maintenance contract do not.",
+      "text": "The answer is $214,000. A machine's cost includes what is necessary to buy it and get it ready for use. The price after the discount is $200,000 - $4,000 = $196,000.\n\n**$214,000.** This is the answer: $196,000, plus $6,000 freight, $9,000 installation, and $3,000 test runs.\n\n**$216,400.** This adds the $2,400 maintenance contract. It pays for service over the next year, so it is a prepaid expense.\n\n**$218,000.** This ignores the $4,000 cash discount, which lowers the purchase price.\n\n**$219,000.** This adds the $5,000 repair. Damage from dropping the machine was not necessary to get it ready, so it is expensed.",
       "followups": [
         "Is a trade discount treated the same way?",
         "How is the maintenance contract recorded over the year?",
         "Would interest on a loan to buy the machine be capitalized?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00232.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-00232.mcq-explain-choices": 1,
+    "MCQ-FAR-00232.mcq-explain-choices": 2,
     "MCQ-FAR-00232.mcq-concept": 1,
     "MCQ-FAR-00232.mcq-steps": 1
   }

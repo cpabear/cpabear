@@ -3,16 +3,16 @@
   "hash": "7ac42795960d",
   "answers": [
     {
-      "id": "MCQ-FAR-01486.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-01486.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $23,000. A disposal's investing inflow is its cash proceeds, which equal the book value removed in the rollforwards less any loss, or plus any gain.\n\n**$23,000.** This is the answer. The disposal lines remove $90,000 of cost and $62,000 of accumulated depreciation, so the machine's book value was $28,000. A $5,000 loss means Grizzly received $5,000 less than that: $28,000 - $5,000 = $23,000.\n\n**$28,000.** This is the book value that left the rollforwards. Proceeds equal book value only when a sale produces no gain or loss. The $5,000 loss on the income statement says the cash received fell short of book value.\n\n**$33,000.** This adds the loss to the book value instead of subtracting it. A gain is added to book value to reach the proceeds, and a loss is subtracted. Proceeds of $33,000 against a $28,000 book value would have produced a $5,000 gain.\n\n**$90,000.** This is the disposal line of the cost rollforward alone. The machine carried $62,000 of accumulated depreciation out with it, so what Grizzly gave up was a $28,000 book value, and it sold for less than that.\n\nThe sale entry shows the same result, with cash as the amount received:\n\n```journal\nDr. Cash[a] 23,000\nDr. Accumulated depreciation[ca] 62,000\nDr. Loss on sale of equipment[lo] 5,000\n    Cr. Equipment[a] 90,000\n```\n\nUnder the indirect method, the $5,000 loss is added back to net income in operating activities, which leaves the full $23,000 to be reported in investing activities. Any cash paid for the $180,000 of additions goes on its own line, never netted against the proceeds.",
+      "text": "The answer is $23,000. Proceeds equal the book value removed, adjusted for the gain or loss. The book value is $90,000 - $62,000 = $28,000. A $5,000 loss means Grizzly got that much less.\n\n**$23,000.** This is the answer. $28,000 - $5,000 = $23,000.\n\n**$28,000.** This is the machine's book value. Proceeds would equal it only if there were no gain or loss.\n\n**$33,000.** This adds the loss to the book value. Add a gain, but subtract a loss.\n\n**$90,000.** This is the machine's cost from the rollforward. It ignores the $62,000 of depreciation already taken and the loss, so it is not the cash received.",
       "followups": [
         "What if Grizzly had reported a $4,000 gain instead?",
         "How is cash paid for the additions found?",
         "Why are purchases and proceeds reported separately?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-01486.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01486.mcq-explain-choices": 1,
+    "MCQ-FAR-01486.mcq-explain-choices": 2,
     "MCQ-FAR-01486.mcq-concept": 1,
     "MCQ-FAR-01486.mcq-steps": 1
   }

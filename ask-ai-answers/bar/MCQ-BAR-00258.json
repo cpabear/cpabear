@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00258.mcq-concept.v1",
+      "id": "MCQ-BAR-00258.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how to choose the measure that matters for a classification model, given what each kind of error costs.\n\nThe idea: a classification model can go wrong in two ways. A **false positive** flags a customer who would have paid, and costs Cub a $300 review. A **false negative** misses a customer who defaults, and costs about $40,000. Each measure is tied to one of these errors:\n\n| Measure | Share of... | Lowered by |\n|---|---|---|\n| Precision | Flagged customers who default | False positives |\n| Recall | Defaulting customers who are flagged | False negatives |\n| Accuracy | All predictions that are right | Both, but a rare event hides the misses |\n\nThe rule: weigh most heavily the measure tied to the costlier error. Here a miss costs more than a hundred times a false alarm, so recall matters most. Precision and recall trade off: flagging more customers catches more defaulters but adds false alarms, and Cub should accept the extra $300 reviews.\n\nAccuracy is a poor guide because only 5% of customers default, so a model that flags nobody is 95% accurate. And adjusted R Square belongs to regression, which predicts numbers, not categories. The answer is recall. See [Classification Models](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#classification-models).",
+      "text": "A classification model can make two errors. A **false positive** flags a good customer, costing $300. A **false negative** misses a defaulter, costing about $40,000.\n\nWeigh most the measure tied to the costlier error:\n\n- Precision, the share of flagged customers who default, falls with false positives.\n- Recall, the share of defaulters flagged, falls with false negatives.\n- Accuracy, the share of all predictions that are right, can hide misses when defaults are rare.\n\nSo Cub should favor recall, accepting more reviews.\n\nSee [Classification Models](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#classification-models).",
       "followups": [
         "What happens to precision as Cub raises recall?",
         "When would precision be the better measure?",
         "How does the chapter's total cost formula settle the choice?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00258.mcq-explain-choices": 1,
-    "MCQ-BAR-00258.mcq-concept": 1,
+    "MCQ-BAR-00258.mcq-concept": 2,
     "MCQ-BAR-00258.mcq-remember": 1
   }
 }

@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00230.mcq-concept.v1",
+      "id": "MCQ-AUD-00230.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what the auditor must document about materiality. Materiality rests on judgment, so the working papers have to show both what the auditor decided and why. A reviewer should be able to follow the reasoning, not just read the numbers.\n\nAU-C 320 requires the auditor to document these amounts and the factors considered in determining each one:\n\n- Materiality for the financial statements as a whole\n- Materiality for particular classes of transactions, account balances, or disclosures, if any\n- Performance materiality\n- Any revision of these amounts as the audit progressed\n\nThe clearly trivial amount is documented too, under the standard on evaluating misstatements, along with the misstatements accumulated during the audit.\n\nFor Grizzly, that means:\n\n| Item | What the file shows |\n|---|---|\n| Overall materiality | 5% of estimated pretax income, and why that benchmark suits the users |\n| Performance materiality | 60%, because last year's audit found several misstatements |\n| Revision | Both the planning and the lowered amounts, and the reason: actual results well below the estimate |\n\nThe factors behind performance materiality are on the required list, so they must be in the file. Nothing in the standard asks for management's agreement, a level for every account, or the revised amounts in place of the original ones. See [Documenting Materiality](/aud/audit-planning-and-risk-assessment/materiality#documenting-materiality).",
+      "text": "Materiality rests on judgment, so the file must show **what** the auditor decided and **why**. AU-C 320 requires these amounts and the factors for each:\n\n- Overall materiality\n- Any lower levels for particular transactions, balances, or disclosures\n- Performance materiality\n- Any revisions during the audit\n\nThe clearly trivial amount and accumulated misstatements are documented too, under the standard on evaluating misstatements. Grizzly's file needs the reason for its 60%. See [Documenting Materiality](/aud/audit-planning-and-risk-assessment/materiality#documenting-materiality).",
       "followups": [
         "What if no particular-item levels are needed?",
         "Why keep the planning amounts after a revision?",
         "Are the accumulated misstatements part of the documentation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00230.mcq-explain-choices": 1,
-    "MCQ-AUD-00230.mcq-concept": 1,
+    "MCQ-AUD-00230.mcq-concept": 2,
     "MCQ-AUD-00230.mcq-remember": 1
   }
 }

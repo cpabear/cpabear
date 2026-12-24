@@ -3,33 +3,33 @@
   "hash": "8d66227c5b93",
   "answers": [
     {
-      "id": "MCQ-AUD-01123.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01123.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to express an adverse opinion on GAAP, presuming the effects pervasive. When the effects of the differences from GAAP cannot reasonably be determined, AU-C 800's illustrative report presumes them to be material and pervasive.\n\n**Disclaim an opinion on GAAP, because the effects cannot be determined.** A disclaimer is for an inability to obtain sufficient appropriate evidence. Here the auditor knows the statements follow a basis other than GAAP, and that is a departure from GAAP, not a scope limitation. Not knowing the size of a known departure does not turn it into missing evidence.\n\n**Qualify the opinion on GAAP, because the effects are not quantified.** A qualified opinion fits a misstatement that is material but not pervasive. Leaving the effects unquantified does not make them less than pervasive, and the illustrative report presumes they are pervasive. A basis that leaves out all capital assets and long-term debt is hardly a narrow difference anyway.\n\n**Express an adverse opinion on GAAP, presuming the effects pervasive.** This is the answer. Bear City publishes its regulatory-basis statements as its general-purpose statements, so the report gives an opinion on GAAP and a separate opinion on the regulatory basis. The section headed \"Matter Giving Rise to Adverse Opinion on U.S. Generally Accepted Accounting Principles\" describes the regulatory basis and states that the effects of the differences, \"although not reasonably determinable, are presumed to be material and pervasive.\" The opinion on the regulatory basis is unmodified, because the statements are fairly presented under it.\n\n**Withhold the report until the city measures its differences from GAAP.** The auditor does not have to restate the statements under GAAP to support the opinion. When the GAAP amounts are not reasonably determinable, the report says so and presumes the effects to be material and pervasive.\n\nThe several months it would take to measure the GAAP amounts is not a reason to wait; it is why the effects are not reasonably determinable.",
+      "text": "The answer is to express an adverse opinion on GAAP, presuming the effects pervasive. When the effects of the GAAP differences cannot reasonably be determined, AU-C 800 presumes them material and pervasive.\n\n**Disclaim an opinion on GAAP, because the effects cannot be determined.** A disclaimer is for missing evidence. Here the auditor knows the statements depart from GAAP.\n\n**Qualify the opinion on GAAP, because the effects are not quantified.** Unquantified does not mean less than pervasive. A basis with no capital assets or long-term debt is a wide gap.\n\n**Express an adverse opinion on GAAP, presuming the effects pervasive.** This is the answer. As general-use statements, they get this GAAP opinion plus an unmodified one on the regulatory basis.\n\n**Withhold the report until the city measures its differences from GAAP.** The auditor need not restate the statements under GAAP.",
       "followups": [
         "What does the matter section say about the regulatory basis?",
         "Would this report include a Basis of Accounting paragraph?",
         "What if the city's statements went only to the state?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01123.mcq-concept.v1",
+      "id": "MCQ-AUD-01123.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the auditor supports an adverse opinion on GAAP when nobody knows what the statements would show under GAAP.\n\nWhen regulatory-basis statements are intended for general use, the report carries two opinions, which AU-C 800's illustrative report heads \"Adverse and Unmodified Opinions.\" The adverse opinion states that the statements do not present fairly, in accordance with GAAP, the entity's financial position or the changes in it. The unmodified opinion states that they present fairly, in all material respects, the entity's regulatory-basis amounts in accordance with the financial reporting provisions the regulator prescribes.\n\nThe reason for the adverse opinion goes in a section headed \"Matter Giving Rise to Adverse Opinion on U.S. Generally Accepted Accounting Principles.\" It explains that the statements are prepared on the regulatory basis, to meet the regulator's requirements, and that this basis is not GAAP. Two rules let the auditor do this without GAAP amounts:\n\n- The auditor does not have to restate the statements under GAAP to support the opinion.\n- When the effects of the differences cannot reasonably be determined, the report says that they, \"although not reasonably determinable, are presumed to be material and pervasive.\"\n\nThat presumption supports the adverse opinion. It also shows why a disclaimer is wrong: the auditor is not missing evidence; it knows the statements depart from GAAP.\n\nBear City's basis reports no capital assets or long-term debt, and measuring the GAAP effects would take months. The auditor presumes the effects material and pervasive, expresses an adverse opinion on GAAP, and gives an unmodified opinion on the regulatory basis. See [The Matter Giving Rise to the Adverse Opinion](/aud/completing-the-audit-and-reporting/special-purpose-frameworks#the-matter-giving-rise-to-the-adverse-opinion).",
+      "text": "General-use regulatory statements get two opinions: adverse on GAAP, and unmodified on the regulatory basis, when fairly presented. A separate section explains the adverse opinion: the statements follow the regulator's basis, which is not GAAP.\n\nThe auditor does not need GAAP amounts, because:\n\n- it need not restate the statements under GAAP; and\n- if the effects cannot reasonably be determined, the report says they \"although not reasonably determinable, are presumed to be material and pervasive.\"\n\nA disclaimer would be wrong, since no evidence is missing. Bear City, which would need months to measure the effects, is exactly this case. See [The Matter Giving Rise to the Adverse Opinion](/aud/completing-the-audit-and-reporting/special-purpose-frameworks#the-matter-giving-rise-to-the-adverse-opinion).",
       "followups": [
         "What does the unmodified regulatory-basis opinion state?",
         "When is a disclaimer the right opinion?",
         "Does the report on Bear City restrict its use?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01123.mcq-explain-choices": 1,
-    "MCQ-AUD-01123.mcq-concept": 1,
+    "MCQ-AUD-01123.mcq-explain-choices": 2,
+    "MCQ-AUD-01123.mcq-concept": 2,
     "MCQ-AUD-01123.mcq-remember": 1
   }
 }

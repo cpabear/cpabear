@@ -3,33 +3,33 @@
   "hash": "a2a7a4ba3c90",
   "answers": [
     {
-      "id": "MCQ-AUD-00900.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00900.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the consolidation failure and the limitation on the investment. The adverse opinion rests on the consolidation failure, but under AU-C 705, even when the auditor expresses an adverse opinion or disclaims an opinion, the basis section also describes any other matters the auditor knows of that would have required a modification, and their effects.\n\n**Only the consolidation failure, which alone causes the adverse opinion.** This stops at the matter that drives the opinion. The investment limitation would have required a qualified opinion on its own, so it must be described too. One pervasive problem does not excuse the auditor from reporting the others.\n\n**The consolidation failure, with the investment left to a KAM section.** Cub engaged the auditor to report key audit matters, but KAMs are not reported with an adverse opinion unless law or regulation requires them. And a matter that would have required a modification belongs in the basis section in any case.\n\n**The consolidation failure, and the investment only if it were pervasive.** The rule has no size test beyond requiring a modification. Any other matter that would have required a modification is described, including one whose effect alone would have led only to a qualified opinion.\n\n**The consolidation failure and the limitation on the investment.** This is the answer. The Basis for Adverse Opinion section explains the unconsolidated subsidiary, and it also describes the $400,000 investment the auditor could not verify, with the reasons it could not obtain the evidence.\n\nThe two problems are of different kinds, one a misstatement and one a scope limitation. That does not matter: the section describes every matter that would have required a modification.",
+      "text": "The answer is the consolidation failure and the limitation on the investment. Under AU-C 705, an adverse opinion's basis section also describes other matters that would have required modification.\n\n**Only the consolidation failure, which alone causes the adverse opinion.** The investment limitation would have needed a qualified opinion, so it must be described too.\n\n**The consolidation failure, with the investment left to a KAM section.** KAMs are not reported with an adverse opinion unless law requires them.\n\n**The consolidation failure, and the investment only if it were pervasive.** Pervasiveness is not required. A matter needing any modification counts.\n\n**The consolidation failure and the limitation on the investment.** This is the answer. The section explains the subsidiary and why the $400,000 investment could not be verified.",
       "followups": [
         "Does the same rule apply when the auditor disclaims?",
         "Would KAMs appear if a law required them?",
         "How is the investment limitation described in the section?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00900.mcq-concept.v1",
+      "id": "MCQ-AUD-00900.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how complete the basis for modification section must be. Readers should learn about every problem the auditor knows of, not just the one that sets the opinion. Otherwise a serious matter could hide behind an even bigger one.\n\nThe rule under AU-C 705: the basis section explains the reasons for the modification, and even when the auditor expresses an adverse opinion or disclaims an opinion, it also describes the reasons for any other matters the auditor knows of that would have required a modification, and their effects.\n\nTwo more rules work alongside it:\n\n- Each problem is described the way its kind requires: a misstatement of specific amounts is described and quantified, and an inability to obtain evidence is explained by its reasons.\n- Key audit matters are not reported with an adverse opinion or a disclaimer, unless law or regulation requires them.\n\nCub has two matters:\n\n| Matter | Kind | Alone, it would lead to | Where it is described |\n|---|---|---|---|\n| Unconsolidated subsidiary | Misstatement, material and pervasive | Adverse opinion | Basis for Adverse Opinion |\n| $400,000 investment the auditor could not verify | Scope limitation, material but not pervasive | Qualified opinion | Also Basis for Adverse Opinion |\n\nSo the Basis for Adverse Opinion section describes both, and no KAM section appears, even though Cub engaged the auditor to report KAMs. See [Describing the Matter in the Basis Section](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#describing-the-matter-in-the-basis-section).",
+      "text": "Readers should learn about every problem the auditor knows of. Under AU-C 705, even with an adverse opinion or disclaimer, the basis section describes other matters that would have required a modification, and their effects. Each is described according to its type: misstatements are quantified, and limitations are explained.\n\nCub's consolidation failure drives the adverse opinion. The unverified $400,000 investment would alone cause a qualified opinion, so it is described too. KAMs are not reported with an adverse opinion unless law requires. See [Describing the Matter in the Basis Section](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#describing-the-matter-in-the-basis-section).",
       "followups": [
         "Would the opinion change if Cub consolidated the subsidiary?",
         "Does an issuer's adverse report follow the same logic?",
         "What does the Adverse Opinion section itself say?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00900.mcq-explain-choices": 1,
-    "MCQ-AUD-00900.mcq-concept": 1,
+    "MCQ-AUD-00900.mcq-explain-choices": 2,
+    "MCQ-AUD-00900.mcq-concept": 2,
     "MCQ-AUD-00900.mcq-remember": 1
   }
 }

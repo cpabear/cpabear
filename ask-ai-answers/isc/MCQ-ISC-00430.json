@@ -3,33 +3,33 @@
   "hash": "20a23da0733c",
   "answers": [
     {
-      "id": "MCQ-ISC-00430.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00430.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is dumpster diving; shredding paper and wiping drives. Searching what Grizzly throws away is dumpster diving, and destroying the information before it is thrown away is the control that prevents it.\n\n**Dumpster diving; cameras watching the recycling bins.** The attack is named correctly, but cameras are a detective control. They may record the person taking the price lists and the drive, but they do not stop the taking, and they do nothing once the material has left the site. The question asks which control would best prevent the attack.\n\n**Dumpster diving; shredding paper and wiping drives.** This is the answer. Cross-cut shredding leaves the price lists and draft contracts unreadable, and wiping or destroying the old hard drive leaves no data to recover. Whatever leaves the building is then useless, wherever it ends up.\n\n**Tailgating; a guard checking badges at the entrance.** Tailgating is following an authorized person through a secured door. The competitor's agent never went inside; everything was taken from the recycling bins behind the office. A guard at the entrance does not protect the bins.\n\n**Shoulder surfing; privacy screens on all monitors.** Shoulder surfing is watching someone's screen or keyboard to capture passwords or data. Nobody was watched here; the information came from discarded paper and equipment.\n\nThat the person works for a competitor explains the motive, theft of proprietary information, but it does not change the type of attack.",
+      "text": "The answer is dumpster diving; shredding paper and wiping drives. Searching what Grizzly throws away is dumpster diving, and destroying the information first prevents it.\n\n**Dumpster diving; cameras watching the recycling bins.** The attack is right, but cameras only detect. They may record the theft, not prevent it.\n\n**Dumpster diving; shredding paper and wiping drives.** This is the answer. Cross-cut shredding and wiping the drive leave nothing useful to recover, wherever the material ends up.\n\n**Tailgating; a guard checking badges at the entrance.** Tailgating is following an authorized person through a secured door. This person never went inside.\n\n**Shoulder surfing; privacy screens on all monitors.** Shoulder surfing is watching a screen or keyboard. Here the information came from discarded items.",
       "followups": [
         "Is device theft a different physical attack from dumpster diving?",
         "What makes a mantrap effective against tailgating?",
         "Why is a camera called a detective control?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00430.mcq-concept.v1",
+      "id": "MCQ-ISC-00430.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the physical attacks and the defense that fits each one.\n\nPhysical attacks exploit the physical environment rather than software. The chapter lists five: tailgating (following an authorized person through a secured door), dumpster diving (searching discarded paper and equipment), shoulder surfing (watching a screen or keyboard), device theft, and sabotage. Each has its own physical or procedural defense:\n\n| Attack | Defense |\n|---|---|\n| Tailgating | Badge readers, guards, mantraps |\n| Dumpster diving | Cross-cut shredding of paper; wiping or destroying old drives before disposal |\n| Shoulder surfing | Privacy screens, clean-desk rules |\n| Device theft | Device encryption |\n\nThe idea behind the dumpster diving defense is simple: an organization cannot control what happens to its trash once it leaves, so it makes sure the trash holds nothing worth taking. Shredding and wiping are preventive, because they remove the information before anyone can find it.\n\nAt Grizzly, a competitor's agent took price lists, draft contracts, and an old laptop drive from the recycling bins over several weeks. Nobody was followed through a door and nobody's screen was watched, so this is dumpster diving. Cameras on the bins might record the theft, but recording is detection, not prevention, and it does nothing for material taken after it leaves the site. Shredding paper and wiping drives is the answer because it leaves nothing useful to take. See [Physical Attacks](/isc/security/threats-and-attacks#physical-attacks).",
+      "text": "Physical attacks exploit the physical environment rather than software, and each has its own defense:\n\n| Attack | Defense |\n|---|---|\n| Tailgating | Badge readers, guards, mantraps |\n| Dumpster diving | Cross-cut shredding of paper; wiping or destroying old drives before disposal |\n| Shoulder surfing | Privacy screens, clean-desk rules |\n| Device theft | Device encryption |\n\nThe fifth physical attack is sabotage. Against dumpster diving, an organization cannot control its trash once it leaves, so it makes sure the trash holds nothing worth taking. Shredding and wiping are preventive; cameras on the bins would only detect.\n\nSee [Physical Attacks](/isc/security/threats-and-attacks#physical-attacks).",
       "followups": [
         "Should old drives be wiped or physically destroyed?",
         "What is a mantrap and how does it work?",
         "How does a clean-desk rule stop shoulder surfing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00430.mcq-explain-choices": 1,
-    "MCQ-ISC-00430.mcq-concept": 1,
+    "MCQ-ISC-00430.mcq-explain-choices": 2,
+    "MCQ-ISC-00430.mcq-concept": 2,
     "MCQ-ISC-00430.mcq-remember": 1
   }
 }

@@ -171,9 +171,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-health-accounts-deductions-and-estimated-tax.dependent-care-fsa-vs-credit.card-matters.v1",
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.dependent-care-fsa-vs-credit.card-matters.v2",
           "preset": "card-matters",
-          "text": "For this family, the wrong choice costs $600 a year in income tax and more in FICA, every year until the children outgrow day care. And it has to be made in advance, during the employer's enrollment period. A preparer who sees it in April can only advise about next year.\n\nThe advice turns around for lower incomes. A family in the 12% bracket whose credit rate is 35% saves 12% × $7,500 = $900 plus FICA of about $574 with the FSA, but up to 35% × $6,000 = $2,100 with the credit, if they owe that much tax. Telling every client to \"max out the FSA\" would hurt them.",
+          "text": "The wrong choice costs this family $600 of income tax a year, plus FICA, and must be made at the employer's enrollment. Lower incomes can flip the answer. At 12%, the FSA saves $900 plus about $574 of FICA. A 35% credit can save $2,100, if the family owes that much tax.",
           "followups": [
             "What credit rate applies at my income?",
             "Can both spouses have a dependent care FSA?",
@@ -186,7 +186,7 @@
       "versions": {
         "tcp-health-accounts-deductions-and-estimated-tax.dependent-care-fsa-vs-credit.card-plain": 1,
         "tcp-health-accounts-deductions-and-estimated-tax.dependent-care-fsa-vs-credit.card-steps": 1,
-        "tcp-health-accounts-deductions-and-estimated-tax.dependent-care-fsa-vs-credit.card-matters": 1
+        "tcp-health-accounts-deductions-and-estimated-tax.dependent-care-fsa-vs-credit.card-matters": 2
       }
     },
     {
@@ -1064,9 +1064,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-health-accounts-deductions-and-estimated-tax.bunching-deductions.card-matters.v1",
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.bunching-deductions.card-matters.v2",
           "preset": "card-matters",
-          "text": "A couple who give the same amount each year and land just under the standard deduction get almost nothing for their generosity. Moving next year's gifts into this December might add $5,000 of deductions, worth $1,200 at a 24% rate, with no change in what the charity receives over the two years.\n\nIt does not suit everyone. The client has to have the cash a year early, and someone whose other deductions are far below the standard deduction may not clear it even with two years of gifts. A client who is already well over it gains little, because every gift counts now.\n\nA donor-advised fund can smooth out the payments to the charity.",
+          "text": "A couple who give the same amount each year and fall just under the standard deduction get almost nothing for it. Giving next year's gifts in December might add $5,000 of deductions, worth $1,200 at 24%. But they need the cash early, and someone far below the standard deduction may still not clear it.",
           "followups": [
             "How do I know if bunching will work for me?",
             "Can state taxes be bunched too?",
@@ -1079,7 +1079,7 @@
       "versions": {
         "tcp-health-accounts-deductions-and-estimated-tax.bunching-deductions.card-plain": 1,
         "tcp-health-accounts-deductions-and-estimated-tax.bunching-deductions.card-example": 1,
-        "tcp-health-accounts-deductions-and-estimated-tax.bunching-deductions.card-matters": 1
+        "tcp-health-accounts-deductions-and-estimated-tax.bunching-deductions.card-matters": 2
       }
     },
     {
@@ -1158,9 +1158,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-health-accounts-deductions-and-estimated-tax.required-annual-payment.card-matters.v1",
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.required-annual-payment.card-matters.v2",
           "preset": "card-matters",
-          "text": "Someone who sells a business or a block of stock may owe many times their usual tax. The prior-year target tells them they can pay in 100% or 110% of last year's tax, keep the rest invested, and settle up in April with no penalty.\n\nNot knowing it costs people in two ways. Some rush a huge payment to the IRS in the spring that was not due for a year. Others pay nothing, assuming that April is the deadline, and are charged what amounts to interest on every missed installment.\n\nAnd the 110% is easy to overlook. Paying exactly last year's tax can leave a high earner short.",
+          "text": "After a big one-time gain, paying 100% or 110% of last year's tax lets you keep the rest until April without penalty. Missing this, some rush money to the IRS early. Others pay nothing and owe an interest-like penalty. High earners who pay only 100% fall short.",
           "followups": [
             "Which AGI decides between 100% and 110%?",
             "Can December withholding fix a shortfall?",
@@ -1173,7 +1173,7 @@
       "versions": {
         "tcp-health-accounts-deductions-and-estimated-tax.required-annual-payment.card-plain": 1,
         "tcp-health-accounts-deductions-and-estimated-tax.required-annual-payment.card-example": 1,
-        "tcp-health-accounts-deductions-and-estimated-tax.required-annual-payment.card-matters": 1
+        "tcp-health-accounts-deductions-and-estimated-tax.required-annual-payment.card-matters": 2
       }
     },
     {
@@ -1346,9 +1346,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-health-accounts-deductions-and-estimated-tax.annualized-income-installment.card-matters.v1",
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.annualized-income-installment.card-matters.v2",
           "preset": "card-matters",
-          "text": "For a holiday shop or a person who sells stock in November, equal installments mean borrowing in April to pay tax on income that may never arrive. Here the method leaves $5,300 in the business during its slow months.\n\nIt also protects people after the fact. Someone with a large gain late in the year, who paid little in the spring, looks late on three installments. Showing the IRS when the income was really earned, on Form 2210, can wipe out the penalty for those early dates.\n\nThe paperwork is heavy, and it brings no benefit to someone who earns most of the year's income in the spring.",
+          "text": "Without this method, a holiday shop or a late-year stock seller may borrow in April to pay tax on income not yet earned. Here it keeps $5,300 in the business. It can also erase penalties on early installments, if Form 2210 shows when the income was earned.",
           "followups": [
             "Is December withholding a simpler fix?",
             "Does the method lower my total tax?",
@@ -1361,7 +1361,7 @@
       "versions": {
         "tcp-health-accounts-deductions-and-estimated-tax.annualized-income-installment.card-plain": 1,
         "tcp-health-accounts-deductions-and-estimated-tax.annualized-income-installment.card-steps": 1,
-        "tcp-health-accounts-deductions-and-estimated-tax.annualized-income-installment.card-matters": 1
+        "tcp-health-accounts-deductions-and-estimated-tax.annualized-income-installment.card-matters": 2
       }
     },
     {
@@ -1393,9 +1393,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-health-accounts-deductions-and-estimated-tax.charitable-agi-limits.card-matters.v1",
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.charitable-agi-limits.card-matters.v2",
           "preset": "card-matters",
-          "text": "Large gifts often come at the wrong time. Suppose a client sells a business with $2,000,000 of income in Year 1, retires, and has AGI of $80,000 from then on. In Year 2 the client gives $300,000 in cash. Leaving the 0.5% floor aside, the limit is 60% × $80,000 = $48,000 a year. Over the year of the gift and five more, that is 6 × $48,000 = $288,000, so $12,000 is never deducted, and the rest saves tax at retirement-level rates.\n\nMade one year earlier, the gift would have been far below the limit, and deductible at once against income taxed at the top rates. The charity would have received the same amount.",
+          "text": "Timing matters. A client sells a business, then retires with AGI of $80,000 and gives $300,000 cash. Ignoring the 0.5% floor, the limit is 60% × $80,000 = $48,000 a year. Over the gift year plus five, only 6 × $48,000 = $288,000 is deducted. Giving in the sale year, with its large income, would have allowed it all at top rates.",
           "followups": [
             "Does a donor-advised fund help with this timing?",
             "How are carryforwards ordered with new gifts?",
@@ -1408,7 +1408,7 @@
       "versions": {
         "tcp-health-accounts-deductions-and-estimated-tax.charitable-agi-limits.card-plain": 1,
         "tcp-health-accounts-deductions-and-estimated-tax.charitable-agi-limits.card-example": 1,
-        "tcp-health-accounts-deductions-and-estimated-tax.charitable-agi-limits.card-matters": 1
+        "tcp-health-accounts-deductions-and-estimated-tax.charitable-agi-limits.card-matters": 2
       }
     },
     {
@@ -1581,9 +1581,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-health-accounts-deductions-and-estimated-tax.charity-bargain-sale.card-matters.v1",
+          "id": "tcp-health-accounts-deductions-and-estimated-tax.charity-bargain-sale.card-matters.v2",
           "preset": "card-matters",
-          "text": "Clients choose this when they want to help but need some cash back. If they plan on keeping all $50,000, the tax on a $35,000 gain comes as a shock: $5,250 at a 15% rate. The deduction may more than cover it, but only if there is enough income to use it.\n\nDebt makes it sharper. If the client gives the same land outright while it carries a $50,000 mortgage that the charity takes over, the gain is also $35,000, and this time there is no cash at all to pay the tax. A donor who thought of it as a simple gift needs to know that before signing.",
+          "text": "A client who keeps the $50,000 may be shocked by tax on a $35,000 gain: $5,250 at 15%. The deduction helps only with enough income to use it.\n\nDebt is worse. Giving the same land with a $50,000 mortgage the charity assumes also makes a $35,000 gain, with no cash to pay the tax.",
           "followups": [
             "Should the mortgage be paid off first?",
             "Would a full sale and a cash gift be better?",
@@ -1596,7 +1596,7 @@
       "versions": {
         "tcp-health-accounts-deductions-and-estimated-tax.charity-bargain-sale.card-plain": 1,
         "tcp-health-accounts-deductions-and-estimated-tax.charity-bargain-sale.card-steps": 1,
-        "tcp-health-accounts-deductions-and-estimated-tax.charity-bargain-sale.card-matters": 1
+        "tcp-health-accounts-deductions-and-estimated-tax.charity-bargain-sale.card-matters": 2
       }
     },
     {

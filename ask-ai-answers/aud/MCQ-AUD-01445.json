@@ -3,32 +3,32 @@
   "hash": "323d0e03d9e1",
   "answers": [
     {
-      "id": "MCQ-AUD-01445.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01445.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the paragraph .34 objectives are required, and walkthroughs often meet them. In an integrated audit, AS 2201 requires the objectives, not the walkthrough itself.\n\n**A walkthrough of every significant process is required each year by AS 2201.** This is the senior's claim, and it overstates the standard. AS 2201 paragraph .34 sets objectives, and paragraph .37 says walkthroughs will frequently be the most effective way to achieve them. \"Frequently the most effective way\" is guidance on method, not a requirement to perform a walkthrough.\n\n**The .34 objectives are required, and walkthroughs often meet them.** This is the answer. The auditor must understand the flow of transactions related to the relevant assertions, verify that it has identified the points where a material misstatement, including one due to fraud, could arise, and identify the controls management has implemented over those misstatements and over the safeguarding of assets. It must do this personally or by supervising those who provide direct assistance. Walkthroughs are the usual way.\n\n**Walkthroughs are required only in an audit of the financial statements.** This reverses the standards' approach. In a financial statement audit, AS 2110 describes walkthroughs as one way to evaluate design and determine implementation, without requiring them. It is AS 2201, for the integrated audit, that makes the paragraph .34 objectives mandatory.\n\n**No work on the flow is needed for controls the auditor will test.** Testing controls does not replace understanding the flow. The paragraph .34 objectives apply in every integrated audit, and they are how the auditor finds the points where misstatements could arise and the controls to test over them.\n\nThe same point holds on the AICPA side: AU-C 315 does not require a walkthrough either, though one that goes beyond inquiry ordinarily is sufficient for design and implementation.",
+      "text": "The answer is that the understanding a walkthrough gives is required, not the walkthrough. AS 2201 paragraph .34 sets that out as objectives.\n\n**A walkthrough of every significant process is required each year by PCAOB standards.** AS 2201 says walkthroughs will frequently be the most effective way to meet the objectives. It does not require them.\n\n**The understanding a walkthrough gives is required, not the walkthrough.** This is the answer. The auditor must understand the flow of transactions, find where material misstatements could arise, and identify the controls over them. Walkthroughs are the usual way.\n\n**Walkthroughs are required only in an audit of the financial statements.** AS 2110, for the financial statement audit, describes walkthroughs as one option. It does not require them.\n\n**No work on the flow is needed for controls the auditor will test.** Testing does not replace understanding. The objectives still apply, and they help the auditor choose which controls to test.",
       "followups": [
         "Can internal auditors perform the walkthroughs for the auditor?",
         "Can a walkthrough be evidence of operating effectiveness here?",
         "What does AS 2110 say about walkthroughs?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01445.mcq-concept.v2",
+      "id": "MCQ-AUD-01445.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests what PCAOB standards require of the auditor in understanding the flow of transactions, and where walkthroughs fit.\n\nIn plain English, the PCAOB cares about the result: the auditor must really understand how transactions move and where they can go wrong. A walkthrough is usually the best way to get there, but the standard does not mandate the tool.\n\nThe rule:\n\n- **Financial statement audit (AS 2110).** The auditor evaluates the design of controls relevant to the audit and determines whether they have been implemented. Paragraphs .37 and .38 describe walkthroughs as a way to do it.\n- **Integrated audit (AS 2201).** Paragraph .34 requires the auditor to understand the flow of transactions for each relevant assertion, verify that it has identified the points where a material misstatement (including one due to fraud) could arise, and identify the controls over those misstatements and over the safeguarding of assets. Paragraph .35 requires the auditor to do this personally or to supervise those providing direct assistance. Paragraph .37 says walkthroughs will frequently be the most effective way to meet the objectives.\n\nWalkthroughs are not required by name in either kind of audit; in the integrated audit, the objectives are.\n\nApplied to Grizzly: the senior is right that the auditor will almost certainly walk through each significant process, but wrong about why. The requirement is the paragraph .34 objectives, and a walkthrough is the usual way to meet them.\n\nSee [What a Walkthrough Can and Cannot Show](/aud/internal-control/business-processes-and-walkthroughs#what-a-walkthrough-can-and-cannot-show) and [What the Standards Require](/aud/internal-control/business-processes-and-walkthroughs#what-the-standards-require).",
+      "text": "PCAOB standards require a result, not a particular procedure.\n\nIn an **integrated audit**, AS 2201 paragraph .34 requires the auditor to:\n\n- understand the flow of transactions for each relevant assertion\n- verify where a material misstatement, including from fraud, could arise\n- identify the controls over those misstatements and over safeguarding assets\n\nThe auditor does this personally or supervises those helping. A walkthrough is frequently the most effective way.\n\nIn a **financial statement audit** (AS 2110), walkthroughs are likewise one way to evaluate design and implementation, not a requirement.\n\nSee [What a Walkthrough Can and Cannot Show](/aud/internal-control/business-processes-and-walkthroughs#what-a-walkthrough-can-and-cannot-show) and [What the Standards Require](/aud/internal-control/business-processes-and-walkthroughs#what-the-standards-require).",
       "followups": [
         "Is a walkthrough required under AICPA standards?",
         "What procedures does a walkthrough usually combine?",
         "Can a walkthrough show a lower-risk control operated effectively?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01445.mcq-explain-choices": 2,
-    "MCQ-AUD-01445.mcq-concept": 2
+    "MCQ-AUD-01445.mcq-explain-choices": 3,
+    "MCQ-AUD-01445.mcq-concept": 3
   }
 }

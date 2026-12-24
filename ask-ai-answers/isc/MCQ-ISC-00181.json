@@ -3,33 +3,33 @@
   "hash": "73c60c1e2fc5",
   "answers": [
     {
-      "id": "MCQ-ISC-00181.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00181.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the spreadsheet is a passive dictionary, so updating it should be part of change management. A dictionary kept apart from the database does not change when the schema does.\n\n**The spreadsheet is a passive dictionary, so updating it should be part of change management.** This is the answer. Kodiak's spreadsheet is maintained by hand, separately from the database, which is what makes it passive. When the developer added DiscountCode, nothing updated the spreadsheet, and six months later no one has written down what the field means, where its values come from, or who owns it. The control is to make updating the dictionary a required step of every structural change, and to compare the dictionary with the schema from time to time.\n\n**The spreadsheet is an active dictionary, so the database should have updated it automatically.** An active dictionary is built on the database's own system catalog, which updates itself whenever the structure changes. A spreadsheet updated by hand is the opposite.\n\n**The system catalog records each field's business meaning, so the spreadsheet is not needed.** The catalog holds the technical half of the metadata: names, types, keys, and constraints. It lists DiscountCode and its data type, but not what a discount code means, its source, or its owner. That business half still has to be written down somewhere.\n\n**The new field breaks referential integrity, so the database should have refused to add it.** Referential integrity governs foreign key values: each must match a parent record. It says nothing about adding a field. The database accepted DiscountCode correctly; the problem is that nobody documented it.",
+      "text": "The answer is that the spreadsheet is a passive dictionary, so updating it should be part of change management. It is kept apart from the database and does not update itself.\n\n**The spreadsheet is a passive dictionary, so updating it should be part of change management.** This is the answer. Making the update a required step stops fields like DiscountCode from going undocumented.\n\n**The spreadsheet is an active dictionary, so the database should have updated it automatically.** An active dictionary sits on the database's system catalog. A hand-kept spreadsheet is the opposite.\n\n**The system catalog records each field's business meaning, so the spreadsheet is not needed.** The catalog holds names, types, and constraints, not meaning, source, or owner.\n\n**The new field breaks referential integrity, so the database should have refused to add it.** Referential integrity concerns foreign key values, not adding fields.",
       "followups": [
         "What does the system catalog record about DiscountCode?",
         "How often should the dictionary be compared with the schema?",
         "Who should own the business half of the dictionary?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00181.mcq-concept.v1",
+      "id": "MCQ-ISC-00181.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the two halves of a data dictionary, and why one of them drifts.\n\nA data dictionary is a catalog of metadata, data about the data: for every field, what it means, how it is stored, what values it may hold, and who is responsible for it. Its two halves are kept in different places:\n\n| | Technical half | Business half |\n|---|---|---|\n| What it covers | Names, types, keys, constraints | Meaning, source, owner |\n| Where it is kept | The database's system catalog | A separate document or tool |\n| Kept current by | The database, automatically | People, by hand |\n| Kind of dictionary | Active | Passive |\n\nThe catalog updates itself whenever the structure changes, so a dictionary built on it is active. The business half usually sits in a separately maintained document, a passive dictionary, which drifts from the schema whenever someone changes a field without updating it. The chapter's remedy is to make updating the dictionary a required step in change management.\n\nKodiak's spreadsheet, updated by hand, is a passive dictionary. The new DiscountCode field went into the catalog automatically but never into the spreadsheet, so six months later nobody has written down its meaning, source, or owner. That is exactly the drift a passive dictionary invites, and the answer is to make the update part of change management. See [What a Data Dictionary Records](/isc/data-management/relational-databases#what-a-data-dictionary-records).",
+      "text": "A data dictionary is data about data. Its technical half, such as names, types, and constraints, lives in the database's system catalog, which updates automatically. That is an **active** dictionary. Its business half, meaning, source, and owner, is often kept separately and updated by hand. That is a **passive** dictionary.\n\nA passive dictionary drifts when someone changes a field without updating it. So make updating it a required step in change management. The system catalog would list the new field and its type, but not what it means or who owns it. See [What a Data Dictionary Records](/isc/data-management/relational-databases#what-a-data-dictionary-records).",
       "followups": [
         "What else do many dictionaries record?",
         "How can a catalog query find undocumented fields?",
         "Why does an undocumented field matter to an auditor?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00181.mcq-explain-choices": 1,
-    "MCQ-ISC-00181.mcq-concept": 1,
+    "MCQ-ISC-00181.mcq-explain-choices": 2,
+    "MCQ-ISC-00181.mcq-concept": 2,
     "MCQ-ISC-00181.mcq-remember": 1
   }
 }

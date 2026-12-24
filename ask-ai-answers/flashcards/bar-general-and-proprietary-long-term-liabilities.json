@@ -6,9 +6,9 @@
       "hash": "be46185cac7b",
       "answers": [
         {
-          "id": "bar-general-and-proprietary-long-term-liabilities.where-long-term-liabilities-reported.card-plain.v1",
+          "id": "bar-general-and-proprietary-long-term-liabilities.where-long-term-liabilities-reported.card-plain.v2",
           "preset": "card-plain",
-          "text": "Two kinds of activity owe money for a long time. A water utility runs like a business, so its own statements show everything it owes, down to the last bond.\n\nThe General Fund and its relatives work differently. They show only what is available to spend soon and what must be paid now. A bond due in fifteen years is not a claim on this month's money, so it does not appear there until an installment falls due.\n\nThe debt is still real, so the government-wide statements, which take the long view, show it. For governmental activities, that is the only place it appears in full.",
+          "text": "A water utility runs like a business, so its own statements and the government-wide statements both show its long-term debt. Governmental funds track money for now, so a bond due in fifteen years is not on them until an installment matures. The government-wide statements show it.",
           "followups": [
             "What does \"matured\" mean for a bond?",
             "Where do an internal service fund's liabilities go?",
@@ -43,7 +43,7 @@
         }
       ],
       "versions": {
-        "bar-general-and-proprietary-long-term-liabilities.where-long-term-liabilities-reported.card-plain": 1,
+        "bar-general-and-proprietary-long-term-liabilities.where-long-term-liabilities-reported.card-plain": 2,
         "bar-general-and-proprietary-long-term-liabilities.where-long-term-liabilities-reported.card-example": 1,
         "bar-general-and-proprietary-long-term-liabilities.where-long-term-liabilities-reported.card-matters": 1
       }
@@ -53,9 +53,9 @@
       "hash": "ce40b6008f5e",
       "answers": [
         {
-          "id": "bar-general-and-proprietary-long-term-liabilities.bond-anticipation-notes.card-plain.v1",
+          "id": "bar-general-and-proprietary-long-term-liabilities.bond-anticipation-notes.card-plain.v2",
           "preset": "card-plain",
-          "text": "A government that plans to sell bonds sometimes borrows for a short time first, to get a project started. The note says, in effect, \"I will pay you when my bonds are sold.\"\n\nIf the bonds really are on their way, with the approvals done and the ability to close the deal shown, the short note is just the first stage of a long debt. It is reported like one.\n\nIf the bonds are only a hope, the note has to be paid soon out of the money on hand. It is then a bill of the fund that borrowed. The two conditions separate a plan from a wish.",
+          "text": "These short notes get a project started until bonds are sold. If all legal steps are done and the government has shown it can refinance, the note is really the first stage of long-term debt and is reported that way. If not, it is a near-term bill of the fund that borrowed.",
           "followups": [
             "What if the bonds are approved but not yet sold?",
             "How does the fund record notes that meet both conditions?",
@@ -90,7 +90,7 @@
         }
       ],
       "versions": {
-        "bar-general-and-proprietary-long-term-liabilities.bond-anticipation-notes.card-plain": 1,
+        "bar-general-and-proprietary-long-term-liabilities.bond-anticipation-notes.card-plain": 2,
         "bar-general-and-proprietary-long-term-liabilities.bond-anticipation-notes.card-example": 1,
         "bar-general-and-proprietary-long-term-liabilities.bond-anticipation-notes.card-matters": 1
       }
@@ -124,9 +124,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-general-and-proprietary-long-term-liabilities.effective-interest-premium.card-matters.v1",
+          "id": "bar-general-and-proprietary-long-term-liabilities.effective-interest-premium.card-matters.v2",
           "preset": "card-matters",
-          "text": "Report the full $50,000 as interest, and the city seems to pay 5% for money that costs it 4%. The cost of its services is $8,000 too high this year, and the debt stays on the books at $1,050,000 though part of the premium has been returned.\n\nIt also spoils comparisons. A neighboring city that sold 4% bonds at face value pays the same price for its money. Judged by the checks alone, this city would look wasteful, and its finance director might be blamed for a bad deal that never happened. The fund statements will not settle the argument, because the debt service fund shows only the $50,000.",
+          "text": "Recording the full $50,000 as interest overstates the cost by $8,000 and leaves the debt at $1,050,000. The city's real rate is 4%, yet judged by its payments it would look wasteful next to a city that sold 4% bonds at face. The debt service fund shows only the $50,000, so it cannot correct that impression.",
           "followups": [
             "When does GASB allow straight-line amortization?",
             "How does premium amortization appear in the reconciliation?",
@@ -139,7 +139,7 @@
       "versions": {
         "bar-general-and-proprietary-long-term-liabilities.effective-interest-premium.card-plain": 1,
         "bar-general-and-proprietary-long-term-liabilities.effective-interest-premium.card-steps": 1,
-        "bar-general-and-proprietary-long-term-liabilities.effective-interest-premium.card-matters": 1
+        "bar-general-and-proprietary-long-term-liabilities.effective-interest-premium.card-matters": 2
       }
     },
     {
@@ -218,9 +218,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-general-and-proprietary-long-term-liabilities.net-general-long-term-debt.card-matters.v1",
+          "id": "bar-general-and-proprietary-long-term-liabilities.net-general-long-term-debt.card-matters.v2",
           "preset": "card-matters",
-          "text": "Voters asked to approve another bond issue will want to know how much of the last one is still owed. The original $4,000,000 is the number people remember, and it overstates the debt by hundreds of thousands. The governmental funds show no liability at all, which misleads in the other direction.\n\nThe word \"net\" can also trip up a lender. Here it means the bonds with their premium or discount. Some debt reports use it for bonded debt less the money already set aside to repay it, a smaller figure. Comparing one city's first measure with another's second would make the first look more indebted than it is.",
+          "text": "Voters weighing a new bond issue need the amount still owed, not the original $4,000,000. Governmental funds show no liability at all. Watch the word \"net\": here it includes premium or discount, but some debt reports subtract money set aside to repay. Comparing the two measures misleads.",
           "followups": [
             "Where are debt ratios reported?",
             "How do I treat a discount in this computation?",
@@ -233,7 +233,7 @@
       "versions": {
         "bar-general-and-proprietary-long-term-liabilities.net-general-long-term-debt.card-plain": 1,
         "bar-general-and-proprietary-long-term-liabilities.net-general-long-term-debt.card-steps": 1,
-        "bar-general-and-proprietary-long-term-liabilities.net-general-long-term-debt.card-matters": 1
+        "bar-general-and-proprietary-long-term-liabilities.net-general-long-term-debt.card-matters": 2
       }
     },
     {

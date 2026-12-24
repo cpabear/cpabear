@@ -15,33 +15,33 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00714.mcq-concept.v1",
+      "id": "MCQ-FAR-00714.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the functional classification of NFP expenses. Function asks what the money was spent for, not what kind of cost it was.\n\n| Function | What it covers | Grizzly's items |\n|---|---|---|\n| Program services | Activities that carry out the mission directly | Animal care salaries, animal hospital depreciation, safety brochures |\n| Management and general | Running the organization | Executive office salaries, annual audit |\n| Fundraising | Asking for money | Grant writer's salary |\n\nTwo ideas trip candidates up. First, salaries and depreciation are natural classes, so they can land in any function. A salary belongs to the function the employee works in, and depreciation belongs to the function that uses the asset. The animal hospital serves animal care, so its depreciation is a program cost, even though depreciation often feels like overhead.\n\nSecond, a mailing is not automatically fundraising. Grizzly's mission includes teaching the public about bears, and the brochures ask for no donations, so they are wholly a program activity. Grant writing, by contrast, supports the programs by raising money for them but is not itself the mission, so it is fundraising.\n\nProgram services: $420,000 + $60,000 + $20,000 = $500,000. Management and general is $110,000 + $30,000 = $140,000, and fundraising is $45,000. See [Program Services vs. Supporting Services](/far/specialized-reporting/not-for-profit-accounting#program-services-vs-supporting-services).",
+      "text": "NFPs report expenses by function: what the money was spent for, not what kind of cost it was.\n\n| Function | What it covers | Grizzly's items |\n|---|---|---|\n| Program services | Activities that carry out the mission directly | Animal care salaries, animal hospital depreciation, safety brochures |\n| Management and general | Running the organization | Executive office salaries, annual audit |\n| Fundraising | Asking for money | Grant writer's salary |\n\nSalaries and depreciation can fall in any function. It depends on the employee's work or the asset's use. A mailing is not automatically fundraising: Grizzly's brochures teach the public and ask for nothing, so they are a program cost.\n\nSee [Program Services vs. Supporting Services](/far/specialized-reporting/not-for-profit-accounting#program-services-vs-supporting-services).",
       "followups": [
         "How are joint costs of an educational mailing with an appeal split?",
         "Where does the cost of a special event dinner go?",
         "Must Grizzly also show these expenses by nature?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00714.mcq-steps.v1",
+      "id": "MCQ-FAR-00714.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Ask of each expense: does it carry out the mission directly?** Grizzly's mission is rescuing and caring for bears and teaching the public about them.\n2. **Animal care salaries, $420,000.** Caring for bears is the mission: program services.\n3. **Depreciation of the animal hospital, $60,000.** Depreciation goes to the function that uses the asset. The hospital is used for animal care: program services.\n4. **Bear safety brochures, $20,000.** They teach the public and ask for nothing: program services.\n5. **Executive office salaries, $110,000, and the annual audit, $30,000.** These run the organization: management and general.\n6. **Grant writer's salary, $45,000.** Raising money is fundraising, even when the money funds programs.\n7. **Add the program items.** $420,000 + $60,000 + $20,000 = $500,000.\n\nOn the exam, classify by what the cost does, not by its natural label. A salary or a depreciation charge can be program, management and general, or fundraising, depending on whose work or which asset it is.",
+      "text": "1. **Take animal care salaries.** Caring for bears is the mission: $420,000.\n2. **Take animal hospital depreciation.** The hospital serves animal care: $60,000.\n3. **Take the brochures.** They educate and ask for nothing: $20,000.\n4. **Exclude the supporting services.** Executive salaries and the audit are management and general. The grant writer is fundraising.\n5. **Add the program items.** $420,000 + $60,000 + $20,000 = **$500,000**.",
       "followups": [
         "What is Grizzly's total supporting services expense?",
         "Does fundraising include the cost of gala invitations?",
         "How would Grizzly show these expenses by nature?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-FAR-00714.mcq-explain-choices": 1,
-    "MCQ-FAR-00714.mcq-concept": 1,
-    "MCQ-FAR-00714.mcq-steps": 1
+    "MCQ-FAR-00714.mcq-concept": 2,
+    "MCQ-FAR-00714.mcq-steps": 2
   }
 }

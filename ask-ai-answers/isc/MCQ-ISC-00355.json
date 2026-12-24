@@ -3,33 +3,33 @@
   "hash": "62d303e05037",
   "answers": [
     {
-      "id": "MCQ-ISC-00355.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00355.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is performance of a contract; legal obligation. Paying salaries is necessary to perform the employment contracts, and the tax report is necessary to comply with Irish tax law. Each purpose needs its own lawful basis, and here each has an obvious one.\n\n**Consent; legal obligation.** The second half is right, but consent is the wrong basis for paying salaries. Consent is not needed when processing is necessary to perform a contract with the data subject. It is also a poor fit in employment: an employee's consent is rarely freely given, because the employer holds power over the job.\n\n**Performance of a contract; legal obligation.** This is the answer. Sun Bear uses bank details to pay the salaries the employment contracts promise, which is processing necessary to perform a contract with the data subject. It reports salaries to the tax authority because Irish tax law requires it, which is processing necessary to comply with a legal obligation.\n\n**Performance of a contract; legitimate interests.** The first half is right, but the tax report rests on the wrong basis. Legitimate interests covers processing a controller chooses to do for its own or a third party's interests, after weighing them against the data subject's rights. Sun Bear has no choice about the tax report; the law requires it, so the basis is legal obligation.\n\n**Legal obligation; public interest.** Paying salary is not driven by a law; it performs the contracts Sun Bear signed. The public interest basis covers tasks a controller carries out in the public interest or under official authority, such as the tax authority's own work, not an employer's report to it.\n\nThe answer pairs follow the order the question asks: salaries first, the tax report second.",
+      "text": "The answer is performance of a contract; legal obligation. Salaries fulfill the employment contracts, and the tax report is required by Irish law.\n\n**Consent; legal obligation.** Consent is unnecessary when processing is needed to perform a contract, and in employment it is rarely freely given.\n\n**Performance of a contract; legal obligation.** This is the answer. Bank details are used to pay promised salaries, and salaries are reported because the law requires it.\n\n**Performance of a contract; legitimate interests.** Legitimate interests cover processing a controller chooses, after weighing it against the person's rights. The tax report is compulsory.\n\n**Legal obligation; public interest.** Pay performs a contract, not a law. Public interest covers tasks done under official authority, not an employer's report to the tax office.",
       "followups": [
         "When would consent be the right basis for employee data?",
         "Which basis would cover a fraud-prevention check?",
         "Does every processing purpose need its own lawful basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00355.mcq-concept.v1",
+      "id": "MCQ-ISC-00355.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the lawful bases for processing in Article 6 of the GDPR.\n\nThe idea: under the GDPR, processing personal data is lawful only if it rests on one of six bases. The basis is not a formality; it explains why the controller is entitled to use the data at all. And it is chosen purpose by purpose, so one controller may rely on different bases for different things it does with the same person's data.\n\n| Basis | When it fits |\n|---|---|\n| Consent | The data subject has freely agreed |\n| Performance of a contract | The processing is necessary to perform a contract with the data subject |\n| Legal obligation | A law requires the processing |\n| Vital interests | Someone's life or physical safety depends on it |\n| Public interest | A task carried out in the public interest or under official authority |\n| Legitimate interests | The controller's or a third party's interests, unless overridden by the data subject's rights |\n\nSun Bear has two purposes. Paying salaries uses the bank details to do what the employment contracts promise, so it rests on performance of a contract. Reporting salaries to the tax authority is something Irish tax law requires, so it rests on legal obligation. Neither needs consent, which an employee can rarely give freely, and neither needs the balancing test of legitimate interests, because each already has a firmer basis.\n\nSo the bases are performance of a contract and legal obligation, respectively. See [Principles of Processing](/isc/regulations-standards-and-frameworks/#principles-of-processing).",
+      "text": "Processing is lawful only if it rests on one of six bases, chosen purpose by purpose:\n\n| Basis | When it fits |\n|---|---|\n| Consent | The data subject has freely agreed |\n| Performance of a contract | The processing is necessary to perform a contract with the data subject |\n| Legal obligation | A law requires the processing |\n| Vital interests | Someone's life or physical safety depends on it |\n| Public interest | A task carried out in the public interest or under official authority |\n| Legitimate interests | The controller's or a third party's interests, unless overridden by the data subject's rights |\n\nPaying salaries with bank details fulfills the employment contracts, so it is performance of a contract. Reporting salaries is required by Irish tax law, so it is legal obligation. Neither needs consent.\n\nSee [Principles of Processing](/isc/regulations-standards-and-frameworks/#principles-of-processing).",
       "followups": [
         "What does the legitimate interests balancing test weigh?",
         "Why is employee consent rarely freely given?",
         "Which basis covers a tax authority's own processing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00355.mcq-explain-choices": 1,
-    "MCQ-ISC-00355.mcq-concept": 1,
+    "MCQ-ISC-00355.mcq-explain-choices": 2,
+    "MCQ-ISC-00355.mcq-concept": 2,
     "MCQ-ISC-00355.mcq-remember": 1
   }
 }

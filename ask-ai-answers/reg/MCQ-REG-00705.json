@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00705.mcq-concept.v1",
+      "id": "MCQ-REG-00705.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a guaranteed payment affects the receiving partner's outside basis. The short answer: it does not, directly.\n\nThe reasoning runs through BASE. Basis goes up by the partner's share of partnership income and down by distributions. A guaranteed payment fits neither:\n\n- **It is not a distribution.** The partnership pays it as compensation, as it would pay an outsider, so it is not subtracted.\n- **It is not partnership income that flows through.** The partnership deducts it in computing ordinary business income, so it is not one of the income items BASE adds.\n\nIts only effect is indirect. The deduction lowers ordinary business income, so it lowers every partner's share of the income that increases basis. The partner who receives it is taxed on it as ordinary income, outside the basis computation.\n\nFor Lee:\n\n| Adjustment | Amount |\n|---|---:|\n| Beginning basis | $45,000 |\n| Share of ordinary business income, after the guaranteed payment | 60,000 |\n| Share of long-term capital gain | 12,000 |\n| Cash distributions | (50,000) |\n| Guaranteed payment | No effect |\n| Ending basis | $67,000 |\n\nThat is why the answer is $67,000. See [Guaranteed payments and outside basis](/reg/taxation-of-entities/general-partnership#guaranteed-payments-and-outside-basis).",
+      "text": "A guaranteed payment does not directly change the receiving partner's outside basis. It is not a distribution, since it is pay for work, so it is not subtracted. It is not pass-through income either, so it is not added. Its only effect is that the partnership's deduction lowers ordinary business income, and so each partner's share of it. The partner is taxed on it separately.\n\nLee's basis is $45,000 + $60,000 + $12,000 - $50,000 = $67,000.\n\nSee [Guaranteed payments and outside basis](/reg/taxation-of-entities/general-partnership#guaranteed-payments-and-outside-basis).",
       "followups": [
         "How is the $30,000 taxed on Lee's own return?",
         "Is the guaranteed payment qualified business income?",
         "Does Lee's capital gain share bear self-employment tax?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00705.mcq-steps.v1",
+      "id": "MCQ-REG-00705.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with beginning basis.** $45,000.\n2. **Add Lee's share of ordinary business income.** It is already after deducting all guaranteed payments: $45,000 + $60,000 = $105,000.\n3. **Add his share of separately stated income.** $105,000 + $12,000 of long-term capital gain = $117,000.\n4. **Subtract the distributions.** $117,000 - $50,000 = $67,000. They do not exceed his basis, so they are tax free.\n5. **Leave the guaranteed payment out.** It is neither a distribution nor pass-through income. It is ordinary income to Lee on his own return.\n6. **Check liabilities.** His share did not change, so there is no adjustment.\n\nLee's outside basis at December 31, 2026, is $67,000.\n\nOn the exam, when a guaranteed payment and a distribution appear in the same question, only the distribution goes into the basis computation.",
+      "text": "1. **Start with beginning basis.** $45,000.\n2. **Add ordinary business income.** It is already after guaranteed payments: $45,000 + $60,000 = $105,000.\n3. **Add the capital gain.** $105,000 + $12,000 = $117,000.\n4. **Subtract distributions.** $117,000 - $50,000 = **$67,000**.\n\nLeave out the guaranteed payment. It is neither a distribution nor pass-through income.",
       "followups": [
         "What if Lee's distributions had been $130,000?",
         "How would a $5,000 share of tax-exempt income change basis?",
         "Is Lee's $60,000 share self-employment income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-REG-00705.mcq-explain-choices": 1,
-    "MCQ-REG-00705.mcq-concept": 1,
-    "MCQ-REG-00705.mcq-steps": 1
+    "MCQ-REG-00705.mcq-concept": 2,
+    "MCQ-REG-00705.mcq-steps": 2
   }
 }

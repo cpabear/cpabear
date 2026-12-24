@@ -3,16 +3,16 @@
   "hash": "343d60859957",
   "answers": [
     {
-      "id": "MCQ-AUD-01229.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01229.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a finding that reports the $12,000 of known questioned costs. The federal award findings must include known questioned costs whenever known **or likely** questioned costs exceed $25,000 for a type of compliance requirement in a major program, and likely questioned costs here are $38,000.\n\n**No finding, since known questioned costs are below $25,000.** This tests only the known amount. The $25,000 test looks at known or likely questioned costs, and the likely amount, $38,000, exceeds it. Once it does, the known questioned costs must be reported.\n\n**No finding, since the noncompliance is immaterial to the program.** Material noncompliance is one reason to report a federal award finding, but not the only one. The questioned cost test stands on its own, so a finding is required even when the noncompliance is not material.\n\n**A finding that reports the $12,000 of known questioned costs.** This is the answer. $38,000 exceeds $25,000 for the allowable costs requirement, so the auditor reports a finding with the $12,000 specifically identified in the sample, along with the criteria, condition, cause, effect, and a recommendation.\n\n**A finding that reports $50,000, the known plus likely costs.** This adds $12,000 + $38,000 = $50,000. But the $38,000 best estimate already includes the $12,000 found in the sample, so adding them counts it twice. And the questioned costs the finding reports are the known ones.\n\nThe program's $2,000,000 of expenditures is there to distract: the $25,000 test is a dollar amount for each type of compliance requirement, not a percentage of the program.",
+      "text": "The answer is a finding that reports the $12,000 of known questioned costs. Known questioned costs must be reported when known **or likely** questioned costs exceed $25,000 for a type of compliance requirement in a major program. Here likely costs are $38,000.\n\n**No finding, since known questioned costs are below $25,000.** The test also looks at likely questioned costs, and $38,000 exceeds $25,000.\n\n**No finding, since the noncompliance is immaterial to the program.** Materiality is only one reason to report. The questioned cost test stands on its own.\n\n**A finding that reports the $12,000 of known questioned costs.** This is the answer. These are the costs specifically identified in the sample.\n\n**A finding that reports $50,000, the known plus likely costs.** The $38,000 estimate already includes the $12,000, so $12,000 + $38,000 = $50,000 counts it twice.",
       "followups": [
         "What else must each federal award finding include?",
         "Would known costs of $30,000 change anything?",
         "What makes a cost a questioned cost?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-AUD-01229.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-AUD-01229.mcq-explain-choices": 1,
+    "MCQ-AUD-01229.mcq-explain-choices": 2,
     "MCQ-AUD-01229.mcq-concept": 1,
     "MCQ-AUD-01229.mcq-remember": 1
   }

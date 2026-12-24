@@ -3,33 +3,33 @@
   "hash": "cd278acfb364",
   "answers": [
     {
-      "id": "MCQ-AUD-00946.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00946.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is March 6, Year 2. AU-C 580 and AS 2805 both require the written representations to be made as of the date of the auditor's report, the date through which the auditor is responsible for subsequent events.\n\n**December 31, Year 1.** This is the balance sheet date, the date of the financial statements. The auditor's responsibility for subsequent events runs well past it, up to the report date, and one of the representations is that all subsequent events requiring adjustment or disclosure have been adjusted or disclosed. Representations as of December 31 would say nothing about January through early March.\n\n**February 20, Year 2.** This is the effective date of the lawyer's response, which the auditor wants close to the report date. But that response covers only litigation, claims, and assessments, and it comes from the lawyer, not management. Management's representations must run through the report date itself, so a letter as of February 20 would leave about two weeks uncovered.\n\n**March 6, Year 2.** This is the answer. The report date marks when the auditor obtained sufficient appropriate evidence and ends its search for subsequent events. Management's representations, including the one about subsequent events, must cover the same period, so they are made as of March 6. The sample representation letter is dated on the report date for exactly this reason.\n\n**March 15, Year 2.** This is the release date, when the auditor lets Bear use the report. The auditor's responsibility does not extend to the release date, so the representations need not either. A letter dated later than the report would not match the period the opinion covers.",
+      "text": "The answer is March 6, Year 2. AU-C 580 and AS 2805 require written representations as of the date of the auditor's report, through which the auditor is responsible for subsequent events.\n\n**December 31, Year 1.** The balance sheet date leaves the whole subsequent events period uncovered.\n\n**February 20, Year 2.** This is the lawyer's effective date. That reply covers only litigation and claims, and it is two weeks early.\n\n**March 6, Year 2.** This is the answer. It is the report date, when the auditor has sufficient evidence.\n\n**March 15, Year 2.** This is the release date. The auditor's responsibility does not extend to it.",
       "followups": [
         "What if management signs the letter after March 6?",
         "Who signs the representation letter for Bear?",
         "Do representations cover both years in comparative statements?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00946.mcq-concept.v1",
+      "id": "MCQ-AUD-00946.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the representation letter's date is tied to the auditor's report date.\n\nThe idea: management's written representations are evidence the auditor needs for its opinion, and they should cover the same stretch of time the auditor is responsible for. That stretch ends on the date of the auditor's report, the date by which the auditor has obtained sufficient appropriate evidence and through which it searches for subsequent events.\n\nThe rule, under AU-C 580 for nonissuers and AS 2805 for issuers alike, is that the representations are made as of the date of the auditor's report. If the letter is dated earlier, the gap is closed by an updated letter. The link also works the other way: the report cannot be dated before the representations, so if management signs late, the report date moves.\n\nThe dates in the question line up like this:\n\n| Date | What it is | Representations as of this date? |\n|---|---|---|\n| December 31, Year 1 | Balance sheet date | No: leaves the subsequent events period uncovered |\n| February 20, Year 2 | Effective date of the lawyer's response | No: covers only litigation, and too early |\n| March 6, Year 2 | Report date | Yes |\n| March 15, Year 2 | Release date | No: past the auditor's responsibility |\n\nThe representation that all subsequent events requiring adjustment or disclosure have been reflected only works if it runs to the end of the auditor's search, which is March 6, Year 2. See [Management Representation Letter](/aud/completing-the-audit-and-reporting/sample-audit-letters#management-representation-letter).",
+      "text": "Representations are evidence for the opinion, so they should cover the period the auditor is responsible for. That period ends on the report date.\n\nSo AU-C 580 and AS 2805 require representations made as of the report date. It also works the other way: the report cannot be dated before the representations. If management signs late, the report date moves.\n\nHere the report date is March 6, Year 2, so the subsequent events representation runs to that date. See [Management Representation Letter](/aud/completing-the-audit-and-reporting/sample-audit-letters#management-representation-letter).",
       "followups": [
         "What changes if the report is dual dated?",
         "Why can't the report be dated before the representations?",
         "Which representations does AU-C 580 require on every audit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00946.mcq-explain-choices": 1,
-    "MCQ-AUD-00946.mcq-concept": 1,
+    "MCQ-AUD-00946.mcq-explain-choices": 2,
+    "MCQ-AUD-00946.mcq-concept": 2,
     "MCQ-AUD-00946.mcq-remember": 1
   }
 }

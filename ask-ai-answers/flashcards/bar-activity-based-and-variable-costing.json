@@ -53,9 +53,9 @@
       "hash": "cdfd9ee3eec4",
       "answers": [
         {
-          "id": "bar-activity-based-and-variable-costing.activity-levels.card-plain.v1",
+          "id": "bar-activity-based-and-variable-costing.activity-levels.card-plain.v2",
           "preset": "card-plain",
-          "text": "For any overhead cost, ask what it would take to make it grow.\n\nIf one more unit does it, such as the power to run the machine, it is **unit-level**. If it takes one more production run, it is **batch-level**: resetting a machine costs the same whether 10 units or 10,000 follow. If it takes one more product in the catalog, such as another design to keep current, it is **product-sustaining**. And if nothing short of another factory would change it, it is **facility-level**.\n\nOnly the first kind rises and falls with the number of units. A rate based on volume treats them all as if they did.",
+          "text": "Ask what makes a cost grow. One more unit: **unit-level**, such as machine power. One more production run: **batch-level**, such as a setup. One more product line: **product-sustaining**, such as keeping a design current. Only more plant capacity: **facility-level**.\n\nOnly the first rises with units.",
           "followups": [
             "What driver fits a batch-level cost?",
             "Is inspection unit-level or batch-level?",
@@ -90,7 +90,7 @@
         }
       ],
       "versions": {
-        "bar-activity-based-and-variable-costing.activity-levels.card-plain": 1,
+        "bar-activity-based-and-variable-costing.activity-levels.card-plain": 2,
         "bar-activity-based-and-variable-costing.activity-levels.card-example": 1,
         "bar-activity-based-and-variable-costing.activity-levels.card-matters": 1
       }
@@ -382,9 +382,9 @@
       "hash": "76bb41a458bb",
       "answers": [
         {
-          "id": "bar-activity-based-and-variable-costing.abc-keep-or-drop.card-plain.v1",
+          "id": "bar-activity-based-and-variable-costing.abc-keep-or-drop.card-plain.v2",
           "preset": "card-plain",
-          "text": "ABC tells you how much of each activity a product uses. It does not tell you which bills would stop coming if the product were gone.\n\nA product may be charged for 100 setups, but if the setup crew is on salary, the crew is paid with or without it. The same goes for its share of the engineers and the building. Those costs would simply move to the products that remain.\n\nSo the question for dropping it is narrower: what sales would be lost, and what spending would really end? A product can show a loss after allocations and still leave the company better off.",
+          "text": "ABC shows how much activity a product uses, not which costs would disappear if it were dropped. A salaried setup crew is paid anyway, and the building stays.\n\nSo compare the lost sales with the costs that would actually end. A product showing a loss may still help.",
           "followups": [
             "How do I tell which costs would go away?",
             "What could the freed-up capacity be used for?",
@@ -406,9 +406,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.abc-keep-or-drop.card-matters.v1",
+          "id": "bar-activity-based-and-variable-costing.abc-keep-or-drop.card-matters.v2",
           "preset": "card-matters",
-          "text": "Dropping a product that shows a loss can set off a chain. Its sales vanish at once, but most of its allocated costs land on the products left behind. One of those now shows a loss too, so it goes next, and the company shrinks its way into real trouble while each step looked sensible on paper.\n\nPeople lose jobs over such reports, and customers lose a product that was paying its way. An activity cost is a good reason to look at a product: its price, its batch sizes, the support it needs. The decision to end it should rest on the costs that would actually change.",
+          "text": "Dropping a product on allocated costs can backfire. Its sales disappear, but many costs stay and move onto other products. Then one of those looks unprofitable and gets cut too, shrinking the business. Use ABC as a warning to look closer, and decide on costs that would really change.",
           "followups": [
             "When is dropping a product the right call?",
             "Which activity costs are easiest to avoid?",
@@ -419,9 +419,9 @@
         }
       ],
       "versions": {
-        "bar-activity-based-and-variable-costing.abc-keep-or-drop.card-plain": 1,
+        "bar-activity-based-and-variable-costing.abc-keep-or-drop.card-plain": 2,
         "bar-activity-based-and-variable-costing.abc-keep-or-drop.card-example": 1,
-        "bar-activity-based-and-variable-costing.abc-keep-or-drop.card-matters": 1
+        "bar-activity-based-and-variable-costing.abc-keep-or-drop.card-matters": 2
       }
     },
     {
@@ -476,9 +476,9 @@
       "hash": "0cb78854b82a",
       "answers": [
         {
-          "id": "bar-activity-based-and-variable-costing.absorption-vs-variable.card-plain.v1",
+          "id": "bar-activity-based-and-variable-costing.absorption-vs-variable.card-plain.v2",
           "preset": "card-plain",
-          "text": "The factory's rent is due whether the plant makes one unit or a million. Is it a cost of the units or a cost of the year?\n\n**Absorption costing** says of the units: no factory, no product, so each unit carries a slice of the rent and holds it in inventory until it is sold. **Variable costing** says of the year: the rent would have been paid anyway, so expense it now and give the units only the costs they add.\n\nEverything else is treated alike. As long as the rent per unit stays the same, the two incomes differ only if the number of units on hand changes, because then some rent goes into inventory or comes out of it.",
+          "text": "The difference is factory fixed overhead, such as rent.\n\n**Absorption** costing puts part of it on each unit, held in inventory until sold. **Variable** costing expenses it all this year. If the overhead per unit stays the same, the two incomes differ only when inventory rises or falls.",
           "followups": [
             "Which method gives the higher income?",
             "How is variable overhead treated under each?",
@@ -500,9 +500,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.absorption-vs-variable.card-matters.v1",
+          "id": "bar-activity-based-and-variable-costing.absorption-vs-variable.card-matters.v2",
           "preset": "card-matters",
-          "text": "Each method answers a different question, and trouble comes from using the wrong one. Financial statements for investors and lenders must use absorption costing. A bank given variable costing figures would see inventory without its share of factory cost, and an income it cannot compare with any other company's.\n\nInside the company, the absorption figure can mislead. Say a product sells for $50 and costs $20 to make, plus $10 of factory rent. Absorption costing shows $20 of profit on each one, but another sale really adds $30, because the rent is paid already. An owner weighing an advertising campaign with the wrong figure might turn down one that would pay.",
+          "text": "Lenders and investors need absorption costing. But inside the company it can mislead. A $50 product with $20 of variable cost and $10 of allocated rent shows $20 of profit, yet one more sale adds $30. A manager could reject a promotion that would pay.",
           "followups": [
             "When is it safe to price below absorption cost?",
             "How does a contribution margin statement look?",
@@ -513,9 +513,9 @@
         }
       ],
       "versions": {
-        "bar-activity-based-and-variable-costing.absorption-vs-variable.card-plain": 1,
+        "bar-activity-based-and-variable-costing.absorption-vs-variable.card-plain": 2,
         "bar-activity-based-and-variable-costing.absorption-vs-variable.card-example": 1,
-        "bar-activity-based-and-variable-costing.absorption-vs-variable.card-matters": 1
+        "bar-activity-based-and-variable-costing.absorption-vs-variable.card-matters": 2
       }
     },
     {
@@ -629,9 +629,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.income-under-both-methods.card-steps.v1",
+          "id": "bar-activity-based-and-variable-costing.income-under-both-methods.card-steps.v2",
           "preset": "card-steps",
-          "text": "**Variable costing**\n\n1. Contribution margin per unit: $100 - $40 - $5 = $55.\n2. Total: 8,000 × $55 = $440,000.\n3. Less all fixed costs: $440,000 - $200,000 - $150,000 = **$90,000**.\n\n**Absorption costing**\n\n1. Fixed overhead per unit made: $200,000 ÷ 10,000 = $20, so a unit costs $40 + $20 = $60.\n2. Gross profit: 8,000 × ($100 - $60) = $320,000.\n3. Selling and administrative: (8,000 × $5) + $150,000 = $190,000.\n4. Income: $320,000 - $190,000 = **$130,000**.\n\n**Check:** 2,000 unsold units × $20 = $40,000, exactly the gap.\n\nThe slip to watch for is dividing the $200,000 by the 8,000 units sold. The rate uses units made. Taking the $5 selling cost on 10,000 units is another.",
+          "text": "1. **Variable:** contribution per unit is $100 - $40 - $5 = $55. Then 8,000 × $55 = $440,000, less $200,000 and $150,000 fixed, gives **$90,000**.\n2. **Absorption unit cost:** $40 + $200,000 ÷ 10,000 = $60.\n3. **Absorption income:** 8,000 × ($100 - $60) = $320,000, less (8,000 × $5) + $150,000 = $190,000, gives **$130,000**.\n4. **Check:** 2,000 unsold × $20 = $40,000, the gap.\n\nDivide overhead by units made, not sold.",
           "followups": [
             "What is ending inventory under each method?",
             "What would Year 2 look like if 12,000 sold?",
@@ -655,7 +655,7 @@
       ],
       "versions": {
         "bar-activity-based-and-variable-costing.income-under-both-methods.card-plain": 1,
-        "bar-activity-based-and-variable-costing.income-under-both-methods.card-steps": 1,
+        "bar-activity-based-and-variable-costing.income-under-both-methods.card-steps": 2,
         "bar-activity-based-and-variable-costing.income-under-both-methods.card-matters": 1
       }
     },
@@ -852,9 +852,9 @@
       "hash": "86a1f9746f43",
       "answers": [
         {
-          "id": "bar-activity-based-and-variable-costing.fixed-rate-changes.card-plain.v1",
+          "id": "bar-activity-based-and-variable-costing.fixed-rate-changes.card-plain.v2",
           "preset": "card-plain",
-          "text": "Each unit on the shelf holds the fixed cost of the year in which it was made. Last year that was $10 a unit; this year it is $12.\n\nTwo things happened. The 1,000 old units were sold and took $10,000 of last year's cost into expense. And 1,500 new units went onto the shelf, keeping $18,000 of this year's cost out of expense. More went in than came out, by $8,000, so absorption income is higher by that much.\n\nOne rate times the change of 500 units cannot give this, because the units that left and the units that came were not worth the same.",
+          "text": "Each unit carries the fixed cost of the year it was made: $10 last year, $12 now.\n\nSelling the old units released $10,000 into expense. Adding new units held $18,000 back. So absorption income is $8,000 higher. A single rate times the 500-unit change would miss the rate difference.",
           "followups": [
             "Why would the rate change from year to year?",
             "Which rate does the shortcut formula use?",
@@ -889,7 +889,7 @@
         }
       ],
       "versions": {
-        "bar-activity-based-and-variable-costing.fixed-rate-changes.card-plain": 1,
+        "bar-activity-based-and-variable-costing.fixed-rate-changes.card-plain": 2,
         "bar-activity-based-and-variable-costing.fixed-rate-changes.card-steps": 1,
         "bar-activity-based-and-variable-costing.fixed-rate-changes.card-matters": 1
       }

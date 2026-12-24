@@ -3,33 +3,33 @@
   "hash": "e098b8f8e7a1",
   "answers": [
     {
-      "id": "MCQ-AUD-01101.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01101.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to modify the report, because the misstatements are material in the aggregate. The auditor evaluates uncorrected misstatements individually and in the aggregate. Together, the $40,000 of unaccrued June payroll and the $65,000 unrecorded March repair bill understate liabilities at June 30, and expenses for the six months, by $40,000 + $65,000 = $105,000, which the stem says is material.\n\n**Issue an unmodified report, because neither misstatement is material by itself.** This looks at each item alone. Uncorrected misstatements are evaluated in the aggregate as well as individually, and two immaterial items can together require a modification.\n\n**Issue an unmodified report, because the repair bill arose in the first quarter.** An uncorrected misstatement from an earlier interim period does not go away. The $65,000 was never recorded, so it still understates liabilities at June 30 and year-to-date expenses. Where a misstatement originated is a factor in judging it, not a reason to leave it out.\n\n**Modify the report, because the misstatements are material in the aggregate.** This is the answer. Kodiak declines to record either item, so the interim information departs from the framework. The report describes the departure in a separate paragraph, and the conclusion excepts it.\n\n**Issue no review report, because management will not correct the misstatements.** Withholding the report is the response to a review that cannot be completed. This review is complete; an uncorrected material misstatement calls for a modified report.\n\nKodiak's $9 million of revenue for the six months is there to distract. The stem already says the two items are material together, so no percentage test is needed.",
+      "text": "The answer is to modify the report, because the misstatements are material in the aggregate. The $40,000 of unaccrued payroll and the $65,000 unrecorded repair bill total $105,000.\n\n**Issue an unmodified report, because neither misstatement is material by itself.** This looks at each item alone. Two immaterial items can be material together.\n\n**Issue an unmodified report, because the repair bill arose in the first quarter.** An uncorrected earlier-period error still understates June 30 liabilities and year-to-date expenses.\n\n**Modify the report, because the misstatements are material in the aggregate.** This is the answer. Kodiak will record neither, so the report describes the departure and excepts it.\n\n**Issue no review report, because management will not correct the misstatements.** Withholding the report is for reviews that cannot be completed. This one is finished.",
       "followups": [
         "Which factors does the auditor weigh in judging materiality here?",
         "What if Kodiak recorded only the payroll accrual?",
         "Does the March bill also affect the first quarter's figures?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01101.mcq-concept.v1",
+      "id": "MCQ-AUD-01101.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the auditor evaluates uncorrected misstatements in a review. A departure from the framework is not always one large item. Several small ones can add up to a material problem.\n\nThe rule: as the review goes on, the auditor accumulates the misstatements it identifies, including inadequate disclosure, and evaluates those the entity has not corrected, individually and in the aggregate, to decide whether material modifications should be made. In judging materiality, it considers matters such as:\n\n- the nature, cause (if known), and amount of the misstatements;\n- whether they originated in the preceding year or in earlier interim periods of the current year;\n- the materiality judgments made in the current or prior year's annual audit; and\n- their potential effect on future interim or annual periods.\n\nAn earlier-period misstatement matters because it does not go away on its own. If it was never corrected, it still affects the current balance sheet and the year-to-date figures.\n\n| Uncorrected misstatement | Arose in | Effect at June 30 |\n|---|---|---|\n| June payroll not accrued | Second quarter | Liabilities and expenses understated by $40,000 |\n| March repair invoice not recorded | First quarter | Liabilities and year-to-date expenses understated by $65,000 |\n| Total | | $105,000, material in the aggregate |\n\nKodiak will not record either item, so the interim information is materially misstated, and the auditor modifies the report with an exception. See [Evaluating Uncorrected Misstatements](/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#evaluating-uncorrected-misstatements).",
+      "text": "Several small departures can add up to a material problem.\n\nThe auditor accumulates misstatements it finds, including inadequate disclosure, and evaluates uncorrected ones individually and in the aggregate. It considers:\n\n- their nature, cause (if known), and amount;\n- whether they arose in the preceding year or earlier interim periods;\n- materiality judgments from the current or prior annual audit; and\n- potential effects on future periods.\n\nAn earlier error that was never corrected still affects the balance sheet and year-to-date figures. Kodiak's two items total $105,000, which the question says is material. See [Evaluating Uncorrected Misstatements](/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#evaluating-uncorrected-misstatements).",
       "followups": [
         "Why does the annual audit's materiality matter in a review?",
         "Are disclosure errors added into the aggregate too?",
         "What if Kodiak corrected both items before the report?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01101.mcq-explain-choices": 1,
-    "MCQ-AUD-01101.mcq-concept": 1,
+    "MCQ-AUD-01101.mcq-explain-choices": 2,
+    "MCQ-AUD-01101.mcq-concept": 2,
     "MCQ-AUD-01101.mcq-remember": 1
   }
 }

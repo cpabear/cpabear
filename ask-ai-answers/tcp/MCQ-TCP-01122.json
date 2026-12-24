@@ -3,28 +3,28 @@
   "hash": "5556c22804d3",
   "answers": [
     {
-      "id": "MCQ-TCP-01122.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-01122.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $0 for the sale to Kodiak and $40,000 for the sale to the unrelated buyer. Section 707(b) disallows a loss on a sale between a partnership and a partner who owns more than 50% of its capital or profits.\n\n**$0; $0.** This disallows both losses. Section 707(b) applies only to sales between the partnership and a more-than-50% partner. A sale to an unrelated buyer is an ordinary sale, and Dana deducts the $40,000 capital loss against her capital gains.\n\n**$0; $40,000.** This is the answer. Dana owns 60% of Kodiak, so her $150,000 - $110,000 = $40,000 loss on a sale to it is disallowed. Selling to an outsider gives her the full $40,000 capital loss for 2026, and her $200,000 of capital gains absorbs all of it.\n\n**$16,000; $40,000.** This disallows only the 60% of the loss that matches Dana's interest and allows the other 40% (40% × $40,000 = $16,000). Section 707(b) is not proportional: once a partner owns more than 50%, the whole loss is disallowed.\n\n**$40,000; $40,000.** This treats the sale to Kodiak as an arm's-length sale. A sale at fair value still falls under §707(b) when the seller owns more than 50% of the partnership.\n\nThe capital gains matter only because they let Dana use the whole loss now. Without them, an allowed $40,000 capital loss would offset only $3,000 of ordinary income a year, with the rest carried forward.",
+      "text": "The answer is $0; $40,000. Section 707(b) disallows a loss on a sale between a partnership and a partner owning more than 50% of its capital or profits.\n\n**$0; $0.** This disallows both losses. Section 707(b) does not touch a sale to an unrelated buyer.\n\n**$0; $40,000.** This is the answer. Dana owns 60%, so the $150,000 - $110,000 = $40,000 loss on a sale to Kodiak is disallowed. The outside sale is deductible, and the capital gains absorb it.\n\n**$16,000; $40,000.** This disallows only the 60% share. Section 707(b) disallows the whole loss.\n\n**$40,000; $40,000.** This treats the Kodiak sale as arm's length. Fair value does not avoid §707(b).",
       "followups": [
         "What if Dana owned exactly 50% of Kodiak?",
         "Why not contribute the land to Kodiak instead?",
         "What if the land had appreciated instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-01122.mcq-concept.v1",
+      "id": "MCQ-TCP-01122.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests a planning point for depreciated property: how a partner should get a loss out of property worth less than its basis.\n\nThe idea: a partner who holds property that has lost value usually wants the loss now. Contributing the property to the partnership gives no deduction, and selling it to the partnership may not work either, because the Code blocks losses between a partnership and a partner who controls it.\n\nThe rule: §707(b) disallows a loss on a sale of property between a partnership and a partner who owns, directly or indirectly, more than 50% of its capital or profits. The whole loss is disallowed, not just the partner's share. A sale to an unrelated buyer is not affected.\n\nApplied here: Dana's loss is $150,000 - $110,000 = $40,000. She owns 60% of Kodiak, so a sale to Kodiak gives her no deduction. A sale to an unrelated buyer gives her a $40,000 capital loss, which her $200,000 of capital gains absorbs in 2026, and she can then contribute the cash to Kodiak. Contributing the land itself would only defer the loss until Kodiak sold it, with the built-in loss reserved for her.\n\nSee [Planning Points for Contributions](/tcp/entity-tax-planning/tax-planning-for-partnerships#planning-points-for-contributions).",
+      "text": "A partner with property worth less than basis usually wants the loss now. Contributing it gives no deduction, and selling it to the partnership may not work.\n\nSection 707(b) disallows the **whole** loss on a sale between a partnership and a partner owning, directly or indirectly, more than 50% of its capital or profits. A sale to an unrelated buyer is unaffected.\n\nSo Dana should sell outside, take the loss against capital gains, and contribute the cash. Contributing the land would only defer the loss until Kodiak sold it. See [Planning Points for Contributions](/tcp/entity-tax-planning/tax-planning-for-partnerships#planning-points-for-contributions).",
       "followups": [
         "What happens to the built-in loss if she contributes the land?",
         "Does §707(b) apply to a 50% partner?",
         "How does paying down debt help before a contribution?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-01122.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-01122.mcq-explain-choices": 1,
-    "MCQ-TCP-01122.mcq-concept": 1,
+    "MCQ-TCP-01122.mcq-explain-choices": 2,
+    "MCQ-TCP-01122.mcq-concept": 2,
     "MCQ-TCP-01122.mcq-steps": 1
   }
 }

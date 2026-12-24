@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01590.mcq-concept.v1",
+      "id": "MCQ-BAR-01590.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests how the acquisition date resets the starting point when a parent buys a foreign subsidiary during the year.\n\nThe idea: rate changes before the parent owned the subsidiary are not part of the group's history. From the group's point of view, the subsidiary's net assets, and the equity that stands behind them, came into the group on the acquisition date, at that day's exchange rate.\n\nThe rule: the subsidiary's identifiable net assets, fair value adjustments, and goodwill are translated at the spot rate on the acquisition date, and that rate becomes the historical rate for the equity eliminated against the parent's investment. Only income earned after the acquisition enters consolidated net income, at the average rate for that part of the year, and the consolidated CTA for the subsidiary starts at zero on the acquisition date.\n\nApplied here: Sun Bear Italia's equity at April 1 is €400,000 of common stock plus €350,000 of retained earnings, €750,000 in all. At the $1.12 spot rate on April 1, it is $840,000. The $0.95 rate when the stock was first issued does not matter to Bear's consolidation, and the $1.10 average and $1.08 year-end rates are for post-acquisition income and the year-end balance sheet.\n\nSee [A Subsidiary Acquired During the Year](/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#a-subsidiary-acquired-during-the-year).",
+      "text": "Rate changes before Bear owned the subsidiary are not part of the group's history. So the net assets acquired, including fair value adjustments and goodwill, are translated at the acquisition-date spot rate. That rate becomes the historical rate for the equity eliminated.\n\nOnly later income is consolidated, at the average rate for that period. The translation adjustment starts at zero on April 1. See [A Subsidiary Acquired During the Year](/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#a-subsidiary-acquired-during-the-year).",
       "followups": [
         "How much of Sun Bear Italia's Year 2 income is consolidated?",
         "How is the year's translation adjustment computed?",
         "Is income earned before April 1 part of consolidated income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01590.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01590.mcq-explain-choices": 1,
-    "MCQ-BAR-01590.mcq-concept": 1,
+    "MCQ-BAR-01590.mcq-concept": 2,
     "MCQ-BAR-01590.mcq-steps": 1
   }
 }

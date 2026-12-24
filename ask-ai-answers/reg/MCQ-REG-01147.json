@@ -3,16 +3,16 @@
   "hash": "6525b5e4cdf8",
   "answers": [
     {
-      "id": "MCQ-REG-01147.mcq-explain-choices.v1",
+      "id": "MCQ-REG-01147.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $90,000. A guaranteed payment is ordinary income to the partner who receives it, whether the partnership deducts it or must capitalize it, and the partnership figures ordinary business income after the guaranteed payments it deducts.\n\n**$55,000.** This gives Cole half of the $110,000 and treats his guaranteed payments as advances against that share. Guaranteed payments are set without regard to partnership income and are income to Cole on their own; the partnership deducts or capitalizes them before the partners split what is left.\n\n**$70,000.** This leaves out the $20,000 construction payment because Kodiak capitalizes it: $30,000 + $40,000. Capitalizing changes only Kodiak's side; Cole still has $20,000 of ordinary income for his services.\n\n**$80,000.** This lets Kodiak deduct both payments, so its ordinary business income becomes $60,000 and Cole's half $30,000: $50,000 + $30,000. A guaranteed payment for a capital item is capitalized, so only the $30,000 for managing the business reduces ordinary business income.\n\n**$90,000.** This is the answer. Kodiak's ordinary business income is $110,000 - $30,000 = $80,000, and Cole's half is $40,000. He adds both guaranteed payments: $30,000 + $20,000 + $40,000 = $90,000.\n\n| Payment | Cole | Kodiak |\n|---|---|---|\n| $30,000 for managing the business | Ordinary income | Deducted |\n| $20,000 for supervising construction | Ordinary income | Capitalized into the warehouse |",
+      "text": "The answer is $90,000. A guaranteed payment is ordinary income to the partner, whether the partnership deducts it or capitalizes it. Only a deducted payment reduces ordinary business income.\n\n**$55,000.** This gives Cole only half of the $110,000 of income before guaranteed payments. His payments are separate income to him, not advances on his share.\n\n**$70,000.** This leaves out the $20,000 construction payment because it is capitalized. It adds only the $30,000 payment and a half share of $40,000. Capitalizing affects only Kodiak; Cole still earned it.\n\n**$80,000.** This lets Kodiak deduct both payments, leaving $60,000 to split. Cole then has $50,000 of payments plus a $30,000 share. The construction payment must be capitalized.\n\n**$90,000.** This is the answer. Kodiak deducts only the $30,000 management payment, leaving $110,000 - $30,000 = $80,000. Cole adds his half, $40,000, to both payments: $30,000 + $20,000 + $40,000 = $90,000.",
       "followups": [
         "How much of Cole's income is self-employment income?",
         "What if Kodiak's income before the payments were only $20,000?",
         "What does Dina report from Kodiak?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-01147.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-01147.mcq-explain-choices": 1,
+    "MCQ-REG-01147.mcq-explain-choices": 2,
     "MCQ-REG-01147.mcq-concept": 1,
     "MCQ-REG-01147.mcq-steps": 1
   }

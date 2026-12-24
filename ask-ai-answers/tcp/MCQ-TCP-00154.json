@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00154.mcq-concept.v1",
+      "id": "MCQ-TCP-00154.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the limits of the annual exclusion: it is allowed once per donee per year, and only for a present interest.\n\nA **present interest** means the donee can use, possess, or enjoy the property now. A trust that holds property for 10 years with no withdrawal right gives only a **future interest**, which gets no exclusion, so every dollar is taxable. A Crummey withdrawal power would have made it a present interest.\n\nA 529 plan contribution qualifies for the exclusion, and a donor can elect to treat a large contribution as made ratably over 5 years, using 5 years of exclusions at once. The election does not create extra exclusion. It assigns one slice to each year, so in each of those years the donee's exclusion is already spoken for.\n\n| Gift | 2026 amount | Exclusion | Taxable |\n|---|---:|---:|---:|\n| 529 slice to the grandson ($95,000 ÷ 5) | $19,000 | ($19,000) | $0 |\n| Birthday cash to the grandson | 10,000 | 0 | 10,000 |\n| Accumulation trust for the niece | 50,000 | 0 | 50,000 |\n| Total | | | $60,000 |\n\nThe grandson's exclusion is filled by the 529 slice, and the niece's trust never qualified, so Dana's taxable gifts are $60,000. See [The Annual Exclusion](/tcp/gift-taxation/#the-annual-exclusion).",
+      "text": "The annual exclusion is allowed once per recipient per year, and only for a **present interest**, one the recipient can use now.\n\nA trust that holds money for 10 years with no withdrawal right is a **future interest**, so every dollar is taxable.\n\nA donor can elect to treat a large 529 plan contribution as spread evenly over 5 years. This adds no extra exclusion. It puts one slice in each year, where it uses that year's exclusion first.\n\nSo the grandson's 2026 exclusion is already used when he gets the birthday cash.\n\nSee [The Annual Exclusion](/tcp/gift-taxation/#the-annual-exclusion).",
       "followups": [
         "What makes a trust gift a present interest?",
         "Would paying the grandson's tuition directly use his exclusion?",
         "Could a spouse's gift splitting help with the 529 plan?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00154.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00154.mcq-explain-choices": 1,
-    "MCQ-TCP-00154.mcq-concept": 1,
+    "MCQ-TCP-00154.mcq-concept": 2,
     "MCQ-TCP-00154.mcq-steps": 1
   }
 }

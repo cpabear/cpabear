@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00712.mcq-concept.v1",
+      "id": "MCQ-AUD-00712.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question combines two parts of the chapter: inventory held by others and pledged inventory.\n\n**Inventory in a public warehouse.** When material inventory is held by a third party, the auditor obtains evidence about its existence and condition by confirmation, by inspection or other procedures, or both. Confirmation is strongest when the custodian is independent and reputable; a related custodian, or inventory that is a large part of total assets, calls for more. Panda's warehouse is independent and reputable, it confirmed the quantities directly to the auditor, and they agree with Panda's records.\n\n**Pledged warehouse receipts.** A warehouse receipt is the document of title for goods in storage, and Panda has pledged its receipts to its bank as collateral. Ownership does not change, so the goods stay in Panda's inventory, but the pledge must be disclosed in the notes. The party that holds the receipts and knows the pledge's terms is the lender, so the auditor may also confirm the pledged receipts with the bank.\n\nPut together, the warehouse's confirmation covers existence, and the new fact, the pledge, is covered by confirming with the bank and checking the disclosure. Removing the goods, replacing the confirmation with a count, or relying on a representation that contradicts the loan agreement would each miss the point. See [Inventory Held by Others](/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#inventory-held-by-others).",
+      "text": "For inventory held by others, the auditor confirms with the custodian, inspects or performs other procedures, or both. An independent, reputable warehouse that confirms directly and agrees with the records is strong evidence of existence.\n\nA warehouse receipt is the title document for stored goods, and Panda pledged its receipts to its bank. Ownership does not change, so the goods stay in inventory, but the pledge must be disclosed. The bank holds the receipts and knows the terms, so the auditor may confirm them with the bank.\n\nRemoving the goods, replacing confirmation with a count, or relying on a representation would miss the point. See [Inventory Held by Others](/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#inventory-held-by-others).",
       "followups": [
         "Would a SOC 1 report on the warehouse add anything?",
         "When should the auditor observe a count at the warehouse?",
         "What other inventory facts must the notes disclose?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00712.mcq-explain-choices": 1,
-    "MCQ-AUD-00712.mcq-concept": 1,
+    "MCQ-AUD-00712.mcq-concept": 2,
     "MCQ-AUD-00712.mcq-remember": 1
   }
 }

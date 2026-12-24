@@ -3,33 +3,33 @@
   "hash": "62ad54c1e314",
   "answers": [
     {
-      "id": "MCQ-REG-00540.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00540.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Di, who rents her home for 100 days and uses it herself for 20 days. Rental expenses are deductible only up to rental income when the owner used the home as a residence (personal use for more than the greater of 14 days or 10% of the days rented at a fair rental) and rented it for 15 days or more. Di's 20 days exceed 14, the greater of 14 days and 10 days (10% of 100), and she rented it for 100 days, so both tests are met.\n\n**Ann, rented 10 days, used 40 days.** Ann used the home as a residence, but she rented it for fewer than 15 days. In that case the rent is excluded from income and no rental expenses are deducted at all, a different result from the income limit.\n\n**Ben, rented 200 days, used 18 days.** The threshold is the greater of 14 days or 20 days (10% of 200), which is 20. Ben's 18 days do not exceed it, so he did not use the home as a residence. His expenses are deductible in full, with any loss subject to the passive activity rules.\n\n**Cy, rented 150 days, 25 days working full time on repairs.** Days spent working full time on repairs are not personal use. Cy had no personal-use days, so he did not use the home as a residence, and his expenses are deductible in full.\n\n**Di, rented 100 days, used 20 days.** This is the answer: a residence, rented 15 days or more.\n\nBen is the trap. His 18 days are more than 14, but the test uses the greater of 14 days or 10% of the rental days.",
+      "text": "The answer is Di. Expenses are limited to rental income when the owner uses the home as a residence and rents it 15 days or more. Residence means personal use above the greater of 14 days or 10% of rental days.\n\n**Ann, rented 10 days, used 40 days.** A residence rented under 15 days: the rent is excluded and no rental expenses are deducted.\n\n**Ben, rented 200 days, used 18 days.** His threshold is 20 days (10% of 200), so it is not a residence, and the income limit does not apply.\n\n**Cy, rented 150 days, 25 days working full time on repairs.** Repair days are not personal use, so it is not a residence.\n\n**Di, rented 100 days, used 20 days.** This is the answer. Her 20 days exceed 14, and she rents it at least 15 days.",
       "followups": [
         "In what order are Di's rental expenses deducted?",
         "Can Di carry forward expenses above her rent?",
         "Does the $25,000 rental allowance help Di?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00540.mcq-concept.v1",
+      "id": "MCQ-REG-00540.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the vacation home rules of §280A, which keep the personal side of a home from producing a rental loss.\n\nThe test is whether the owner used the home as a residence: personal use for more than the greater of 14 days or 10% of the days rented at a fair rental. Personal use includes days the owner or a family member uses the home and days it is rented to anyone at less than a fair rental, but not days the owner spends working full time on repairs. That result, together with the number of rental days, puts the home in one of three rows:\n\n| Use during the year | Rental income | Rental expenses |\n|---|---|---|\n| Residence, rented fewer than 15 days | Excluded | Not deductible |\n| Residence, rented 15 days or more | Included | Deductible only up to rental income |\n| Not a residence | Included | Deductible in full; a loss is subject to the passive rules |\n\nApplying it:\n\n- **Ann**: 40 days of use makes it a residence, but 10 rental days is under 15. First row.\n- **Ben**: 18 days does not exceed 20 (10% of 200). Third row.\n- **Cy**: repair days are not personal use. Third row.\n- **Di**: 20 days exceeds 14, the greater of 14 and 10, and she rented 100 days. Second row.\n\nOnly Di's expenses are limited to rental income. See [Vacation Homes Rented Part of the Year](/reg/taxation-of-individuals/loss-limitations#vacation-homes-rented-part-of-the-year).",
+      "text": "The vacation home rules stop a partly personal home from producing a rental loss. A home is a residence if personal use exceeds the greater of 14 days or 10% of the days rented at a fair rental. Full-time repair days do not count.\n\n| Use during the year | Rental income | Rental expenses |\n|---|---|---|\n| Residence, rented fewer than 15 days | Excluded | Not deductible |\n| Residence, rented 15 days or more | Included | Deductible only up to rental income |\n| Not a residence | Included | Deductible in full; a loss is subject to the passive rules |\n\nOnly Di's home is a residence rented 15 days or more. See [Vacation Homes Rented Part of the Year](/reg/taxation-of-individuals/loss-limitations#vacation-homes-rented-part-of-the-year).",
       "followups": [
         "Does a family member's use count as personal use?",
         "Can the personal share of mortgage interest be itemized?",
         "What if Ben had used the home for 21 days?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00540.mcq-explain-choices": 1,
-    "MCQ-REG-00540.mcq-concept": 1,
+    "MCQ-REG-00540.mcq-explain-choices": 2,
+    "MCQ-REG-00540.mcq-concept": 2,
     "MCQ-REG-00540.mcq-remember": 1
   }
 }

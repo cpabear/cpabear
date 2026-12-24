@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00732.mcq-concept.v1",
+      "id": "MCQ-TCP-00732.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests depreciation in the year an asset is sold, and why the disposal date matters.\n\nAn asset sold during the year still gets depreciation for the part of the year the client held it, and that depreciation reduces basis before the gain is computed. Software figures the amount from the disposal date, so an asset retired without a date keeps a full year's depreciation. That is the draft's error.\n\nThe convention that applied when the asset was placed in service also sets the amount for the year of sale:\n\n| Convention | Depreciation in the year of sale |\n|---|---|\n| Half-year | Half of a full year, whatever the month |\n| Mid-quarter | To the middle of the quarter: 12.5%, 37.5%, 62.5%, or 87.5% of a full year |\n| Mid-month (buildings) | The months before the month of sale, plus half of that month |\n\nProperty placed in service and disposed of in the same year gets none.\n\nKodiak's warehouse is a building placed in service in 2016, so the mid-month convention applies. Sold in September, it gets January through August plus half of September, 8.5 months: $24,000 × 8.5/12 = $17,000.\n\nThe correction lowers the deduction by $7,000 and raises the building's adjusted basis by the same amount, so the gain on the sale falls by $7,000 too. The answer is $17,000. See [Depreciation in the Year of Sale](/tcp/property-transactions/how-to-review-asset-disposition-schedules#depreciation-in-the-year-of-sale).",
+      "text": "An asset sold during the year still gets depreciation for the part of the year it was held, and that depreciation lowers basis. Software uses the disposal date, so an asset with no date gets a full year.\n\nThe convention from the year the asset was placed in service sets the amount. **Half-year** gives half a year. **Mid-quarter** runs to the middle of the quarter of sale. **Mid-month**, used for buildings, counts the months before the sale month plus half of that month. Property placed in service and sold in the same year gets none.\n\nKodiak's September sale gives 8.5 months: $24,000 × 8.5/12 = $17,000. Compared with the draft's $24,000, that raises basis by $7,000, so the gain falls by $7,000. See [Depreciation in the Year of Sale](/tcp/property-transactions/how-to-review-asset-disposition-schedules#depreciation-in-the-year-of-sale).",
       "followups": [
         "What if the client skips depreciation in the year of sale?",
         "Why does a machine get half a year regardless of month?",
         "Why must the building and land be split on Form 4797?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00732.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00732.mcq-explain-choices": 1,
-    "MCQ-TCP-00732.mcq-concept": 1,
+    "MCQ-TCP-00732.mcq-concept": 2,
     "MCQ-TCP-00732.mcq-steps": 1
   }
 }

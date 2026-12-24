@@ -3,33 +3,33 @@
   "hash": "8633b8988d7f",
   "answers": [
     {
-      "id": "MCQ-AUD-00180.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00180.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the significant risks the auditor has identified. AU-C 260 requires the overview of the planned scope and timing that the auditor gives those charged with governance to include the significant risks it has identified. The other three choices are details of procedures, and the overview stays general so that those procedures remain unpredictable.\n\n**The significant risks the auditor has identified.** This is the answer. Telling the audit committee which risks the audit is built around helps it oversee financial reporting, and it reveals nothing about exactly where or when the auditor will look.\n\n**The locations chosen for unannounced inventory counts.** A surprise count works only if the entity does not know where it will happen. Naming the locations in advance would defeat the purpose, and here two committee members are executives who could pass the information on or act on it.\n\n**The specific journal entries selected for fraud testing.** The entries chosen in response to the risk of management override of controls must not be revealed in advance, because management could avoid them or prepare for them.\n\n**The customer accounts selected for confirmation.** Naming the accounts to be confirmed could let someone alter those accounts or intercept the confirmation requests. This level of detail stays out of the overview.\n\nThe fact that two committee members are also executives is not a distraction here. It sharpens the point: communicating the nature and timing of detailed procedures could make them predictable and less effective, especially when some of those charged with governance also manage the entity.",
+      "text": "The answer is the significant risks the auditor has identified. AU-C 260 includes them in the overview of planned scope and timing. The other items are procedure details that must stay unpredictable.\n\n**The significant risks the auditor has identified.** This is the answer. They help the committee oversee without showing where the auditor will look.\n\n**The locations chosen for unannounced inventory counts.** A surprise count fails if the company knows the location.\n\n**The specific journal entries selected for fraud testing.** Naming them would let management avoid or prepare for those entries.\n\n**The customer accounts selected for confirmation.** Someone could alter the accounts or intercept the requests.",
       "followups": [
         "Would the answer change if no members were executives?",
         "Why keep journal entry selections from management?",
         "What does the overview of scope and timing cover?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00180.mcq-concept.v1",
+      "id": "MCQ-AUD-00180.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what the auditor tells those charged with governance about its plans. Before fieldwork, the auditor communicates an overview of the planned scope and timing of the audit, including the significant risks it has identified. The overview helps the audit committee understand the audit and do its job of overseeing financial reporting.\n\nThe overview has a limit. It stays general, because describing the nature and timing of detailed procedures could make them predictable and less effective. The chapter's examples are which locations will get surprise inventory counts and which journal entries will be tested. The concern is greatest when some of those charged with governance also manage the entity, because they are the people whose records the procedures test.\n\n| Share in the overview | Keep out of the overview |\n|---|---|\n| The significant risks identified | Locations of surprise inventory counts |\n| The planned scope and timing in general | Journal entries selected for fraud testing |\n| | Customer accounts selected for confirmation |\n\nAt Polar, two audit committee members are also executives, so revealing any detailed selection would let management see exactly where the auditor will and will not look. The significant risks, by contrast, describe what the audit is designed to address without giving away how. That is why the auditor would most likely include the significant risks it has identified. See [Planning Materials: Starting From Last Year](/aud/audit-planning-and-risk-assessment/planning-the-audit#planning-materials-starting-from-last-year).",
+      "text": "Before fieldwork, the auditor gives those charged with governance an overview of planned scope and timing, **including the significant risks identified**. It helps them oversee financial reporting.\n\nThe overview stays general, because detailing procedures could make them predictable and less effective. Examples to keep out are surprise count locations and which journal entries will be tested. The concern is greater here because two audit committee members are also executives, whose records the tests examine. See [Planning Materials: Starting From Last Year](/aud/audit-planning-and-risk-assessment/planning-the-audit#planning-materials-starting-from-last-year).",
       "followups": [
         "Can the auditor share general timing, like interim fieldwork dates?",
         "Why do surprise counts lose value if announced?",
         "Are the dates for this meeting part of the strategy?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00180.mcq-explain-choices": 1,
-    "MCQ-AUD-00180.mcq-concept": 1,
+    "MCQ-AUD-00180.mcq-explain-choices": 2,
+    "MCQ-AUD-00180.mcq-concept": 2,
     "MCQ-AUD-00180.mcq-remember": 1
   }
 }

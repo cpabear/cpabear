@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00292.mcq-concept.v1",
+      "id": "MCQ-BAR-00292.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question connects operating leverage with interest coverage.\n\nFixed operating costs make EBIT swing more than sales, and the degree of operating leverage measures by how much. Interest is fixed too, so when EBIT falls, the cushion over interest shrinks with it. A sales shortfall reaches interest coverage through operating leverage alone; financial leverage comes in only on the way from EBIT to EPS.\n\nThe rules:\n\n- DOL = Contribution margin ÷ EBIT\n- Percentage change in EBIT = DOL × percentage change in sales\n- Times interest earned = EBIT ÷ Interest expense\n\n| | Expected | Sales 10% lower |\n|---|--:|--:|\n| Contribution margin | $1,000,000 | $900,000 |\n| Fixed operating costs | (600,000) | (600,000) |\n| EBIT | $400,000 | $300,000 |\n| Interest | $100,000 | $100,000 |\n| Times interest earned | 4.0 | 3.0 |\n\nWith a DOL of 2.5, a 10% fall in sales cuts EBIT by 25%. Contribution margin moves in step with sales only because prices and cost structure stay the same, which is why the question says so. Times interest earned falls from 4.0 to 3.0, the kind of drop that matters when a loan covenant sets a minimum coverage. See [Operating and Financial Leverage](/bar/business-analysis-prospective/capital-structure#operating-and-financial-leverage).",
+      "text": "Fixed operating costs make EBIT swing more than sales. The degree of operating leverage (DOL) measures how much.\n\n- DOL = contribution margin ÷ EBIT\n- % change in EBIT = DOL × % change in sales\n- Times interest earned = EBIT ÷ interest\n\nFinancial leverage matters only from EBIT to EPS. Here a 10% sales drop cuts EBIT 25%, and coverage falls from 4.0 to 3.0. See [Operating and Financial Leverage](/bar/business-analysis-prospective/capital-structure#operating-and-financial-leverage).",
       "followups": [
         "What is Panda's degree of financial leverage?",
         "Why do fixed costs make EBIT swing more than sales?",
         "How does DSCR differ from times interest earned?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00292.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00292.mcq-explain-choices": 1,
-    "MCQ-BAR-00292.mcq-concept": 1,
+    "MCQ-BAR-00292.mcq-concept": 2,
     "MCQ-BAR-00292.mcq-steps": 1
   }
 }

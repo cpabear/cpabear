@@ -6,9 +6,9 @@
       "hash": "b4ec00841149",
       "answers": [
         {
-          "id": "aud-substantive-procedures.purpose-of-substantive-procedures.card-plain.v1",
+          "id": "aud-substantive-procedures.purpose-of-substantive-procedures.card-plain.v2",
           "preset": "card-plain",
-          "text": "Suppose that you run a bakery and want to know that customers are getting a full dozen. You could check whether the staff follow the rule \"count twice before closing the box\". Or you could open some boxes and count the rolls.\n\nThe first tests the safeguard. The second tests the result. Opening boxes is the substantive kind: it goes to the thing that matters and looks for mistakes in it.\n\nIn an audit, the boxes are recorded sales, balances, and notes. \"At the assertion level\" means that each check looks for one kind of mistake: this sale never happened, this debt was left out, this price is too high.",
+          "text": "Tests of controls ask whether the client's safeguards work. Substantive procedures check the results themselves for errors.\n\nIn a bakery, that means counting the rolls in the box, not watching staff count them. \"Assertion level\" means each test looks for a specific error, such as a fake sale or a left-out debt.",
           "followups": [
             "Which comes first, control tests or substantive tests?",
             "What are the assertions for an account balance?",
@@ -43,7 +43,7 @@
         }
       ],
       "versions": {
-        "aud-substantive-procedures.purpose-of-substantive-procedures.card-plain": 1,
+        "aud-substantive-procedures.purpose-of-substantive-procedures.card-plain": 2,
         "aud-substantive-procedures.purpose-of-substantive-procedures.card-example": 1,
         "aud-substantive-procedures.purpose-of-substantive-procedures.card-matters": 1
       }
@@ -288,9 +288,9 @@
       "hash": "83bda6104cbf",
       "answers": [
         {
-          "id": "aud-substantive-procedures.misstatement-as-control-evidence.card-plain.v1",
+          "id": "aud-substantive-procedures.misstatement-as-control-evidence.card-plain.v2",
           "preset": "card-plain",
-          "text": "You find a mouse in the kitchen. You deal with the mouse, and you also know something about the walls: there is a hole.\n\nA wrong number that the auditor finds is the mouse. If the company has a control that should have stopped it, then on that occasion the control did not work. So there are two jobs: correct the number, and rethink how far that control can be trusted.\n\nFor a public company, a large error that its own controls would never have caught points to something worse than a slip. It suggests that the hole is big enough for the next one too.",
+          "text": "A misstatement that a control should have caught shows the control did not work that time. So the auditor corrects the number and also reconsiders how much to trust the control.\n\nFor an issuer, a material misstatement the company's own controls would not have caught points to a material weakness.",
           "followups": [
             "Does every misstatement mean a control failed?",
             "What is a material weakness?",
@@ -325,7 +325,7 @@
         }
       ],
       "versions": {
-        "aud-substantive-procedures.misstatement-as-control-evidence.card-plain": 1,
+        "aud-substantive-procedures.misstatement-as-control-evidence.card-plain": 2,
         "aud-substantive-procedures.misstatement-as-control-evidence.card-example": 1,
         "aud-substantive-procedures.misstatement-as-control-evidence.card-matters": 1
       }
@@ -523,9 +523,9 @@
       "hash": "e7ff8b9b84b6",
       "answers": [
         {
-          "id": "aud-substantive-procedures.match-procedure-to-assertion.card-plain.v1",
+          "id": "aud-substantive-procedures.match-procedure-to-assertion.card-plain.v2",
           "preset": "card-plain",
-          "text": "Each check can answer only one kind of question well.\n\nAsk a customer, \"Do you owe this?\" and a yes means that the debt is **real**. It does not mean that they can pay. Go through the bills that arrived after year-end and ask, \"Should this have been in last year's books?\" and you learn whether anything was **left out**. Line up the unpaid invoices by how old they are, and you learn how much of the money is likely to **come in**, because old debts are the ones that go bad.\n\nReal, all there, worth it. Decide which one worries you, and the check follows.",
+          "text": "Each test answers one question best. Confirming asks whether a debt is real (**existence**), not whether it will be paid. Searching later bills finds liabilities left out (**completeness**). Aging shows what is likely to be collected (**valuation**).\n\nSo decide which risk worries you, then pick the test.",
           "followups": [
             "Which assertion fits observing inventory?",
             "What tests completeness of revenue?",
@@ -560,7 +560,7 @@
         }
       ],
       "versions": {
-        "aud-substantive-procedures.match-procedure-to-assertion.card-plain": 1,
+        "aud-substantive-procedures.match-procedure-to-assertion.card-plain": 2,
         "aud-substantive-procedures.match-procedure-to-assertion.card-example": 1,
         "aud-substantive-procedures.match-procedure-to-assertion.card-matters": 1
       }
@@ -570,9 +570,9 @@
       "hash": "88847c38e9cb",
       "answers": [
         {
-          "id": "aud-substantive-procedures.existence-tests-by-account.card-plain.v1",
+          "id": "aud-substantive-procedures.existence-tests-by-account.card-plain.v2",
           "preset": "card-plain",
-          "text": "All four tests begin with something the books claim and go looking for it in the world.\n\nThe books say that a customer owes money: ask the customer. The books say that there are boxes in a warehouse: go and see them counted. The books list a new machine: walk up to it. The books say that a sale took place: find the paper showing that goods left the building.\n\nWhat changes is only the form that evidence can take. You can touch a machine, but not a debt. In each case, the best evidence is as far as possible from the person who wrote the entry.",
+          "text": "Each test starts with something recorded and checks that it is real: ask the customer about the debt, watch inventory being counted, inspect the machine, and trace a sale to shipping documents.\n\nOnly the type of evidence changes, since you can touch a machine but not a debt.",
           "followups": [
             "Which of these also gives evidence on completeness?",
             "What if a customer does not reply?",
@@ -607,7 +607,7 @@
         }
       ],
       "versions": {
-        "aud-substantive-procedures.existence-tests-by-account.card-plain": 1,
+        "aud-substantive-procedures.existence-tests-by-account.card-plain": 2,
         "aud-substantive-procedures.existence-tests-by-account.card-example": 1,
         "aud-substantive-procedures.existence-tests-by-account.card-matters": 1
       }

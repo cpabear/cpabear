@@ -3,33 +3,33 @@
   "hash": "34372671d900",
   "answers": [
     {
-      "id": "MCQ-FAR-00962.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00962.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Include it in freight expense for Year 3.\" The invoice arrived in April, after the Year 2 statements were issued on February 20, and the accrual was a reasonable estimate from the information available then. The $3,500 difference is a change in accounting estimate, recognized in the period it becomes known, with no restatement.\n\n**Restate Year 2 to increase freight expense.** Restatement corrects errors. Panda's estimate used a method that had been reliable for years and the information available when the statements were prepared; the fuel surcharges were not announced until April. A reasonable estimate that later proves different is not an error.\n\n**Adjust Year 3 opening retained earnings.** An adjustment to opening retained earnings is how an error in prior-year statements is corrected. A change in estimate never goes to retained earnings directly; it goes through income.\n\n**Record it in Year 2 as a recognized subsequent event.** Subsequent events are evaluated only through the date the statements are issued. The invoice arrived after February 20, when the Year 2 statements were already final.\n\n**Include it in freight expense for Year 3.** This is the answer. The difference is a change in estimate, accounted for prospectively: Panda charges the $3,500 to freight expense in Year 3, the period in which the invoice arrives.\n\nHad the invoice arrived in January, before February 20, Panda would instead have raised the Year 2 accrual to $43,500.",
+      "text": "The answer is \"Include it in freight expense for Year 3.\" The invoice came after the statements were issued, and the estimate was reasonable, so this is a change in estimate.\n\n**Restate Year 2 to increase freight expense.** Restatement corrects errors. Panda used a reliable method and all information then available.\n\n**Adjust Year 3 opening retained earnings.** That corrects a prior-period error. A change in estimate goes through current income.\n\n**Record it in Year 2 as a recognized subsequent event.** Subsequent events count only until the statements are issued on February 20, and the invoice came in April.\n\n**Include it in freight expense for Year 3.** This is the answer. A change in estimate is recorded in the period the new information arrives.",
       "followups": [
         "What if Panda's estimate had ignored known fuel surcharges?",
         "What if the invoice had arrived on February 10?",
         "Is freight on shipments to customers part of inventory cost?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00962.mcq-concept.v1",
+      "id": "MCQ-FAR-00962.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what happens when an accrual turns out to differ from its invoice, and why the answer depends on when the invoice arrives.\n\n**Before the statements are issued.** An invoice received after year-end but before the statements are issued (or available to be issued) shows the amount of a liability that existed at the balance sheet date. It is a recognized subsequent event, and the year-end accrual is adjusted to it.\n\n**After the statements are issued.** The statements are final. If the accrual was a reasonable estimate from the information available when they were prepared, the difference is a change in accounting estimate, accounted for prospectively: it goes into the period in which the new information arrives, with no restatement. Only an accrual that ignored information available at the time, or contained a mistake in arithmetic, is an error, corrected by restatement.\n\n| Invoice arrives | Estimate | Treatment |\n|---|---|---|\n| Before issuance | Any | Adjust the year-end accrual |\n| After issuance | Reasonable | Change in estimate, current period |\n| After issuance | Ignored available information, or arithmetic mistake | Error, restate |\n\nPanda's invoice arrived in April, after the February 20 issue date. Its method had been reliable for years, and the surcharges were not announced until the invoice came, so the estimate was reasonable. The $3,500 goes into Year 3 freight expense. See [Truing Up Accruals](/far/accounting-basics/reconciling-inventory-ppe-and-payables#truing-up-accruals).",
+      "text": "Before the statements are issued (or available to be issued), a later invoice is a recognized subsequent event that adjusts the accrual.\n\nAfter that, a reasonable estimate that proves wrong is a change in estimate, recorded in the current period. It is an error, requiring restatement, only if available information was ignored or there was an arithmetic mistake.\n\nPanda's invoice arrived in April. The method was reliable and the surcharges unannounced, so the $3,500 goes to Year 3 freight expense.\n\nSee [Truing Up Accruals](/far/accounting-basics/reconciling-inventory-ppe-and-payables#truing-up-accruals).",
       "followups": [
         "How is a change in estimate different from an error?",
         "What if the accrual had an arithmetic mistake?",
         "Why doesn't a change in estimate touch retained earnings?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-00962.mcq-explain-choices": 1,
-    "MCQ-FAR-00962.mcq-concept": 1,
+    "MCQ-FAR-00962.mcq-explain-choices": 2,
+    "MCQ-FAR-00962.mcq-concept": 2,
     "MCQ-FAR-00962.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "bb3c83f2256f",
   "answers": [
     {
-      "id": "MCQ-BAR-00642.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00642.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Separately on its face, as assets and debts of the VIE.\" Polar consolidates all of Cub, but because the equipment can be used only to settle Cub's bank loans and the banks have no recourse to Polar's general credit, it shows both on separate lines on the face of its balance sheet.\n\n**Separately on its face, as assets and debts of the VIE.** This is the answer. A primary beneficiary presents separately on the face of its balance sheet a consolidated VIE's assets that can be used only to settle the VIE's own obligations, and the VIE's liabilities whose creditors have no recourse to the primary beneficiary's general credit. Cub's equipment meets the first description and its bank loans the second. Readers can then see which assets Polar's own creditors cannot reach and which debts Polar does not owe.\n\n**Combined with Polar's own equipment and bank loans.** Consolidation does include all of Cub's assets and liabilities, so the amounts belong on the balance sheet. But mixing them with Polar's own would suggest that the equipment is available to Polar's creditors and that Polar owes the bank loans. Neither is true, which is why they must be shown separately.\n\n**Netted in one line, as an equity method investment.** A single net line is the equity method, which a primary beneficiary does not use. Polar consolidates Cub, so its assets and liabilities appear line by line.\n\n**Left off the balance sheet and described only in the notes.** Disclosure without consolidation is for a party that holds a variable interest but is not the primary beneficiary. Polar is the primary beneficiary, so Cub's assets and liabilities belong on its balance sheet.",
+      "text": "The answer is \"Separately on its face, as assets and debts of the VIE.\" The equipment can only settle Cub's loans, and the banks have no recourse to Polar.\n\n**Separately on its face, as assets and debts of the VIE.** This is the answer. Readers can see which assets Polar's creditors cannot reach and which debts Polar does not owe.\n\n**Combined with Polar's own equipment and bank loans.** The amounts belong on the balance sheet, but mixing them in suggests Polar's creditors can reach the equipment and Polar owes the loans.\n\n**Netted in one line, as an equity method investment.** A consolidated VIE's assets and liabilities appear line by line, not netted.\n\n**Left off the balance sheet and described only in the notes.** That is for a variable interest holder that is not the primary beneficiary.",
       "followups": [
         "What if the banks could look to Polar for payment?",
         "Is Cub's other equity shown as a noncontrolling interest?",
         "What does a non-primary beneficiary disclose about a VIE?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00642.mcq-concept.v1",
+      "id": "MCQ-BAR-00642.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a primary beneficiary presents a consolidated VIE.\n\nThe idea: consolidation puts all of a VIE's assets and liabilities on the primary beneficiary's balance sheet, as if they were its own. But a VIE's assets and debts are often fenced off: the assets can serve only the VIE's creditors, and those creditors can look only to the VIE. Mixing them in with the parent's own would mislead readers about what the parent's creditors can reach and what the parent owes.\n\nThe rule: the primary beneficiary consolidates all of the VIE's assets and liabilities and, on the face of its balance sheet, shows separately:\n\n- the VIE's assets that can be used only to settle the VIE's own obligations, and\n- the VIE's liabilities whose creditors have no recourse to the primary beneficiary's general credit.\n\n| Party | Treatment |\n|---|---|\n| Primary beneficiary | Consolidates the VIE, with restricted VIE assets and nonrecourse VIE liabilities shown separately on the face of the balance sheet |\n| Other variable interest holder | Does not consolidate; discloses the nature of its involvement and its maximum exposure to loss |\n\nCub's leased equipment can be used only to settle Cub's bank loans, and the banks cannot look to Polar. Both facts call for separate presentation, so Polar shows the equipment and the loans on their own lines, as assets and debts of the VIE. See [Reassessment and Presentation of a VIE](/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#reassessment-and-presentation-of-a-vie).",
+      "text": "A primary beneficiary consolidates all of a VIE. But a VIE's assets and debts are often fenced off from the parent's, so mixing them would mislead readers.\n\nOn the face of the balance sheet, the primary beneficiary shows separately:\n\n- the VIE's assets that can be used only to settle the VIE's own obligations, and\n- the VIE's liabilities whose creditors have no recourse to the primary beneficiary's general credit.\n\nCub's equipment fits the first and its bank loans the second. See [Reassessment and Presentation of a VIE](/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#reassessment-and-presentation-of-a-vie).",
       "followups": [
         "Does separate presentation apply to all of Cub's assets?",
         "When would Polar stop consolidating Cub?",
         "What made Polar Cub's primary beneficiary?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00642.mcq-explain-choices": 1,
-    "MCQ-BAR-00642.mcq-concept": 1,
+    "MCQ-BAR-00642.mcq-explain-choices": 2,
+    "MCQ-BAR-00642.mcq-concept": 2,
     "MCQ-BAR-00642.mcq-remember": 1
   }
 }

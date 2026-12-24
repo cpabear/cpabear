@@ -3,33 +3,33 @@
   "hash": "9dda2f11a93c",
   "answers": [
     {
-      "id": "MCQ-AUD-00443.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00443.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the controls the processor assumes the data center performs. Under the carve-out method, the description of the processor's system identifies complementary subservice organization controls: the controls the service organization assumes the subservice organization performs.\n\n**The data center's controls, with the service auditor's tests and results.** That describes the inclusive method, under which the subservice organization's relevant controls are in the description and in the service auditor's tests. Under the carve-out method, they are excluded from both.\n\n**The controls that the processor's customers must perform themselves.** Those are complementary user entity controls. The processor's description does list them, but they are performed by the user entities, not by the data center, so they are not what the description says about the data center.\n\n**The controls the processor assumes the data center performs.** This is the answer. Carving out the data center removes its controls from the description and the tests, but the processor's own controls still depend on the data center doing certain things, such as controlling access to the system. The description names those assumed controls, so a user auditor knows what to look for elsewhere.\n\n**Nothing more, since carved-out services are left out entirely.** The carve-out method leaves out the controls, not the services. The data center's services are still described, along with the complementary subservice organization controls.\n\nA user auditor for whom the data center's controls are relevant then obtains evidence about them from another source, such as the data center's own SOC 1 report.",
+      "text": "The answer is the controls the processor assumes the data center performs. Under the carve-out method, the description identifies these complementary subservice organization controls.\n\n**The data center's controls, with the service auditor's tests and results.** That is the inclusive method. Carve-out excludes the data center's controls from both the description and the tests.\n\n**The controls that the processor's customers must perform themselves.** These are complementary user entity controls. Customers perform them, not the data center.\n\n**The controls the processor assumes the data center performs.** This is the answer. The processor's controls depend on the data center doing certain things, such as controlling access. Naming them shows a user auditor what to check elsewhere.\n\n**Nothing more, since carved-out services are left out entirely.** Carve-out leaves out the controls, not the services. The services are still described.",
       "followups": [
         "How would the inclusive method change the description?",
         "Where does the user auditor find evidence about those controls?",
         "Who identifies subservice organizations in the description?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00443.mcq-concept.v1",
+      "id": "MCQ-AUD-00443.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what a SOC 1 description says about a subservice organization under the carve-out method.\n\nThe idea: a processor that hosts its system at a data center depends on the data center for some controls, such as access to the system. The processor's report can handle the data center in one of two ways.\n\n| Method | Data center's services | Data center's controls |\n|---|---|---|\n| Inclusive | Described | Included in the description and tested by the service auditor |\n| Carve-out | Described | Excluded from the description and the tests; the description identifies the controls the processor assumes the data center performs |\n\nThose assumed controls are complementary subservice organization controls. They are the counterpart of complementary user entity controls, which are what the service organization assumes its customers do. Both tell the reader what must happen outside the service organization for its controls to achieve their objectives.\n\nSo besides describing the data center's services, the processor's description includes the controls it assumes the data center performs. A user auditor for whom those controls are relevant obtains evidence about them elsewhere, such as from the data center's own SOC 1 report or procedures performed there. See [Subservice Organizations](/aud/internal-control/soc-reports#subservice-organizations).",
+      "text": "A SOC 1 report can handle a subservice organization, such as this data center, in two ways:\n\n| Method | Data center's services | Data center's controls |\n|---|---|---|\n| Inclusive | Described | Described and tested |\n| Carve-out | Described | Excluded; the description lists what the processor assumes the center performs |\n\nThose assumed controls are complementary subservice organization controls. They show what must happen outside the processor for its control objectives to be met. A user auditor who needs them gets evidence elsewhere, such as the data center's own SOC 1 report. See [Subservice Organizations](/aud/internal-control/soc-reports#subservice-organizations).",
       "followups": [
         "Why does the processor depend on the data center's controls?",
         "Which method gives the user auditor more in one report?",
         "What if the data center's controls aren't relevant to the audit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00443.mcq-explain-choices": 1,
-    "MCQ-AUD-00443.mcq-concept": 1,
+    "MCQ-AUD-00443.mcq-explain-choices": 2,
+    "MCQ-AUD-00443.mcq-concept": 2,
     "MCQ-AUD-00443.mcq-remember": 1
   }
 }

@@ -3,28 +3,28 @@
   "hash": "82998de7813f",
   "answers": [
     {
-      "id": "MCQ-TCP-00708.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00708.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $105,000. Depreciation recapture is never deferred: all of it is recognized in the year of sale, and only the gain above it is spread over the payments.\n\n**$30,000.** This applies the installment method to the whole $120,000 gain: $120,000 ÷ $200,000 = 60%, and 60% × $50,000 = $30,000. The $100,000 of §1245 recapture cannot be deferred; it is all ordinary income in 2027, whatever cash Avery receives.\n\n**$100,000.** This reports the recapture but leaves out the installment gain on the $50,000 received in 2027. The $20,000 of gain above the recapture is reported as payments arrive, and one payment arrived in 2027.\n\n**$105,000.** This is the answer. The gain is $200,000 - $80,000 = $120,000. The first $100,000, equal to the depreciation, is §1245 recapture, all recognized in 2027. The recapture is added to basis in computing gross profit, so gross profit is $200,000 - $80,000 - $100,000 = $20,000, and the gross profit percentage is $20,000 ÷ $200,000 = 10%. The 2027 payment brings 10% × $50,000 = $5,000, for $100,000 + $5,000 = $105,000.\n\n**$120,000.** This recognizes the whole gain in the year of sale. Only the recapture is accelerated; the $20,000 above it is §1231 gain reported as the payments arrive, $5,000 a year.\n\nOver the four years, Avery recognizes $105,000 + 3 × $5,000 = $120,000, the full gain, with nothing taxed twice.",
+      "text": "The answer is $105,000. All depreciation recapture is taxed in the year of sale. Only gain above it is spread over the payments.\n\n**$30,000.** This spreads the whole gain: $200,000 - $80,000 = $120,000, then $120,000 ÷ $200,000 = 60%, times $50,000. The recapture cannot be deferred.\n\n**$100,000.** This reports the recapture but leaves out the installment gain on the 2027 payment.\n\n**$105,000.** This is the answer. The gain is $200,000 - $80,000 = $120,000, of which $100,000 is recapture. The other $20,000 has a $20,000 ÷ $200,000 = 10% gross profit percentage, so $5,000 comes with the 2027 payment, for $105,000.\n\n**$120,000.** This recognizes the whole $200,000 - $80,000 gain now. The $20,000 above recapture is reported as payments arrive.",
       "followups": [
         "Why is recapture added to basis for the percentage?",
         "Is unrecaptured §1250 gain also accelerated?",
         "How much gain does Avery recognize in 2029?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00708.mcq-concept.v2",
+      "id": "MCQ-TCP-00708.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests how depreciation recapture interacts with the installment method.\n\nIn plain English, the installment method lets a seller pay tax as the cash comes in. But depreciation recapture is ordinary income that offsets deductions already taken, and Congress does not let it wait. So the recapture is taxed in full in the year of sale, even with little or no cash, and only the gain above the recapture is spread over the payments.\n\nThe rules:\n\n1. All §1245 and §1250 recapture is recognized **in the year of sale**.\n2. The recapture is **added to basis** when computing gross profit, so it is not taxed twice.\n3. Only the gain above the recapture is reported under the installment method.\n4. Unrecaptured §1250 gain is not recapture, so it is spread over the payments like other §1231 gain.\n\nAvery's sale:\n\n| Item | Amount |\n|---|---:|\n| Gain ($200,000 - $80,000) | $120,000 |\n| §1245 recapture (lesser of gain or $100,000 depreciation) | 100,000 |\n| Installment gain ($200,000 - $80,000 - $100,000) | 20,000 |\n| Gross profit percentage ($20,000 ÷ $200,000) | 10% |\n\n| Year | Payment | Installment gain | Recapture | Total recognized |\n|---|---:|---:|---:|---:|\n| 2027 | $50,000 | $5,000 | $100,000 | $105,000 |\n| 2028 to 2030, each | 50,000 | 5,000 | 0 | 5,000 |\n\nThat is why the answer is $105,000. See [Depreciation Recapture Is Never Deferred](/tcp/property-transactions/gains-and-losses-on-asset-disposition#depreciation-recapture-is-never-deferred).",
+      "text": "The installment method lets you pay tax as cash comes in, but depreciation recapture does not wait, even if little cash arrives.\n\n- All §1245 and §1250 recapture is recognized in the year of sale.\n- The recapture is added to basis in computing gross profit, so it is not taxed twice.\n- Only gain above the recapture is spread.\n- Unrecaptured §1250 gain is not recapture, so it is spread.\n\nSo Avery's $100,000 of recapture is taxed in 2027, plus the share of the remaining $20,000 that arrives with that year's payment. See [Depreciation Recapture Is Never Deferred](/tcp/property-transactions/gains-and-losses-on-asset-disposition#depreciation-recapture-is-never-deferred).",
       "followups": [
         "What if Avery had sold land instead of equipment?",
         "How is the $5,000 a year characterized?",
         "What if the buyer paid nothing until 2028?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00708.mcq-steps.v2",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00708.mcq-explain-choices": 2,
-    "MCQ-TCP-00708.mcq-concept": 2,
+    "MCQ-TCP-00708.mcq-explain-choices": 3,
+    "MCQ-TCP-00708.mcq-concept": 3,
     "MCQ-TCP-00708.mcq-steps": 2
   }
 }

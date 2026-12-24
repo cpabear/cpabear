@@ -3,33 +3,33 @@
   "hash": "712b22d88abb",
   "answers": [
     {
-      "id": "MCQ-BAR-00713.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00713.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Fair value; cash flow; net investment.\" Each hedge is named for what it protects: a fair value, a future cash flow, or a net investment in a foreign operation.\n\n**Fair value; cash flow; net investment.** This is the answer. The receive-fixed swap offsets changes in the fair value of fixed-rate bonds payable, a recognized liability: a fair value hedge. The jet fuel forward hedges the uncertain cost of a probable forecasted purchase: a cash flow hedge. The euro forward hedges the foreign currency exposure of the German subsidiary: a net investment hedge.\n\n**Cash flow; cash flow; net investment.** This misreads the swap. Fixed-rate bonds pay the same interest whatever happens to market rates, so their cash flows do not vary. What changes is their fair value, and a swap that converts them to a variable rate hedges that.\n\n**Fair value; fair value; net investment.** This misreads the fuel forward. A forecasted purchase is not a recognized asset, liability, or firm commitment, so it has no fair value to hedge. The risk is that the cash Grizzly pays for fuel will vary, which makes it a cash flow hedge.\n\n**Fair value; cash flow; cash flow.** This misreads the euro forward. A hedge of the foreign currency exposure of a net investment in a foreign operation is a kind of its own, with its gains and losses in the cumulative translation adjustment in OCI.",
+      "text": "The answer is \"Fair value; cash flow; net investment.\" Each hedge is named for what it protects.\n\n**Fair value; cash flow; net investment.** This is the answer. The swap protects the bonds' fair value, the fuel forward a future cash payment, and the euro forward a foreign investment.\n\n**Cash flow; cash flow; net investment.** Fixed-rate bonds have fixed cash flows. Their fair value is what changes.\n\n**Fair value; fair value; net investment.** A forecasted purchase is not yet an asset, liability, or firm commitment. The risk is the cash to be paid.\n\n**Fair value; cash flow; cash flow.** Hedging a net investment in a foreign operation is its own kind.",
       "followups": [
         "Where does the fuel forward's gain go before the purchase?",
         "What if Grizzly had a firm commitment to buy the fuel?",
         "How is the bonds' carrying amount adjusted?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00713.mcq-concept.v1",
+      "id": "MCQ-BAR-00713.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the three kinds of hedges, which differ in what is hedged and where the derivative's gains and losses go.\n\n| Hedge | What is hedged | Derivative's change in fair value |\n|---|---|---|\n| Fair value | Changes in the fair value of a recognized asset or liability, or a firm commitment | Earnings, with the hedged item adjusted through earnings |\n| Cash flow | Variability in future cash flows of a recognized item or a forecasted transaction | OCI, then reclassified when the hedged transaction affects earnings |\n| Net investment | Foreign currency exposure of a net investment in a foreign operation | OCI, in the cumulative translation adjustment |\n\nTo classify a hedge, ask what risk the hedged item carries:\n\n- **The swap on fixed-rate bonds.** The bonds' interest is fixed, so their cash flows do not change; their fair value does when rates move. A receive-fixed, pay-variable swap offsets that, so it is a fair value hedge.\n- **The fuel forward.** The purchase has not happened and is not a firm commitment; it is a probable forecasted transaction. What is uncertain is how much cash Grizzly will pay, so it is a cash flow hedge.\n- **The euro forward.** Grizzly's investment in its German subsidiary rises and falls in dollars as the euro moves. Hedging that exposure is a net investment hedge.\n\nSo the three are fair value, cash flow, and net investment, in that order. See [Three Kinds of Hedges](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#three-kinds-of-hedges).",
+      "text": "| Hedge | What is hedged | Derivative's change in fair value |\n|---|---|---|\n| Fair value | Fair value of a recognized asset, liability, or firm commitment | Earnings, along with the hedged item's adjustment |\n| Cash flow | Variable future cash flows of a recognized item or forecasted transaction | OCI, reclassified when the hedged transaction affects earnings |\n| Net investment | Currency exposure of a foreign operation | OCI, in the translation adjustment |\n\nSo the swap on fixed-rate bonds is a fair value hedge, the fuel forward a cash flow hedge, and the euro forward a net investment hedge. See [Three Kinds of Hedges](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#three-kinds-of-hedges).",
       "followups": [
         "Why does a fair value hedge adjust the hedged item?",
         "When does a net investment hedge gain leave AOCI?",
         "Can a forward be used in a fair value hedge?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00713.mcq-explain-choices": 1,
-    "MCQ-BAR-00713.mcq-concept": 1,
+    "MCQ-BAR-00713.mcq-explain-choices": 2,
+    "MCQ-BAR-00713.mcq-concept": 2,
     "MCQ-BAR-00713.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "f2696317a11b",
   "answers": [
     {
-      "id": "MCQ-ISC-00743.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00743.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the account removed late had privileged access to production. The conclusion on a criterion weighs qualitative factors along with the deviation rate, and privileged access is one of them.\n\n**The account removed late had privileged access to production.** This is the answer. One late removal in 40 is within the tolerable rate, so the numbers alone point toward CC6.2 being met. But an administrator account left active for 5 days after its owner left is a far greater risk than an ordinary user's account. Privileged access could lead the service auditor to conclude that CC6.2 was not met despite the acceptable rate.\n\n**Bear has since automated the removal of departing users' access.** A fix made after the deviation does not change what happened during the period. It belongs in management's response, not in the evaluation of the criterion, and it does not weigh either way.\n\n**The departed user never signed in after leaving Bear.** Whether harm occurred is not the test. An unused account is good fortune; it neither excuses the deviation nor makes it worse, so it does not weigh toward either conclusion.\n\n**The deviation will be described in the results of tests.** Every deviation is reported, whether or not the criterion is met. Reporting it says nothing about the conclusion.\n\nSo of the four findings, only privileged access moves the evaluation, and it moves it toward \"not met.\"",
+      "text": "The answer is that the account removed late had privileged access to production. The conclusion weighs qualitative factors along with the deviation rate.\n\n**The account removed late had privileged access to production.** This is the answer. One late removal in 40 is within the tolerable rate. But an administrator account left open 5 days is a far greater risk, which could lead to \"not met.\"\n\n**Bear has since automated the removal of departing users' access.** A later fix does not change what happened during the period.\n\n**The departed user never signed in after leaving Bear.** Harm is not the test. An unused account is luck and does not weigh either way.\n\n**The deviation will be described in the results of tests.** Every deviation is reported, so this says nothing about the conclusion.",
       "followups": [
         "What other qualitative factors could tip the conclusion?",
         "Would 5 days late matter less for an ordinary account?",
         "How does the result read if CC6.2 is still met?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00743.mcq-concept.v1",
+      "id": "MCQ-ISC-00743.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the service auditor decides whether a criterion was met when the deviation rate alone looks acceptable.\n\nThe idea: the tolerable rate measures how often a control failed. It does not measure how much each failure mattered. One late removal of a clerk's account and one late removal of a production administrator's account count the same in the rate, but they do not carry the same risk. So the service auditor weighs both how often and how badly.\n\nThe rule: the conclusion that drives the opinion is reached for the criterion as a whole, considering every control that addresses it. The service auditor weighs the deviation rate against the tolerable rate along with qualitative factors:\n\n- whether privileged access or sensitive data was involved,\n- how long the failure lasted,\n- whether it was intentional, and\n- whether a commitment actually failed.\n\nWhether harm occurred is not the test, and remediation after the fact and the reporting of the deviation do not enter the evaluation.\n\nApplied to Bear Co.: after extending its sample, the service auditor found 1 late removal in 40, within the tolerable rate. The late account was disabled 5 days after the user left, well past the 24-hour commitment. If that account had privileged access to production, two qualitative factors line up against Bear: privileged access, and a commitment missed by several days.\n\nSo the finding that weighs most toward \"not met\" is that the account had privileged access to production. See [Is the Criterion Still Met?](/isc/soc-engagements/evaluating-soc-2-controls#is-the-criterion-still-met)",
+      "text": "The tolerable rate measures how often a control failed, not how much each failure mattered. The service auditor weighs both, for the criterion as a whole and all the controls addressing it.\n\nQualitative factors include:\n\n- privileged access or sensitive data;\n- how long the failure lasted;\n- whether it was intentional;\n- whether a commitment actually failed.\n\nHarm, later fixes, and reporting do not enter the evaluation. Bear Co.'s 1 late removal in 40 is tolerable by rate. But if the account had privileged access and stayed open 5 days, against a 24-hour commitment, CC6.2 could be found not met.\n\nSee [Is the Criterion Still Met?](/isc/soc-engagements/evaluating-soc-2-controls#is-the-criterion-still-met)",
       "followups": [
         "Why does harm not count but a failed commitment does?",
         "Can a single deviation ever modify the opinion?",
         "Would an intentional delay change the conclusion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00743.mcq-explain-choices": 1,
-    "MCQ-ISC-00743.mcq-concept": 1,
+    "MCQ-ISC-00743.mcq-explain-choices": 2,
+    "MCQ-ISC-00743.mcq-concept": 2,
     "MCQ-ISC-00743.mcq-remember": 1
   }
 }

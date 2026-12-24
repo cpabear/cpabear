@@ -3,33 +3,33 @@
   "hash": "6dd3b12f81fc",
   "answers": [
     {
-      "id": "MCQ-AUD-00094.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00094.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to perform it, or another procedure that gives the needed evidence. GAAS require sufficient appropriate audit evidence to reduce audit risk to an acceptably low level, and a significant risk in revenue cutoff needs a response whatever the fee budget says.\n\n**Omit it, since cost is one of the inherent limitations of an audit.** Cost is an inherent limitation: an audit must be completed in a reasonable time and at a reasonable cost. But that limitation explains why the auditor focuses on the areas where misstatement is most likely. It is not an excuse to skip a procedure the audit needs, and revenue cutoff, with a significant risk, is exactly where the work should focus.\n\n**Omit it, and document a departure from a presumptively mandatory requirement.** A departure is permitted only in rare circumstances, with alternative procedures that achieve the requirement's intent. Omitting a needed procedure to save fees puts nothing in its place, so it is not a departure; it is a gap.\n\n**Omit it, and qualify the opinion for a scope limitation.** A scope limitation arises when the auditor is unable to obtain evidence. Here the evidence can be obtained; the firm would simply be choosing not to obtain it.\n\n**Perform it, or another procedure that gives the needed evidence.** This is the answer. The firm may choose a cheaper procedure only if it gives the same evidence about cutoff. The budget can change how the evidence is obtained, not whether it is obtained.",
+      "text": "The answer is to perform it, or another procedure that gives the needed evidence. GAAS require sufficient appropriate evidence, and a significant risk in revenue cutoff needs a response whatever the budget.\n\n**Omit it, since cost is one of the inherent limitations of an audit.** That limitation explains focusing on risky areas, not skipping needed work.\n\n**Omit it, and document a departure from a presumptively mandatory requirement.** A departure needs rare circumstances and alternative procedures that achieve the intent. Omitting work does neither.\n\n**Omit it, and qualify the opinion for a scope limitation.** A limitation means evidence cannot be obtained. Here it can.\n\n**Perform it, or another procedure that gives the needed evidence.** This is the answer. A cheaper procedure works only if it gives the needed evidence.",
       "followups": [
         "What are the other inherent limitations of an audit?",
         "When does a scope limitation lead to a qualified opinion?",
         "What makes a departure from a \"should\" requirement valid?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00094.mcq-concept.v1",
+      "id": "MCQ-AUD-00094.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question combines two parts of the chapter: the inherent limitations that make assurance reasonable rather than absolute, and the general requirement to obtain sufficient appropriate evidence.\n\nOne of the inherent limitations is that an audit must be completed in a reasonable time and at a reasonable cost. That is part of why an audit gives reasonable, not absolute, assurance: the auditor does not test everything. But the chapter is precise about what the limitation does. It explains why the auditor focuses on the areas where misstatement is most likely. It is not an excuse to skip a necessary procedure.\n\nThe general requirements of GAAS point the same way. The auditor must obtain sufficient appropriate audit evidence to reduce audit risk to an acceptably low level, so that it can draw reasonable conclusions. Cost does not lower that bar.\n\n| Idea | What it allows | What it does not allow |\n|---|---|---|\n| Reasonable cost | Focusing effort where misstatement is most likely | Skipping a procedure the audit needs |\n| Departure from a \"should\" requirement | Alternative procedures that achieve the intent, in rare circumstances | Achieving less to save time or fees |\n| Scope limitation | A modified opinion when evidence cannot be obtained | Calling a choice not to obtain evidence a limitation |\n\nPolar's revenue cutoff carries a significant risk, the kind of area where work should be concentrated. So the firm performs the procedure, or another that gives the needed evidence. See [Why Assurance Is Reasonable, Not Absolute](/aud/ethics-professional-responsibilities-and-general-principles/nature-and-scope-of-engagements#why-assurance-is-reasonable-not-absolute).",
+      "text": "An audit must be completed in a reasonable time and at a reasonable cost. That is one reason assurance is reasonable, not absolute: the auditor does not test everything.\n\nThat limitation explains why the auditor focuses on areas where misstatement is most likely. It is no excuse to skip a necessary procedure. GAAS still require sufficient appropriate evidence to reduce audit risk to an acceptably low level.\n\nPolar's revenue cutoff is a significant risk, where work should concentrate.\n\nSee [Why Assurance Is Reasonable, Not Absolute](/aud/ethics-professional-responsibilities-and-general-principles/nature-and-scope-of-engagements#why-assurance-is-reasonable-not-absolute).",
       "followups": [
         "What does sufficient appropriate evidence mean?",
         "Why does an audit give only reasonable assurance?",
         "How does audit risk relate to sufficient evidence?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00094.mcq-explain-choices": 1,
-    "MCQ-AUD-00094.mcq-concept": 1,
+    "MCQ-AUD-00094.mcq-explain-choices": 2,
+    "MCQ-AUD-00094.mcq-concept": 2,
     "MCQ-AUD-00094.mcq-remember": 1
   }
 }

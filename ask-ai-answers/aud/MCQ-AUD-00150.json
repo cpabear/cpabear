@@ -3,33 +3,33 @@
   "hash": "505b46fa7ccf",
   "answers": [
     {
-      "id": "MCQ-AUD-00150.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00150.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a significant deficiency, in writing to the board. After considering the payroll manager's review, a material misstatement is not reasonably possible, so the deficiency is not a material weakness. But the auditor judges it important enough to merit the attention of those charged with governance, which is the definition of a significant deficiency, and AU-C 265 requires significant deficiencies to be communicated in writing.\n\n**A control deficiency, orally to the controller and the CFO.** This understates the problem. A deficiency that merits only management's attention can be communicated orally to management, but the auditor concluded this one merits the board's attention. That makes it a significant deficiency, which goes in writing to those charged with governance.\n\n**A significant deficiency, orally at the board meeting.** The classification is right, but the method is not. Significant deficiencies must be communicated in writing, even when they are also discussed orally.\n\n**A material weakness, in writing to the board.** The method is right, but the classification overstates the problem. A material weakness requires a reasonable possibility of a material misstatement. The manager's monthly comparison of new employees with signed hiring forms is a compensating control that, in the auditor's judgment, removes that possibility.\n\n**A significant deficiency, in writing to the board.** This is the answer. The board oversees Panda's financial reporting, so it is those charged with governance. The written communication goes to the board, and generally to management as well, no later than 60 days after the report release date.\n\nEach wrong choice gets exactly one of the two parts wrong: the classification or the form. Checking both parts separately is the fastest way through a question like this.",
+      "text": "The answer is a significant deficiency, in writing to the board. With the manager's review, a material misstatement is not reasonably possible, so it is not a material weakness. But it merits the board's attention, which makes it significant, and significant deficiencies go in writing.\n\n**A control deficiency, orally to the controller and the CFO.** This understates it. A problem that merits the board's attention is significant and goes in writing to the board.\n\n**A significant deficiency, orally at the board meeting.** The classification is right, but it must be in writing, even if also discussed orally.\n\n**A material weakness, in writing to the board.** A material weakness needs a reasonable possibility of a material misstatement. The manager's monthly check is a compensating control that removes it.\n\n**A significant deficiency, in writing to the board.** This is the answer. The board is those charged with governance. Management generally gets the letter too.",
       "followups": [
         "How does a compensating control lower a deficiency's severity?",
         "What must the written communication to the board include?",
         "When is the letter due for Panda?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00150.mcq-concept.v1",
+      "id": "MCQ-AUD-00150.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question combines two rules from the chapter: how to classify a control deficiency, and how each classification is communicated. In plain English, first decide how serious the problem is, and that decides who hears about it and in what form.\n\n**Step 1: classify.** Severity turns on the likelihood and magnitude of the misstatement that could result, after considering compensating controls.\n\n| Classification | Test | Communication under AU-C 265 |\n|---|---|---|\n| Material weakness | Reasonable possibility of a material misstatement not prevented, or detected and corrected, on a timely basis | In writing to those charged with governance and management |\n| Significant deficiency | Less severe, but merits the attention of those charged with governance | In writing to those charged with governance and management |\n| Other deficiency | Merits management's attention | To management, orally or in writing |\n\n**Step 2: communicate.** Significant deficiencies and material weaknesses go in writing, no later than 60 days after the report release date, even if they are also discussed orally.\n\nAt Panda, the payroll clerk can both add employees and process payroll, which could let someone add and pay a fictitious employee. But the payroll manager compares a monthly report of new employees with signed hiring forms, and the auditor concludes that, with this review, a material misstatement is not reasonably possible. The problem still merits the attention of the board, which oversees financial reporting. So it is a significant deficiency, communicated in writing to the board. See [Internal Control Deficiencies](/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#internal-control-deficiencies).",
+      "text": "First classify the deficiency, considering compensating controls. That decides who hears about it, and how.\n\n| Classification | Test | Communication (AU-C 265) |\n|---|---|---|\n| Material weakness | Reasonable possibility a material misstatement is not prevented, or detected and corrected, in time | Written, to governance and management |\n| Significant deficiency | Less severe, but merits governance's attention | Written, to governance and management |\n| Other deficiency | Merits management's attention | To management, oral or written |\n\nWritten communications of significant deficiencies and material weaknesses are due within 60 days after the report release date.\n\nPanda's review by the payroll manager keeps a material misstatement from being reasonably possible, but the problem merits the board's attention: a significant deficiency. See [Internal Control Deficiencies](/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#internal-control-deficiencies).",
       "followups": [
         "Who counts as those charged with governance at Panda?",
         "Is the payroll manager's review a compensating control?",
         "Must management also get the letter?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00150.mcq-explain-choices": 1,
-    "MCQ-AUD-00150.mcq-concept": 1,
+    "MCQ-AUD-00150.mcq-explain-choices": 2,
+    "MCQ-AUD-00150.mcq-concept": 2,
     "MCQ-AUD-00150.mcq-remember": 1
   }
 }

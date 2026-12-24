@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01147.mcq-concept.v1",
+      "id": "MCQ-BAR-01147.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests GASB 101's recognition model for compensated absences and the types of leave it treats differently.\n\nThe idea: a government owes its employees for leave they have already earned by working and will use or be paid for later. GASB 101 uses one model for all types of leave. A liability is recognized for leave that has been used but not yet paid, and for unused leave that meets three tests:\n\n1. It is **attributable to services already rendered**.\n2. It **accumulates**, carrying forward to future periods.\n3. It is **more likely than not** to be used for time off or otherwise paid or settled.\n\nSome leave is handled differently because of how it arises:\n\n| Leave | Recognized | Polar's hours in the liability |\n|---|---|--:|\n| Vacation | General model | 10,000 |\n| Floating holidays employees schedule | General model | 600 |\n| Parental, military, jury duty | When the leave commences | None (begins February, Year 3) |\n| Holiday on a specific date | When used | None |\n| Unlimited leave | When used | Not in this question |\n\nParental, military, and jury duty leave each depend on a sporadic event that affects only a few employees in any period, so they wait until the leave begins. Unlimited leave and holiday leave taken on a specific date, such as January 1, are recognized only when used.\n\nPolar's liability is 10,600 hours × $35 = $371,000. See [Recognition](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#recognition-1).",
+      "text": "Under GASB 101, record a liability for leave used but not paid, and for unused leave that meets all three tests:\n\n1. It is **attributable to services already rendered**.\n2. It **accumulates**, carrying forward to future periods.\n3. It is **more likely than not** to be used for time off or otherwise paid or settled.\n\nSome leave waits. Parental, military, and jury duty leave are recognized when the leave **commences**. Unlimited leave and holidays on a specific date are recognized when **used**. Floating holidays follow the general model, like vacation.\n\nSo only the vacation and floating holiday hours count.\n\nSee [Recognition](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#recognition-1).",
       "followups": [
         "What pay rate measures the leave liability?",
         "How would salary-related payments change the amount?",
         "Is sick leave used as time off recognized under GASB 101?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01147.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01147.mcq-explain-choices": 1,
-    "MCQ-BAR-01147.mcq-concept": 1,
+    "MCQ-BAR-01147.mcq-concept": 2,
     "MCQ-BAR-01147.mcq-steps": 1
   }
 }

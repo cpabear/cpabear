@@ -3,33 +3,33 @@
   "hash": "ebbb7f0b9473",
   "answers": [
     {
-      "id": "MCQ-REG-00536.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00536.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Dee, who sold bitcoin and bought the same amount back the next day. The wash sale rule applies to stock or securities. Under current law, no statute or guidance extends it to a digital asset such as bitcoin that is not a security, so Dee may deduct her loss even though she bought back right away.\n\n**Ann, who bought identical Polar shares 20 days before selling.** The window runs 30 days before the sale as well as 30 days after it. Ann's purchase 20 days earlier falls inside, so her loss is disallowed and added to the basis of the shares she bought.\n\n**Ben, who sold on December 28 and bought on January 5.** The window counts calendar days and ignores the year-end. January 5 is 8 days after December 28, so the 2026 loss is disallowed.\n\n**Cal, who sold a Polar bond and bought an identical bond 10 days later.** The rule covers stock or securities, and a bond is a security. Buying an identical bond within 30 days disallows the loss.\n\n**Dee, who sold bitcoin and bought it back the next day.** This is the answer. The rule stops at stock and securities, and bitcoin is not a security.\n\nThe stem says none of them is a dealer. That rules out the other limit on the rule's scope, which does not reach a dealer's sales in the ordinary course of business. For these four, the only way out is the kind of asset.",
+      "text": "The answer is Dee. The wash sale rule covers stock or securities. No current statute or guidance extends it to a digital asset such as bitcoin that is not a security.\n\n**Ann, who bought identical Polar shares 20 days before selling.** The window includes the 30 days before a sale, so her loss is disallowed and added to the new shares' basis.\n\n**Ben, who sold on December 28 and bought on January 5.** January 5 is only 8 days later. The year-end does not matter.\n\n**Cal, who sold a Polar bond and bought an identical bond 10 days later.** A bond is a security, so the rule applies.\n\n**Dee, who sold bitcoin and bought it back the next day.** This is the answer. Bitcoin is not a security.",
       "followups": [
         "What happens to Ann's disallowed loss?",
         "Does buying a competitor's stock trigger the rule?",
         "Can a dealer's sales ever be wash sales?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00536.mcq-concept.v1",
+      "id": "MCQ-REG-00536.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the reach of the wash sale rule: which assets it covers and how its window works.\n\nThe idea is to stop a taxpayer from claiming a loss while keeping the same investment. So a loss on stock or securities is disallowed when the taxpayer acquires substantially identical stock or securities within 30 days before or after the sale, a 61-day window that includes the sale date. The disallowed loss is added to the replacement's basis, so it is postponed rather than lost.\n\nThree features decide this question:\n\n| Feature | Rule | Who it catches |\n|---|---|---|\n| Window direction | 30 days before and 30 days after | Ann, who bought 20 days before |\n| Year-end | Ignored; calendar days only | Ben, December sale and January purchase |\n| Assets covered | Stock or securities, including bonds | Cal, identical bond 10 days later |\n\nThe rule does not cover a digital asset such as bitcoin that is not a security. Under current law no statute or guidance extends it there, so Dee can sell at a loss, buy back the next day, and still deduct the loss on her 2026 return. She is the only one of the four who can. See [Wash Sales (§1091)](/reg/taxation-of-individuals/loss-limitations#wash-sales-1091).",
+      "text": "The wash sale rule stops a taxpayer from claiming a loss while keeping the same investment. A loss on stock or securities is disallowed if substantially identical ones are acquired within 30 days before or after the sale. The disallowed loss is added to the replacement's basis.\n\nThe window counts calendar days and ignores the year-end. Bonds are securities. A digital asset such as bitcoin that is not a security falls outside the rule under current law.\n\nSo only Dee can deduct her loss despite buying right back. See [Wash Sales (§1091)](/reg/taxation-of-individuals/loss-limitations#wash-sales-1091).",
       "followups": [
         "How is the replacement's holding period figured?",
         "What if Ann bought back only part of the shares?",
         "Does a spouse's purchase count against the taxpayer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00536.mcq-explain-choices": 1,
-    "MCQ-REG-00536.mcq-concept": 1,
+    "MCQ-REG-00536.mcq-explain-choices": 2,
+    "MCQ-REG-00536.mcq-concept": 2,
     "MCQ-REG-00536.mcq-remember": 1
   }
 }

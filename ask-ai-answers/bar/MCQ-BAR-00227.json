@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00227.mcq-concept.v1",
+      "id": "MCQ-BAR-00227.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how to judge a price change with CVP: compare total contribution margin before and after.\n\nThe idea: a price increase pulls in two directions. Every unit the company still sells earns more margin, but every unit it no longer sells loses its whole margin. A price cut is the reverse. When fixed costs do not change, the decision comes down to whether total contribution margin rises or falls.\n\nThe rule, from the chapter: given marketing's forecast of the new volume, compare total contribution margin before and after. If the price change also changes fixed costs, include that change.\n\n| | Now | After the increase |\n|---|---:|---:|\n| Price | $50 | $55 |\n| Contribution margin per stove | $20 | $25 |\n| Stoves sold | 20,000 | 17,000 |\n| Total contribution margin | $400,000 | $425,000 |\n| Fixed costs | (250,000) | (250,000) |\n| Operating income | $150,000 | $175,000 |\n\nIncome rises $25,000. Seen in pieces, the gain is $5 × 17,000 = $85,000 on the stoves still sold and the loss is $20 × 3,000 = $60,000 on the stoves lost. The gain is larger, so the increase pays, as long as marketing's 15% forecast holds. Volume could fall to $400,000 ÷ $25 = 16,000 stoves, 20% below today, before the increase stopped adding to income. See [Testing a Price Change](/bar/business-analysis-prospective/planning-techniques#testing-a-price-change).",
+      "text": "A price increase earns more on each unit still sold but loses the whole margin on each unit no longer sold.\n\nSo compare total contribution margin before and after, using the forecast volume. If fixed costs change too, include that change.\n\nGrizzly gains $5 on 17,000 stoves and loses $20 on 3,000, so income rises, as long as the 15% forecast holds.\n\nSee [Testing a Price Change](/bar/business-analysis-prospective/planning-techniques#testing-a-price-change).",
       "followups": [
         "Why does the margin lost per stove use the old $20?",
         "What if marketing expected a 25% drop in volume?",
         "How does this compare with testing a price cut?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00227.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00227.mcq-explain-choices": 1,
-    "MCQ-BAR-00227.mcq-concept": 1,
+    "MCQ-BAR-00227.mcq-concept": 2,
     "MCQ-BAR-00227.mcq-steps": 1
   }
 }

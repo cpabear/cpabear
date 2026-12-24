@@ -206,9 +206,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-tests-of-controls.deviation-rate-computation.card-steps.v1",
+          "id": "aud-tests-of-controls.deviation-rate-computation.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Find the sample deviation rate.** Divide the misses by the items tested, whatever their dollar amounts: 4 ÷ 50 = 0.08, or **8%**.\n2. **Compare it with the tolerable rate.** 8% is more than 6%. In numbers of items, 6% × 50 = 3, so a fourth miss was already one too many.\n3. **Conclude.** The auditor **cannot rely on the control as planned**. Control risk goes up, and more payments are tested directly.\n\nThe slip is to wave off the four because they were small. Size matters for a misstatement in dollars. Here the auditor is measuring how often the control works. And even a rate below 6% would not settle the matter, since the sampling risk has to be considered too.",
+          "text": "1. **Compute the sample rate:** 4 ÷ 50 = **8%**. Dollar amounts do not matter here.\n2. **Compare with the tolerable rate:** 8% exceeds 6%, which allows only 3 misses in 50.\n3. **Conclude:** do not rely as planned. Raise control risk and expand substantive testing.\n\nSmall amounts do not excuse failures, because the test measures how often the control works.",
           "followups": [
             "Why does sampling risk matter below the limit?",
             "Would testing 50 more items be acceptable?",
@@ -232,7 +232,7 @@
       ],
       "versions": {
         "aud-tests-of-controls.deviation-rate-computation.card-plain": 1,
-        "aud-tests-of-controls.deviation-rate-computation.card-steps": 1,
+        "aud-tests-of-controls.deviation-rate-computation.card-steps": 2,
         "aud-tests-of-controls.deviation-rate-computation.card-matters": 1
       }
     },
@@ -300,9 +300,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-tests-of-controls.prior-audit-evidence-nonissuer.card-example.v1",
+          "id": "aud-tests-of-controls.prior-audit-evidence-nonissuer.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co. is private. Its auditor tested four controls in Year 1 and plans the Year 2 audit.\n\n- **Three-way match:** it asks the staff and walks one purchase through. Nothing has changed, so it may use the Year 1 evidence.\n- **Payroll approval:** moved to new software in May. It must be **tested this year**.\n- **Review of revenue estimates:** addresses a significant risk, so it is **tested this year**, changed or not.\n- **Credit approval:** the manager says, \"Same as before.\" That is only inquiry. The auditor also inspects a few approvals before using last year's results.\n\nIf the three-way match is skipped in Year 2 and Year 3, it has to be tested in Year 4.",
+          "text": "Bear Co., private, had four controls tested last year. The three-way match is unchanged, confirmed by inquiry plus a walkthrough, so last year's evidence may be used.\n\nPayroll approval moved to new software, so it is tested now. A significant-risk revenue review is tested regardless. For credit approval, the manager's \"same as before\" is not enough without inspection.",
           "followups": [
             "Should some controls still be tested every year?",
             "What if the Year 1 test had found deviations?",
@@ -326,7 +326,7 @@
       ],
       "versions": {
         "aud-tests-of-controls.prior-audit-evidence-nonissuer.card-plain": 1,
-        "aud-tests-of-controls.prior-audit-evidence-nonissuer.card-example": 1,
+        "aud-tests-of-controls.prior-audit-evidence-nonissuer.card-example": 2,
         "aud-tests-of-controls.prior-audit-evidence-nonissuer.card-matters": 1
       }
     },
@@ -382,9 +382,9 @@
       "hash": "b4473bdac7ae",
       "answers": [
         {
-          "id": "aud-tests-of-controls.benchmarking-conditions.card-plain.v1",
+          "id": "aud-tests-of-controls.benchmarking-conditions.card-plain.v2",
           "preset": "card-plain",
-          "text": "A calculator that added correctly last year adds correctly this year. It does not get tired or cut corners. The only ways it could go wrong are that someone changed what is inside it, or that the place it runs in broke down.\n\nSo the auditor does not redo the sums. It checks two things: that the locks on the program are working this year, and that nobody has altered this particular program since the day it was tested. Evidence is still gathered each year, only from a different spot. A person can have a bad week without anyone changing a line of code, so this never works for manual controls.",
+          "text": "An automated control keeps doing the same thing unless its program changes or the system around it fails.\n\nSo instead of retesting the control, the auditor tests this year's general controls and checks the program is unchanged since the baseline test. People can slip without any code change, so manual controls never qualify.",
           "followups": [
             "When should a new baseline be set?",
             "Does benchmarking suit custom-built software?",
@@ -419,7 +419,7 @@
         }
       ],
       "versions": {
-        "aud-tests-of-controls.benchmarking-conditions.card-plain": 1,
+        "aud-tests-of-controls.benchmarking-conditions.card-plain": 2,
         "aud-tests-of-controls.benchmarking-conditions.card-example": 1,
         "aud-tests-of-controls.benchmarking-conditions.card-matters": 1
       }

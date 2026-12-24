@@ -3,33 +3,33 @@
   "hash": "cbf1c9c2b34a",
   "answers": [
     {
-      "id": "MCQ-AUD-00407.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00407.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the cash receipts clerk who also reconciles the bank account, with no one reviewing it. The test for a deficiency in design is whether the control would fail even if it were performed exactly as designed.\n\n**The warehouse manager skipped the monthly comparison of counts to records in two months.** The comparison is properly designed; it simply was not performed in two months. A properly designed control that does not operate as designed is a deficiency in operation.\n\n**The cash receipts clerk also reconciles the bank account, and no one reviews it.** This is the answer. The person who records receipts is not independent of the work the reconciliation checks: the clerk could divert cash and hide it in the reconciliation. Even performed perfectly, the control would not meet its objective, because its performer has incompatible duties. That is a design deficiency, whatever the quality of the work.\n\n**The sales manager approves credit memos by initialing them without reading the support.** Approval of credit memos is a sound design. Initialing without reviewing means the control is not operating as designed: a deficiency in operation. Signatures like these are why the auditor asks probing questions about how the work is done.\n\n**The ERP's duplicate-invoice check was switched off for a week during a system upgrade.** The check is properly designed but did not operate for a week, a deficiency in operation. The auditor would look at the invoices processed that week.",
+      "text": "The answer is the cash receipts clerk who also reconciles the bank account, with no review. Even performed as designed, that control would not work.\n\n**The warehouse manager skipped the monthly comparison of counts to records in two months.** The design is sound; it was just not performed. That is a deficiency in operation.\n\n**The cash receipts clerk also reconciles the bank account, and no one reviews it.** This is the answer. The clerk could steal cash and hide it in the reconciliation. The performer is not independent, which is a design flaw.\n\n**The sales manager approves credit memos by initialing them without reading the support.** The approval is a sound design that is not being carried out properly: operation.\n\n**The ERP's duplicate-invoice check was switched off for a week during a system upgrade.** A well-designed check did not operate for that week: operation.",
       "followups": [
         "How would the auditor respond to the clerk's reconciliation?",
         "Is a performer who lacks competence a design problem?",
         "What should the auditor do about the unchecked week?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00407.mcq-concept.v1",
+      "id": "MCQ-AUD-00407.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the line between a deficiency in design and a deficiency in operation, as AU-C 265 draws it.\n\n| Kind | What it means |\n|---|---|\n| Deficiency in design | A necessary control is missing, or an existing control would not meet its objective even if it operated exactly as designed |\n| Deficiency in operation | A properly designed control does not operate as designed, or the person performing it lacks the authority or competence to do it effectively |\n\nThe quickest test: imagine the control performed perfectly. If it would still fail, the design is the problem. One of the chapter's design questions is about the performer: is the control assigned to someone independent of the work it checks? A control performed by someone with incompatible duties is not effectively designed.\n\nApply the test to Sloth's findings:\n\n- **Count comparison, skipped in two months:** performed as designed, it works. Operation.\n- **Credit memo approval, initialed without reading:** performed as designed, it works. Operation.\n- **Duplicate-invoice check, off for a week:** switched on, it works. Operation.\n- **Bank reconciliation by the cash receipts clerk, unreviewed:** even done perfectly, it is done by the person who could hide a diversion of cash in it. Design.\n\nEither kind leads to the same responses: no reliance on the control, control risk at the maximum for the affected assertions, other controls and more substantive work, a look at fraud, and an evaluation of severity. See [When the Answer Is No](/aud/internal-control/controls-in-business-processes#when-the-answer-is-no).",
+      "text": "Under AU-C 265, a **design** deficiency means a necessary control is missing, or a control would fail its objective even if performed exactly as designed.\n\nAn **operating** deficiency means a well-designed control does not operate as designed, or the performer lacks the authority or competence.\n\nThe quick test: imagine the control performed perfectly. If it would still fail, the design is the problem. At Sloth, only the clerk reconciling the bank account fails that test, because the clerk could hide a theft. The other findings are good controls that were skipped, rubber-stamped, or switched off.\n\nSee [When the Answer Is No](/aud/internal-control/controls-in-business-processes#when-the-answer-is-no).",
       "followups": [
         "How should duties be split in cash receipts?",
         "How is a deficiency's severity evaluated?",
         "When must deficiencies be communicated in writing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00407.mcq-explain-choices": 1,
-    "MCQ-AUD-00407.mcq-concept": 1,
+    "MCQ-AUD-00407.mcq-explain-choices": 2,
+    "MCQ-AUD-00407.mcq-concept": 2,
     "MCQ-AUD-00407.mcq-remember": 1
   }
 }

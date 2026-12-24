@@ -3,33 +3,33 @@
   "hash": "59ba1a05f706",
   "answers": [
     {
-      "id": "MCQ-FAR-00403.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00403.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"As one performance obligation, with part of the price deferred for it.\" When a warranty mixes assurance coverage and service coverage and the company cannot reasonably account for the two separately, ASC 606 treats the whole warranty as a single performance obligation.\n\n**As one performance obligation, with part of the price deferred for it.** This is the answer. Grizzly cannot separate the defect coverage from the tune-ups, so it accounts for the whole warranty together: part of each scooter's price is allocated to the warranty and recognized as revenue over the three-year coverage.\n\n**As an assurance-type warranty, with its whole expected cost accrued at the sale.** This ignores the tune-ups. Free annual tune-ups go beyond assuring that the scooter works as specified, so the warranty is not purely assurance-type. Accruing all of it as a cost would treat a service the customer paid for as an expense.\n\n**As two obligations, with the tune-ups deferred and the defect costs accrued.** This is the right treatment when the two kinds of coverage can be accounted for separately: assurance coverage accrued as a cost, service coverage deferred. The question says Grizzly cannot separate them, so this approach is not available.\n\n**As a cost to expense when tune-ups and repairs are performed.** This waits for the work, which neither kind of warranty does. Assurance coverage is accrued at the sale, and service coverage takes part of the price at the sale and is earned over the coverage period.",
+      "text": "The answer is \"As one performance obligation, with part of the price deferred for it.\" If assurance and service coverage cannot reasonably be accounted for separately, ASC 606 treats the whole warranty as one obligation.\n\n**As one performance obligation, with part of the price deferred for it.** This is the answer. The deferred revenue is recognized over the three years of coverage.\n\n**As an assurance-type warranty, with its whole expected cost accrued at the sale.** This ignores the tune-ups, a service beyond assuring that the scooter works.\n\n**As two obligations, with the tune-ups deferred and the defect costs accrued.** This is right only when the two kinds of coverage can be accounted for separately, which Grizzly cannot do.\n\n**As a cost to expense when tune-ups and repairs are performed.** This waits for the work. Assurance cost is accrued at the sale, and service coverage defers part of the price.",
       "followups": [
         "How is the price split if the coverage can be separated?",
         "When is the deferred warranty revenue recognized?",
         "What makes coverage go beyond assurance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00403.mcq-concept.v1",
+      "id": "MCQ-FAR-00403.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how to account for a warranty that contains **both** kinds of coverage.\n\nWarranties come in two kinds under ASC 606:\n\n- **Assurance coverage** promises that the product works as specified. Its expected cost is accrued as an expense at the sale.\n- **Service coverage** goes beyond that, such as scheduled maintenance or tune-ups. It is a separate performance obligation, so part of the price is deferred and recognized as revenue over the coverage period, even when the customer pays nothing extra for it.\n\nWhen one warranty includes both, the company normally splits it: it accrues the cost of the assurance part and allocates part of the price to the service part. The split works only if the company can reasonably account for the two separately. If it cannot, it accounts for the **whole warranty as one performance obligation**, deferring part of the price for it.\n\n| Can the coverage be separated? | Treatment |\n|---|---|\n| Yes | Accrue the assurance cost; defer revenue for the service |\n| No | One performance obligation; defer revenue for the whole warranty |\n\nGrizzly's warranty covers defects (assurance) and includes free annual tune-ups (service), and Grizzly cannot separate them. So it treats the warranty as one performance obligation, defers part of each scooter's price, and recognizes it over the three years. See [Service-Type Coverage Included in the Price](/far/liabilities/commitments-and-warranties#service-type-coverage-included-in-the-price).",
+      "text": "ASC 606 has two kinds of warranty coverage:\n\n- **Assurance** promises that the product works as specified. Accrue its expected cost at the sale.\n- **Service** goes beyond that, such as tune-ups. It is a performance obligation, so defer part of the price and recognize it over the coverage period.\n\nA warranty with both is normally split. If the company cannot reasonably account for the two separately, the **whole warranty is one performance obligation**, and revenue is deferred for all of it.\n\nThat is Grizzly's case.\n\nSee [Service-Type Coverage Included in the Price](/far/liabilities/commitments-and-warranties#service-type-coverage-included-in-the-price).",
       "followups": [
         "How is the warranty's share of the price determined?",
         "What if the tune-ups were sold separately?",
         "Is any warranty expense accrued at the sale here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-00403.mcq-explain-choices": 1,
-    "MCQ-FAR-00403.mcq-concept": 1,
+    "MCQ-FAR-00403.mcq-explain-choices": 2,
+    "MCQ-FAR-00403.mcq-concept": 2,
     "MCQ-FAR-00403.mcq-remember": 1
   }
 }

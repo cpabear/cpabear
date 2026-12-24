@@ -15,21 +15,21 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00643.mcq-concept.v2",
+      "id": "MCQ-TCP-00643.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests the two deadlines of a deferred (Starker) exchange.\n\nIn a deferred exchange, the taxpayer transfers its property first and receives the replacement later, while a qualified intermediary holds the cash. The Code allows that gap but keeps it short: the taxpayer must name the replacement quickly and close on it within a limited period.\n\n| Deadline | Runs from | Ends |\n|---|---|---|\n| Identification | Transfer of the relinquished property | 45 days later, in writing |\n| Exchange period | Transfer of the relinquished property | 180 days later, or the due date (with extensions) of the return for the year of the transfer, whichever is earlier |\n\nThe second limit matters only when the transfer comes late in the tax year, because only then can the return fall due before day 180. For Bear:\n\n| Date | Event |\n|---|---|\n| October 20, 2026 | Transfer; the QI holds the proceeds |\n| November 20, 2026 | Written identification (deadline December 4) |\n| April 15, 2027 | Unextended return due: the exchange period ends |\n| April 18, 2027 | Day 180, too late |\n\nSo Bear must receive the office building by April 15, 2027. A taxpayer that transfers property late in the year and needs the full 180 days can get it by extending its return. See [Deferred (Starker) Exchanges](/tcp/property-transactions/nontaxable-disposition-of-assets#deferred-starker-exchanges).",
+      "text": "In a deferred exchange, you transfer your property first, and a qualified intermediary holds the cash until you receive the replacement. Two deadlines run from the transfer:\n\n- **Identification:** name the replacement in writing within 45 days.\n- **Exchange period:** receive it within 180 days, or by the due date (with extensions) of the return for the year of the transfer, whichever is earlier.\n\nThe return date matters only for transfers late in the tax year. Bear transferred on October 20, 2026. Its unextended return is due April 15, 2027, which comes before day 180 (April 18, 2027). So April 15, 2027 is the last day. Extending the return would have given Bear the full 180 days. See [Deferred (Starker) Exchanges](/tcp/property-transactions/nontaxable-disposition-of-assets#deferred-starker-exchanges).",
       "followups": [
         "Why does an extension give Bear the full 180 days?",
         "Do the 45-day and 180-day periods run at once?",
         "What happens if Bear receives the proceeds directly?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-TCP-00643.mcq-explain-choices": 2,
-    "MCQ-TCP-00643.mcq-concept": 2,
+    "MCQ-TCP-00643.mcq-concept": 3,
     "MCQ-TCP-00643.mcq-remember": 1
   }
 }

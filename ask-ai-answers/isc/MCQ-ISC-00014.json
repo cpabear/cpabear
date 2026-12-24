@@ -3,33 +3,33 @@
   "hash": "953a0a9fbe9e",
   "answers": [
     {
-      "id": "MCQ-ISC-00014.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00014.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Panda, because it configures the services it uses. The files were exposed by a sharing setting that a Panda administrator changed, and how the customer configures the services it uses is part of security in the cloud, the customer's side of the line.\n\n**The provider, because it runs the storage hardware.** The provider is responsible for security of the cloud: facilities, hardware, and the virtualization layer. None of those failed. The storage worked exactly as Panda's setting told it to, by letting anyone download the files.\n\n**The provider, because data protection passes to it under IaaS.** Data classification and protection stay with the customer under every service model, even SaaS. IaaS, the model that leaves the most with the customer, is the last place that duty would move.\n\n**Panda and the provider equally, because responsibility is shared.** Shared responsibility divides duties between the two parties; it does not make each party half responsible for every duty. Each duty sits on one side of the line, and this one sits wholly on Panda's side.\n\n**Panda, because it configures the services it uses.** This is the answer. Security in the cloud covers the customer's data, its users' access, and how it configures the services it uses. Changing the storage from private to public was a configuration decision, and protecting the files in that storage was Panda's duty.\n\nThe provider's clean SOC 2 report is there to distract. It speaks to the provider's controls, which held up, not to how Panda set up its own storage.",
+      "text": "The answer is Panda, because it configures the services it uses. A Panda administrator changed the sharing setting, and configuration is the customer's duty.\n\n**The provider, because it runs the storage hardware.** The provider secures the facilities, hardware, and virtualization layer. None of those failed. The storage did exactly what Panda's setting told it to do.\n\n**The provider, because data protection passes to it under IaaS.** Data classification and protection stay with the customer under every service model.\n\n**Panda and the provider equally, because responsibility is shared.** Shared responsibility divides duties between the two. It does not make each party half responsible for every duty, and this one is wholly Panda's.\n\n**Panda, because it configures the services it uses.** This is the answer. Making the storage public was a configuration decision, and protecting the files in it was Panda's duty.",
       "followups": [
         "Does a clean SOC 2 report ever cover customer settings?",
         "Would the answer change under SaaS?",
         "Which duties stay with the customer under every model?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00014.mcq-concept.v1",
+      "id": "MCQ-ISC-00014.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests where the line falls under the shared responsibility model when something goes wrong.\n\nThe chapter's shorthand: the provider is responsible for **security of the cloud**, meaning the facilities, hardware, and virtualization layer, while the customer is responsible for **security in the cloud**, meaning its data, its users' access, and how it configures the services it uses. The line moves up the stack from IaaS to SaaS, but some duties never cross it: data classification and protection, and identity and access management, stay with the customer under every model.\n\nApplying that to Panda's exposure:\n\n| What happened | Whose side of the line? |\n|---|---|\n| Data centers, hardware, and virtualization layer | Provider's, and nothing there failed |\n| The storage's sharing setting, changed from private to public | Panda's: a configuration of a service it uses |\n| Protection of the customer files | Panda's: data protection always stays with the customer |\n\nSo preventing the exposure was Panda's responsibility. The controls that could have stopped it, over who may change sharing settings and how such changes are reviewed, were Panda's to run.\n\nThe provider's SOC 2 report fits the same picture. A SOC report gives the customer assurance over the controls the provider runs, and it lists the complementary user entity controls the provider assumes the customer performs. It cannot speak to a setting the customer controls, so a report with no exceptions does not move the responsibility to the provider. See [The Shared Responsibility Model](/isc/information-systems/it-infrastructure#the-shared-responsibility-model).",
+      "text": "Under the shared responsibility model, the provider is responsible for **security of the cloud**: facilities, hardware, and the virtualization layer. The customer is responsible for **security in the cloud**: its data, its users' access, and how it configures the services it uses. Data protection and access management stay with the customer under every service model.\n\nPanda's sharing setting is configuration, so preventing the exposure was Panda's job. A clean SOC 2 report covers the provider's controls, not a setting the customer controls. See [The Shared Responsibility Model](/isc/information-systems/it-infrastructure#the-shared-responsibility-model).",
       "followups": [
         "What are complementary user entity controls in a SOC report?",
         "How does the line move from IaaS to SaaS?",
         "Who patches the operating system under IaaS?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00014.mcq-explain-choices": 1,
-    "MCQ-ISC-00014.mcq-concept": 1,
+    "MCQ-ISC-00014.mcq-explain-choices": 2,
+    "MCQ-ISC-00014.mcq-concept": 2,
     "MCQ-ISC-00014.mcq-remember": 1
   }
 }

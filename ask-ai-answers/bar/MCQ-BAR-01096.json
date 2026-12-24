@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01096.mcq-concept.v1",
+      "id": "MCQ-BAR-01096.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This review question combines two rules: who can change a commitment, and where encumbered amounts are reported.\n\n**Changing a commitment.** Committed fund balance is constrained by formal action of the highest level of decision-making authority, and only the same body, through the same type of action, can remove or change it. Authority to assign fund balance is a lesser power. An official can express intent for unconstrained money, but cannot undo the board's ordinance. So the finance director's memo has no effect, and the $400,000 is still committed to road resurfacing.\n\n**Encumbrances.** An open purchase order is a commitment to spend later, not an expenditure or a liability, so it does not reduce fund balance. GASB 54 does not allow a separate \"encumbrances\" classification. Encumbered amounts are reported within whichever classification already applies to the resources that will pay them. For ordinary general fund money that is usually assigned, but these orders will be paid from committed resources, so they stay committed.\n\n| Item | Classification | Amount |\n|---|---|--:|\n| Road money, including $40,000 encumbered | Committed | $400,000 |\n| Police vehicle earmark | Assigned | 150,000 |\n\nThe answer is $400,000; $150,000, committed first and assigned second, as the question asks. See [Committed](/bar/governmental-transactions-and-items/fund-balances-and-components#committed).",
+      "text": "Only the highest decision-making authority, through the same kind of formal action, can change a commitment. Authority to assign is a lesser power, so the finance director's memo has no effect.\n\nAn open purchase order is not an expenditure or liability, and there is no separate encumbrance classification. Encumbered amounts stay in the classification of the resources that will pay them, here committed. So an official can label unconstrained money, but cannot undo what the board did. See [Committed](/bar/governmental-transactions-and-items/fund-balances-and-components#committed).",
       "followups": [
         "How are encumbrances of restricted grant money classified?",
         "What entry would the board's rescission require?",
         "Why isn't an encumbrance a liability?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01096.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01096.mcq-explain-choices": 1,
-    "MCQ-BAR-01096.mcq-concept": 1,
+    "MCQ-BAR-01096.mcq-concept": 2,
     "MCQ-BAR-01096.mcq-steps": 1
   }
 }

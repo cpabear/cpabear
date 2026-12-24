@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00191.mcq-concept.v1",
+      "id": "MCQ-TCP-00191.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a nonqualified 529 distribution is taxed, and the scholarship exception to the 10% additional tax.\n\nIn plain English, a 529 account holds two kinds of money: after-tax contributions and untaxed earnings. Spent on qualified education expenses, all of it comes out tax-free. Spent on anything else, the contributions still come back tax-free, but the earnings are taxed and usually penalized. When the student wins a tax-free scholarship, the family should not be penalized for having saved more than it needed, so the penalty, but not the income tax, is waived up to the scholarship.\n\nThe rules from the chapter:\n\n1. Every distribution is part contributions and part earnings, in the same proportion as the whole account.\n2. In a nonqualified distribution, the earnings portion is ordinary income plus a 10% additional tax.\n3. The additional tax is waived to the extent of tax-free scholarships, and on the beneficiary's death or disability.\n\n| Avery's account | Amount |\n|---|---:|\n| Account value | $60,000 |\n| Earnings | $20,000 |\n| Earnings share | 1/3 |\n| Withdrawal | $12,000 |\n| Earnings portion, ordinary income | $4,000 |\n| Contributions portion, tax-free | $8,000 |\n| Additional tax (withdrawal within the $12,000 scholarship) | $0 |\n\nSo the answer is $4,000; $0. See [Qualified Tuition Programs (529 Plans)](/tcp/personal-financial-planning/#qualified-tuition-programs-529-plans).",
+      "text": "A 529 plan holds after-tax contributions and untaxed earnings. Money spent on qualified education comes out tax-free.\n\nFor other withdrawals:\n\n1. Each distribution is part contributions and part earnings, in the same proportion as the whole account.\n2. The contributions come back tax-free. The earnings are ordinary income plus a 10% additional tax.\n3. The additional tax is waived up to the amount of tax-free scholarships, and on the beneficiary's death or disability. The income tax is not.\n\nSo a family is not penalized for saving more than a scholarship winner needed, but the earnings are still taxed.\n\nSee [Qualified Tuition Programs (529 Plans)](/tcp/personal-financial-planning/#qualified-tuition-programs-529-plans).",
       "followups": [
         "What are other uses for leftover 529 money?",
         "Does a scholarship also reduce education credit expenses?",
         "Which expenses count as qualified for a 529 plan?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00191.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00191.mcq-explain-choices": 1,
-    "MCQ-TCP-00191.mcq-concept": 1,
+    "MCQ-TCP-00191.mcq-concept": 2,
     "MCQ-TCP-00191.mcq-steps": 1
   }
 }

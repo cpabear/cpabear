@@ -3,28 +3,28 @@
   "hash": "9f6c402fe717",
   "answers": [
     {
-      "id": "MCQ-TCP-00504.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00504.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $20,000; $70,000. Alex alone owns exactly 80% of Bear Co. after the exchange, so §351 applies, and he recognizes gain only to the extent of the $20,000 of cash boot.\n\n**$0; $50,000.** This treats the cash as tax-free and only subtracts it from basis: $70,000 - $20,000 = $50,000. In a §351 exchange, boot is taxed to the extent of the realized gain, and the gain recognized is then added back to basis.\n\n**$20,000; $50,000.** This recognizes the gain on the cash but leaves it out of basis. Stock basis is the basis of the property transferred, less boot, plus gain recognized, so the $20,000 subtracted for the cash comes back in: $70,000 - $20,000 + $20,000 = $70,000.\n\n**$20,000; $70,000.** This is the answer. Alex realizes $100,000 of stock + $20,000 of cash - $70,000 basis = $50,000 of gain, but recognizes only the lesser of that gain and the boot, $20,000. His stock basis is $70,000 - $20,000 + $20,000 = $70,000.\n\n**$50,000; $100,000.** This treats the exchange as fully taxable, with the stock taking its $100,000 value as basis, as if Dana's shares defeated control. Dana's 20 shares count in the 100 shares outstanding but not toward the transferors' 80%, and Alex alone owns 80 of 100. Exactly 80% is enough.\n\nDana is not a transferor because she contributed only services, not property. She reports $25,000 of ordinary income for her shares, and Bear Co.'s basis in the equipment is $70,000 + $20,000 = $90,000.",
+      "text": "The answer is $20,000; $70,000. Alex owns exactly 80% afterward, so §351 applies, and gain is recognized only up to the $20,000 cash boot.\n\n**$0; $50,000.** This treats the cash as tax-free. Boot is taxed to the extent of realized gain.\n\n**$20,000; $50,000.** This forgets to add the recognized gain back to stock basis.\n\n**$20,000; $70,000.** This is the answer. Realized gain is $120,000 - $70,000 = $50,000, but only $20,000 is recognized. Basis is $70,000 - $20,000 + $20,000.\n\n**$50,000; $100,000.** This treats the exchange as taxable because of Dana. Alex alone owns 80 of 100 shares, and exactly 80% is enough.",
       "followups": [
         "What if Dana had received 21 shares?",
         "What if Dana had contributed property for her shares?",
         "What if Alex had also received Bear Co. bonds?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00504.mcq-concept.v1",
+      "id": "MCQ-TCP-00504.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the two main rules of a §351 formation: the 80% control test and the treatment of boot.\n\n**Control.** A transfer of property for stock is tax-free only if the transferors own at least 80% of the voting power, and 80% of the shares of each other class, immediately afterward. Exactly 80% is enough. A person who receives stock only for services is not a transferor of property: those shares count in the total outstanding but not toward the 80%.\n\n**Boot.** Cash or other property received along with the stock is boot. The transferor recognizes gain equal to the lesser of the boot and the realized gain, and never recognizes a loss.\n\n**Basis.** Stock basis = basis of property transferred - boot received + gain recognized. The corporation's basis in the property = the transferor's basis + gain recognized.\n\n| Alex's exchange | Amount |\n|---|---:|\n| Amount realized: $100,000 stock + $20,000 cash | $120,000 |\n| Realized gain: $120,000 - $70,000 | $50,000 |\n| Gain recognized: lesser of $50,000 and $20,000 boot | $20,000 |\n| Stock basis: $70,000 - $20,000 + $20,000 | $70,000 |\n| Bear Co.'s basis in the equipment: $70,000 + $20,000 | $90,000 |\n\nAlex owns 80 of the 100 shares, exactly 80%, so control is met even though Dana is not a transferor. That gives $20,000 of gain and a $70,000 stock basis. The other $30,000 of realized gain is deferred through the stock's basis. See [C Corporation (§351)](/tcp/entity-tax-planning/formation-and-liquidation#c-corporation-351).",
+      "text": "A §351 formation is tax-free if the property transferors own at least 80% of the voting power and of each other class immediately afterward. Someone who gets stock only for services is not a transferor.\n\nBoot is taxed up to the realized gain, and losses are never recognized. Stock basis is the property's basis, less boot, plus gain recognized.\n\nAlex owns exactly 80%, so §351 applies despite Dana. Alex recognizes the $20,000 boot, less than the $50,000 realized gain, and has a $70,000 basis. See [C Corporation (§351)](/tcp/entity-tax-planning/formation-and-liquidation#c-corporation-351).",
       "followups": [
         "Does §351 apply to investors joining an existing corporation?",
         "How is Dana taxed on her 20 shares?",
         "What if the equipment were subject to a mortgage?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00504.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00504.mcq-explain-choices": 1,
-    "MCQ-TCP-00504.mcq-concept": 1,
+    "MCQ-TCP-00504.mcq-explain-choices": 2,
+    "MCQ-TCP-00504.mcq-concept": 2,
     "MCQ-TCP-00504.mcq-steps": 1
   }
 }

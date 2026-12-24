@@ -3,33 +3,33 @@
   "hash": "eb312edfeb31",
   "answers": [
     {
-      "id": "MCQ-REG-00189.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00189.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a $40 payment to a clerk to process a routine permit application on time. A small payment that only speeds up a routine, nondiscretionary action the official must take anyway is a facilitating payment, the FCPA's one narrow exception.\n\n**A $5,000 payment to a customs official to reduce the import duty Panda owes.** Lowering a duty Panda owes is preferential treatment from a foreign government, not a routine action. The payment changes the outcome rather than its timing, so it is a bribe.\n\n**A $20,000 consulting fee, knowing most of it will go to the minister.** Paying through an intermediary does not help when the payer knows the money will be passed on as a bribe. The minister is awarding a contract, so this payment is meant to obtain business.\n\n**A vacation for the procurement officer evaluating Panda's bid.** The FCPA covers anything of value, including travel. A vacation for the officer judging Panda's bid is meant to help win the contract, and it has nothing to do with promoting products or performing a contract, so no defense applies.\n\n**A $40 payment to a clerk to process a routine permit application on time.** This is the answer. Processing a routine permit is an action the clerk must take anyway; the payment only gets it done on time. It buys speed, not a decision, so it is a permitted facilitating payment.\n\nEach prohibited payment seeks a favorable decision: a lower duty, a contract, or a winning evaluation. That is what makes each one a bribe, whatever its size or form.",
+      "text": "The answer is a $40 payment to a clerk to process a routine permit application on time. A payment that only speeds up a routine action the official must take anyway is a facilitating payment, the one narrow exception under the Foreign Corrupt Practices Act (FCPA).\n\n**A $5,000 payment to a customs official to reduce the import duty Panda owes.** A lower duty is preferential treatment, not speed, so this is a bribe.\n\n**A $20,000 consulting fee, knowing most of it will go to the minister.** Paying through a consultant does not help when Panda knows it is a bribe.\n\n**A vacation for the procurement officer evaluating Panda's bid.** Travel is something of value, and this aims to win the contract. No defense fits.\n\n**A $40 payment to a clerk to process a routine permit application on time.** This is the answer. It buys timing, not a decision.",
       "followups": [
         "What if the clerk could refuse the permit?",
         "Would an issuer have to record the $40 accurately?",
         "When do travel costs for officials qualify as a defense?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00189.mcq-concept.v1",
+      "id": "MCQ-REG-00189.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the facilitating payment exception to the FCPA's anti-bribery provisions.\n\nThe anti-bribery provisions bar corruptly paying, offering, or promising anything of value to a foreign official to obtain or keep business or to win preferential treatment. The facilitating payment exception carves out one narrow kind of payment: one that only speeds up a routine governmental action, such as processing a visa, a permit, or a customs form, or connecting utilities. The official has no discretion to refuse the action; the payment affects only when it happens.\n\nThe test is what the payment is for, not how large it is:\n\n| The payment buys | Example from this question | Result |\n|---|---|---|\n| Speed on a routine, nondiscretionary action | $40 to process a routine permit on time | Facilitating payment, permitted |\n| A favorable decision or preferential treatment | A lower duty, a contract, a winning bid evaluation | Bribe, prohibited |\n\nA payment to win a contract or a favorable decision never qualifies, however small. And routing it through a consultant does not help when the payer knows it will be passed on.\n\nThe $40 to the clerk is the only payment that buys timing alone, so it is the permitted facilitating payment. See [Accounting Provisions](/reg/business-law/government-regulation-of-business#accounting-provisions), which ends with an exam tip on this test.",
+      "text": "The anti-bribery provisions bar corruptly giving anything of value to a foreign official to get business or preferential treatment. The **facilitating payment** exception covers only speeding up a routine governmental action, such as processing a visa or permit. The official has no discretion to refuse it.\n\nThe test is what the payment buys, not how large it is:\n\n| The payment buys | Example from this question | Result |\n|---|---|---|\n| Speed on a routine, nondiscretionary action | $40 to process a routine permit on time | Facilitating payment, permitted |\n| A favorable decision or preferential treatment | A lower duty, a contract, a winning bid evaluation | Bribe, prohibited |\n\nSo the clerk's $40 is allowed, while the other payments seek decisions. See [Accounting Provisions](/reg/business-law/government-regulation-of-business#accounting-provisions).",
       "followups": [
         "What are the FCPA's two defenses?",
         "Are payments to candidates for foreign office covered too?",
         "Who counts as a foreign official for this rule?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00189.mcq-explain-choices": 1,
-    "MCQ-REG-00189.mcq-concept": 1,
+    "MCQ-REG-00189.mcq-explain-choices": 2,
+    "MCQ-REG-00189.mcq-concept": 2,
     "MCQ-REG-00189.mcq-remember": 1
   }
 }

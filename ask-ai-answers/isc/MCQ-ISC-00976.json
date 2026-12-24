@@ -3,16 +3,16 @@
   "hash": "1972a5471ded",
   "answers": [
     {
-      "id": "MCQ-ISC-00976.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00976.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a daily review of the bot's output and its exceptions. An RPA bot needs three controls, an account of its own with least privilege, change management over its rules, and monitoring of its output and exceptions, and the last is the one that catches a bot gone wrong because the screens it reads changed.\n\n**A daily review of the bot's output and exceptions.** A bot reads screens the way a person does, so a change to the carrier's website can make it skip or misread charges without any error message. Comparing what it posted each day with the carrier's totals, and reviewing its exceptions, would show the problem within a day.\n\n**Change management over the bot's rules.** Polar already has this, and it governs changes to the bot. The carrier's website is outside Polar's control, so its change never passes through Polar's change management.\n\n**Fewer rights for the bot's user ID.** The bot already has only the rights to post freight charges. Least privilege limits what the bot can do; it does not check whether the charges it posts are right.\n\n**An annual review by internal audit.** A yearly look at the bot's design is far too infrequent for a bot that could start misreading the website overnight, and a design review would not examine each day's postings.",
+      "text": "The answer is a daily review of the bot's output and its exceptions. It is the control that catches a bot misreading a changed website.\n\n**A daily review of the bot's output and exceptions.** This is the answer. A bot can skip or misread charges without any error message, and comparing each day's postings with the carrier's totals shows it quickly.\n\n**Change management over the bot's rules.** Polar has this, but the carrier's website change never passes through it.\n\n**Fewer rights for the bot's user ID.** The bot already can only post freight charges. Least privilege does not check their accuracy.\n\n**An annual review by internal audit.** Far too infrequent, and a design review does not examine daily postings.",
       "followups": [
         "What kinds of tasks suit RPA best?",
         "Why should a bot not use an employee's login?",
         "When is configuring the ERP better than adding a bot?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-ISC-00976.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-ISC-00976.mcq-explain-choices": 1,
+    "MCQ-ISC-00976.mcq-explain-choices": 2,
     "MCQ-ISC-00976.mcq-concept": 1
   }
 }

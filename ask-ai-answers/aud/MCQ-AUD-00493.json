@@ -3,33 +3,33 @@
   "hash": "76e189b03974",
   "answers": [
     {
-      "id": "MCQ-AUD-00493.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00493.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is reliance is not supported, so control risk is assessed higher. The sample deviation rate is 4 ÷ 50 = 8%, which already exceeds the 6% tolerable rate set in planning.\n\n**Reliance is supported, because the four memos involved small amounts.** A test of controls counts how often the control failed, not how many dollars were involved. Size does not change the deviation rate, and a control that was skipped on small memos may be skipped on large ones too.\n\n**Reliance is supported, because none of the four memos was misstated.** A deviation is a failure to perform the control as designed, whether or not a misstatement resulted. These four credit memos went out without a manager's approval, so the control did not operate on them. Whether they were recorded correctly is a question for substantive testing, not for the control test.\n\n**Reliance is not supported, so the auditor must modify the opinion.** This reaches the right first half and then overreacts. Control deviations do not by themselves call for a modified opinion. The auditor responds inside the audit: it assesses control risk higher and expands its substantive procedures to get the evidence the control was supposed to provide.\n\n**Reliance is not supported, so control risk is assessed higher.** This is the answer. Because 8% is above 6%, the control cannot be relied on as planned. Control risk for the related assertions goes up, substantive procedures expand, and after determining the nature and cause of the deviations, the auditor evaluates them as a possible control deficiency.\n\nThe facts that each memo was for a legitimate return under $500 and was recorded correctly are there to distract. They describe the transactions, not the control.",
+      "text": "The answer is \"Reliance is not supported, so control risk is assessed higher.\" The deviation rate is 4 ÷ 50 = 8%, above the 6% tolerable rate.\n\n**Reliance is supported, because the four memos involved small amounts.** A control test counts how often the control failed, not the dollars involved.\n\n**Reliance is supported, because none of the four memos was misstated.** A deviation is a failure to perform the control. Missing approval counts even if the entry was correct.\n\n**Reliance is not supported, so the auditor must modify the opinion.** Deviations alone do not call for a modified opinion. The auditor responds with more substantive work.\n\n**Reliance is not supported, so control risk is assessed higher.** This is the answer. The auditor expands substantive procedures, looks into why approvals were missed, and evaluates the deviations as a possible deficiency.",
       "followups": [
         "What if only two of the memos lacked approval?",
         "How does the auditor decide whether the deviations are a deficiency?",
         "Which assertions does a credit memo approval address?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00493.mcq-concept.v1",
+      "id": "MCQ-AUD-00493.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the auditor evaluates deviations in a test of controls.\n\nA test of controls asks whether the control was performed, as designed, each time it should have been. A **deviation** is a time it was not. The test is measured as a rate, the share of sampled items where the control failed, because the auditor is judging how reliable the control is, not how large the transactions were.\n\nWhen deviations turn up, the chapter sets out four steps:\n\n1. Determine their nature and cause: an isolated lapse, a misunderstanding, or deliberate circumvention.\n2. Compare the sample deviation rate with the tolerable rate set during planning, considering sampling risk.\n3. Decide whether the control can still be relied on and what that means for control risk.\n4. Evaluate whether the deviations indicate a control deficiency, and if so, how severe it is.\n\nAt Grizzly, 4 of 50 credit memos lacked approval: 4 ÷ 50 = 8%. That is above the 6% tolerable rate, so the auditor cannot rely on the control as planned. Control risk for the related assertions is assessed higher, and substantive procedures expand to make up for the evidence the control would have provided. The small amounts and correct recording do not change the rate, and nothing here calls for a modified opinion: the audit absorbs the problem through more substantive work.\n\nSo reliance is not supported, and control risk is assessed higher. See [Evaluating Operating Effectiveness and Deviations](/aud/audit-evidence-and-procedures/tests-of-controls#evaluating-operating-effectiveness-and-deviations).",
+      "text": "A test of controls asks whether the control was performed each time it should have been. A **deviation** is a time it was not. What matters is the rate of deviations, not the size of the transactions.\n\nThe auditor finds the nature and cause, compares the sample rate with the tolerable rate while considering sampling risk, decides whether to still rely on the control, and evaluates any deficiency.\n\nGrizzly's rate of 8% exceeds 6%. So control risk goes up and substantive procedures expand. No modified opinion follows from this alone.\n\nSee [Evaluating Operating Effectiveness and Deviations](/aud/audit-evidence-and-procedures/tests-of-controls#evaluating-operating-effectiveness-and-deviations).",
       "followups": [
         "What if one deviation was deliberate circumvention?",
         "Where does the tolerable rate come from?",
         "Does a higher control risk mean a larger substantive sample?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00493.mcq-explain-choices": 1,
-    "MCQ-AUD-00493.mcq-concept": 1,
+    "MCQ-AUD-00493.mcq-explain-choices": 2,
+    "MCQ-AUD-00493.mcq-concept": 2,
     "MCQ-AUD-00493.mcq-remember": 1
   }
 }

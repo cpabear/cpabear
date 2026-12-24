@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00100.mcq-concept.v1",
+      "id": "MCQ-TCP-00100.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the two-sided base of the net investment income tax, and why a move that has nothing to do with investments can still lower it.\n\nThe idea: the NIIT is 3.8% of the lesser of net investment income or MAGI above $250,000 on a joint return, a threshold that is not indexed. Which amount is smaller decides which moves help:\n\n| Smaller amount | Moves that lower the NIIT |\n|---|---|\n| Net investment income | Harvest losses, hold municipal bonds, spread a gain with an installment sale |\n| MAGI above the threshold | Anything that lowers MAGI, such as a deferred invoice or a pretax retirement contribution |\n\nFor Dana and Jordan, net investment income is $30,000, but MAGI exceeds $250,000 by only $262,000 - $250,000 = $12,000. The MAGI excess is the smaller amount, so the NIIT is 3.8% × $12,000 = $456. Jordan works full time in the business, so its profit is not investment income, but it is part of MAGI. Deferring $20,000 of invoices to January cuts MAGI to $242,000, below the threshold, and the NIIT disappears.\n\nThe Bruins' case shows the same effect: their MAGI exceeds $250,000 by only $19,435, less than their $47,000 of investment income, so any added income raises the NIIT, and deferring it lowers the NIIT. See [Where the Next Dollar Lands](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#where-the-next-dollar-lands).",
+      "text": "The NIIT is 3.8% of the lesser of net investment income or MAGI over $250,000 (joint, not indexed). The smaller one decides what helps:\n\n| Smaller amount | Moves that lower the NIIT |\n|---|---|\n| Net investment income | Harvest losses, municipal bonds, installment sales |\n| MAGI excess | Anything that lowers MAGI, such as a deferred invoice |\n\nHere the excess, $12,000, is smaller, so deferring business income helps even though it is not investment income.\n\nSee [Where the Next Dollar Lands](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#where-the-next-dollar-lands).",
       "followups": [
         "When would harvesting losses lower the NIIT instead?",
         "Is the NIIT threshold adjusted for inflation?",
         "What other moves lower MAGI before year end?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00100.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00100.mcq-explain-choices": 1,
-    "MCQ-TCP-00100.mcq-concept": 1,
+    "MCQ-TCP-00100.mcq-concept": 2,
     "MCQ-TCP-00100.mcq-steps": 1
   }
 }

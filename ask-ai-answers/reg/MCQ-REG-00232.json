@@ -3,33 +3,33 @@
   "hash": "023f45af986f",
   "answers": [
     {
-      "id": "MCQ-REG-00232.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00232.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is proof that in the lumber trade, pine sold this way is kiln-dried. Under Article 2's parol evidence rule, usage of trade can explain or supplement even a writing the parties intended as complete and exclusive, because they are assumed to have contracted against the trade's practices.\n\n**Proof that in the lumber trade, pine sold this way is kiln-dried.** This is the answer. The writing says nothing about how dry the lumber must be, and a trade usage fills that silence without contradicting any written term. Kodiak and Grizzly are both lumber dealers, exactly the parties who write their contracts against that background.\n\n**Proof of an oral agreement, made before signing, to a price of $3.50.** A final writing cannot be contradicted by evidence of an earlier agreement. A price of $3.50 contradicts the $4 per board foot in the writing, so the evidence is out.\n\n**Proof of an oral agreement, made at signing, that delivery would be free.** The writing says nothing about delivery charges, so this is a consistent additional term rather than a contradiction. But consistent additional terms may supplement a writing only if it was not intended as a complete and exclusive statement of all the terms. This writing says it is, so the term is out.\n\n**Proof of an earlier email agreement to a quantity of 12,000 board feet.** An earlier agreement cannot contradict the final writing, whether it was oral or written. The writing says 10,000 board feet, so the email is out.",
+      "text": "The answer is proof that in the lumber trade, pine sold this way is kiln-dried. Trade usage can explain or supplement even a complete and exclusive writing under the UCC.\n\n**Proof that in the lumber trade, pine sold this way is kiln-dried.** This is the answer. The writing is silent on dryness, and both parties are lumber dealers.\n\n**Proof of an oral agreement, made before signing, to a price of $3.50.** This contradicts the written $4 price, so it is out.\n\n**Proof of an oral agreement, made at signing, that delivery would be free.** This is a consistent additional term, but a complete and exclusive writing bars those.\n\n**Proof of an earlier email agreement to a quantity of 12,000 board feet.** It contradicts the written 10,000, so it is out.",
       "followups": [
         "What if the writing were final but not complete?",
         "Which controls: course of dealing or usage of trade?",
         "Could Grizzly prove an agreement made after signing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00232.mcq-concept.v1",
+      "id": "MCQ-REG-00232.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the UCC's parol evidence rule: once the parties put their deal in a final writing, what else can they prove about it?\n\nThe idea is that a final writing should not be undercut by side deals the parties left out of it, but it can still be read in light of how the parties and their trade actually do business. Article 2's version sorts outside evidence into three kinds:\n\n| Evidence | Final writing | Final writing, intended as complete and exclusive |\n|---|---|---|\n| An earlier agreement, or an oral agreement made at the same time, that contradicts it | Not admissible | Not admissible |\n| Consistent additional terms | Admissible | Not admissible |\n| Course of performance, course of dealing, usage of trade | Admissible | Admissible |\n\nThe last row is the UCC's key difference. That background evidence comes in even against a complete writing, because the parties are assumed to have written against it. When the sources conflict, express terms control over course of performance, course of performance over course of dealing, and course of dealing over usage of trade.\n\nKodiak and Grizzly's writing states that it is their complete and exclusive agreement. That rules out the $3.50 price and the 12,000 board feet, which contradict it, and the free-delivery term, which would only supplement it. The kiln-drying evidence is a usage of trade that explains what pine sold this way means, and it contradicts nothing, so it is admissible. See [The Parol Evidence Rule Under the UCC](/reg/business-law/sales-article-of-the-ucc#the-parol-evidence-rule-under-the-ucc).",
+      "text": "A final writing should not be undercut by side deals left out of it, but it can be read in light of how the parties and their trade do business.\n\n| Evidence | Final writing | Final writing, intended as complete and exclusive |\n|---|---|---|\n| An earlier agreement, or an oral agreement made at the same time, that contradicts it | Not admissible | Not admissible |\n| Consistent additional terms | Admissible | Not admissible |\n| Course of performance, course of dealing, usage of trade | Admissible | Admissible |\n\nThe last row holds because parties are assumed to have written against that background. Express terms still control over it. See [The Parol Evidence Rule Under the UCC](/reg/business-law/sales-article-of-the-ucc#the-parol-evidence-rule-under-the-ucc).",
       "followups": [
         "What is the difference between course of dealing and course of performance?",
         "Could usage of trade override the $4 price?",
         "How does the common law parol evidence rule differ?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00232.mcq-explain-choices": 1,
-    "MCQ-REG-00232.mcq-concept": 1,
+    "MCQ-REG-00232.mcq-explain-choices": 2,
+    "MCQ-REG-00232.mcq-concept": 2,
     "MCQ-REG-00232.mcq-remember": 1
   }
 }

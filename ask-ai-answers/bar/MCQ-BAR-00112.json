@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00112.mcq-concept.v1",
+      "id": "MCQ-BAR-00112.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests customer profitability analysis, which is activity-based costing applied to customers instead of products.\n\nThe idea: two customers that buy the same amount can cost very different amounts to serve. One orders in large, planned lots; the other places many small orders that each need processing and a delivery. A sales-based allocation hides that difference, and activity rates reveal it.\n\nThe method: start with the gross margin on the customer's purchases, then subtract the cost of each activity the customer causes, at that activity's rate. The rates are $30,000 ÷ 600 = $50 per order and $42,000 ÷ 350 = $120 per delivery.\n\n| Year 2 | Trailhead | Summit |\n|---|---:|---:|\n| Gross margin | $90,000 | $90,000 |\n| Orders at $50 (100 and 500) | (5,000) | (25,000) |\n| Deliveries at $120 (100 and 250) | (12,000) | (30,000) |\n| Customer profit | $73,000 | $35,000 |\n\nOn the same $300,000 of purchases, Summit earns Moon Bear $38,000 less than Trailhead, because of its frequent orders and deliveries. The office rent is caused by neither customer, so it stays out of the analysis.\n\nThese are selling and administrative costs, so they never enter inventory. The analysis serves internal decisions such as minimum order sizes, delivery fees, or discounts for larger orders. See [Activity-Based Costing for Customers](/bar/business-analysis-historical/activity-based-and-variable-costing#activity-based-costing-for-customers).",
+      "text": "Customer profitability analysis is activity-based costing applied to customers. Two customers with the same purchases can cost very different amounts to serve, and an allocation based on sales hides that.\n\nStart with the gross margin from the customer. Subtract each activity the customer causes, at that activity's rate. Leave out costs no customer causes, such as office rent.\n\nSummit places many small orders and takes more deliveries, so it earns Moon Bear less than Trailhead does on the same sales.\n\nSee [Activity-Based Costing for Customers](/bar/business-analysis-historical/activity-based-and-variable-costing#activity-based-costing-for-customers).",
       "followups": [
         "Why not spread customer costs in proportion to sales?",
         "Are customer activity costs ever included in inventory?",
         "Would dropping Summit save all $55,000 of its costs?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00112.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00112.mcq-explain-choices": 1,
-    "MCQ-BAR-00112.mcq-concept": 1,
+    "MCQ-BAR-00112.mcq-concept": 2,
     "MCQ-BAR-00112.mcq-steps": 1
   }
 }

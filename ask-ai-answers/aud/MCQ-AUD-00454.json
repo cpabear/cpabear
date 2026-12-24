@@ -3,33 +3,33 @@
   "hash": "41131a9c178e",
   "answers": [
     {
-      "id": "MCQ-AUD-00454.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00454.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Determine what further procedures will resolve the conflict.\" When evidence from one source is inconsistent with evidence from another, the auditor determines what additional or modified procedures are needed to resolve the matter and considers the effect on the rest of the audit.\n\n**Rely on the count sheets, since they support management's assertion.** The auditor evaluates evidence whether it corroborates or contradicts management's assertions. Choosing the evidence that agrees with management and setting aside the rest is exactly what the standards forbid. Here, two sources, the auditor's own test counts and January's sales records, point the other way.\n\n**Accept management's explanation that the test counts were wrong.** An explanation from management is inquiry, and inquiry alone rarely resolves a conflict between sources. The auditor's own counts are evidence it obtained directly, so they should not be set aside on management's word.\n\n**Issue a qualified opinion because the evidence is inconsistent.** Inconsistent evidence is not a scope limitation. A scope limitation arises only if sufficient appropriate evidence cannot be obtained, and here the auditor can still perform more procedures. The opinion question comes later, if at all.\n\n**Determine what further procedures will resolve the conflict.** This is the answer. The auditor might recount the product line, or examine movements between the count date and year-end, and then decide which source is right. It also considers what the conflict means for the rest of the audit, such as whether other product lines' count sheets can be trusted.",
+      "text": "The answer is \"Determine what further procedures will resolve the conflict.\" When evidence from one source is inconsistent with another, the auditor adds or changes procedures and considers the effect on the rest of the audit.\n\n**Rely on the count sheets, since they support management's assertion.** The auditor weighs evidence whether it supports or contradicts management. Here the auditor's test counts and January's sales records point the other way.\n\n**Accept management's explanation that the test counts were wrong.** That is only inquiry. The auditor's own counts should not be dropped on management's word.\n\n**Issue a qualified opinion because the evidence is inconsistent.** Conflicting evidence is not a scope limitation. More procedures can still be performed.\n\n**Determine what further procedures will resolve the conflict.** This is the answer. For example, the auditor might recount or check movements between the count date and year-end.",
       "followups": [
         "What procedures would resolve a count discrepancy like this?",
         "When does inconsistent evidence become a scope limitation?",
         "Should the conflict change how other count sheets are viewed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00454.mcq-concept.v1",
+      "id": "MCQ-AUD-00454.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the auditor handles evidence that **contradicts** management's assertions.\n\nThe idea in plain English: once evidence supports the expected answer, it is easy to stop looking. Professional skepticism means the auditor keeps looking at all the evidence, including the parts that do not fit. The standards require the auditor to evaluate evidence **whether it corroborates or contradicts** management's assertions.\n\nThe rule for conflicts follows from that. When evidence from one source is inconsistent with evidence from another, or the auditor doubts the reliability of information, the auditor:\n\n1. Determines what **additional or modified procedures** are needed to resolve the matter.\n2. Considers the **effect on the rest of the audit**.\n\nAt the end of each area, the auditor concludes whether sufficient appropriate evidence has been obtained. Only if more evidence cannot be obtained is there a scope limitation, which leads to a qualified opinion or a disclaimer.\n\nAt Panda, management's count sheets support the recorded quantity, but the auditor's own test counts and the January sales records suggest it is overstated. The auditor cannot simply pick the source it likes, take management's word, or jump to the opinion. It designs procedures to resolve the conflict, such as recounting the product line or examining movements between the count date and year-end.\n\nSo the auditor determines what further procedures will resolve the conflict. See [Evaluating Evidence With Skepticism](/aud/audit-evidence-and-procedures/audit-evidence#evaluating-evidence-with-skepticism).",
+      "text": "Professional skepticism means looking at all the evidence, including what **contradicts** management's assertions.\n\nWhen sources conflict, or the auditor doubts the reliability of information, the auditor:\n\n1. determines what **additional or modified procedures** will resolve the matter, and\n2. considers the **effect on the rest of the audit**.\n\nA scope limitation arises only if sufficient appropriate evidence cannot be obtained. At Panda, the count sheets conflict with the auditor's own counts and sales records, so the auditor investigates further. See [Evaluating Evidence With Skepticism](/aud/audit-evidence-and-procedures/audit-evidence#evaluating-evidence-with-skepticism).",
       "followups": [
         "What if the recount still disagrees with the count sheets?",
         "How do January sales records show an overstatement?",
         "Why is the auditor's own test count more reliable?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00454.mcq-explain-choices": 1,
-    "MCQ-AUD-00454.mcq-concept": 1,
+    "MCQ-AUD-00454.mcq-explain-choices": 2,
+    "MCQ-AUD-00454.mcq-concept": 2,
     "MCQ-AUD-00454.mcq-remember": 1
   }
 }

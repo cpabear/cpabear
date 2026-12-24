@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00544.mcq-concept.v1",
+      "id": "MCQ-REG-00544.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question combines two rules: how capital gains and losses are netted, and what happens to a net capital loss that exceeds the annual limit.\n\nA capital loss carryforward is not a separate deduction. It keeps its short-term or long-term character and simply joins the next year's netting, as if it were a loss realized that year. Netting then runs as usual: net each group, and if one group ends with a gain and the other with a loss, offset them. Only the resulting net capital loss meets the $3,000 annual limit ($1,500 for a married individual filing separately), and the rest carries forward indefinitely with its character.\n\n| | Short-term | Long-term |\n|---|---:|---:|\n| Carryforward from 2025 | | ($12,000) |\n| 2026 items | $5,000 | (2,000) |\n| Net by group | $5,000 | ($14,000) |\n| After offsetting the groups | | ($9,000) |\n| Deducted against wages | | 3,000 |\n| Carryforward to 2027 | | ($6,000) |\n\nIda's long-term group ends in a $14,000 loss and her short-term group in a $5,000 gain, so they offset to a $9,000 net capital loss, long-term in character. She deducts $3,000 and carries $6,000 forward as a long-term loss. See [Annual Deduction Limit and Carryforward](/reg/taxation-of-individuals/loss-limitations#annual-deduction-limit-and-carryforward).",
+      "text": "A capital loss carryforward keeps its short-term or long-term character and joins the next year's netting. Each group is netted, and a gain in one offsets a loss in the other. Only the net capital loss faces the annual limit of $3,000 ($1,500 if married filing separately). The rest carries forward with its character.\n\nIda's carryforward joins her long-term group. The groups net to a $9,000 long-term loss, she deducts $3,000, and $6,000 carries forward. See [Annual Deduction Limit and Carryforward](/reg/taxation-of-individuals/loss-limitations#annual-deduction-limit-and-carryforward).",
       "followups": [
         "What if Ida had a $10,000 short-term gain instead?",
         "Which loss does the $3,000 deduction use first?",
         "What would a married filer filing separately carry forward?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00544.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00544.mcq-explain-choices": 1,
-    "MCQ-REG-00544.mcq-concept": 1,
+    "MCQ-REG-00544.mcq-concept": 2,
     "MCQ-REG-00544.mcq-steps": 1
   }
 }

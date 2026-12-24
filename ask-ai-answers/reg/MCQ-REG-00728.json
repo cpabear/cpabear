@@ -3,28 +3,28 @@
   "hash": "e7f6b13d269a",
   "answers": [
     {
-      "id": "MCQ-REG-00728.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00728.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $7,000. Morgan's basis rises to $33,000 with his share of income, and his actual and deemed cash distributions, $10,000 + $30,000 = $40,000, exceed it by $7,000.\n\n**$0.** This ignores the paydown. Morgan's share of the nonrecourse mortgage fell from $50,000 to $20,000, and that $30,000 decrease is treated as a cash distribution, on top of the $10,000 he actually received.\n\n**$7,000.** This is the answer. Basis first goes up by income: $28,000 + $5,000 = $33,000. The distributions are the $10,000 of cash and the $30,000 deemed distribution, $40,000 in all. Cash distributed in excess of basis is gain: $40,000 - $33,000 = $7,000, treated as gain from the sale of his partnership interest. His basis falls to zero.\n\n**$12,000.** This applies the distributions before the year's income: $40,000 - $28,000 = $12,000. Income items increase basis first.\n\n**$30,000.** This treats the whole $30,000 decrease in Morgan's share of the mortgage as gain. A decrease in liabilities is a deemed cash distribution, which reduces basis first and is gain only to the extent it exceeds basis.\n\nMorgan's basis was low to begin with because his earlier losses used up much of the basis his $50,000 mortgage share provided. That is how a paydown of nonrecourse debt can create gain for a limited partner who has deducted losses.",
+      "text": "The answer is $7,000. Basis rises to $33,000 with income, and actual plus deemed distributions of $40,000 exceed it by $7,000.\n\n**$0.** This ignores the paydown. The share falling from $50,000 to $20,000 is a $30,000 deemed cash distribution.\n\n**$7,000.** This is the answer: $28,000 + $5,000 = $33,000, and $10,000 + $30,000 = $40,000 of distributions, leaving $7,000 of gain.\n\n**$12,000.** This applies distributions before the year's income: $40,000 - $28,000. Income raises basis first.\n\n**$30,000.** This treats the whole liability decrease as gain. A deemed distribution reduces basis first, and only the excess is gain.",
       "followups": [
         "What if Morgan's share had fallen only to $40,000?",
         "Do distributions work the same way for limited partners?",
         "Could Morgan have avoided the gain by contributing cash?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00728.mcq-concept.v1",
+      "id": "MCQ-REG-00728.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests deemed distributions from a decrease in a partner's share of partnership debt, a common trap for limited partners.\n\nIn plain English, a limited partner's share of nonrecourse debt adds to outside basis, and that basis can let the partner deduct losses beyond the cash invested. When the partnership later pays the debt down, the partner's share shrinks, and the decrease is treated as cash distributed to the partner. If earlier losses have used up the basis, that deemed cash can exceed basis and create gain, even though the partner received no extra money.\n\nThe rules, in order within the year:\n\n1. Increase basis by the year's income items.\n2. Reduce it by distributions, actual and deemed. A decrease in the partner's share of liabilities is a deemed cash distribution.\n3. Cash distributed in excess of basis is gain.\n\n| Step | Amount |\n|---|---:|\n| Beginning basis | $28,000 |\n| Share of ordinary business income | 5,000 |\n| Basis before distributions | $33,000 |\n| Cash distribution | 10,000 |\n| Deemed distribution: mortgage share falls from $50,000 to $20,000 | 30,000 |\n| Total distributions | $40,000 |\n| Gain: $40,000 - $33,000 | $7,000 |\n\nMorgan recognizes $7,000, and his basis falls to zero. That is why the answer is $7,000. See [Distributions](/reg/taxation-of-entities/limited-partnership#distributions).",
+      "text": "A limited partner's share of nonrecourse debt adds to basis. When the debt is paid down, the drop in share is treated as cash distributed. If earlier losses used up basis, that can create gain with no extra money received.\n\nWithin the year, add income, then subtract actual and deemed distributions. Cash above basis is gain.\n\nMorgan's basis is $28,000 + $5,000 = $33,000. Distributions are $10,000 + $30,000 = $40,000, so the gain is $7,000.\n\nSee [Distributions](/reg/taxation-of-entities/limited-partnership#distributions).",
       "followups": [
         "Why did Morgan's earlier losses matter here?",
         "What if Polar had borrowed more instead?",
         "How does this differ for a general partner?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00728.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-REG-00728.mcq-explain-choices": 1,
-    "MCQ-REG-00728.mcq-concept": 1,
+    "MCQ-REG-00728.mcq-explain-choices": 2,
+    "MCQ-REG-00728.mcq-concept": 2,
     "MCQ-REG-00728.mcq-steps": 1
   }
 }

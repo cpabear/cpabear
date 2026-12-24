@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00337.mcq-steps.v1",
+      "id": "MCQ-REG-00337.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Classify the vehicle.** At 6,800 pounds, the SUV is not a passenger automobile: no annual caps, but a $32,000 Section 179 limit for 2026.\n2. **Check business use.** 100%, so listed property rules allow Section 179, bonus depreciation, and regular MACRS.\n3. **Take Section 179 first.** The largest amount allowed is $32,000, and business income is well above that.\n4. **Find the basis left.** $75,000 - $32,000 = $43,000.\n5. **Apply bonus depreciation.** Polar elected out for 5-year property: $0.\n6. **Apply MACRS.** The SUV is the only property placed in service, in April, so the half-year rate applies: $43,000 × 20% = $8,600.\n7. **Add.** $32,000 + $8,600 = $40,600.\n\nThe answer is $40,600. On the exam, a heavy SUV escapes the luxury auto caps but not the separate Section 179 limit, so compute what is left after Section 179 and run it through bonus or MACRS.",
+      "text": "1. **Classify.** Over 6,000 pounds, so no passenger auto caps, but Section 179 is limited to $32,000.\n2. **Take Section 179.** $32,000.\n3. **Find the basis left.** $75,000 - $32,000 = $43,000.\n4. **Bonus.** Polar elected out, so $0.\n5. **MACRS.** $43,000 × 20% = $8,600.\n6. **Add.** $32,000 + $8,600 = **$40,600**.",
       "followups": [
         "What if the SUV had cost $30,000?",
         "What if Polar elected no Section 179 at all?",
         "What if Polar had not elected out of bonus depreciation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-REG-00337.mcq-explain-choices": 1,
     "MCQ-REG-00337.mcq-concept": 1,
-    "MCQ-REG-00337.mcq-steps": 1
+    "MCQ-REG-00337.mcq-steps": 2
   }
 }

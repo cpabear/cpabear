@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00615.mcq-concept.v1",
+      "id": "MCQ-BAR-00615.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the reassessment an acquirer must perform before it recognizes a bargain purchase gain.\n\nThe idea: buyers rarely pay less than a business is worth. It can happen, for example when an owner must sell quickly, but an apparent bargain can also mean the acquirer has missed a liability or mismeasured an asset. So the standard makes the acquirer check its work before booking a gain.\n\nThe rule: when the identifiable net assets appear to exceed the consideration transferred plus the fair value of any NCI (and of any previously held interest), the acquirer must:\n\n1. reassess whether it has identified every asset acquired and every liability assumed, and\n2. review the procedures it used to measure them.\n\nIf an excess remains after that review, it is a gain in earnings on the acquisition date, attributed to the acquirer.\n\nPanda's reassessment finds items on both sides:\n\n| | Amount |\n|---|---:|\n| First measurement of identifiable net assets | $900,000 |\n| Add: registered trademark, never recorded | 30,000 |\n| Less: warranty obligation, never recorded | (40,000) |\n| Reassessed identifiable net assets | $890,000 |\n| Less: price paid | (800,000) |\n| Bargain purchase gain | $90,000 |\n\nThe trademark is recognized because it arises from legal rights; the warranty is a liability assumed, recorded or not. See [Bargain Purchase](/bar/technical-accounting-combinations-and-reporting/business-combinations#bargain-purchase).",
+      "text": "Buyers rarely pay less than a business is worth, so an apparent bargain may mean something was missed or mismeasured.\n\nWhen net assets exceed consideration plus any NCI (and previously held interest), the acquirer must:\n\n1. reassess whether it has identified every asset acquired and liability assumed; and\n2. review how it measured them.\n\nAny excess left is a gain in earnings on the acquisition date, attributed to the acquirer.\n\nPanda's review adds a $30,000 trademark and subtracts a $40,000 warranty, leaving a $90,000 gain.\n\nSee [Bargain Purchase](/bar/technical-accounting-combinations-and-reporting/business-combinations#bargain-purchase).",
       "followups": [
         "What journal entry records this bargain purchase?",
         "How did older standards handle an excess like this?",
         "Are the legal fees part of the comparison?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00615.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00615.mcq-explain-choices": 1,
-    "MCQ-BAR-00615.mcq-concept": 1,
+    "MCQ-BAR-00615.mcq-concept": 2,
     "MCQ-BAR-00615.mcq-steps": 1
   }
 }

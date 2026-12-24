@@ -3,16 +3,16 @@
   "hash": "88c5b81f495e",
   "answers": [
     {
-      "id": "MCQ-FAR-00070.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00070.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Debit OCI; credit deferred tax liability.\" The unrealized gain is in OCI, so its tax effect goes to OCI too, and because the gain is taxed only when the securities are sold, the tax is deferred.\n\n**Debit income tax expense; credit deferred tax liability.** This gets the credit right but charges the wrong place. The tax effect follows the item it relates to. The $40,000 gain is in OCI, not net income, so its $10,000 tax effect is recorded in OCI, not in income tax expense.\n\n**Debit OCI; credit income taxes payable.** This gets the debit right but treats the tax as owed now. The gain is not taxable until the securities are sold, so nothing is payable for Year 2. The tax is a future amount, a deferred tax liability.\n\n**No entry until Grizzly sells the securities.** This waits for the tax to be paid. The securities' carrying amount, $340,000, now exceeds their tax basis, $300,000, by $40,000, a taxable temporary difference. Grizzly recognizes the deferred tax on it now.\n\n**Debit OCI; credit deferred tax liability.** This is the answer. The tax effect is $40,000 × 25% = $10,000:\n\n```journal\nDec 31, Year 2\nDr. Fair value adjustment (AFS)[a] 40,000\nCr. OCI (unrealized gain on AFS securities)[oci] 40,000\nDr. OCI (tax effect)[oci] 10,000\nCr. Deferred tax liability[l] 10,000\n```\n\nThe gain adds $40,000 - $10,000 = $30,000 to accumulated other comprehensive income, net of tax.",
+      "text": "The answer is \"Debit OCI; credit deferred tax liability.\" The gain is in OCI, so its tax goes there too. The tax is deferred until sale.\n\n**Debit income tax expense; credit deferred tax liability.** The gain is in OCI, not net income, so its tax is charged to OCI.\n\n**Debit OCI; credit income taxes payable.** Nothing is owed yet. The gain is taxed only on sale.\n\n**No entry until Grizzly sells the securities.** The $40,000 excess of carrying amount over tax basis is a temporary difference. Its deferred tax is recorded now.\n\n**Debit OCI; credit deferred tax liability.** This is the answer. The tax is $40,000 × 25% = $10,000.",
       "followups": [
         "What if the securities had an unrealized loss instead?",
         "How is the $30,000 shown in the statement of comprehensive income?",
         "What happens to the deferred tax when Grizzly sells?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00070.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-00070.mcq-explain-choices": 1,
+    "MCQ-FAR-00070.mcq-explain-choices": 2,
     "MCQ-FAR-00070.mcq-concept": 1,
     "MCQ-FAR-00070.mcq-remember": 1
   }

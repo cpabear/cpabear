@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00530.mcq-concept.v1",
+      "id": "MCQ-TCP-00530.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a partner's outside basis is figured when she contributes property subject to a liability.\n\nThe idea: outside basis tracks what the partner has invested, plus her share of what the partnership owes. When the partnership takes over Pat's mortgage, she is relieved of the whole debt, which reduces her basis as if she had received cash. But as a partner she bears a share of the same debt, which increases her basis as if she had contributed cash.\n\nThe rule: outside basis = basis of property and cash contributed - liabilities the partnership assumes + the partner's share of partnership liabilities. Gain arises only if net liability relief exceeds the basis of everything contributed.\n\n| Pat's outside basis | Amount |\n|---|---:|\n| Basis of the building contributed | $180,000 |\n| Less: mortgage assumed by Spirit Bear | (90,000) |\n| Plus: Pat's one-third share of the mortgage | 30,000 |\n| Outside basis | $120,000 |\n\nHer net relief of $60,000 is under her basis, so no gain. Kim and Jordan each start at $240,000 and add their $30,000 shares, for $270,000 each. Compare a corporation: under §351 Pat would keep no share of the debt, so her stock basis would be $180,000 - $90,000 = $90,000, with no gain because the mortgage is below her basis. See [Partnership (§721)](/tcp/entity-tax-planning/formation-and-liquidation#partnership-721).",
+      "text": "Outside basis tracks what a partner has invested plus a share of what the partnership owes. When the partnership assumes a partner's mortgage, the whole debt comes off the partner's basis, like cash received. The partner's share of that same debt is then added back, like cash contributed.\n\nSo outside basis = basis contributed - liabilities assumed + share of partnership liabilities. Gain arises only if net relief exceeds the basis contributed.\n\nPat starts with the building's $180,000 basis, not its value, gives up the $90,000 mortgage, and gets back one third, $30,000. See [Partnership (§721)](/tcp/entity-tax-planning/formation-and-liquidation#partnership-721).",
       "followups": [
         "How do Kim's and Jordan's bases include the mortgage?",
         "What is Spirit Bear's basis in the building?",
         "Why doesn't outside basis use the building's value?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00530.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00530.mcq-explain-choices": 1,
-    "MCQ-TCP-00530.mcq-concept": 1,
+    "MCQ-TCP-00530.mcq-concept": 2,
     "MCQ-TCP-00530.mcq-steps": 1
   }
 }

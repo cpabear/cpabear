@@ -3,33 +3,33 @@
   "hash": "a26c02f18190",
   "answers": [
     {
-      "id": "MCQ-AUD-00498.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00498.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is an automated three-way match in the ERP system, unchanged per its log. Under PCAOB standards, Honeycomb needs evidence each year about the controls it relies on. Benchmarking lets that evidence come from current tests of the IT general controls and a check for program changes, but only when three conditions hold: the control is automated, the IT general controls over its system are effective and tested in the current year, and its program has not changed since the baseline.\n\n**An automated credit check in the ERP system, whose program changed in Year 2.** This fails the third condition. Benchmarking requires verifying that the program has not changed since the baseline test. A changed control must be tested again, and that test sets a new baseline.\n\n**An automated late-fee calculation in the billing system, unchanged per its log.** This fails the second condition. Programmers can move changes to the billing system into production without approval, so its program change controls are deficient. The log says the program is unchanged, but with those controls deficient, the log cannot reliably show it.\n\n**A manager's monthly review of an exception report from the ERP system.** This fails the first condition. Benchmarking applies only to automated controls. A manual review can break down through human failure, so its operating effectiveness is tested each year, even though the report comes from a system with effective IT general controls.\n\n**An automated three-way match in the ERP system, unchanged per its log.** This is the answer. The match is automated, the ERP system's IT general controls were tested in Year 2 and found effective, and the log shows no change since the Year 1 baseline. Honeycomb may conclude that it remains effective without repeating the Year 1 tests.",
+      "text": "The answer is \"An automated three-way match in the ERP system, unchanged per its log.\" Benchmarking needs an automated control, effective IT general controls tested this year, and no program change since the baseline test.\n\n**An automated credit check in the ERP system, whose program changed in Year 2.** The program changed, so it must be tested again.\n\n**An automated late-fee calculation in the billing system, unchanged per its log.** Programmers can change the billing system without approval. With weak change controls, the log cannot be relied on.\n\n**A manager's monthly review of an exception report from the ERP system.** This is a manual control. Benchmarking applies only to automated ones.\n\n**An automated three-way match in the ERP system, unchanged per its log.** This is the answer. It meets all three conditions, so the Year 1 tests need not be repeated.",
       "followups": [
         "How long can a benchmark baseline last?",
         "What kind of software suits benchmarking best?",
         "How should Honeycomb test the late-fee calculation this year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00498.mcq-concept.v1",
+      "id": "MCQ-AUD-00498.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests benchmarking, the PCAOB's strategy for automated controls in an integrated audit.\n\nThe idea starts from two facts. PCAOB standards have no three-year rotation: the auditor obtains evidence each year about every control it relies on. And an automated control does what its program tells it to, every time, unless the program or its data change. So for an automated control, this year's evidence can come from showing that nothing could have changed it, rather than from retesting it.\n\nUnder AS 2201, once the auditor has tested an automated control (the **baseline**), it may conclude in a later year that the control is still effective without repeating those tests if:\n\n- the IT general controls over program changes, access to programs, and computer operations are effective and are tested again in the current year, and\n- the auditor verifies that the control's program has not changed since the baseline.\n\nBenchmarking never applies to manual controls, and the baseline is not permanent: after a period that depends on the circumstances, the auditor tests the control again to set a new one.\n\n| Sloth's control | Automated? | IT general controls effective? | Unchanged since baseline? | Benchmark? |\n|---|---|---|---|---|\n| ERP credit check | Yes | Yes | No | No |\n| Billing late-fee calculation | Yes | No | Log not reliable | No |\n| Manager's review of ERP report | No | Not relevant | Not relevant | No |\n| ERP three-way match | Yes | Yes | Yes | Yes |\n\nOnly the three-way match meets every condition. See [Benchmarking Automated Controls](/aud/audit-evidence-and-procedures/tests-of-controls#benchmarking-automated-controls).",
+      "text": "Under PCAOB standards, the auditor needs evidence each year about every control relied on. But an automated control behaves the same way unless its program or data change. So the auditor can show that nothing changed instead of retesting. This is **benchmarking**.\n\nOnce a control has been tested (the baseline), the auditor may conclude it is still effective if:\n\n- IT general controls over program changes, program access, and computer operations are effective and tested this year, and\n- the program has not changed since the baseline.\n\nBenchmarking never applies to manual controls, and the baseline must be renewed after a time. Only Sloth's ERP three-way match qualifies.\n\nSee [Benchmarking Automated Controls](/aud/audit-evidence-and-procedures/tests-of-controls#benchmarking-automated-controls).",
       "followups": [
         "Why must the IT general controls be tested every year?",
         "How does benchmarking differ from the AICPA's every-third-audit rule?",
         "What makes a production report useful for benchmarking?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00498.mcq-explain-choices": 1,
-    "MCQ-AUD-00498.mcq-concept": 1,
+    "MCQ-AUD-00498.mcq-explain-choices": 2,
+    "MCQ-AUD-00498.mcq-concept": 2,
     "MCQ-AUD-00498.mcq-remember": 1
   }
 }

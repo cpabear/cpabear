@@ -3,33 +3,33 @@
   "hash": "f332206e5b2b",
   "answers": [
     {
-      "id": "MCQ-ISC-00408.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00408.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is holistic approach. The consultant's point is that policies alone cannot govern I&T: decision-making bodies, people's skills, information, and technology have to be designed to work together with them. A governance system built from components of different types that work together is the holistic principle.\n\n**End-to-end governance system.** This principle is about scope: the governance system covers all of the enterprise's information and technology, not only the IT function. Nothing in the stem says part of Grizzly's technology sits outside its governance. The consultant's point is about combining different kinds of components.\n\n**Holistic approach.** This is the answer. The holistic approach says a governance system is built from components of different types, such as structures, skills, information, and policies, that work together. Grizzly has strong policies but no committee to decide among project requests, staff without the skills to apply the policies, and no reports to track projects. One strong component cannot make up for the missing ones.\n\n**Tailored to enterprise needs.** This principle customizes the governance system to the enterprise using design factors such as strategy and risk profile. The consultant is not saying Grizzly's system fits it poorly, but that it relies on one kind of component.\n\n**Governance distinct from management.** This principle separates the board's governance from management's work, with separate structures for each. The missing committee might suggest a structural problem, but the consultant is describing how components work together, not who does which job.",
+      "text": "The answer is holistic approach. A governance system needs components of different types, such as structures, skills, information, and policies, working together.\n\n**End-to-end governance system.** This is about scope: covering all information and technology, not just the IT function.\n\n**Holistic approach.** This is the answer. Grizzly has strong policies but no committee to decide among projects, staff without the skills to apply the policies, and no tracking reports.\n\n**Tailored to enterprise needs.** This customizes the system using design factors. The consultant is not saying it fits poorly.\n\n**Governance distinct from management.** This separates board and management roles. The consultant is describing components working together.",
       "followups": [
         "Which COBIT components are missing at Grizzly?",
         "What are COBIT's seven components of a governance system?",
         "How does the dynamic principle differ from holistic?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00408.mcq-concept.v1",
+      "id": "MCQ-ISC-00408.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the holistic approach, one of COBIT 2019's six governance system principles.\n\nThe idea: governance is not a document. A written policy needs people to decide under it, people with the skills to carry it out, information to show whether it is working, and technology to produce that information. If any of these is missing, the policy stays on paper.\n\nThe rule: under the holistic approach, a governance system for I&T is built from components of different types that work together. COBIT names seven components, and the consultant's list maps onto them:\n\n| At Grizzly | COBIT component |\n|---|---|\n| Thorough written policies (in place) | Principles, policies, and procedures |\n| A committee to decide among project requests (missing) | Organizational structures |\n| Staff with the skills to apply the policies (missing) | People, skills, and competencies |\n| Reports to track projects (missing) | Information |\n| Technology to produce that information (named by the consultant) | Services, infrastructure, and applications |\n\nGrizzly has invested in one component and neglected the others, so its projects keep failing despite good policies. The consultant's diagnosis, that the structures, skills, information, and technology must be designed to work together with the policies, is the holistic approach. The other principles concern the system's scope, its fit to the enterprise, and the split between governance and management. See [Governance System Principles (Six)](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#governance-system-principles-six).",
+      "text": "A policy needs people to decide under it, skills to carry it out, information to show whether it works, and technology to produce that information. The **holistic approach** says a governance system is built from components of different types that work together.\n\nCOBIT names seven components. Grizzly has one, policies, and lacks others such as structures (a committee), skills, and information (reports). One strong component cannot cover for the rest. See [Governance System Principles (Six)](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#governance-system-principles-six).",
       "followups": [
         "Which component is often underestimated?",
         "What do processes contribute as a component?",
         "Which principle covers technology outside the IT department?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00408.mcq-explain-choices": 1,
-    "MCQ-ISC-00408.mcq-concept": 1,
+    "MCQ-ISC-00408.mcq-explain-choices": 2,
+    "MCQ-ISC-00408.mcq-concept": 2,
     "MCQ-ISC-00408.mcq-remember": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00911.mcq-concept.v1",
+      "id": "MCQ-BAR-00911.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the net position equation and the measurement focus behind a proprietary fund's statement of net position.\n\nThe idea: a proprietary fund uses the economic resources measurement focus and the accrual basis, so its statement of net position looks like a business's balance sheet, with two extra elements. Deferred outflows of resources are consumptions of resources that belong to a future period, and they add to net position like assets. Deferred inflows of resources are acquisitions that belong to a future period, and they reduce net position like liabilities.\n\nThe rule:\n\n$$\\text{Net Position} = \\text{Assets} + \\text{Deferred Outflows} - \\text{Liabilities} - \\text{Deferred Inflows}$$\n\nFor the electric utility fund:\n\n| | Amount |\n|---|--:|\n| Current assets | $3,000,000 |\n| Capital assets, net | 25,000,000 |\n| Deferred outflows related to pensions | 400,000 |\n| Current liabilities | (1,200,000) |\n| Revenue bonds payable, noncurrent | (12,000,000) |\n| Net pension liability | (2,000,000) |\n| Deferred inflows related to pensions | (300,000) |\n| Total net position | $12,900,000 |\n\nEvery line is in the fund: capital assets, long-term bonds, and the net pension liability included. A governmental fund would leave the long-term items out. See [Statement of Net Position](/bar/governmental-financial-statements/proprietary-funds-financial-statements#statement-of-net-position).",
+      "text": "A proprietary fund uses the economic resources measurement focus and accrual basis. All its assets and liabilities are in the fund, long-term ones too, unlike in a governmental fund.\n\n$$\\text{Net Position} = \\text{Assets} + \\text{Deferred Outflows} - \\text{Liabilities} - \\text{Deferred Inflows}$$\n\n**Deferred outflows** add to net position, like assets. **Deferred inflows** reduce it, like liabilities. So a deferred outflow is never subtracted. See [Statement of Net Position](/bar/governmental-financial-statements/proprietary-funds-financial-statements#statement-of-net-position).",
       "followups": [
         "How would a governmental fund present these same items?",
         "Is the net pension liability current or noncurrent?",
         "How is net investment in capital assets computed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00911.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00911.mcq-explain-choices": 1,
-    "MCQ-BAR-00911.mcq-concept": 1,
+    "MCQ-BAR-00911.mcq-concept": 2,
     "MCQ-BAR-00911.mcq-steps": 1
   }
 }

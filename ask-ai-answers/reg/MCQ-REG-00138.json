@@ -3,16 +3,16 @@
   "hash": "425ff0586924",
   "answers": [
     {
-      "id": "MCQ-REG-00138.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00138.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that no contract was formed, because Bear's May 4 reply ended Kodiak's offer. Snow removal is a service, so the common law mirror image rule applies: an acceptance must match the offer exactly, and a reply that changes the terms is a counteroffer, which rejects the original offer.\n\n**A contract at $16,000 was formed, because Kodiak did not object to Bear's terms.** Bear's reply was a counteroffer, and Kodiak never accepted it. Silence generally is not acceptance, so Kodiak's failure to respond formed nothing.\n\n**A contract at $18,000 was formed on May 4, because Bear's reply began with \"We accept.\"** The words do not control. Bear's reply changed the price from $18,000 to $16,000, so it did not mirror the offer. A reply that changes a term is a counteroffer, whatever it calls itself.\n\n**A contract at $18,000 was formed on May 8, because Kodiak's offer had not yet lapsed.** Lapse is only one way an offer ends. Rejection and counteroffer are others, and Bear's May 4 counteroffer ended Kodiak's offer four days before Bear tried to accept it. There was nothing left to accept on May 8.\n\n**No contract was formed, because Bear's May 4 reply ended Kodiak's offer.** This is the answer. Once the counteroffer ended the offer, Bear's May 8 letter could not revive it. At most, that letter was a new offer from Bear at $18,000, and Kodiak, having signed up another customer, did not accept it.\n\nThe mailbox rule does not save the May 8 letter. It makes an acceptance effective when sent, but only an acceptance of an offer that is still open.",
+      "text": "The answer is that no contract was formed, because Bear's May 4 reply ended Kodiak's offer. Snow removal is a service, so a reply that changes terms is a counteroffer that rejects the offer.\n\n**A contract at $16,000 was formed, because Kodiak did not object to Bear's terms.** Bear's $16,000 reply was a counteroffer, and Kodiak's silence generally is not acceptance.\n\n**A contract at $18,000 was formed on May 4, because Bear's reply began with \"We accept.\"** The changed price makes it a counteroffer, whatever it is called.\n\n**A contract at $18,000 was formed on May 8, because Kodiak's offer had not yet lapsed.** A counteroffer ends an offer just as lapse does.\n\n**No contract was formed, because Bear's May 4 reply ended Kodiak's offer.** This is the answer. The May 8 letter was at most a new offer, which Kodiak never accepted.",
       "followups": [
         "What if Bear had accepted at $18,000 on May 4?",
         "Was Kodiak free to sign up another customer?",
         "Did Bear's May 8 letter create a new offer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00138.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-00138.mcq-explain-choices": 1,
+    "MCQ-REG-00138.mcq-explain-choices": 2,
     "MCQ-REG-00138.mcq-concept": 1,
     "MCQ-REG-00138.mcq-remember": 1
   }

@@ -3,33 +3,33 @@
   "hash": "ad055e57b4cb",
   "answers": [
     {
-      "id": "MCQ-AUD-00389.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00389.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a check listed in the mailroom but missing from the day's deposit. The assistant controller's comparison sets two records side by side: the mailroom's list of every check received and the validated deposit slip showing what reached the bank. It can find only a difference between those two.\n\n**A check listed in the mailroom but missing from the day's deposit.** This is the answer. The list captures each check the moment it arrives, before anyone with access to cash or records handles it. If the cashier, or anyone after the mailroom, diverted a check, the list would show it and the deposit slip would not. The assistant controller handles neither cash nor receivables, so she is independent of both records.\n\n**A payment the receivables clerk posted to the wrong customer's account.** The comparison does not involve the postings at all. A misposting would come to light from a comparison of the list with the postings, or from customer statements sent by someone outside receivables.\n\n**A customer check that the bank returns unpaid after the deposit.** A check returned for insufficient funds was listed and deposited, so the list and the deposit slip agree. The bank's notice of the returned check is what reveals it.\n\n**A shipment that was never billed to the customer.** An unbilled sale produces no payment, so there is nothing to list or deposit. Completeness of billing needs a different control, such as a review of shipments with no matching invoice.",
+      "text": "The answer is a check listed in the mailroom but missing from the day's deposit. The comparison can only find differences between the mailroom list and the deposit slip.\n\n**A check listed in the mailroom but missing from the day's deposit.** This is the answer. The list records each check on arrival. If one is diverted later, it appears on the list but not on the validated deposit slip.\n\n**A payment the receivables clerk posted to the wrong customer's account.** The comparison never looks at postings. Comparing the list with the postings, or sending independent customer statements, would catch this.\n\n**A customer check that the bank returns unpaid after the deposit.** The check was listed and deposited, so the two records agree. The bank's notice reveals the problem.\n\n**A shipment that was never billed to the customer.** No bill means no payment to list or deposit. Matching shipments to invoices would catch it.",
       "followups": [
         "How would a payment posted to the wrong customer be caught?",
         "Why should checks be deposited intact each day?",
         "How does lapping work, and what exposes it?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00389.mcq-concept.v1",
+      "id": "MCQ-AUD-00389.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how segregation of duties works in the cash receipts process, and what each comparison in it can catch.\n\nCash is the asset most easily stolen, so the process splits the work: the people who handle customers' payments do not post them to customer accounts or reconcile the bank account. The classic design for checks that arrive at the entity:\n\n1. Someone with no access to the accounting records opens the mail, lists each check on a remittance list, and restrictively endorses it at once.\n2. The cashier deposits the checks intact each day; receivables posts customer accounts and never handles the checks.\n3. Someone independent of both compares the remittance list with the validated deposit slip and with the postings, and someone who neither handles cash nor posts receivables reconciles the bank account.\n4. Someone outside receivables sends customer statements.\n\nEach comparison catches its own kind of error. The list against the deposit slip shows whether every check received reached the bank. The list against the postings, and independent customer statements, catch errors in posting, including lapping.\n\nAt Kodiak, the assistant controller compares the list with the validated deposit slip only. A check listed in the mailroom but never deposited is exactly what she would find. A misposting, a bounced check, or an unbilled shipment would not make those two records disagree. See [Controls in the Cash Receipts Process](/aud/internal-control/controls-in-business-processes#controls-in-the-cash-receipts-process).",
+      "text": "Cash is easy to steal, so people who handle payments should not post them to accounts or reconcile the bank.\n\nEach comparison in cash receipts catches its own errors:\n\n| Comparison | What it shows |\n|---|---|\n| Remittance list to validated deposit slip | Whether every check received reached the bank |\n| Remittance list to postings, and independent customer statements | Errors in posting, including lapping (hiding theft by applying later payments to earlier accounts) |\n\nKodiak's assistant controller does only the first comparison. It will not reveal a misposting, a bounced check, or an unbilled shipment.\n\nSee [Controls in the Cash Receipts Process](/aud/internal-control/controls-in-business-processes#controls-in-the-cash-receipts-process).",
       "followups": [
         "What does comparing the list with the postings catch?",
         "Why must the mail opener have no access to the records?",
         "How does a lockbox change this design?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00389.mcq-explain-choices": 1,
-    "MCQ-AUD-00389.mcq-concept": 1,
+    "MCQ-AUD-00389.mcq-explain-choices": 2,
+    "MCQ-AUD-00389.mcq-concept": 2,
     "MCQ-AUD-00389.mcq-remember": 1
   }
 }

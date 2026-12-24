@@ -6,9 +6,9 @@
       "hash": "44d3bbec03a2",
       "answers": [
         {
-          "id": "reg-pass-through-entity-reporting.disregarded-llc-reporting.card-plain.v1",
+          "id": "reg-pass-through-entity-reporting.disregarded-llc-reporting.card-plain.v2",
           "preset": "card-plain",
-          "text": "An LLC with one owner is real under state law, but the income tax looks straight through it, unless it elects to be taxed as a corporation. The IRS sees a person who runs a bakery, or a person who rents out a house.\n\nSo the useful question is not \"where does an LLC go?\" but \"what does this activity do?\" Baking and selling bread is running a business, so it goes on the business schedule, and the profit is treated as pay for the owner's work. Collecting rent on a house is income from property, so it goes on the rental schedule, and no self-employment tax follows it.",
+          "text": "Income tax looks through a one-owner LLC, unless it elects to be a corporation. So ask what each activity does. A bakery is a business, so it goes on Schedule C with self-employment tax. Rent is property income, so it goes on Schedule E without it.",
           "followups": [
             "What if the LLC had two owners?",
             "Can a single-member LLC choose to be a corporation?",
@@ -43,7 +43,7 @@
         }
       ],
       "versions": {
-        "reg-pass-through-entity-reporting.disregarded-llc-reporting.card-plain": 1,
+        "reg-pass-through-entity-reporting.disregarded-llc-reporting.card-plain": 2,
         "reg-pass-through-entity-reporting.disregarded-llc-reporting.card-example": 1,
         "reg-pass-through-entity-reporting.disregarded-llc-reporting.card-matters": 1
       }
@@ -147,9 +147,9 @@
       "hash": "32c8c0fcba2e",
       "answers": [
         {
-          "id": "reg-pass-through-entity-reporting.owner-level-1231-netting.card-plain.v1",
+          "id": "reg-pass-through-entity-reporting.owner-level-1231-netting.card-plain.v2",
           "preset": "card-plain",
-          "text": "Business property held for more than a year gets a special deal. If your sales of it come out ahead for the year, the profit is taxed like a long-term investment gain, at lower rates. If they come out behind, the loss is an ordinary one, with no yearly cap like the one on capital losses.\n\nYou learn which side you are on only after adding up everything for the year: your own sales and your share of every partnership's or S corporation's. That is why the K-1 passes the gain along by itself, unlabeled as good or bad news. Here the owner's own loss is bigger, so the total is a loss.",
+          "text": "Gains and losses on business property held over a year are added up across all your sources, including K-1s. A net gain is usually taxed as long-term capital gain, and a net loss is ordinary and fully deductible. So the K-1 passes the $15,000 gain separately, and your bigger loss wins.",
           "followups": [
             "What property counts as Section 1231 property?",
             "Why can't the partnership do the netting itself?",
@@ -184,7 +184,7 @@
         }
       ],
       "versions": {
-        "reg-pass-through-entity-reporting.owner-level-1231-netting.card-plain": 1,
+        "reg-pass-through-entity-reporting.owner-level-1231-netting.card-plain": 2,
         "reg-pass-through-entity-reporting.owner-level-1231-netting.card-steps": 1,
         "reg-pass-through-entity-reporting.owner-level-1231-netting.card-matters": 1
       }
@@ -206,9 +206,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-pass-through-entity-reporting.k-1-items-to-schedules.card-example.v1",
+          "id": "reg-pass-through-entity-reporting.k-1-items-to-schedules.card-example.v2",
           "preset": "card-example",
-          "text": "Ben owns half of Cub Co., an S corporation, and itemizes deductions. The K-1 shows these shares:\n\n| K-1 item | Amount | Goes to |\n|---|---:|---|\n| Ordinary business income | $40,000 | Schedule E, Part II |\n| Interest income | $2,000 | Schedule B |\n| Long-term capital loss | $5,000 | Schedule D |\n| Charitable contributions | $1,500 | Schedule A |\n\nBen does not net these into one figure of $35,500. The capital loss offsets Ben's other capital gains first, and any excess is deductible only up to $3,000 this year. The gift goes on Schedule A because Ben itemizes, and it is subject to limits based on AGI.",
+          "text": "Ben owns half of Cub Co., an S corporation, and itemizes. The K-1 shows $40,000 of business income (**Schedule E, Part II**), $2,000 of interest (**Schedule B**), a $5,000 capital loss (**Schedule D**), and $1,500 of charity (**Schedule A**). Ben does not net them into $35,500, since each keeps its own tax treatment.",
           "followups": [
             "What if Ben also received a distribution?",
             "Does Ben owe self-employment tax on the $40,000?",
@@ -232,7 +232,7 @@
       ],
       "versions": {
         "reg-pass-through-entity-reporting.k-1-items-to-schedules.card-plain": 1,
-        "reg-pass-through-entity-reporting.k-1-items-to-schedules.card-example": 1,
+        "reg-pass-through-entity-reporting.k-1-items-to-schedules.card-example": 2,
         "reg-pass-through-entity-reporting.k-1-items-to-schedules.card-matters": 1
       }
     },
@@ -265,9 +265,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-pass-through-entity-reporting.k-1-items-to-forms.card-matters.v1",
+          "id": "reg-pass-through-entity-reporting.k-1-items-to-forms.card-matters.v2",
           "preset": "card-matters",
-          "text": "Skipping the form skips a test. An owner of two businesses can receive a Section 179 deduction from each, and each K-1 can look fine alone. Only Form 4562 adds them together and shows that the total is more than the owner may deduct. Taking both straight to Schedule E claims too much, and the owner repays the tax with interest.\n\nWith foreign taxes, the choice of form is worth money. A $900 credit on Form 1116 can cut the tax bill by up to $900. The same $900 deducted on Schedule A saves someone in the 24% bracket $216, and nothing at all if they do not itemize.",
+          "text": "Skip the form and you skip a test. Section 179 from two businesses can look fine on each K-1, but Form 4562 applies the owner's limit. $900 of foreign taxes credited on Form 1116 cuts tax by up to $900. Deducted on Schedule A, it saves $216 at 24%, or nothing without itemizing.",
           "followups": [
             "What information does a K-1 give for the QBI deduction?",
             "Why does netting happen on Form 4797?",
@@ -280,7 +280,7 @@
       "versions": {
         "reg-pass-through-entity-reporting.k-1-items-to-forms.card-plain": 1,
         "reg-pass-through-entity-reporting.k-1-items-to-forms.card-example": 1,
-        "reg-pass-through-entity-reporting.k-1-items-to-forms.card-matters": 1
+        "reg-pass-through-entity-reporting.k-1-items-to-forms.card-matters": 2
       }
     },
     {
@@ -312,9 +312,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-pass-through-entity-reporting.pass-through-tax-exempt-interest.card-matters.v1",
+          "id": "reg-pass-through-entity-reporting.pass-through-tax-exempt-interest.card-matters.v2",
           "preset": "card-matters",
-          "text": "The mistake stays hidden for years. An owner who gets $3,000 a year of municipal interest for ten years and never adds it to basis will have a basis $30,000 too low. On a sale, that is $30,000 of extra gain, or $4,500 of tax at 15%, on income that Congress meant to leave alone.\n\nBasis also sets how much loss the owner may deduct and how much cash can come out tax-free, so a figure that is too low can block a real deduction. And leaving the interest off the return altogether is wrong too, because it counts in working out other amounts, such as how much of Social Security benefits is taxed.",
+          "text": "The mistake hides for years. $3,000 a year for ten years, never added to basis, leaves basis $30,000 too low: $4,500 of extra tax at 15% on a sale. Low basis can also block loss deductions. Still report the interest, since it affects other computations, such as taxing Social Security.",
           "followups": [
             "How do distributions change basis?",
             "Which K-1 items are not taxed at all?",
@@ -327,7 +327,7 @@
       "versions": {
         "reg-pass-through-entity-reporting.pass-through-tax-exempt-interest.card-plain": 1,
         "reg-pass-through-entity-reporting.pass-through-tax-exempt-interest.card-example": 1,
-        "reg-pass-through-entity-reporting.pass-through-tax-exempt-interest.card-matters": 1
+        "reg-pass-through-entity-reporting.pass-through-tax-exempt-interest.card-matters": 2
       }
     },
     {
@@ -429,9 +429,9 @@
       "hash": "5fbc1a70871d",
       "answers": [
         {
-          "id": "reg-pass-through-entity-reporting.se-income-by-owner-type.card-plain.v1",
+          "id": "reg-pass-through-entity-reporting.se-income-by-owner-type.card-plain.v2",
           "preset": "card-plain",
-          "text": "Employees pay Social Security and Medicare tax through their paychecks. People who work for themselves have no paycheck, so they pay the same kind of tax on their business earnings. The question for each owner is whether the money looks like pay for work or a return on an investment.\n\nA sole proprietor and a general partner run the business, so their profit counts as earnings from work. A typical limited partner only invests, so the profit share does not count, but pay for actual services does. An S corporation's owner is treated like any other employee: wages go through payroll, and the leftover profit is not self-employment income.",
+          "text": "Self-employed people pay Social Security and Medicare tax on business earnings. A sole proprietor and a general partner run the business, so their profit counts. A limited partner counts only guaranteed payments for services. An S corporation owner who works there gets wages through payroll, and leftover profit does not count.",
           "followups": [
             "What if a limited partner helps run the business?",
             "What counts as reasonable compensation?",
@@ -466,7 +466,7 @@
         }
       ],
       "versions": {
-        "reg-pass-through-entity-reporting.se-income-by-owner-type.card-plain": 1,
+        "reg-pass-through-entity-reporting.se-income-by-owner-type.card-plain": 2,
         "reg-pass-through-entity-reporting.se-income-by-owner-type.card-example": 1,
         "reg-pass-through-entity-reporting.se-income-by-owner-type.card-matters": 1
       }
@@ -523,9 +523,9 @@
       "hash": "9f175abc609c",
       "answers": [
         {
-          "id": "reg-pass-through-entity-reporting.required-tax-years.card-plain.v1",
+          "id": "reg-pass-through-entity-reporting.required-tax-years.card-plain.v2",
           "preset": "card-plain",
-          "text": "Owners pay the tax on what the business earns, in the year the business's year ends. If the business could pick any year end, it could pick one that puts the tax off. A January year end, with owners on the calendar year, would push eleven months of profit onto the next year's returns.\n\nSo the law ties the entity's year to its owners' year. S corporation shareholders are mostly individuals on the calendar year, so the corporation uses it as well. A partnership looks to the partners who hold the majority. An elected fiscal year may push back at most three months of income, and the business makes a payment to the IRS to make up for the delay.",
+          "text": "Owners pay tax on business profit in the year the business's year ends, so a chosen year end could push tax off. So the law ties the entity's year to its owners'. S corporations use the calendar year, and partnerships follow their majority partners. An elected fiscal year allows at most three months' deferral, with a payment.",
           "followups": [
             "Which year ends give a three-month deferral or less?",
             "When do partners report a fiscal-year partnership's income?",
@@ -547,9 +547,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-pass-through-entity-reporting.required-tax-years.card-matters.v1",
+          "id": "reg-pass-through-entity-reporting.required-tax-years.card-matters.v2",
           "preset": "card-matters",
-          "text": "Deferral is worth real money to owners and costs the Treasury the same amount. With $1,200,000 of profit earned evenly over the year, a January 31 year end would move eleven months, or $1,100,000, onto calendar-year owners' next returns, every year the business lasts. The three-month cap cuts that to $300,000, and the required payment takes away the benefit of even that much.\n\nFor the owners, the year end also decides which return the income goes on. An adviser who sets up a partnership with a year end it may not use leaves every partner with K-1 income on the wrong year's return, and with returns to amend.",
+          "text": "Deferral is real money. With $1,200,000 earned evenly, a January 31 year end would push $1,100,000 to the next year's returns. A three-month cap holds that to $300,000, and the required payment offsets it. A wrong year end leaves K-1 income on the wrong returns.",
           "followups": [
             "How does the three-month limit work?",
             "Who are the majority partners?",
@@ -560,9 +560,9 @@
         }
       ],
       "versions": {
-        "reg-pass-through-entity-reporting.required-tax-years.card-plain": 1,
+        "reg-pass-through-entity-reporting.required-tax-years.card-plain": 2,
         "reg-pass-through-entity-reporting.required-tax-years.card-example": 1,
-        "reg-pass-through-entity-reporting.required-tax-years.card-matters": 1
+        "reg-pass-through-entity-reporting.required-tax-years.card-matters": 2
       }
     },
     {

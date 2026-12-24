@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00203.mcq-concept.v1",
+      "id": "MCQ-TCP-00203.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how jointly owned property is included in a decedent's gross estate, and why probate is a separate question.\n\nIn plain English, joint tenancy with right of survivorship is a way to pass property without a will: when one owner dies, the others own it all automatically. But skipping probate does not skip the estate. The law still asks how much of the property really belonged to the person who died, and for owners who are not married, it answers by looking at who paid for it.\n\nThe rules from the chapter:\n\n| Ownership | Passes | Included in the decedent's gross estate |\n|---|---|---|\n| JTWROS, spouses | To the survivor, without probate | 50% |\n| JTWROS, others | To the survivors, without probate | In proportion to the decedent's contribution to the price |\n| Tenancy in common | By will or intestacy, through probate | The decedent's share |\n\nKai and his brother are not spouses, and Kai paid the whole $200,000, so his contribution share is 100%. The amount included is 100% × $800,000 = $800,000, the land's value at death. Inherited property takes a basis equal to its value at death, so the brother's basis is $800,000. See [Forms of Ownership](/tcp/personal-financial-planning/#forms-of-ownership).",
+      "text": "With joint tenancy with right of survivorship (JTWROS), the survivor takes the property without probate. Whether it is in the decedent's gross estate is a separate question.\n\n| Ownership | Passes | Included in the decedent's gross estate |\n|---|---|---|\n| JTWROS, spouses | To the survivor, without probate | 50% |\n| JTWROS, others | To the survivors, without probate | In proportion to the decedent's contribution to the price |\n| Tenancy in common | By will or intestacy, through probate | The decedent's share |\n\nKai and the brother are not spouses, so the test is who paid. Kai paid everything, so the full value at death is in Kai's estate. The brother then takes a basis equal to that $800,000 value. See [Forms of Ownership](/tcp/personal-financial-planning/#forms-of-ownership).",
       "followups": [
         "How does tenancy by the entirety differ from JTWROS?",
         "Which form of ownership steps up both halves?",
         "Which assets avoid probate besides joint tenancy?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00203.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00203.mcq-explain-choices": 1,
-    "MCQ-TCP-00203.mcq-concept": 1,
+    "MCQ-TCP-00203.mcq-concept": 2,
     "MCQ-TCP-00203.mcq-steps": 1
   }
 }

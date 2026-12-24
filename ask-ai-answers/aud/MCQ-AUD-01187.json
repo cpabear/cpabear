@@ -3,33 +3,33 @@
   "hash": "f87f9634135f",
   "answers": [
     {
-      "id": "MCQ-AUD-01187.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01187.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the report may be shared, since the standards require no restriction. AT-C 215, as revised by SSAE 19, no longer restricts an agreed-upon procedures report automatically to the parties that agreed to the procedures. The practitioner adds an alert only when it decides one is needed, and this report has none.\n\n**The report may be used only by First Den Bank, which agreed to the procedures.** This was the rule under older standards, which restricted agreed-upon procedures reports to the parties that agreed to the procedures. The current standard does not require a restriction.\n\n**The report may be shared only after Sun Bear provides a written assertion.** The responsible party no longer has to provide a written assertion in an agreed-upon procedures engagement. And an assertion, even if one existed, would have no bearing on who may read the report.\n\n**The other bank must first sign the engagement letter and agree to the procedures.** Only the engaging party must agree to the procedures and acknowledge that they are appropriate for its purpose. Other readers decide for themselves whether the procedures meet their needs, and the report tells them so: \"users are responsible for determining whether the procedures performed are appropriate for their purposes.\"\n\n**The report may be shared, since the standards require no restriction.** This is the answer. First Den Bank agreed to the procedures as the engaging party. The second bank can read the report, see the procedures and findings, and judge for itself whether they are enough for its decision.",
+      "text": "The answer is that the report may be shared, since the standards require no restriction. Under AT-C 215, as revised by SSAE 19, an alert appears only if the practitioner decides one is needed.\n\n**The report may be used only by First Den Bank, which agreed to the procedures.** That was the older rule. The current standard does not require a restriction.\n\n**The report may be shared only after Sun Bear provides a written assertion.** No assertion is required, and it would not govern who reads the report.\n\n**The other bank must first sign the engagement letter and agree to the procedures.** Only the engaging party agrees. Other readers judge for themselves whether the procedures meet their needs.\n\n**The report may be shared, since the standards require no restriction.** This is the answer. The report has no alert.",
       "followups": [
         "When would the firm choose to add a restriction alert?",
         "What does the report say about users' responsibilities?",
         "Who is the engaging party, and who is responsible?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01187.mcq-concept.v1",
+      "id": "MCQ-AUD-01187.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests who may use an agreed-upon procedures report under the current standard. Under older standards, only the parties that agreed to the procedures could use the report, on the theory that nobody else had judged whether the procedures fit their needs. SSAE 19 changed AT-C 215 to put that judgment on each reader instead.\n\nThe rule now has three parts:\n\n- The **engaging party** (here First Den Bank) agrees to the procedures and acknowledges that they are appropriate for its intended purpose. The report says so.\n- The report states that it may not be suitable for any other purpose, and that \"users are responsible for determining whether the procedures performed are appropriate for their purposes.\"\n- The report is **not** automatically restricted. The practitioner may add an alert restricting its use, for example when the procedures were designed for one user's needs.\n\n| Question | Old rule | AT-C 215 after SSAE 19 |\n|---|---|---|\n| Who must agree to the procedures? | All specified parties | The engaging party |\n| Is use restricted? | Always, to those parties | Only if the practitioner adds an alert |\n| Who judges the procedures' fit? | The parties that agreed | Each user |\n\nFirst Den Bank's report has no restriction alert, so the bank may give a copy to the second bank, which will decide for itself whether the procedures meet its needs. See [Agreed-Upon Procedures Report](/aud/attestation-and-review-engagements/sample-accountant-reports#agreed-upon-procedures-report).",
+      "text": "Older standards limited an agreed-upon procedures report to those who agreed to the procedures. SSAE 19 changed AT-C 215:\n\n- The **engaging party** agrees to the procedures and acknowledges they fit its purpose, and the report says so.\n- The report says it may not be suitable for any other purpose, and users are responsible for judging that.\n- It is **not** automatically restricted. The practitioner may add an alert if needed.\n\nFirst Den Bank's report has no alert, so it may be shared. See [Agreed-Upon Procedures Report](/aud/attestation-and-review-engagements/sample-accountant-reports#agreed-upon-procedures-report).",
       "followups": [
         "Does the firm still need independence from Sun Bear?",
         "Is a written assertion ever required for agreed-upon procedures?",
         "Can the engaging party and responsible party be the same?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01187.mcq-explain-choices": 1,
-    "MCQ-AUD-01187.mcq-concept": 1,
+    "MCQ-AUD-01187.mcq-explain-choices": 2,
+    "MCQ-AUD-01187.mcq-concept": 2,
     "MCQ-AUD-01187.mcq-remember": 1
   }
 }

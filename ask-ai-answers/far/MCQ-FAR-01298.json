@@ -3,16 +3,16 @@
   "hash": "eec424fd183b",
   "answers": [
     {
-      "id": "MCQ-FAR-01298.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-01298.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is cumulative losses in recent years. A valuation allowance is needed when it is more likely than not that some of a deferred tax asset will not be realized, and recent cumulative losses are strong negative evidence because they are objectively verifiable.\n\n**Taxable temporary differences reversing in the same years.** Existing taxable temporary differences are one of the four sources of future taxable income. As they reverse, they add to taxable income, and the deductions can be used against it. That supports realization.\n\n**A tax-planning strategy.** A strategy the company would use to keep the benefit from expiring is another of the four sources. It is positive evidence, not negative.\n\n**Taxable income in carryback years.** Where a carryback is permitted, the deductions can be carried back against income already taxed, which also supports realization. This is a third source.\n\n**Cumulative pretax losses in recent years.** This is the answer. A record of recent losses suggests the company may not earn enough taxable income to use its deductions. Because it is a fact rather than a forecast, it is hard to overcome with projections of future profits.\n\n| Positive: sources of taxable income | Negative evidence |\n|---|---|\n| Reversals of existing taxable temporary differences | Cumulative losses in recent years |\n| Future taxable income from operations | Losses expected in the near future |\n| Taxable income in carryback years | Carryforwards that have expired unused |\n| Tax-planning strategies | Uncertainties that could hurt future profits |",
+      "text": "The answer is \"Cumulative pretax losses in recent years.\" They are objective evidence that the company may not have enough taxable income to use the asset.\n\n**Taxable temporary differences reversing in the same years.** Their reversal adds taxable income that the deductions can offset, which supports realization.\n\n**A tax-planning strategy.** A strategy to keep the benefit from expiring is a source of taxable income, so it is positive evidence.\n\n**Taxable income in carryback years.** Deductions can be carried back against it, which supports realization.\n\n**Cumulative pretax losses in recent years.** This is the answer. Such losses are hard to overcome with profit forecasts.",
       "followups": [
         "How is a valuation allowance recorded in a journal entry?",
         "What happens when the evidence improves in a later year?",
         "Does an NOL carryforward need a valuation allowance assessment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-01298.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01298.mcq-explain-choices": 1,
+    "MCQ-FAR-01298.mcq-explain-choices": 2,
     "MCQ-FAR-01298.mcq-concept": 1,
     "MCQ-FAR-01298.mcq-remember": 1
   }

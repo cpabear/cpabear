@@ -3,33 +3,33 @@
   "hash": "30d892cf8eb8",
   "answers": [
     {
-      "id": "MCQ-AUD-00012.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00012.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a client whose financial statements a network firm audits for general use. Each network firm must be independent of the financial statement audit and review clients of the other network firms when the use of the audit or review report is not restricted.\n\n**A client whose financial statements a network firm audits for general use.** This is the answer. Honeycomb belongs to a network, since its firms share a brand name and common quality management policies. The client is a financial statement audit client of another network firm, and a general-use report is not restricted. Both parts of the test are met.\n\n**A client for which a network firm only prepares tax returns.** Tax preparation is not an attest service, so this client is not an attest client of the network at all, and the network independence requirement does not reach it.\n\n**A client whose debt covenant compliance a network firm examines.** This is an attest client, but not a financial statement audit or review client. For other attest clients of network firms, Honeycomb considers any threats it knows or has reason to believe the network firm's interests and relationships create, but it is not required to be independent.\n\n**A client whose financial statements a network firm reviews for its lender's use only.** This is a review client, but the report's use is restricted to the lender, so the requirement does not apply. Again, Honeycomb only considers threats it knows or has reason to believe exist.\n\nThe restricted review shows why both parts of the test matter: the right kind of engagement is not enough if the report's use is restricted.",
+      "text": "The answer is a client whose financial statements a network firm audits for general use. A firm must be independent of other network firms' financial statement audit and review clients when the report's use is not restricted.\n\n**A client whose financial statements a network firm audits for general use.** This is the answer. It is an audit client, and the report is unrestricted.\n\n**A client for which a network firm only prepares tax returns.** Tax preparation is not an attest service, so the requirement does not reach this client.\n\n**A client whose debt covenant compliance a network firm examines.** This is attest work, but not a financial statement audit or review. The firm only considers threats it knows or has reason to believe exist.\n\n**A client whose financial statements a network firm reviews for its lender's use only.** The report is restricted, so independence is not required. Again, the firm only considers such threats.",
       "followups": [
         "Which shared characteristics make firms a network?",
         "Would a network firm's general-use review client be covered too?",
         "What if the network firm's audit report were restricted?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00012.mcq-concept.v1",
+      "id": "MCQ-AUD-00012.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how far independence reaches beyond the firm itself, through a network.\n\nMany firms belong to a **network**, an association of firms that cooperate and share one or more characteristics, such as a common brand name, common control, shared profits or costs, a common business strategy, a significant part of their professional resources, or common quality policies and procedures. Independence then partly follows the network:\n\n| Client of another network firm | What Honeycomb must do |\n|---|---|\n| Financial statement audit or review client, report not restricted | Be independent |\n| Any other attest client, including an audit or review with a restricted report | Consider any threats it knows or has reason to believe the network firms' interests and relationships create |\n| Client that receives no attest services | Nothing under this requirement |\n\nApplied here, Honeycomb is in a network because the firms share a brand name and common quality management policies. The general-use audit client meets both parts of the test: the right kind of engagement and an unrestricted report. The covenant compliance examination is attest work but not a financial statement audit or review, and the lender-only review has a restricted report, so both fall in the \"consider threats\" row. The tax-only client is not an attest client. So Honeycomb must be independent of the general-use audit client. See [Who Must Be Independent](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#who-must-be-independent).",
+      "text": "A **network** is an association of firms that cooperate and share something such as a brand name, control, profits or costs, business strategy, significant professional resources, or quality policies.\n\n| Client of another network firm | What Honeycomb must do |\n|---|---|\n| Financial statement audit or review client, report not restricted | Be independent |\n| Any other attest client, including an audit or review with a restricted report | Consider any threats it knows or has reason to believe the network firms' interests and relationships create |\n| Client that receives no attest services | Nothing under this requirement |\n\nHoneycomb's firms share a brand and quality policies, so it is in a network. Only the general-use audit client is in the first row. See [Who Must Be Independent](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#who-must-be-independent).",
       "followups": [
         "Does sharing only a brand name create a network?",
         "What does considering known threats involve for Honeycomb?",
         "Which of Honeycomb's own clients require independence?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00012.mcq-explain-choices": 1,
-    "MCQ-AUD-00012.mcq-concept": 1,
+    "MCQ-AUD-00012.mcq-explain-choices": 2,
+    "MCQ-AUD-00012.mcq-concept": 2,
     "MCQ-AUD-00012.mcq-remember": 1
   }
 }

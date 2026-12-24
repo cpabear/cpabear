@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00775.mcq-concept.v1",
+      "id": "MCQ-AUD-00775.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the extra step ASC 450 adds for unasserted claims: claims no one has made yet, where the potential claimant has shown no awareness of them.\n\nIn plain English, an entity does not have to announce claims that no one may ever make. So before asking how likely a loss is, it asks whether anyone is likely to make the claim:\n\n1. **Is assertion probable?** If not, nothing is accrued or disclosed, however large the potential loss.\n2. **If it is, evaluate the claim like any loss contingency.** Accrue a loss that is probable and can be reasonably estimated; disclose a loss that is at least reasonably possible.\n\nApplied to Bear's list:\n\n| Matter | Assertion probable? | Loss if asserted | Treatment |\n|---|---|---|---|\n| Patent infringement | Yes | Reasonably possible | Disclose with the $400,000 estimate; no accrual |\n| Environmental fine | No (remote) | Not reached | Nothing |\n| Warranty class action | Yes | Probable, $250,000 | Accrue $250,000 |\n\nThe environmental fine shows why the order matters. Its loss would be probable if the fine were asserted, but because assertion is remote, the second question is never reached. So Bear accrues only the warranty claim, $250,000. See [Unasserted Claims and Assessments](/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#unasserted-claims-and-assessments).",
+      "text": "An unasserted claim is one no one has made yet and no potential claimant has shown awareness of. So the first question is whether assertion is probable. If not, nothing is accrued or disclosed, however large the loss.\n\nIf it is, treat it like any loss contingency: accrue a loss that is probable and reasonably estimable, and disclose one that is at least reasonably possible.\n\nSo for Bear, the patent claim is disclosed only, the remote-assertion fine gets nothing, and the warranty class action is accrued at $250,000. See [Unasserted Claims and Assessments](/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#unasserted-claims-and-assessments).",
       "followups": [
         "Why not disclose a claim that is unlikely to be asserted?",
         "How does the auditor learn about unasserted claims?",
         "What if the warranty loss could not be estimated?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00775.mcq-steps.v1",
+      "id": "MCQ-AUD-00775.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Screen each claim for assertion.** No claimant has shown awareness, so start with the likelihood of assertion. The patent claim and the warranty class action are probable of assertion. The environmental fine is remote, so it drops out: nothing accrued, nothing disclosed.\n2. **Classify the loss on the claims that remain.** The patent claim's loss is reasonably possible: disclose, do not accrue. The warranty class action's loss is probable and estimated at $250,000: accrue.\n3. **Add the accruals.** $0 for the patent claim + $250,000 for the warranty claim = $250,000.\n4. **Note the disclosures.** Bear discloses the patent claim with its $400,000 estimate. The environmental fine gets no disclosure.\n\nBear accrues $250,000.\n\nOn the exam, read the columns in order. \"Probable\" in the loss column means nothing for an unasserted claim until the assertion column says probable too.",
+      "text": "1. **Screen for assertion.** Assertion is probable for the patent and warranty claims but remote for the environmental fine, so the fine drops out.\n2. **Classify the remaining losses.** The patent loss is reasonably possible: disclose its $400,000 estimate. The warranty loss is probable at $250,000: accrue.\n3. **Total the accrual.** Only the warranty claim counts: **$250,000**.\n\nIn the table, \"probable\" in the loss column matters only if assertion is probable too.",
       "followups": [
         "What if the patent claim's loss became probable?",
         "Would a reasonably possible assertion change the fine's treatment?",
         "How does Polar's heater recall example compare?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00775.mcq-explain-choices": 1,
-    "MCQ-AUD-00775.mcq-concept": 1,
-    "MCQ-AUD-00775.mcq-steps": 1
+    "MCQ-AUD-00775.mcq-concept": 2,
+    "MCQ-AUD-00775.mcq-steps": 2
   }
 }

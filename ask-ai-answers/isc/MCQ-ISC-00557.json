@@ -3,33 +3,33 @@
   "hash": "32caa09a28f6",
   "answers": [
     {
-      "id": "MCQ-ISC-00557.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00557.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is skip Grizzly's files and delete the other 40 clients' files. A legal hold overrides the retention schedule, but only for the records relevant to the matter.\n\n**Skip Grizzly's files and delete the other 40 clients' files.** This is the answer. Grizzly has threatened to sue, so litigation is reasonably expected, and counsel has placed a hold on its files. They must be preserved until counsel releases the hold, even though they are past their 90 days. The hold does not reach the other 40 clients, whose files are deleted on schedule, as the retention schedule and criterion C1.2 require.\n\n**Skip all 41 clients' files until the Grizzly matter ends.** A hold covers only the records relevant to the matter, not everything the entity keeps. Keeping the other 40 clients' files past their retention period breaks the schedule and adds the cost and risk of keeping data too long, for no legal reason.\n\n**Delete all 41 clients' files, as the retention schedule requires.** A legal hold overrides the schedule. Deleting Grizzly's files while the hold is in place is spoliation of evidence, which can bring court sanctions and badly damage Polar's case.\n\n**Delete Grizzly's files after keeping an anonymized copy of them.** Anonymizing strips out the details the hold exists to preserve, so it destroys the evidence as surely as deletion does.\n\nIn practice, the deletion job should exclude the files listed in Polar's legal hold register and run as usual for everything else.",
+      "text": "The answer is Skip Grizzly's files and delete the other 40 clients' files. A legal hold overrides the retention schedule, but only for records relevant to the matter.\n\n**Skip Grizzly's files and delete the other 40 clients' files.** This is the answer. Grizzly has threatened to sue and counsel has placed a hold, so its files must be kept. The hold does not reach the other 40.\n\n**Skip all 41 clients' files until the Grizzly matter ends.** Holding unrelated files breaks the schedule and adds the cost and risk of keeping data too long.\n\n**Delete all 41 clients' files, as the retention schedule requires.** Deleting held files is spoliation of evidence, which can bring court sanctions.\n\n**Delete Grizzly's files after keeping an anonymized copy of them.** Anonymizing strips out details the hold exists to preserve, so evidence is destroyed.",
       "followups": [
         "Does a threatened suit trigger a hold, or only a filed one?",
         "Who releases a legal hold, and what happens then?",
         "Would held files be a C1.2 deviation in a SOC 2® examination?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00557.mcq-concept.v1",
+      "id": "MCQ-ISC-00557.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a legal hold interacts with a retention schedule.\n\nA **retention schedule** sets how long each class of data is kept, long enough to meet legal, regulatory, contractual, and business needs, and no longer, and then calls for its destruction. One thing overrides it: a **legal hold**, also called a litigation hold. When an entity is sued, reasonably expects to be, or faces a government investigation, it must preserve the records that may be relevant, even if the schedule calls for destroying them. Destroying them anyway is **spoliation** of evidence, which can bring court sanctions.\n\nA hold has a defined life:\n\n1. Legal counsel issues it, describing the matter, the records it covers, and the people who hold them.\n2. IT exempts those records from automated deletion, and the hold is logged in a register.\n3. When the matter ends, counsel releases the hold, and the records go back on the normal schedule.\n\nJust as important, a hold covers only the records relevant to the matter. Holding everything would defeat the schedule and add the risks of keeping data too long.\n\nFor Polar, Grizzly's threat to sue makes litigation reasonably expected, so Grizzly's files are held. The other 40 clients' files have nothing to do with Grizzly's dispute and are past their 90 days, so they are deleted as usual. The next deletion job should skip Grizzly's files and delete the other 40 clients' files. See [Legal Holds](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#legal-holds).",
+      "text": "A **retention schedule** sets how long each class of data is kept before destruction. A **legal hold** overrides it. When an entity is sued, reasonably expects to be, or faces a government investigation, it must preserve relevant records. Destroying them is **spoliation**.\n\nCounsel issues the hold, IT exempts those records from automated deletion, and counsel releases it when the matter ends. A hold covers only relevant records.\n\nGrizzly's threat makes litigation reasonably expected, so its files are kept. The other 40 clients' files are unrelated and past 90 days, so the job deletes them.\n\nSee [Legal Holds](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#legal-holds).",
       "followups": [
         "Does the GDPR's right to erasure override a legal hold?",
         "What does the legal hold register record?",
         "Would a government investigation also trigger a hold?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00557.mcq-explain-choices": 1,
-    "MCQ-ISC-00557.mcq-concept": 1,
+    "MCQ-ISC-00557.mcq-explain-choices": 2,
+    "MCQ-ISC-00557.mcq-concept": 2,
     "MCQ-ISC-00557.mcq-remember": 1
   }
 }

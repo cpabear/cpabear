@@ -3,33 +3,33 @@
   "hash": "74a44308ebd8",
   "answers": [
     {
-      "id": "MCQ-ISC-00663.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00663.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the list is part of the description, which the opinion on the description covers. Polar's description refers to Section IV for its controls, so the controls listed there are part of what management presents and the service auditor reports on.\n\n**As part of the description, which the opinion on the description covers.** This is the answer. No format is prescribed for a description, and controls are often listed once, in a table in Section IV beside the service auditor's tests, so they are not repeated. When the description refers to that table, the controls in it belong to the description: management is responsible for them, and the service auditor evaluates them against the description criteria.\n\n**As the service auditor's information, since it appears beside the tests.** The tests and their results in the same table are the service auditor's, but the controls are management's. Sharing a table does not change who is responsible for each column.\n\n**As other information that the service auditor reads but does not opine on.** Other information is management's information outside the description, such as responses to exceptions, presented in a separate section. Controls that the description itself points to are inside it, not outside.\n\n**As part of management's assertion, since management prepared the list.** Management did prepare the list, but that makes it part of management's description, not its assertion. The assertion is a separate statement about the description and the controls. The controls themselves are presented in the description.",
+      "text": "The answer is that the list is part of the description, which the opinion on the description covers. Polar's description refers to Section IV for its controls, so those controls are part of what management presents.\n\n**As part of the description, which the opinion on the description covers.** This is the answer. No format is prescribed, and listing controls once beside the tests avoids repeating them.\n\n**As the service auditor's information, since it appears beside the tests.** The tests and results are the service auditor's, but the controls are management's.\n\n**As other information that the service auditor reads but does not opine on.** Other information, such as responses to exceptions, sits outside the description. Controls the description points to are inside it.\n\n**As part of management's assertion, since management prepared the list.** The assertion is a separate statement about the description and controls. Preparing the list makes it part of the description, not the assertion.",
       "followups": [
         "Why do reports put controls in Section IV at all?",
         "Are the test results covered by the description opinion?",
         "What does management's assertion actually say?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00663.mcq-concept.v1",
+      "id": "MCQ-ISC-00663.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests where the boundary of the description lies when controls are presented outside Section III.\n\nThe idea: the description is usually Section III of the report, but its contents are defined by what management presents, not by a page range. Reports often save space by listing the controls once, in a Section IV table where each criterion appears with the service organization's related control and the service auditor's tests and results. Section III then says the controls are listed there. That reference pulls the controls into the description.\n\n| Part of the Section IV table | Whose it is | What covers it |\n|---|---|---|\n| The criterion and Polar's related control | Management's, as part of the description | The opinion on the description, and the opinions on the controls |\n| The service auditor's tests and results | The service auditor's | Not part of the description |\n\nSo the rule is: when the description refers to a table of controls in Section IV, that table's controls are part of the description. Management is responsible for them, and the service auditor compares them with the description criteria, just as it would if they were written out in Section III.\n\nFor Polar, the sentence \"the controls that address each applicable criterion are listed in Section IV\" makes those controls part of the description, so the opinion on the description covers them. See [Common Sections of a Description](/isc/soc-engagements/the-system-description#common-sections-of-a-description).",
+      "text": "A description is defined by what management presents, not by a page range. It is usually Section III, but reports often list the controls once, in a Section IV table beside the tests. A reference from Section III pulls those controls into the description.\n\n| Part of the Section IV table | Whose it is |\n|---|---|\n| The criterion and Polar's related control | Management's, as part of the description |\n| The service auditor's tests and results | The service auditor's, not part of the description |\n\nManagement is responsible for the listed controls. The service auditor compares them with the description criteria as if they were written out in Section III.\n\nSee [Common Sections of a Description](/isc/soc-engagements/the-system-description#common-sections-of-a-description).",
       "followups": [
         "What usually appears in each section of a SOC report?",
         "What happens if a listed control was never implemented?",
         "How much detail must each control's description give?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00663.mcq-explain-choices": 1,
-    "MCQ-ISC-00663.mcq-concept": 1,
+    "MCQ-ISC-00663.mcq-explain-choices": 2,
+    "MCQ-ISC-00663.mcq-concept": 2,
     "MCQ-ISC-00663.mcq-remember": 1
   }
 }

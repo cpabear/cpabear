@@ -3,28 +3,28 @@
   "hash": "69016a75e922",
   "answers": [
     {
-      "id": "MCQ-BAR-00367.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00367.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $51,200. Sales per day are $21,900,000 ÷ 365 = $60,000, and cost of goods sold per day is $14,600,000 ÷ 365 = $40,000. Faster collection frees 6 × $60,000 = $360,000, holding less inventory frees 12 × $40,000 = $480,000, and paying 5 days sooner uses 5 × $40,000 = $200,000. The net $640,000 freed saves $640,000 × 8% = $51,200 of interest a year.\n\n**$41,600.** This converts the net 13-day cut in the cycle (6 + 12 - 5) at cost of goods sold per day: 13 × $40,000 = $520,000, and $520,000 × 8% = $41,600. The 6 days of faster collection are days of sales, worth $60,000 each.\n\n**$51,200.** This is the answer, converting each lever at its own daily rate and subtracting the one that moves the wrong way.\n\n**$62,400.** This converts the net 13 days at sales per day: 13 × $60,000 = $780,000, and $780,000 × 8% = $62,400. Inventory and payables are carried at cost, so their days are worth $40,000 each.\n\n**$83,200.** This treats paying suppliers sooner as freeing cash: ($360,000 + $480,000 + $200,000) × 8% = $1,040,000 × 8% = $83,200. Paying 5 days sooner shrinks payables by $200,000, so Kodiak finances that much more itself, and it subtracts from the cash freed.\n\nKodiak borrows on its bank line, so the cash freed is worth the 8% interest it saves.",
+      "text": "The answer is $51,200. A day of sales is $21,900,000 ÷ 365 = $60,000. A day of cost of goods sold is $14,600,000 ÷ 365 = $40,000. Collecting 6 days faster frees $360,000, and holding 12 fewer days of inventory frees $480,000. Paying 5 days sooner uses $200,000. The net freed is $360,000 + $480,000 - $200,000 = $640,000, which saves 8% interest.\n\n**$41,600.** This prices the net cut of 13 days (6 + 12 - 5) at $40,000 a day. Collection days are days of sales, worth $60,000 each.\n\n**$51,200.** This is the answer: $640,000 × 8% = $51,200 of interest saved a year.\n\n**$62,400.** This prices all 13 days at sales per day. Inventory and payables are carried at cost, so their days are worth $40,000.\n\n**$83,200.** This adds the $200,000 as cash freed. Paying suppliers sooner shrinks payables, so it must be subtracted.",
       "followups": [
         "What if the supplier kept its current terms?",
         "Why is freed cash worth the borrowing rate here?",
         "By how many days does Kodiak's cycle shorten?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00367.mcq-concept.v1",
+      "id": "MCQ-BAR-00367.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how to turn changes in the cash conversion cycle into dollars, and then into interest.\n\nThe idea: each days figure ties up a balance. Collecting faster shrinks receivables and holding less inventory shrinks inventory, so both put cash back in Kodiak's hands. Paying suppliers sooner does the opposite: payables shrink, so Kodiak finances more of its inventory itself.\n\nThe rule has two parts. First, convert each lever at its own daily amount: a day of DSO at sales per day, because receivables are carried at selling price, and a day of DIO or DPO at cost of goods sold per day, because inventory and payables are carried at cost. Second, value the net cash at what it would earn or save, here the 8% Kodiak pays on its bank line.\n\n| Lever | Days | Value of one day | Cash freed (used) |\n|---|---:|---:|---:|\n| Collect faster (DSO) | 6 | $60,000 | $360,000 |\n| Hold less inventory (DIO) | 12 | 40,000 | 480,000 |\n| Pay suppliers sooner (DPO) | (5) | 40,000 | (200,000) |\n| Total | 13 | | $640,000 |\n\nInterest saved: $640,000 × 8% = $51,200 a year.\n\nThe cycle shortens by a net 13 days, but converting those 13 days at either daily amount gives the wrong dollars, because the days are not all worth the same. Lever by lever, with the wrong-way lever subtracted, gives $51,200. See [What Each Day Is Worth](/bar/business-analysis-prospective/working-capital-management#what-each-day-is-worth).",
+      "text": "Each days figure ties up a balance. Faster collection and less inventory free cash. Paying suppliers sooner shrinks payables, so it uses cash.\n\nValue a day of DSO at sales per day, and a day of DIO or DPO at cost of goods sold per day. Then multiply the net cash by what it saves, here the 8% bank rate.\n\nBecause the days are worth different amounts, you cannot price the net 13 days (6 + 12 - 5) at one rate. See [What Each Day Is Worth](/bar/business-analysis-prospective/working-capital-management#what-each-day-is-worth).",
       "followups": [
         "How would this change if Kodiak had no borrowing to repay?",
         "What does each lever usually cost to pull?",
         "Why are inventory days worth less than receivable days?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00367.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-00367.mcq-explain-choices": 1,
-    "MCQ-BAR-00367.mcq-concept": 1,
+    "MCQ-BAR-00367.mcq-explain-choices": 2,
+    "MCQ-BAR-00367.mcq-concept": 2,
     "MCQ-BAR-00367.mcq-steps": 1
   }
 }

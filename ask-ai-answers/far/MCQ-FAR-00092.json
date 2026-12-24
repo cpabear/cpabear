@@ -3,33 +3,33 @@
   "hash": "a941dd873a15",
   "answers": [
     {
-      "id": "MCQ-FAR-00092.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00092.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Noncurrent; current.\" Debt that is callable at the balance sheet date because of a covenant violation is current unless the lender has waived its right to demand repayment for more than one year from the balance sheet date. A waiver obtained after year-end but before the statements are issued counts.\n\n**Noncurrent; current.** This is the answer. The actual waiver runs to April 1, Year 4, 15 months after December 31, Year 2, so the lender cannot demand repayment within the next year and the note stays noncurrent. A waiver to October 1, Year 3, would run only 9 months past the balance sheet date, leaving the lender free to demand repayment within the year, so the note would be current.\n\n**Current; current.** This treats any covenant violation at the balance sheet date as making the debt current. A waiver obtained before the statements are issued keeps the debt noncurrent if it covers more than one year from the balance sheet date, and Polar's actual waiver does.\n\n**Noncurrent; noncurrent.** This accepts any waiver, or looks only at the note's Year 6 due date. The waiver must cover more than one year from the balance sheet date, and October 1, Year 3, is only 9 months away.\n\n**Current; noncurrent.** This reverses the test. The longer waiver is the one that removes the lender's right to demand repayment within the next year.\n\nTwo facts close off other routes. The waiver came on February 10, Year 3, before Polar issued its statements, which is why it counts. And with no grace period in the agreement, a probable cure within a grace period cannot keep the note noncurrent, so the waiver alone decides it.",
+      "text": "The answer is \"Noncurrent; current.\" Debt that is callable because of a covenant violation is current, unless the lender waives its right to demand repayment for more than one year from the balance sheet date.\n\n**Noncurrent; current.** This is the answer. A waiver to April 1, Year 4, runs 15 months past year-end. One to October 1, Year 3, covers only 9.\n\n**Current; current.** This treats any violation as final. A long enough waiver obtained before the statements are issued still counts.\n\n**Noncurrent; noncurrent.** This accepts any waiver. Nine months is not more than one year.\n\n**Current; noncurrent.** This has the test backward. The longer waiver is the one that protects Polar.",
       "followups": [
         "What if the waiver came after the statements were issued?",
         "How would a grace period change the classification?",
         "How is short-term debt expected to be refinanced classified?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00092.mcq-concept.v1",
+      "id": "MCQ-FAR-00092.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a debt covenant violation affects classification.\n\nCovenants set measurable tests in a loan agreement, such as a minimum current ratio. When a borrower breaks one, the lender often gains the right to demand repayment now. Classification turns on the lender's rights, so debt the lender can call within the next year is a current liability, whatever its stated due date.\n\nThe rule: long-term debt that is callable at the balance sheet date because of a covenant violation is **current**, unless either:\n\n1. The lender waives (or loses) its right to demand repayment for **more than one year** from the balance sheet date, or\n2. The agreement gives a grace period, and it is probable the violation will be cured within it.\n\nA waiver obtained after year-end but before the statements are issued counts.\n\nPolar's agreement has no grace period, so the waiver decides the question:\n\n| Waiver runs to | Time past December 31, Year 2 | Classification |\n|---|---|---|\n| April 1, Year 4 (actual) | 15 months | Noncurrent |\n| October 1, Year 3 (alternative) | 9 months | Current |\n\nSo the answer is \"Noncurrent; current.\" The note's Year 6 due date does not matter once the violation makes it callable; what matters is whether the lender can demand repayment within the year. See [Current Liabilities](/far/financial-statement-presentation/balance-sheet#current-liabilities).",
+      "text": "When a borrower breaks a loan covenant, the lender often may demand repayment. Classification turns on that right, not the stated due date.\n\nDebt callable at the balance sheet date is **current** unless:\n\n1. the lender waives or loses the right for **more than one year** from the balance sheet date, or\n2. a grace period exists and cure within it is probable.\n\nA waiver obtained before the statements are issued counts. Polar has no grace period, so the waiver length decides. See [Current Liabilities](/far/financial-statement-presentation/balance-sheet#current-liabilities).",
       "followups": [
         "How does a covenant differ from a subjective acceleration clause?",
         "Why does a covenant violation matter to working capital?",
         "What if the lender waived the right for exactly 12 months?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-00092.mcq-explain-choices": 1,
-    "MCQ-FAR-00092.mcq-concept": 1,
+    "MCQ-FAR-00092.mcq-explain-choices": 2,
+    "MCQ-FAR-00092.mcq-concept": 2,
     "MCQ-FAR-00092.mcq-remember": 1
   }
 }

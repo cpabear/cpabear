@@ -3,33 +3,33 @@
   "hash": "79a5dee50a8b",
   "answers": [
     {
-      "id": "MCQ-TCP-00577.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00577.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is January 1, 2027. Shareholders owning more than 50% of the shares consented, and a revocation made by the 15th day of the third month of the tax year takes effect on the first day of that year.\n\n**January 1, 2027.** This is the answer. Alex and Dana own 400 + 200 = 600 of the 1,000 shares, or 60%, which is more than half. Grizzly is a calendar-year corporation, so the 15th day of the third month is March 15, 2027. The revocation was filed March 10, before that deadline, and it names no other date, so it is effective for all of 2027. Grizzly is a C corporation for the whole year, with no split year.\n\n**March 10, 2027.** This treats the revocation like an event that disqualifies the corporation, such as a sale of stock to an ineligible shareholder, which ends the election on the day it happens. A voluntary revocation with no date specified takes effect at the start of a tax year, never on the filing date.\n\n**January 1, 2028.** This is the result for a revocation filed after the 15th day of the third month, which takes effect on the first day of the next tax year. Grizzly filed on March 10, five days before the deadline.\n\n**None, because Sam did not consent.** This confuses revoking an election with making one. Making an S election needs the consent of every shareholder. Revoking it needs only shareholders owning more than 50% of the shares, so Sam's 40% cannot block it.\n\nOnce the revocation takes effect, Grizzly generally cannot elect S status again for 5 years without IRS consent.",
+      "text": "The answer is January 1, 2027. Holders of more than 50% of the shares consented, and a revocation filed by the 15th day of the third month is effective from the start of that year.\n\n**January 1, 2027.** This is the answer. Alex and Dana hold 400 + 200 = 600 of 1,000 shares, or 60%. Grizzly filed on March 10, before the March 15 deadline, and named no other date.\n\n**March 10, 2027.** An immediate ending applies to a disqualifying event, not to a voluntary revocation with no date.\n\n**January 1, 2028.** This applies to a revocation filed after March 15.\n\n**None, because Sam did not consent.** Every shareholder must consent to make an election, but only more than 50% of the shares to revoke it.",
       "followups": [
         "What if Grizzly had filed the revocation on March 20?",
         "Could the revocation have named July 1, 2027?",
         "What if Alex alone had consented?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00577.mcq-concept.v1",
+      "id": "MCQ-TCP-00577.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a voluntary revocation of an S election works: who must agree and when it takes effect.\n\nIn plain English, the owners can end an S election on purpose, but they need a real majority, and the law prefers clean tax years. A revocation filed early in the year can reach back to January 1, so the corporation is a C corporation for the whole year with one return. A revocation filed later waits for the next year, unless it names a later date.\n\nThe rules:\n\n| Question | Rule |\n|---|---|\n| Who must consent? | Shareholders owning more than 50% of the shares |\n| Filed by the 15th day of the 3rd month | Effective the first day of that tax year |\n| Filed after that day | Effective the first day of the next tax year |\n| Specifies a later date | Effective on that date (a split year results if it falls mid-year) |\n\nCeasing to qualify works differently: a 101st shareholder, an ineligible shareholder, or a second class of stock ends the election on the day the event occurs.\n\nFor Grizzly, Alex and Dana hold 600 of 1,000 shares, 60%, so the consent test is met without Sam. The revocation was filed March 10, before the March 15 deadline for a calendar-year corporation, and names no date. It is effective January 1, 2027. See [How an Election Ends](/tcp/entity-tax-planning/tax-planning-for-s-corporations#how-an-election-ends).",
+      "text": "Owners can revoke an S election, subject to these rules:\n\n- Shareholders owning more than 50% of the shares must consent.\n- Filed by the 15th day of the third month, it is effective the first day of that tax year.\n- Filed later, it is effective the first day of the next tax year.\n- A later date may be specified, which can create a split year.\n\nLosing eligibility is different: it ends the election on the day of the event. Grizzly meets both the consent test and the deadline. See [How an Election Ends](/tcp/entity-tax-planning/tax-planning-for-s-corporations#how-an-election-ends).",
       "followups": [
         "What happens to a year split by a mid-year termination?",
         "How long before Grizzly can elect S status again?",
         "When does excess passive income end an election?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-TCP-00577.mcq-explain-choices": 1,
-    "MCQ-TCP-00577.mcq-concept": 1,
+    "MCQ-TCP-00577.mcq-explain-choices": 2,
+    "MCQ-TCP-00577.mcq-concept": 2,
     "MCQ-TCP-00577.mcq-remember": 1
   }
 }

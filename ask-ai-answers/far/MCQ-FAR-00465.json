@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00465.mcq-concept.v1",
+      "id": "MCQ-FAR-00465.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests liquidating dividends: dividends that return part of the stockholders' investment instead of distributing earnings.\n\nThe idea: retained earnings is the pool of profits the company has kept. A dividend paid out of that pool is a share of profits. Once the pool is empty, anything more the company pays is the stockholders' own capital coming back to them.\n\nThe rule: most dividends are charged to retained earnings. A dividend is **liquidating** to the extent it exceeds retained earnings, or when the board declares it as a return of capital, and the liquidating part is charged to paid-in capital, usually APIC. Because stockholders could mistake a return of capital for a share of profits, the company tells them how much of each dividend is liquidating.\n\nFor Kodiak:\n\n| Item | Amount |\n|---|---:|\n| Dividend: 300,000 outstanding shares × $1.20 | $360,000 |\n| Charged to retained earnings (all of it) | (250,000) |\n| **Liquidating dividend, charged to APIC** | **$110,000** |\n\nEither way, total stockholders' equity falls by the full $360,000, and dividends payable of $360,000 is a current liability from the declaration date. The split only decides which component of equity absorbs the dividend. See [Liquidating Dividends](/far/equity/stockholders-equity#liquidating-dividends).",
+      "text": "Retained earnings holds the profits the company kept. A dividend beyond that returns the stockholders' own capital.\n\nA dividend is **liquidating** to the extent it exceeds retained earnings, or when the board declares it a return of capital. That part is charged to paid-in capital, usually APIC, and the company tells stockholders how much it is.\n\nKodiak's $360,000 uses all $250,000 of retained earnings, leaving $110,000 for APIC. Total equity falls by $360,000 either way. See [Liquidating Dividends](/far/equity/stockholders-equity#liquidating-dividends).",
       "followups": [
         "Can a board declare a liquidating dividend with retained earnings available?",
         "How are treasury shares treated when computing dividends?",
         "What is the depletion part of a mining company's dividend?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00465.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00465.mcq-explain-choices": 1,
-    "MCQ-FAR-00465.mcq-concept": 1,
+    "MCQ-FAR-00465.mcq-concept": 2,
     "MCQ-FAR-00465.mcq-steps": 1
   }
 }

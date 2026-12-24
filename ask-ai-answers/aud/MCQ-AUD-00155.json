@@ -3,33 +3,33 @@
   "hash": "64a1905f464e",
   "answers": [
     {
-      "id": "MCQ-AUD-00155.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00155.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is policies for obtaining confirmations of independence. SQMS 1 is risk-based, so most responses grow out of each firm's own risk assessment, but a short list of specified responses is required of every firm regardless of what that assessment finds.\n\n**Requiring valuation training on teams auditing Level 3 measurements.** This is a sound response, and it matches the chapter's own example, but it answers a quality risk a particular firm identified: teams assigned to clients with complex Level 3 fair value measurements may lack valuation expertise. A firm with no such clients would have no reason for it, so it is not required of every firm.\n\n**Policies for obtaining confirmations of independence.** This is the answer. It is one of the specified responses, along with policies for identifying engagements that need an engagement quality review and policies for dealing with complaints and allegations. Every firm has them, whatever its risk assessment shows.\n\n**An engagement quality review of every audit the firm performs.** This overstates a specified response. SQMS 1 requires policies for identifying which engagements need a review: those where law or regulation requires one, and those where the firm decides a review is an appropriate response to its quality risks. A review of every audit is the PCAOB's rule for issuers under AS 1220.\n\n**An annual inspection of each engagement partner's audit files.** Inspections of completed engagements are a monitoring activity, and they are selected so that each engagement partner is inspected on a cycle, not every year. An annual inspection of every partner is not a specified response.",
+      "text": "The answer is policies for obtaining confirmations of independence. SQMS 1 is mostly risk-based, but a few specified responses are required of every firm.\n\n**Requiring valuation training on teams auditing Level 3 measurements.** This answers a risk a particular firm identified. A firm with no such clients would not need it.\n\n**Policies for obtaining confirmations of independence.** This is the answer. Every firm needs them. Policies for identifying engagements needing a quality review and for handling complaints are also specified.\n\n**An engagement quality review of every audit the firm performs.** SQMS 1 only requires policies to identify which engagements need one. Reviewing every audit is the PCAOB rule for issuers (AS 1220).\n\n**An annual inspection of each engagement partner's audit files.** Inspections run on a cycle, not yearly for every partner.",
       "followups": [
         "Why does SQMS 1 specify any responses at all?",
         "What exactly is a quality risk under SQMS 1?",
         "How would a small compilation firm's system differ?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00155.mcq-concept.v1",
+      "id": "MCQ-AUD-00155.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how SQMS 1's risk-based design works, and the one place where it stops being purely risk-based.\n\nThe old quality control standards told firms which policies to have. SQMS 1 instead has each firm manage the risks it actually faces. Through its risk assessment process, the firm:\n\n1. establishes quality objectives for each component;\n2. identifies and assesses quality risks, those with a reasonable possibility of occurring that could, alone or together, adversely affect achieving an objective; and\n3. designs and implements responses to those risks.\n\nBecause firms differ, their responses differ. A firm whose teams audit complex Level 3 measurements may require valuation training on those teams; a small compilation practice would not.\n\nSome responses, though, are **specified**: every firm must have them regardless of its risk assessment. They include policies for:\n\n- obtaining confirmations of independence;\n- identifying engagements that need an engagement quality review; and\n- dealing with complaints and allegations.\n\nApplied here, valuation training is a firm-designed response to an identified risk. A review of every audit goes beyond the specified response, which is a policy for identifying the engagements that need one; reviewing every audit is the PCAOB's rule for issuers. Inspecting every partner every year is not required either, since inspections run on a cycle. Policies for obtaining confirmations of independence are on the specified list, so they are the answer. See [A Risk-Based Approach](/aud/ethics-professional-responsibilities-and-general-principles/quality-management#a-risk-based-approach).",
+      "text": "Under SQMS 1, the firm manages its own risks: it sets quality objectives, identifies and assesses quality risks, and designs responses. So firms' responses differ.\n\nSome **specified responses** are required of every firm, whatever its risk assessment, including policies for:\n\n- obtaining confirmations of independence;\n- identifying engagements that need an engagement quality review; and\n- dealing with complaints and allegations.\n\nValuation training, by contrast, only answers a risk a particular firm has. See [A Risk-Based Approach](/aud/ethics-professional-responsibilities-and-general-principles/quality-management#a-risk-based-approach).",
       "followups": [
         "Who in the firm is responsible for independence?",
         "How do quality objectives differ from quality risks?",
         "Which engagements must a firm's review policies cover?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00155.mcq-explain-choices": 1,
-    "MCQ-AUD-00155.mcq-concept": 1,
+    "MCQ-AUD-00155.mcq-explain-choices": 2,
+    "MCQ-AUD-00155.mcq-concept": 2,
     "MCQ-AUD-00155.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "44b31ec577fa",
   "answers": [
     {
-      "id": "MCQ-REG-00443.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00443.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the IRS may collect the full $7,200 from Kim. Spouses who file a joint return are jointly and severally liable for the tax on it, including a deficiency assessed later, so the IRS may collect all of it from either one.\n\n**The IRS may collect the full $7,200 from Kim.** This is the answer. Joint and several liability means each spouse is liable for the entire tax. The IRS may collect from Kim, from Lee, or from both until the $7,200 is paid. The relief the chapter describes, innocent spouse relief, is for a spouse who did not know about the understatement, and Kim knew.\n\n**Kim owes $3,600, half of the deficiency.** Splitting the deficiency, $7,200 ÷ 2 = $3,600, ignores joint and several liability. Each spouse is liable for the entire tax, not a share of it.\n\n**Kim owes nothing, because the unreported income was Lee's.** Liability on a joint return does not follow the income. Innocent spouse relief under §6015 can protect a spouse who did not know about an understatement, but Kim knew Lee had earned the $30,000 of consulting income, so it does not help her.\n\n**Kim owes nothing, because the divorce decree assigns the tax to Lee.** A divorce decree binds the former spouses, not the IRS. Kim may be able to recover from Lee under the decree, but the IRS can still collect from her.\n\nThe later divorce, the 2028 assessment, and the fact that Kim reported her own wages correctly do not change who is liable for the tax on the 2026 joint return.",
+      "text": "The answer is that the IRS may collect the full $7,200 from Kim. Spouses filing jointly are jointly and severally liable: each owes the whole tax, including later deficiencies.\n\n**The IRS may collect the full $7,200 from Kim.** This is the answer. The IRS may collect from either spouse or both. Innocent spouse relief is only for a spouse who did not know, and Kim knew.\n\n**Kim owes $3,600, half of the deficiency.** Each spouse owes all of it, not a share.\n\n**Kim owes nothing, because the unreported income was Lee's.** Liability on a joint return does not follow the income.\n\n**Kim owes nothing, because the divorce decree assigns the tax to Lee.** A decree binds the former spouses, not the IRS. Kim may be able to recover from Lee, but the IRS can still collect from her.",
       "followups": [
         "What if Kim had not known about the income?",
         "Can Kim recover the $7,200 from Lee?",
         "Would separate returns have protected Kim?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00443.mcq-concept.v1",
+      "id": "MCQ-REG-00443.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests joint and several liability on a joint return, and why neither the source of the income nor a divorce decree changes it.\n\nIn plain English, by signing a joint return each spouse takes on the whole tax for the year, not just the tax on his or her own income. That includes tax the IRS assesses years later on income one spouse left out.\n\nThe rule: both spouses are jointly and severally liable for the tax on a joint return, so the IRS can collect the entire tax from either one. A spouse who did not know about an understatement may qualify for innocent spouse relief under §6015.\n\n| Kim's argument | Why it fails |\n|---|---|\n| The income was Lee's | Liability on a joint return does not follow the income |\n| She should owe only half | Each spouse is liable for the whole tax, not a share |\n| The decree makes Lee responsible | A divorce decree binds the former spouses, not the IRS |\n| Innocent spouse relief | It protects a spouse who did not know, and Kim knew |\n\nSo the IRS may collect the full $7,200 from Kim. The decree still has value to her: if she pays, she may be able to recover from Lee under it. Joint liability is also one of the reasons the chapter gives for married filing separately, which lets a spouse avoid liability for the other's tax. See [1. Married Filing Jointly (MFJ)](/reg/taxation-of-individuals/filing-status#1-married-filing-jointly-mfj).",
+      "text": "Signing a joint return makes each spouse liable for the whole tax for the year, not just the tax on their own income. That is joint and several liability. It covers tax the IRS assesses years later.\n\nA spouse who did not know about an understatement may get innocent spouse relief under §6015. Kim knew about Lee's $30,000, so it does not help her.\n\nA divorce decree cannot bind the IRS, though Kim may recover from Lee under it. Married filing separately avoids this shared liability. See [1. Married Filing Jointly (MFJ)](/reg/taxation-of-individuals/filing-status#1-married-filing-jointly-mfj).",
       "followups": [
         "Could Kim and Lee switch to separate returns now?",
         "Who can qualify for innocent spouse relief?",
         "When else does filing separately make sense?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00443.mcq-explain-choices": 1,
-    "MCQ-REG-00443.mcq-concept": 1,
+    "MCQ-REG-00443.mcq-explain-choices": 2,
+    "MCQ-REG-00443.mcq-concept": 2,
     "MCQ-REG-00443.mcq-remember": 1
   }
 }

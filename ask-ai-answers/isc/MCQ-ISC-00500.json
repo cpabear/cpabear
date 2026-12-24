@@ -3,33 +3,33 @@
   "hash": "4ca1bbebcd53",
   "answers": [
     {
-      "id": "MCQ-ISC-00500.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00500.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is preventive; the program is blocked. Allowlisting denies everything not explicitly approved, so an unapproved program never starts, and a control that stops an event before it happens is preventive.\n\n**Detective; the program runs and IT is alerted.** This describes monitoring, which finds unapproved software after it has run. Allowlisting decides before a program starts whether it may run at all, so both the classification and the outcome are wrong.\n\n**Detective; the program is blocked.** The outcome is right, but the classification is not. Blocking a program before it runs stops the event from happening, which makes the control preventive. A detective control discovers an event during or after it.\n\n**Preventive; the program is blocked.** This is the answer. An allowlist permits only explicitly approved items and blocks everything else by default. The program is not on the approved list, so it does not run, and because the control acts before anything happens, it is preventive, like a firewall or an access control list.\n\n**Preventive; the program runs until it is flagged as malicious.** The classification is right, but the outcome describes a denylist, which lets everything run that is not known to be bad. Allowlisting blocks anything not on the list by default, whether or not anyone has flagged it.\n\nThe question pairs a classification with an outcome, and each wrong choice gets at least one half wrong. Both halves follow from the same fact: allowlisting denies by default, before the program starts.",
+      "text": "The answer is preventive; the program is blocked. Allowlisting denies anything not approved before it can start.\n\n**Detective; the program runs and IT is alerted.** This describes monitoring, which finds software after it has run. Allowlisting decides beforehand.\n\n**Detective; the program is blocked.** The outcome is right, but blocking a program before it runs is preventive. Detective controls discover events during or after them.\n\n**Preventive; the program is blocked.** This is the answer. Only approved items are permitted, so the program never runs. Acting before anything happens makes it preventive.\n\n**Preventive; the program runs until it is flagged as malicious.** That outcome describes a denylist, which lets everything run unless it is known to be bad.",
       "followups": [
         "Why can allowlisting stop malware no one has seen?",
         "Is denylisting also a preventive control?",
         "How is allowlisting like a firewall's default deny?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00500.mcq-concept.v1",
+      "id": "MCQ-ISC-00500.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question combines two ideas from the chapter: how allowlisting works, and how controls are classified by timing.\n\n**Allowlisting** (whitelisting) permits only explicitly approved items, such as applications, IP addresses, or email senders, and denies everything else. Its opposite is a **denylist** (blacklist), which blocks known-bad items and lets everything else through. The difference is the default, and it decides what happens to something new:\n\n| Approach | Default for an item not on the list | New, unknown program |\n|---|---|---|\n| Allowlist | Denied | Blocked |\n| Denylist | Allowed | Runs until identified as bad |\n\n**Timing** classifies a control by when it acts: preventive controls stop an event from happening, detective controls discover that it is happening or has happened, and corrective controls limit the damage afterward.\n\nPut the two together. Application allowlisting checks a program against the approved list before it starts. An unapproved program never runs, so the event, unapproved software running on a workstation, never happens. That makes allowlisting a preventive control, in the same family as firewalls and access control lists, which the chapter's control table also classifies as preventive.\n\nSo when a Grizzly employee tries to run a program that is not on the approved list, the program is blocked, and the control is preventive. Monitoring that alerts after the fact would be detective, and letting programs run until flagged is how a denylist behaves. See [Least Privilege, Zero Trust, Allowlisting, and Need to Know](/isc/security/mitigation#least-privilege-zero-trust-allowlisting-and-need-to-know).",
+      "text": "**Allowlisting** permits only approved items and denies everything else. A **denylist** blocks known-bad items and allows everything else. The difference shows with something new:\n\n| Approach | Default for an item not on the list | New, unknown program |\n|---|---|---|\n| Allowlist | Denied | Blocked |\n| Denylist | Allowed | Runs until identified as bad |\n\nControls are also classified by timing: preventive controls stop an event, detective controls discover it, and corrective controls limit the damage.\n\nAn allowlist checks a program before it starts, so an unapproved one never runs. That makes it preventive, like a firewall. See [Least Privilege, Zero Trust, Allowlisting, and Need to Know](/isc/security/mitigation#least-privilege-zero-trust-allowlisting-and-need-to-know).",
       "followups": [
         "What happens if IT needs to approve new software?",
         "Which detective control would find unapproved software?",
         "Can allowlisting apply to network addresses?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00500.mcq-explain-choices": 1,
-    "MCQ-ISC-00500.mcq-concept": 1,
+    "MCQ-ISC-00500.mcq-explain-choices": 2,
+    "MCQ-ISC-00500.mcq-concept": 2,
     "MCQ-ISC-00500.mcq-remember": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00294.mcq-concept.v1",
+      "id": "MCQ-TCP-00294.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the overlap rule together with the group's 80% limit.\n\nThe idea: when a group buys a loss corporation outright, the purchase is both an ownership change under §382 and a SRLY event, and the overlap rule applies only §382. But §382 is only a cap on the old loss; it does not replace the 80% limit that every post-2017 NOL deduction faces. The group deducts the lower of the two.\n\nThe rules:\n\n- §382 caps the annual use of pre-change losses at the value of the loss corporation's stock times the long-term tax-exempt rate.\n- Under the overlap rule, if the corporation joins the group within six months of an ownership change, only §382 applies, not the SRLY rule.\n- The NOL deduction is limited to 80% of the group's CTI before the deduction.\n\n| Limit | Computation | Amount |\n|---|---|---:|\n| §382 | $6,000,000 × 3.5% | $210,000 |\n| Group's 80% limit | 80% × $250,000 | 200,000 |\n| SRLY (turned off by the overlap rule) | 80% × $20,000 | Not applied |\n| Deduction (lower of the two that apply) | | $200,000 |\n\nCTI is $250,000 - $200,000 = $50,000, and $300,000 of the NOL carries forward. See [Losses Brought Into the Group: SRLY and §382](/tcp/entity-tax-compliance/consolidated-returns#losses-brought-into-the-group-srly-and-382).",
+      "text": "Buying all of a loss corporation's stock triggers both §382 and the SRLY rule. Under the overlap rule, if the corporation joins the group within six months of the ownership change, only §382 applies.\n\n§382 caps the yearly use of the old loss at the stock's value times the long-term tax-exempt rate. It does not replace the rule that limits a post-2017 NOL deduction to 80% of CTI before the deduction. The group deducts the lower amount.\n\nHere the §382 cap is $6,000,000 × 3.5% = $210,000, and the 80% limit is 80% × $250,000 = $200,000. The group deducts $200,000, leaving CTI of $50,000. The other $300,000 of the NOL carries forward.\n\nSee [Losses Brought Into the Group: SRLY and §382](/tcp/entity-tax-compliance/consolidated-returns#losses-brought-into-the-group-srly-and-382).",
       "followups": [
         "What counts as an ownership change under §382?",
         "What if Panda had owned 72% of Den Builders for years?",
         "Which stock value is used in the §382 formula?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00294.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00294.mcq-explain-choices": 1,
-    "MCQ-TCP-00294.mcq-concept": 1,
+    "MCQ-TCP-00294.mcq-concept": 2,
     "MCQ-TCP-00294.mcq-steps": 1
   }
 }

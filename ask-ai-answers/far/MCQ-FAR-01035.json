@@ -3,16 +3,16 @@
   "hash": "5cbde198f777",
   "answers": [
     {
-      "id": "MCQ-FAR-01035.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-01035.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $28,000. Each component of AOCI rolls forward: the beginning balance, plus the period's OCI, less reclassifications into net income, equals the ending balance. Solving the AFS component for the missing reclassification gives $50,000 + $12,000 - $34,000 = $28,000.\n\n**$4,000.** This subtracts the $12,000 of holding gains instead of adding them: $50,000 - $12,000 - $34,000. Unrealized holding gains increase the AFS component, so the reclassification has to remove them as well as the net decrease.\n\n**$16,000.** This is the net decrease in the AFS component, $50,000 - $34,000. It ignores the $12,000 of holding gains that entered the component during Year 2, so it understates what left.\n\n**$22,000.** This works from total AOCI. Total AOCI fell $18,000, from $10,000 to ($8,000), and OCI before reclassifications was $4,000 ($12,000 - $8,000), so total net reclassifications were $22,000. That figure nets the $6,000 pension reclassification, which increased AOCI, against the AFS reclassification, which decreased it. The question asks about the AFS component alone.\n\n**$28,000.** This is the answer: the AFS component starts at $50,000, gains $12,000, and ends at $34,000, so $28,000 left it. That gain is in Year 2 net income, realized on the securities Cub sold.\n\n| AFS component | Amount |\n|---|---:|\n| Beginning AOCI | $50,000 |\n| Holding gains | 12,000 |\n| Reclassification | (28,000) |\n| Ending AOCI | $34,000 |",
+      "text": "The answer is $28,000. The AFS part of AOCI starts at $50,000, gains $12,000 from holding gains, and ends at $34,000. The difference is what was reclassified into net income.\n\n**$4,000.** This subtracts the holding gains instead of adding them: $50,000 - $12,000 - $34,000. Gains raise the AFS balance.\n\n**$16,000.** This is only the net drop, $50,000 - $34,000. It forgets that $12,000 of gains also went into the balance during the year.\n\n**$22,000.** This works from total AOCI, which mixes in the pension amounts. The $6,000 pension reclassification is not part of the AFS figure.\n\n**$28,000.** This is the answer. The sum is $50,000 + $12,000 - $34,000, the gain moved to net income on the securities sold.",
       "followups": [
         "How does the pension component's rollforward work here?",
         "Why does a reclassification keep the gain from counting twice?",
         "What is Cub's total OCI for Year 2?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-01035.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01035.mcq-explain-choices": 1,
+    "MCQ-FAR-01035.mcq-explain-choices": 2,
     "MCQ-FAR-01035.mcq-concept": 1,
     "MCQ-FAR-01035.mcq-steps": 1
   }

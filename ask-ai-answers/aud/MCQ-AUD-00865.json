@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00865.mcq-concept.v1",
+      "id": "MCQ-AUD-00865.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the client's status decides which auditing standards apply.\n\nThere are two sets of standards for U.S. audits:\n\n| Client | Standard setter | Standards |\n|---|---|---|\n| Nonissuer: private companies, not-for-profits, governments | AICPA Auditing Standards Board | SASs, codified as AU-C sections |\n| Issuer: a company with securities registered with the SEC | PCAOB | PCAOB auditing standards (AS sections), approved by the SEC |\n\nThe test is registration, and the definition says securities, not stock. A company that registers a public bond offering with the SEC is an issuer even if one family holds every share and the shares never trade. Most concepts are shared between the two sets, but report format, critical audit matters, and several independence and documentation rules differ, which is why exam questions state whether the entity is an issuer or a nonissuer.\n\nPanda's stock is privately held, which points toward a nonissuer at first glance. But Panda sold bonds in an offering registered with the SEC and now files annual reports with it. Its registered bonds make it an issuer, so its audit follows PCAOB standards. The bank's requirement for audited statements adds another reader but does not change the standards. See [Two Sets of Standards](/aud/completing-the-audit-and-reporting/forming-an-opinion-and-reporting#two-sets-of-standards).",
+      "text": "U.S. audits use one of two sets of standards. Nonissuers (private companies, not-for-profits, governments) follow the AICPA's SASs, codified as AU-C sections. Issuers follow PCAOB standards.\n\nAn issuer is a company with securities registered with the SEC. Securities means more than stock. A company with a registered public bond offering is an issuer even if one family holds every share.\n\nPanda sold bonds registered with the SEC, so PCAOB standards apply despite its private stock. The bank's requirement does not change this. See [Two Sets of Standards](/aud/completing-the-audit-and-reporting/forming-an-opinion-and-reporting#two-sets-of-standards).",
       "followups": [
         "Who approves the PCAOB's auditing standards?",
         "Are any nonissuers required to use PCAOB standards?",
         "What if Panda had sold its bonds privately instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00865.mcq-explain-choices": 1,
-    "MCQ-AUD-00865.mcq-concept": 1,
+    "MCQ-AUD-00865.mcq-concept": 2,
     "MCQ-AUD-00865.mcq-remember": 1
   }
 }

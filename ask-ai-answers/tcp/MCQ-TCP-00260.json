@@ -3,33 +3,33 @@
   "hash": "b347a2c30187",
   "answers": [
     {
-      "id": "MCQ-TCP-00260.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00260.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"A U.S. employee who habitually signs contracts in its name.\" Under the treaty, Grizzly AG's business profits are taxable in the United States only if they are attributable to a permanent establishment. A dependent agent who habitually concludes contracts in the enterprise's name creates one, even without a fixed place of business. The other three are fixed places used only for preparatory or auxiliary activities, which do not.\n\n**A U.S. warehouse used only to store and deliver its goods.** A warehouse is a fixed place of business, but storing and delivering goods are preparatory or auxiliary activities. A place used only for them is not a permanent establishment.\n\n**A U.S. showroom used only to display its goods to buyers.** Displaying goods is also preparatory or auxiliary. Buyers see the equipment there, but the selling happens elsewhere, so the showroom alone creates no permanent establishment.\n\n**A U.S. office used only to buy goods for its foreign factory.** Purchasing for the enterprise is another preparatory or auxiliary activity. An office used only for buying does not earn the sales profits, so it does not create a permanent establishment.\n\n**A U.S. employee who habitually signs contracts in its name.** This is the answer. The employee is a dependent agent who concludes Grizzly AG's sales in the United States. With a permanent establishment, the profits attributable to it are taxed as effectively connected income at 21%.\n\nThe pattern is that a permanent establishment is where the core business, here selling, is actually carried on in the United States.",
+      "text": "The answer is \"A U.S. employee who habitually signs contracts in its name.\" Such a dependent agent creates a permanent establishment (PE), even without an office. The other three are only preparatory or auxiliary activities.\n\n**A U.S. warehouse used only to store and deliver its goods.** A warehouse is a fixed place, but storage and delivery only support the business. Such a place is not a PE.\n\n**A U.S. showroom used only to display its goods to buyers.** Displaying goods is also auxiliary. It does not by itself create a PE.\n\n**A U.S. office used only to buy goods for its foreign factory.** Buying for the company is a supporting activity. It does not earn the sales profits.\n\n**A U.S. employee who habitually signs contracts in its name.** This is the answer. The employee concludes sales for Grizzly AG in the United States, so profits tied to that PE are taxed there.",
       "followups": [
         "Would a U.S. sales office create a PE?",
         "How would the profits be taxed with a PE?",
         "Can a construction site create a permanent establishment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00260.mcq-concept.v1",
+      "id": "MCQ-TCP-00260.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the treaty concept of a permanent establishment (PE), which decides whether a treaty-country corporation's business profits are taxed in the United States at all.\n\nUnder most treaties, a foreign corporation's business profits are taxable in the United States only if they are attributable to a PE. A PE is:\n\n- a **fixed place of business** through which the enterprise carries on business, such as an office, branch, factory, or workshop;\n- a construction site that lasts longer than the period the treaty sets; or\n- a **dependent agent** who habitually concludes contracts in the enterprise's name.\n\nActivities that are only **preparatory or auxiliary** generally do not create a PE, even at a fixed place:\n\n| Activity in the United States | PE? |\n|---|---|\n| Storing and delivering goods | No |\n| Displaying goods | No |\n| Purchasing goods for the enterprise | No |\n| An employee habitually signing contracts in the enterprise's name | Yes |\n\nThe idea is that a PE marks a real business presence in the other country. Supporting activities do not earn the profits; concluding sales does. Once Grizzly AG has a PE, its attributable profits are effectively connected income, taxed at 21%, and the branch profits tax may also apply, at a rate the treaty may reduce. See [A Foreign Corporation With U.S. Operations](/tcp/entity-tax-compliance/c-corporations#a-foreign-corporation-with-us-operations).",
+      "text": "Most treaties tax a foreign company's business profits in the United States only if they are attributable to a permanent establishment (PE). A PE is:\n\n- a **fixed place of business** through which the enterprise carries on business, such as an office, branch, factory, or workshop;\n- a construction site that lasts longer than the period the treaty sets; or\n- a **dependent agent** who habitually concludes contracts in the enterprise's name.\n\n**Preparatory or auxiliary** activities, such as storing, displaying, or buying goods, generally create no PE. Concluding sales does.\n\nProfits attributable to a PE are effectively connected income, taxed at 21%. The branch profits tax may also apply, possibly at a lower treaty rate. See [A Foreign Corporation With U.S. Operations](/tcp/entity-tax-compliance/c-corporations#a-foreign-corporation-with-us-operations).",
       "followups": [
         "What is the branch profits tax?",
         "Why don't auxiliary activities create a PE?",
         "How is a foreign corporation's FDAP income taxed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-TCP-00260.mcq-explain-choices": 1,
-    "MCQ-TCP-00260.mcq-concept": 1,
+    "MCQ-TCP-00260.mcq-explain-choices": 2,
+    "MCQ-TCP-00260.mcq-concept": 2,
     "MCQ-TCP-00260.mcq-remember": 1
   }
 }

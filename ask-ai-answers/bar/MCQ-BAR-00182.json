@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00182.mcq-concept.v1",
+      "id": "MCQ-BAR-00182.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the chapter's analysis method, choosing the variance that answers a manager's question, applied to the layers of sales variances.\n\nSales variances nest inside one another, and each split isolates one cause:\n\n| Variance | Isolates |\n|---|---|\n| Sales volume | Selling a different number of units, at budgeted margins |\n| Sales mix (part of volume) | Selling a different proportion of products |\n| Sales quantity (part of volume) | Selling more or fewer units in total, at the budgeted mix |\n| Market size (part of quantity) | The whole market growing or shrinking, at the budgeted share |\n| Market share (part of quantity) | Winning or losing share of the actual market |\n\nThe method is to name the driver the question is about, then choose the variance that isolates it and holds everything else at budget. Polar's shortfall in units is the sales quantity variance. The market shrank, so part of the shortfall would have happened even if Polar had kept every customer; that part is the market size variance. The CFO asks about losing customers to competitors, which is a loss of share. The market share variance, (actual share - budgeted share) × actual market units × budgeted average CM per unit, isolates exactly that. See [Market Size and Market Share Variances](/bar/business-analysis-historical/mix-yield-and-sales-variances#market-size-and-market-share-variances).",
+      "text": "Sales variances nest, and each split isolates one cause.\n\n| Variance | Isolates |\n|---|---|\n| Sales volume | Selling a different number of units, at budgeted margins |\n| Sales mix (part of volume) | Selling a different proportion of products |\n| Sales quantity (part of volume) | Selling more or fewer units in total, at the budgeted mix |\n| Market size (part of quantity) | The whole market growing or shrinking, at the budgeted share |\n| Market share (part of quantity) | Winning or losing share of the actual market |\n\nPick the variance that isolates the driver asked about. \"Losing customers to competitors\" means share: (actual share - budgeted share) × actual market units × budgeted average CM.\n\nSee [Market Size and Market Share Variances](/bar/business-analysis-historical/mix-yield-and-sales-variances#market-size-and-market-share-variances).",
       "followups": [
         "How would I compute the market size variance?",
         "Which of these variances can management control most?",
         "What if the shortfall came from a shift in product mix?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00182.mcq-explain-choices": 1,
-    "MCQ-BAR-00182.mcq-concept": 1,
+    "MCQ-BAR-00182.mcq-concept": 2,
     "MCQ-BAR-00182.mcq-remember": 1
   }
 }

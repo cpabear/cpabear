@@ -3,33 +3,33 @@
   "hash": "bf25c68884a4",
   "answers": [
     {
-      "id": "MCQ-FAR-00262.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00262.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Fair value, with the change in fair value in net income.\" Bear elected the fair value option when it bought the bonds, and that election cannot be undone.\n\n**Amortized cost, because Bear intends to hold the bonds to maturity.** This is the held-to-maturity treatment, which would apply if Bear had not made the election. Bear's positive intent and ability to hold the bonds would ordinarily make them held-to-maturity, but once it elected the fair value option, its intent no longer decides how the bonds are measured.\n\n**Amortized cost, because Bear's board revoked the election in Year 2.** The fair value option is irrevocable. A later vote, even one prompted by a fall in fair value, cannot switch the bonds back to amortized cost. If it could, a company could keep fair value while prices rise and drop it once they fall.\n\n**Fair value, with the change in fair value in other comprehensive income.** This is the available-for-sale treatment. The measurement basis is right, but under the fair value option every change in fair value goes to net income, not OCI.\n\n**Fair value, with the change in fair value in net income.** This is the answer. The election is made instrument by instrument, generally when the investment is first recognized, and it cannot be reversed. So Bear reports the bonds at fair value at December 31, Year 2, and the Year 2 decline below amortized cost is a loss in Year 2 net income.\n\nThe fall in fair value explains why the board wanted to switch, but it does not change the measurement.",
+      "text": "The answer is \"Fair value, with the change in fair value in net income.\" Bear elected the fair value option, and that election is irrevocable.\n\n**Amortized cost, because Bear intends to hold the bonds to maturity.** That is held-to-maturity treatment. Electing the fair value option overrides Bear's intent.\n\n**Amortized cost, because Bear's board revoked the election in Year 2.** The election cannot be undone, even after the bonds' fair value falls.\n\n**Fair value, with the change in fair value in other comprehensive income.** That is available-for-sale treatment. Under the fair value option, every change goes to net income.\n\n**Fair value, with the change in fair value in net income.** This is the answer. The bonds stay at fair value, and the Year 2 decline is a loss in net income.",
       "followups": [
         "Can Bear elect the fair value option for only some bonds?",
         "When must the fair value option be elected?",
         "How would the bonds be measured without the election?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00262.mcq-concept.v1",
+      "id": "MCQ-FAR-00262.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the fair value option and how it overrides the usual classification of debt securities.\n\nNormally, a debt security's measurement follows management's intent when it is bought: trading and available-for-sale securities are reported at fair value, and held-to-maturity securities at amortized cost. The fair value option (ASC 825) lets an entity set that aside and measure an eligible financial instrument at fair value, with all changes in fair value in net income. The rule has three parts:\n\n- **Instrument by instrument.** The entity decides for each investment separately.\n- **Generally at initial recognition.** The election is made when the investment is first recognized.\n- **Irrevocable.** Once made, it cannot be reversed.\n\n| Bear's bonds | Without the election | With the election |\n|---|---|---|\n| Category | Held-to-maturity (intent and ability to hold) | Fair value option |\n| Balance sheet | Amortized cost | Fair value |\n| Changes in fair value | Not recognized | Net income |\n\nBear elected the option when it bought the bonds, so its intent to hold them to maturity no longer matters, and the board's Year 2 vote has no effect. The bonds stay at fair value, and the Year 2 decline is a loss in net income. That is why the answer is fair value, with the change in fair value in net income. See [Debt Securities](/far/assets/investments#debt-securities).",
+      "text": "Debt securities are usually classified by intent: trading and available-for-sale at fair value, held-to-maturity at amortized cost.\n\nThe **fair value option** overrides this. An eligible instrument is measured at fair value, with all changes in net income. The election is:\n\n- made **instrument by instrument**,\n- generally **at initial recognition**, and\n- **irrevocable**.\n\nSo Bear's intent and its board's later vote change nothing. See [Debt Securities](/far/assets/investments#debt-securities).",
       "followups": [
         "Can the fair value option be used for equity method investments?",
         "Where does a held-to-maturity bond's fair value change go?",
         "What makes a bond qualify as held-to-maturity?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-00262.mcq-explain-choices": 1,
-    "MCQ-FAR-00262.mcq-concept": 1,
+    "MCQ-FAR-00262.mcq-explain-choices": 2,
+    "MCQ-FAR-00262.mcq-concept": 2,
     "MCQ-FAR-00262.mcq-remember": 1
   }
 }

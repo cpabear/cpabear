@@ -3,16 +3,16 @@
   "hash": "23b84985d635",
   "answers": [
     {
-      "id": "MCQ-REG-01231.mcq-explain-choices.v1",
+      "id": "MCQ-REG-01231.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is none of it; excluded from their gross income. Starting in 2026, meals an employer provides on its premises for its own convenience are not deductible at all, but the employees may still exclude them from income.\n\n**Half of it; excluded.** This applies the rule through 2025, when meals provided on the premises for the employer's convenience were 50% deductible, like a meal with a client. The 2026 change took that 50% away. The employee side of this choice is right; only the deduction is wrong.\n\n**All of it; included.** This treats the lunches as part of the employees' pay, deductible in full like wages and taxable to the employees. Meals furnished on the business premises for the employer's convenience are excluded from the employees' income, so they are not taxable pay, and from 2026 the business deducts none of their cost. A fully deductible meal is a different case, such as a holiday party for all employees.\n\n**None of it; included.** This gets the deduction right but assumes the lost deduction makes the lunches taxable to the employees. The two sides are separate rules. The employer's deduction ended in 2026, but the employees' exclusion did not change, so the employees still receive the lunches tax free.\n\n**None of it; excluded.** This is the answer. Jamie deducts none of the $6,000 on Schedule C, and the employees exclude the value of the lunches from gross income.\n\n| Year | Bear Co.'s deduction | Employees |\n|---|---|---|\n| Through 2025 | 50% | Excluded |\n| 2026 and later | 0% | Excluded |",
+      "text": "The answer is none of it; excluded from their gross income. Starting in 2026, meals an employer provides on its premises for its own convenience are not deductible, but employees may still exclude them.\n\n**Half of it; excluded.** This is the rule through 2025. The employee treatment is right, but the 50% deduction ended.\n\n**All of it; included.** This treats the lunches as taxable pay. Meals furnished on the premises for the employer's convenience are excluded from income, and Jamie deducts none.\n\n**None of it; included.** Losing the deduction does not make the meals taxable. The employees' exclusion did not change.\n\n**None of it; excluded.** This is the answer. Jamie deducts none of the $6,000, and the employees are not taxed on the lunches.",
       "followups": [
         "What if Bear Co. sold the meals to customers?",
         "Is a holiday party for all employees deductible?",
         "How much of a client lunch can Jamie deduct?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-01231.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-01231.mcq-explain-choices": 1,
+    "MCQ-REG-01231.mcq-explain-choices": 2,
     "MCQ-REG-01231.mcq-concept": 1
   }
 }

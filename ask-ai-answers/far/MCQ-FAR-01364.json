@@ -3,16 +3,16 @@
   "hash": "e345c205b843",
   "answers": [
     {
-      "id": "MCQ-FAR-01364.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-01364.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $1,000,000. Only a donor's requirement to maintain the principal permanently makes a restriction perpetual. Restrictions that end with time or when a purpose is met are purpose or time restrictions, and board designations are not donor restrictions at all.\n\n**$1,000,000.** This is the answer. The endowment gifts that donors require Polar to maintain permanently are the only perpetual restriction. Polar may spend only their investment return, subject to any further restrictions.\n\n**$1,300,000.** This adds the $300,000 quasi-endowment. The board created it from gifts with no donor restrictions, and the board can reverse its own designation at any time, so it stays in net assets without donor restrictions. It is not donor-restricted, let alone perpetual.\n\n**$1,400,000.** This adds the $400,000 gift Polar must invest until Year 10. The donor lets Polar spend it after that, so the restriction ends with time. It is a time restriction, not a perpetual one, even though the gift works like an endowment for now.\n\n**$1,450,000.** This is the whole net assets with donor restrictions class: $1,000,000 + $400,000 + $50,000. The question asks only for the perpetual part, and the term gift and the scholarship gifts are restricted by time and purpose.\n\n| Item | Class | Kind |\n|---|---|---|\n| Permanent endowment gifts | With donor restrictions | Perpetual, $1,000,000 |\n| Gift invested until Year 10 | With donor restrictions | Time, $400,000 |\n| Scholarship gifts | With donor restrictions | Purpose, $50,000 |\n| Quasi-endowment | Without donor restrictions | Board-designated, $300,000 |",
+      "text": "The answer is $1,000,000. A restriction is perpetual only if the donor requires the gift to be kept permanently.\n\n**$1,000,000.** This is the answer. Only these endowment gifts must be maintained forever.\n\n**$1,300,000.** This adds the quasi-endowment. The board created it and can undo it, so it is not donor-restricted.\n\n**$1,400,000.** This adds the $400,000 gift. Polar may spend it after Year 10, so that is a time restriction.\n\n**$1,450,000.** This is the whole restricted class: $1,000,000 + $400,000 + $50,000. It includes time and purpose restrictions.",
       "followups": [
         "How is the term gift reported after Year 10?",
         "Can the board undo a quasi-endowment?",
         "What liquidity information must Polar disclose?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-01364.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01364.mcq-explain-choices": 1,
+    "MCQ-FAR-01364.mcq-explain-choices": 2,
     "MCQ-FAR-01364.mcq-concept": 1,
     "MCQ-FAR-01364.mcq-steps": 1
   }

@@ -3,16 +3,16 @@
   "hash": "dd037deb5e84",
   "answers": [
     {
-      "id": "MCQ-FAR-00564.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00564.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Finance lease; $85,742.\" The residual value guarantee is used two different ways: the full guaranteed amount in the 90% classification test, and only the expected shortfall in the lease liability.\n\nStart with the pieces. The payments are worth $20,000 × 4.212364 = $84,247. The full $30,000 guarantee is worth $30,000 × 0.747258 = $22,418. The expected shortfall, $30,000 - $28,000 = $2,000, is worth $2,000 × 0.747258 = $1,495.\n\n**Operating lease; $84,247.** This leaves the guarantee out of both steps. Without it, the payments are only about 77% of the $110,000 fair value. But the 90% test includes the full $30,000 guarantee, and the liability includes the $2,000 Bear expects to owe.\n\n**Finance lease; $84,247.** The classification is right, but the liability leaves out the guarantee. The $2,000 Bear expects to pay under it is a lease payment, so its $1,495 present value belongs in the liability.\n\n**Operating lease; $85,742.** The liability is right, but this runs the 90% test with only the expected shortfall: $85,742 ÷ $110,000 = 78%. The test uses the full residual value guaranteed by the lessee.\n\n**Finance lease; $85,742.** This is the answer. For classification, $84,247 + $22,418 = $106,665, which is 97% of the $110,000 fair value, so the 90% test is met. For measurement, $84,247 + $1,495 = $85,742.\n\nThe other criteria do not apply: title stays with the lessor, there is no purchase option, the machine is not specialized, and five years is only 62.5% of the eight-year economic life. The 90% test alone decides the classification.",
+      "text": "The answer is \"Finance lease; $85,742.\" The 90% test uses the full $30,000 guarantee. The liability uses only the $2,000 Bear expects to owe.\n\n**Operating lease; $84,247.** This drops the guarantee from both. It counts in full in the 90% test, and the expected shortfall counts in the liability.\n\n**Finance lease; $84,247.** The liability omits the expected shortfall, worth $2,000 × 0.747258 = $1,495.\n\n**Operating lease; $85,742.** This tests with only the shortfall, giving 78%. The test uses the full guarantee.\n\n**Finance lease; $85,742.** This is the answer. The test gives $106,665 (97% of $110,000), and the liability is $84,247 + $1,495.",
       "followups": [
         "What if Bear expected the machine to be worth $32,000?",
         "Over what period does Bear amortize the ROU asset?",
         "What is Bear's Year 1 interest on the liability?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00564.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-00564.mcq-explain-choices": 1,
+    "MCQ-FAR-00564.mcq-explain-choices": 2,
     "MCQ-FAR-00564.mcq-concept": 1,
     "MCQ-FAR-00564.mcq-remember": 1
   }

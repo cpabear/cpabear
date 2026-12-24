@@ -3,28 +3,28 @@
   "hash": "7ac61dfe9200",
   "answers": [
     {
-      "id": "MCQ-BAR-01466.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-01466.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $500,000; $150,000. A defensive intangible asset is recognized at fair value as market participants would use it, and amortized over the period its fair value is expected to fade.\n\n**$500,000; $0.** The goodwill is right, because the trade name is recognized at its $600,000 fair value. The mistake is treating the name as indefinite-lived because market participants would keep using it. Bear is not using it: it holds the name to keep competitors away, and the name's fair value will decline over 4 years as it leaves the market. That decline sets the useful life.\n\n**$500,000; $150,000.** This is the answer. Goodwill is $4,200,000 - $3,100,000 - $600,000 = $500,000, and amortization is $600,000 ÷ 4 = $150,000.\n\n**$1,050,000; $12,500.** This measures the trade name at the $50,000 Bear thinks it is worth to Bear. Fair value does not depend on the acquirer's own plans; it is based on how market participants would use the asset. Using $50,000 pushes $550,000 more into goodwill ($4,200,000 - $3,150,000 = $1,050,000) and gives amortization of $50,000 ÷ 4 = $12,500.\n\n**$1,100,000; $0.** This does not recognize the trade name at all, as if an asset Bear will not use were worth nothing. Its $600,000 then ends up in goodwill: $4,200,000 - $3,100,000 = $1,100,000. A defensive intangible is a separate asset at fair value, and it is not treated as abandoned on the acquisition date.",
+      "text": "The answer is $500,000; $150,000. A defensive intangible is recorded at market participants' fair value and amortized over the period that value fades.\n\n**$500,000; $0.** The goodwill is right. But Bear holds the name only to block competitors, and its value fades over 4 years, so it is not indefinite-lived.\n\n**$500,000; $150,000.** This is the answer. $4,200,000 - $3,100,000 - $600,000 = $500,000, and $600,000 ÷ 4 = $150,000.\n\n**$1,050,000; $12,500.** This uses the $50,000 value to Bear. Fair value ignores the acquirer's own plans.\n\n**$1,100,000; $0.** This skips the trade name, so its $600,000 falls into goodwill. It is a separate asset.",
       "followups": [
         "Can a defensive intangible ever be indefinite-lived?",
         "Why isn't the trade name added to Bear's own brand?",
         "How would an active brand from the same deal be treated?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-01466.mcq-concept.v1",
+      "id": "MCQ-BAR-01466.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests the accounting for a defensive intangible asset: one an acquirer holds to keep others from using it rather than to use itself.\n\nThe idea is that the asset still has value to Bear, even unused. By keeping Sun Bear's name off the market, Bear moves customers to its own brand and stops competitors from reviving the name. So the asset is recognized, and its cost is spread over the period that protection pays off.\n\nTwo rules apply:\n\n1. **Measurement at fair value.** The asset is measured at fair value based on how market participants would use it, not at zero and not at the acquirer's own value (ASC 805-20-30-6). It is a separate asset, not part of the cost of Bear's own trade name, and it is not treated as abandoned.\n2. **Useful life.** The life is the period over which the asset's fair value is expected to diminish as it disappears from the market. A defensive intangible is therefore rarely indefinite-lived, even when a market participant that kept using it would treat it as indefinite-lived.\n\nApplied here: the trade name goes on the books at $600,000, so goodwill is $4,200,000 - $3,100,000 - $600,000 = $500,000. Bear expects the fair value to fade over 4 years, so Year 1 amortization is $600,000 ÷ 4 = $150,000. The $50,000 value to Bear plays no part.\n\nSee [Defensive Intangible Assets](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#defensive-intangible-assets) in the chapter for a worked example.",
+      "text": "A defensive intangible asset is one an acquirer holds to keep others from using it. It still has value to the acquirer.\n\n- It is recorded at fair value based on how market participants would use it, not at zero or the acquirer's own value.\n- Its life is the period over which that fair value is expected to diminish. So it is rarely indefinite-lived.\n\nHere that means $600,000 amortized over 4 years. See [Defensive Intangible Assets](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#defensive-intangible-assets).",
       "followups": [
         "What is the trade name's carrying amount after Year 2?",
         "How is goodwill measured in a partial acquisition?",
         "Why is goodwill whatever is left after identifiable assets?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01466.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01466.mcq-explain-choices": 1,
-    "MCQ-BAR-01466.mcq-concept": 1,
+    "MCQ-BAR-01466.mcq-explain-choices": 2,
+    "MCQ-BAR-01466.mcq-concept": 2,
     "MCQ-BAR-01466.mcq-steps": 1
   }
 }

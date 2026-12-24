@@ -3,33 +3,33 @@
   "hash": "3dcb9adc7a70",
   "answers": [
     {
-      "id": "MCQ-REG-00004.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00004.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is yes, if she becomes competent through study or by consulting an expert. Circular 230 requires competence for the work, and a practitioner who lacks it at the start may acquire it before doing the work.\n\n**No, because she may accept only work she is already competent to do.** This reads the rule too strictly. Circular 230 does not confine a practitioner to what they already know; otherwise no one could ever take on a new kind of return. What matters is that Ava is competent by the time she prepares Bear's consolidated return.\n\n**Yes, if she becomes competent through study or by consulting an expert.** This is the answer. Competence means the knowledge, skill, thoroughness, and preparation the matter requires. Ava can get there by studying the consolidated return rules or by consulting a practitioner who is already competent in them.\n\n**Yes, if Bear signs a written waiver.** This borrows the cure for a different problem. A client's informed consent, confirmed in writing, lets a practitioner proceed despite a conflict of interest. Nothing lets a client waive the requirement that the practitioner be competent.\n\n**Yes, because a CPA has unlimited rights to practice before the IRS.** This confuses who may practice with how well. A CPA's unlimited rights mean Ava may represent any client in any matter, but the competence duty applies to every practitioner, CPAs included.",
+      "text": "The answer is yes, if she becomes competent through study or by consulting an expert. Circular 230 requires competence, but a practitioner may gain it after accepting the work.\n\n**No, because she may accept only work she is already competent to do.** Ava must be competent when she does the work, not when she accepts it.\n\n**Yes, if she becomes competent through study or by consulting an expert.** This is the answer. Ava can study the consolidated return rules or consult a practitioner who already knows them.\n\n**Yes, if Bear signs a written waiver.** A client's written consent can cure a conflict of interest, but it cannot waive the duty to be competent.\n\n**Yes, because a CPA has unlimited rights to practice before the IRS.** Those rights settle whom Ava may represent. The competence duty applies to every practitioner, CPAs included.",
       "followups": [
         "How much study is enough to count as competent?",
         "Can Ava rely on Bear's records without verifying them?",
         "What happens if Ava files the return without becoming competent?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00004.mcq-concept.v1",
+      "id": "MCQ-REG-00004.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the competence duty in Circular 230. In plain English, a practitioner may take on a matter only if they can handle it properly, but \"can handle it\" is measured when the work is done, not when the engagement begins.\n\nThe rule has two parts:\n\n- **What competence means:** the knowledge, skill, thoroughness, and preparation the matter requires.\n- **How to get it:** a practitioner who lacks competence may acquire it through study, or by consulting someone who already has it.\n\nCompetence sits on the chapter's short list of duties every practitioner owes, alongside furnishing information to the IRS, advising a client of an error or omission, using due diligence, and not unreasonably delaying a matter. It applies to CPAs, attorneys, and enrolled agents alike, whatever their representation rights.\n\n| Path for Ava | Satisfies the duty? |\n|---|---|\n| Studies the consolidated return rules before doing the work | Yes |\n| Consults a practitioner competent in consolidated returns | Yes |\n| Relies on her CPA license | No |\n| Has Bear sign a waiver | No |\n\nAva has prepared only individual returns, so she is not yet competent in consolidated returns. She may still accept Bear's engagement, as long as she becomes competent through study or consultation before she does the work. See [Duties of Every Practitioner](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#duties-of-every-practitioner).",
+      "text": "A practitioner may take on work only if they can handle it properly, but they do not have to know how on the day they accept it.\n\n- **What competence means:** the knowledge, skill, thoroughness, and preparation the matter requires.\n- **How to get it:** a practitioner who lacks competence may acquire it through study, or by consulting someone who already has it.\n\nThe duty applies to CPAs, attorneys, and enrolled agents alike. Neither a license nor a client's waiver replaces it.\n\nAva is not yet competent in consolidated returns. She may accept Bear's engagement if she becomes competent before she does the work. See [Duties of Every Practitioner](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#duties-of-every-practitioner).",
       "followups": [
         "What does due diligence as to accuracy require?",
         "Can Ava consult another CPA to become competent?",
         "Does the competence rule apply to enrolled agents too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00004.mcq-explain-choices": 1,
-    "MCQ-REG-00004.mcq-concept": 1,
+    "MCQ-REG-00004.mcq-explain-choices": 2,
+    "MCQ-REG-00004.mcq-concept": 2,
     "MCQ-REG-00004.mcq-remember": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00667.mcq-concept.v1",
+      "id": "MCQ-BAR-00667.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the difference between the translation adjustment as a yearly flow and as an accumulated balance, when a noncontrolling interest owns part of the subsidiary.\n\nThe idea: the NCI owns 30% of Bruin, so it bears 30% of the exchange rate effect on Bruin's net assets. Its share of each year's translation adjustment is attributed to it, just like its share of net income.\n\nThe rule plays out in two places:\n\n- **Statement of comprehensive income (the flow):** consolidated OCI shows the full year's adjustment, then the attribution lines split it between the parent and the NCI.\n- **Balance sheet (the balance):** the AOCI line in the parent's equity holds only the parent's share of the cumulative amount. The NCI's share is inside the noncontrolling interest balance.\n\n| Translation gain | Year 1 | Year 2 | Cumulative |\n|---|--:|--:|--:|\n| In consolidated OCI | $40,000 | $50,000 | $90,000 |\n| Attributed to the NCI (30%) | 12,000 | 15,000 | 27,000 |\n| Attributed to Bear (70%), in Bear's AOCI | 28,000 | 35,000 | 63,000 |\n\nThe question asks for accumulated other comprehensive income in the December 31, Year 2, balance sheet, the bottom-right figure: $63,000. See [When the Subsidiary Is Not Wholly Owned](/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#when-the-subsidiary-is-not-wholly-owned).",
+      "text": "The noncontrolling interest owns 30% of Bruin, so it bears 30% of each year's translation adjustment.\n\n- **Statement of comprehensive income (the flow):** consolidated OCI shows the full year's adjustment, then splits it between parent and NCI.\n- **Balance sheet (the balance):** the parent's AOCI holds only the parent's share of the cumulative amount. The NCI's share is inside the noncontrolling interest balance.\n\nThe question asks for the balance, so it covers both years. See [When the Subsidiary Is Not Wholly Owned](/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#when-the-subsidiary-is-not-wholly-owned).",
       "followups": [
         "Why does the NCI bear part of the translation adjustment?",
         "Is the NCI's $27,000 shown separately in equity?",
         "What happens to AOCI if Bear sells 10% and keeps control?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00667.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00667.mcq-explain-choices": 1,
-    "MCQ-BAR-00667.mcq-concept": 1,
+    "MCQ-BAR-00667.mcq-concept": 2,
     "MCQ-BAR-00667.mcq-steps": 1
   }
 }

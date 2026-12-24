@@ -3,33 +3,33 @@
   "hash": "a7ecf483d111",
   "answers": [
     {
-      "id": "MCQ-AUD-00248.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00248.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to confirm the balances at year-end, and increase the number of accounts confirmed. A higher risk of material misstatement leaves a lower acceptable detection risk, and moving the work to year-end (timing) and confirming more accounts (extent) both lower it.\n\n**Confirm the balances at September 30, to leave more time to follow up on exceptions.** This moves the work further from year-end, not closer. Testing earlier lengthens the period the auditor must cover with other procedures, and a confirmation at September 30 cannot even reach the December sales the bonus plan rewards. A higher assessed risk calls for testing at or near the balance sheet date.\n\n**Confirm the balances at year-end, and increase the number of accounts confirmed.** This is the answer. The December bonus gives sales managers an incentive to record fictitious sales, and the lapsed billing check gives them the opportunity, so the existence of receivables is at risk right at year-end. Confirming at year-end reaches December's sales, and a larger sample lowers detection risk further.\n\n**Replace confirmations with a comparison of the receivables turnover to last year.** Analytical procedures are less persuasive than external confirmations. With a higher assessed risk, the auditor needs more persuasive evidence, not less.\n\n**Rely on the billing clerks' review of shipping documents so that fewer accounts are confirmed.** The walkthrough shows the clerks no longer perform the check, so there is no control to rely on. Control risk is at the maximum, and substantive work cannot be reduced on the strength of a control that is not performed.",
+      "text": "The answer is to confirm the balances at year-end, and increase the number of accounts confirmed. A higher risk of material misstatement means detection risk must be lower.\n\n**Confirm the balances at September 30, to leave more time to follow up on exceptions.** This moves testing further from year-end. It also misses the December sales that the bonus plan rewards.\n\n**Confirm the balances at year-end, and increase the number of accounts confirmed.** This is the answer. Year-end timing reaches December sales, and a larger sample lowers detection risk.\n\n**Replace confirmations with a comparison of the receivables turnover to last year.** Analytics are less persuasive than confirmations. A higher risk needs stronger evidence.\n\n**Rely on the billing clerks' review of shipping documents so that fewer accounts are confirmed.** The clerks no longer do the check, so there is no control to rely on.",
       "followups": [
         "Why are confirmations more persuasive than analytical procedures?",
         "What else could test for fictitious December sales?",
         "How does the bonus plan raise inherent risk?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00248.mcq-concept.v1",
+      "id": "MCQ-AUD-00248.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the assessed risk sets detection risk and, through it, the substantive work.\n\nDetection risk moves opposite to the risk of material misstatement. The higher the assessed RMM, the lower the detection risk the auditor can accept, and the more persuasive the substantive evidence must be. The auditor lowers detection risk by changing three dimensions of its procedures:\n\n| Dimension | Lower detection risk (more work) | Higher detection risk (less work) |\n|---|---|---|\n| Nature | More reliable procedures, such as external confirmations and tests of details | Analytical procedures or less rigorous tests may suffice |\n| Timing | At or near the balance sheet date | Interim testing may be acceptable |\n| Extent | Larger samples, more items tested | Smaller samples |\n\nLast year, Bear's RMM for the existence of receivables was low, so a small sample confirmed two months early was enough. This year, two facts push the RMM to high. The bonus plan based on December sales gives sales managers an incentive to record fictitious sales, which raises inherent risk. And billing clerks no longer check for a shipping document, so there is no control to rely on, and control risk is at the maximum.\n\nWith the RMM high, detection risk must be low. Confirming at year-end, which reaches December's sales, and confirming more accounts is the most appropriate change. See [Detection Risk and the Auditor's Response](/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#detection-risk-and-the-auditors-response).",
+      "text": "The higher the risk of material misstatement, the lower the detection risk the auditor can accept. The auditor lowers it through three things:\n\n| | More persuasive evidence |\n|---|---|\n| Nature | Confirmations and tests of details rather than analytics |\n| Timing | At or near the balance sheet date |\n| Extent | Larger samples |\n\nBear's risk rose for two reasons. The December bonus gives managers a motive to record fictitious sales, and the lost shipping document check leaves no control. So confirm more accounts, at year-end.\n\nSee [Detection Risk and the Auditor's Response](/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#detection-risk-and-the-auditors-response).",
       "followups": [
         "Can detection risk ever be reduced to zero?",
         "What if Bear's billing control were still working?",
         "How would the nature of the procedures change here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00248.mcq-explain-choices": 1,
-    "MCQ-AUD-00248.mcq-concept": 1,
+    "MCQ-AUD-00248.mcq-explain-choices": 2,
+    "MCQ-AUD-00248.mcq-concept": 2,
     "MCQ-AUD-00248.mcq-remember": 1
   }
 }

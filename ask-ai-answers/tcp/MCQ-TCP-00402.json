@@ -3,28 +3,28 @@
   "hash": "d83a54be3094",
   "answers": [
     {
-      "id": "MCQ-TCP-00402.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00402.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $8,000. In a nonliquidating distribution, money comes out of outside basis first, inventory takes the partnership's basis next, and the land gets whatever is left.\n\n**$8,000.** This is the answer. Kim's $25,000 of outside basis goes first to the $5,000 of cash, leaving $20,000. The inventory takes Kodiak's $12,000 basis, leaving $20,000 - $12,000 = $8,000 for the land. Kim's outside basis falls to zero, and she recognizes no gain because the cash did not exceed her basis.\n\n**$12,000.** This splits the $20,000 left after the cash between the two properties in proportion to Kodiak's bases: $20,000 × $18,000 / $30,000 = $12,000 to the land. Inventory and unrealized receivables are served first, at the partnership's basis, and only the remainder goes to other property.\n\n**$13,000.** This allocates basis to the properties before the cash: $25,000 - $12,000 = $13,000. Money always reduces outside basis first, so only $20,000 is left for the properties.\n\n**$18,000.** This gives the land Kodiak's basis first, as if there were enough basis to go around. Section 732(c) gives inventory and receivables their basis first, and the land takes what is left, here less than Kodiak's $18,000.\n\nThe FMVs are there to distract. Under the order of §732(c), the inventory's $12,000 basis is preserved, so the $3,000 of ordinary income built into it ($15,000 - $12,000) stays with Kim. The land absorbs the shortfall.",
+      "text": "The answer is $8,000. In a nonliquidating distribution, money comes out of outside basis first, inventory takes the partnership's basis next, and the land gets what is left.\n\n**$8,000.** This is the answer. $25,000 - $5,000 cash = $20,000. The inventory takes Kodiak's $12,000 basis, leaving $20,000 - $12,000 = $8,000 for the land.\n\n**$12,000.** This splits the $20,000 between the two properties in proportion to Kodiak's bases. Inventory is served first, in full.\n\n**$13,000.** This gives the properties basis before the cash: $25,000 - $12,000. Money always reduces outside basis first.\n\n**$18,000.** This gives the land Kodiak's basis, but not enough outside basis remains. Under §732(c), inventory comes first and the land absorbs the shortfall.",
       "followups": [
         "What if this were a liquidating distribution?",
         "What if Kim's outside basis were only $15,000?",
         "Why does the inventory keep Kodiak's basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00402.mcq-concept.v2",
+      "id": "MCQ-TCP-00402.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests how a partner's outside basis is allocated among several properties in a nonliquidating distribution when it cannot cover all of them.\n\nThe idea is to preserve the ordinary income built into inventory and unrealized receivables. They keep the partnership's basis, so the ordinary income in them stays the same in the partner's hands, and any shortfall in outside basis falls on other property instead. Section 732(c) sets the order:\n\n1. **Money** reduces outside basis first.\n2. **Unrealized receivables and inventory** take the partnership's basis in them, or less only if the basis left is too small even for them.\n3. **Other property** takes whatever remains, each item first up to the partnership's basis, with any shortfall spread over them.\n\n| Step | Kim's allocation | Basis left |\n|---|---:|---:|\n| Outside basis | | $25,000 |\n| Cash | $5,000 | 20,000 |\n| Inventory at Kodiak's basis | 12,000 | 8,000 |\n| Land, the remainder | 8,000 | 0 |\n\nThe land is the only other property, so it takes the full $8,000. That is $10,000 less than Kodiak's $18,000 basis in it, because in a nonliquidating distribution a property never takes more than the partnership's basis, but it can take less.\n\nSo Kim's basis in the land is $8,000. See [Allocating Basis Among Distributed Properties](/tcp/entity-tax-compliance/how-to-review-basis-schedules#allocating-basis-among-distributed-properties).",
+      "text": "When outside basis cannot cover everything distributed, §732(c) sets an order. It preserves the ordinary income built into inventory and unrealized receivables.\n\n1. **Money** reduces outside basis first.\n2. **Unrealized receivables and inventory** take the partnership's basis, or less only if too little basis remains for them.\n3. **Other property** takes what remains, up to the partnership's basis, sharing any shortfall.\n\nThe land is the only other property here, so it gets the leftover, which is below Kodiak's basis. See [Allocating Basis Among Distributed Properties](/tcp/entity-tax-compliance/how-to-review-basis-schedules#allocating-basis-among-distributed-properties).",
       "followups": [
         "What if Kim also received receivables?",
         "What if the land had been distributed alone?",
         "When does a distribution of property produce gain?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00402.mcq-steps.v2",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00402.mcq-explain-choices": 2,
-    "MCQ-TCP-00402.mcq-concept": 2,
+    "MCQ-TCP-00402.mcq-explain-choices": 3,
+    "MCQ-TCP-00402.mcq-concept": 3,
     "MCQ-TCP-00402.mcq-steps": 2
   }
 }

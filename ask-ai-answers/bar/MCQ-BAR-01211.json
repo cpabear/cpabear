@@ -3,33 +3,33 @@
   "hash": "cbfda1032791",
   "answers": [
     {
-      "id": "MCQ-BAR-01211.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-01211.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is as additions and deductions of a custodial fund. Bear City only transmits the state's money, with no administrative or direct financial involvement, so under GASB 24 it is a cash conduit.\n\n**As additions and deductions of a custodial fund.** This is the answer. State law fixes each district's share, so Bear chooses nothing; it has no say in how the money is used, so it monitors nothing; and it is not liable for how the districts spend it, so it bears no financial risk. A government that merely passes the grantor's money along reports it in a custodial fund, and the $2,000,000 never appears as revenue or expenditures of its governmental funds.\n\n**As revenue and intergovernmental expenditures of its general fund.** This is the general rule for pass-through grants, and it would be right if Bear took part in running the program: choosing which districts or projects qualify, monitoring compliance, paying a match, or being liable for disallowed costs. Bear does none of these.\n\n**As revenue of its general fund and a transfer out to the districts.** Transfers are flows between funds of the same government. The school districts are legally separate governments outside the city's reporting entity, so a payment to them could never be a transfer. Even under the general rule, it would be an intergovernmental expenditure.\n\n**As a liability of its general fund until the money is remitted.** A cash conduit does not run the money through its governmental funds at all. It reports the receipts and payments as additions and deductions of a custodial fund.",
+      "text": "The answer is as additions and deductions of a custodial fund. Bear only passes the state's money on, so it is a cash conduit.\n\n**As additions and deductions of a custodial fund.** This is the answer. Bear does not choose the shares, has no say in how the money is used, and is not liable for it. It has no administrative or direct financial involvement.\n\n**As revenue and intergovernmental expenditures of its general fund.** This applies when the government helps run or fund the program, such as by monitoring it or paying a match. Bear does neither.\n\n**As revenue of its general fund and a transfer out to the districts.** Transfers move money between funds of the same government. The districts are separate governments outside Bear's reporting entity.\n\n**As a liability of its general fund until the money is remitted.** A cash conduit keeps the money out of its governmental funds altogether.",
       "followups": [
         "What if the city could choose which districts received money?",
         "What does a custodial fund report at year-end here?",
         "Would a matching requirement change the answer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-01211.mcq-concept.v1",
+      "id": "MCQ-BAR-01211.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the cash conduit exception to the general rule for pass-through grants under GASB 24.\n\nThe idea: whether a grant is a government's own revenue depends on whether the government has a real role in the program. If it does, the program is partly its own. If it only passes the money along, it is holding someone else's money for a moment.\n\nThe rule:\n\n| Recipient's role | How it reports the grant |\n|---|---|\n| Administrative involvement (selecting subrecipients or projects, monitoring them, discretion over allocation) or direct financial involvement (a match, liability for disallowed costs) | Revenue and expenditures of a governmental fund; payments to other governments are intergovernmental expenditures |\n| Neither: it merely transmits the grantor's money | Additions and deductions of a custodial fund |\n\nBear City fails every test of involvement. State law fixes each district's share, so it allocates nothing. It has no say in how the money is used, so it monitors nothing. It is not liable for the districts' spending, so it has no financial stake. It is a cash conduit, and the $2,000,000 goes through a custodial fund as additions when received and deductions when remitted. That is why the answer is additions and deductions of a custodial fund. See [Pass-Through Grants](/bar/governmental-transactions-and-items/expenditures-and-expenses#pass-through-grants).",
+      "text": "Under GASB 24, a pass-through grant counts as a government's own revenue only if the government has a real role in the program.\n\nThat role can be **administrative involvement**, such as selecting or monitoring the recipients, or **direct financial involvement**, such as paying a match or being liable for disallowed costs. With either one, it reports revenue and expenditures. With neither, it is a **cash conduit** and reports additions and deductions of a custodial fund.\n\nBear has neither, so the $2,000,000 goes through a custodial fund. See [Pass-Through Grants](/bar/governmental-transactions-and-items/expenditures-and-expenses#pass-through-grants).",
       "followups": [
         "Why are the districts' payments not transfers out?",
         "How did Kodiak County's road aid example come out?",
         "Does a cash conduit report anything in its general fund?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-01211.mcq-explain-choices": 1,
-    "MCQ-BAR-01211.mcq-concept": 1,
+    "MCQ-BAR-01211.mcq-explain-choices": 2,
+    "MCQ-BAR-01211.mcq-concept": 2,
     "MCQ-BAR-01211.mcq-remember": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00817.mcq-concept.v1",
+      "id": "MCQ-BAR-00817.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the statement of changes in net assets for a defined contribution plan, and in particular which activity changes net assets and which only moves money around inside the plan.\n\nThe idea: net assets change only when money comes into the plan from outside, leaves it for good, or changes in value. Moving money from one plan asset to another changes nothing.\n\n| Item | Effect on net assets |\n|---|---|\n| Participant and employer contributions | Addition |\n| Rollovers from other plans | Addition |\n| Interest and dividends | Addition |\n| Net depreciation in fair value | Reduces additions |\n| Benefits paid and administrative expenses | Deductions |\n| New loans to participants | None: investments become notes receivable |\n| Loan principal repayments | None: notes receivable become cash or investments |\n\nParticipant loans are the trap. When a participant borrows, the plan sells investments and records a note receivable, an amount the participant owes back. When the participant repays principal, the note shrinks and the cash is reinvested. Neither step is an addition or a deduction.\n\nFor Panda: additions are $3,000,000 + $1,400,000 + $250,000 + $600,000 - $1,100,000 = $4,150,000, deductions are $2,700,000 + $120,000 = $2,820,000, and net assets at December 31, Year 3, are $19,300,000 + $4,150,000 - $2,820,000 = $20,630,000. See [Defined Contribution Plan Example](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#defined-contribution-plan-example).",
+      "text": "Net assets change only when money comes in from outside, leaves the plan for good, or changes in value.\n\n- **Additions:** participant and employer contributions, rollovers, interest, and dividends.\n- **Reduces additions:** net depreciation in the fair value of investments.\n- **Deductions:** benefits paid and administrative expenses.\n- **No effect:** new participant loans and principal repayments. They only swap investments for notes receivable, or back again.\n\nSo the loan figures drop out of Panda's roll-forward.\n\nSee [Defined Contribution Plan Example](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#defined-contribution-plan-example).",
       "followups": [
         "How are participant loans measured on the statement of net assets?",
         "How do a 401(k)'s additions differ from a pension plan's?",
         "Where do forfeitures show up on this statement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00817.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00817.mcq-explain-choices": 1,
-    "MCQ-BAR-00817.mcq-concept": 1,
+    "MCQ-BAR-00817.mcq-concept": 2,
     "MCQ-BAR-00817.mcq-steps": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "811fe6a5157a",
   "answers": [
     {
-      "id": "MCQ-REG-00005.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00005.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that each gives informed consent, confirmed in writing within 30 days after the consent. Asking for innocent spouse relief for Alex would shift the liability to Morgan, so representing Alex is directly adverse to Morgan, a conflict of interest. The stem already gives two of the three conditions for going ahead (the CPA can represent both competently and diligently, and no law prohibits it), so the question is about the third.\n\n**Each gives informed consent, confirmed in writing within 30 days.** This is the answer. Circular 230 §10.29 lets the CPA proceed if each affected client gives informed consent, confirmed in writing within a reasonable time and no later than 30 days after the consent. She must keep the written confirmations for at least 36 months after the representation ends.\n\n**Each consents orally, and the CPA documents both consents in her own files.** Consent may come first and be confirmed afterward, but the confirmation has to be in writing from each affected client. A note in the CPA's own files is her record, not the clients' confirmation.\n\n**The IRS Office of Professional Responsibility approves.** OPR enforces Circular 230 and disciplines practitioners; it does not approve conflicts in advance. Only the affected clients can waive a conflict, because it is their interests at stake.\n\n**The CPA discloses the conflict to the revenue agent.** Telling the IRS cures nothing. The conflict is between Alex and Morgan, so the consent that matters is theirs.",
+      "text": "The answer is that each gives informed consent, confirmed in writing within 30 days after the consent. Relief for Alex would shift the liability to Morgan, so the CPA has a conflict of interest that both clients must accept.\n\n**Each gives informed consent, confirmed in writing within 30 days.** This is the answer. The other two conditions are already met: the CPA can represent both competently and diligently, and no law prohibits it.\n\n**Each consents orally, and the CPA documents both consents in her own files.** Each client must confirm the consent in writing. The CPA's own note is not the client's confirmation.\n\n**The IRS Office of Professional Responsibility approves.** OPR disciplines practitioners. It does not approve conflicts in advance.\n\n**The CPA discloses the conflict to the revenue agent.** The interests at stake are Alex's and Morgan's, so the consent must be theirs.",
       "followups": [
         "What if the CPA doubted she could serve both diligently?",
         "What if Morgan refuses to consent?",
         "How long must the CPA keep the written confirmations?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00005.mcq-concept.v1",
+      "id": "MCQ-REG-00005.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests conflicts of interest under Circular 230. In plain English, a practitioner should not serve two clients whose interests clash, unless the practitioner can do justice to both and each client knowingly agrees.\n\nA conflict of interest exists when representing one client is directly adverse to another client, or when there is a significant risk that the representation will be materially limited by the practitioner's own interests or duties to someone else. The practitioner may still go ahead if all three conditions are met:\n\n1. The practitioner reasonably believes they can represent each affected client competently and diligently.\n2. The representation is not prohibited by law.\n3. Each affected client gives informed consent, confirmed in writing within a reasonable time and no later than 30 days after the consent.\n\nThe practitioner keeps the written confirmations for at least 36 months after the engagement ends.\n\nInnocent spouse relief for Alex would move the liability onto Morgan, which is directly adverse to Morgan. The stem supplies the first two conditions: the CPA reasonably believes she can represent both, and no law prohibits it. What remains is the clients' informed consent, each confirmed in writing within 30 days. That is the condition, and neither OPR nor the revenue agent has any part in it. See [Conflicts of Interest](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#conflicts-of-interest).",
+      "text": "A conflict of interest exists when representing one client is directly adverse to another, or when there is a significant risk that the practitioner's own interests or duties to someone else will materially limit the representation.\n\nThe practitioner may still go ahead if all three conditions are met:\n\n1. The practitioner reasonably believes they can represent each affected client competently and diligently.\n2. The representation is not prohibited by law.\n3. Each affected client gives informed consent, confirmed in writing within a reasonable time and no later than 30 days after the consent.\n\nThe practitioner keeps the written confirmations for at least 36 months after the engagement ends.\n\nThe question gives the first two conditions, so only the clients' consent is missing. See [Conflicts of Interest](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#conflicts-of-interest).",
       "followups": [
         "Can a conflict exist between two business clients?",
         "Can the CPA's own interests create a conflict?",
         "What if the law prohibited the dual representation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00005.mcq-explain-choices": 1,
-    "MCQ-REG-00005.mcq-concept": 1,
+    "MCQ-REG-00005.mcq-explain-choices": 2,
+    "MCQ-REG-00005.mcq-concept": 2,
     "MCQ-REG-00005.mcq-remember": 1
   }
 }

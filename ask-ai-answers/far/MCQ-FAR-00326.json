@@ -3,33 +3,33 @@
   "hash": "46d4110c9766",
   "answers": [
     {
-      "id": "MCQ-FAR-00326.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00326.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the cash dividend declared on December 15, Year 2, payable on January 10, Year 3. The board's declaration is a past event that obligates Bear to pay cash, so it creates a liability.\n\n**A 10% stock dividend declared on December 15, Year 2, distributable on January 10, Year 3.** A stock dividend is settled with Bear's own shares, not with cash or other assets, so Bear will transfer no economic benefit. The declaration creates no liability. Until the shares are distributed, they are shown in equity as stock dividend distributable.\n\n**A cash dividend declared on December 15, Year 2, payable on January 10, Year 3.** This is the answer. Once the board declares a cash dividend, Bear is obligated to pay its stockholders. It reports dividends payable as a current liability at December 31, Year 2, until it pays on January 10.\n\n**Dividends in arrears on cumulative preferred stock that the board has not declared.** Cumulative preferred stockholders must receive their missed dividends before common stockholders get anything, but nothing obligates Bear to pay them until the board declares a dividend. Dividends in arrears are disclosed in the notes, not recorded.\n\n**Expected losses from future storms at warehouses that Bear has chosen to self-insure.** Choosing to bear a risk creates no present obligation. Until a storm actually happens, no past event has created a liability, however likely future losses are.",
+      "text": "The answer is the cash dividend declared on December 15, Year 2, payable on January 10, Year 3. The declaration obligates Bear to pay cash.\n\n**A 10% stock dividend declared on December 15, Year 2, distributable on January 10, Year 3.** It is paid in Bear's own shares, not an economic benefit. It stays in equity as stock dividend distributable.\n\n**A cash dividend declared on December 15, Year 2, payable on January 10, Year 3.** This is the answer. Bear reports dividends payable as a current liability.\n\n**Dividends in arrears on cumulative preferred stock that the board has not declared.** Nothing is owed until the board declares them. They are disclosed in the notes.\n\n**Expected losses from future storms at warehouses that Bear has chosen to self-insure.** No storm has happened, so no past event has created a liability.",
       "followups": [
         "What entry records the cash dividend declaration?",
         "When would dividends in arrears become a liability?",
         "Where does stock dividend distributable appear?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00326.mcq-concept.v1",
+      "id": "MCQ-FAR-00326.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests which dividend-related items, and which risks, meet the definition of a liability.\n\nThe idea: a liability is a present obligation to transfer an economic benefit, created by a past event. Each item in the question fails or passes on one of those words.\n\n| Item | Past event? | Transfer of an economic benefit? | Liability? |\n|---|---|---|---|\n| Cash dividend declared | Yes, the declaration | Yes, cash | Yes |\n| Stock dividend declared | Yes, the declaration | No, Bear's own shares | No, equity |\n| Dividends in arrears, undeclared | No declaration yet | Not until declared | No, disclosed |\n| Future storm losses, self-insured | No storm yet | Not yet | No |\n\nThe rule for dividends: a cash dividend becomes a liability on the **declaration date**, when the board's vote obligates the company to pay. A stock dividend stays in equity, and dividends in arrears wait for a declaration. In the chapter's example, a $2 per share dividend on 50,000 shares, declared December 15 and payable January 10, is reported as $100,000 of dividends payable at December 31:\n\n```journal\nDec 15\nDr. Retained earnings[e] 100,000\nCr. Dividends payable[l] 100,000\n```\n\nSo the cash dividend declared on December 15, Year 2, is the liability. See [Dividends Payable](/far/liabilities/current-liabilities-and-contingencies#dividends-payable).",
+      "text": "A liability is a present obligation to transfer an economic benefit, created by a past event.\n\n- A **cash dividend** becomes a liability on the **declaration date**.\n- A **stock dividend** is settled in shares, so it stays in equity.\n- **Dividends in arrears** wait for a declaration and are only disclosed.\n- **Self-insured losses** are not liabilities until a loss event happens.\n\nSee [Dividends Payable](/far/liabilities/current-liabilities-and-contingencies#dividends-payable).",
       "followups": [
         "What happens to dividends payable on the payment date?",
         "Is dividends payable always a current liability?",
         "What does a self-insurer accrue after a storm hits?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-00326.mcq-explain-choices": 1,
-    "MCQ-FAR-00326.mcq-concept": 1,
+    "MCQ-FAR-00326.mcq-explain-choices": 2,
+    "MCQ-FAR-00326.mcq-concept": 2,
     "MCQ-FAR-00326.mcq-remember": 1
   }
 }

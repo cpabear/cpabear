@@ -3,33 +3,33 @@
   "hash": "341fed0a4df5",
   "answers": [
     {
-      "id": "MCQ-AUD-00959.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00959.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is no, because PCAOB standards allow negative requests only with other procedures. Grizzly is an issuer, so AS 2310 applies, and under it negative requests alone never provide sufficient appropriate evidence.\n\n**Yes, because all four conditions in the AICPA standard are met.** The facts do meet AU-C 505's four conditions: low assessed risk with controls tested, a large number of small, similar balances, a very low expected exception rate, and no reason to think customers will ignore the requests. For a nonissuer like Bear Co., that would allow negative requests as the sole substantive procedure. But AU-C 505 governs nonissuer audits. Grizzly is an issuer, so the AICPA conditions do not decide the question.\n\n**No, because PCAOB standards allow them only with other procedures.** This is the answer. Under AS 2310, negative requests can supplement other substantive procedures, such as positive requests or tests of cash received after year-end, but they can never be the only procedure for an assertion, however favorable the facts.\n\n**Yes, if the requests are sent on the auditor's letterhead instead of Grizzly's.** Letterhead has nothing to do with it. Confirmation requests properly go out on the client's letterhead because the customer's relationship is with the client. The PCAOB rule rests on what silence can prove, and silence proves no more on the auditor's stationery.\n\n**No, because negative requests may never be used in an issuer audit.** Too strong. Negative requests may be used in an issuer audit; they simply cannot stand alone. This choice reaches the right \"no\" for the wrong reason.",
+      "text": "The answer is no, because PCAOB standards allow negative requests only with other procedures. Grizzly is an issuer, so AS 2310 applies.\n\n**Yes, because all four conditions in the AICPA standard are met.** The facts meet AU-C 505's conditions, but that standard covers nonissuers.\n\n**No, because PCAOB standards allow them only with other procedures.** This is the answer. Negative requests alone never provide sufficient appropriate evidence.\n\n**Yes, if the requests are sent on the auditor's letterhead instead of Grizzly's.** Letterhead has nothing to do with what silence can prove.\n\n**No, because negative requests may never be used in an issuer audit.** This is too strong. Negative requests may be used in an issuer audit, just not alone.",
       "followups": [
         "Which procedures could Grizzly's auditor pair with negative requests?",
         "Would the answer change for Bear Co.?",
         "Why is silence weak evidence of existence?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00959.mcq-concept.v1",
+      "id": "MCQ-AUD-00959.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the AICPA and PCAOB standards differ on negative confirmation requests.\n\nA negative request asks the customer to reply only if it disagrees. Silence is taken as agreement, but silence may mean only that the request was ignored, so both sets of standards treat negative requests as weak evidence. They differ on whether that weak evidence can ever be enough by itself:\n\n| | AU-C 505 (nonissuers) | AS 2310 (issuers) |\n|---|---|---|\n| Negative requests as the only substantive procedure for an assertion | Allowed only when all four conditions hold | Never: they never provide sufficient appropriate evidence alone |\n| Negative requests with other procedures | Allowed | Allowed, to supplement other substantive procedures |\n\nThe four AICPA conditions are a low assessed risk of material misstatement with evidence that the relevant controls operate effectively, a large number of small, homogeneous balances, a very low expected exception rate, and no reason to believe recipients will disregard the requests.\n\nGrizzly's facts satisfy all four, which is what makes the question tempting. But Grizzly is an issuer, so AS 2310 governs, and the four conditions do not matter. Honeycomb & Hollow may send negative requests to Grizzly's customers only to supplement other substantive procedures, such as positive requests or tests of cash received after year-end. So the answer is no, because PCAOB standards allow them only with other procedures. See [Confirmation Request](/aud/completing-the-audit-and-reporting/sample-audit-letters#confirmation-request).",
+      "text": "A negative request asks for a reply only if the customer disagrees. Silence may mean it was ignored, so it is weak evidence.\n\n| | AU-C 505 (nonissuers) | AS 2310 (issuers) |\n|---|---|---|\n| Negative requests alone | Only if all four conditions hold | Never |\n| With other procedures | Allowed | Allowed |\n\nThe four conditions are low assessed risk with effective controls, many small similar balances, a very low expected exception rate, and no reason to think requests will be disregarded. Grizzly meets them, but is an issuer. See [Confirmation Request](/aud/completing-the-audit-and-reporting/sample-audit-letters#confirmation-request).",
       "followups": [
         "What does the negative request say about silence?",
         "Which standard governs Bear's confirmations?",
         "Who controls the requests in an issuer audit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00959.mcq-explain-choices": 1,
-    "MCQ-AUD-00959.mcq-concept": 1,
+    "MCQ-AUD-00959.mcq-explain-choices": 2,
+    "MCQ-AUD-00959.mcq-concept": 2,
     "MCQ-AUD-00959.mcq-remember": 1
   }
 }

@@ -30,9 +30,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-gains-and-losses.amount-realized-with-debt.card-matters.v1",
+          "id": "reg-gains-and-losses.amount-realized-with-debt.card-matters.v2",
           "preset": "card-matters",
-          "text": "Leave the mortgage out and $60,000 of gain disappears from the return. At a 15% rate, that is $9,000 of tax the seller still owes, with interest, once the closing papers are compared with what was reported.\n\nThe rule exists because the borrowed money already helped the seller. A loan used to buy or hold property counts in basis as if it were the owner's own cash, so escaping the loan has to count too. It also catches sellers off guard at closing: they collect $140,000 after the commission but are taxed on an $80,000 gain, so they should not judge their tax bill by the size of the check.",
+          "text": "Leave out the mortgage and $60,000 of gain vanishes, about $9,000 of tax at 15%, plus interest. Debt counts because loan money already went into basis, so escaping it is like cash. The check is $140,000 after commission, but gain is $80,000.",
           "followups": [
             "What other selling expenses reduce the amount realized?",
             "When is a realized gain not recognized?",
@@ -45,7 +45,7 @@
       "versions": {
         "reg-gains-and-losses.amount-realized-with-debt.card-plain": 1,
         "reg-gains-and-losses.amount-realized-with-debt.card-steps": 1,
-        "reg-gains-and-losses.amount-realized-with-debt.card-matters": 1
+        "reg-gains-and-losses.amount-realized-with-debt.card-matters": 2
       }
     },
     {
@@ -77,9 +77,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-gains-and-losses.capital-asset-classification.card-matters.v1",
+          "id": "reg-gains-and-losses.capital-asset-classification.card-matters.v2",
           "preset": "card-matters",
-          "text": "The label sets the price of a gain and the value of a loss. A long-term gain on a capital asset is taxed at a lower rate than wages, so someone who wrongly calls inventory a capital asset pays too little and hears about it later.\n\nOn the loss side, it flips. A capital loss an individual cannot use against gains is limited to $3,000 a year, while a loss on business property may be deducted in full. Calling a work van a capital asset could strand a loss for years. And labeling a personal car a capital asset, which is right, still gives no deduction if it is sold at a loss.",
+          "text": "The label sets the rate on a gain and the use of a loss. Long-term capital gains get lower rates, so calling inventory capital underpays tax. A net capital loss offsets only $3,000 of ordinary income a year, so calling a work van capital could strand a loss. A personal-car loss is not deductible.",
           "followups": [
             "What is Section 1231 property?",
             "Why is a personal loss not deductible?",
@@ -92,7 +92,7 @@
       "versions": {
         "reg-gains-and-losses.capital-asset-classification.card-plain": 1,
         "reg-gains-and-losses.capital-asset-classification.card-example": 1,
-        "reg-gains-and-losses.capital-asset-classification.card-matters": 1
+        "reg-gains-and-losses.capital-asset-classification.card-matters": 2
       }
     },
     {
@@ -112,9 +112,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-gains-and-losses.section-1231-property.card-example.v1",
+          "id": "reg-gains-and-losses.section-1231-property.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc. runs a warehouse business and sells several things this year:\n\n| Property | What it is |\n|---|---|\n| Forklift used for three years | Section 1231 property |\n| Land under the warehouse, used for five years | Section 1231 property |\n| Forklift used for four months | Not Section 1231: held too short a time |\n| Goods bought to resell | Inventory, ordinary income |\n| Vacant lot held for investment | Capital asset |\n\nThe two forklifts are the same machine, and time alone separates them. The two pieces of land differ only in use: one works for the business, and the other just waits to rise in value.",
+          "text": "| Property Polar Inc. sells | What it is |\n|---|---|\n| Forklift used three years | Section 1231 |\n| Land under its warehouse, five years | Section 1231 |\n| Forklift used four months | Not 1231: held one year or less |\n| Goods for resale | Inventory: ordinary income |\n| Vacant investment lot | Capital asset |\n\nThe two forklifts differ only in how long Polar held them.",
           "followups": [
             "What if Polar rented out the vacant lot?",
             "How are the Section 1231 results netted?",
@@ -124,9 +124,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-gains-and-losses.section-1231-property.card-matters.v1",
+          "id": "reg-gains-and-losses.section-1231-property.card-matters.v2",
           "preset": "card-matters",
-          "text": "Owners of this kind of property get a better deal than owners of almost anything else, so putting an asset in the wrong box is costly. Suppose a sole proprietor sells land used in the business at a $60,000 loss and has no capital gains. As Section 1231 property, the whole loss can offset other income this year. Mislabeled as a capital asset, it yields $3,000 a year.\n\nThe one-year line matters too. A machine sold at a gain in month eleven brings ordinary income, while a few weeks more would put it in the favored category. The purchase date on the asset records is what settles it.",
+          "text": "A sole proprietor selling business land at a $60,000 loss, with no capital gains, can deduct it all against other income as Section 1231 property. Mislabeled as capital, it yields $3,000 a year. A machine must be held more than one year to qualify, though gain up to its depreciation is still ordinary income.",
           "followups": [
             "What happens when gains and losses are both present?",
             "Do depreciation deductions affect the character of gain?",
@@ -138,8 +138,8 @@
       ],
       "versions": {
         "reg-gains-and-losses.section-1231-property.card-plain": 1,
-        "reg-gains-and-losses.section-1231-property.card-example": 1,
-        "reg-gains-and-losses.section-1231-property.card-matters": 1
+        "reg-gains-and-losses.section-1231-property.card-example": 2,
+        "reg-gains-and-losses.section-1231-property.card-matters": 2
       }
     },
     {
@@ -194,9 +194,9 @@
       "hash": "aeb5ef0feeb6",
       "answers": [
         {
-          "id": "reg-gains-and-losses.nonbusiness-bad-debt.card-plain.v1",
+          "id": "reg-gains-and-losses.nonbusiness-bad-debt.card-plain.v2",
           "preset": "card-plain",
-          "text": "Lending money to a friend is not your business, so when the money is gone for good, the tax law treats it like a personal investment that failed. It fixes the label, too: a short-term capital loss, even if the loan was ten years old.\n\nThere are two catches. You have to wait until nothing at all can be collected, because hope of getting half back means the loss is not final. And you must really have put money in. If someone simply never paid you for work, and you never reported that pay as income, you have lost time but nothing the tax law can count.",
+          "text": "A loan to a friend is not your business, so if it can never be collected, it is a short-term capital loss, however old. You must wait until nothing at all can be recovered, and you must have put money in. Unpaid fees you never reported as income don't count.",
           "followups": [
             "What makes a loan to a friend a real debt?",
             "How much of the loss can I deduct each year?",
@@ -231,7 +231,7 @@
         }
       ],
       "versions": {
-        "reg-gains-and-losses.nonbusiness-bad-debt.card-plain": 1,
+        "reg-gains-and-losses.nonbusiness-bad-debt.card-plain": 2,
         "reg-gains-and-losses.nonbusiness-bad-debt.card-example": 1,
         "reg-gains-and-losses.nonbusiness-bad-debt.card-matters": 1
       }
@@ -312,9 +312,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-gains-and-losses.taxable-digital-asset-events.card-matters.v1",
+          "id": "reg-gains-and-losses.taxable-digital-asset-events.card-matters.v2",
           "preset": "card-matters",
-          "text": "Swaps are where people get hurt, because the tax comes without any cash to pay it. Suppose an investor trades coins with a $20,000 gain for a new token, and the token is nearly worthless by December. If the investor still holds it at year end, the $20,000 gain is taxed, and there is no loss yet to set against it.\n\nErrors go the other way as well. An investor who reports a move between their own wallets as a sale pays tax on a gain that never happened. Because Form 1040 asks every filer about digital assets, and brokers now report sales, a swap left off the return is also likely to be noticed.",
+          "text": "A swap can create tax with no cash to pay it: a $20,000 gain is taxed even if the new token then collapses but is still held. Reporting a move between your own wallets as a sale taxes a gain that never happened. Brokers report sales, so omitted swaps get noticed.",
           "followups": [
             "What does Form 1099-DA report?",
             "Can a loss on crypto offset gains on stock?",
@@ -327,7 +327,7 @@
       "versions": {
         "reg-gains-and-losses.taxable-digital-asset-events.card-plain": 1,
         "reg-gains-and-losses.taxable-digital-asset-events.card-example": 1,
-        "reg-gains-and-losses.taxable-digital-asset-events.card-matters": 1
+        "reg-gains-and-losses.taxable-digital-asset-events.card-matters": 2
       }
     },
     {
@@ -406,9 +406,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "reg-gains-and-losses.bitcoin-wash-sale.card-matters.v1",
+          "id": "reg-gains-and-losses.bitcoin-wash-sale.card-matters.v2",
           "preset": "card-matters",
-          "text": "An investor who assumes that the stock rule covers bitcoin leaves a real loss off the return. A $12,000 loss could cancel $12,000 of gains on other investments this year. Added to basis by mistake, it does nothing until the new bitcoin is sold, and the basis records are wrong in the meantime.\n\nThe answer depends on what the asset is, not on its being digital. A token that is itself a security falls under the wash sale rule, so its holder cannot rely on the bitcoin answer. And since this is a gap in the statute rather than a stated benefit, it holds only as long as current law does.",
+          "text": "An investor who wrongly applies the stock rule leaves a real loss off the return. A $12,000 loss could cancel $12,000 of other gains this year. A token that is itself a security does fall under the wash sale rule, and current law could change.",
           "followups": [
             "How does the wash sale rule work for stock?",
             "Are digital assets always capital assets?",
@@ -421,7 +421,7 @@
       "versions": {
         "reg-gains-and-losses.bitcoin-wash-sale.card-plain": 1,
         "reg-gains-and-losses.bitcoin-wash-sale.card-example": 1,
-        "reg-gains-and-losses.bitcoin-wash-sale.card-matters": 1
+        "reg-gains-and-losses.bitcoin-wash-sale.card-matters": 2
       }
     },
     {
@@ -570,9 +570,9 @@
       "hash": "bc7dd8e380a1",
       "answers": [
         {
-          "id": "reg-gains-and-losses.section-1244-computation.card-plain.v1",
+          "id": "reg-gains-and-losses.section-1244-computation.card-plain.v2",
           "preset": "card-plain",
-          "text": "Putting money into a small new company is risky, and the tax law softens the blow if it fails. Normally, an investment loss is a capital loss, which is slow to use. For qualifying small business stock, the first slice of the loss is treated like a business loss instead, so it can offset wages and other income right away.\n\nFor a married couple filing jointly, that slice is up to $100,000 a year. The $30,000 above it goes back to being a normal capital loss. The break rewards the people who actually funded the company, so someone who later bought the shares from them does not get it.",
+          "text": "A loss on stock is normally capital, which is slow to use. For qualifying small business stock bought from the corporation, up to $100,000 a year on a joint return is ordinary, so it offsets wages. The other $30,000 is capital. A later buyer of the shares gets no break.",
           "followups": [
             "What makes a corporation qualify under Section 1244?",
             "What is the limit for a single filer?",
@@ -607,7 +607,7 @@
         }
       ],
       "versions": {
-        "reg-gains-and-losses.section-1244-computation.card-plain": 1,
+        "reg-gains-and-losses.section-1244-computation.card-plain": 2,
         "reg-gains-and-losses.section-1244-computation.card-steps": 1,
         "reg-gains-and-losses.section-1244-computation.card-matters": 1
       }

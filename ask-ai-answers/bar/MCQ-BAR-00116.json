@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00116.mcq-concept.v1",
+      "id": "MCQ-BAR-00116.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests absorption costing income, and why it exceeds variable costing income when production exceeds sales.\n\nUnder absorption costing, which GAAP requires, fixed manufacturing overhead is a product cost. It is spread over the units produced and expensed only as those units are sold. Selling and administrative costs, fixed and variable, are period costs under both methods.\n\nSun Bear's year under both methods:\n\n| Year 1 | Absorption | Variable |\n|---|---:|---:|\n| Sales, 20,000 × $60 | $1,200,000 | $1,200,000 |\n| Cost of goods sold, 20,000 at $36 and at $24 | (720,000) | (480,000) |\n| Variable selling and administrative, 20,000 × $3 | (60,000) | (60,000) |\n| Fixed manufacturing overhead | | (300,000) |\n| Fixed selling and administrative | (150,000) | (150,000) |\n| Operating income | $270,000 | $210,000 |\n\nThe fixed overhead rate is $300,000 ÷ 25,000 = $12 a unit. Absorption costing expensed 20,000 × $12 = $240,000 of the $300,000 through cost of goods sold and carried the other 5,000 × $12 = $60,000 in ending inventory. Variable costing expensed all $300,000. That $60,000 is the whole gap between the incomes, as the chapter's formula says: change in inventory units × fixed overhead per unit = 5,000 × $12 = $60,000. See [Why the Choice Matters to Managers](/bar/business-analysis-historical/activity-based-and-variable-costing#why-the-choice-matters-to-managers).",
+      "text": "Under absorption costing, which GAAP requires, fixed manufacturing overhead is a product cost. It is spread over the units produced and expensed only when those units are sold. Selling and administrative costs are period costs under both methods.\n\nSo when a company produces more than it sells, part of the year's fixed overhead stays in inventory, and absorption income is higher than variable income. The gap equals the units added to inventory × fixed overhead per unit: 5,000 × $12 = $60,000.\n\nSee [Why the Choice Matters to Managers](/bar/business-analysis-historical/activity-based-and-variable-costing#why-the-choice-matters-to-managers).",
       "followups": [
         "What happens to the deferred $60,000 next year?",
         "Which income would a manager paid on profit prefer here?",
         "What gross profit does Sun Bear report?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00116.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00116.mcq-explain-choices": 1,
-    "MCQ-BAR-00116.mcq-concept": 1,
+    "MCQ-BAR-00116.mcq-concept": 2,
     "MCQ-BAR-00116.mcq-steps": 1
   }
 }

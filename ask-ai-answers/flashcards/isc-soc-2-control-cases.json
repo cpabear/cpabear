@@ -300,9 +300,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-soc-2-control-cases.skipped-restore-test.card-example.v1",
+          "id": "isc-soc-2-control-cases.skipped-restore-test.card-example.v2",
           "preset": "card-example",
-          "text": "Bear Co. has two controls for checking who can enter its server room: a badge review every quarter, and a full access audit each August. Both are in its description. The review for July to September was not done.\n\nThe August audit, which the service auditor tested, covered every badge and removed two that were out of date. It fell in the same quarter and addressed the same risk, so the criterion can still be **met**, and the opinion is unmodified.\n\nThe report says: \"Exception noted. For 1 of the 4 quarters tested, no badge review was performed.\" Had the audit been in January, nothing would have covered that summer, and the answer could change.",
+          "text": "Bear Co. reviews badges quarterly and audits all access each August. The July to September review was skipped. The August audit, tested by the service auditor, covered every badge, so the criterion is **met**. The report still notes: \"For 1 of the 4 quarters tested, no badge review was performed.\"",
           "followups": [
             "Why were all four quarters tested, not two?",
             "Must the August audit be tested separately?",
@@ -326,7 +326,7 @@
       ],
       "versions": {
         "isc-soc-2-control-cases.skipped-restore-test.card-plain": 1,
-        "isc-soc-2-control-cases.skipped-restore-test.card-example": 1,
+        "isc-soc-2-control-cases.skipped-restore-test.card-example": 2,
         "isc-soc-2-control-cases.skipped-restore-test.card-matters": 1
       }
     },
@@ -335,9 +335,9 @@
       "hash": "0afd60987f3e",
       "answers": [
         {
-          "id": "isc-soc-2-control-cases.capacity-warning-period.card-plain.v1",
+          "id": "isc-soc-2-control-cases.capacity-warning-period.card-plain.v2",
           "preset": "card-plain",
-          "text": "A low-fuel light is helpful only if it comes on early enough to reach a gas station. If the light gives you 50 miles and the next station is 60 miles away, you will run dry even if you turn off the highway the moment it glows.\n\nHere the alert gives five days, and the team needs six. Nobody has to be slow or careless for this to fail. The storage fills up while the new storage is still on its way. The warning was set too late for the time the job takes, and that is a mistake in the plan, not in the work.",
+          "text": "It is like a low-fuel light that gives 50 miles when the next station is 60 miles away. The alert leaves five days, but responding and adding storage take six. Storage fills before the new capacity arrives, even if everyone acts on time. That is a design flaw.",
           "followups": [
             "What threshold would give enough warning?",
             "Does faster growth make the problem worse?",
@@ -347,9 +347,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-soc-2-control-cases.capacity-warning-period.card-steps.v1",
+          "id": "isc-soc-2-control-cases.capacity-warning-period.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Find the room left when the alert sounds.** 100 - 85 = 15 points.\n2. **Turn it into days.** Usage grows 3 points a day: 15 ÷ 3 = **5 days** of warning.\n3. **Add up the time the team needs.** 2 days to respond + 4 days to add storage = **6 days**.\n4. **Compare.** 5 is less than 6, so storage fills 1 day before the new capacity is ready. The design is **not suitable**.\n\nThe usual slip is to compare the 5 days with the 4 days of installation and call it safe. The 2 days that the control allows for responding count too.\n\nTo fix it, the alert must sound earlier. Six days of growth is 6 × 3 = 18 points, and 100 - 18 = 82, so the threshold has to be below 82%.",
+          "text": "1. **Room left at the alert:** 100 - 85 = 15 points.\n2. **Days of warning:** 15 ÷ 3 = 5 days.\n3. **Days needed:** 2 to respond + 4 to add storage = 6 days.\n4. **Compare:** 5 is less than 6, so the design is **not suitable**.\n\nTo fix it, set the alert threshold below 82%, which is 100 - (6 × 3).",
           "followups": [
             "What if the team always responds the same day?",
             "Why use the growth rate at peak?",
@@ -372,8 +372,8 @@
         }
       ],
       "versions": {
-        "isc-soc-2-control-cases.capacity-warning-period.card-plain": 1,
-        "isc-soc-2-control-cases.capacity-warning-period.card-steps": 1,
+        "isc-soc-2-control-cases.capacity-warning-period.card-plain": 2,
+        "isc-soc-2-control-cases.capacity-warning-period.card-steps": 2,
         "isc-soc-2-control-cases.capacity-warning-period.card-matters": 1
       }
     },
@@ -535,9 +535,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-soc-2-control-cases.backup-deletion-deadline.card-steps.v1",
+          "id": "isc-soc-2-control-cases.backup-deletion-deadline.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Find what disappears last.** After the production data is deleted, the newest backup still holds a copy, and it is kept for 14 days. That copy is the one to plan around.\n2. **Count back from the deadline.** 60 - 14 = 46, so production data must be deleted by **day 46**.\n3. **Check it forward.** Deleted on day 46, the last copy expires on day 46 + 14 = 60, just in time.\n4. **Test the script as scheduled.** Deleted on day 60, the last copy expires on day 60 + 14 = 74, which is 14 days late.\n\nThe slip is to stop at production: \"The script runs by day 60, so the promise is kept.\" It promised *all* data, and backups are data.",
+          "text": "1. **Find what disappears last:** a backup made just before deletion lasts 14 more days.\n2. **Count back:** 60 - 14 = **day 46** to delete production data.\n3. **Check:** the last copy expires on day 46 + 14 = 60.\n\nA script run on day 60 would leave copies until day 74, and backups are data too.",
           "followups": [
             "What if backups were kept for 70 days?",
             "Is a script that skips one customer different?",
@@ -561,7 +561,7 @@
       ],
       "versions": {
         "isc-soc-2-control-cases.backup-deletion-deadline.card-plain": 1,
-        "isc-soc-2-control-cases.backup-deletion-deadline.card-steps": 1,
+        "isc-soc-2-control-cases.backup-deletion-deadline.card-steps": 2,
         "isc-soc-2-control-cases.backup-deletion-deadline.card-matters": 1
       }
     }

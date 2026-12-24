@@ -453,9 +453,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-conceptual-framework.going-concern-look-forward.card-matters.v1",
+          "id": "far-conceptual-framework.going-concern-look-forward.card-matters.v2",
           "preset": "card-matters",
-          "text": "Count from the balance sheet date and the window here closes on December 31, Year 2. The loan due three months later is never considered, and no warning is given. A supplier who starts selling to the company on credit in April Year 2 has no idea that a large payment, perhaps one it cannot make, is less than a year away.\n\nThe balance sheet does not sound the alarm either. On December 31, Year 1, the loan was still 15 months off, so it was listed with the long-term debts. The supplier would have to notice the due date in the notes and work out the danger alone.",
+          "text": "Counting from the balance sheet date would end the window on December 31, Year 2, and miss the loan. No warning would be given, and a supplier extending credit would not know a large payment is less than a year away.",
           "followups": [
             "What makes a doubt substantial?",
             "When do management's plans remove the doubt?",
@@ -468,7 +468,7 @@
       "versions": {
         "far-conceptual-framework.going-concern-look-forward.card-plain": 1,
         "far-conceptual-framework.going-concern-look-forward.card-example": 1,
-        "far-conceptual-framework.going-concern-look-forward.card-matters": 1
+        "far-conceptual-framework.going-concern-look-forward.card-matters": 2
       }
     },
     {

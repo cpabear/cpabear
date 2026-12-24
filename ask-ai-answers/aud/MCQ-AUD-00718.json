@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00718.mcq-concept.v1",
+      "id": "MCQ-AUD-00718.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the difference between evidence that an asset exists and evidence that the entity owns it. Seeing an asset proves that it exists, not that the entity owns it: a building can be rented, and a machine on the plant floor may be leased or on loan from a supplier. So the auditor tests the rights assertion separately, with documents that show title.\n\nThe chapter's evidence of ownership, by type of asset:\n\n| Asset | Evidence of title |\n|---|---|\n| Land and buildings | The deed, compared with the copy recorded in the county's public records, supported by the title insurance policy and property tax bills addressed to the entity |\n| Vehicles | Certificates of title |\n| Equipment | Paid vendor invoices and purchase contracts in the entity's name, since equipment has no title document |\n\nThe test also runs the other way: equipment used under a lease does not belong in owned PP&E. Under ASC 842 a lessee reports it as a right-of-use asset, and reading lease agreements and reviewing rent and lease expense helps the auditor tell the two apart.\n\nBear's assets are land and a building, so the most persuasive evidence of ownership is the recorded deed, backed by property tax bills addressed to Bear. Touring the building, recalculating depreciation, and scanning repairs expense address existence, accuracy, and completeness instead. See [Evidence of Ownership](/aud/auditing-specific-accounts-and-transactions/auditing-property-plant-and-equipment#evidence-of-ownership).",
+      "text": "Seeing an asset proves it exists, not that the entity owns it: it may be rented or leased. So rights are tested with title documents.\n\n| Asset | Evidence of title |\n|---|---|\n| Land and buildings | The deed, compared with the copy recorded in the county's public records, supported by the title insurance policy and property tax bills addressed to the entity |\n| Vehicles | Certificates of title |\n| Equipment | Paid vendor invoices and purchase contracts in the entity's name, since equipment has no title document |\n\nLeased equipment is not owned PP&E. A lessee reports a right-of-use asset under ASC 842, found by reading leases and rent expense.\n\nFor Bear's land and building, the recorded deed and tax bills are best. See [Evidence of Ownership](/aud/auditing-specific-accounts-and-transactions/auditing-property-plant-and-equipment#evidence-of-ownership).",
       "followups": [
         "Does a mortgage on the building change who owns it?",
         "Which assertion does touring the building support?",
         "How would a lease show up in Bear's records?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00718.mcq-explain-choices": 1,
-    "MCQ-AUD-00718.mcq-concept": 1,
+    "MCQ-AUD-00718.mcq-concept": 2,
     "MCQ-AUD-00718.mcq-remember": 1
   }
 }

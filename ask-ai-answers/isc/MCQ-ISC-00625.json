@@ -3,33 +3,33 @@
   "hash": "18fa80306494",
   "answers": [
     {
-      "id": "MCQ-ISC-00625.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00625.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is whether the controls are suitably designed for the objective. In a SOC 1® engagement, management's identification of the risks that threaten a control objective is one of the criteria for deciding whether the controls are suitably designed to achieve it.\n\n**Whether the controls are suitably designed for the objective.** This is the answer. Suitability of design asks whether the controls, operating as described, would keep the risks that threaten the objective from preventing it from being achieved. That judgment starts with knowing the risks. Bear Co.'s management never identified the risks to authorized master file changes and simply carried the controls over from a prior system, so nothing shows that the controls address the risks that matter.\n\n**Whether criterion CC3.2 on identifying and analyzing risk is met.** CC3.2 is one of the common criteria, and the common criteria are the criteria in a SOC 2® engagement. Bear Co.'s engagement is SOC 1®, measured against the control objectives management specifies, not against the Trust Services Criteria. In SOC 2®, the risk assessment is evaluated under CC3; in SOC 1®, it enters through design.\n\n**Whether the controls operated effectively throughout the period.** Operating effectiveness asks whether controls operated as designed during the period. A control can run every day exactly as written and still fail to address the right risks; that is a design question.\n\n**Whether the control objectives are reasonable in the circumstances.** Reasonableness asks whether management's objectives cover the services that matter to user entities' financial reporting. An objective that payroll master file changes are authorized plainly does. The gap is in identifying the risks to that objective, not in the objective itself.",
+      "text": "The answer is whether the controls are suitably designed for the objective. In SOC 1®, identifying the risks that threaten an objective is one criterion for suitable design.\n\n**Whether the controls are suitably designed for the objective.** This is the answer. Without identified risks, nothing shows the carried-over controls address the risks to authorized master file changes.\n\n**Whether criterion CC3.2 on identifying and analyzing risk is met.** CC3.2 is a SOC 2® common criterion. SOC 1® is measured against management's control objectives.\n\n**Whether the controls operated effectively throughout the period.** A control can run exactly as written and still miss the right risks. That is a design issue.\n\n**Whether the control objectives are reasonable in the circumstances.** Authorized payroll file changes is plainly a reasonable objective. The gap is in the risks, not the objective.",
       "followups": [
         "How does a SOC 2® engagement evaluate risk assessment instead?",
         "What risk factors does the service auditor itself consider?",
         "What does a SOC 1® Type 2 assertion say about design?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00625.mcq-concept.v1",
+      "id": "MCQ-ISC-00625.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the service organization's own risk assessment enters a SOC 1® engagement.\n\nThe idea: a control is well designed only in relation to a risk. A lock is a good design against intruders and a useless one against a flood. So before anyone can judge whether controls are suitably designed, someone has to know which risks they are meant to stop.\n\nThe rule: management must identify the risks that threaten its objectives and design controls to address them. Where that shows up in the evaluation depends on the kind of engagement:\n\n| Engagement | How management's risk assessment is evaluated |\n|---|---|\n| SOC 1® | Management's identification of the risks that threaten the control objectives is one of the criteria for suitability of design |\n| SOC 2® | The risk assessment is evaluated under the common criteria on risk assessment (CC3): objectives, risk identification and analysis, fraud, and significant changes |\n\nIn SOC 1®, the service auditor judges whether the controls, operating as described, would keep the identified risks from preventing the control objectives from being achieved.\n\nBear Co.'s control objective, that changes to the payroll master file are authorized, is reasonable. But management never identified the risks to it and carried the controls over from an old system. That gap goes to design: without identified risks, the controls cannot be shown to be suitably designed for the objective. See [Risk Assessment](/isc/soc-engagements/planning-and-performing-soc-engagements#risk-assessment).",
+      "text": "A control is well designed only against a particular risk. So management must identify the risks that threaten its objectives and design controls for them.\n\n| Engagement | How management's risk assessment is evaluated |\n|---|---|\n| SOC 1® | Management's identification of the risks that threaten the control objectives is one of the criteria for suitability of design |\n| SOC 2® | The risk assessment is evaluated under the common criteria on risk assessment (CC3): objectives, risk identification and analysis, fraud, and significant changes |\n\nThe service auditor judges whether the controls, operating as described, would keep those risks from blocking the objective. Bear Co.'s controls came over from an old system with no identified risks, so suitable design cannot be shown. See [Risk Assessment](/isc/soc-engagements/planning-and-performing-soc-engagements#risk-assessment).",
       "followups": [
         "What does criterion CC3.4 on significant changes cover?",
         "Can a control that operates perfectly still be poorly designed?",
         "Does fraud risk enter the service auditor's assessment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00625.mcq-explain-choices": 1,
-    "MCQ-ISC-00625.mcq-concept": 1,
+    "MCQ-ISC-00625.mcq-explain-choices": 2,
+    "MCQ-ISC-00625.mcq-concept": 2,
     "MCQ-ISC-00625.mcq-remember": 1
   }
 }

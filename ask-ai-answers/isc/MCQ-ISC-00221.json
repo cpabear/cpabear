@@ -3,33 +3,33 @@
   "hash": "d20eb45726d7",
   "answers": [
     {
-      "id": "MCQ-ISC-00221.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00221.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a purchase order to vendor 260, which does not exist. Turning enforcement on activates the rules the schema already declares, and the only relevant rule it declares is the foreign key from PurchaseOrders.VendorID to Vendors.\n\n**A second purchase order numbered 7003, for another vendor.** PurchaseOrders declares no primary key, so nothing refuses a duplicate PO number, with or without foreign key enforcement. The foreign key checks only that the vendor exists, and both vendors on PO 7003, 230 and 220, do.\n\n**A purchase order to vendor 260, which does not exist.** This is the answer. The schema declares `VendorID INTEGER NOT NULL REFERENCES Vendors (VendorID)`. With enforcement on, a PO pointing to a vendor that is not in Vendors is refused, so PO 7004 could not have been saved.\n\n**A line ordering -300 boxes at $4.00 each on PO 7005.** Quantity is declared `INTEGER NOT NULL` with no `CHECK`, so a negative quantity passes whether or not foreign keys are enforced. Stopping it takes `CHECK (Quantity > 0)`.\n\n**A second vendor record that reuses TIN 36-5550001.** TaxID is declared neither `UNIQUE` nor `NOT NULL`, although the dictionary calls it a required alternate key. The duplicate passes, and stopping it takes `TaxID CHAR(10) NOT NULL UNIQUE`.\n\nThe principle: a declared constraint protects the data only while it is enforced, and enforcement can protect only what is declared. That is why the chapter's fixes include both turning enforcement on and adding the missing constraints.",
+      "text": "The answer is a purchase order to vendor 260, which does not exist. Enforcement applies only the rules the schema declares, and the foreign key to Vendors is the one declared rule at issue.\n\n**A second purchase order numbered 7003, for another vendor.** PurchaseOrders has no primary key, so nothing refuses a duplicate number.\n\n**A purchase order to vendor 260, which does not exist.** This is the answer. The schema declares `VendorID ... REFERENCES Vendors`, so an order to a missing vendor is refused.\n\n**A line ordering -300 boxes at $4.00 each on PO 7005.** Quantity has no `CHECK`, so a negative number passes.\n\n**A second vendor record that reuses TIN 36-5550001.** TaxID is not declared `UNIQUE`, so the duplicate passes.",
       "followups": [
         "What else should be done about PO 7004 itself?",
         "Why can't POLines declare a foreign key to PurchaseOrders yet?",
         "How does the corrected design stop a duplicate PO number?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00221.mcq-concept.v1",
+      "id": "MCQ-ISC-00221.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the difference between declaring a rule and enforcing it, and the limit that follows: enforcement cannot add rules the schema never declared.\n\nThe idea: a schema lists rules, and the database applies them only while enforcement is on. Polar's administrator switched foreign key enforcement off for the migration and never switched it back on. That is one kind of gap. The other kind is a rule the dictionary requires but the schema never declares. Turning enforcement back on closes the first kind and does nothing about the second.\n\n| Problem | Rule declared in the schema? | Refused once enforcement is on? |\n|---|---|---|\n| PO to vendor 260 | Yes: `REFERENCES Vendors` | Yes |\n| Second PO 7003 | No: PurchaseOrders has no primary key | No |\n| Line of -300 boxes | No: Quantity has no `CHECK` | No |\n| Second vendor with TIN 36-5550001 | No: TaxID is not `UNIQUE` | No |\n\nOnly one row has a declared rule, so the answer is a purchase order to vendor 260, which does not exist.\n\nThe chapter's fixes cover both kinds of gap: turn enforcement on and run the orphan check on every relationship, and add the missing constraints, a primary key on PONumber, `CHECK (Quantity > 0)`, and `TaxID CHAR(10) NOT NULL UNIQUE`. See [Solution](/isc/data-management/normalization-and-database-review#solution).",
+      "text": "A declared rule protects data only while it is **enforced**, and enforcement can protect only what is **declared**.\n\nTurning foreign key enforcement back on revives the declared link from PurchaseOrders to Vendors. It adds nothing the schema never stated.\n\nSo a duplicate PO number, a negative quantity, and a reused taxpayer number still get in. They need a primary key, a `CHECK`, and a `UNIQUE` constraint. See [Solution](/isc/data-management/normalization-and-database-review#solution).",
       "followups": [
         "How did the auditor know enforcement had been off?",
         "What does the orphan check query look like?",
         "Why must the duplicate TIN be merged before adding UNIQUE?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00221.mcq-explain-choices": 1,
-    "MCQ-ISC-00221.mcq-concept": 1,
+    "MCQ-ISC-00221.mcq-explain-choices": 2,
+    "MCQ-ISC-00221.mcq-concept": 2,
     "MCQ-ISC-00221.mcq-remember": 1
   }
 }

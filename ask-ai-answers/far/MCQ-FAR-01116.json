@@ -3,16 +3,16 @@
   "hash": "95121c50872a",
   "answers": [
     {
-      "id": "MCQ-FAR-01116.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-01116.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Lower; lower. FIFO leaves the newest costs in ending inventory, and when prices are falling, the newest costs are the lowest.\n\n**Higher; higher.** This is the result when prices are rising, the case the usual memory aid covers. Polar's costs have fallen, so the newest costs that FIFO leaves in ending inventory are the lowest, and both effects reverse.\n\n**Higher; lower.** This gets net income right but ending inventory wrong. It also breaks the link between the two: goods available for sale are the same under either method, so a higher ending inventory would mean a lower cost of goods sold and a higher net income, not a lower one.\n\n**Lower; higher.** This gets ending inventory right but reverses its effect on income. The lower ending inventory leaves more of the goods available in cost of goods sold, which lowers net income.\n\n**Lower; lower.** This is the answer. FIFO keeps the newest, lowest costs in inventory and sends the oldest, highest costs to cost of goods sold. LIFO does the opposite, so compared with LIFO, FIFO shows lower inventory and lower income.\n\nPolar started Year 2 with no inventory, so its goods available for sale are simply its Year 2 purchases, the same under either method. That is what ties the two effects together.\n\n| Prices | FIFO ending inventory | FIFO net income |\n|---|---|---|\n| Rising | Higher than LIFO | Higher than LIFO |\n| Falling | Lower than LIFO | Lower than LIFO |",
+      "text": "The answer is Lower; lower. FIFO leaves the newest costs in inventory, and Polar's costs were falling, so the newest are the lowest. The oldest, highest costs go to cost of goods sold.\n\n**Higher; higher.** This is the result when prices rise. Polar's purchase cost fell, so both effects turn around.\n\n**Higher; lower.** The newest costs are cheap, so FIFO cannot give higher inventory. Higher inventory would also mean higher income, not lower.\n\n**Lower; higher.** Inventory is right, but income is not. With the same goods available, less cost in inventory means more in cost of goods sold, which lowers income.\n\n**Lower; lower.** This is the answer: low inventory and, therefore, low income compared with LIFO.",
       "followups": [
         "How would weighted average compare with FIFO here?",
         "What if Polar's costs had risen instead?",
         "Why must ending inventory and net income move together?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-01116.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01116.mcq-explain-choices": 1,
+    "MCQ-FAR-01116.mcq-explain-choices": 2,
     "MCQ-FAR-01116.mcq-concept": 1,
     "MCQ-FAR-01116.mcq-remember": 1
   }

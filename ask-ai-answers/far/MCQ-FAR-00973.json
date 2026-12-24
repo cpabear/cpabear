@@ -3,33 +3,33 @@
   "hash": "05cf8c9cdce8",
   "answers": [
     {
-      "id": "MCQ-FAR-00973.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00973.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Outstanding check; payment in transit.\" Grizzly's books are right: the check paid the invoice when it was mailed on December 30. Neither the bank nor Panda had caught up by December 31, so the same payment is a timing difference in both reconciliations, and neither needs an entry.\n\n**Outstanding check; payment in transit.** This is the answer. The bank had not paid the check at December 31, since it cleared on January 6, so it is an outstanding check, deducted from the balance per bank. Panda had not received it until January 3, so its December 31 statement still shows the $8,000 as owed, and the check is a payment in transit on the vendor's side.\n\n**Outstanding check; no reconciling item.** Panda had not received the check by December 31, so its statement still includes the $8,000, while Grizzly's subledger does not. That difference has to be listed, as a payment in transit.\n\n**No reconciling item; payment in transit.** The check cleared the bank on January 6, so the bank's December 31 balance still includes the $8,000, while Grizzly's books do not. That is an outstanding check.\n\n**Book error; payment in transit.** This treats recording the check in December as a mistake. A check is a payment when it leaves Grizzly's control, here on December 30, so the books are right.\n\nBoth items clear in January, when Panda records the check and the bank pays it, without any entry by Grizzly.",
+      "text": "The answer is \"Outstanding check; payment in transit.\" Grizzly paid when it mailed the check on December 30. The bank and Panda had not caught up by December 31, so neither reconciliation needs an entry.\n\n**Outstanding check; payment in transit.** This is the answer. The check cleared January 6, so it is outstanding at the bank. Panda received it January 3, so its statement still shows $8,000 owed.\n\n**Outstanding check; no reconciling item.** Panda's statement still includes the $8,000 but Grizzly's subledger does not. That difference must be listed.\n\n**No reconciling item; payment in transit.** The bank balance still includes the $8,000, so the check is outstanding.\n\n**Book error; payment in transit.** Nothing is wrong with the books. A check is a payment once it leaves Grizzly's control.",
       "followups": [
         "What if Grizzly had held the check until January?",
         "How is an outstanding check shown on the bank reconciliation?",
         "What if Panda's statement still showed the $8,000 in February?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00973.mcq-concept.v1",
+      "id": "MCQ-FAR-00973.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how one correctly recorded payment shows up in two different reconciliations at once.\n\n**When a payment happens.** A check pays a vendor when it leaves the company's control, usually when it is mailed. Grizzly mailed and recorded this check on December 30, so its books correctly show cash and accounts payable each $8,000 lower at year-end.\n\n**Why it still appears in two reconciliations.** Each reconciliation compares Grizzly's books with an outside record, and both outside records lag behind:\n\n| Reconciliation | Outside record at December 31 | Reconciling item | Entry? |\n|---|---|---|---|\n| Bank | Check not yet paid (cleared January 6) | Outstanding check | No |\n| Panda's statement | Check not yet received (arrived January 3) | Payment in transit | No |\n\nBoth are timing differences on the other party's side. The rule from the chapter's summary applies: a timing difference needs no entry if the cutoff is right, and here it is. Each item is followed through, and both clear in January.\n\nThe chapter's exercise has the same case: Grizzly's check 8812 to Sun Bear Packaging, mailed December 30 and cleared January 6, a timing difference with no entry. See [Review Findings](/far/accounting-basics/reconciling-inventory-ppe-and-payables#review-findings-4).",
+      "text": "A check pays a vendor when it leaves the company's control, usually when mailed. Grizzly mailed and recorded it on December 30, so its books are right. Both outside records simply lag:\n\n| Reconciliation | Outside record at December 31 | Reconciling item | Entry? |\n|---|---|---|---|\n| Bank | Check not yet paid (cleared January 6) | Outstanding check | No |\n| Panda's statement | Check not yet received (arrived January 3) | Payment in transit | No |\n\nThese are timing differences on the other party's side. With the cutoff right, neither needs an entry, and both clear in January. See [Review Findings](/far/accounting-basics/reconciling-inventory-ppe-and-payables#review-findings-4).",
       "followups": [
         "What other vendor-side timing differences are common?",
         "What if the check had cleared December 31?",
         "How do timing items get followed up next period?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-00973.mcq-explain-choices": 1,
-    "MCQ-FAR-00973.mcq-concept": 1,
+    "MCQ-FAR-00973.mcq-explain-choices": 2,
+    "MCQ-FAR-00973.mcq-concept": 2,
     "MCQ-FAR-00973.mcq-remember": 1
   }
 }

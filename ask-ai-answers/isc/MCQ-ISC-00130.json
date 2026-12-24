@@ -3,33 +3,33 @@
   "hash": "6770fc7a544f",
   "answers": [
     {
-      "id": "MCQ-ISC-00130.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00130.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that they are left out, as the comparison is unknown. Comparing NULL with 'East' gives neither true nor false but unknown, and `WHERE` keeps only rows whose condition is true, so the 40 customers silently drop out of the list.\n\n**The query fails, because Region contains NULL values.** NULLs in a field do not cause an error. The query runs normally and returns a result that looks complete, which is why this trap is easy to miss.\n\n**They are left out, because NULL is treated as 'East'.** The outcome is right but the reason is not. NULL is not treated as 'East' or as any other value; it marks a value that is missing or unknown, so the database cannot say whether it equals 'East' or differs from it.\n\n**They are listed, because NULL differs from 'East'.** This treats NULL as an ordinary value that happens not to be 'East'. A comparison with NULL, including `<>`, is unknown, not true, so these rows fail the `WHERE` test.\n\n**They are left out, as the comparison is unknown.** This is the answer. For each of the 40 rows, `Region <> 'East'` evaluates to unknown, and `WHERE` discards the row. To include them, the analyst adds an explicit test for the missing values:\n\n```sql\nSELECT * FROM Customers\nWHERE Region <> 'East' OR Region IS NULL\n```\n\nWhenever a filtered field can be empty, ask what the query does with the empty rows.",
+      "text": "The answer is that they are left out, as the comparison is unknown. Comparing NULL (a missing value) with 'East' gives unknown, and `WHERE` keeps only rows whose condition is true.\n\n**The query fails, because Region contains NULL values.** NULLs cause no error. The result just looks complete when it is not.\n\n**They are left out, because NULL is treated as 'East'.** The outcome is right, but the reason is not. NULL is not treated as any value.\n\n**They are listed, because NULL differs from 'East'.** Even `<>` with NULL is unknown, not true, so these rows fail.\n\n**They are left out, as the comparison is unknown.** This is the answer. To include the 40 customers, test for missing values:\n\n```sql\nSELECT * FROM Customers\nWHERE Region <> 'East' OR Region IS NULL\n```",
       "followups": [
         "Why doesn't Region = NULL find the missing regions?",
         "How would I count the customers with no region?",
         "What other query traps affect completeness?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00130.mcq-concept.v1",
+      "id": "MCQ-ISC-00130.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how SQL handles NULL in a `WHERE` condition, one of the traps the blueprint's relevance and completeness task targets.\n\nThe idea: NULL is not a value like 'West' or 'North'. It marks a value that is missing or unknown. If a customer's region is unknown, there is no way to say whether it is East, so there is no way to say whether it is not East either.\n\nThe rule: any comparison with NULL, including `=` and `<>`, is neither true nor false but **unknown**. `WHERE` keeps only rows whose condition is true, so rows where the condition is unknown are dropped, with no error and no warning.\n\n| Region | `Region <> 'East'` | Kept by `WHERE`? |\n|---|---|---|\n| 'West' | True | Yes |\n| 'East' | False | No |\n| NULL | Unknown | No |\n\nSo Bear's query returns every customer with a recorded region other than East, and the 40 customers with no region disappear. The list looks complete and is not. That is why the answer is that they are left out, as the comparison is unknown. Adding `OR Region IS NULL` brings them back, because `IS NULL` is the test that works on missing values. See [Structured Query Language (SQL)](/isc/data-management/#structured-query-language-sql).",
+      "text": "NULL is not a value like 'West'. It marks a value that is missing or unknown, so nobody can say whether an unknown region is East or not.\n\nAny comparison with NULL, including `=` and `<>`, gives **unknown**. `WHERE` keeps only rows whose condition is true, so rows with an unknown result are dropped without warning.\n\n| Region | `Region <> 'East'` | Kept by `WHERE`? |\n|---|---|---|\n| 'West' | True | Yes |\n| 'East' | False | No |\n| NULL | Unknown | No |\n\nTo keep NULL rows, add `OR Region IS NULL`, the test that works on missing values. See [Structured Query Language (SQL)](/isc/data-management/#structured-query-language-sql).",
       "followups": [
         "Is NULL the same as a blank or zero?",
         "How would I list only the customers missing a region?",
         "What other WHERE traps make a result incomplete?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00130.mcq-explain-choices": 1,
-    "MCQ-ISC-00130.mcq-concept": 1,
+    "MCQ-ISC-00130.mcq-explain-choices": 2,
+    "MCQ-ISC-00130.mcq-concept": 2,
     "MCQ-ISC-00130.mcq-remember": 1
   }
 }

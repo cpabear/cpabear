@@ -3,32 +3,32 @@
   "hash": "f7dbbd8fbb22",
   "answers": [
     {
-      "id": "MCQ-BAR-01748.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01748.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a schedule of changes in the total OPEB liability and related ratios. A trust counts only if it meets all three criteria, and Bear City's fails the third because its assets are available to the city's creditors.\n\n**Changes in the net OPEB liability, net of the trust's assets.** This treats the trust as qualifying. A net OPEB liability is reported only when the assets are held in a trust whose contributions are irrevocable, whose assets are dedicated to benefits, and whose assets are protected from creditors. Assets the city's creditors can reach are not plan assets, so the $5,000,000 does not reduce the liability.\n\n**Comparing contributions to the trust with a required amount.** A contribution schedule is presented for a plan administered through a qualifying trust when an actuarially determined, statutory, or contractual contribution exists. Bear City's plan is not administered through a qualifying trust, so no contribution schedule is presented.\n\n**Changes in the total OPEB liability and related ratios.** This is the answer. The plan is reported as one not administered through a qualifying trust. Bear City reports its total OPEB liability, presents the 10-year schedule of changes in it, including the total OPEB liability as a percentage of covered-employee payroll, and adds a note that no assets are accumulated in a trust that meets GASB 75's criteria.\n\n**No OPEB schedules until the trust meets the criteria.** Plans without a qualifying trust still have RSI. Pay-as-you-go plans, which are common, present the schedule of changes in the total OPEB liability, and so does a plan whose trust fails a criterion.\n\n| Criterion | Bear City's trust |\n|---|---|\n| Contributions irrevocable | Met |\n| Assets dedicated to paying benefits | Met |\n| Assets protected from creditors | Not met |",
+      "text": "The answer is a schedule of changes in the total OPEB liability and related ratios. A trust must meet all three criteria to count. Bear City's fails one, because creditors can reach its assets.\n\n**Changes in the net OPEB liability, net of the trust's assets.** This treats the trust as qualifying. It does not, so the $5,000,000 does not reduce the liability.\n\n**Comparing contributions to the trust with a required amount.** That schedule is only for a plan run through a qualifying trust with an actuarially determined, statutory, or contractual contribution.\n\n**Changes in the total OPEB liability and related ratios.** This is the answer. Bear City presents this 10-year schedule and notes that no assets are accumulated in a trust that meets GASB 75's criteria.\n\n**No OPEB schedules until the trust meets the criteria.** Plans without a qualifying trust still have RSI, including pay-as-you-go plans.",
       "followups": [
         "Which creditors must the trust's assets be protected from?",
         "What RSI changes if the trust later qualifies?",
         "Where is the health care cost trend rate sensitivity disclosed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-01748.mcq-concept.v2",
+      "id": "MCQ-BAR-01748.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests the fork in OPEB reporting: whether the plan is administered through a qualifying trust.\n\nThe idea: a government can subtract plan assets from its OPEB liability only if those assets are truly set apart for retirees. Money that the government or its creditors can still reach is not set apart, however it is labeled.\n\nThe rule: a trust qualifies when contributions are irrevocable, the assets are dedicated to paying benefits under the plan's terms, and the assets are legally protected from the creditors of the employer, the plan administrator, and the plan members. With a qualifying trust, the employer reports a net OPEB liability, presents a schedule of changes in the net OPEB liability and related ratios, and presents a contribution schedule when an actuarially determined, statutory, or contractual contribution exists. Without one, it reports the total OPEB liability, presents a schedule of changes in the total OPEB liability and related ratios, presents no contribution schedule, and notes that no assets are accumulated in a qualifying trust.\n\nApplied to Bear City: its trust meets the first two criteria, but state law leaves the assets available to the city's general creditors. The trust does not qualify, so the city's RSI is the schedule of changes in the total OPEB liability, with the note, and the $5,000,000 does not reduce the liability.\n\nSee [OPEB Schedules (GASB 74 and 75)](/bar/governmental-financial-statements/required-supplementary-information#opeb-schedules-gasb-74-and-75).",
+      "text": "A government can subtract plan assets from its OPEB liability only if they are truly set apart for retirees. A trust qualifies only if:\n\n- contributions are irrevocable,\n- assets are dedicated to paying benefits under the plan's terms, and\n- assets are legally protected from creditors of the employer, the plan administrator, and the plan members.\n\nWith a qualifying trust, the employer reports a **net** OPEB liability and its schedule of changes, plus a contribution schedule when an actuarially determined, statutory, or contractual contribution exists. Without one, it reports the **total** OPEB liability and its schedule of changes, with no contribution schedule.\n\nThe trust's assets are open to the city's creditors, so it is in the second group. See [OPEB Schedules (GASB 74 and 75)](/bar/governmental-financial-statements/required-supplementary-information#opeb-schedules-gasb-74-and-75).",
       "followups": [
         "Does a general fund set-aside reduce the OPEB liability?",
         "What ratio does the total OPEB liability schedule include?",
         "Are OPEB sensitivity analyses RSI or note disclosures?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-01748.mcq-explain-choices": 2,
-    "MCQ-BAR-01748.mcq-concept": 2
+    "MCQ-BAR-01748.mcq-explain-choices": 3,
+    "MCQ-BAR-01748.mcq-concept": 3
   }
 }

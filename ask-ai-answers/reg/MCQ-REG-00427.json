@@ -3,33 +3,33 @@
   "hash": "9a96726ecfa2",
   "answers": [
     {
-      "id": "MCQ-REG-00427.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00427.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is head of household. Ellen's husband died in 2024, so the joint return covered 2024 and qualifying surviving spouse status covered 2025 and 2026. By 2027 both have run out, and she files under the best status she still qualifies for.\n\n**Head of household.** This is the answer. In 2027 Ellen is unmarried, she pays all the costs of the home she owns, and her dependent son, 12, lives there all year, more than the half year the test requires. That meets all three head of household requirements.\n\n**Married filing jointly.** A joint return with a deceased spouse is allowed only for the year of death, 2024. Ellen has not remarried, so she has no one to file jointly with in 2027.\n\n**Qualifying surviving spouse.** This status keeps the joint brackets only for the two years after the year of death, 2025 and 2026. It has expired by 2027, even though Ellen still meets every other requirement: she has not remarried, her dependent son lives with her all year, and she pays the costs of the home. That is what makes it tempting.\n\n**Single.** Single is for an unmarried taxpayer who does not qualify for a better status. Ellen keeps up a home for her dependent son, so head of household, with wider brackets and a larger standard deduction than single, is available to her.",
+      "text": "The answer is head of household. Ellen's husband died in 2024. Qualifying surviving spouse covered only 2025 and 2026.\n\n**Head of household.** This is the answer. Ellen is unmarried, pays all the home costs, and the dependent son lives there all year.\n\n**Married filing jointly.** A joint return with a deceased spouse is allowed only for the year of death, 2024, and Ellen has not remarried.\n\n**Qualifying surviving spouse.** This lasts only two years after the year of death, though Ellen meets the other requirements.\n\n**Single.** Single is only for an unmarried taxpayer with no better status, and Ellen qualifies for head of household.",
       "followups": [
         "What if Ellen's son had moved out in 2027?",
         "What if Ellen had remarried in 2026?",
         "Why did Ellen file jointly for 2024?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00427.mcq-concept.v1",
+      "id": "MCQ-REG-00427.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the timeline a surviving spouse moves through after a death.\n\nThe idea is to soften the drop from joint brackets while the survivor is raising a child. The survivor keeps joint rates for the year of death and two more years, then moves to the statuses open to any unmarried taxpayer:\n\n| Year | Ellen's status | Why |\n|---|---|---|\n| 2024, year of death | Married filing jointly | A survivor is treated as married for the year of death |\n| 2025 and 2026 | Qualifying surviving spouse | The two years after the death, with a dependent child at home and no remarriage |\n| 2027 and later | Head of household, or single | Qualifying surviving spouse has expired |\n\nQualifying surviving spouse has five requirements: the spouse died in one of the two preceding tax years, the taxpayer has not remarried by the end of the current year, the home is the main home of a dependent child or stepchild for the entire year, the taxpayer pays more than half the cost of keeping it up, and the taxpayer could have filed jointly for the year of death.\n\nIn 2027, the death in 2024 is three years back, so the first requirement fails. Ellen is unmarried, pays all the costs of her home, and her dependent son lives there all year, so she files as head of household. Without a qualifying person, she would file as single. See [2. Qualifying Surviving Spouse (QSS)](/reg/taxation-of-individuals/filing-status#2-qualifying-surviving-spouse-qss).",
+      "text": "A surviving spouse keeps joint rates for the year of death and, with a dependent child at home and no remarriage, two more years, then moves to unmarried statuses.\n\n| Year | Ellen's status |\n|---|---|\n| 2024, year of death | Married filing jointly |\n| 2025 and 2026 | Qualifying surviving spouse |\n| 2027 and later | Head of household, or single |\n\nQualifying surviving spouse requires: death in one of the two preceding years, no remarriage, a dependent child or stepchild at home all year, paying over half the home's cost, and having been able to file jointly for the year of death.\n\nIn 2027 the first fails. With the son at home and all costs paid, Ellen is head of household.\n\nSee [2. Qualifying Surviving Spouse (QSS)](/reg/taxation-of-individuals/filing-status#2-qualifying-surviving-spouse-qss).",
       "followups": [
         "Does a stepchild count for qualifying surviving spouse?",
         "What does qualifying surviving spouse get besides joint brackets?",
         "What if Ellen's son lived with her only seven months?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00427.mcq-explain-choices": 1,
-    "MCQ-REG-00427.mcq-concept": 1,
+    "MCQ-REG-00427.mcq-explain-choices": 2,
+    "MCQ-REG-00427.mcq-concept": 2,
     "MCQ-REG-00427.mcq-remember": 1
   }
 }

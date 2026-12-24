@@ -1334,9 +1334,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-accounting-changes-and-error-corrections.asset-charged-to-expense.card-steps.v1",
+          "id": "far-accounting-changes-and-error-corrections.asset-charged-to-expense.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **What was recorded.** Expense of $50,000 in Year 1, and nothing in Year 2.\n2. **What should have been.** $50,000 ÷ 5 = $10,000 in each year: 2 × $10,000 = $20,000 through the end of Year 2.\n3. **Restore the asset.** Debit the machine for $50,000, and credit accumulated depreciation for $20,000.\n4. **Find the difference.** Expense was overstated by $50,000 - $20,000 = **$30,000**, credited to retained earnings.\n5. **Carry on.** Year 3 records its own $10,000.\n\nA frequent slip is to include Year 3's depreciation in the correction, which gives $30,000 of accumulated depreciation and only $20,000 to retained earnings. The entry is dated January 1, so it covers two years only.",
+          "text": "1. **Recorded:** $50,000 of expense in Year 1, none in Year 2.\n2. **Should have been:** $50,000 ÷ 5 = $10,000 a year, or $20,000 through Year 2.\n3. **Restore the asset:** debit the machine $50,000 and credit accumulated depreciation $20,000.\n4. **Credit retained earnings:** $50,000 - $20,000 = **$30,000**.\n\nDo not include Year 3's $10,000 in the correction. The entry is dated January 1, so it covers two years only.",
           "followups": [
             "What is the machine's book value after the entry?",
             "What if Year 2 were also presented?",
@@ -1360,7 +1360,7 @@
       ],
       "versions": {
         "far-accounting-changes-and-error-corrections.asset-charged-to-expense.card-plain": 1,
-        "far-accounting-changes-and-error-corrections.asset-charged-to-expense.card-steps": 1,
+        "far-accounting-changes-and-error-corrections.asset-charged-to-expense.card-steps": 2,
         "far-accounting-changes-and-error-corrections.asset-charged-to-expense.card-matters": 1
       }
     },
@@ -1381,9 +1381,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-accounting-changes-and-error-corrections.principle-change-disclosures.card-example.v1",
+          "id": "far-accounting-changes-and-error-corrections.principle-change-disclosures.card-example.v2",
           "preset": "card-example",
-          "text": "Kodiak Co. has 100,000 shares and presents Years 2 and 3. Its note might read:\n\n\"On January 1, Year 3, the company changed its inventory method from FIFO to weighted average. It believes weighted average is preferable because most companies in its industry use it. The change was applied retrospectively. It lowered income from continuing operations and net income by $12,000 in Year 3 and $9,000 in Year 2, or $0.12 and $0.09 a share, and lowered retained earnings at January 1, Year 2, by $20,000.\"\n\nThat covers the nature and reason, how it was applied, the effect on each year, and the cumulative effect. A full note would also give the change in other lines, such as cost of goods sold.",
+          "text": "Kodiak Co. has 100,000 shares and presents Years 2 and 3. Its note might read:\n\n\"On January 1, Year 3, the company changed from FIFO to weighted average, which is preferable because most companies in its industry use it. The change was applied retrospectively. It lowered income from continuing operations and net income by $12,000 ($0.12 a share) in Year 3 and $9,000 ($0.09 a share) in Year 2, and retained earnings at January 1, Year 2, by $20,000.\"\n\nA full note also shows other affected lines.",
           "followups": [
             "Why is the date January 1, Year 2?",
             "What if only Year 3 were presented?",
@@ -1407,7 +1407,7 @@
       ],
       "versions": {
         "far-accounting-changes-and-error-corrections.principle-change-disclosures.card-plain": 1,
-        "far-accounting-changes-and-error-corrections.principle-change-disclosures.card-example": 1,
+        "far-accounting-changes-and-error-corrections.principle-change-disclosures.card-example": 2,
         "far-accounting-changes-and-error-corrections.principle-change-disclosures.card-matters": 1
       }
     }

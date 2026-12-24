@@ -3,32 +3,32 @@
   "hash": "ad6f35c0f1df",
   "answers": [
     {
-      "id": "MCQ-BAR-01626.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01626.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Article 11. Regulation S-X assigns each part of the financial statements to an article, and pro forma financial information, which shows how a company might have looked had a transaction taken place earlier, is Article 11.\n\n**Article 3.** Article 3 decides which financial statements a filing must include and for which periods: balance sheets at the two most recent year-ends and three years of the other statements, or two for a smaller reporting company. It sets the required statements and periods, not the form of hypothetical statements that combine Bear and Polar as if the deal had closed earlier.\n\n**Article 3A.** The word \"combined\" makes this tempting. But Article 3A covers consolidated and combined financial statements, which present the actual results of entities reported together. Bear's condensed statements show results that might have been, not results that were.\n\n**Article 10.** Article 10 covers interim financial statements, such as those in Form 10-Q. A filing that follows an acquisition is not necessarily a quarterly report, and the article that governs pro forma information is the same whatever filing it appears in.\n\n**Article 11.** This is the answer. Article 11 covers pro forma financial information, for example after a significant acquisition. Bear's condensed balance sheet and income statement show the combined company as if the acquisition had happened earlier, which is exactly what pro forma information does.\n\nBear's status as a large accelerated filer affects its filing deadlines, not which article applies.",
+      "text": "The answer is the requirements for pro forma financial information, in Article 11. Pro forma information shows how a company might have looked had a transaction happened earlier.\n\n**The requirements for which statements and periods to present.** This sets which statements a filing must include and for which periods, not hypothetical combined figures.\n\n**The requirements for consolidated and combined statements.** This covers consolidated and combined statements of actual results. Bear's figures are hypothetical.\n\n**The requirements for interim financial statements.** This covers interim statements, such as those in Form 10-Q.\n\n**The requirements for pro forma financial information.** This is the answer. A significant acquisition is a typical case for pro forma information.",
       "followups": [
         "What does Article 12 of Regulation S-X cover?",
         "Which periods does a smaller reporting company present?",
         "Does Regulation S-X cover auditor independence?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-01626.mcq-concept.v2",
+      "id": "MCQ-BAR-01626.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests what Regulation S-X covers and how its articles divide the work. Regulation S-X sets the form and content of the financial statements a company files with the SEC: the statements themselves, their notes, and the periods presented. Regulation S-K, by contrast, governs the words around them, such as MD&A and risk factors.\n\nThe articles worth knowing:\n\n| Article | What it covers |\n|---|---|\n| 2 | Qualifications and reports of accountants, including independence |\n| 3 | Which financial statements are required and for which periods |\n| 3A | Consolidated and combined financial statements |\n| 10 | Interim financial statements |\n| 11 | Pro forma financial information |\n| 12 | Supporting schedules |\n\nPro forma information answers a \"what if\" question: what would the company's balance sheet and results have looked like had a transaction, such as a significant acquisition, happened earlier? That is what Bear presents after acquiring Polar: condensed statements of the combined company as if the deal had taken place earlier. So Article 11 governs it. The other articles deal with actual statements: the required periods (Article 3), consolidation (Article 3A), and quarterly statements (Article 10).\n\nThe chapter's table of articles is in [Regulation S-X: The Financial Statements](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#regulation-s-x-the-financial-statements).",
+      "text": "Regulation S-X sets the form and content of SEC financial statements. Its articles divide the work:\n\n| Article | What it covers |\n|---|---|\n| 3 | Required statements and periods |\n| 3A | Consolidated and combined statements |\n| 10 | Interim statements |\n| 11 | Pro forma information |\n\nPro forma information answers \"what if\": how would the balance sheet and results have looked had the deal happened earlier? That is what Bear presents, so Article 11 governs it. Articles 3, 3A, and 10 concern actual results.\n\nSee [Regulation S-X: The Financial Statements](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#regulation-s-x-the-financial-statements).",
       "followups": [
         "How does Regulation S-K differ from Regulation S-X?",
         "What does Article 8 allow smaller reporting companies?",
         "Which article sets line items for commercial companies?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-01626.mcq-explain-choices": 2,
-    "MCQ-BAR-01626.mcq-concept": 2
+    "MCQ-BAR-01626.mcq-explain-choices": 3,
+    "MCQ-BAR-01626.mcq-concept": 3
   }
 }

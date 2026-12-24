@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00358.mcq-concept.v1",
+      "id": "MCQ-TCP-00358.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how partnership debt is shared among the partners, and how that sharing differs for basis and for the at-risk rules.\n\nA partner's outside basis includes a share of the partnership's debts, treated as cash the partner contributed. Who gets which debt depends on who bears the risk of repaying it. The at-risk rules then ask a narrower question: how much does the partner really stand to lose? Nonrecourse debt generally fails that test, with one exception for real estate.\n\n| Debt type | Allocated for basis to | In the amount at risk? |\n|---|---|---|\n| Recourse | Partners who bear the economic risk of loss | Yes |\n| Nonrecourse | All partners, by profit ratios | No |\n| Qualified nonrecourse financing (real estate) | Like other nonrecourse debt | Yes |\n\nApplied to Sarah, a 40% limited partner:\n\n| Liability | Sarah's basis | Sarah at risk |\n|---|---:|---:|\n| $100,000 recourse loan (Jamie bears the risk) | $0 | $0 |\n| $50,000 nonrecourse seller note | 20,000 | 0 |\n| $200,000 qualified nonrecourse mortgage | 80,000 | 80,000 |\n| Total | $100,000 | $80,000 |\n\nSo the liabilities add $100,000 to her basis and $80,000 to her amount at risk. See [Partnership Liabilities and Partner Loans](/tcp/entity-tax-compliance/partnerships#partnership-liabilities-and-partner-loans).",
+      "text": "A partner's outside basis includes a share of partnership debt, and who gets a debt depends on who bears the risk of repaying it. The at-risk rules ask a narrower question: how much can the partner really lose? Nonrecourse debt generally does not count, except qualified real estate financing.\n\n| Debt type | Allocated for basis to | In the amount at risk? |\n|---|---|---|\n| Recourse | Partners who bear the economic risk of loss | Yes |\n| Nonrecourse | All partners, by profit ratios | No |\n| Qualified nonrecourse financing (real estate) | Like other nonrecourse debt | Yes |\n\nSo Sarah, a 40% limited partner, gets none of Jamie's recourse loan. She gets 40% of both nonrecourse debts in basis, but only the mortgage share at risk. See [Partnership Liabilities and Partner Loans](/tcp/entity-tax-compliance/partnerships#partnership-liabilities-and-partner-loans).",
       "followups": [
         "Why do partners often deduct more loss than S shareholders?",
         "Who bears the economic risk of loss on recourse debt?",
         "What happens to Sarah's basis when the seller note is repaid?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00358.mcq-steps.v1",
+      "id": "MCQ-TCP-00358.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Sort the liabilities.** One recourse loan ($100,000), one ordinary nonrecourse note ($50,000), and one qualified nonrecourse mortgage ($200,000).\n2. **Allocate the recourse loan.** Jamie alone bears its economic risk of loss, so all $100,000 goes to him. Sarah: $0.\n3. **Allocate the nonrecourse liabilities for basis.** Both are shared by profit ratios: 40% × ($50,000 + $200,000) = 40% × $250,000 = $100,000 to Sarah.\n4. **Test each for the at-risk rules.** The seller note is not qualified nonrecourse financing, so it adds nothing to the amount at risk. The building mortgage is: 40% × $200,000 = $80,000.\n5. **Answer in the order asked.** Basis first, then at risk: $100,000; $80,000.\n\nAnswer: $100,000; $80,000.\n\nMake two columns, basis and at risk, and fill both for each liability. Basis questions and at-risk questions differ only on nonrecourse debt that is not qualified nonrecourse financing.",
+      "text": "1. **Allocate the recourse loan.** Jamie alone bears the risk, so Sarah gets $0.\n2. **Allocate the nonrecourse debts for basis.** 40% × ($50,000 + $200,000) = **$100,000**.\n3. **Test for at risk.** The seller note is not qualified, so it adds nothing. The mortgage is: 40% × $200,000 = **$80,000**.\n\nThe answer, basis then at risk, is $100,000; $80,000.",
       "followups": [
         "What if the seller note were qualified nonrecourse financing?",
         "How much do the liabilities add to Jamie's basis?",
         "What if Sarah's profit share were 25%?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-TCP-00358.mcq-explain-choices": 1,
-    "MCQ-TCP-00358.mcq-concept": 1,
-    "MCQ-TCP-00358.mcq-steps": 1
+    "MCQ-TCP-00358.mcq-concept": 2,
+    "MCQ-TCP-00358.mcq-steps": 2
   }
 }

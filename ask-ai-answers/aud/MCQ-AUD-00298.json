@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00298.mcq-concept.v1",
+      "id": "MCQ-AUD-00298.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what belongs in the control environment, the first of COSO's five components.\n\nThe control environment is the set of standards, processes, and structures that provide the basis for carrying out internal control across the organization. It is often called the tone at the top, and it is the foundation for every other component: a strong set of control activities will not last long under leaders who ignore them. Its five principles:\n\n| # | Principle |\n|---|---|\n| 1 | Commitment to integrity and ethical values |\n| 2 | Board independence from management and oversight of internal control |\n| 3 | Structures, reporting lines, and authorities and responsibilities |\n| 4 | Commitment to competent individuals |\n| 5 | Accountability for internal control responsibilities |\n\nWhat these have in common is that they concern the people and the organization (who leads, who oversees, who reports to whom, who is qualified, who answers for what), not specific procedures on transactions.\n\nApplied to Bear Co.'s four activities:\n\n- A monthly bank reconciliation is a control activity.\n- Analyzing how a system conversion could affect controls is risk assessment (Principle 9).\n- An annual test of key controls by internal audit is a separate evaluation, in monitoring.\n- An audit committee of directors independent of management is Principle 2.\n\nSo the board's appointment of an independent audit committee is the part of the control environment. See [Control Environment](/aud/internal-control/coso-framework#control-environment).",
+      "text": "The control environment is the tone at the top: the standards, processes, and structures that all other components rest on. Its principles concern people and organization, not transaction procedures:\n\n| # | Principle |\n|---|---|\n| 1 | Commitment to integrity and ethical values |\n| 2 | Board independence from management and oversight of internal control |\n| 3 | Structures, reporting lines, and authorities and responsibilities |\n| 4 | Commitment to competent individuals |\n| 5 | Accountability for internal control responsibilities |\n\nAn independent audit committee is evidence of Principle 2. See [Control Environment](/aud/internal-control/coso-framework#control-environment).",
       "followups": [
         "How does Principle 3 differ from Principle 5?",
         "What does tone at the top look like in practice?",
         "Why does the audit committee meet privately with the auditor?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00298.mcq-explain-choices": 1,
-    "MCQ-AUD-00298.mcq-concept": 1,
+    "MCQ-AUD-00298.mcq-concept": 2,
     "MCQ-AUD-00298.mcq-remember": 1
   }
 }

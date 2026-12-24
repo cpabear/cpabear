@@ -3,33 +3,33 @@
   "hash": "09275865301c",
   "answers": [
     {
-      "id": "MCQ-BAR-00175.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00175.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is fixed overhead spending variance of $4,000 favorable. The CFO's question is about control of fixed costs, and the spending variance isolates that by comparing actual fixed overhead with the budget.\n\n**Fixed overhead spending variance of $4,000 favorable.** This is the answer. $296,000 actual - $300,000 budgeted = $4,000 favorable. The plant manager spent less than planned, so fixed costs were under control.\n\n**Fixed overhead spending variance of $26,000 unfavorable.** This compares actual fixed overhead with the amount applied, 10,800 × $25 = $270,000. That $26,000 is the total underapplied overhead, which mixes the spending variance with the volume effect of lower output.\n\n**Production volume variance of $25,000 unfavorable.** This applies fixed overhead to the 11,000 actual machine hours: (12,000 - 11,000) × $25. The volume variance uses the 10,800 standard hours allowed for the output. In any case, a volume variance measures idle capacity, not spending.\n\n**Production volume variance of $30,000 unfavorable.** The amount is correct, (12,000 - 10,800) × $25 = $30,000 U, but it answers a different question. It measures the cost of capacity left idle by the canceled orders, a matter for sales and capacity planning, not the plant manager's spending.\n\nThe two variances reconcile: $4,000 F + $30,000 U = $26,000 underapplied. The 11,000 actual machine hours are there to distract; neither fixed overhead variance uses them.",
+      "text": "The answer is fixed overhead spending variance of $4,000 favorable. The spending variance compares actual fixed overhead with the budget, so it shows cost control.\n\n**Fixed overhead spending variance of $4,000 favorable.** This is the answer. $296,000 - $300,000 = $4,000 favorable.\n\n**Fixed overhead spending variance of $26,000 unfavorable.** This compares actual with applied overhead (10,800 × $25 = $270,000). That is total underapplied overhead, which also includes the volume effect.\n\n**Production volume variance of $25,000 unfavorable.** This uses 11,000 actual hours. The volume variance uses standard hours, and it measures idle capacity, not spending.\n\n**Production volume variance of $30,000 unfavorable.** The amount is right, (12,000 - 10,800) × $25, but it measures capacity left idle by the canceled orders.",
       "followups": [
         "Who should answer for the $30,000 volume variance?",
         "Does the volume variance mean Polar overspent?",
         "How was the $25 fixed overhead rate set?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00175.mcq-concept.v1",
+      "id": "MCQ-BAR-00175.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how underapplied fixed overhead splits into a spending variance and a production volume variance, and which one answers a question about cost control.\n\nFixed overhead is budgeted as a lump sum but applied to output at a rate per machine hour, based on a denominator level of activity. When output falls short of that denominator, less overhead is applied than is spent, even if spending is exactly on budget. So underapplied overhead has two possible drivers:\n\n| Variance | Compares | Polar's amount |\n|---|---|---:|\n| Fixed overhead spending | Actual fixed overhead with budget | $296,000 - $300,000 = $4,000 F |\n| Production volume | Denominator hours with standard hours allowed, at the rate | (12,000 - 10,800) × $25 = $30,000 U |\n| Total underapplied | Actual with applied, 10,800 × $25 = $270,000 | $26,000 |\n\nThe spending variance answers to the managers who commit the costs, and the volume variance to sales and senior management, who drive demand and plan capacity. The CFO asks whether the plant manager kept fixed costs under control. That is about spending, so the spending variance answers it: $4,000 favorable, slightly under budget. The volume variance does not mean Polar spent more than planned; it means there were fewer units to absorb the costs after the customer canceled. See [Case 3: Volume Drops and Fixed Overhead Is Underapplied](/bar/business-analysis-historical/mix-yield-and-sales-variances#case-3-volume-drops-and-fixed-overhead-is-underapplied).",
+      "text": "Underapplied fixed overhead has two possible causes, spending and volume.\n\n| Variance | Compares | Polar's amount |\n|---|---|---:|\n| Fixed overhead spending | Actual fixed overhead with budget | $4,000 F |\n| Production volume | Denominator hours with standard hours allowed, at the rate | $30,000 U |\n\nSpending belongs to the managers who commit the costs. Volume belongs to those who drive demand and plan capacity. The CFO's question is about spending.\n\nSee [Case 3: Volume Drops and Fixed Overhead Is Underapplied](/bar/business-analysis-historical/mix-yield-and-sales-variances#case-3-volume-drops-and-fixed-overhead-is-underapplied).",
       "followups": [
         "Can a favorable volume variance be bad news?",
         "Why are actual machine hours ignored here?",
         "What if output had allowed 12,000 standard hours?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00175.mcq-explain-choices": 1,
-    "MCQ-BAR-00175.mcq-concept": 1,
+    "MCQ-BAR-00175.mcq-explain-choices": 2,
+    "MCQ-BAR-00175.mcq-concept": 2,
     "MCQ-BAR-00175.mcq-remember": 1
   }
 }

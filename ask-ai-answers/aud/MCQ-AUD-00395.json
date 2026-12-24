@@ -3,33 +3,33 @@
   "hash": "66b844998cca",
   "answers": [
     {
-      "id": "MCQ-AUD-00395.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00395.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to note that no control addresses the risk and evaluate the gap as a deficiency. A missing necessary control is itself a finding.\n\n**Omit the row, because the matrix lists only the controls that exist.** The matrix maps every relevant assertion to a control, or records that none exists. Leaving out the row would hide the gap from everyone who relies on the matrix, including the team planning the substantive work.\n\n**Map the monthly payroll bank reconciliation to the assertion instead.** A bank reconciliation shows whether payments were recorded correctly. It says nothing about wages earned but not yet paid, which have not gone through the bank at all. Mapping a control that does not address the risk would misstate the design.\n\n**Note that no control addresses it and evaluate the gap as a deficiency.** This is the answer. A necessary control that is missing is a deficiency in design. The auditor evaluates its severity, keeps control risk for the completeness of accrued payroll at the maximum, and designs substantive procedures for it, such as recalculating the accrual from the first payroll after month-end.\n\n**Assess control risk below the maximum, since other payroll controls work well.** Controls over other risks, such as hours and rates, do not address whether the accrual is complete. With no control over it, control risk for that assertion is at the maximum.",
+      "text": "The answer is to note that no control addresses it and evaluate the gap as a deficiency. A missing necessary control is itself a finding.\n\n**Omit the row, because the matrix lists only the controls that exist.** The matrix shows every relevant assertion, including those with no control. Leaving the row out hides the gap.\n\n**Map the monthly payroll bank reconciliation to the assertion instead.** Unpaid wages have not gone through the bank, so this reconciliation cannot show that they were accrued.\n\n**Note that no control addresses it and evaluate the gap as a deficiency.** This is the answer. Control risk for this assertion stays at the maximum, and the auditor designs substantive procedures for the accrual.\n\n**Assess control risk below the maximum, since other payroll controls work well.** Controls over hours and rates say nothing about whether unpaid wages get accrued.",
       "followups": [
         "How would the auditor recalculate the payroll accrual?",
         "Is every missing control a significant deficiency?",
         "What should each row of the matrix describe?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00395.mcq-concept.v1",
+      "id": "MCQ-AUD-00395.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what a risk and control matrix is for, and what a gap in it means.\n\nA risk and control matrix links each what-could-go-wrong and its assertion to the control that addresses it, describing who performs the control, how often, whether it is automated or manual and preventive or detective, and what evidence it leaves. Two habits make it useful:\n\n1. Every relevant assertion has at least one control mapped to it, or a note that none exists, which is itself a finding.\n2. Each control is described as it actually operates, not as the policy manual says.\n\nA missing necessary control is a deficiency in design. When the auditor finds one, there is nothing to rely on: control risk for the assertion is at the maximum, the auditor evaluates the deficiency's severity, and it designs substantive procedures aimed at the gap.\n\nAt Kodiak, accrued payroll is a significant account and completeness is a relevant assertion, but no control makes sure wages earned and unpaid at month-end are accrued. The payroll bank reconciliation is no substitute, because unpaid wages have not gone through the bank, and well-working controls over hours and rates do not reach the accrual. So the auditor records the gap in the matrix, evaluates it as a deficiency, and responds substantively, for example by recalculating the accrual from the first payroll after month-end. See [The Risk and Control Matrix](/aud/internal-control/controls-in-business-processes#the-risk-and-control-matrix).",
+      "text": "A risk and control matrix links each thing that could go wrong, and its assertion, to the control that addresses it.\n\nIf no control exists, the matrix says so. That gap is a deficiency in design. The auditor evaluates its severity, keeps control risk at the maximum for that assertion, and plans substantive work to cover it.\n\nAt Kodiak, nothing ensures that wages earned but unpaid at month-end are accrued. The auditor might recalculate the accrual from the first payroll after month-end.\n\nSee [The Risk and Control Matrix](/aud/internal-control/controls-in-business-processes#the-risk-and-control-matrix).",
       "followups": [
         "How detailed should a control's description in the matrix be?",
         "Can one control appear on several rows of the matrix?",
         "What changes in substantive work after a design deficiency?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00395.mcq-explain-choices": 1,
-    "MCQ-AUD-00395.mcq-concept": 1,
+    "MCQ-AUD-00395.mcq-explain-choices": 2,
+    "MCQ-AUD-00395.mcq-concept": 2,
     "MCQ-AUD-00395.mcq-remember": 1
   }
 }

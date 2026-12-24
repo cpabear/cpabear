@@ -3,33 +3,33 @@
   "hash": "256cf09a87a5",
   "answers": [
     {
-      "id": "MCQ-AUD-00990.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00990.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is reconcile it to the records, using the same materiality as the audit. For supplementary information reported on in relation to the financial statements as a whole, the auditor uses the materiality for the statements as a whole, here $150,000, and performs procedures in addition to the audit, including comparing and reconciling the schedule to the underlying records or to the statements.\n\n**Apply only inquiry, comparison, and written representations.** These are the limited procedures for required supplementary information, which give no assurance. An \"in relation to\" opinion also calls for reconciling the schedule to the records and evaluating its appropriateness and completeness.\n\n**Reconcile it to the records, using the same materiality as the audit.** This is the answer. Along with reconciling, the auditor inquires about the schedule's purpose and the criteria used to prepare it, checks its form and content against those criteria, understands how it was prepared, inquires about significant assumptions, evaluates it in light of the audit's results, and obtains written representations.\n\n**Audit each line as if the schedule stood alone, at a lower materiality.** The auditor need not perform procedures as extensive as an opinion on the schedule standing alone would require, and it uses the audit's $150,000 materiality, not a lower one.\n\n**Read it and consider whether it is inconsistent with the statements.** Reading and considering is the auditor's duty for other information in an annual report, which the auditor is not engaged to report on. Kodiak engaged the firm to report on this schedule.\n\nThe $90,000 largest line is there to distract. It tempts a materiality set for the schedule itself, but the auditor uses the $150,000 set for the financial statements as a whole, whatever the size of the schedule's lines.",
+      "text": "The answer is reconcile it to the records, using the same materiality as the audit. For an \"in relation to\" opinion, the auditor uses the statements' materiality, here $150,000, and adds procedures such as reconciling the schedule to the records.\n\n**Apply only inquiry, comparison, and written representations.** These are the limited procedures for required supplementary information, which give no assurance. This engagement needs more.\n\n**Reconcile it to the records, using the same materiality as the audit.** This is the answer. The auditor also checks its form against the criteria, evaluates its completeness, and gets representations.\n\n**Audit each line as if the schedule stood alone, at a lower materiality.** Standalone-level work is not required, and materiality is not lowered.\n\n**Read it and consider whether it is inconsistent with the statements.** That is the duty for other information the auditor is not engaged to report on.",
       "followups": [
         "Why doesn't the auditor set a lower materiality for the schedule?",
         "How is the opinion on the schedule reported?",
         "What if the schedule turned out to be materially misstated?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00990.mcq-concept.v1",
+      "id": "MCQ-AUD-00990.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the work behind an \"in relation to\" opinion. The idea: the auditor is not starting a new audit of the schedule. It builds on the audit already done, checking that the schedule ties to the same records and makes sense in light of what the audit found.\n\nUnder AU-C 725, the auditor uses the same materiality as in the audit of the financial statements and performs these procedures in addition to the audit:\n\n- inquire of management about the information's purpose and the criteria used to prepare it;\n- determine whether its form and content comply with those criteria;\n- understand how it was prepared and whether the methods changed from the prior period;\n- compare and reconcile it to the underlying records or to the financial statements;\n- inquire about significant assumptions or interpretations;\n- evaluate its appropriateness and completeness, considering the results of the audit; and\n- obtain written representations from management.\n\nThe auditor need not perform procedures as extensive as an opinion on the information standing alone would require.\n\nFor Kodiak Partners, that means reconciling the schedule of operating expenses to the records, along with the other procedures, at the $150,000 materiality for the statements as a whole. The $90,000 largest line does not change that materiality. See [Procedures](/aud/completing-the-audit-and-reporting/supplementary-information#procedures).",
+      "text": "The auditor does not start a new audit of the schedule. It builds on the audit already done, checking that the schedule ties to the records and makes sense.\n\nUnder AU-C 725, using the audit's materiality, the auditor:\n\n- inquires about the purpose and the criteria used, and checks form and content against them;\n- understands how it was prepared and whether methods changed;\n- compares and reconciles it to the records or statements;\n- inquires about significant assumptions or interpretations;\n- evaluates appropriateness and completeness in light of the audit; and\n- obtains written representations.\n\nProcedures need not be as extensive as for an opinion on the schedule alone.\n\nSee [Procedures](/aud/completing-the-audit-and-reporting/supplementary-information#procedures).",
       "followups": [
         "What does \"in relation to\" mean for each figure?",
         "Which conditions must be met before giving this opinion?",
         "Do issuers' auditors follow similar procedures?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00990.mcq-explain-choices": 1,
-    "MCQ-AUD-00990.mcq-concept": 1,
+    "MCQ-AUD-00990.mcq-explain-choices": 2,
+    "MCQ-AUD-00990.mcq-concept": 2,
     "MCQ-AUD-00990.mcq-remember": 1
   }
 }

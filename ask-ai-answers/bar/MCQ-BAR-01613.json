@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01613.mcq-concept.v1",
+      "id": "MCQ-BAR-01613.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests a sales-type lease when collection is not probable.\n\nThe idea: a lessor that doubts it will be paid should not book a sale and a profit it may never realize. So it treats the lease payments it receives as money held, not earned, until the doubt is resolved one way or the other.\n\nThe rule: collectibility plays no part in the five sales-type criteria, so the lease is still sales-type. But if collection of the payments (plus any amount needed to satisfy a residual value guarantee) is not probable at commencement, the lessor does not derecognize the asset or recognize a selling profit. It records each payment received as a deposit liability. The liability stays until one of two things happens:\n\n- Collection becomes probable. The lessor then derecognizes the asset and records the net investment and the selling profit or loss as of that date.\n- The contract is terminated, or the lessor repossesses the asset with no further obligation to the lessee, and the payments received are nonrefundable. The lessor then recognizes the deposit liability as lease income.\n\nApplied to Panda: the 80% term makes the lease sales-type, but doubtful collection kept the equipment on Panda's books and put the Year 1 and Year 2 payments in a $70,000 deposit liability. Termination with nonrefundable payments on December 31, Year 3, turns that liability into $70,000 of lease income.\n\nSee [When Collection Is Not Probable](/bar/technical-accounting-combinations-and-reporting/leases#when-collection-is-not-probable).",
+      "text": "A sales-type lease stays sales-type when collection is doubtful, but the lessor books no sale. It keeps the asset and records payments as a **deposit liability**.\n\nThe liability lasts until:\n\n- collection becomes probable, when the lessor records the net investment and selling profit or loss; or\n- the contract is terminated, or the asset repossessed with no further obligation, and the payments are nonrefundable. Then the liability becomes lease income.\n\nPanda met the second test in Year 3.\n\nSee [When Collection Is Not Probable](/bar/technical-accounting-combinations-and-reporting/leases#when-collection-is-not-probable).",
       "followups": [
         "What would Panda record if collection became probable instead?",
         "How does doubtful collection affect a direct financing lease?",
         "What happens to the equipment on Panda's books?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01613.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01613.mcq-explain-choices": 1,
-    "MCQ-BAR-01613.mcq-concept": 1,
+    "MCQ-BAR-01613.mcq-concept": 2,
     "MCQ-BAR-01613.mcq-steps": 1
   }
 }

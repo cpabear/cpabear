@@ -3,33 +3,33 @@
   "hash": "ae694c98bf7b",
   "answers": [
     {
-      "id": "MCQ-BAR-00703.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00703.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Not at fair value, because it is a normal purchase.\" The contract meets the definition of a derivative, but the normal purchases and normal sales exception takes it out of ASC 815.\n\n**At fair value as a derivative, with changes in earnings.** This would be right without the exception. The contract has an underlying (the price of wheat) and a notional amount (50,000 bushels), required no initial net investment, and can be settled by delivering wheat, which is readily convertible to cash. But Grizzly will take delivery and use the wheat in its business, and it has documented the contract as a normal purchase, so the contract is excluded.\n\n**At fair value as a derivative, with changes in OCI.** A derivative's changes in fair value go to OCI only when it is designated as a cash flow hedge or a net investment hedge. Grizzly has designated no hedge, and the contract is outside ASC 815 altogether, so neither earnings nor OCI picks up its changes in value.\n\n**Not at fair value, because it is a normal purchase.** This is the answer. A contract to buy something the entity will take delivery of and use in the normal course of business is excluded from derivative accounting. Grizzly records nothing for the contract's value before delivery, and it records the wheat as inventory when the wheat arrives.\n\n**As inventory, recorded at the contract price when signed.** Grizzly does not own the wheat until it is delivered. Signing a contract to buy inventory creates a commitment, not an asset.\n\nThe facts that the contract required no payment and that wheat trades on an exchange are not distractors. They show that the contract is a derivative by definition, which is exactly why the exception matters.",
+      "text": "The answer is \"Not at fair value, because it is a normal purchase.\" The contract meets the definition of a derivative, but the normal purchases and normal sales exception takes it out of ASC 815.\n\n**At fair value as a derivative, with changes in earnings.** This would be right without the exception. Grizzly will take delivery, use the wheat, and documented the normal purchase.\n\n**At fair value as a derivative, with changes in OCI.** OCI is used for cash flow and net investment hedges. Grizzly designated no hedge.\n\n**Not at fair value, because it is a normal purchase.** This is the answer. Grizzly records the wheat when it arrives.\n\n**As inventory, recorded at the contract price when signed.** Grizzly does not own the wheat until delivery. Signing creates a commitment, not an asset.",
       "followups": [
         "What if Grizzly expected to settle the contract net instead?",
         "What other contracts are excluded from ASC 815?",
         "When does Grizzly record the wheat as inventory?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00703.mcq-concept.v1",
+      "id": "MCQ-BAR-00703.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the two-step way to decide whether a contract gets derivative accounting: first, does it meet the definition, and second, does a scope exception take it out anyway?\n\n**Step one: the definition.** A contract is a derivative only if it has all three characteristics: an underlying and a notional amount, no or little initial net investment, and net settlement, which includes delivering an asset readily convertible to cash. Grizzly's contract has all three:\n\n| Characteristic | Grizzly's contract |\n|---|---|\n| Underlying and notional amount | The price of wheat, applied to 50,000 bushels |\n| No or little initial net investment | No initial payment |\n| Net settlement | Wheat trades on a commodity exchange, so it is readily convertible to cash |\n\n**Step two: the exceptions.** Some contracts that meet the definition are excluded from ASC 815. The most commonly tested is the normal purchases and normal sales exception: a contract to buy or sell something the entity will take or make delivery of in the normal course of business, such as a manufacturer's fixed-price contract for raw materials it will use.\n\nA bakery buying wheat for its bread is the classic case. Grizzly expects to take delivery, will use the wheat in production, and has documented the contract as a normal purchase. So the contract is not carried at fair value, and Grizzly records the wheat when it is delivered, like any other purchase.\n\nThe exception follows what the contract is for. Grizzly is not taking a position on wheat prices; it is buying an ingredient. See [What Is a Derivative?](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#what-is-a-derivative).",
+      "text": "First ask whether the contract meets the definition of a derivative. This one does: it has an underlying and notional amount, no initial payment, and wheat that is readily convertible to cash.\n\nThen ask whether a scope exception applies. The normal purchases and normal sales exception covers a contract to buy or sell something the entity will take or deliver in the normal course of business, if documented. A bakery buying wheat for bread fits.\n\nSo the contract is not carried at fair value. See [What Is a Derivative?](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#what-is-a-derivative).",
       "followups": [
         "Why does a commodity exchange make wheat readily convertible to cash?",
         "How does the ASU 2025-07 scope exception differ from this one?",
         "Is a plain purchase of shares ever a derivative?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00703.mcq-explain-choices": 1,
-    "MCQ-BAR-00703.mcq-concept": 1,
+    "MCQ-BAR-00703.mcq-explain-choices": 2,
+    "MCQ-BAR-00703.mcq-concept": 2,
     "MCQ-BAR-00703.mcq-remember": 1
   }
 }

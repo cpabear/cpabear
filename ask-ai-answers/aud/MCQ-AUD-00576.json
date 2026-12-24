@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00576.mcq-concept.v1",
+      "id": "MCQ-AUD-00576.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the auditor's response when a positive confirmation goes unanswered.\n\nA positive request asks for a reply in every case, so silence leaves a gap in the evidence. The auditor first tries to close it with the customer: a second request, and perhaps a direct contact. If there is still no reply, it performs alternative procedures. For receivables, these include:\n\n- Examining subsequent cash receipts, the strongest alternative, because payment after year-end shows the receivable existed\n- Examining shipping documents, invoices, and customer orders\n- Reviewing correspondence with the customer\n\nSubsequent cash receipts are strong because of their source: the payment and its remittance advice come from the customer, outside the client. The receipt has to be matched to the specific invoices open at year-end, since a payment for a later sale proves nothing about the year-end balance.\n\nOne exception: if the auditor had decided that a response was necessary to obtain sufficient evidence, for example to confirm the terms of a large, unusual sale, alternative procedures cannot replace it, and without the response the auditor considers the effect on the audit and the opinion.\n\nApplied to Grizzly: the customer has not replied after a second request, and the auditor had not judged a response necessary, so alternative procedures are appropriate. The best evidence that the $48,000 existed at December 31, Year 1, is January cash receipts the customer applied to the three year-end invoices. See [Nonresponses](/aud/audit-evidence-and-procedures/external-confirmations#nonresponses).",
+      "text": "Silence on a positive request leaves a gap. After follow-up, alternative procedures for receivables include:\n\n- Examining subsequent cash receipts, the strongest alternative, because payment after year-end shows the receivable existed\n- Examining shipping documents, invoices, and customer orders\n- Reviewing correspondence with the customer\n\nCash receipts are strong because the money and remittance advice (the note saying what is being paid) come from the customer. Each receipt must be matched to invoices open at year-end.\n\nException: if a reply was judged *necessary*, such as to confirm terms of an unusual sale, alternative procedures cannot replace it. The auditor then considers the effect on the audit and opinion. See [Nonresponses](/aud/audit-evidence-and-procedures/external-confirmations#nonresponses).",
       "followups": [
         "Why are shipping documents weaker than cash receipts?",
         "What if the request had come back undelivered instead?",
         "Why must the payment match the year-end invoices?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00576.mcq-explain-choices": 1,
-    "MCQ-AUD-00576.mcq-concept": 1,
+    "MCQ-AUD-00576.mcq-concept": 2,
     "MCQ-AUD-00576.mcq-remember": 1
   }
 }

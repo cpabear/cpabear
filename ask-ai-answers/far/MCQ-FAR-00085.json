@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00085.mcq-steps.v1",
+      "id": "MCQ-FAR-00085.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the realized gain.** Sale price less amortized cost: $120,000 - $100,000 = $20,000, in net income.\n2. **Check for a Year 2 holding gain.** The securities were carried at $120,000 and sold for $120,000, so no new gain arose in Year 2.\n3. **Find how much of the gain is in AOCI.** All $20,000 was recorded in OCI in Year 1, so all of it is reclassified.\n4. **Apply the tax.** The tax effect is $20,000 × 25% = $5,000. Net of tax: $20,000 - $5,000 = $15,000.\n5. **Match the presentation.** Polar presents components net of tax, so the line shows a $15,000 reduction of OCI.\n\nThe reclassification adjustment is $15,000. Net income of $400,000 is not needed.\n\nOn the exam, check whether the presentation is before tax or net of tax before you pick an amount; questions like this one usually offer both.",
+      "text": "1. **Find the realized gain.** Polar sold for $120,000 securities that cost $100,000, a $20,000 gain. All of it was already in OCI.\n2. **Find the tax on it.** 25% of $20,000 is $5,000.\n3. **Remove the net amount.** $20,000 - $5,000 = **$15,000**, a reduction of Year 2 OCI. Net income of $400,000 is not needed.",
       "followups": [
         "What if Polar presented OCI before tax?",
         "What if the sale price had been $110,000?",
         "How much is left in AOCI for the securities?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-FAR-00085.mcq-explain-choices": 1,
     "MCQ-FAR-00085.mcq-concept": 1,
-    "MCQ-FAR-00085.mcq-steps": 1
+    "MCQ-FAR-00085.mcq-steps": 2
   }
 }

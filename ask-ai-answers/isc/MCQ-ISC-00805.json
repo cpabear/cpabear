@@ -3,33 +3,33 @@
   "hash": "870dd6535ded",
   "answers": [
     {
-      "id": "MCQ-ISC-00805.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00805.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is May 16, Year 2. The report is dated no earlier than the date the service auditor has sufficient appropriate evidence to support its opinion, and that evidence was complete only when Kodiak's final description and signed written assertion arrived on May 16.\n\n**March 31, Year 2.** This is the end of the period. It sets what the report covers, not when the report can be dated. On March 31, the service auditor had not finished its tests, reviewed its documentation, or received management's final description and assertion, so most of the evidence did not exist yet.\n\n**May 6, Year 2.** The tests of controls were finished, but the tests are only part of the evidence. The opinion addresses the same matters as management's assertion, so the service auditor needs the final description and written assertion before it can support the opinion. On May 6 it did not have them, and the documentation review was not done either.\n\n**May 12, Year 2.** The engagement partner's review of the documentation was complete, but management's final description and written assertion had still not arrived. Two of the three pieces in place is not enough.\n\n**May 16, Year 2.** This is the answer. On May 16 the last piece of evidence arrived. The report can bear that date or any later date, up to when Kodiak wants it, and management's written representations carry the same date as the report.\n\nKodiak's May 31 deadline is there to distract. It is the latest date that suits the client, not the earliest date the evidence supports.",
+      "text": "The answer is May 16, Year 2. The report is dated no earlier than when the service auditor has sufficient appropriate evidence, which was complete when the final description and signed assertion arrived.\n\n**March 31, Year 2.** This ends the period covered. It does not set the report date, and most evidence did not yet exist.\n\n**May 6, Year 2.** Tests of controls were finished, but the final description, assertion, and documentation review were still missing.\n\n**May 12, Year 2.** The partner's review was done, but management's final description and assertion had not arrived.\n\n**May 16, Year 2.** This is the answer. The last piece of evidence arrived. Management's written representations carry the same date. Kodiak's May 31 deadline does not set the earliest date.",
       "followups": [
         "Why must the representations carry the report's date?",
         "Does the report date limit the service auditor's responsibility?",
         "What if the assertion arrived after May 31?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00805.mcq-concept.v1",
+      "id": "MCQ-ISC-00805.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the rule for dating the service auditor's report.\n\nThe idea: the report date tells users how far the service auditor's responsibility for events runs. The service auditor considers subsequent events up to that date, so it cannot put a date on the report before it actually has the evidence to support everything the report says.\n\nThe rule: the report is dated no earlier than the date on which the service auditor has obtained sufficient appropriate evidence to support its opinion. That evidence includes three things, and the latest of them sets the earliest possible date:\n\n| Evidence | Kodiak's date |\n|---|---|\n| Completed tests of controls | May 6, Year 2 |\n| The service auditor's review of its documentation | May 12, Year 2 |\n| Management's final description and written assertion | May 16, Year 2 |\n\nManagement's final description and assertion are on the list because the opinion addresses the same matters as the assertion. Until they arrive, there is no final subject matter to opine on. Management's written representations carry the same date as the report.\n\nTwo dates are easy to confuse with the report date. The end of the period, March 31, Year 2, sets what the report covers. The date the tests finish, May 6, is too early if management's final description or assertion comes later.\n\nFor Kodiak, the final description and signed assertion arrived last, on May 16, Year 2, so that is the earliest date the report can bear. See [Dating the Report](/isc/soc-engagements/reporting-on-soc-engagements#dating-the-report).",
+      "text": "The report date marks how far the service auditor's responsibility for subsequent events runs. So it cannot precede the evidence that supports the report.\n\n| Evidence | Kodiak's date |\n|---|---|\n| Completed tests of controls | May 6, Year 2 |\n| Review of engagement documentation | May 12, Year 2 |\n| Final description and written assertion | May 16, Year 2 |\n\nThe latest of these sets the earliest date. The opinion addresses the same matters as management's assertion, so it needs the final version.\n\nSee [Dating the Report](/isc/soc-engagements/reporting-on-soc-engagements#dating-the-report).",
       "followups": [
         "Which subsequent events must the service auditor consider?",
         "Can the report be dated after May 16?",
         "How would a Type 1 report's date differ?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00805.mcq-explain-choices": 1,
-    "MCQ-ISC-00805.mcq-concept": 1,
+    "MCQ-ISC-00805.mcq-explain-choices": 2,
+    "MCQ-ISC-00805.mcq-concept": 2,
     "MCQ-ISC-00805.mcq-remember": 1
   }
 }

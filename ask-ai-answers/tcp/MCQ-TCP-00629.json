@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00629.mcq-concept.v1",
+      "id": "MCQ-TCP-00629.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a guaranteed payment and a distributive share are treated differently, on two separate measures: self-employment income and qualified business income.\n\nIn plain English, a guaranteed payment is the partnership's version of a salary, and a distributive share is the partner's cut of the profit. Self-employment tax reaches a general partner's earnings of both kinds, because a general partner works in the business and owns it. The QBI deduction, by contrast, is meant for business profit, not pay, so it leaves guaranteed payments out.\n\n| Factor | Guaranteed payment | Distributive share |\n|---|---|---|\n| Self-employment tax | Yes, if paid for services | Yes for general partners; no for limited partners |\n| QBI deduction | Not qualified business income to the partner | Generally qualified business income |\n\nApplied to Dana, a general partner in a qualified trade or business:\n\n| Item | Amount | Self-employment income | QBI |\n|---|---:|---:|---:|\n| Guaranteed payment for services | $60,000 | $60,000 | $0 |\n| Distributive share of ordinary income | 40,000 | 40,000 | 40,000 |\n| Cash distribution | 70,000 | 0 | 0 |\n| Total | | $100,000 | $40,000 |\n\nThe 92.35% adjustment comes later in the self-employment tax computation; the question stops before it. See [Guaranteed Payments (§707(c))](/tcp/entity-tax-planning/tax-planning-for-partnerships#guaranteed-payments-707c).",
+      "text": "A guaranteed payment is like a partner's salary, and a distributive share is the partner's cut of profit. Self-employment tax reaches both for a general partner, who works in the business and owns it. The QBI deduction is meant for business profit, not pay.\n\n| Factor | Guaranteed payment | Distributive share |\n|---|---|---|\n| Self-employment tax | Yes, if for services | Yes for general partners; no for limited partners |\n| QBI | Not QBI | Generally QBI |\n\nFor Dana, self-employment income is $60,000 + $40,000 = $100,000, and QBI is $40,000. The cash distribution affects neither. See [Guaranteed Payments (§707(c))](/tcp/entity-tax-planning/tax-planning-for-partnerships#guaranteed-payments-707c).",
       "followups": [
         "Why are guaranteed payments excluded from QBI?",
         "Would a guaranteed payment for capital be self-employment income?",
         "How does a draw differ from a guaranteed payment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00629.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00629.mcq-explain-choices": 1,
-    "MCQ-TCP-00629.mcq-concept": 1,
+    "MCQ-TCP-00629.mcq-concept": 2,
     "MCQ-TCP-00629.mcq-steps": 1
   }
 }

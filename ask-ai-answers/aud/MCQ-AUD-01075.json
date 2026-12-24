@@ -3,33 +3,33 @@
   "hash": "a18047e2e0fd",
   "answers": [
     {
-      "id": "MCQ-AUD-01075.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01075.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a qualified opinion, because the correction misstates Year 2 net income. The opening balances contained a misstatement that materially affects the current period, and management did not account for its correction properly. With a material but not pervasive effect, the opinion is qualified.\n\n**Unmodified, because the year-end balances are now correct.** The December 31, Year 2, balance sheet is right, but the income statement is not. Year 2 cost of goods sold now includes $300,000 that belongs to Year 1, so Year 2 net income is understated by $300,000, and opening retained earnings are overstated by the same amount.\n\n**Unmodified, with an emphasis-of-matter paragraph on the correction.** An emphasis-of-matter paragraph points to a matter that is properly accounted for and disclosed. This correction is not. Under ASC 250, an error in previously issued statements is corrected by restating the prior periods presented or, when only one period is presented, by adjusting the opening balance of retained earnings, not through current-year expense.\n\n**Disclaimer, because the opening balances cannot be relied on.** The auditor found the misstatement and knows its amount, so this is not an inability to obtain evidence. The problem is how the error was corrected.\n\n**Qualified, because the correction misstates Year 2 net income.** This is the answer. Opening balances that contain a misstatement materially affecting the current period, not properly corrected, lead to a qualified or adverse opinion depending on pervasiveness. Here the effect is material but not pervasive, so the opinion is qualified.",
+      "text": "The answer is a qualified opinion, because the correction misstates Year 2 net income. Opening balances held a material misstatement that management did not correct properly, with a material but not pervasive effect.\n\n**Unmodified, because the year-end balances are now correct.** The balance sheet is right, but Year 2 cost of goods sold includes $300,000 that belongs to Year 1. So net income is understated and opening retained earnings overstated.\n\n**Unmodified, with an emphasis-of-matter paragraph on the correction.** That paragraph is for matters properly accounted for. Under ASC 250, with one year presented, the error adjusts opening retained earnings, not current expense.\n\n**Disclaimer, because the opening balances cannot be relied on.** The auditor knows the error and its amount. The evidence is not missing.\n\n**Qualified, because the correction misstates Year 2 net income.** This is the answer. An opening-balance error that materially affects Year 2 and is not properly corrected gives a qualified or adverse opinion, depending on pervasiveness.",
       "followups": [
         "What entry should Polar have recorded instead?",
         "What if Polar presented two years of statements?",
         "When would this lead to an adverse opinion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01075.mcq-concept.v1",
+      "id": "MCQ-AUD-01075.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests two linked rules: how a prior-period error is corrected, and what happens to the opinion in an initial audit when opening balances are misstated.\n\n**The accounting.** A pricing error in Year 1 overstated inventory at January 1, Year 2, by $300,000. That error belongs to Year 1, so under ASC 250 its correction does not run through Year 2 income. With single-year statements, it adjusts the opening balance of retained earnings (income taxes ignored):\n\n```journal\nJan 1, Year 2\nDr. Retained Earnings[e] 300,000\nCr. Inventory[a] 300,000\n```\n\nPolar instead charged the $300,000 to Year 2 cost of goods sold. The ending balance sheet comes out the same, but Year 2 net income is understated by $300,000 and opening retained earnings stay overstated by $300,000.\n\n**The opinion.** In an initial audit, the chapter lists three outcomes for opening balances:\n\n| Opening balance situation | Effect on the current report |\n|---|---|\n| Supported | No effect |\n| The auditor cannot obtain sufficient evidence about them | Qualified opinion or disclaimer on results of operations and cash flows |\n| They contain a misstatement that materially affects the current period and is not properly corrected | Qualified or adverse opinion, depending on pervasiveness |\n\nPolar is in the third row: the auditor has the evidence and knows the amount, but the correction was made the wrong way. The effect is material but not pervasive, so the opinion is qualified. See [Initial Audits and Opening Balances](/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#initial-audits-and-opening-balances).",
+      "text": "The Year 1 pricing error belongs to Year 1, so under ASC 250 its correction does not run through Year 2 income. With single-year statements, it adjusts opening retained earnings (taxes ignored):\n\n```journal\nJan 1, Year 2\nDr. Retained Earnings[e] 300,000\nCr. Inventory[a] 300,000\n```\n\nPolar charged Year 2 cost of goods sold instead, understating net income by $300,000.\n\nIn a first audit:\n\n| Opening balance situation | Effect on the current report |\n|---|---|\n| Supported | No effect |\n| The auditor cannot obtain sufficient evidence about them | Qualified opinion or disclaimer on results of operations and cash flows |\n| They contain a misstatement that materially affects the current period and is not properly corrected | Qualified or adverse opinion, depending on pervasiveness |\n\nPolar is the third case, and material but not pervasive, so qualified. See [Initial Audits and Opening Balances](/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#initial-audits-and-opening-balances).",
       "followups": [
         "How would income taxes change the correcting entry?",
         "When does an opening balance problem lead to a disclaimer?",
         "Why isn't an emphasis-of-matter paragraph enough here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01075.mcq-explain-choices": 1,
-    "MCQ-AUD-01075.mcq-concept": 1,
+    "MCQ-AUD-01075.mcq-explain-choices": 2,
+    "MCQ-AUD-01075.mcq-concept": 2,
     "MCQ-AUD-01075.mcq-remember": 1
   }
 }

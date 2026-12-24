@@ -100,9 +100,9 @@
       "hash": "eba1bd03e21f",
       "answers": [
         {
-          "id": "isc-change-management.risks-of-poor-change-control.card-plain.v1",
+          "id": "isc-change-management.risks-of-poor-change-control.card-plain.v2",
           "preset": "card-plain",
-          "text": "Each word names a different safeguard that was missing, and each leads to its own kind of trouble.\n\nIf nobody **authorized** a change, you do not know why it was made, and the reason may be a bad one. If nobody **tested** it, you do not know what it will do, and the first to find out will be your customers. If nobody **documented** it, you do not know that it happened at all, so when something breaks you have no idea where to look.\n\nOne change can have all three problems, but each needs its own remedy: a second person, a trial run, and a written record.",
+          "text": "Without **authorization**, nobody knows why a change was made, or whether the reason was bad. Without **testing**, users find out what it breaks. Without **documentation**, nobody knows it happened, so failures are hard to trace. The fixes are a second approver, a trial run, and a written record.",
           "followups": [
             "What control prevents unauthorized changes?",
             "Which kinds of tests come before release?",
@@ -137,7 +137,7 @@
         }
       ],
       "versions": {
-        "isc-change-management.risks-of-poor-change-control.card-plain": 1,
+        "isc-change-management.risks-of-poor-change-control.card-plain": 2,
         "isc-change-management.risks-of-poor-change-control.card-example": 1,
         "isc-change-management.risks-of-poor-change-control.card-matters": 1
       }
@@ -194,9 +194,9 @@
       "hash": "7d146b39a321",
       "answers": [
         {
-          "id": "isc-change-management.change-tools.card-plain.v1",
+          "id": "isc-change-management.change-tools.card-plain.v2",
           "preset": "card-plain",
-          "text": "Each tool keeps a different kind of memory, or does a different kind of work.\n\nThe **ticketing system** remembers the conversation: who asked for what, who said yes, and where things stand. The **version control system** remembers the code: every version there has ever been, who wrote it, and how to get back to it, like an undo button that never runs out. The **build automation tool** does the packing and delivery: it takes the finished code and installs it the same way each time, so nobody copies files by hand and forgets one.\n\nFor a scenario, ask what is needed: a decision, an old version, or a delivery.",
+          "text": "The **ticketing system** records who asked, who approved, and where things stand. **Version control** keeps every version of the code, so you can go back. The **build automation tool** turns the code into an installed program the same way each time. Ask whether you need an approval, an old version, or a delivery.",
           "followups": [
             "What do test libraries hold?",
             "Which tool gives evidence of changes actually made?",
@@ -231,7 +231,7 @@
         }
       ],
       "versions": {
-        "isc-change-management.change-tools.card-plain": 1,
+        "isc-change-management.change-tools.card-plain": 2,
         "isc-change-management.change-tools.card-example": 1,
         "isc-change-management.change-tools.card-matters": 1
       }
@@ -758,9 +758,9 @@
       "hash": "9eb5c66e7238",
       "answers": [
         {
-          "id": "isc-change-management.conversion-control-totals.card-plain.v1",
+          "id": "isc-change-management.conversion-control-totals.card-plain.v2",
           "preset": "card-plain",
-          "text": "Imagine copying an old address book into a new one by hand. You would check three things. Did I copy every person? Are the figures right? And is each figure beside the right name?\n\nA **record count** answers the first. A **dollar total** answers the second. The third is harder to see, because everything can add up and still be attached to the wrong person. The **hash total** adds up the vendor numbers themselves, a sum with no use at all except that it changes when any of those numbers changes. Checked in that order, the three totals tell you not only that something is wrong but what kind of thing it is.",
+          "text": "Think of copying an address book. A **record count** asks whether every entry made it. A **dollar total** asks whether the amounts are right. A **hash total** adds up the vendor numbers, a meaningless sum that changes if any number changes. It catches records carrying the wrong vendor number.",
           "followups": [
             "What should be done to the old data first?",
             "Who signs off on the converted data?",
@@ -795,7 +795,7 @@
         }
       ],
       "versions": {
-        "isc-change-management.conversion-control-totals.card-plain": 1,
+        "isc-change-management.conversion-control-totals.card-plain": 2,
         "isc-change-management.conversion-control-totals.card-example": 1,
         "isc-change-management.conversion-control-totals.card-matters": 1
       }
@@ -1158,9 +1158,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-change-management.change-advisory-board.card-matters.v1",
+          "id": "isc-change-management.change-advisory-board.card-matters.v2",
           "preset": "card-matters",
-          "text": "Every team knows its own system well and the others' poorly. Without a place to compare notes, two sensible changes can land on the same night, and when something breaks no one can tell which of them did it. Or an upgrade shuts down the ledger in the middle of the close, and the financial statements go out late.\n\nThe cost falls on people who were never asked: the accountants who lose a night, or the customers whose orders are stuck. A board can be overused as well. If it has to discuss every small change, everything slows down, and teams begin to look for ways around it.",
+          "text": "Without a shared review, two sensible changes can land the same night, and nobody can tell which broke things. An upgrade might take down the ledger mid-close. But sending every small change to the board slows work, and teams look for ways around it.",
           "followups": [
             "How are changes sorted by risk?",
             "What is a normal change?",
@@ -1173,7 +1173,7 @@
       "versions": {
         "isc-change-management.change-advisory-board.card-plain": 1,
         "isc-change-management.change-advisory-board.card-example": 1,
-        "isc-change-management.change-advisory-board.card-matters": 1
+        "isc-change-management.change-advisory-board.card-matters": 2
       }
     },
     {
@@ -1346,9 +1346,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-change-management.settings-after-an-upgrade.card-matters.v1",
+          "id": "isc-change-management.settings-after-an-upgrade.card-matters.v2",
           "preset": "card-matters",
-          "text": "This is an unusual way to lose a control, because every step was done properly. The upgrade had a ticket, an approval, and a test. Nobody would think to look for a problem, and no one did anything suspicious. The approval step is simply gone.\n\nIf the comparison is skipped, large payments go out on one signature until someone happens to notice, which may be the auditor at year-end. The company then has to go back through months of payments and has to tell its auditor that a key control was off for part of the year, on a date that it may not be able to name.",
+          "text": "An upgrade can switch off an approval even though it had a ticket, approval, and testing, so nobody suspects anything. Without the comparison, large payments may go out on one signature until noticed, perhaps at year-end. The company then has to review months of payments.",
           "followups": [
             "Do cloud vendors' upgrades raise the same issue?",
             "What does a baseline contain?",
@@ -1361,7 +1361,7 @@
       "versions": {
         "isc-change-management.settings-after-an-upgrade.card-plain": 1,
         "isc-change-management.settings-after-an-upgrade.card-example": 1,
-        "isc-change-management.settings-after-an-upgrade.card-matters": 1
+        "isc-change-management.settings-after-an-upgrade.card-matters": 2
       }
     },
     {
@@ -1393,9 +1393,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-change-management.testing-change-policies.card-matters.v1",
+          "id": "isc-change-management.testing-change-policies.card-matters.v2",
           "preset": "card-matters",
-          "text": "A company with a good policy and loose access is relying on good manners. Management tells the board that changes are controlled, and points to the document. A developer in a hurry, or with a grudge, can walk past it without breaking a single technical barrier.\n\nA great deal rests on the answers. The system's automatic checks, such as matching invoices or blocking duplicates, can be trusted only if nobody could have altered them unseen. If one of these three questions gets a \"no,\" an auditor may have to stop relying on those checks and test the payments themselves, and owners may find out how long the gap has existed.",
+          "text": "A policy without restricted access relies on goodwill: a rushed or angry developer can change production unnoticed. Automated checks, such as invoice matching, can be trusted only if nobody could alter them unseen. A \"no\" answer may force auditors to test the payments directly instead.",
           "followups": [
             "What should be logged and monitored after deployment?",
             "How does a walkthrough test these policies?",
@@ -1408,7 +1408,7 @@
       "versions": {
         "isc-change-management.testing-change-policies.card-plain": 1,
         "isc-change-management.testing-change-policies.card-example": 1,
-        "isc-change-management.testing-change-policies.card-matters": 1
+        "isc-change-management.testing-change-policies.card-matters": 2
       }
     },
     {
@@ -1510,9 +1510,9 @@
       "hash": "8ddaf074fe33",
       "answers": [
         {
-          "id": "isc-change-management.walkthrough-limits.card-plain.v1",
+          "id": "isc-change-management.walkthrough-limits.card-plain.v2",
           "preset": "card-plain",
-          "text": "You watch one car come to a stop sign and stop. Now you know that the sign exists and that a driver can follow it. You do not know whether every car stopped all year, since you were there for a minute. And you know nothing about cars that took the back road, where there is no sign.\n\nA walkthrough follows **one** change. It is a good way to understand the process and see that it is real. For \"did it work all year?\" you need many changes from different months. For \"did anyone go around it?\" you need the system's own list of everything that changed.",
+          "text": "Watching one car stop at a sign shows the sign exists and can be obeyed. It does not show that all cars stopped all year, or catch cars on a back road. A walkthrough follows **one** change. You need a sample across the year, and the system's own list of changes.",
           "followups": [
             "What are the steps in a walkthrough?",
             "How should the sample be spread over the year?",
@@ -1547,7 +1547,7 @@
         }
       ],
       "versions": {
-        "isc-change-management.walkthrough-limits.card-plain": 1,
+        "isc-change-management.walkthrough-limits.card-plain": 2,
         "isc-change-management.walkthrough-limits.card-example": 1,
         "isc-change-management.walkthrough-limits.card-matters": 1
       }

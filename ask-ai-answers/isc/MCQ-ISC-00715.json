@@ -3,33 +3,33 @@
   "hash": "9c3049055ffa",
   "answers": [
     {
-      "id": "MCQ-ISC-00715.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00715.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to reconsider its reliance on management's representations. The description is now right, but a deliberate removal raises doubt about management's integrity, and that doubt reaches other evidence that comes from management.\n\n**Nothing more, since management has restored the disclosure.** Restoring the disclosure corrects the description. It does not answer the question the removal raised: if management deleted one required disclosure on purpose, how reliable is the rest of what it has said? The incident log and the answers to inquiries came from the same management.\n\n**Qualify the opinion on the description for the removal.** The opinion addresses the description as finally presented, and the disclosure is back. No misstatement remains to qualify the opinion for. The concern now is the reliability of other evidence, not the description.\n\n**Reduce testing elsewhere, since management cooperated in the end.** Restoring the disclosure only after the service auditor found the removal is not a sign of reliability. A deliberate misstatement calls for more skepticism, not less testing.\n\n**Reconsider its reliance on management's representations.** This is the answer. A deliberate misstatement raises doubt about management's integrity, so the service auditor reconsiders how far it can rely on management's written representations and on other evidence from management. Here that includes the incident log and the inquiries it already relied on, and the written representations still to come. It extends its procedures where needed, such as testing the completeness of the incident log. If the doubt were serious enough, it would consider withdrawing from the engagement where law or regulation permits.",
+      "text": "The answer is to reconsider its reliance on management's representations. The description is now right, but a deliberate removal raises doubt about management's integrity.\n\n**Nothing more, since management has restored the disclosure.** Restoring it fixes the description. It does not restore trust in other evidence from the same management.\n\n**Qualify the opinion on the description for the removal.** The opinion covers the description as finally presented. The disclosure is back, so there is nothing to qualify for.\n\n**Reduce testing elsewhere, since management cooperated in the end.** Restoring it only after being caught is no sign of reliability. A deliberate misstatement calls for more skepticism.\n\n**Reconsider its reliance on management's representations.** This is the answer. The doubt reaches the incident log, the inquiries, and the written representations still to come. The service auditor extends procedures where needed, such as testing the log's completeness. If the doubt were serious enough, it would consider withdrawing, where law or regulation permits.",
       "followups": [
         "How could the service auditor test the incident log's completeness?",
         "When would withdrawal be the right response?",
         "Would the restored disclosure be mentioned in the report?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00715.mcq-concept.v1",
+      "id": "MCQ-ISC-00715.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what a deliberate misstatement does beyond the misstatement itself.\n\nThe idea: when management deliberately removes something the description must contain, two things go wrong. The description is wrong, which correcting it fixes. And the service auditor learns something about management, which correcting the description does not undo. Much of the evidence in a SOC 2® examination comes from management, so a reason to doubt management's integrity is a reason to doubt that evidence.\n\nThe rule: a deliberate misstatement raises doubt about management's integrity, so the service auditor:\n\n- reconsiders how far it can rely on management's written representations and other evidence from management, such as the incident log and answers given in inquiries;\n- considers whether to extend its procedures; and\n- if the doubt is serious enough, considers withdrawing from the engagement, where law or regulation permits.\n\n| Consequence | Fixed by restoring the disclosure? |\n|---|---|\n| The description omits a required incident | Yes: the description is now right, so no misstatement remains to qualify the opinion for |\n| Doubt about management's integrity | No: reliance on management's evidence is reconsidered |\n\nKodiak Corp.'s management removed a required incident disclosure on purpose and restored it only after the service auditor raised it. The service auditor had relied on the incident log and on inquiries of management, and it will obtain written representations at the end. So the step that remains is to reconsider its reliance on those representations and the other evidence from management, extending procedures where needed. See [Intentional Misstatements](/isc/soc-engagements/evaluating-the-system-description#intentional-misstatements).",
+      "text": "A deliberate omission does two things. It makes the description wrong, which restoring the disclosure fixes. It also casts doubt on management's integrity, which restoring does not undo.\n\nMuch SOC 2® evidence comes from management. So after a deliberate misstatement, the service auditor:\n\n- reconsiders its reliance on written representations and other evidence from management;\n- considers extending its procedures;\n- considers withdrawing, if the doubt is serious enough and law or regulation permits.\n\nKodiak's disclosure was restored, so the opinion needs no qualification. The doubt remains, and the incident log and inquiries came from the same management.\n\nSee [Intentional Misstatements](/isc/soc-engagements/evaluating-the-system-description#intentional-misstatements).",
       "followups": [
         "Does the removal change materiality if the disclosure is restored?",
         "What procedures could replace evidence from management?",
         "How does intent affect materiality in the first place?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00715.mcq-explain-choices": 1,
-    "MCQ-ISC-00715.mcq-concept": 1,
+    "MCQ-ISC-00715.mcq-explain-choices": 2,
+    "MCQ-ISC-00715.mcq-concept": 2,
     "MCQ-ISC-00715.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "a3f424202bd3",
   "answers": [
     {
-      "id": "MCQ-AUD-00347.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00347.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is tests of the old system's controls for January through June. The auditor tests controls for the period in which it intends to rely on them, and Grizzly ran a different payroll system for the first half of Year 2.\n\n**No further evidence.** The new system's controls are effective, but the new system ran only from July 1. The old system's controls and the new system's are different controls, so evidence about the new one says nothing about the system Grizzly used from January through June.\n\n**A second test of the new system's controls at year-end.** This fixes a gap that does not exist. Because an automated control performs the same way every time, one test supports reliance for the whole period it ran, provided the general IT controls show the program was not changed. They were effective for the rest of the year, so the October test already covers July through December. The gap is in the first half.\n\n**Management's written representation about the old system.** A representation is management's own statement. It does not provide evidence that the old system's controls operated effectively; only tests of those controls do.\n\n**Tests of the old system's controls for January through June.** This is the answer. To rely on payroll controls for all of Year 2, the auditor needs evidence about each system for the months it operated. The auditor already has the new system's tests and the evidence that the conversion was reconciled and approved, so the old system's tests are the missing piece.\n\nWithout them, the auditor relies on controls only for July through December and responds substantively for January through June.",
+      "text": "The answer is tests of the old system's controls for January through June. Controls must be tested for the whole period of reliance, and Grizzly used a different system in the first half.\n\n**No further evidence.** The new system ran only from July 1. Its controls say nothing about the old system's.\n\n**A second test of the new system's controls at year-end.** Not needed. Automated controls perform consistently, and effective general IT controls covered the rest of the year.\n\n**Management's written representation about the old system.** This is management's own statement. It is not evidence that those controls operated effectively.\n\n**Tests of the old system's controls for January through June.** This is the answer. It is the only part of Year 2 without evidence.",
       "followups": [
         "How would the auditor test the old system's automated controls?",
         "What substantive work covers January through June?",
         "Why does the conversion evidence matter for full-year reliance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00347.mcq-concept.v1",
+      "id": "MCQ-AUD-00347.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a system change during the year affects reliance on controls. The rule is that the auditor tests controls for the particular time, or throughout the period, for which it intends to rely on them.\n\nA conversion splits the year in two. The old system's controls and the new system's are different controls, so evidence about one says nothing about the other. To rely on controls for the whole year, the auditor needs three things:\n\n| Evidence needed | Grizzly's auditor has it? |\n|---|---|\n| The new system's controls, for July through December | Yes: tested in October, with effective general IT controls for the rest of the year |\n| The balances were converted completely and accurately | Yes: the conversion was reconciled and approved |\n| The old system's controls, for January through June | No |\n\nOne test of the new system's automated controls is enough for its half of the year. Automated controls perform consistently, so a single test supports reliance for the period, as long as the general IT controls show the program was not changed and the control was not bypassed.\n\nIf the auditor does not test the old system's controls, it relies on controls only for July through December and responds substantively for the first half of the year. A conversion during the year is also a significant change that affects the auditor's risk assessment.\n\nSo the missing piece is tests of the old system's controls for January through June. See [Data Conversion](/aud/internal-control/information-technology-controls#data-conversion).",
+      "text": "The auditor tests controls for the time, or period, for which it plans to rely on them. A mid-year conversion splits the year into two systems with two sets of controls.\n\nTo rely all year, the auditor needs evidence on:\n\n- the old system's controls before the change;\n- accurate and complete conversion of the data; and\n- the new system's controls after it.\n\nGrizzly's auditor has the last two, so the old system is missing. Without that testing, the auditor relies on controls only from July and tests January through June substantively. See [Data Conversion](/aud/internal-control/information-technology-controls#data-conversion).",
       "followups": [
         "Why does one test cover an automated control all year?",
         "What if the new system's general IT controls were weak?",
         "Could the auditor skip controls and go fully substantive?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00347.mcq-explain-choices": 1,
-    "MCQ-AUD-00347.mcq-concept": 1,
+    "MCQ-AUD-00347.mcq-explain-choices": 2,
+    "MCQ-AUD-00347.mcq-concept": 2,
     "MCQ-AUD-00347.mcq-remember": 1
   }
 }

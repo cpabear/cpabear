@@ -3,33 +3,33 @@
   "hash": "5aa5c583a415",
   "answers": [
     {
-      "id": "MCQ-REG-00148.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00148.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is equipment, because Ava uses it in her dental practice. Article 9 classifies goods by how the debtor uses or holds them, and the debtor here is Ava, not Polar.\n\n**Equipment, because Ava uses it in her dental practice.** This is the answer. Equipment is the class for goods that are not consumer goods, inventory, or farm products, and goods used in the debtor's business are the typical example. A television in a waiting room serves the practice, not Ava's household.\n\n**Consumer goods, because televisions are household items.** This classifies by the kind of item. The same television would be consumer goods in a family's living room, but the class depends on use, and Ava uses this one for her patients.\n\n**Inventory, because Polar held it for sale.** The television was inventory while it sat in Polar's store. But this security interest was given by Ava to secure the price, and collateral is classified by the debtor's use. When a store sells goods on credit and keeps a security interest, the buyer's use controls.\n\n**Consumer goods, because Ava bought it as an individual.** Whether the debtor is a person or a company does not decide the class. A dentist who buys goods for her practice holds equipment, even though she bought them in her own name.\n\nThe classification matters for perfection. Polar holds a purchase money security interest, which would be perfected automatically in consumer goods. Because the television is equipment, Polar's failure to file leaves its interest unperfected.",
+      "text": "The answer is equipment, because Ava uses it in her dental practice. Article 9 classifies goods by how the debtor uses or holds them, and the debtor here is Ava, not Polar.\n\n**Equipment, because Ava uses it in her dental practice.** This is the answer. Goods used in the debtor's business are typically equipment. A waiting-room television serves the practice, not Ava's household.\n\n**Consumer goods, because televisions are household items.** This classifies by the kind of item. In a family's living room it would be consumer goods, but Ava uses it for her patients.\n\n**Inventory, because Polar held it for sale.** It was inventory in Polar's store. Once Ava buys it and gives the security interest, her use as the debtor controls.\n\n**Consumer goods, because Ava bought it as an individual.** Buying in her own name does not decide the class. She bought it for her practice.",
       "followups": [
         "How does Polar perfect its interest in equipment?",
         "Could the same TV be inventory in Ava's hands?",
         "What makes Polar's interest a purchase money security interest?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00148.mcq-concept.v1",
+      "id": "MCQ-REG-00148.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how Article 9 sorts goods used as collateral into four classes. The class matters because it decides later rules, such as whether a purchase money security interest is perfected automatically.\n\nThe rule: goods are classified by how the debtor uses or holds them, not by what kind of item they are.\n\n| Class | The debtor uses or holds the goods |\n|---|---|\n| Consumer goods | Mainly for personal, family, or household purposes |\n| Inventory | For sale or lease, or as raw materials, work in process, or materials used up in its business |\n| Farm products | As crops, livestock, or their unmanufactured products, in a farming operation |\n| Equipment | In any other way, typically for use in a business |\n\nThe same item can change class as it changes hands. On Polar's shelf, the television was inventory. In a family's living room, it would be consumer goods. In Ava's waiting room, used for her patients, it is equipment. When a seller keeps a security interest in goods it sells on credit, the debtor is the buyer, so the buyer's use decides the class.\n\nThat is why the television is equipment. The result has a cost for Polar: its purchase money security interest would have been perfected automatically in consumer goods, but in equipment it stays unperfected until Polar files a financing statement. See [Classifying Collateral](/reg/business-law/debtor-creditor-relationships#classifying-collateral).",
+      "text": "Article 9 sorts goods by how the debtor uses or holds them, not by what kind of item they are.\n\n| Class | The debtor uses or holds the goods |\n|---|---|\n| Consumer goods | Mainly for personal, family, or household purposes |\n| Inventory | For sale or lease, or as raw materials, work in process, or materials used up in its business |\n| Farm products | As crops, livestock, or their unmanufactured products, in a farming operation |\n| Equipment | In any other way, typically for use in a business |\n\nWhen a seller keeps a security interest in goods sold on credit, the debtor is the buyer. So Ava's use decides, and the television is equipment.\n\nA purchase money security interest is perfected automatically in consumer goods, but not in equipment, so Polar must file. See [Classifying Collateral](/reg/business-law/debtor-creditor-relationships#classifying-collateral).",
       "followups": [
         "Why is a PMSI in consumer goods perfected automatically?",
         "How long does Polar have to file for PMSI priority?",
         "Is a PMSI in a car perfected automatically?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00148.mcq-explain-choices": 1,
-    "MCQ-REG-00148.mcq-concept": 1,
+    "MCQ-REG-00148.mcq-explain-choices": 2,
+    "MCQ-REG-00148.mcq-concept": 2,
     "MCQ-REG-00148.mcq-remember": 1
   }
 }

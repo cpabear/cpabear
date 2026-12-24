@@ -3,28 +3,28 @@
   "hash": "de4d77cb67af",
   "answers": [
     {
-      "id": "MCQ-TCP-01186.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-01186.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $150,000 of ordinary income and no deductible loss. Ash owns more than 50% of Cub, so two related party rules apply, asset by asset: §1239 makes gain on property depreciable in the buyer's hands ordinary, and §267 disallows a loss.\n\n**$0; $40,000.** This is the draft's treatment: the building's gain as §1231 gain, with no §1250 recapture because of straight-line depreciation, and the land's loss netted against it. It ignores both related party rules.\n\n**$110,000; $0.** This nets the land's $40,000 loss against the building's $150,000 gain and then applies §1239 to the net. Assets sold together are computed one by one, so a disallowed loss cannot reduce the gain on another asset.\n\n**$150,000; $0.** The building's adjusted basis is $400,000 - $100,000 = $300,000, so its gain is $450,000 - $300,000 = $150,000. The warehouse is depreciable in Cub's hands, so §1239 makes the whole gain ordinary. The land's $40,000 loss is disallowed under §267.\n\n**$150,000; $40,000.** This applies §1239 but deducts the land's loss. A loss on a sale to a corporation the seller owns more than 50% of is disallowed, even though the gain on the building is fully taxed.\n\nThe result is $40,000 more income than the draft reported, all of it ordinary. Section 1239 applies only to the building, because land is not depreciable in Cub's hands.",
+      "text": "The answer is $150,000 of ordinary income and no deductible loss. Ash owns more than 50% of Cub, so related party rules apply asset by asset.\n\n**$0; $40,000.** This is the draft: §1231 gain and a netted land loss, ignoring both related party rules.\n\n**$110,000; $0.** This nets the land loss against the building gain first. A disallowed loss cannot reduce another gain.\n\n**$150,000; $0.** This is the answer. The building's gain is $450,000 - ($400,000 - $100,000) = $150,000, ordinary under §1239. The land's $40,000 loss is disallowed under §267.\n\n**$150,000; $40,000.** This taxes the building gain correctly but deducts the land's loss, which §267 disallows.",
       "followups": [
         "Could Ash use the installment method on this sale?",
         "Where does §1239 gain go on Form 4797?",
         "Who counts as a related party under §267?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-01186.mcq-concept.v2",
+      "id": "MCQ-TCP-01186.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests the second step of the character pass: whether the buyer is related, which changes character before recapture or netting is considered.\n\nThe idea: sales between an owner and the owner's controlled entity are not at arm's length, so the law blocks two kinds of planning. A seller cannot deduct a loss by selling to an entity it controls, and it cannot turn the buyer's future depreciation deductions into capital gain for itself.\n\nThe rule:\n\n- A loss on a sale to a related party is disallowed under §267.\n- Gain on property that is depreciable in the buyer's hands, sold between a person and a controlled entity in either direction, is ordinary under §1239, and that sale cannot use the installment method.\n- Assets sold together are computed one by one, so a disallowed loss cannot be netted against a gain.\n\nApplied to Ash, who owns 80% of Cub: the building's $150,000 gain is ordinary under §1239, because Cub will depreciate the warehouse. Straight-line depreciation would otherwise leave that gain as §1231 gain. The land is not depreciable, so §1239 does not reach it, but its $40,000 loss is disallowed under §267 and cannot offset the building's gain.\n\nSee [Character: Apply the Rules in Order](/tcp/property-transactions/how-to-review-asset-disposition-schedules#character-apply-the-rules-in-order).",
+      "text": "Sales between an owner and a controlled entity are not at arm's length. A seller cannot deduct a loss (§267), and cannot take capital gain on property the buyer will depreciate: §1239 makes that gain ordinary, and the installment method is unavailable. Each asset is computed separately.\n\nSo Ash's building gain of $150,000 is ordinary despite straight-line depreciation. The land is not depreciable, so §1239 does not apply, but its $40,000 loss is disallowed. See [Character: Apply the Rules in Order](/tcp/property-transactions/how-to-review-asset-disposition-schedules#character-apply-the-rules-in-order).",
       "followups": [
         "What would change if Ash owned only 40% of Cub?",
         "Why does §1239 not apply to the land?",
         "How would a reviewer find this related-party sale?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-01186.mcq-steps.v2",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-01186.mcq-explain-choices": 2,
-    "MCQ-TCP-01186.mcq-concept": 2,
+    "MCQ-TCP-01186.mcq-explain-choices": 3,
+    "MCQ-TCP-01186.mcq-concept": 3,
     "MCQ-TCP-01186.mcq-steps": 2
   }
 }

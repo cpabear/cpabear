@@ -3,33 +3,33 @@
   "hash": "bf35f9dbe9cd",
   "answers": [
     {
-      "id": "MCQ-ISC-00533.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00533.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is as a design deficiency, because some accounts are never reviewed. Performed perfectly, Kodiak's review still never covers IT administrator and program accounts, which are among the most powerful in the system.\n\n**As an operating deviation, because managers did not review every account.** An operating deviation is a suitably designed control that was not performed as designed. The managers reviewed what they were given. The procedure never sends them these accounts, so no one failed to do what the control asks.\n\n**As no deficiency, because the traced review was completed on time.** The traced review shows the procedure working for department users, with two removals to prove it. It says nothing about accounts the procedure never reaches.\n\n**As a design deficiency, because some accounts are never reviewed.** This is the answer. A control that leaves out part of the population is deficient in design. Administrator and program accounts belong to no department, so they appear on no manager's list, quarter after quarter, however carefully every manager works.\n\n**As undetermined until a sample of reviews from the period is tested.** Testing a sample is how the auditor concludes on operating effectiveness. The gap is visible in the design itself, and no sample of department reviews would ever include these accounts, so waiting for a sample would add nothing.\n\nThe walkthrough did its job here: it cannot show operating effectiveness over a period, but it can reveal design problems, and it did.",
+      "text": "The answer is as a design deficiency, because some accounts are never reviewed. Even performed perfectly, the review skips administrator and program accounts, which are powerful.\n\n**As an operating deviation, because managers did not review every account.** Managers reviewed what they were sent. The procedure never sends these accounts.\n\n**As no deficiency, because the traced review was completed on time.** That shows the review works for department users only.\n\n**As a design deficiency, because some accounts are never reviewed.** This is the answer. A control that leaves out part of the population is deficient in design.\n\n**As undetermined until a sample of reviews from the period is tested.** Samples test operation. No department review would include these accounts, so the gap is already clear.",
       "followups": [
         "Which CC6 criterion would this gap be evaluated under?",
         "What fix would bring administrator accounts into the review?",
         "Would the auditor still sample department reviews?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00533.mcq-concept.v1",
+      "id": "MCQ-ISC-00533.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a walkthrough can reveal a design deficiency, and how a gap in a control's population is classified.\n\nThe idea: a control can be performed flawlessly and still miss things, if what it is given to work on is incomplete. A review is only as complete as its list. When whole categories of accounts never reach any reviewer, the gap is built into the procedure, not caused by anyone's lapse.\n\nThe rule: a **design deficiency** exists where a needed control is missing or would not meet the criterion even if performed perfectly. An **operating deviation** exists where a suitably designed control was not performed as designed during the period. A walkthrough cannot show operating effectiveness over a period, but it shows how a procedure works and can reveal design problems.\n\nApplied to Kodiak:\n\n| Question | Answer |\n|---|---|\n| Did the traced manager perform the review as designed? | Yes: on time, with two removals |\n| Would the review cover every account if performed perfectly? | No: administrator and program accounts belong to no department |\n| Would a sample of department reviews find the gap? | No: those accounts are on no list to sample |\n\nBecause the review would fail to cover the accounts with the broadest access even if every manager did everything right, the gap is a design deficiency. The auditor evaluates it under the access criteria, whatever the sample of department reviews shows. See [Design Deficiencies and Operating Deviations](/isc/security/security-testing#design-deficiencies-and-operating-deviations).",
+      "text": "A review is only as complete as its list. A **design deficiency** exists where a needed control is missing or would not meet the criterion even if performed perfectly. An **operating deviation** is a suitably designed control not performed as designed.\n\nA walkthrough cannot show effectiveness over a period, but it can reveal design problems. Here, accounts with the broadest access are on no manager's list, however carefully managers work. That is a design deficiency. See [Design Deficiencies and Operating Deviations](/isc/security/security-testing#design-deficiencies-and-operating-deviations).",
       "followups": [
         "What does a walkthrough show besides design problems?",
         "Would a late quarterly review be an operating deviation?",
         "How would starting from the system find these accounts?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00533.mcq-explain-choices": 1,
-    "MCQ-ISC-00533.mcq-concept": 1,
+    "MCQ-ISC-00533.mcq-explain-choices": 2,
+    "MCQ-ISC-00533.mcq-concept": 2,
     "MCQ-ISC-00533.mcq-remember": 1
   }
 }

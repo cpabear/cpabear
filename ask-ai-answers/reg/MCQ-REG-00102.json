@@ -3,33 +3,33 @@
   "hash": "e806b7cf5821",
   "answers": [
     {
-      "id": "MCQ-REG-00102.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00102.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that Kodiak is bound, because Bear ratified before Kodiak withdrew. An effective ratification binds the principal and the third party as if the agent had been authorized from the start.\n\n**Kodiak is not bound, because the agent lacked authority when he signed.** Ratification cures the lack of authority. Before Bear ratified, this argument would have worked, and Kodiak could have withdrawn. Once Bear ratified, the contract binds as if the agent had been authorized all along.\n\n**Kodiak is not bound, because ratification binds only the principal.** Ratification binds both sides: the principal to the third party, and the third party to the principal, whether or not it still wants the deal. Kodiak's window to walk away closed when Bear ratified.\n\n**Kodiak is bound, because Bear ratified before Kodiak withdrew.** This is the answer. The agent signed in Bear's name, Bear's president learned all the terms, and he ratified the whole contract in writing while Kodiak was still in the deal. The contract now binds Kodiak to take and pay for the 300 snowboards at $45,000.\n\n**Kodiak is bound, and it may also hold the agent liable for lacking authority.** The first half is right, but ratification generally releases the agent. The agent's liability for breaching the implied promise of authority exists because the principal is not bound; once Bear ratified and became bound, Kodiak has the contract it bargained for and no claim against the agent.\n\nThe fall in snowboard prices a month later explains why Kodiak wants out, but it changes nothing. A third party's chance to withdraw ends at ratification, not when the deal turns bad.",
+      "text": "The answer is that Kodiak is bound, because Bear ratified before Kodiak withdrew. Ratification binds the principal and the third party as if the agent had been authorized from the start.\n\n**Kodiak is not bound, because the agent lacked authority when he signed.** Ratification cures the lack of authority. This argument worked only before Bear ratified.\n\n**Kodiak is not bound, because ratification binds only the principal.** It binds both sides, even if the third party no longer wants the deal.\n\n**Kodiak is bound, because Bear ratified before Kodiak withdrew.** This is the answer. Bear's president knew all the terms and ratified the whole contract while Kodiak was still in. The later price drop changes nothing.\n\n**Kodiak is bound, and it may also hold the agent liable for lacking authority.** Ratification generally releases the agent. Kodiak now has the contract it bargained for, so it has no claim against him.",
       "followups": [
         "What if Kodiak had withdrawn before Bear ratified?",
         "Is the agent liable to Bear for exceeding authority?",
         "Could Bear have ratified only part of the order?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00102.mcq-concept.v1",
+      "id": "MCQ-REG-00102.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what ratification does once it takes effect.\n\nBefore ratification, the deal is open on both sides. The principal may adopt or reject the agent's unauthorized contract, and the third party, not yet bound, may withdraw. Ratification closes that window. From then on, the contract works as if the agent had been authorized from the start, with three effects:\n\n| Effect | Bear and Kodiak |\n|---|---|\n| The principal is bound to the third party | Bear must deliver the snowboards |\n| The third party is bound to the principal | Kodiak must accept and pay $45,000 |\n| The agent is generally released | No liability to Kodiak for breaching the implied promise of authority, and none to Bear for exceeding his authority |\n\nBear met the requirements for ratification: the agent purported to act for Bear, Bear's president knew all the material facts, and he ratified the whole contract. Kodiak had not tried to withdraw, so the ratification was in time. When prices fell a month later, Kodiak was already bound, whether or not it still wanted the deal, and the agent's original lack of authority no longer matters. See [Timing and Effect of Ratification](/reg/business-law/agency#timing-and-effect-of-ratification).",
+      "text": "Before ratification, the deal is open on both sides. The principal may adopt or reject it, and the third party may withdraw. Ratification closes that window: the contract works as if the agent had been authorized all along.\n\n| Effect | Bear and Kodiak |\n|---|---|\n| The principal is bound to the third party | Bear must deliver the snowboards |\n| The third party is bound to the principal | Kodiak must accept and pay $45,000 |\n| The agent is generally released | No liability to Kodiak for breaching the implied promise of authority, and none to Bear for exceeding his authority |\n\nKodiak had not withdrawn when Bear ratified, so falling prices a month later do not let it out.\n\nSee [Timing and Effect of Ratification](/reg/business-law/agency#timing-and-effect-of-ratification).",
       "followups": [
         "When does a change in circumstances make ratification ineffective?",
         "Can a principal ratify just by accepting the goods?",
         "What if Bear ratified without knowing all the terms?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00102.mcq-explain-choices": 1,
-    "MCQ-REG-00102.mcq-concept": 1,
+    "MCQ-REG-00102.mcq-explain-choices": 2,
+    "MCQ-REG-00102.mcq-concept": 2,
     "MCQ-REG-00102.mcq-remember": 1
   }
 }

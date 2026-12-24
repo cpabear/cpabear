@@ -3,33 +3,33 @@
   "hash": "4eb4280a7ad4",
   "answers": [
     {
-      "id": "MCQ-BAR-00788.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00788.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"It may combine them, since they share a majority of the criteria.\" Operating segments that each fall below all the thresholds may be combined into one reportable segment if they have similar economic characteristics and share a majority of the five aggregation criteria.\n\n**It may combine them, since they share a majority of the criteria.** This is the answer. Pizza and Desserts have similar long-term gross margins and match on three of the five criteria: products (similar frozen foods), customers (grocery chains), and distribution (the same independent distributors). They differ in production processes (bakeries versus dairy plants) and regulators. Three of five is a majority.\n\n**It may not combine them, since they differ in two of the criteria.** This applies the general aggregation rule, which requires similarity in each of the five criteria. Segments that fall below all the thresholds need to share only a majority of them.\n\n**It must combine them, since they share a majority of the criteria.** Combining small segments is an option, not a requirement. Panda may instead leave Pizza and Desserts in all other, or report either one separately if management believes the information would be useful.\n\n**It may combine them only if together they meet a 10% test.** Nothing requires the combined segment to pass a 10% test. Combining small segments that meet the criteria produces a reportable segment.\n\nThe stem's note that the 75% test is already met matters to the \"must\" choice: with 75% met, nothing forces Panda to report either segment.",
+      "text": "The answer is \"It may combine them, since they share a majority of the criteria.\" Segments below all the thresholds may be combined if they have similar economic characteristics and share a majority of the five aggregation criteria.\n\n**It may combine them, since they share a majority of the criteria.** This is the answer. They have similar margins and match on products, customers, and distribution: three of five.\n\n**It may not combine them, since they differ in two of the criteria.** Requiring all five is the general aggregation rule, not the rule for small segments.\n\n**It must combine them, since they share a majority of the criteria.** Combining is a choice. Panda may instead leave them in all other.\n\n**It may combine them only if together they meet a 10% test.** The rule has no such condition. The combined segment need not pass any 10% test.",
       "followups": [
         "Could Panda report Pizza alone as a separate segment?",
         "What if Pizza and Desserts shared only two criteria?",
         "How is the all other category described in the note?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00788.mcq-concept.v1",
+      "id": "MCQ-BAR-00788.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the options for operating segments that fall below all the 10% thresholds.\n\nThe idea: a small segment does not have to disappear into \"all other.\" ASC 280 gives two optional routes to show it on its own. Management may report it separately if it believes the information would be useful. Or the company may combine two or more small segments into one reportable segment, under a looser standard than ordinary aggregation, because the segments are too small to be reportable on their own anyway.\n\nThe two combining rules side by side:\n\n| | Aggregation | Combining small segments |\n|---|---|---|\n| Which segments | Any operating segments, before the 10% tests | Only segments below all the thresholds |\n| Economic characteristics | Similar | Similar |\n| Five qualitative criteria | Similar in each of the five | Share a majority of the five |\n| Required? | No, optional | No, optional |\n\nPizza and Desserts have similar margins and match on products, customers, and distribution, but not on production processes or regulators. Three of five is a majority, so they qualify for the looser rule but would fail ordinary aggregation. Because the 75% test is already met, nothing forces Panda to report them at all.\n\nThat is why the answer is that Panda may combine them, since they share a majority of the criteria. See [Segments That Fall Below the Thresholds](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#segments-that-fall-below-the-thresholds).",
+      "text": "A small segment need not disappear into \"all other.\" Management may report it separately if it thinks the information is useful. Or it may combine small segments, under a looser test than ordinary aggregation:\n\n| | Aggregation | Combining small segments |\n|---|---|---|\n| Which segments | Any, before the 10% tests | Only those below all thresholds |\n| Economic characteristics | Similar | Similar |\n| Five criteria | Similar in all five | Share a majority |\n\nPizza and Desserts match on three of five, so they qualify for the looser rule. Either way, combining is a choice.\n\nSee [Segments That Fall Below the Thresholds](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#segments-that-fall-below-the-thresholds).",
       "followups": [
         "What are the five aggregation criteria?",
         "Can the 75% test force Panda to add a segment?",
         "What does the chapter's Kayak and Canoe example show?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00788.mcq-explain-choices": 1,
-    "MCQ-BAR-00788.mcq-concept": 1,
+    "MCQ-BAR-00788.mcq-explain-choices": 2,
+    "MCQ-BAR-00788.mcq-concept": 2,
     "MCQ-BAR-00788.mcq-remember": 1
   }
 }

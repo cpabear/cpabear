@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01288.mcq-concept.v1",
+      "id": "MCQ-FAR-01288.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how leasehold improvements are amortized, and the exception for leases between companies under common control. The idea: an unrelated tenant gives up its improvements when the lease ends, so it uses them up over the lease. When the landlord and the tenant share a parent, the improvements stay within the group after the lease ends, so the group keeps their benefit.\n\nThe rule: improvements a lessee makes to leased property are normally amortized over the shorter of their useful life and the remaining lease term. For leases between entities under common control, the lessee amortizes them over their useful life to the common control group, regardless of the lease term, for as long as it controls the use of the leased asset. If it stops controlling the asset, the remaining improvements are accounted for as a transfer between entities under common control, through equity.\n\nApplied to Panda: Panda and Polar are subsidiaries of the same parent, so the exception applies. The improvements have a 20-year useful life to the group, so Year 1 amortization is $300,000 ÷ 20 = $15,000. The five-year term, the renewal option, and the building's 25-year life do not change it.\n\nThe chapter covers this in [Leasehold Improvements and Common Control Leases](/far/special-topics-and-transactions/lease-accounting#leasehold-improvements-and-common-control-leases).",
+      "text": "Normally, leasehold improvements are amortized over the shorter of useful life and remaining lease term.\n\nIn a lease between entities under **common control**, use the useful life to the group instead, for as long as the lessee controls the asset. The benefit stays within the group. If control ends, what remains is treated as a transfer between those entities, through equity.\n\nPanda and Polar share a parent, so 20 years applies. See [Leasehold Improvements and Common Control Leases](/far/special-topics-and-transactions/lease-accounting#leasehold-improvements-and-common-control-leases).",
       "followups": [
         "Does a renewal option ever lengthen the amortization period?",
         "How are tenant improvement allowances treated?",
         "Which entities may use a common control arrangement's written terms?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-01288.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-01288.mcq-explain-choices": 1,
-    "MCQ-FAR-01288.mcq-concept": 1,
+    "MCQ-FAR-01288.mcq-concept": 2,
     "MCQ-FAR-01288.mcq-steps": 1
   }
 }

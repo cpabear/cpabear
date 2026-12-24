@@ -3,9 +3,9 @@
   "hash": "13f7e7137d75",
   "answers": [
     {
-      "id": "MCQ-REG-01339.mcq-explain-choices.v1",
+      "id": "MCQ-REG-01339.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $223,000. Taxable income before the charitable deduction, the DRD, and the NOL is $900,000 - $500,000 + $100,000 = $500,000. An NOL carryforward reduces the base for the charitable limits, so the base is $500,000 - $200,000 = $300,000.\n\n**$215,000.** This measures the limits on $500,000, before the NOL. The cap would be $50,000 and the floor $5,000, for a deduction of $40,000 - $5,000 = $35,000, and $500,000 - $35,000 - $50,000 - $200,000 = $215,000. Only an NOL carryback is left out of the reduction. A carryforward lowers the base.\n\n**$220,000.** This uses the right base but deducts the whole $30,000 cap: $500,000 - $30,000 - $50,000 - $200,000 = $220,000. Starting in 2026, a corporation deducts contributions only above 1% of the same base, here $3,000.\n\n**$223,000.** This is the answer. The gift is more than the cap, so the deduction is $30,000 - $3,000 = $27,000. Then $500,000 - $27,000 - $50,000 DRD - $200,000 NOL = $223,000.\n\n**$227,500.** This takes the $50,000 DRD out of the base as well: $250,000, a $25,000 cap, a $2,500 floor, and a deduction of $22,500, so $500,000 - $22,500 - $50,000 - $200,000 = $227,500. The base is measured before the DRD.\n\nThe full NOL is deductible because it is under its own limit, 80% of $423,000, or $338,400.",
+      "text": "The answer is $223,000. Income before the charitable deduction, DRD, and NOL is $900,000 - $500,000 + $100,000 = $500,000. An NOL carryforward reduces the charitable base: $500,000 - $200,000 = $300,000.\n\n**$215,000.** This uses $500,000 as the base, giving a $35,000 deduction. Only an NOL carryback is ignored in figuring the base; a carryforward lowers it.\n\n**$220,000.** This deducts the whole $30,000 cap, ignoring the 1% floor of $3,000.\n\n**$223,000.** This is the answer. The deduction is $30,000 - $3,000 = $27,000. The DRD is 50% × $100,000 = $50,000. So $500,000 - $27,000 - $50,000 - $200,000 = $223,000.\n\n**$227,500.** This also removes the DRD, which is $50,000, from the base, giving a $22,500 deduction. The base is measured before the DRD.",
       "followups": [
         "What if the NOL were from 2017?",
         "Why does the base leave out a carryback but not a carryforward?",
@@ -15,9 +15,9 @@
       "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-01339.mcq-concept.v1",
+      "id": "MCQ-REG-01339.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what goes into the base for a C corporation's charitable limits. Starting in 2026, a corporation deducts contributions only above 1% of the base and only up to 10% of it.\n\nThe base is taxable income figured without:\n\n- the charitable deduction itself\n- the DRD\n- any NOL carryback or capital loss carryback\n\nAn NOL **carryforward** is not on that list, so it reduces the base. A carryback is left out because it comes from a later year, and a loss next year should not change a deduction already figured for this one. A carryforward is known when the return is prepared.\n\n| Step | Amount |\n|---|---:|\n| Taxable income before the charitable deduction, the DRD, and the NOL | $500,000 |\n| NOL carryforward | (200,000) |\n| Base | $300,000 |\n| Cap: 10% × $300,000 | $30,000 |\n| Floor: 1% × $300,000 | $3,000 |\n\nBear gave $40,000, more than the cap, so it deducts $30,000 - $3,000 = $27,000.\n\nThe order of the deductions themselves does not change: charitable deduction, then DRD, then NOL. The carryforward is only taken into account early to size the charitable limits, then deducted last, up to 80% of what is left. See [An NOL carryforward and the charitable limit](/reg/taxation-of-entities/c-corporation#an-nol-carryforward-and-the-charitable-limit).",
+      "text": "From 2026, a corporation deducts gifts only between 1% and 10% of its base. The base is taxable income figured without the charitable deduction, the DRD, and any NOL or capital loss **carryback**.\n\nAn NOL **carryforward** is not excluded, so it lowers the base. It is known when the return is prepared.\n\n| Step | Amount |\n|---|---:|\n| Taxable income before the charitable deduction, the DRD, and the NOL | $500,000 |\n| NOL carryforward | (200,000) |\n| Base | $300,000 |\n| Cap: 10% × $300,000 | $30,000 |\n| Floor: 1% × $300,000 | $3,000 |\n\nDeductions still run charitable, then DRD, then NOL. See [An NOL carryforward and the charitable limit](/reg/taxation-of-entities/c-corporation#an-nol-carryforward-and-the-charitable-limit).",
       "followups": [
         "How does the base change if the 80% limit cuts the NOL deduction?",
         "Is the DRD's own limit measured before or after the NOL?",
@@ -27,9 +27,9 @@
       "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-01339.mcq-steps.v1",
+      "id": "MCQ-REG-01339.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute taxable income before the charitable deduction, the DRD, and the NOL.** $900,000 - $500,000 + $100,000 = $500,000.\n2. **Find the charitable base.** Take out the NOL carryforward, but not the DRD: $500,000 - $200,000 = $300,000.\n3. **Apply the cap and the floor.** Cap: 10% × $300,000 = $30,000. Floor: 1% × $300,000 = $3,000.\n4. **Compute the charitable deduction.** The $40,000 gift is over the cap, so $30,000 - $3,000 = $27,000.\n5. **Find taxable income before the DRD.** $500,000 - $27,000 = $473,000.\n6. **Compute the DRD.** Bear owns 10%, so the rate is 50%: 50% × $100,000 = $50,000. The limit, 50% × $473,000 = $236,500, does not bind. That leaves $423,000.\n7. **Deduct the NOL.** The loss is from after 2017, so the limit is 80% × $423,000 = $338,400. The whole $200,000 fits.\n8. **Compute taxable income.** $423,000 - $200,000 = $223,000.\n\nThe step to watch is the second. The NOL is deducted last, but it counts when you size the charitable limits.",
+      "text": "1. **Start.** $900,000 - $500,000 + $100,000 = $500,000.\n2. **Find the charitable base.** Subtract the NOL carryforward: $300,000.\n3. **Set the limits.** Cap $30,000, floor $3,000.\n4. **Deduct gifts.** $30,000 - $3,000 = $27,000.\n5. **Subtract.** $500,000 - $27,000 = $473,000.\n6. **Take the DRD.** 50% × $100,000 = $50,000, leaving $423,000.\n7. **Deduct the NOL.** It is under 80% of $423,000.\n8. **Finish.** $423,000 - $200,000 = **$223,000**.",
       "followups": [
         "What is Bear's tax at 21%?",
         "What if Bear had given only $20,000?",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-REG-01339.mcq-explain-choices": 1,
-    "MCQ-REG-01339.mcq-concept": 1,
-    "MCQ-REG-01339.mcq-steps": 1
+    "MCQ-REG-01339.mcq-explain-choices": 2,
+    "MCQ-REG-01339.mcq-concept": 2,
+    "MCQ-REG-01339.mcq-steps": 2
   }
 }

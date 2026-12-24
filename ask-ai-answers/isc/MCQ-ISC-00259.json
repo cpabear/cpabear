@@ -3,16 +3,16 @@
   "hash": "aebd1b67b739",
   "answers": [
     {
-      "id": "MCQ-ISC-00259.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00259.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is archived amounts under InvoiceID and archived IDs under Amount. `UNION ALL` matches columns by position, not by name, and because both columns are numeric, the query runs without complaint.\n\n**Archived amounts under InvoiceID and archived IDs under Amount.** This is the answer. The first column of each query forms the first column of the result, which takes its name, InvoiceID, from the first query. The archive's first column is Amount, so its amounts land under InvoiceID, and its invoice IDs land under Amount.\n\n**The rows of both tables, with each column matched by its name.** `UNION ALL` does not read column names when it stacks results. It lines up the first column with the first and the second with the second.\n\n**An error, because the second query lists its columns in another order.** The database checks only that both queries return the same number of columns with compatible data types. Two numeric columns in each query meet both conditions, so the query runs.\n\n**Only the current invoices, because the archived columns do not match.** `UNION ALL` never drops one query's rows over a mismatch. It either runs and stacks everything or fails with an error.\n\nThe damage is silent: a total of the Amount column would add archived invoice numbers to current amounts. Reading the column lists side by side, and reconciling the Amount total to the two sources, catches it.",
+      "text": "The answer is archived amounts under InvoiceID and archived IDs under Amount. `UNION ALL` matches columns by position, not name, and both are numeric, so the query runs without complaint.\n\n**Archived amounts under InvoiceID and archived IDs under Amount.** This is the answer. The first query names the columns. The archive's first column, Amount, lands under InvoiceID, and its second lands under Amount.\n\n**The rows of both tables, with each column matched by its name.** `UNION ALL` ignores column names when it stacks. It pairs first with first and second with second.\n\n**An error, because the second query lists its columns in another order.** The database checks only that the column counts match and the data types are compatible. Both are true.\n\n**Only the current invoices, because the archived columns do not match.** `UNION ALL` never silently drops one query's rows. It stacks everything or fails with an error.",
       "followups": [
         "When would a column mismatch cause an error instead?",
         "Which query's names does the result use?",
         "How would a control total expose this mistake?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-ISC-00259.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-ISC-00259.mcq-explain-choices": 1,
+    "MCQ-ISC-00259.mcq-explain-choices": 2,
     "MCQ-ISC-00259.mcq-concept": 1,
     "MCQ-ISC-00259.mcq-remember": 1
   }

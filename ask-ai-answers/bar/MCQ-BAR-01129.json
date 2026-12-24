@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01129.mcq-concept.v1",
+      "id": "MCQ-BAR-01129.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the government-wide statements account for a bond premium and for issuance costs.\n\nAt the government-wide level, bonds are liabilities and interest is accrued as it is incurred. A premium is reported with the bonds and amortized as a reduction of interest expense, because the extra cash received at issuance is paid back to bondholders through interest coupons above the market rate. GASB requires the effective interest method, but straight-line amortization is allowed when the results are not materially different, as here. Bond issuance costs, other than prepaid insurance, are expensed when incurred.\n\nThat last rule is where GASB parts from FASB:\n\n| Item | GASB, government-wide | FASB, business |\n|---|---|---|\n| Premium or discount | With the bonds, amortized into interest expense | Same |\n| Issuance costs | Expensed when incurred (other than prepaid insurance) | Deducted from the debt, amortized into interest expense |\n\nFor Bear City, the $80,000 premium is amortized at $4,000 per semiannual payment, so each payment's entry is:\n\n```journal\nJun 30, Year 2\nDr. Interest Expense[x] 196,000\nDr. Premium on Bonds Payable[l] 4,000\nCr. Cash[a] 200,000\n```\n\nThe same entry on December 31 brings Year 2 interest expense to $196,000 × 2 = $392,000. The $90,000 of underwriting and legal fees is a separate Year 2 expense. See [Bonds: Government-Wide Entries](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#bonds-government-wide-entries).",
+      "text": "A bond premium is extra cash received because the coupon beats the market rate. It is reported with the bonds and amortized as a **reduction** of interest expense. GASB requires the effective interest method but allows straight-line when results are not materially different.\n\nIssuance costs, other than prepaid insurance, are **expensed when incurred**. FASB instead deducts them from the debt and amortizes them.\n\nSo the $90,000 is a separate expense, and the $8,000 of amortization reduces interest.\n\nSee [Bonds: Government-Wide Entries](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#bonds-government-wide-entries).",
       "followups": [
         "How would the capital projects fund record these bonds?",
         "What is the bonds' carrying amount at December 31, Year 2?",
         "When does effective interest amortization differ from straight-line?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-01129.mcq-steps.v1",
+      "id": "MCQ-BAR-01129.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the cash interest.** $8,000,000 × 5% = $400,000 for the year, paid as $200,000 on June 30 and $200,000 on December 31.\n2. **Find the premium.** The bonds sold at 101, so the premium is $8,000,000 × 1% = $80,000.\n3. **Amortize it straight-line.** $80,000 ÷ 10 years = $8,000 a year ($4,000 at each payment).\n4. **Reduce interest expense by the amortization.** $400,000 - $8,000 = $392,000.\n5. **Keep the issuance costs out.** The $90,000 of underwriting and legal fees is expensed in Year 2 as its own item. It is not deferred and not part of interest expense.\n\nThe answer is $392,000.\n\nOn the exam, a premium lowers interest expense and a discount raises it. If a choice moves interest expense the wrong way by exactly the amortization, it has the sign reversed.",
+      "text": "1. **Find cash interest.** $8,000,000 × 5% = $400,000.\n2. **Find the premium.** At 101, it is $8,000,000 × 1% = $80,000.\n3. **Amortize it.** $80,000 ÷ 10 = $8,000 a year.\n4. **Subtract.** $400,000 - $8,000 = $392,000.\n\nThe answer is $392,000. The $90,000 of issuance costs is a separate expense.",
       "followups": [
         "How much premium remains unamortized at the end of Year 2?",
         "Would the issuance costs appear in a governmental fund?",
         "How is the premium reported in a governmental fund?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-01129.mcq-explain-choices": 1,
-    "MCQ-BAR-01129.mcq-concept": 1,
-    "MCQ-BAR-01129.mcq-steps": 1
+    "MCQ-BAR-01129.mcq-concept": 2,
+    "MCQ-BAR-01129.mcq-steps": 2
   }
 }

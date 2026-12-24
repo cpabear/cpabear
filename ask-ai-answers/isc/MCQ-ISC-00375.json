@@ -3,33 +3,33 @@
   "hash": "f02f70984150",
   "answers": [
     {
-      "id": "MCQ-ISC-00375.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00375.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the controller's legitimate interests. Preventing fraud on its marketplace is Sun Bear's own legitimate interest, and Sun Bear has weighed that interest against its customers' interests and rights and found that theirs do not override it.\n\n**The data subject's consent.** Sun Bear has not asked for consent, so this basis is simply not available on these facts. And it does not need consent when another basis fits.\n\n**Compliance with a legal obligation.** This basis needs a law that requires the processing. The stem says plainly that no law requires Sun Bear to run these checks, so the processing cannot rest on a legal obligation, however sensible fraud prevention is.\n\n**A task carried out in the public interest.** This basis covers tasks carried out in the public interest or under official authority. Protecting its own marketplace from fraudulent orders is Sun Bear's own interest, not a public task it has been given.\n\n**The controller's legitimate interests.** This is the answer. The legitimate interests basis applies when processing is necessary for the legitimate interests of the controller or a third party, unless the data subject's interests or rights override them. Fraud prevention is a legitimate interest, and Sun Bear has done the balancing the basis requires.\n\nThe 200 fraudulent orders stopped each month are there to distract. They show the checks work, which supports the interest being real, but they do not change which basis applies.",
+      "text": "The answer is the controller's legitimate interests. Preventing fraud is Sun Bear's own interest, and it has concluded customers' interests and rights do not override it.\n\n**The data subject's consent.** Sun Bear has not asked for consent, and it does not need it when another basis fits.\n\n**Compliance with a legal obligation.** This basis needs a law that requires the processing, and no law requires these checks.\n\n**A task carried out in the public interest.** This covers public tasks or official authority. Protecting its own marketplace is neither.\n\n**The controller's legitimate interests.** This is the answer. The basis applies when processing is necessary for the legitimate interests of the controller or a third party, unless the data subject's interests or rights override them. Sun Bear has done that balancing.",
       "followups": [
         "What happens if customers' rights do override Sun Bear's interest?",
         "Could Sun Bear rely on consent instead?",
         "Which basis covers paying employees' salaries?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00375.mcq-concept.v1",
+      "id": "MCQ-ISC-00375.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the legitimate interests basis, the most flexible of the six lawful bases in Article 6, and the balancing test that comes with it.\n\nThe idea: much useful processing is not required by law, not part of a contract, and not something customers were asked to agree to. Fraud checks, network security, and similar work fall here. The GDPR allows it on the controller's legitimate interests, but only if the controller weighs those interests against the people whose data it uses, and the people's interests or rights do not come out on top.\n\nArticle 6 lists six bases: consent, performance of a contract, legal obligation, vital interests, public interest, and legitimate interests. Testing the four in the choices against Sun Bear's fraud checks:\n\n| Basis | Fits? | Why |\n|---|---|---|\n| Consent | No | Sun Bear has not asked for it |\n| Legal obligation | No | No law requires the checks |\n| Public interest | No | Sun Bear has no public task or official authority; it protects its own marketplace |\n| Legitimate interests | Yes | Fraud prevention is a legitimate interest, and Sun Bear's balancing found customers' interests and rights do not override it |\n\nSo legitimate interests best supports the processing. See [Principles of Processing](/isc/regulations-standards-and-frameworks/#principles-of-processing).",
+      "text": "Much useful processing, such as fraud checks, is not required by law, not part of a contract, and not something customers agreed to. Article 6 lets a controller rely on **legitimate interests** for processing necessary to them if it weighs its interest against the people whose data it uses, and their interests or rights do not come out on top.\n\nThe other five bases are consent, contract, legal obligation, vital interests, and public interest. Sun Bear has no consent, no legal duty, and no public task. It does have a real interest in stopping fraud and has done the balancing. See [Principles of Processing](/isc/regulations-standards-and-frameworks/#principles-of-processing).",
       "followups": [
         "What does the balancing test weigh against Sun Bear's interest?",
         "Can a third party's interest support processing too?",
         "Does every processing purpose need its own basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00375.mcq-explain-choices": 1,
-    "MCQ-ISC-00375.mcq-concept": 1,
+    "MCQ-ISC-00375.mcq-explain-choices": 2,
+    "MCQ-ISC-00375.mcq-concept": 2,
     "MCQ-ISC-00375.mcq-remember": 1
   }
 }

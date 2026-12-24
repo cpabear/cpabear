@@ -6,9 +6,9 @@
       "hash": "dfc177897461",
       "answers": [
         {
-          "id": "reg-s-corporation.eligibility-requirements.card-plain.v1",
+          "id": "reg-s-corporation.eligibility-requirements.card-plain.v2",
           "preset": "card-plain",
-          "text": "S status lets a corporation skip the usual corporate income tax: its profit goes straight onto the owners' own returns. Congress offered that deal to small American businesses with simple ownership, and the five rules keep everyone else out.\n\nEach rule guards something. A domestic company with eligible owners means the income ends up with someone the U.S. can tax. A cap on owners keeps it closely held. One class of stock means profit can be split by counting shares. Certain businesses with their own tax rules, such as insurers, stay out. A corporation has to pass all five every day, not only on the day it elects.",
+          "text": "S status lets profit skip corporate tax and go straight to owners' returns, so it is for simple, small U.S. businesses. The rules make sure owners can be taxed here, ownership stays close, profit splits by share, and special businesses like insurers stay out. All five must be met every day.",
           "followups": [
             "What happens if the corporation fails one requirement later?",
             "How are family members counted toward the 100?",
@@ -43,7 +43,7 @@
         }
       ],
       "versions": {
-        "reg-s-corporation.eligibility-requirements.card-plain": 1,
+        "reg-s-corporation.eligibility-requirements.card-plain": 2,
         "reg-s-corporation.eligibility-requirements.card-example": 1,
         "reg-s-corporation.eligibility-requirements.card-matters": 1
       }
@@ -147,9 +147,9 @@
       "hash": "5d871298ab7d",
       "answers": [
         {
-          "id": "reg-s-corporation.eligible-trusts.card-plain.v1",
+          "id": "reg-s-corporation.eligible-trusts.card-plain.v2",
           "preset": "card-plain",
-          "text": "A trust is a legal container: one person holds property in it for someone else. If any trust could own S corporation stock, an owner who is not allowed, such as a foreign investor or a partnership, could simply hide inside one.\n\nSo the law admits only trusts where it is clear who answers for the tax. In a grantor trust, that is still the person who set it up. A trust that receives stock under a will gets a two-year grace period. A QSST passes everything to one person, who reports it. An ESBT may have several beneficiaries, and in exchange the trust pays the tax itself, at the highest trust rate.",
+          "text": "If any trust could own S corporation stock, barred owners could hide inside. So only trusts with a clear taxpayer qualify. A grantor trust is taxed to its creator. A will trust gets two years. A QSST has one income beneficiary who reports it. An ESBT pays tax itself at the top trust rate.",
           "followups": [
             "Who makes the QSST election?",
             "How does each trust count toward 100 shareholders?",
@@ -184,7 +184,7 @@
         }
       ],
       "versions": {
-        "reg-s-corporation.eligible-trusts.card-plain": 1,
+        "reg-s-corporation.eligible-trusts.card-plain": 2,
         "reg-s-corporation.eligible-trusts.card-example": 1,
         "reg-s-corporation.eligible-trusts.card-matters": 1
       }
@@ -523,9 +523,9 @@
       "hash": "bebc84d936d2",
       "answers": [
         {
-          "id": "reg-s-corporation.short-year-income-split.card-plain.v1",
+          "id": "reg-s-corporation.short-year-income-split.card-plain.v2",
           "preset": "card-plain",
-          "text": "When S status ends partway through a year, the year's profit has to be cut in two: a part taxed to the owners, and a part taxed to the corporation.\n\nThe easy way is to pretend the profit was earned evenly and give each part its share of the days. The exact way is to close the books on the last S day and see what was really earned by then. The easy way is the default. Because the exact way can raise someone's tax, everyone affected must agree to it, except when so much stock has changed hands (50% or more) that the law requires it.",
+          "text": "When S status ends mid-year, the profit must be split between the owners and the corporation. By default, it is divided by days, as if earned evenly. Closing the books instead shows what was actually earned, but needs all affected owners' consent. It is required when 50% or more of stock changes hands.",
           "followups": [
             "On what day does the short S year end?",
             "Why does a 50% sale force a closing?",
@@ -560,7 +560,7 @@
         }
       ],
       "versions": {
-        "reg-s-corporation.short-year-income-split.card-plain": 1,
+        "reg-s-corporation.short-year-income-split.card-plain": 2,
         "reg-s-corporation.short-year-income-split.card-example": 1,
         "reg-s-corporation.short-year-income-split.card-matters": 1
       }

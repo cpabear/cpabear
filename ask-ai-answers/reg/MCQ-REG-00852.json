@@ -3,28 +3,28 @@
   "hash": "194bfb28bb73",
   "answers": [
     {
-      "id": "MCQ-REG-00852.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00852.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $117,500. Gifts to a private operating foundation are deductible under the same rules as gifts to a public charity, so Sarah's long-term capital gain property counts at its $120,000 fair market value, up to 30% of AGI, less the floor of 0.5% of AGI.\n\n**$27,500.** This values the shares at their $30,000 basis, less the $2,500 floor. Basis is the rule for appreciated property other than publicly traded stock given to a nonoperating foundation. The Kodiak Wildlife Museum is an operating foundation, so the shares count at fair market value even though they are not publicly traded.\n\n**$97,500.** This caps the gift at the 20% limit for capital gain property given to a nonoperating foundation: 20% × $500,000 = $100,000, less the $2,500 floor. Gifts to an operating foundation follow the 30% limit.\n\n**$117,500.** This is the answer. Sarah held the shares six years, so they are long-term capital gain property, deductible at their $120,000 value. The 30% limit is 30% × $500,000 = $150,000, which the gift does not reach. The floor is 0.5% × $500,000 = $2,500, so the deduction is $120,000 - $2,500 = $117,500.\n\n**$120,000.** This omits the floor. Starting in 2026, itemized charitable deductions are allowed only to the extent they exceed 0.5% of AGI, here $2,500.\n\nThe fact that the shares are closely held is the bait. It matters only for a gift to a nonoperating foundation, where it would cut the deduction to basis.",
+      "text": "The answer is $117,500. Gifts to a private operating foundation follow public charity rules. The long-term gain stock counts at fair market value, up to 30% of AGI, less a floor of 0.5% of AGI.\n\n**$27,500.** This uses the $30,000 basis less the $2,500 floor. Basis applies to non-publicly-traded stock given to a nonoperating foundation, not an operating one.\n\n**$97,500.** This uses the nonoperating 20% limit: 20% × $500,000 = $100,000, less $2,500.\n\n**$117,500.** This is the answer. The 30% limit is 30% × $500,000 = $150,000, which the $120,000 does not reach. The floor is 0.5% × $500,000 = $2,500, leaving $120,000 - $2,500 = $117,500.\n\n**$120,000.** This deducts the full value. From 2026, only the part above 0.5% of AGI is deductible.",
       "followups": [
         "What if Sarah had given publicly traded stock instead?",
         "How does the museum's 85% spending test work?",
         "Does the museum still face the self-dealing rules?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00852.mcq-concept.v1",
+      "id": "MCQ-REG-00852.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a donor's deduction changes when the recipient is a private operating foundation rather than a nonoperating one.\n\nIn plain English, the Code treats a donor to an operating foundation, which spends its money running its own programs, as if the gift went to a public charity. The lower limits and the basis rule are kept for nonoperating foundations, which mostly make grants.\n\n| Gift of long-term capital gain property | Operating foundation or public charity | Nonoperating foundation |\n|---|---|---|\n| Amount counted | Fair market value | Basis, unless publicly traded stock |\n| AGI limit | 30% | 20% |\n\nFrom 2026, the result is also reduced by the floor of 0.5% of AGI.\n\nApply it to Sarah. She held the shares six years, so they are long-term capital gain property. The museum is an operating foundation, so the shares count at $120,000, not the $30,000 basis, and it does not matter that they are not publicly traded. The 30% limit is 30% × $500,000 = $150,000, so nothing is cut back. After the floor of 0.5% × $500,000 = $2,500, the deduction is $120,000 - $2,500 = $117,500.\n\nHad Sarah given the same shares to a nonoperating foundation, they would count only at their $30,000 basis. See [Private operating foundations](/reg/taxation-of-entities/tax-exempt-organizations#private-operating-foundations).",
+      "text": "A gift to an operating foundation, which runs its own programs, gets public charity treatment. The stricter rules apply to nonoperating foundations, which mostly make grants.\n\n| Long-term capital gain property | Operating foundation or public charity | Nonoperating foundation |\n|---|---|---|\n| Amount counted | Fair market value | Basis, unless publicly traded stock |\n| AGI limit | 30% | 20% |\n\nFrom 2026, a floor of 0.5% of AGI also applies. Since the museum is an operating foundation, the stock's not being publicly traded does not matter.\n\nSee [Private operating foundations](/reg/taxation-of-entities/tax-exempt-organizations#private-operating-foundations).",
       "followups": [
         "Would a gift to a donor-advised fund be treated alike?",
         "What happens to a gift above the 30% limit?",
         "Why does the operating label change the donor's deduction?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00852.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-REG-00852.mcq-explain-choices": 1,
-    "MCQ-REG-00852.mcq-concept": 1,
+    "MCQ-REG-00852.mcq-explain-choices": 2,
+    "MCQ-REG-00852.mcq-concept": 2,
     "MCQ-REG-00852.mcq-steps": 1
   }
 }

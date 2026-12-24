@@ -3,33 +3,33 @@
   "hash": "e1ff959902e7",
   "answers": [
     {
-      "id": "MCQ-REG-00739.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00739.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is as a C corporation, because its S election has ended. A partnership is not an eligible shareholder, so admitting Grizzly Partners ends the S election on September 1, 2026. The election of corporate classification that came with Form 2553 stays in effect.\n\n**As a partnership, its default classification as an LLC.** This assumes that losing S status sends the LLC back to its default. Filing Form 2553 made Panda Studio a corporation and an S corporation at the same time. Losing S status ends only the second, so the LLC stays a corporation.\n\n**As a C corporation, because its S election has ended.** This is the answer. Every S corporation shareholder must be eligible, and a partnership is not. The S election terminates on the date Grizzly Partners is admitted, and from then on Panda Studio is a C corporation.\n\n**As an S corporation, because it has only three owners.** Three owners is well within the 100-shareholder limit, but meeting the limit is not enough. Every shareholder must also be eligible, and Grizzly Partners is not.\n\n**As an S corporation until December 31, then a C corporation.** A termination caused by an ineligible shareholder takes effect on the date of the event, not at the end of the year.\n\nAs a result, Panda Studio's 2026 tax year is split into an S short year that ends August 31 and a C short year that begins September 1.",
+      "text": "The answer is as a C corporation, because its S election has ended. A partnership is not an eligible shareholder, so admitting one ends the election on September 1, 2026. The corporate classification that came with Form 2553 stays.\n\n**As a partnership, its default classification as an LLC.** Form 2553 made Panda Studio both a corporation and an S corporation. Only the S status is lost, so it does not return to the default.\n\n**As a C corporation, because its S election has ended.** This is the answer. Every S corporation shareholder must be eligible.\n\n**As an S corporation, because it has only three owners.** Three owners is within the 100-shareholder limit, but every shareholder must also be eligible.\n\n**As an S corporation until December 31, then a C corporation.** A termination caused by an ineligible shareholder takes effect on the date of the event, not at year-end.",
       "followups": [
         "What if Grizzly Partners were an individual U.S. citizen?",
         "Could Panda Studio elect partnership status right away?",
         "What return covers the S short year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00739.mcq-concept.v1",
+      "id": "MCQ-REG-00739.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what happens when an LLC that elected S status admits an ineligible member.\n\nFiling Form 2553 does two things at once: it elects corporate classification and it elects S status. The two can come apart. An LLC that later fails an S requirement loses its S election, but nothing undoes its election of corporate classification, so it becomes a C corporation, not a partnership.\n\nOne S requirement is that every shareholder, which for an LLC means every member, must be eligible: individuals who are U.S. citizens or residents, estates, certain trusts, and certain tax-exempt organizations. A partnership is not on the list.\n\n| Period in 2026 | Members | Taxed as |\n|---|---|---|\n| January 1 to August 31 | Jamie and Sarah | S corporation |\n| September 1 to December 31 | Jamie, Sarah, and Grizzly Partners | C corporation |\n\nWhen Panda Studio admits Grizzly Partners, a general partnership, on September 1, 2026, its S election terminates that day. The termination is not put off to year-end, so the year splits into an S short year ending August 31 and a C short year beginning September 1. From September 1, Panda Studio is taxed as a C corporation. See [LLCs that cannot elect S status](/reg/taxation-of-entities/limited-liability-company#llcs-that-cannot-elect-s-status).",
+      "text": "Form 2553 does two things: it elects corporate classification and S status. An LLC that later fails an S requirement loses only the S election. It is then a C corporation, not a partnership.\n\nOne requirement is that every member be an eligible shareholder, such as a U.S. citizen or resident, an estate, or certain trusts. A partnership is not eligible.\n\n| Period in 2026 | Members | Taxed as |\n|---|---|---|\n| January 1 to August 31 | Jamie and Sarah | S corporation |\n| September 1 to December 31 | Jamie, Sarah, and Grizzly Partners | C corporation |\n\nThe change happens on the day the partnership joins, so 2026 splits into an S short year and a C short year. See [LLCs that cannot elect S status](/reg/taxation-of-entities/limited-liability-company#llcs-that-cannot-elect-s-status).",
       "followups": [
         "Why doesn't Panda Studio return to partnership status?",
         "Would a corporate member end the S election too?",
         "What can create a second class of stock in an LLC?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00739.mcq-explain-choices": 1,
-    "MCQ-REG-00739.mcq-concept": 1,
+    "MCQ-REG-00739.mcq-explain-choices": 2,
+    "MCQ-REG-00739.mcq-concept": 2,
     "MCQ-REG-00739.mcq-remember": 1
   }
 }

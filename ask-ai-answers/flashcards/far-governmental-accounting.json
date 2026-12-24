@@ -6,9 +6,9 @@
       "hash": "a6c61088c875",
       "answers": [
         {
-          "id": "far-governmental-accounting.focus-vs-basis.card-plain.v1",
+          "id": "far-governmental-accounting.focus-vs-basis.card-plain.v2",
           "preset": "card-plain",
-          "text": "Two decisions come before any set of statements. First, what goes in the picture? You might photograph only the cash in your wallet, or your whole life: house, car, and mortgage included. That is the **focus**.\n\nSecond, when does something count? You might write down a paycheck when you earn it, or when you can spend it. That is the **basis**.\n\nThe two questions are separate, but the answers go together. If the picture shows only money you can spend soon, it makes sense to count income only when it arrives in time to be spent. So governments use two fixed pairs, not every possible mix.",
+          "text": "Focus is **what** goes in the picture: only money you can spend soon, or everything you own and owe. Basis is **when** something counts: when earned, or when available. Governments pair them in two fixed ways.",
           "followups": [
             "What are the two pairs governments use?",
             "Why do governments need more than one focus?",
@@ -43,7 +43,7 @@
         }
       ],
       "versions": {
-        "far-governmental-accounting.focus-vs-basis.card-plain": 1,
+        "far-governmental-accounting.focus-vs-basis.card-plain": 2,
         "far-governmental-accounting.focus-vs-basis.card-example": 1,
         "far-governmental-accounting.focus-vs-basis.card-matters": 1
       }
@@ -194,9 +194,9 @@
       "hash": "ffcbff87db2b",
       "answers": [
         {
-          "id": "far-governmental-accounting.modified-accrual-or-accrual.card-plain.v1",
+          "id": "far-governmental-accounting.modified-accrual-or-accrual.card-plain.v2",
           "preset": "card-plain",
-          "text": "Three of these four count things the way a company does: record income when it is earned and costs when they are incurred, whenever the cash moves. The odd one out is the capital projects fund.\n\nLook at what each one is for. The capital projects fund, like the General Fund, tracks money set aside to be spent, so it wants to know what is available soon. A water system, a pension plan, and the city as a whole all need the full story over many years. Sort by job, and the answer follows: governmental funds use the spending view, and everything else uses the business view.",
+          "text": "Capital projects funds are governmental funds, so they track money available soon: modified accrual. An enterprise fund, a pension trust fund, and government-wide statements tell the long-term story like a company: accrual.",
           "followups": [
             "Which other funds are governmental funds?",
             "How does modified accrual treat revenue?",
@@ -206,9 +206,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-governmental-accounting.modified-accrual-or-accrual.card-example.v1",
+          "id": "far-governmental-accounting.modified-accrual-or-accrual.card-example.v2",
           "preset": "card-example",
-          "text": "Bear City is owed two $20,000 payments that were earned in December and will arrive in May, too late to pay this year's bills.\n\n- One is due to its **capital projects fund**, from a grant whose requirements have all been met. On the modified accrual basis, the money is not available, so the fund reports a deferred inflow of resources, not revenue.\n- The other is due to its **electric utility**, an enterprise fund, from a customer. On the accrual basis, the power was delivered in December, so the utility reports $20,000 of revenue this year.\n\nIn the government-wide statements, both amounts are revenue this year. The date of the cash is the same in every case.",
+          "text": "Bear City is owed two $20,000 amounts earned in December but arriving in May, too late to pay this year's bills.\n\n- **Capital projects fund** grant (requirements met): not available, so a deferred inflow.\n- **Electric utility** bill: **$20,000 revenue** now.\n\nGovernment-wide, both are revenue this year.",
           "followups": [
             "What if both payments came in January?",
             "When does the capital projects fund report the revenue?",
@@ -231,8 +231,8 @@
         }
       ],
       "versions": {
-        "far-governmental-accounting.modified-accrual-or-accrual.card-plain": 1,
-        "far-governmental-accounting.modified-accrual-or-accrual.card-example": 1,
+        "far-governmental-accounting.modified-accrual-or-accrual.card-plain": 2,
+        "far-governmental-accounting.modified-accrual-or-accrual.card-example": 2,
         "far-governmental-accounting.modified-accrual-or-accrual.card-matters": 1
       }
     },
@@ -300,9 +300,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-governmental-accounting.property-tax-levy-entry.card-steps.v1",
+          "id": "far-governmental-accounting.property-tax-levy-entry.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Record the full levy.** Debit Property taxes receivable for all that was billed: $2,000,000.\n2. **Take out what will never come.** Credit the allowance: $40,000.\n3. **Take out what comes too late.** Collections more than 60 days after year-end are not available: $60,000 of deferred inflows.\n4. **The rest is revenue.** $2,000,000 - $40,000 - $60,000 = **$1,900,000**.\n\nThe credits add up to $40,000 + $1,900,000 + $60,000 = $2,000,000, matching the debit.\n\nTwo slips to avoid: recording a bad debt expense for the $40,000, as a company would, when here the allowance simply reduces revenue, and calling the $60,000 a liability. It is a deferred inflow, because the city does not owe it to anyone.",
+          "text": "1. **Receivable:** debit the full levy, $2,000,000.\n2. **Allowance:** credit $40,000 expected to be uncollectible.\n3. **Deferred inflows:** credit $60,000 not available within 60 days.\n4. **Revenue:** $2,000,000 - $40,000 - $60,000 = **$1,900,000**.\n\nThe $40,000 reduces revenue, not a bad debt expense, and the $60,000 is not a liability.",
           "followups": [
             "What if the $60,000 were expected on February 15?",
             "What is the entry next year for the $60,000?",
@@ -326,7 +326,7 @@
       ],
       "versions": {
         "far-governmental-accounting.property-tax-levy-entry.card-plain": 1,
-        "far-governmental-accounting.property-tax-levy-entry.card-steps": 1,
+        "far-governmental-accounting.property-tax-levy-entry.card-steps": 2,
         "far-governmental-accounting.property-tax-levy-entry.card-matters": 1
       }
     },
@@ -382,9 +382,9 @@
       "hash": "b808992ec14c",
       "answers": [
         {
-          "id": "far-governmental-accounting.debt-service-when-due.card-plain.v1",
+          "id": "far-governmental-accounting.debt-service-when-due.card-plain.v2",
           "preset": "card-plain",
-          "text": "Interest on a city's bonds builds up every day, but the check goes out only a couple of times a year. A governmental fund plans its budget around the checks, so it counts the cost on the day a payment falls due.\n\nThat makes sense for a budget. The council sets money aside for the payment in the year it has to be made, not a little for each day. The city-wide statements take the other view. They count interest as it builds up, just as a company would, because the city has had the use of the money whether or not a payment has come due.",
+          "text": "Interest builds daily, but governmental funds record it only when payment is due, because budgets set money aside for the checks. The government-wide statements accrue interest as it builds, like a company.",
           "followups": [
             "What counts as debt service?",
             "Is there an exception for payments due soon?",
@@ -419,7 +419,7 @@
         }
       ],
       "versions": {
-        "far-governmental-accounting.debt-service-when-due.card-plain": 1,
+        "far-governmental-accounting.debt-service-when-due.card-plain": 2,
         "far-governmental-accounting.debt-service-when-due.card-example": 1,
         "far-governmental-accounting.debt-service-when-due.card-matters": 1
       }
@@ -441,9 +441,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-governmental-accounting.taxes-paid-early.card-example.v1",
+          "id": "far-governmental-accounting.taxes-paid-early.card-example.v2",
           "preset": "card-example",
-          "text": "At December 31, Year 1, Grizzly County has two amounts of property tax that are not Year 1 revenue in its General Fund:\n\n- **$120,000 of Year 2 taxes, paid early** in December. The General Fund and the government-wide statements both report a deferred inflow of $120,000. It is revenue in Year 2.\n- **$50,000 of Year 1 taxes, expected in April.** The General Fund reports a deferred inflow of $50,000, because the money is not available. The government-wide statements report **$50,000 of revenue** in Year 1, the year of the levy.\n\nSo the General Fund shows $170,000 of deferred inflows and the government-wide statements show $120,000. Only the late taxes separate them.",
+          "text": "At December 31, Year 1, Grizzly County has:\n\n- **$120,000 of Year 2 taxes paid early:** deferred inflow in both views.\n- **$50,000 of Year 1 taxes expected to be collected in April:** deferred inflow in the General Fund; **revenue** government-wide.\n\nThe General Fund shows $170,000 of deferred inflows; government-wide shows $120,000.",
           "followups": [
             "What entry records the $120,000?",
             "What if the late taxes came in February?",
@@ -467,7 +467,7 @@
       ],
       "versions": {
         "far-governmental-accounting.taxes-paid-early.card-plain": 1,
-        "far-governmental-accounting.taxes-paid-early.card-example": 1,
+        "far-governmental-accounting.taxes-paid-early.card-example": 2,
         "far-governmental-accounting.taxes-paid-early.card-matters": 1
       }
     },
@@ -617,9 +617,9 @@
       "hash": "642a770ba542",
       "answers": [
         {
-          "id": "far-governmental-accounting.special-revenue-fund.card-plain.v1",
+          "id": "far-governmental-accounting.special-revenue-fund.card-plain.v2",
           "preset": "card-plain",
-          "text": "Some money comes with instructions: \"Spend this on roads and nothing else.\" This fund is where a city keeps such money, so that anyone can check the instructions were followed.\n\nTwo kinds of labeled money go elsewhere. If the label says \"pay back our bonds,\" or \"build a new school,\" other funds already do those jobs. What is left is labeled money for running a service, year in and year out, such as road repairs, school lunches, or programs for the elderly. A general wish by a manager is not a label. The limit has to come from outside, or from a formal decision by the city's governing body.",
+          "text": "It holds money that may be spent only on a specific service, such as road repairs or school lunches. Debt payments and building projects have their own funds. The limit must come from outside or a formal governing body decision.",
           "followups": [
             "What is the difference between restricted and committed?",
             "Which fund holds money for repaying bonds?",
@@ -654,7 +654,7 @@
         }
       ],
       "versions": {
-        "far-governmental-accounting.special-revenue-fund.card-plain": 1,
+        "far-governmental-accounting.special-revenue-fund.card-plain": 2,
         "far-governmental-accounting.special-revenue-fund.card-example": 1,
         "far-governmental-accounting.special-revenue-fund.card-matters": 1
       }
@@ -664,9 +664,9 @@
       "hash": "268160063692",
       "answers": [
         {
-          "id": "far-governmental-accounting.enterprise-fund-criteria.card-plain.v1",
+          "id": "far-governmental-accounting.enterprise-fund-criteria.card-plain.v2",
           "preset": "card-plain",
-          "text": "Some city services are supposed to pay their own way. If fees are the plan for covering the cost, the city has to keep books for that service the way a business would.\n\nEach of the three tests is a sign of that plan. Lenders agreed to be repaid from the fees and nothing else. Or the law says the fees must cover the costs. Or the city set its prices to cover them. Any one is enough. If a service charges a small fee but really lives on taxes, none of the tests is met, and it does not have to be treated as a business.",
+          "text": "If fees are meant to cover a service's cost, it needs business-style books. Signs: debt repaid solely from fees, a law requiring fees to recover costs, or prices set to recover them. Any one is enough.",
           "followups": [
             "Do capital costs have to be covered too?",
             "What if fees cover only half of the cost?",
@@ -701,7 +701,7 @@
         }
       ],
       "versions": {
-        "far-governmental-accounting.enterprise-fund-criteria.card-plain": 1,
+        "far-governmental-accounting.enterprise-fund-criteria.card-plain": 2,
         "far-governmental-accounting.enterprise-fund-criteria.card-example": 1,
         "far-governmental-accounting.enterprise-fund-criteria.card-matters": 1
       }
@@ -758,9 +758,9 @@
       "hash": "23f5f369bc5e",
       "answers": [
         {
-          "id": "far-governmental-accounting.fiduciary-fund-types.card-plain.v1",
+          "id": "far-governmental-accounting.fiduciary-fund-types.card-plain.v2",
           "preset": "card-plain",
-          "text": "Sometimes a city is only looking after other people's money. It cannot spend it on parks or police, because it does not own it. These funds keep that money apart from the city's own.\n\nThe types differ by whose money it is and how it is held. Workers' retirement savings and other benefits, other governments' money in a shared investment pool, assets held in trust for particular people: each has its own type. The custodial fund is for money the city is just passing along, without a formal trust. If the city could use the money for its own programs, it does not belong in any of them.",
+          "text": "These funds hold money that belongs to others, so the city cannot spend it on its own programs. The types differ by whose money it is: pensions and other benefits, outside governments' pool shares, private-purpose trusts, and custodial money, often just passing through.",
           "followups": [
             "Why do these funds stay out of government-wide statements?",
             "What makes a fund custodial and not a trust?",
@@ -795,7 +795,7 @@
         }
       ],
       "versions": {
-        "far-governmental-accounting.fiduciary-fund-types.card-plain": 1,
+        "far-governmental-accounting.fiduciary-fund-types.card-plain": 2,
         "far-governmental-accounting.fiduciary-fund-types.card-example": 1,
         "far-governmental-accounting.fiduciary-fund-types.card-matters": 1
       }
@@ -817,9 +817,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-governmental-accounting.four-activities-four-funds.card-example.v1",
+          "id": "far-governmental-accounting.four-activities-four-funds.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly County has four activities of its own to place:\n\n- **Library staff wages,** paid from property taxes: General Fund. No rule sets the money apart.\n- **A hotel tax** that by law must promote tourism: special revenue fund. The purpose is restricted and is neither debt service nor construction.\n- **An airport** that charges airlines and shops: enterprise fund. The public pays for the service.\n- **A print shop** that bills county departments for their forms: internal service fund. Its customers are inside the county.\n\nChange one fact and the answer moves. If the hotel tax had to repay the bonds on a convention center, it would go to a **debt service fund** instead.",
+          "text": "Grizzly County:\n\n- **Library wages** from property taxes: General Fund.\n- **Hotel tax** restricted to tourism: special revenue fund.\n- **Airport** charging airlines and shops: enterprise fund.\n- **Print shop** billing county departments: internal service fund.\n\nA hotel tax that must repay convention center bonds would go to a **debt service fund**.",
           "followups": [
             "What if the hotel tax had to build a museum?",
             "What if the print shop sold mostly to the public?",
@@ -843,7 +843,7 @@
       ],
       "versions": {
         "far-governmental-accounting.four-activities-four-funds.card-plain": 1,
-        "far-governmental-accounting.four-activities-four-funds.card-example": 1,
+        "far-governmental-accounting.four-activities-four-funds.card-example": 2,
         "far-governmental-accounting.four-activities-four-funds.card-matters": 1
       }
     },
@@ -946,9 +946,9 @@
       "hash": "f8d50e31490e",
       "answers": [
         {
-          "id": "far-governmental-accounting.donated-scholarship-fund.card-plain.v1",
+          "id": "far-governmental-accounting.donated-scholarship-fund.card-plain.v2",
           "preset": "card-plain",
-          "text": "Someone gives the city money for scholarships. It feels like money held for the students, but it is the city's money. The donor gave it to the city, and the city uses it to run its own scholarship program.\n\nSo the only question is what the donor allows. If the gift must be kept and only its earnings handed out, it goes in the fund built for that. If the gift itself can be handed out, it is simply labeled money for a program. Old textbooks called this a trust for the students, but the newer rules say that a gift to the government is never money held for someone else.",
+          "text": "The gift is the city's money, used for its own program, not money held for students. So it goes by the donor's rule. If only earnings may be spent: **permanent fund**. If the gift itself may be spent: **special revenue fund**.",
           "followups": [
             "What does fit in a private-purpose trust fund?",
             "Which measurement focus applies to both funds?",
@@ -983,7 +983,7 @@
         }
       ],
       "versions": {
-        "far-governmental-accounting.donated-scholarship-fund.card-plain": 1,
+        "far-governmental-accounting.donated-scholarship-fund.card-plain": 2,
         "far-governmental-accounting.donated-scholarship-fund.card-example": 1,
         "far-governmental-accounting.donated-scholarship-fund.card-matters": 1
       }

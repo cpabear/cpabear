@@ -3,33 +3,33 @@
   "hash": "e2afd2b9feef",
   "answers": [
     {
-      "id": "MCQ-AUD-00893.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00893.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to report it in its own going concern section, referred to in the KAM section. Substantial doubt about going concern is a key audit matter by its nature, but it is not described in the KAM section. AU-C 570 requires it to be reported in a section of its own, and the KAM section includes a reference to that section.\n\n**Describe it in the key audit matters section only, with no separate section.** This treats going concern like any other KAM. AU-C 701 does not let the auditor describe it there, and AU-C 570 requires a section of its own whenever substantial doubt remains. Folding it into the KAM section would drop that required section.\n\n**Describe it in an emphasis-of-matter paragraph instead of the KAM section.** Under current AICPA standards, substantial doubt is reported in a separate going concern section, not in an emphasis-of-matter paragraph.\n\n**Leave it out of the report, because going concern is not a key audit matter.** Both halves are wrong. Going concern is a key audit matter by its nature, and the going concern section is required whenever substantial doubt remains, whether or not the auditor reports KAMs.\n\n**Report it in its own going concern section, referred to in the KAM section.** This is the answer. The going concern section, headed \"Substantial Doubt About the Entity's Ability to Continue as a Going Concern,\" describes the matter, and the KAM section points to it rather than describing it again.\n\nKodiak's opinion stays unmodified because its disclosure is adequate. A matter that causes a qualified opinion is handled the same way: it is described in the Basis for Qualified Opinion section, and the KAM section refers to it.",
+      "text": "The answer is to report it in its own going concern section, referred to in the KAM section. Substantial doubt is a key audit matter by nature, but AU-C 570 gives it its own section.\n\n**Describe it in the key audit matters section only, with no separate section.** The separate section is required, and AU-C 701 does not allow the description in the KAM section.\n\n**Describe it in an emphasis-of-matter paragraph instead of the KAM section.** Current AICPA standards require a separate going concern section instead.\n\n**Leave it out of the report, because going concern is not a key audit matter.** It is one, and the section is required whenever substantial doubt remains.\n\n**Report it in its own going concern section, referred to in the KAM section.** This is the answer. The KAM section points to it without repeating it.",
       "followups": [
         "What if Kodiak's going concern disclosure were inadequate?",
         "Does every nonissuer report include a KAM section?",
         "How does the KAM section handle a qualification matter?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00893.mcq-concept.v1",
+      "id": "MCQ-AUD-00893.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how key audit matters fit with sections that other standards require. Some matters are significant enough to be KAMs, but they already have a home elsewhere in the report. Describing them twice would add nothing, so the KAM section points to them instead.\n\nThe rule under AU-C 701: KAMs are the matters that, in the auditor's professional judgment, were of most significance in the audit of the current period, selected from the matters communicated with those charged with governance. They are reported only when the auditor is engaged to report them, or when law or regulation requires it. Two kinds of matters are KAMs by their nature but are not described in the KAM section:\n\n| Matter | Where it is described | What the KAM section does |\n|---|---|---|\n| Substantial doubt about going concern | Its own going concern section, which AU-C 570 requires | Refers to that section |\n| A matter that causes a qualified opinion | Basis for Qualified Opinion | Refers to that section |\n\nKodiak engaged its auditor to report KAMs, and substantial doubt remains with adequate disclosure, so the opinion is unmodified and the report carries both a going concern section and a KAM section. The going concern matter is described in its own section, headed \"Substantial Doubt About the Entity's Ability to Continue as a Going Concern,\" and the KAM section refers to it. See [Key Audit Matters (Nonissuers)](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#key-audit-matters-nonissuers).",
+      "text": "Key audit matters are those of most significance, chosen from matters communicated to those charged with governance. They are reported only when the auditor is engaged to, or law requires it.\n\nTwo are KAMs by nature but described elsewhere, with the KAM section referring to them: substantial doubt about going concern (its own section, under AU-C 570) and a matter causing a qualified opinion (Basis for Qualified Opinion).\n\nSo Kodiak's report has a going concern section and a KAM section, and its opinion stays unmodified because disclosure is adequate. See [Key Audit Matters (Nonissuers)](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#key-audit-matters-nonissuers).",
       "followups": [
         "How does the auditor choose which matters are KAMs?",
         "What must the auditor describe for each KAM?",
         "Are KAMs reported with a disclaimer of opinion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00893.mcq-explain-choices": 1,
-    "MCQ-AUD-00893.mcq-concept": 1,
+    "MCQ-AUD-00893.mcq-explain-choices": 2,
+    "MCQ-AUD-00893.mcq-concept": 2,
     "MCQ-AUD-00893.mcq-remember": 1
   }
 }

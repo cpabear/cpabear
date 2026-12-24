@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00093.mcq-concept.v1",
+      "id": "MCQ-AUD-00093.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the premise an audit rests on: a division of responsibilities between management and the auditor.\n\nThe idea in plain English is that management owns the financial statements and the auditor reports on them. The auditor's opinion adds confidence to statements someone else prepared, so the audit only works if that someone accepts their part.\n\n| Management is responsible for | The auditor is responsible for |\n|---|---|\n| Preparing the financial statements | Obtaining reasonable assurance that they are free from material misstatement |\n| The internal control needed to prepare them | Designing and performing procedures that respond to assessed risks |\n| Giving the auditor access to everything relevant | Expressing an opinion on whether they are presented fairly |\n\nThe auditor confirms that management accepts its responsibilities before accepting the engagement. If management will not take them on, the premise on which an audit is conducted is missing.\n\nCub's management is asked to acknowledge its side of the table. Of the four choices, three are on the auditor's side: the opinion, reasonable assurance, and designing procedures. Giving the auditor access to all information relevant to the statements is management's, so it is the answer. See [What an Audit Is](/aud/ethics-professional-responsibilities-and-general-principles/nature-and-scope-of-engagements#what-an-audit-is).",
+      "text": "Management owns the financial statements, and the auditor reports on them.\n\n| Management is responsible for | The auditor is responsible for |\n|---|---|\n| Preparing the financial statements | Obtaining reasonable assurance that they are free from material misstatement |\n| The internal control needed to prepare them | Designing and performing procedures that respond to assessed risks |\n| Giving the auditor access to everything relevant | Expressing an opinion on whether they are presented fairly |\n\nThe auditor confirms that management accepts its responsibilities before accepting the engagement. Without that, the premise of the audit is missing. Of the four choices, only giving access is management's.\n\nSee [What an Audit Is](/aud/ethics-professional-responsibilities-and-general-principles/nature-and-scope-of-engagements#what-an-audit-is).",
       "followups": [
         "Why must management accept these responsibilities before the audit?",
         "What is the purpose of a financial statement audit?",
         "What assurance does the auditor's opinion provide?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00093.mcq-explain-choices": 1,
-    "MCQ-AUD-00093.mcq-concept": 1,
+    "MCQ-AUD-00093.mcq-concept": 2,
     "MCQ-AUD-00093.mcq-remember": 1
   }
 }

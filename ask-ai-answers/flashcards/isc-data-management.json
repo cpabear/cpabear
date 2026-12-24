@@ -6,9 +6,9 @@
       "hash": "c8c6885d55a3",
       "answers": [
         {
-          "id": "isc-data-management.extraction-methods.card-plain.v1",
+          "id": "isc-data-management.extraction-methods.card-plain.v2",
           "preset": "card-plain",
-          "text": "The data you want is sitting inside someone's system, and these are four ways to get it out.\n\nWith a manual export, a person clicks a button, much as you would download a bank statement. With a query, you ask the database a precise question and get back only the rows that fit. With an API, one program asks another for the data, with nobody in the middle. ETL is a standing delivery route: on a schedule, it picks the data up, cleans it, and drops it off somewhere new.\n\nThe more a method leans on a person, the more it can vary from one run to the next.",
+          "text": "These are four ways to get data out of a system. A person runs a manual export, like downloading a bank statement. A query asks a database for specific rows. An API lets one program request data from another. ETL moves and cleans data automatically on a schedule.",
           "followups": [
             "Which method suits a cloud application?",
             "How do I know an export is complete?",
@@ -43,7 +43,7 @@
         }
       ],
       "versions": {
-        "isc-data-management.extraction-methods.card-plain": 1,
+        "isc-data-management.extraction-methods.card-plain": 2,
         "isc-data-management.extraction-methods.card-example": 1,
         "isc-data-management.extraction-methods.card-matters": 1
       }
@@ -194,9 +194,9 @@
       "hash": "086064654142",
       "answers": [
         {
-          "id": "isc-data-management.etl-vs-elt.card-plain.v1",
+          "id": "isc-data-management.etl-vs-elt.card-plain.v2",
           "preset": "card-plain",
-          "text": "Both do the same three jobs. What differs is where the cleaning happens.\n\nETL washes the vegetables at the back door, so only clean ones ever reach the kitchen. ELT carries the crates straight in and washes them inside. The kitchen is messier, but the original crates are still there if you want to prepare something differently tomorrow.\n\nThat is the practical gain of ELT. If the business changes how it wants data grouped or calculated, it can go back to the raw copy it already holds. With ETL, the raw version was never kept in the target, so changing the recipe usually means fetching everything from the source again.",
+          "text": "ETL washes the vegetables before they enter the kitchen. ELT carries the crates in and washes them inside. ELT keeps the originals, so if the business wants different calculations, it reruns them on the raw copy. With ETL, you usually must fetch from the source again.",
           "followups": [
             "Why does ELT suit a data lake?",
             "Where does ETL do its transforming?",
@@ -231,7 +231,7 @@
         }
       ],
       "versions": {
-        "isc-data-management.etl-vs-elt.card-plain": 1,
+        "isc-data-management.etl-vs-elt.card-plain": 2,
         "isc-data-management.etl-vs-elt.card-example": 1,
         "isc-data-management.etl-vs-elt.card-matters": 1
       }
@@ -265,9 +265,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-data-management.elt-control-risk.card-matters.v1",
+          "id": "isc-data-management.elt-control-risk.card-matters.v2",
           "preset": "card-matters",
-          "text": "The person who reads a dashboard has no way of telling which table fed it. A sales figure built on raw data looks exactly like one built on validated data, except that it counts duplicates and carries errors nobody has caught.\n\nTwo reports of the same month then disagree, and the finance team spends days finding out why. Or worse, there is only one report, and it is the wrong one.\n\nThere is a privacy side as well. Raw tables often hold every field the source had, such as customers' full details, that the cleaned version would have left out. Open access exposes them to people who never needed them.",
+          "text": "A dashboard built on raw data looks just like one built on validated data, but it can count duplicates and carry errors. Reports may then disagree, or one wrong one goes unnoticed. Raw tables also often hold full customer details, so open access creates a privacy risk.",
           "followups": [
             "How can I tell which tables a report uses?",
             "What happens to raw data after it is validated?",
@@ -280,7 +280,7 @@
       "versions": {
         "isc-data-management.elt-control-risk.card-plain": 1,
         "isc-data-management.elt-control-risk.card-example": 1,
-        "isc-data-management.elt-control-risk.card-matters": 1
+        "isc-data-management.elt-control-risk.card-matters": 2
       }
     },
     {
@@ -288,9 +288,9 @@
       "hash": "f91d1ff0ec5c",
       "answers": [
         {
-          "id": "isc-data-management.warehouse-vs-lake.card-plain.v1",
+          "id": "isc-data-management.warehouse-vs-lake.card-plain.v2",
           "preset": "card-plain",
-          "text": "Two ways to keep things: a pharmacy's shelves and a storage unit. A pharmacy checks and labels every bottle before it goes on the shelf, so anyone can find what they need and trust the label. A storage unit takes whatever you bring, as it is, and you sort through it on the day you need something.\n\nA data warehouse is the pharmacy, and a data lake is the storage unit. The lake is cheap to fill and keeps everything, even things nobody has a use for yet. The price is that the sorting still has to be done, and until then nobody has vouched for what is in there.",
+          "text": "A warehouse is like a pharmacy: every bottle is checked and labeled before it goes on the shelf, so you can trust it. A lake is like a storage unit: things go in as they are, and you sort them when needed. The lake keeps everything, but nobody has vouched for it.",
           "followups": [
             "What does \"native format\" mean?",
             "Can a company use both?",
@@ -312,9 +312,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-data-management.warehouse-vs-lake.card-matters.v1",
+          "id": "isc-data-management.warehouse-vs-lake.card-matters.v2",
           "preset": "card-matters",
-          "text": "Pick the wrong one and it costs you at one end or the other.\n\nRun financial reports from a lake, and two analysts can structure the same raw records differently and reach two different revenue figures, with nobody having checked either. Force everything into a warehouse, and data that does not fit its tables gets thrown away at the door, so the question someone asks next year can no longer be answered.\n\nFor an auditor, the difference says how much checking is still to be done. Warehouse data has at least been through a cleaning step whose controls can be tested. Data taken straight from a lake has not.",
+          "text": "If reports come from a lake, two analysts may structure the same raw records differently and get different revenue. Force everything into a warehouse and data that does not fit may be discarded. For auditors, warehouse data passed cleaning controls that can be tested; raw lake data has not.",
           "followups": [
             "Which one is better for machine learning?",
             "What controls does a data lake need?",
@@ -325,9 +325,9 @@
         }
       ],
       "versions": {
-        "isc-data-management.warehouse-vs-lake.card-plain": 1,
+        "isc-data-management.warehouse-vs-lake.card-plain": 2,
         "isc-data-management.warehouse-vs-lake.card-example": 1,
-        "isc-data-management.warehouse-vs-lake.card-matters": 1
+        "isc-data-management.warehouse-vs-lake.card-matters": 2
       }
     },
     {
@@ -523,9 +523,9 @@
       "hash": "cb8b16abdc93",
       "answers": [
         {
-          "id": "isc-data-management.fact-vs-dimension-table.card-plain.v1",
+          "id": "isc-data-management.fact-vs-dimension-table.card-plain.v2",
           "preset": "card-plain",
-          "text": "Take the sentence \"On May 3, the Boise store sold 4 tents to Ana Ruiz for $800.\" The numbers, 4 and $800, are the facts. Everything else tells you about them: when, where, what, and to whom.\n\nA fact table holds the numbers, usually one short row after another, with ID codes pointing to the rest. The dimension tables hold what those codes stand for: the store's name and city, the product's category, the customer's region.\n\nA quick test: if you would **add it up**, it belongs in the fact table. If you would say \"**by**\" in front of it (sales by city, by month), it belongs in a dimension.",
+          "text": "In \"On May 3, the Boise store sold 4 tents to Ana Ruiz for $800\", 4 and $800 are the facts. When, where, what, and who are dimensions. The fact table holds the numbers with ID codes, and dimension tables say what the codes mean. You add up facts; you group **by** dimensions.",
           "followups": [
             "How are the two kinds of table linked?",
             "Why not keep everything in one table?",
@@ -560,7 +560,7 @@
         }
       ],
       "versions": {
-        "isc-data-management.fact-vs-dimension-table.card-plain": 1,
+        "isc-data-management.fact-vs-dimension-table.card-plain": 2,
         "isc-data-management.fact-vs-dimension-table.card-example": 1,
         "isc-data-management.fact-vs-dimension-table.card-matters": 1
       }
@@ -570,9 +570,9 @@
       "hash": "9f2191ca7a03",
       "answers": [
         {
-          "id": "isc-data-management.star-vs-snowflake.card-plain.v1",
+          "id": "isc-data-management.star-vs-snowflake.card-plain.v2",
           "preset": "card-plain",
-          "text": "Both designs put the sales figures in the middle and the descriptions around them. The question is how tidy the descriptions should be.\n\nA star keeps everything about a product on one row, even if \"Outdoor Furniture\" is then typed on 300 products. Any question is one hop away from the center. A snowflake takes the repeated part out into its own table, so \"Outdoor Furniture\" is written once, and the products point to it. That saves space and is easier to update, but the answer is now two or three hops away.\n\nSo it is a trade: **fewer steps** in a star, **less repetition** in a snowflake.",
+          "text": "Both put sales figures in the middle with descriptions around them. A star keeps everything about a product in one row, even if \"Outdoor Furniture\" repeats 300 times, so queries are quick. A snowflake moves it to its own table, saving space but needing more joins.",
           "followups": [
             "What does it mean to normalize a dimension?",
             "Which one is easier for report writers?",
@@ -607,7 +607,7 @@
         }
       ],
       "versions": {
-        "isc-data-management.star-vs-snowflake.card-plain": 1,
+        "isc-data-management.star-vs-snowflake.card-plain": 2,
         "isc-data-management.star-vs-snowflake.card-example": 1,
         "isc-data-management.star-vs-snowflake.card-matters": 1
       }
@@ -688,9 +688,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-data-management.grain-scenario.card-matters.v1",
+          "id": "isc-data-management.grain-scenario.card-matters.v2",
           "preset": "card-matters",
-          "text": "Nobody notices this problem until a report is needed in a hurry. The company has spent a year loading daily store totals, and now a customer is suspected of returning goods they never bought. The table shows only that returns were high at one store.\n\nThere is also a temptation to force an answer, such as splitting a store's total across products by an average mix. The result looks like real data and is a guess, and a buyer who orders stock from it will order the wrong products.\n\nAsking which questions the table must answer **before** choosing its grain costs an hour. Rebuilding it later may not be possible.",
+          "text": "The gap often shows only when someone urgently needs a report, say on a customer's returns. Splitting a store total by an average product mix produces guesses that look like data and can drive wrong orders. So decide what questions the table must answer before choosing its grain.",
           "followups": [
             "What does it take to rebuild at a finer grain?",
             "How should a report flag estimated figures?",
@@ -703,7 +703,7 @@
       "versions": {
         "isc-data-management.grain-scenario.card-plain": 1,
         "isc-data-management.grain-scenario.card-example": 1,
-        "isc-data-management.grain-scenario.card-matters": 1
+        "isc-data-management.grain-scenario.card-matters": 2
       }
     },
     {
@@ -735,9 +735,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-data-management.life-cycle-stages.card-matters.v1",
+          "id": "isc-data-management.life-cycle-stages.card-matters.v2",
           "preset": "card-matters",
-          "text": "Companies put most of their effort into the middle stages and forget the two ends.\n\nAt the start, a wrong value let in at creation is copied into every report that follows, and it costs far more to correct later. At the end, data that nobody needs any longer still sits on some server. If that server is breached, the company has to tell customers from ten years ago that their details were stolen, and explain why it still had them.\n\nWalking through the stages in order is a way of asking, for each data set, \"What protects this now?\" A stage with no answer is where the trouble starts.",
+          "text": "Companies often focus on the middle stages. A wrong value let in at creation is copied into every report and costs much more to fix later. Unneeded data left on a server can be breached, and the company must tell the people whose data was exposed. Ask what protects data at each stage.",
           "followups": [
             "Which stage is neglected most often?",
             "What is a data owner's role in this?",
@@ -750,7 +750,7 @@
       "versions": {
         "isc-data-management.life-cycle-stages.card-plain": 1,
         "isc-data-management.life-cycle-stages.card-example": 1,
-        "isc-data-management.life-cycle-stages.card-matters": 1
+        "isc-data-management.life-cycle-stages.card-matters": 2
       }
     },
     {
@@ -758,9 +758,9 @@
       "hash": "c7e275e9fb22",
       "answers": [
         {
-          "id": "isc-data-management.life-cycle-controls.card-plain.v1",
+          "id": "isc-data-management.life-cycle-controls.card-plain.v2",
           "preset": "card-plain",
-          "text": "Each control answers the worry of its stage.\n\nWhen data is first entered, the danger is garbage, so you check it at the door. While it is stored, the danger is theft or loss, so you lock it, scramble it so that a thief cannot read it, and keep a spare copy. Once it is archived, the danger is keeping it too long, too briefly, or where nobody can find it, so you set a time limit and a way to look things up. When it is no longer needed, the danger is that it survives, so you destroy it properly and write down that you did.",
+          "text": "Each stage has its own worry. At creation it is bad data, so validate input. In storage it is theft or loss, so restrict access, encrypt, and back up. In archives it is keeping data too long or too briefly, or losing track of it, so set retention and retrieval. At the end, destroy it securely and record it.",
           "followups": [
             "What controls apply during active use?",
             "Why must destruction be documented?",
@@ -795,7 +795,7 @@
         }
       ],
       "versions": {
-        "isc-data-management.life-cycle-controls.card-plain": 1,
+        "isc-data-management.life-cycle-controls.card-plain": 2,
         "isc-data-management.life-cycle-controls.card-example": 1,
         "isc-data-management.life-cycle-controls.card-matters": 1
       }
@@ -852,9 +852,9 @@
       "hash": "fd84334d387f",
       "answers": [
         {
-          "id": "isc-data-management.data-owner-vs-steward.card-plain.v1",
+          "id": "isc-data-management.data-owner-vs-steward.card-plain.v2",
           "preset": "card-plain",
-          "text": "One person answers for the data, and another looks after it.\n\nThe owner is like the head of a household who decides who gets a key and what is thrown out. They may never open the database, but if the wrong person is let in, it was their call. The steward is the one who notices that two customers have the same number, or that \"active\" means one thing in sales and another in billing, and gets it sorted out.\n\nThe owner is usually a business manager and not someone in IT, because the decisions are about the business: who needs this, and for how long?",
+          "text": "The owner decides who gets access and what is thrown out, like the head of a household handing out keys. The steward looks after quality, such as duplicate customers or differing meanings of \"active\". The owner is usually a business manager, since those are business decisions.",
           "followups": [
             "Why isn't the IT department the data owner?",
             "Can one person be both owner and steward?",
@@ -876,9 +876,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-data-management.data-owner-vs-steward.card-matters.v1",
+          "id": "isc-data-management.data-owner-vs-steward.card-matters.v2",
           "preset": "card-matters",
-          "text": "When nobody owns a data set, requests for access go to whoever can grant them, usually someone in IT who has no way of judging whether the request makes sense. They say yes, because no one told them to say no. Years later, half the company can read the customer file.\n\nThe same vacuum shows up at the end of the data's life. With no owner to say \"destroy it\", old records pile up, and a breach exposes far more people than it had to.\n\nFor an auditor, an access approval signed by the wrong person is a **control that did not do its job**, whether or not anyone misused the access.",
+          "text": "With no owner, access requests go to IT, which cannot judge them and tends to say yes. Old data piles up with no one to order it destroyed, so a breach exposes more people. To an auditor, an approval by the wrong person is a control that failed.",
           "followups": [
             "How does an auditor find out who owns the data?",
             "What happens when the owner leaves the company?",
@@ -889,9 +889,9 @@
         }
       ],
       "versions": {
-        "isc-data-management.data-owner-vs-steward.card-plain": 1,
+        "isc-data-management.data-owner-vs-steward.card-plain": 2,
         "isc-data-management.data-owner-vs-steward.card-example": 1,
-        "isc-data-management.data-owner-vs-steward.card-matters": 1
+        "isc-data-management.data-owner-vs-steward.card-matters": 2
       }
     },
     {
@@ -1087,9 +1087,9 @@
       "hash": "ebf86073a18a",
       "answers": [
         {
-          "id": "isc-data-management.integration-control-total.card-plain.v1",
+          "id": "isc-data-management.integration-control-total.card-plain.v2",
           "preset": "card-plain",
-          "text": "Two buckets of water went into a tub, and the tub now holds less than the two buckets did. Some was spilled on the way. You do not know where yet, but you know how much.\n\nThe likely spill here is the list that matches customers in one system to customers in the other. If a customer is not on the list, their sales have nothing to match with, and the computer simply leaves them out. It gives no warning, because it was never told that everyone should match.\n\nThat is why you compare totals **before** using the file: the file itself cannot tell you what it lost.",
+          "text": "The combined file should total what the two sources do. They do not, so records were lost. A likely cause is customers missing from the mapping table: their sales have nothing to match, and an inner join silently drops them. Compare totals before using the file, since it cannot show what it lost.",
           "followups": [
             "How do I find which customers were dropped?",
             "What does an inner join do with unmatched rows?",
@@ -1099,9 +1099,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-data-management.integration-control-total.card-steps.v1",
+          "id": "isc-data-management.integration-control-total.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Work out what the total should be.** Every sale from both systems should be in the combined file: $2,400,000 + $5,100,000 = $7,500,000.\n2. **Compare it with what you got.** $7,500,000 - $7,350,000 = **$150,000 missing**.\n3. **Ask how it got lost.** The files were matched through a customer mapping table. A customer missing from that table finds no match, and an inner join keeps only matches, so their sales fall away. List the customers in each source who are not in the table, and see whether their sales add up to $150,000.\n\nThe usual slip is to shrug it off because it is only 2% of sales ($150,000 ÷ $7,500,000). The 2% may be all of a few customers' business, and those customers' margins are now wrong or absent.",
+          "text": "1. **Expected total:** $2,400,000 + $5,100,000 = $7,500,000.\n2. **Difference:** $7,500,000 - $7,350,000 = **$150,000 missing**.\n3. **Trace it:** list customers in each source that are not in the mapping table, and check whether their sales equal $150,000.\n\nDo not dismiss it as small; those customers' figures would be wrong.",
           "followups": [
             "Which kind of join would keep the unmatched sales?",
             "What if the missing customers explain only $100,000?",
@@ -1124,8 +1124,8 @@
         }
       ],
       "versions": {
-        "isc-data-management.integration-control-total.card-plain": 1,
-        "isc-data-management.integration-control-total.card-steps": 1,
+        "isc-data-management.integration-control-total.card-plain": 2,
+        "isc-data-management.integration-control-total.card-steps": 2,
         "isc-data-management.integration-control-total.card-matters": 1
       }
     },
@@ -1146,9 +1146,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-data-management.data-quality-dimensions.card-example.v1",
+          "id": "isc-data-management.data-quality-dimensions.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co. checks three rows of its vendor list:\n\n| ID | Name | Tax ID | Terms |\n|---|---|---|---|\n| 11 | Birch Supply | (blank) | 30 days |\n| 12 | Aspen Paper | on file | -5 days |\n| 19 | Aspen Paper | on file | 30 days |\n\n- Vendor 11 has no tax ID: **completeness**.\n- Vendor 12's terms cannot be negative: **validity**.\n- Vendors 12 and 19 are the same company set up twice: **uniqueness**.\n\nAll three rows could still hide an accuracy problem. If Birch really agreed to 45 days, nothing in the table would show it. Someone would have to read the contract.",
+          "text": "Koala Co. checks three vendor rows:\n\n| ID | Name | Tax ID | Terms |\n|---|---|---|---|\n| 11 | Birch Supply | (blank) | 30 days |\n| 12 | Aspen Paper | on file | -5 days |\n| 19 | Aspen Paper | on file | 30 days |\n\n- Vendor 11 lacks a tax ID: **completeness**.\n- Vendor 12's terms are negative: **validity**.\n- Vendors 12 and 19 are one company twice: **uniqueness**.\n\nA wrong but plausible term, such as 30 days where the contract says 45, would be an **accuracy** problem.",
           "followups": [
             "What risk does a duplicate vendor create?",
             "How could Koala prevent negative terms?",
@@ -1172,7 +1172,7 @@
       ],
       "versions": {
         "isc-data-management.data-quality-dimensions.card-plain": 1,
-        "isc-data-management.data-quality-dimensions.card-example": 1,
+        "isc-data-management.data-quality-dimensions.card-example": 2,
         "isc-data-management.data-quality-dimensions.card-matters": 1
       }
     },
@@ -1205,9 +1205,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-data-management.validity-vs-accuracy.card-matters.v1",
+          "id": "isc-data-management.validity-vs-accuracy.card-matters.v2",
           "preset": "card-matters",
-          "text": "If the term is a customer's, an invoice due on day 30 now falls due on day 60, and the company waits an extra month for its cash without knowing why. No report flags it, because by the system's own rules nothing is wrong. The late invoice does not even show as overdue.\n\nThe bigger danger is false comfort. A manager told that \"all the data passed validation\" may hear \"all the data is right.\" Validation proves only that the values are **possible**.\n\nSomeone has to agree a sample of the values, or all of the important ones, to the documents behind them. Otherwise the errors that look most ordinary last the longest.",
+          "text": "A customer's term keyed as 60 makes an invoice due a month late, and no report flags it, since the value passes validation. \"All data passed validation\" only means values are possible, not right. Someone must check a sample of values, or all the important ones, against source documents.",
           "followups": [
             "What does input validation do well?",
             "How could a customer's own reaction reveal this?",
@@ -1220,7 +1220,7 @@
       "versions": {
         "isc-data-management.validity-vs-accuracy.card-plain": 1,
         "isc-data-management.validity-vs-accuracy.card-example": 1,
-        "isc-data-management.validity-vs-accuracy.card-matters": 1
+        "isc-data-management.validity-vs-accuracy.card-matters": 2
       }
     }
   ]

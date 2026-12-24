@@ -3,33 +3,33 @@
   "hash": "fc391d1a6805",
   "answers": [
     {
-      "id": "MCQ-REG-00090.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00090.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to return Kodiak's records and keep its own working papers. The client's records must be returned on request even if fees are unpaid, and the working papers the CPA prepared belong to the CPA.\n\n**Return the working papers too, because Kodiak paid for the engagement.** Paying for an engagement does not buy the CPA's working papers. Working papers the CPA prepares belong to the CPA, not the client. (Kodiak in fact still owes $6,000, but the result would be the same if it had paid in full.)\n\n**Keep everything until Kodiak pays the $6,000 of fees it owes.** A CPA may not hold a client's own records hostage for unpaid fees. The general ledger, bank statements, and invoices are Kodiak's, and they must be returned on request. The CPA has to pursue the $6,000 some other way.\n\n**Return Kodiak's records and keep its own working papers.** This is the answer. The ledger and the source documents Kodiak supplied are Kodiak's records, so they go back. The analyses the CPA prepared from those records are working papers, so they stay with the CPA, even though they are built from Kodiak's data.\n\n**Return the working papers too, because they hold Kodiak's confidential data.** This mixes up two different duties. Confidentiality governs who the CPA may share the working papers with: no one, without Kodiak's consent, except as the law requires. Ownership governs who keeps them, and that is the CPA.\n\nThe $6,000 of unpaid fees is the distraction in the stem. It tempts a \"keep everything\" answer, but unpaid fees change nothing about either kind of document.",
+      "text": "The answer is to return Kodiak's records and keep its own working papers. Client records must be returned even if fees are unpaid. The CPA's working papers belong to the CPA.\n\n**Return the working papers too, because Kodiak paid for the engagement.** Paying for the work does not buy the CPA's working papers.\n\n**Keep everything until Kodiak pays the $6,000 of fees it owes.** A CPA may not hold a client's records hostage for fees.\n\n**Return Kodiak's records and keep its own working papers.** This is the answer. The ledger and supplied documents are Kodiak's. The analyses are the CPA's.\n\n**Return the working papers too, because they hold Kodiak's confidential data.** Confidentiality limits who may see them. It does not change who owns them.",
       "followups": [
         "Are returns already filed the client's records?",
         "Can the IRS summon the CPA's working papers?",
         "Can the CPA show the working papers to anyone else?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00090.mcq-concept.v1",
+      "id": "MCQ-REG-00090.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests who owns what at the end of an engagement.\n\nA CPA's file holds two kinds of documents, and the law treats them differently:\n\n| Kind | Examples | Owner | Must the CPA return it on request? |\n|---|---|---|---|\n| The client's records | Ledgers, source documents such as bank statements and invoices, returns already filed | The client | Yes, even if fees are unpaid |\n| The CPA's working papers | Analyses, schedules, and notes the CPA prepared during the engagement | The CPA | No, but the CPA must keep them confidential |\n\nThe idea in plain English: the client gets back what is its own, and the CPA keeps the record of its own work. Ownership of working papers does not mean the CPA may do as it likes with them, though. The CPA may not release them to others without the client's consent, except as the law requires.\n\nApply it to Kodiak. Its general ledger, bank statements, and invoices are its records, so they must go back, and the $6,000 Kodiak owes does not change that. The analyses the CPA prepared from those records are working papers, so the CPA keeps them. That is why the CPA returns Kodiak's records and keeps its own working papers. See [Working Papers](/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#working-papers).",
+      "text": "A CPA's file holds two kinds of documents:\n\n| Kind | Examples | Owner | Must the CPA return it on request? |\n|---|---|---|---|\n| The client's records | Ledgers, source documents such as bank statements and invoices, returns already filed | The client | Yes, even if fees are unpaid |\n| The CPA's working papers | Analyses, schedules, and notes the CPA prepared during the engagement | The CPA | No, but the CPA must keep them confidential |\n\nThe CPA may not give working papers to others without the client's consent, except as the law requires. So Kodiak gets its ledger, statements, and invoices back despite the unpaid $6,000, and the CPA keeps its analyses. See [Working Papers](/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#working-papers).",
       "followups": [
         "Must the client's consent to disclosure be in writing?",
         "What penalty applies to disclosing return information without consent?",
         "Does the AICPA Code also require confidentiality?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00090.mcq-explain-choices": 1,
-    "MCQ-REG-00090.mcq-concept": 1,
+    "MCQ-REG-00090.mcq-explain-choices": 2,
+    "MCQ-REG-00090.mcq-concept": 2,
     "MCQ-REG-00090.mcq-remember": 1
   }
 }

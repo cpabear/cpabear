@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01073.mcq-concept.v1",
+      "id": "MCQ-BAR-01073.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how ordinary transactions move amounts between the components of net position.\n\nThe idea: think of each component as a bucket. Net investment in capital assets holds capital assets less the debt that paid for them; unrestricted holds most of the cash and the debts with no related asset. A transaction that swaps one item for another moves an amount between buckets or within one bucket, while an expense such as depreciation shrinks a bucket and total net position with it.\n\nThe rule, transaction by transaction:\n\n| Transaction | Net investment in capital assets | Unrestricted | Total net position |\n|---|--:|--:|--:|\n| Jail bond principal paid, $400,000 | +$400,000 | ($400,000) | $0 |\n| Equipment bought for cash, $250,000 | +250,000 | (250,000) | 0 |\n| Pension obligation bond principal paid, $300,000 | 0 | 0 | 0 |\n| Depreciation, $600,000 | (600,000) | 0 | (600,000) |\n| Net effect | +$50,000 | ($650,000) | ($600,000) |\n\nPaying the jail bonds lowers the debt against the assets, so the component rises. Buying equipment with cash converts unrestricted cash into a capital asset with no debt. Paying the pension obligation bonds reduces cash and a liability that both sit in unrestricted net position, so nothing moves. Depreciation lowers the capital assets' carrying amount, and total net position falls with it. See [Paying Down Capital Debt](/bar/governmental-transactions-and-items/net-position-and-components#paying-down-capital-debt).",
+      "text": "Net investment in capital assets is capital assets less the debt that paid for them. A transaction changes it only if it changes one of those without an equal offset.\n\n- Repaying capital-related debt raises it.\n- Buying a capital asset with unrestricted cash raises it.\n- Depreciation lowers it, and lowers total net position too.\n- Repaying other debt, such as pension obligation bonds, leaves it alone.\n\nSee [Paying Down Capital Debt](/bar/governmental-transactions-and-items/net-position-and-components#paying-down-capital-debt).",
       "followups": [
         "What entry records the jail bond payment?",
         "How does selling a capital asset move the components?",
         "Why are pension obligation bonds not capital-related?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01073.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01073.mcq-explain-choices": 1,
-    "MCQ-BAR-01073.mcq-concept": 1,
+    "MCQ-BAR-01073.mcq-concept": 2,
     "MCQ-BAR-01073.mcq-steps": 1
   }
 }

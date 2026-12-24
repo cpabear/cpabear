@@ -3,33 +3,33 @@
   "hash": "366b4ea539d2",
   "answers": [
     {
-      "id": "MCQ-BAR-00288.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00288.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Where the marginal tax benefit of debt equals the marginal cost of distress.\" The trade-off theory weighs the tax shield from each added dollar of debt against the rising expected costs of financial distress, and the optimum is where the two are equal at the margin.\n\n**Where the marginal tax benefit of debt equals the marginal cost of distress.** This is the answer. Below that point, another dollar of debt saves more in taxes than it adds in expected distress costs, so it adds value. Beyond it, the costs of distress, such as bankruptcy costs, conflicts between lenders and owners, and lost flexibility, outweigh the tax savings.\n\n**Where it is financed entirely with debt, which maximizes the interest tax shield.** This is the conclusion of M&M with corporate taxes and no costs of distress. The trade-off theory adds those costs, which is why real companies stop well short of all debt.\n\n**Where it has no debt and so faces no risk of financial distress at all.** Avoiding debt gives up the interest tax shield entirely. Under the trade-off theory, some debt adds value until the costs of distress catch up with the tax benefit.\n\n**Where the debt-equity mix no longer has any effect on the value of the firm.** This is M&M without taxes. In perfect markets with no taxes and no bankruptcy costs, capital structure is irrelevant at every mix, so there is no single best point to reach.",
+      "text": "The answer is \"Where the marginal tax benefit of debt equals the marginal cost of distress.\" The trade-off theory balances the two.\n\n**Where the marginal tax benefit of debt equals the marginal cost of distress.** This is the answer. Before that point, more debt adds value; past it, distress costs outweigh the tax savings.\n\n**Where it is financed entirely with debt, which maximizes the interest tax shield.** This is M&M with taxes, which ignores distress costs.\n\n**Where it has no debt and so faces no risk of financial distress at all.** This gives up the whole tax shield. Some debt adds value.\n\n**Where the debt-equity mix no longer has any effect on the value of the firm.** This is M&M without taxes, where the mix never matters.",
       "followups": [
         "What counts as a cost of financial distress?",
         "Why does M&M with taxes favor all debt?",
         "How does the pecking order theory differ?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00288.mcq-concept.v1",
+      "id": "MCQ-BAR-00288.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the trade-off theory and how it grows out of the Modigliani-Miller propositions.\n\nThe theory builds in three steps, each adding one real-world feature:\n\n| View | Assumption | Conclusion |\n|---|---|---|\n| M&M without taxes | Perfect markets, no taxes, no bankruptcy costs | Capital structure is irrelevant |\n| M&M with taxes | Corporate taxes exist | Debt adds value through the interest tax shield; in theory, all debt |\n| Trade-off theory | Taxes plus costs of financial distress | Borrow until the marginal tax benefit equals the marginal cost of distress |\n\nTaxes make debt valuable, because interest is deductible. But real companies do not borrow without limit, because each added dollar of debt raises the expected costs of financial distress: bankruptcy costs, conflicts between lenders and owners, and lost flexibility. At low debt, those costs are small and the tax shield dominates. As debt grows, they rise, until the next dollar of debt adds as much in expected distress costs as it saves in taxes. That point is the optimal capital structure.\n\nFor Sloth's board, the answer is to carry debt up to the point where the marginal tax benefit equals the marginal cost of distress. The exam tests this intuition, not M&M calculations. See [Modigliani-Miller and the Trade-Off Theory](/bar/business-analysis-prospective/capital-structure#modigliani-miller-and-the-trade-off-theory).",
+      "text": "The trade-off theory builds on Modigliani-Miller (M&M) in steps:\n\n| View | Assumption | Conclusion |\n|---|---|---|\n| M&M without taxes | Perfect markets, no taxes, no bankruptcy costs | Capital structure is irrelevant |\n| M&M with taxes | Corporate taxes exist | Debt adds value through the interest tax shield; in theory, all debt |\n| Trade-off theory | Taxes plus costs of financial distress | Borrow until the marginal tax benefit equals the marginal cost of distress |\n\nInterest is deductible, so debt saves tax. But each added dollar raises expected distress costs, such as bankruptcy costs and lost flexibility. The optimum is where the next dollar costs as much as it saves. See [Modigliani-Miller and the Trade-Off Theory](/bar/business-analysis-prospective/capital-structure#modigliani-miller-and-the-trade-off-theory).",
       "followups": [
         "How does the optimal structure relate to minimizing WACC?",
         "Why do costs of distress rise with more debt?",
         "Does the trade-off theory predict a target debt ratio?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00288.mcq-explain-choices": 1,
-    "MCQ-BAR-00288.mcq-concept": 1,
+    "MCQ-BAR-00288.mcq-explain-choices": 2,
+    "MCQ-BAR-00288.mcq-concept": 2,
     "MCQ-BAR-00288.mcq-remember": 1
   }
 }

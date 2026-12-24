@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00694.mcq-steps.v1",
+      "id": "MCQ-FAR-00694.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **List the possible uses.** The current use as a warehouse, residential development, and office towers.\n2. **Apply the legal test.** Office towers are not permitted under the zoning, and no change is expected, so the $2,100,000 is out.\n3. **Value each remaining use, net of the cost to get there.** Current use: $1,500,000. Residential: $2,000,000 - $200,000 demolition = $1,800,000.\n4. **Pick the highest.** $1,800,000 is more than $1,500,000, so residential development is the highest and best use, and the presumption for the current use is overcome.\n5. **Ignore entity-specific facts.** The $900,000 carrying amount and Grizzly's plan to keep the warehouse do not enter the measurement.\n\nThe answer is $1,800,000.\n\nOn the exam, screen out any use that is not physically possible, legally permissible, and financially feasible before comparing values, and deduct the cost of getting the asset ready for the use you are valuing.",
+      "text": "1. **Screen the uses.** Office towers are not permitted by zoning, so drop the $2,100,000.\n2. **Value the current use:** $1,500,000.\n3. **Value residential, net of demolition:** $2,000,000 - $200,000 = $1,800,000.\n4. **Pick the higher value:** **$1,800,000**, even though Grizzly will keep the warehouse.",
       "followups": [
         "What if the residential site sold for only $1,600,000?",
         "Why is the office tower use excluded entirely?",
         "Does the carrying amount ever matter for fair value?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-FAR-00694.mcq-explain-choices": 1,
     "MCQ-FAR-00694.mcq-concept": 1,
-    "MCQ-FAR-00694.mcq-steps": 1
+    "MCQ-FAR-00694.mcq-steps": 2
   }
 }

@@ -3,33 +3,33 @@
   "hash": "b28c68ae3b69",
   "answers": [
     {
-      "id": "MCQ-AUD-00028.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00028.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is giving Bear's projections to its bank at the bank's request. A lender's request is not one of the rule's exceptions, so the firm needs Bear's specific consent before giving the bank confidential client information.\n\n**Producing Bear's audit documentation under a valid, enforceable subpoena.** Complying with a validly issued and enforceable subpoena or summons, or with applicable laws and regulations, is an exception to the rule, so no consent is needed.\n\n**Letting the firm's peer reviewer examine the Bear audit documentation.** Having the firm's work reviewed in a peer review or similar quality review is an exception to the rule.\n\n**Giving Bear's projections to its bank at the bank's request.** This is the answer. The bank may have a real business interest in Bear's projections, but none of the exceptions covers a request from a lender. Only Bear can authorize the disclosure.\n\n**Answering a state board of accountancy's inquiry about the Bear audit.** Responding to an inquiry by, or filing a complaint with, the AICPA, a state society, or a board of accountancy is an exception to the rule.\n\nThe trap is that the bank seems to have a right to the information. Its interest may be legitimate, but it is not one of the exceptions: complying with professional standards, subpoenas and laws, peer review, and inquiries by the AICPA, state societies, and boards of accountancy.",
+      "text": "The answer is giving Bear's projections to its bank at the bank's request. A lender's request is not an exception to the rule, so Bear's specific consent is needed.\n\n**Producing Bear's audit documentation under a valid, enforceable subpoena.** Complying with a valid subpoena or summons, or with laws and regulations, is an exception.\n\n**Letting the firm's peer reviewer examine the Bear audit documentation.** Peer review and similar quality reviews are an exception.\n\n**Giving Bear's projections to its bank at the bank's request.** This is the answer. The bank may have a real business interest, but only Bear can authorize the disclosure.\n\n**Answering a state board of accountancy's inquiry about the Bear audit.** Responding to an inquiry by the AICPA, a state society, or a board of accountancy is an exception.",
       "followups": [
         "Could Bear authorize the firm to send the bank its projections?",
         "Does complying with professional standards count as an exception?",
         "How does the rule apply to third-party service providers?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00028.mcq-concept.v1",
+      "id": "MCQ-AUD-00028.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the Confidential Client Information Rule and its exceptions. A member in public practice may not disclose confidential client information without the client's specific consent. Consent is the normal route, and the exceptions are a short, fixed list. The rule does not prevent a member from:\n\n| Exception | Example |\n|---|---|\n| Complying with professional standards | Meeting the requirements of the Accounting Principles Rule |\n| Complying with a validly issued and enforceable subpoena or summons, or with applicable laws and regulations | Producing audit documentation under a court subpoena |\n| Having the work reviewed in a peer review or similar quality review | Letting the peer reviewer examine audit files |\n| Responding to an inquiry by, or filing a complaint with, the AICPA, a state society, or a board of accountancy | Answering a state board's inquiry |\n\nEverything outside the list needs the client's specific consent, however reasonable the request.\n\nApplied to Bear, the subpoena, the peer review, and the state board's inquiry each fit a row. The bank's request for projections fits none: the bank is not a court, a peer reviewer, or a professional body, and no law requires the disclosure. So the firm must get Bear's specific consent first, and handing over the projections without it violates the rule. See [Confidential Client Information, Including AI and Other Tools](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#confidential-client-information-including-ai-and-other-tools).",
+      "text": "A member in public practice may not disclose confidential client information without the client's specific consent. The exceptions are a short list:\n\n| Exception | Example |\n|---|---|\n| Complying with professional standards | Meeting the requirements of the Accounting Principles Rule |\n| Complying with a validly issued and enforceable subpoena or summons, or with applicable laws and regulations | Producing audit documentation under a court subpoena |\n| Having the work reviewed in a peer review or similar quality review | Letting the peer reviewer examine audit files |\n| Responding to an inquiry by, or filing a complaint with, the AICPA, a state society, or a board of accountancy | Answering a state board's inquiry |\n\nAnything else needs consent, however reasonable the request. A bank's request fits no exception. See [Confidential Client Information, Including AI and Other Tools](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#confidential-client-information-including-ai-and-other-tools).",
       "followups": [
         "Does a subpoena have to be enforceable to qualify?",
         "What if Bear asked the firm to send the projections?",
         "Can a member file a complaint with a state board?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00028.mcq-explain-choices": 1,
-    "MCQ-AUD-00028.mcq-concept": 1,
+    "MCQ-AUD-00028.mcq-explain-choices": 2,
+    "MCQ-AUD-00028.mcq-concept": 2,
     "MCQ-AUD-00028.mcq-remember": 1
   }
 }

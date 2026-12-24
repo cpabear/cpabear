@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01186.mcq-concept.v1",
+      "id": "MCQ-BAR-01186.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the time requirement built into property tax recognition.\n\nProperty taxes are imposed nonexchange revenues, but unlike fines, they do not become revenue when the claim arises. The revenue belongs to the period **for which the taxes are levied**, the year the levy is meant to finance, net of estimated uncollectible amounts. On the accrual basis nothing else matters: not the date the levy is adopted, and not when the cash comes in. Taxes received before that period are a deferred inflow of resources until it arrives.\n\n| Event | Year 1 | Year 2 |\n|---|---|---|\n| Levy adopted November 1, Year 1, for Year 2 | No revenue | Revenue |\n| $600,000 paid in Year 1 | Deferred inflow | Revenue |\n| $3,900,000 paid in Year 2 | Not applicable | Revenue |\n| $400,000 to be collected in Year 3 | Not applicable | Revenue, with a receivable at year-end |\n| $100,000 estimated uncollectible | Not applicable | Allowance, not revenue |\n\nYear 2 revenue is $5,000,000 - $100,000 = $4,900,000. In the general fund, the availability test would also apply: the $200,000 expected after the 60-day period would be a deferred inflow, so fund revenue would be $4,700,000. See [Imposed Nonexchange Revenue: Property Taxes](/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#imposed-nonexchange-revenue-property-taxes).",
+      "text": "Property tax is imposed revenue, but it belongs to the period **for which it is levied**, net of estimated uncollectibles. The levy date and collection date do not matter. Taxes received before that period are a deferred inflow until it arrives.\n\nSo the Year 1 levy and early payments are Year 2 revenue. The general fund also requires availability, which would give $4,700,000.\n\nSee [Imposed Nonexchange Revenue: Property Taxes](/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#imposed-nonexchange-revenue-property-taxes).",
       "followups": [
         "What entry moves the $600,000 into revenue in Year 2?",
         "How do fines differ in timing from property taxes?",
         "What happens to the $200,000 collected after 60 days?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01186.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01186.mcq-explain-choices": 1,
-    "MCQ-BAR-01186.mcq-concept": 1,
+    "MCQ-BAR-01186.mcq-concept": 2,
     "MCQ-BAR-01186.mcq-steps": 1
   }
 }

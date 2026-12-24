@@ -3,16 +3,16 @@
   "hash": "d7a61ae3a764",
   "answers": [
     {
-      "id": "MCQ-AUD-01361.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01361.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is whether the estimate rests on supportable assumptions. Panda's policy is appropriate, consistent, and well disclosed, but the 1% rate behind its warranty estimate comes from claims history that no longer fits the redesigned product.\n\n**Whether the policy is appropriate under the framework.** Accruing warranty costs as a percentage of sales is acceptable under U.S. GAAP, so the method is fine. The problem is not the policy but the number plugged into it.\n\n**Whether the policy is applied consistently between periods.** Panda has used the same method every year, so consistency is met. Consistency does not make an outdated assumption supportable; applying a stale rate the same way each year just repeats the problem.\n\n**Whether the estimate rests on supportable assumptions.** This is the answer. The 1% rate was set five years ago from the claims history at the time. After the design change, claims on Year 2 sales are running near 3%. The assumption no longer has support, so the warranty liability is likely understated.\n\n**Whether the policy is disclosed adequately.** The notes describe the policy clearly, so disclosure is not the problem.\n\n| Consideration | Panda's warranty policy |\n|---|---|\n| Appropriateness | Met: a percentage-of-sales accrual is acceptable |\n| Consistency | Met: same method every year |\n| Disclosure | Met: clearly described |\n| Estimates | Not met: the 1% rate is out of date |",
+      "text": "The answer is whether the estimate rests on supportable assumptions. The 1% rate comes from claims history that no longer fits the redesigned product.\n\n**Whether the policy is appropriate under the framework.** Accruing warranty cost as a percentage of sales is acceptable under U.S. GAAP. The problem is the rate.\n\n**Whether the policy is applied consistently between periods.** Panda uses the same method every year. Applying an old rate consistently does not make it right.\n\n**Whether the estimate rests on supportable assumptions.** This is the answer. Claims now run near 3% of sales, not 1%, so the warranty liability is likely understated.\n\n**Whether the policy is disclosed adequately.** The notes already describe the policy clearly, so readers know how Panda accrues warranty costs. The number behind it is what is wrong.",
       "followups": [
         "What if Panda used a policy U.S. GAAP does not allow?",
         "How should the auditor view a change in accounting policy?",
         "Which financial reporting frameworks can an entity use?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-AUD-01361.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-AUD-01361.mcq-explain-choices": 1,
+    "MCQ-AUD-01361.mcq-explain-choices": 2,
     "MCQ-AUD-01361.mcq-concept": 1
   }
 }

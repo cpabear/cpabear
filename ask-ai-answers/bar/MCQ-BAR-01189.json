@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01189.mcq-concept.v1",
+      "id": "MCQ-BAR-01189.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the two dates that matter for property taxes: when the receivable arises and when the revenue arises.\n\nThe receivable comes first, when the government has an **enforceable legal claim** to the taxes, usually a date set by law and often called the **lien date**, or when cash is received, if that is earlier. The revenue belongs to the period **for which the taxes are levied**. When the lien date falls before that period, the government has a receivable before it has revenue, so it records the receivable, net of the estimated uncollectible amount, with an equal deferred inflow of resources. This is the same on the accrual and modified accrual bases.\n\n```journal\nDec 1, Year 1\nDr. Property Taxes Receivable[a] 6,000,000\nCr. Allowance for Uncollectible Taxes[ca] 120,000\nCr. Deferred Inflows of Resources[di] 5,880,000\n```\n\nWhen taxpayers pay $900,000 in December, the county debits cash and credits the receivable. The deferred inflow does not change, because those taxes are still for Year 2. At December 31, Year 1:\n\n| Item | Amount |\n|---|--:|\n| Cash collected | $900,000 |\n| Net receivable: $5,880,000 - $900,000 | 4,980,000 |\n| Deferred inflow of resources | 5,880,000 |\n\nIn Year 2, the deferred inflow becomes revenue (in the governmental funds, subject to the availability test). See [The Lien Date and Next Year's Levy](/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#the-lien-date-and-next-years-levy).",
+      "text": "Two dates matter. The **receivable** arises when the government has an enforceable legal claim, often the **lien date**, or when cash arrives, if earlier. The **revenue** belongs to the period the taxes are levied for.\n\nIf the claim comes first, the government records the receivable, net of uncollectibles, with an equal deferred inflow:\n\n```journal\nDec 1, Year 1\nDr. Property Taxes Receivable[a] 6,000,000\nCr. Allowance for Uncollectible Taxes[ca] 120,000\nCr. Deferred Inflows of Resources[di] 5,880,000\n```\n\nEarly collections move the receivable to cash. The deferred inflow stays until Year 2.\n\nSee [The Lien Date and Next Year's Levy](/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#the-lien-date-and-next-years-levy).",
       "followups": [
         "What entry records the $900,000 collected in December?",
         "What entry moves the deferred inflow to revenue in Year 2?",
         "Why isn't October 1, the levy date, when the receivable arises?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01189.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01189.mcq-explain-choices": 1,
-    "MCQ-BAR-01189.mcq-concept": 1,
+    "MCQ-BAR-01189.mcq-concept": 2,
     "MCQ-BAR-01189.mcq-steps": 1
   }
 }

@@ -15,33 +15,33 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00072.mcq-concept.v1",
+      "id": "MCQ-FAR-00072.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how OCI accumulates in equity. Each period's OCI, net of tax, flows into accumulated other comprehensive income (AOCI), a separate component of stockholders' equity, the way net income flows into retained earnings. AOCI decreases when an item is reclassified into net income.\n\nSo ending AOCI is the beginning balance, plus the year's OCI items, less reclassifications, all net of tax. For Bear, sort the four items first:\n\n| Item | Before tax | In OCI? |\n|---|---:|---|\n| Unrealized gain on AFS debt securities | $24,000 | Yes, adds |\n| Reclassification of a realized AFS gain | 8,000 | Yes, subtracts |\n| Net actuarial loss | 20,000 | Yes, subtracts |\n| Gain on equity securities | 10,000 | No, net income |\n\nOCI before tax is $24,000 - $8,000 - $20,000 = a $4,000 loss. Its tax effect at 25% is a $1,000 benefit, so OCI net of tax is a $3,000 loss, and AOCI falls from $60,000 to $57,000.\n\nThe reclassification is the step most often missed. The $8,000 gain was in OCI when it arose. When the securities were sold, it moved into net income, so it leaves OCI in the same year and comprehensive income counts it only once.\n\nThat is why AOCI is $57,000. See [Accumulated Other Comprehensive Income](/far/financial-statement-presentation/comprehensive-income#accumulated-other-comprehensive-income).",
+      "text": "Each year's OCI, net of tax, adds to accumulated other comprehensive income (AOCI) in equity, as net income adds to retained earnings.\n\nA **reclassification** moves an amount from OCI into net income when it is realized. A realized gain is subtracted from OCI so it is not counted twice.\n\nFor Bear, the AFS gain adds, and the reclassification and actuarial loss subtract. The equity securities gain is in net income. Put all items net of tax before combining them with the beginning balance. See [Accumulated Other Comprehensive Income](/far/financial-statement-presentation/comprehensive-income#accumulated-other-comprehensive-income).",
       "followups": [
         "What if Bear presented the items before tax?",
         "How does AOCI differ from retained earnings?",
         "When does the actuarial loss leave AOCI?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00072.mcq-steps.v1",
+      "id": "MCQ-FAR-00072.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Pick out the OCI items.** The AFS gain, the reclassification adjustment, and the net actuarial loss. The $10,000 gain on equity securities is in net income, so leave it out.\n2. **Net them before tax.** $24,000 - $8,000 - $20,000 = -$4,000, a $4,000 loss.\n3. **Apply the tax.** The tax effect is $4,000 × 25% = $1,000, a benefit, so OCI net of tax is a loss of $4,000 - $1,000 = $3,000.\n4. **Roll AOCI forward.** The beginning balance is already net of tax: $60,000 - $3,000 = $57,000.\n\nThe answer is $57,000.\n\nOn the exam, check that the beginning AOCI and the year's items are on the same tax basis before you combine them. Here the beginning balance is net of tax and the items are before tax.",
+      "text": "1. **Pick the OCI items.** Leave out the $10,000 equity securities gain.\n2. **Net them.** $24,000 - $8,000 - $20,000 = -$4,000.\n3. **Apply 25% tax.** -$4,000 × 75% = -$3,000.\n4. **Roll AOCI forward.** $60,000 - $3,000 = **$57,000**. The beginning balance is already net of tax.",
       "followups": [
         "What if the beginning AOCI were a debit balance?",
         "How are reclassifications disclosed in the notes?",
         "What if the tax rate were 30%?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-FAR-00072.mcq-explain-choices": 1,
-    "MCQ-FAR-00072.mcq-concept": 1,
-    "MCQ-FAR-00072.mcq-steps": 1
+    "MCQ-FAR-00072.mcq-concept": 2,
+    "MCQ-FAR-00072.mcq-steps": 2
   }
 }

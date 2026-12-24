@@ -3,33 +3,33 @@
   "hash": "c391bdf580f6",
   "answers": [
     {
-      "id": "MCQ-REG-00098.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00098.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that Bear is not bound, because Lee's authority to sell land was not in writing. Under the equal dignities rule, when the contract an agent signs must be in writing under the Statute of Frauds, the agent's authority must be in writing too, and a sale of land is such a contract.\n\n**Polar can enforce the contract, because Lee signed a written contract for the sale.** The written contract satisfies the Statute of Frauds against Bear only if Lee had authority to sign it for Bear. Lee's authority came from an oral request, and authority to sign a contract for land must itself be in writing.\n\n**Polar can enforce the contract, because an agency agreement need not be in writing.** This is the general rule, and it is why Lee did become Bear's agent. But the equal dignities rule is the exception: when the agent's contract must be in writing, as a sale of land must, so must the agent's authority.\n\n**Bear is not bound, because Lee received no consideration for acting as its agent.** Right result, wrong reason. An agency needs no consideration. A friend or volunteer who agrees to act for a principal is an agent, so Lee's working without pay is not why Bear escapes the contract.\n\n**Bear is not bound, because Lee's authority to sell land was not in writing.** This is the answer. Bear's president gave Lee only oral authority, so Lee could not bind Bear to a contract for the sale of land. Polar cannot enforce the contract unless Bear ratifies it in writing, and Bear has refused.\n\nTwo facts are there to distract: Lee's background as a retired broker, which does not change what kind of authority he needed, and the $420,000 price, which met Bear's $400,000 minimum. The sale's terms were fine; the form of the authority was not.",
+      "text": "The answer is that Bear is not bound, because Lee's authority to sell land was not in writing. Under the equal dignities rule, if the agent's contract must be in writing, such as a sale of land, so must the agent's authority.\n\n**Polar can enforce the contract, because Lee signed a written contract for the sale.** It binds Bear only if Lee had written authority to sign it. His was oral.\n\n**Polar can enforce the contract, because an agency agreement need not be in writing.** That is the general rule, but land sales are the exception.\n\n**Bear is not bound, because Lee received no consideration for acting as its agent.** Right result, wrong reason. An agency needs no consideration, so a volunteer can be an agent.\n\n**Bear is not bound, because Lee's authority to sell land was not in writing.** This is the answer. Polar cannot enforce the sale unless Bear ratifies it in writing, and Bear has refused.",
       "followups": [
         "What is a power of attorney?",
         "Could Bear still ratify the contract in writing?",
         "Is Lee liable to Polar for lacking authority?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00098.mcq-concept.v1",
+      "id": "MCQ-REG-00098.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how an agency is formed and the one formality the law sometimes requires.\n\nMost agencies are created by agreement, and the agreement can be casual. It may be oral or written, and no consideration is needed, so someone who agrees to help for free is still an agent. Lee became Bear's agent the moment he agreed to sell the land.\n\nThe exception is the **equal dignities rule**. If the contract the agent will sign must be in writing under the Statute of Frauds, the agent's authority must also be in writing. The authority must have the same \"dignity,\" or formality, as the contract it supports. A written grant of authority is called a power of attorney.\n\n| Contract the agent signs | Must the agent's authority be in writing? |\n|---|---|\n| One the Statute of Frauds does not require in writing | No; oral authority is enough |\n| One that must be in writing, such as a sale of land | Yes, under the equal dignities rule |\n\nApply it to Lee. He signed a written contract to sell land, a contract the Statute of Frauds requires to be in writing. His authority came from the president's oral request. Because the authority did not match the contract's formality, Lee could not bind Bear, and Polar cannot enforce the sale. That is why Bear is not bound, and the reason is the missing writing, not the missing pay. See [Formation of an Agency](/reg/business-law/agency#formation-of-an-agency).",
+      "text": "Most agencies need only an oral or written agreement, with no consideration, so Lee became Bear's agent by agreeing to help for free.\n\nThe exception is the **equal dignities rule**. If the Statute of Frauds requires the agent's contract to be in writing, the agent's authority must be in writing too.\n\n| Contract the agent signs | Must the agent's authority be in writing? |\n|---|---|\n| One the Statute of Frauds does not require in writing | No; oral authority is enough |\n| One that must be in writing, such as a sale of land | Yes, under the equal dignities rule |\n\nLee signed a contract to sell land with only oral authority. So Bear is not bound, and the reason is the missing writing, not the missing pay.\n\nSee [Formation of an Agency](/reg/business-law/agency#formation-of-an-agency).",
       "followups": [
         "Can a minor serve as an agent?",
         "What does estoppel mean for creating an agency?",
         "What makes authority express rather than implied?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00098.mcq-explain-choices": 1,
-    "MCQ-REG-00098.mcq-concept": 1,
+    "MCQ-REG-00098.mcq-explain-choices": 2,
+    "MCQ-REG-00098.mcq-concept": 2,
     "MCQ-REG-00098.mcq-remember": 1
   }
 }

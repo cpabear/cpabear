@@ -3,28 +3,28 @@
   "hash": "12ebd96785ef",
   "answers": [
     {
-      "id": "MCQ-TCP-01191.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-01191.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $126,000. Canceling an installment note is a disposition under §453B, and when the obligor is related to the seller, the note is valued at no less than its face amount, so all of the deferred gain is triggered.\n\n**$0.** This is the draft's treatment. Casey thinks of the cancellation as a gift to her son, not a sale. But the installment method defers gain only while she holds the note. Canceling it ends the deferral, and the disposition belongs on the 2026 schedule even though the land was sold in 2024.\n\n**$96,000.** This measures the gain from the note's $150,000 FMV: $150,000 - $54,000. FMV is the measure for a gift or a cancellation, but because Blake is Casey's son, a related person, the FMV is treated as no less than the $180,000 face.\n\n**$105,000.** This applies the 70% gross profit percentage to the $150,000 FMV. The gain on a disposition of a note is its value less its basis, not a percentage of its value, and the value here is at least the face.\n\n**$126,000.** This is the answer. The note's basis is the $180,000 balance less the 70% of it that is gain not yet reported, or $54,000. The value is the $180,000 face, so the gain is $180,000 - $54,000 = $126,000, exactly the gain still deferred. It is long-term capital gain, the character of the land Casey sold.",
+      "text": "The answer is $126,000. Canceling an installment note is a disposition under §453B, and for a related debtor, the note is worth at least its face.\n\n**$0.** This treats the cancellation as a harmless gift. Deferral lasts only while Casey holds the note.\n\n**$96,000.** This subtracts the note's basis from its $150,000 value. Blake is Casey's son, so the $180,000 face applies.\n\n**$105,000.** This applies 70% to $150,000. Gain is value less basis.\n\n**$126,000.** This is the answer. The note's basis is $180,000 - 70% × $180,000 = $54,000, and $180,000 - $54,000 = $126,000.",
       "followups": [
         "What if Casey had died and Blake inherited the note?",
         "What if Casey had sold the note to a bank?",
         "How is the note's basis computed after each payment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-01191.mcq-concept.v1",
+      "id": "MCQ-TCP-01191.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests what happens when a seller disposes of an installment note before collecting it.\n\nThe idea: the installment method lets a seller defer gain because the cash has not arrived yet. That reason lasts only while the seller holds the note. Once she sells it, gives it away, or cancels it, §453B triggers the deferred gain in that year.\n\nThe rule: the note's basis is its unpaid balance less the gain not yet reported on it. On a sale, the gain or loss is the amount realized less that basis; on a gift or other disposition, it is the note's FMV less that basis. Canceling a note owed by a related person counts its FMV as at least its face. The gain has the character of the property originally sold. A transfer at death is not a disposition: the heir reports the gain as the payments arrive.\n\nApplied here: Casey's gross profit percentage is 70%, so the $180,000 balance carries $126,000 of unreported gain and $54,000 of basis. Canceling the note as a gift is a disposition, and because Blake is her son, the note is valued at its $180,000 face, not its $150,000 FMV. Casey recognizes $126,000 of long-term capital gain in 2026, and the disposition belongs on the 2026 schedule even though the land was sold two years earlier.\n\nSee [Selling or Giving Away the Note](/tcp/property-transactions/how-to-review-asset-disposition-schedules#selling-or-giving-away-the-note).",
+      "text": "The installment method defers gain only while the seller holds the note. Selling, giving away, or canceling it triggers the deferred gain that year. A transfer at death is not a disposition.\n\nThe note's basis is its unpaid balance less the unreported gain. Gain is the amount realized (a sale) or the note's value (a gift or other disposition) less basis. A canceled note owed by a related person is valued at no less than face.\n\nSo Casey has $126,000 of long-term capital gain in 2026. See [Selling or Giving Away the Note](/tcp/property-transactions/how-to-review-asset-disposition-schedules#selling-or-giving-away-the-note).",
       "followups": [
         "How is a sale of the note to a bank measured?",
         "Does a transfer of the note at death trigger gain?",
         "What character does gain on a §1231 sale's note have?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-01191.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-01191.mcq-explain-choices": 1,
-    "MCQ-TCP-01191.mcq-concept": 1,
+    "MCQ-TCP-01191.mcq-explain-choices": 2,
+    "MCQ-TCP-01191.mcq-concept": 2,
     "MCQ-TCP-01191.mcq-steps": 1
   }
 }

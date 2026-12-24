@@ -3,33 +3,33 @@
   "hash": "383022e26703",
   "answers": [
     {
-      "id": "MCQ-REG-00594.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00594.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to leave the deduction at zero and note why it is correct. Medical expenses are deductible only above 7.5% of AGI: 7.5% × $120,000 = $9,000. The couple's $6,000 does not reach that floor, so Schedule A, line 4 is correctly zero.\n\n**Enter $6,000 on Schedule A, line 4, over the computed amount.** This overrides a computed line to make the message go away. It would deduct the full $6,000 when the law allows nothing, overstating deductions by $6,000. Overriding a computed line is never the way to clear a message.\n\n**Leave the deduction at zero and note why it is correct.** This is the answer. Working the message means tracing the amount to its source and classifying it, and here the classification shows the software is right. When an item is already correct, the reviewer leaves it and writes a short note explaining why, so anyone who sees the message later knows it was worked.\n\n**Suppress the message, since the computed deduction is correct.** The conclusion is right, but the method is not. Suppressing the message leaves no record of why line 4 is zero. The chapter's method is to leave a correct item alone and document the reason, never to silence the message.\n\n**Move the $6,000 to Schedule 1 as an adjustment to income.** Medical expenses are an itemized deduction on Schedule A, not an adjustment to income. Moving them to Schedule 1 would understate AGI by $6,000 and, with it, lower every AGI-based floor on the return.\n\nA diagnostic flags a likely mistake; it does not prove one. Here the message is a false alarm, and the note is the record that someone checked.",
+      "text": "The answer is to leave the deduction at zero and note why it is correct. Medical expenses are deductible only above 7.5% of AGI, here 7.5% × $120,000 = $9,000, and the couple paid only $6,000.\n\n**Enter $6,000 on Schedule A, line 4, over the computed amount.** Overriding a computed line to clear a message would create a $6,000 deduction the law does not allow.\n\n**Leave the deduction at zero and note why it is correct.** This is the answer. The software is right. The note shows later readers that someone checked the message.\n\n**Suppress the message, since the computed deduction is correct.** The conclusion is right, but suppressing leaves no record of why line 4 is zero.\n\n**Move the $6,000 to Schedule 1 as an adjustment to income.** Medical expenses are an itemized deduction, not an adjustment. This would understate AGI and distort every AGI-based limit.",
       "followups": [
         "How do validation checks differ from diagnostics?",
         "What would the deduction be with $11,000 of expenses?",
         "Why is deleting an information return never acceptable?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00594.mcq-concept.v1",
+      "id": "MCQ-REG-00594.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the last step of working a diagnostic message: correct the input and rerun, or, if the item was already right, leave it and write a short note explaining why.\n\nDiagnostics are review notes that flag a likely mistake in substance. They tell the reviewer where to look, not what the answer is. So every message gets the same four steps:\n\n1. Read the message and find the amount.\n2. Trace the amount to the source data.\n3. Classify the item.\n4. Correct the input and rerun, or leave a correct item and note why.\n\nHere the message says medical expenses were entered but Schedule A, line 4 is zero. Classifying the item settles it. Medical expenses are an itemized deduction, allowed only for the amount above 7.5% of AGI. The floor is 7.5% × $120,000 = $9,000, and the couple's $6,000 does not reach it, so the deduction is $0.\n\nThe software computed line 4 correctly, so nothing needs fixing, and the reviewer's job is to document the reason. What the reviewer may never do is clear a message without fixing its cause: by overriding a computed line, deleting an information return, or suppressing the message. Overriding here would create a $6,000 deduction the law does not allow, and suppressing would leave no record that the message was worked. See [How to Work a Diagnostic Message](/reg/taxation-of-individuals/how-to-review-form-1040#how-to-work-a-diagnostic-message).",
+      "text": "A diagnostic flags a likely mistake, but it does not prove one. Work each message the same way:\n\n1. Read it and find the amount.\n2. Trace the amount to the source data.\n3. Classify the item.\n4. Correct the input and rerun, or, if the item is already right, leave it and note why.\n\nNever clear a message by overriding a computed line, deleting an information return, or suppressing it.\n\nHere the $6,000 is below the medical floor of 7.5% of AGI, or $9,000, so zero is correct. See [How to Work a Diagnostic Message](/reg/taxation-of-individuals/how-to-review-form-1040#how-to-work-a-diagnostic-message).",
       "followups": [
         "What should the reviewer's note say here?",
         "What kinds of mistakes do diagnostics usually flag?",
         "Why does a reviewer fix AGI before itemized deductions?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00594.mcq-explain-choices": 1,
-    "MCQ-REG-00594.mcq-concept": 1,
+    "MCQ-REG-00594.mcq-explain-choices": 2,
+    "MCQ-REG-00594.mcq-concept": 2,
     "MCQ-REG-00594.mcq-remember": 1
   }
 }

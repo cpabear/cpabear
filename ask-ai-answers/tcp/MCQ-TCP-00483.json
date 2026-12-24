@@ -15,16 +15,16 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00483.mcq-concept.v2",
+      "id": "MCQ-TCP-00483.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests how UBTI works for a social club exempt under §501(c)(7), such as a country club or a yacht club, and why it is the reverse of the rule for charities.\n\nA charity is exempt because it serves the public, so the Code taxes only its unrelated business and excludes its passive investment income. A social club is exempt for a narrower reason: its members pool their money to provide recreation for themselves. That reason covers only the members' own payments for what the club provides them. So the Code turns the rule around (§512(a)(3)): a social club's UBTI is all of its gross income except **exempt function income**, the dues, fees, and charges members pay for the club's goods, services, and facilities.\n\n| Polar Yacht Club | Treatment |\n|---|---|\n| Members' dues and fees, $700,000 | Exempt function income: excluded |\n| Costs of serving members, $720,000 | Not deductible against taxable income |\n| Nonmember dining, $80,000 less $50,000 of direct costs | Taxed: $30,000 |\n| Interest and dividends, $40,000 | Taxed in full |\n| Specific deduction | $1,000 |\n\nUBTI is $30,000 + $40,000 - $1,000 = $69,000, taxed at 21% because the club is a corporation. The $20,000 loss on member activities stays outside the computation, so it cannot shelter the investment income. See [Social Clubs and Investment Income](/tcp/entity-tax-compliance/tax-exempt-organizations#social-clubs-and-investment-income).",
+      "text": "A charity is taxed only on unrelated business, and its investment income is excluded. A §501(c)(7) social club is the reverse. It is exempt because members pool money for their own recreation, so under §512(a)(3) all its gross income is taxed except **exempt function income**: what members pay for club goods, services, and facilities.\n\nSo members' dues are out, and the $20,000 loss from serving members shelters nothing. The club is taxed on the $30,000 nonmember dining profit and $40,000 of investment income, less the $1,000 specific deduction: $69,000. See [Social Clubs and Investment Income](/tcp/entity-tax-compliance/tax-exempt-organizations#social-clubs-and-investment-income).",
       "followups": [
         "Can a social club qualify under §501(c)(3)?",
         "What direct costs can the club deduct from nonmember sales?",
         "Are nonmember greens fees at a country club taxed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00483.mcq-steps.v2",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00483.mcq-explain-choices": 2,
-    "MCQ-TCP-00483.mcq-concept": 2,
+    "MCQ-TCP-00483.mcq-concept": 3,
     "MCQ-TCP-00483.mcq-steps": 2
   }
 }

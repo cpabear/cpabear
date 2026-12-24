@@ -100,9 +100,9 @@
       "hash": "4580117cecc0",
       "answers": [
         {
-          "id": "bar-proprietary-funds-financial-statements.three-proprietary-statements.card-plain.v1",
+          "id": "bar-proprietary-funds-financial-statements.three-proprietary-statements.card-plain.v2",
           "preset": "card-plain",
-          "text": "A city's water utility works like a business, so it reports like one: what it owns and owes, whether it ran at a gain or a loss, and where its cash went.\n\nThe word \"expenses\" is a signal. When the utility buys a pump, it has not used anything up yet. It owns a pump, and the cost becomes an expense bit by bit as the pump wears out. A governmental fund would count the whole price as spent on day one, and call that an expenditure.\n\nThe cash flow statement is there because, as in any business, a profit on paper and money in the bank are not the same.",
+          "text": "A city water utility works like a business, so it shows what it owns and owes, its results, and its cash flows. It reports **expenses**: a new pump's cost spreads over its life instead of counting all at once, as it would in a governmental fund. Cash flows matter because profit is not the same as cash.",
           "followups": [
             "How do these differ from a company's statements?",
             "Why do governmental funds have no cash flow statement?",
@@ -137,7 +137,7 @@
         }
       ],
       "versions": {
-        "bar-proprietary-funds-financial-statements.three-proprietary-statements.card-plain": 1,
+        "bar-proprietary-funds-financial-statements.three-proprietary-statements.card-plain": 2,
         "bar-proprietary-funds-financial-statements.three-proprietary-statements.card-example": 1,
         "bar-proprietary-funds-financial-statements.three-proprietary-statements.card-matters": 1
       }
@@ -194,9 +194,9 @@
       "hash": "0a8a61a6d13a",
       "answers": [
         {
-          "id": "bar-proprietary-funds-financial-statements.refunding-difference.card-plain.v1",
+          "id": "bar-proprietary-funds-financial-statements.refunding-difference.card-plain.v2",
           "preset": "card-plain",
-          "text": "Refinancing a house can cost something up front, a fee to get out of the old mortgage. You pay it because the new, lower rate will save you more over the years.\n\nA government does this with bonds. If retiring the old bonds costs more than their value on the books, the extra is the price of cheaper interest in the years ahead. So it is not a loss of this year. It is set aside and added to interest little by little.\n\nIf retiring them costs less, the saving is spread out the same way. The city still has a debt. It has only changed lenders.",
+          "text": "Like paying a fee to refinance a mortgage, a government may pay more than the books show to retire old bonds, to get cheaper interest later. So the extra is not this year's loss. It is deferred and added to interest over time. A saving is spread the same way.",
           "followups": [
             "What is included in the net carrying amount?",
             "How is a deferred outflow shown on the statement?",
@@ -231,7 +231,7 @@
         }
       ],
       "versions": {
-        "bar-proprietary-funds-financial-statements.refunding-difference.card-plain": 1,
+        "bar-proprietary-funds-financial-statements.refunding-difference.card-plain": 2,
         "bar-proprietary-funds-financial-statements.refunding-difference.card-example": 1,
         "bar-proprietary-funds-financial-statements.refunding-difference.card-matters": 1
       }

@@ -3,33 +3,33 @@
   "hash": "ba35b278b7a2",
   "answers": [
     {
-      "id": "MCQ-AUD-00661.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00661.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is comparing checks dated by year-end that cleared in January with the list. A check left off the outstanding list can only be found by starting from evidence outside the list, and the cutoff bank statement, which comes straight from the bank, is that evidence.\n\n**Tracing each check on the outstanding list to the cutoff statement.** This runs in the wrong direction. It starts from the checks the cashier chose to list and shows that they were real and cleared. A check the cashier left off is never selected, so this procedure cannot find it.\n\n**Agreeing the balance per bank to the bank confirmation.** The balance per bank is not where the concealment sits; the bank reported it correctly. The cashier changed a reconciling item, so agreeing the bank balance says nothing about checks missing from the outstanding list.\n\n**Tracing the deposits in transit to the cutoff statement.** This tests whether the listed deposits were real and timely, which would matter if the cashier had invented a deposit. The suspected scheme understates outstanding checks instead, so the deposits are not where the problem is.\n\n**Comparing checks dated by year-end that cleared in January with the list.** This is the answer. Every check dated on or before December 31 that cleared in early January was outstanding at year-end. If one of them is missing from the list, outstanding checks were understated, and the adjusted bank balance was raised to match a book balance that still includes the cash the cashier took.\n\nThe cashier's combination of duties, receiving cash, recording receipts, and preparing the reconciliation, is what makes the scheme possible.",
+      "text": "The answer is comparing checks dated by year-end that cleared in January with the list. To find a check left off the list, start from evidence outside it: the cutoff statement, which comes from the bank.\n\n**Tracing each check on the outstanding list to the cutoff statement.** This is the wrong direction. A check left off the list is never selected.\n\n**Agreeing the balance per bank to the bank confirmation.** The bank balance is correct. The cashier altered a reconciling item.\n\n**Tracing the deposits in transit to the cutoff statement.** This tests listed deposits. The suspected scheme omits outstanding checks.\n\n**Comparing checks dated by year-end that cleared in January with the list.** This is the answer. Each was outstanding at December 31. A missing one means the adjusted bank balance was raised to match books that still include the stolen cash.",
       "followups": [
         "Why must the cutoff statement come directly from the bank?",
         "Which duties should the cashier not combine?",
         "How much cash would the auditor propose after finding one?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00661.mcq-concept.v1",
+      "id": "MCQ-AUD-00661.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the direction of testing on a bank reconciliation, and how an employee can use the reconciliation to hide a theft.\n\nA reconciliation adjusts the balance per bank to the balance per books: balance per bank, less outstanding checks, plus deposits in transit, should equal the general ledger. If the cashier takes cash, the bank balance is lower than the books say it should be, and the two no longer agree. Leaving some checks off the outstanding list shrinks the subtraction and raises the adjusted bank balance until it matches the books again. The reconciliation then balances only because of the omission.\n\nThe rule for finding it is to start from evidence the cashier cannot control and compare it with the list. The cutoff bank statement covers a short period after year-end, often 7 to 10 days, and the bank sends it directly to the auditor, so the cashier cannot alter it. Each check on it dated on or before December 31 was outstanding at year-end and belongs on the list. The usual step of tracing the listed checks to the cutoff statement shows only that the listed items are real; it will never find an item that was left off.\n\nAt Bear Co., the auditor compares the checks dated by year-end that cleared on the cutoff statement with the outstanding check list, and any check missing from the list exposes the concealment. See [Testing the Bank Reconciliation](/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#testing-the-bank-reconciliation).",
+      "text": "A reconciliation takes the balance per bank, subtracts outstanding checks, and adds deposits in transit to get the balance per books. If a cashier takes cash, the bank balance falls below the books. Leaving checks off the outstanding list shrinks the subtraction, so the reconciliation balances again.\n\nTo catch this, start from evidence the cashier cannot control. The cutoff bank statement covers a short period after year-end, often 7 to 10 days, and goes straight to the auditor. Every check on it dated by December 31 belongs on the list.\n\nSo Bear's auditor works from the statement to the list, not the reverse. See [Testing the Bank Reconciliation](/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#testing-the-bank-reconciliation).",
       "followups": [
         "What are the five steps in testing a bank reconciliation?",
         "Could a fake deposit in transit hide a shortage too?",
         "How long does a cutoff bank statement usually cover?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00661.mcq-explain-choices": 1,
-    "MCQ-AUD-00661.mcq-concept": 1,
+    "MCQ-AUD-00661.mcq-explain-choices": 2,
+    "MCQ-AUD-00661.mcq-concept": 2,
     "MCQ-AUD-00661.mcq-remember": 1
   }
 }

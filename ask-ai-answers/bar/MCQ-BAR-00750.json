@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00750.mcq-concept.v1",
+      "id": "MCQ-BAR-00750.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a seller-lessee adjusts for a sale price that is not at fair value.\n\nThe idea: in a sale and leaseback, the price and the rent are negotiated together. A buyer can pay more than the asset is worth and get the excess back through higher rent, which makes part of the \"price\" a loan. Measuring the gain from the price would let a company inflate its gain simply by agreeing to pay more rent.\n\nThe rule: the seller-lessee adjusts so that the gain reflects fair value.\n\n| Situation | Adjustment |\n|---|---|\n| Sale price above fair value, or lease payments above market | The excess is additional financing from the buyer-lessor, recorded as a financial liability, not as gain |\n| Sale price below fair value, or lease payments below market | The shortfall is a prepayment of rent, added to the right-of-use asset |\n\nPanda's price is $1,100,000, $100,000 above the $1,000,000 fair value, so the first row applies:\n\n```journal\nJan 1, Year 1\nDr. Cash[a] 1,100,000\nCr. Warehouse[a] 700,000\nCr. Financial Liability[l] 100,000\nCr. Gain on Sale of Warehouse[g] 300,000\n```\n\nThe gain is $300,000. Panda separately records a right-of-use asset and lease liability for the operating leaseback. See [Off-Market Terms](/bar/technical-accounting-combinations-and-reporting/leases#off-market-terms).",
+      "text": "The price and rent in a sale and leaseback are negotiated together. A buyer can overpay and get it back through higher rent. So the gain must reflect fair value:\n\n| Situation | Adjustment |\n|---|---|\n| Price above fair value, or rent above market | Excess is financing from the buyer-lessor (financial liability) |\n| Price below fair value, or rent below market | Shortfall is prepaid rent (added to the right-of-use asset) |\n\nPanda's price is above fair value, so the excess is a loan, not gain.\n\nSee [Off-Market Terms](/bar/technical-accounting-combinations-and-reporting/leases#off-market-terms).",
       "followups": [
         "Does the same adjustment apply to the buyer-lessor?",
         "What if the rent were below market instead?",
         "Is the gain ever deferred over the leaseback term?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00750.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00750.mcq-explain-choices": 1,
-    "MCQ-BAR-00750.mcq-concept": 1,
+    "MCQ-BAR-00750.mcq-concept": 2,
     "MCQ-BAR-00750.mcq-steps": 1
   }
 }

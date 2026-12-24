@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00140.mcq-concept.v1",
+      "id": "MCQ-BAR-00140.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a standard costing system records labor, and which amount lands in Work in Process.\n\nThe idea: every unit should carry the same standard labor cost, however much the crew was paid or however long it took. So the labor entry keeps three amounts apart:\n\n- **Work in Process** is debited with the standard cost allowed: standard hours allowed × standard rate.\n- **Wages Payable** is credited with the actual payroll: actual hours × actual rate.\n- **The rate and efficiency variances** absorb the difference. An unfavorable variance is a debit, and a favorable one a credit.\n\nFor Bear, 3,000 units allow 4,500 hours, so Work in Process gets 4,500 × $24 = $108,000. Bear paid less per hour ($23) and used fewer hours (4,400) than standard, so both variances are favorable credits:\n\n| Account | Computation | Debit | Credit |\n|---|---|---:|---:|\n| Work in Process | 4,500 × $24 | $108,000 | |\n| Labor Rate Variance | 4,400 × ($23 - $24) | | $4,400 |\n| Labor Efficiency Variance | (4,400 - 4,500) × $24 | | $2,400 |\n| Wages Payable | 4,400 × $23 | | $101,200 |\n\nLabor cannot be stored, so the rate variance is always measured on the hours actually worked; there is no choice between purchase and use as there is for materials. See [Recording Labor Variances](/bar/business-analysis-historical/variance-analysis#recording-labor-variances).",
+      "text": "In standard costing, every unit carries the same standard labor cost, whatever was paid or however long it took.\n\n- Debit **Work in Process** for standard hours allowed × standard rate.\n- Credit **Wages Payable** for actual hours × actual rate.\n- Record the difference in the **rate and efficiency variances**. Unfavorable is a debit, favorable a credit.\n\nBear paid less per hour and used fewer hours, so both variances are credits.\n\nSee [Recording Labor Variances](/bar/business-analysis-historical/variance-analysis#recording-labor-variances).",
       "followups": [
         "How does the materials entry differ from this one?",
         "How much labor does each unit carry in Work in Process?",
         "What if both labor variances had been unfavorable?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00140.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00140.mcq-explain-choices": 1,
-    "MCQ-BAR-00140.mcq-concept": 1,
+    "MCQ-BAR-00140.mcq-concept": 2,
     "MCQ-BAR-00140.mcq-steps": 1
   }
 }

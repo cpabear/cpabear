@@ -3,33 +3,33 @@
   "hash": "e5efa9e12003",
   "answers": [
     {
-      "id": "MCQ-AUD-00527.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00527.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is January returns equal to 25% of December sales, against 3% in prior years. Because the auditor presumes a risk of fraud in revenue recognition, AU-C 240 requires the planning analytics to include procedures relating to revenue, and the auditor evaluates whether any unusual or unexpected relationships point to a risk of material misstatement due to fraud. Only one of these results is unexpected.\n\n**Monthly revenue follows the same seasonal pattern as in the prior three years.** This is what the auditor expects to see. A buildup at year-end that breaks the usual pattern would be a flag; a repeat of the pattern is not.\n\n**January returns equal 25% of December sales, against 3% in prior years.** This is the answer. Comparing returns by month just before and after year-end is one of the most telling revenue analytics. Heavy returns right after a strong December suggest that customers took goods they could send back, perhaps under side agreements, so some December sales may never have been revenue at all. The auditor treats this as a fraud risk in revenue and plans procedures that respond to it.\n\n**Gross margin held at 40%, in line with the industry average.** A stable margin that matches the industry is consistent with expectations. It is not an unusual relationship.\n\n**Revenue rose 6%, matching a 6% rise in units shipped.** Revenue that moves with an independent measure of activity is a plausible relationship. The worrying version is the reverse: revenue implying more volume than the company shipped or could produce.",
+      "text": "The answer is January returns equal to 25% of December sales, against 3% in prior years. AU-C 240 requires planning analytics on revenue, to look for unusual relationships that may signal fraud. Only this result is unexpected.\n\n**Monthly revenue follows the same seasonal pattern as in the prior three years.** This is what the auditor expects. A break from the pattern would be a warning.\n\n**January returns equal 25% of December sales, against 3% in prior years.** This is the answer. Heavy returns just after year-end suggest customers took December goods they could send back, perhaps under side agreements. Some of that revenue may not have been earned.\n\n**Gross margin held at 40%, in line with the industry average.** A stable margin that matches the industry is consistent with expectations.\n\n**Revenue rose 6%, matching a 6% rise in units shipped.** Revenue moving with shipments is plausible. A warning would be revenue implying more volume than was shipped.",
       "followups": [
         "What other revenue comparisons help spot fraud in planning?",
         "What are side agreements, and why do they matter?",
         "How would the auditor respond to this fraud risk?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00527.mcq-concept.v1",
+      "id": "MCQ-AUD-00527.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the revenue analytics required in planning. The idea: the auditor presumes a risk of fraud in revenue recognition, so the planning analytics must look for signs of it.\n\nThe rule: AU-C 240 requires the risk assessment analytics to include procedures relating to revenue, and the auditor evaluates whether any unusual or unexpected relationships they reveal point to a risk of material misstatement due to fraud. PCAOB standards impose a similar requirement for issuers. The chapter names three especially useful comparisons:\n\n- **Revenue by month and by product line** against prior periods, which shows a buildup at year-end that annual totals hide\n- **Sales volume implied by recorded revenue against production capacity**, since more sales than the plant could produce suggests fictitious sales\n- **Sales returns by month** just before and after year-end, since heavy January returns after a strong December can point to side agreements\n\nPolar is a nonissuer, so AU-C 240 applies. Three of the results match an expectation: the seasonal pattern matches history, the margin matches the industry, and revenue matches units shipped. The returns do not. January returns of 25% of December sales, against a 3% history, look like the side-agreement pattern, where goods leave in December with an understanding that they can come back, so the December revenue may not have been earned.\n\nThat unexpected relationship is the one that indicates a fraud risk. See [Analytical Procedures Related to Revenue](/aud/audit-evidence-and-procedures/analytical-procedures#analytical-procedures-related-to-revenue).",
+      "text": "Auditors presume a risk of fraud in revenue recognition. So AU-C 240 requires the risk assessment analytics to include revenue, and the auditor evaluates whether unusual or unexpected relationships point to a risk of material misstatement due to fraud. PCAOB standards are similar.\n\nThree comparisons are especially useful:\n\n- **Revenue by month and by product line** against prior periods, which shows a year-end buildup that annual totals hide\n- **Sales volume implied by revenue against production capacity**, since more sales than the plant can make suggests fiction\n- **Sales returns by month** around year-end, since heavy January returns can point to side agreements\n\nPolar's other results match expectations. The 25% return rate, against 3% historically, does not.\n\nSee [Analytical Procedures Related to Revenue](/aud/audit-evidence-and-procedures/analytical-procedures#analytical-procedures-related-to-revenue).",
       "followups": [
         "Why is fraud in revenue recognition presumed?",
         "How does comparing revenue with production capacity work?",
         "Do issuer audits require these revenue analytics too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00527.mcq-explain-choices": 1,
-    "MCQ-AUD-00527.mcq-concept": 1,
+    "MCQ-AUD-00527.mcq-explain-choices": 2,
+    "MCQ-AUD-00527.mcq-concept": 2,
     "MCQ-AUD-00527.mcq-remember": 1
   }
 }

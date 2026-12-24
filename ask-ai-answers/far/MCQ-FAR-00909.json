@@ -3,33 +3,33 @@
   "hash": "5db423c39d8e",
   "answers": [
     {
-      "id": "MCQ-FAR-00909.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00909.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"A $120 payables difference that arose once and has not recurred.\" Every choice is under the $500 limit, so size cannot decide it. A residual is judged on more than size: whether it involves cash, whether it recurs or grows, and whether it hides larger errors that offset each other.\n\n**A $450 shortage in the operating cash account that appeared this month.** An unexplained difference in cash may be a theft. It calls for further investigation and a report on the controls over cash, whatever its size.\n\n**A $300 receivables difference that has grown every month this year.** A difference that recurs or grows means a process is failing every period. It is a control deficiency to find, fix, and report, not an amount to clear.\n\n**A $120 payables difference that arose once and has not recurred.** This is the answer. A small, one-time residual in an account with no sign of theft or of a failing process is what such a policy is for, once it has been investigated and a supervisor approves the write-off.\n\n**A $90 net inventory difference that offsets large item-level differences.** A small net figure can hide large errors running in both directions. Each item-level difference needs to be explained, not netted and written off.\n\nThe smallest amount is not the best candidate. The $90 inventory difference is the smallest of the four, yet it hides the most.",
+      "text": "The answer is \"A $120 payables difference that arose once and has not recurred.\" All are under $500, so look at cash, recurrence, and offsetting errors.\n\n**A $450 shortage in the operating cash account that appeared this month.** Unexplained missing cash may mean theft. It needs investigation whatever its size.\n\n**A $300 receivables difference that has grown every month this year.** A growing difference means a process is failing. Find and fix it.\n\n**A $120 payables difference that arose once and has not recurred.** This is the answer. After investigation, a supervisor can approve writing it off.\n\n**A $90 net inventory difference that offsets large item-level differences.** The small net hides large errors, and each needs explaining.",
       "followups": [
         "What should Polar do about the cash shortage?",
         "How would Polar find the cause of the growing difference?",
         "Why not just book the residual to miscellaneous expense?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00909.mcq-concept.v1",
+      "id": "MCQ-FAR-00909.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The chapter's first rule for an unexplained difference is never book a plug. Charging the residual to miscellaneous expense makes this month agree and buries the cause, and a small net difference can hide larger errors that offset each other.\n\nMany companies do allow a truly small residual to be written off, but only after investigation, with a supervisor's approval, and under a set threshold. Even then, size is not the only test. Before writing a residual off, ask three questions:\n\n| Question | Why it matters |\n|---|---|\n| Does it involve cash? | An unexplained cash difference may be a theft |\n| Does it recur or grow? | A process is failing every period |\n| Is it a net of larger differences? | Offsetting errors hide behind a small total |\n\nA \"yes\" to any of them signals a control deficiency to investigate and report, not just an amount to clear.\n\nApply the questions to Polar's four differences. The $450 cash shortage fails the first. The $300 receivables difference that grows every month fails the second. The $90 net inventory difference fails the third. Only the $120 payables difference, which arose once, is not in cash, and is not a net of larger errors, passes all three, so it is the one a supervisor could approve writing off under the policy. See [Investigating an Unexplained Difference](/far/accounting-basics/reconciliations-and-rollforwards#investigating-an-unexplained-difference).",
+      "text": "Never book a plug to force agreement. A company may let a small residual be written off, but only after investigation, with approval, and under a set limit. Size is not the only test:\n\n| Question | Why it matters |\n|---|---|\n| Does it involve cash? | An unexplained cash difference may be a theft |\n| Does it recur or grow? | A process is failing every period |\n| Is it a net of larger differences? | Offsetting errors hide behind a small total |\n\nA \"yes\" points to a control problem to investigate and report. Only the $120 payables difference passes all three.\n\nSee [Investigating an Unexplained Difference](/far/accounting-basics/reconciliations-and-rollforwards#investigating-an-unexplained-difference).",
       "followups": [
         "What clues help trace an unexplained difference?",
         "Is a difference below materiality ever a control finding?",
         "Who should approve writing off a small residual?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-00909.mcq-explain-choices": 1,
-    "MCQ-FAR-00909.mcq-concept": 1,
+    "MCQ-FAR-00909.mcq-explain-choices": 2,
+    "MCQ-FAR-00909.mcq-concept": 2,
     "MCQ-FAR-00909.mcq-remember": 1
   }
 }

@@ -3,32 +3,32 @@
   "hash": "2e3b96c8f5d6",
   "answers": [
     {
-      "id": "MCQ-TCP-00998.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00998.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a year ending September 30. A §444 election lets a partnership use a year other than its required year if the year defers no more than 3 months of income, and the partnership must make a required payment that roughly offsets the benefit of the deferral.\n\n**A year ending September 30.** This is the answer. Calendar-year partners report a partnership year in the calendar year in which it ends. Income Grizzly earns from October through December falls in its next year, which ends the following September, so 3 months of income is deferred. That is the most §444 allows.\n\n**A year ending June 30.** This year defers 6 months of income, July through December, into the partners' next year. The §444 limit is 3 months, so a June year would need a business purpose, such as a natural business year, and Grizzly has none.\n\n**A year ending January 31.** This year ends only a month after the calendar year, so it can look like the smallest change. But deferral is measured forward from the end of the partnership's year: income Grizzly earns from February through December is reported in the partners' next year, 11 months of deferral.\n\n**Any year, if it makes the required payment.** The required payment is a condition of the §444 election, not a price that buys any year. Even with the payment, the year can defer no more than 3 months.\n\n| Year ending | Months deferred | Allowed under §444? |\n|---|---|---|\n| September 30 | 3 | Yes |\n| June 30 | 6 | No |\n| January 31 | 11 | No |",
+      "text": "The answer is a year ending September 30. A §444 election allows a non-required year that defers no more than 3 months of income, with a required payment.\n\n**A year ending September 30.** This is the answer. October through December income falls into Grizzly's next year, ending the following September, a 3-month deferral.\n\n**A year ending June 30.** This defers 6 months, over the §444 limit. It would need a business purpose, which Grizzly lacks.\n\n**A year ending January 31.** It looks close to the calendar year, but February through December income is deferred, 11 months.\n\n**Any year, if it makes the required payment.** The payment is a condition of §444, not a price for any year.",
       "followups": [
         "How does a partnership qualify for a natural business year?",
         "How is the required year found when partners' years differ?",
         "What does the §444 required payment accomplish?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00998.mcq-concept.v2",
+      "id": "MCQ-TCP-00998.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests the limits on a partnership's choice of tax year. The idea: partners report partnership income in their own year in which the partnership's year ends. If a partnership could pick any year, calendar-year partners could push most of a year's income into the next year. So the Code sets a required year, and other years are allowed only in narrow cases.\n\nThe rule:\n\n1. The **required year** is the first that applies of the majority interest year, the principal partners' year, and the year with the least aggregate deferral.\n2. A different year is allowed with a **business purpose**, such as a natural business year, where at least 25% of gross receipts fall in the last 2 months.\n3. Otherwise, a **§444 election** allows a year with no more than 3 months of deferral, and the partnership must make a required payment that roughly offsets the deferral benefit.\n\nGrizzly's partners all use the calendar year, so the calendar year is its required year under the majority interest test. Its receipts are even, so it has no natural business year. That leaves §444. Deferral counts the months from the end of the partnership's year to the end of the partners' year: September 30 leaves 3 months, which qualifies, while June 30 leaves 6 and January 31 leaves 11.\n\nSee [Tax Year](/tcp/entity-tax-compliance/partnerships#tax-year).",
+      "text": "Partners report partnership income in the year in which the partnership's year ends, so a free choice would let them push income into later years. The rules:\n\n1. The **required year** is the first that applies of the majority interest year, the principal partners' year, and the least aggregate deferral year.\n2. A **business purpose** allows another year, such as a natural business year (at least 25% of gross receipts in the last 2 months).\n3. A **§444 election** allows a year with up to 3 months of deferral, with a required payment.\n\nGrizzly's required year is the calendar year, and its receipts are even, so only §444 is left. See [Tax Year](/tcp/entity-tax-compliance/partnerships#tax-year).",
       "followups": [
         "Would a year ending October 31 also qualify?",
         "How does the least aggregate deferral test work?",
         "Which elections belong to the partners rather than the partnership?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-TCP-00998.mcq-explain-choices": 2,
-    "MCQ-TCP-00998.mcq-concept": 2
+    "MCQ-TCP-00998.mcq-explain-choices": 3,
+    "MCQ-TCP-00998.mcq-concept": 3
   }
 }

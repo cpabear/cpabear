@@ -3,33 +3,33 @@
   "hash": "e79f45590b11",
   "answers": [
     {
-      "id": "MCQ-FAR-00318.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00318.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the three-year agreement the lender may cancel only if Bear's current ratio is below 1.5. It is the only one that meets every condition for a financing agreement to demonstrate the ability to refinance.\n\n**A two-year agreement the lender may cancel whenever it judges that Bear's outlook has worsened.** The term is long enough, but the lender can cancel on its own judgment. A judgment about Bear's outlook is not objectively determinable or measurable, so the lender could walk away whenever it chose. Such an agreement does not show that Bear can actually refinance.\n\n**A 10-month agreement the lender may cancel only if Bear misses an interest payment.** The cancellation clause is fine, since a missed payment is objectively determinable. The problem is the term. Signed February 1, Year 3, it expires December 1, Year 3, which is within one year of the December 31, Year 2, balance sheet date. A qualifying agreement must not expire within one year (or the operating cycle, if longer).\n\n**A five-year agreement with a lender that is not expected to be able to fund the loan.** The term is long, but the lender must be expected to be financially capable of honoring the agreement. A promise from a lender that cannot pay does not show that Bear can refinance.\n\n**A three-year agreement the lender may cancel only if Bear's current ratio is below 1.5.** This is the answer. It runs well past December 31, Year 3. The lender can cancel only for a breach that is objectively measurable, a current ratio below 1.5, and Bear has met every provision of its loan agreements. Nothing suggests the lender cannot fund the loan. Bear can report the $400,000 note as noncurrent.",
+      "text": "The answer is the three-year agreement the lender may cancel only if Bear's current ratio is below 1.5. It alone meets every condition.\n\n**A two-year agreement the lender may cancel whenever it judges that Bear's outlook has worsened.** A lender's judgment is not objectively measurable, so it could walk away at will.\n\n**A 10-month agreement the lender may cancel only if Bear misses an interest payment.** It expires December 1, Year 3, within a year of the balance sheet date.\n\n**A five-year agreement with a lender that is not expected to be able to fund the loan.** The lender must be financially capable of honoring it.\n\n**A three-year agreement the lender may cancel only if Bear's current ratio is below 1.5.** This is the answer. It runs long enough, its cancellation trigger is measurable, and Bear has met every loan provision.",
       "followups": [
         "What if Bear had violated a covenant but the lender waived it?",
         "What if the amount available depended on receivables?",
         "Would issuing bonds before March 1 also work?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00318.mcq-concept.v1",
+      "id": "MCQ-FAR-00318.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests when a financing agreement is strong enough to let a short-term obligation be reported as noncurrent.\n\nThe idea: a company that intends to refinance and has not done so yet can show the ability to refinance with a financing agreement, but only with one the lender cannot easily walk away from. A promise that can vanish proves nothing.\n\nThe rule: the agreement must clearly permit refinancing on a long-term basis on terms that are readily determinable, and three conditions must hold:\n\n1. It does not expire within one year of the balance sheet date (or the operating cycle, if longer), and during that period the lender cannot cancel it or call the borrowings except for a violation that is objectively determinable or measurable.\n2. No provision was violated at the balance sheet date or afterward, before the statements are issued, unless the lender waived it.\n3. The lender is expected to be financially capable of honoring it.\n\n| Agreement | Fails |\n|---|---|\n| Two-year, lender cancels on its own judgment | Condition 1: cancellation is subjective |\n| 10-month, cancels only for a missed payment | Condition 1: expires December 1, Year 3 |\n| Five-year, lender cannot fund | Condition 3 |\n| Three-year, cancels only if current ratio below 1.5 | None |\n\nSo the three-year agreement with the current ratio covenant is the answer. See [Refinancing Under a Financing Agreement](/far/liabilities/current-liabilities-and-contingencies#refinancing-under-a-financing-agreement).",
+      "text": "A financing agreement shows ability to refinance only if the lender cannot easily walk away. It must permit long-term refinancing on readily determinable terms, and:\n\n1. It does not expire within one year of the balance sheet date (or the operating cycle, if longer), and in that period the lender cannot cancel or call it except for an objectively determinable or measurable violation.\n2. No provision was violated at the balance sheet date or before issuance, unless waived.\n3. The lender is expected to be financially able to honor it.\n\nSee [Refinancing Under a Financing Agreement](/far/liabilities/current-liabilities-and-contingencies#refinancing-under-a-financing-agreement).",
       "followups": [
         "Why is one year measured from the balance sheet date?",
         "What is an example of an objectively measurable provision?",
         "Can issuing stock demonstrate the ability to refinance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-00318.mcq-explain-choices": 1,
-    "MCQ-FAR-00318.mcq-concept": 1,
+    "MCQ-FAR-00318.mcq-explain-choices": 2,
+    "MCQ-FAR-00318.mcq-concept": 2,
     "MCQ-FAR-00318.mcq-remember": 1
   }
 }

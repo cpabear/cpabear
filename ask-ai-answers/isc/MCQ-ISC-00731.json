@@ -3,33 +3,33 @@
   "hash": "2205a94bfa30",
   "answers": [
     {
-      "id": "MCQ-ISC-00731.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00731.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is operating deviations, since the approver lacked authority. An approval counts only when it comes from someone the control authorizes.\n\n**As neither, since both changes were approved before deployment.** The timing was right, but the person was wrong. Polar's control names the change manager as the approver and provides no other approval path, and the senior developer had no authority to approve changes. An approval from the wrong person is not the approval the control calls for.\n\n**As neither, since neither change caused a problem.** Whether harm occurred is not the test. The question is whether the control operated as designed for these two changes, and it did not. The fact that both changes worked out is there to distract.\n\n**As a design deficiency, since the control has no backup approver.** Approval by the change manager before every deployment would meet CC8.1 if it were performed every time, so the design is suitable. The missing backup explains why these instances failed: it is the cause of the deviations, not a flaw that keeps the control from meeting the criterion.\n\n**As operating deviations, since the approver lacked authority.** This is the answer. A deviation is an instance in which a suitably designed control did not operate as designed, and \"performed by someone without the required authority\" is one of the ways that happens, alongside skipped and late.\n\nThe cause, an absence with no backup assigned, reached every change made while the change manager was away. So the service auditor would examine all changes deployed during the vacation, not just the 2 in its sample, and report the deviations with the number of items tested.",
+      "text": "The answer is operating deviations, since the approver lacked authority. An approval counts only from someone the control authorizes.\n\n**As neither, since both changes were approved before deployment.** The timing was right, but the person was wrong. The control names the change manager and provides no other path.\n\n**As neither, since neither change caused a problem.** Harm is not the test. The question is whether the control operated as designed.\n\n**As a design deficiency, since the control has no backup approver.** Approval by the change manager before every deployment would meet CC8.1. The missing backup is why the deviations happened, not a design flaw.\n\n**As operating deviations, since the approver lacked authority.** This is the answer. Performance by someone without authority is a deviation, like a skipped or late one.",
       "followups": [
         "How would an emergency approval path change the answer?",
         "Why examine every change from the vacation week?",
         "How are these deviations described in the results?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00731.mcq-concept.v1",
+      "id": "MCQ-ISC-00731.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what makes an instance an operating deviation, and in particular the \"wrong person\" case.\n\nThe idea: a control is more than an action; it is an action by someone with the authority to take it. If the right step is done by the wrong person, the protection the control was meant to give, an independent check by someone accountable for production changes, did not happen.\n\nThe rule: an **operating deviation** is an instance in which a suitably designed control did not operate as designed. It may have been skipped, performed late, or performed by someone without the required authority. Each item is compared with the control as described, including any alternative path the control itself provides. Whether harm followed does not matter.\n\nApplied to Polar's change approvals:\n\n| Item | Matches the control as described? | Classification |\n|---|---|---|\n| 23 changes approved in advance by the change manager | Yes | No exception |\n| 2 changes approved in advance by a senior developer with no authority | No: the control names only the change manager and has no other path | Operating deviations |\n\nThe design is not the problem: approval by the change manager before every deployment would meet CC8.1 if done every time. The lack of a backup approver is the cause, and because that cause touched every change made during the vacation, the service auditor treats it as systematic within that window and examines all of those changes.\n\nSo the 2 changes are operating deviations, because the person who approved them lacked authority. See [Operating Effectiveness](/isc/soc-engagements/evaluating-soc-2-controls#operating-effectiveness).",
+      "text": "A control is an action by someone with authority to take it. If the wrong person does it, the intended check did not happen.\n\nAn operating deviation is an instance where a suitably designed control did not operate as designed, including performance by someone without authority. Each item is compared with the control as described, including any alternative it provides. Harm does not matter.\n\nPolar's senior developer had no authority, so both changes are deviations. The cause, an absence with no backup, affected every change in that window, so the service auditor examines all of them.\n\nSee [Operating Effectiveness](/isc/soc-engagements/evaluating-soc-2-controls#operating-effectiveness).",
       "followups": [
         "Is a late approval also an operating deviation?",
         "What if the developer had been named as a backup?",
         "Could these deviations still leave CC8.1 met?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00731.mcq-explain-choices": 1,
-    "MCQ-ISC-00731.mcq-concept": 1,
+    "MCQ-ISC-00731.mcq-explain-choices": 2,
+    "MCQ-ISC-00731.mcq-concept": 2,
     "MCQ-ISC-00731.mcq-remember": 1
   }
 }

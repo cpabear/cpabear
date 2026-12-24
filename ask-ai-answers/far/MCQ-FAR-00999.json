@@ -3,16 +3,16 @@
   "hash": "9e2ca7e480fb",
   "answers": [
     {
-      "id": "MCQ-FAR-00999.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00999.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the notes to the financial statements. A complete set of GAAP financial statements is five statements plus the notes, and the notes are an integral part of the statements, not a supplement to them.\n\n**Management's discussion and analysis.** MD&A is management's narrative about the year's results, liquidity, and outlook. It sits in the annual report beside the statements, but it is not one of the statements or part of their notes.\n\n**The independent auditor's report.** The report gives the auditor's opinion on whether the statements are fairly presented. The auditor writes it, while the financial statements, notes included, are management's. The opinion is about the statements, not part of them.\n\n**The chief executive's letter.** The letter is other information in the annual report, usually a summary of the year and the company's plans in the chief executive's own words. It is not part of the financial statements.\n\n**The notes to the financial statements.** This is the answer. The notes explain the amounts on the face of the statements and give information that appears nowhere else, such as the inventory method Grizzly uses or a heavy dependence on one customer.\n\n| Item | Part of the financial statements? |\n|---|---|\n| The five statements | Yes |\n| Notes | Yes |\n| MD&A | No |\n| Auditor's report | No |\n| Chief executive's letter | No |\n\nThe exchange listing and the unmodified opinion do not change the answer: they describe Grizzly and its audit, not what makes up the statements.",
+      "text": "The answer is the notes to the financial statements. A complete set is five statements plus the notes, and the notes are part of the statements.\n\n**Management's discussion and analysis.** MD&A is management's narrative about results, liquidity, and outlook. It sits beside the statements but is not part of them.\n\n**The independent auditor's report.** It gives the auditor's opinion on the statements. It is not part of the statements, which are management's.\n\n**The chief executive's letter.** It is other information in the annual report, not a financial statement.\n\n**The notes to the financial statements.** This is the answer. They explain the amounts and give information found nowhere else, such as the inventory method.",
       "followups": [
         "What kind of information appears only in the notes?",
         "Can net income and OCI share one continuous statement?",
         "Which statement shows how each equity account changed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00999.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-00999.mcq-explain-choices": 1,
+    "MCQ-FAR-00999.mcq-explain-choices": 2,
     "MCQ-FAR-00999.mcq-concept": 1,
     "MCQ-FAR-00999.mcq-remember": 1
   }

@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00340.mcq-concept.v1",
+      "id": "MCQ-FAR-00340.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how an asset retirement obligation (ARO) is recognized and how its cost reaches the income statement.\n\nIn plain English: Kodiak must dismantle the facility in 10 years. That duty exists the day the facility goes into service, so Kodiak records it then, at what it is worth today: the present value of the future cost. The same amount is added to the facility, so the retirement cost is spread over the years the facility is used.\n\nThe rules (ASC 410-20):\n\n- **Initial recognition.** Measure the ARO at fair value, the present value of the estimated cost at the credit-adjusted risk-free rate. Add the same amount to the asset as the asset retirement cost (ARC).\n- **Each year after.** The liability grows by **accretion expense** (the discount unwinding), and the ARC is **depreciated** over the asset's useful life.\n\n```journal\nJan 1, Year 1\nDr. Facility (asset retirement cost)[a] 370,554\nCr. Asset retirement obligation[l] 370,554\n```\n\n```journal\nDec 31, Year 1\nDr. Accretion expense[x] 29,644\nCr. Asset retirement obligation[l] 29,644\n```\n\n```journal\nDec 31, Year 1\nDr. Depreciation expense[x] 37,055\nCr. Accumulated depreciation (facility)[ca] 37,055\n```\n\nYear 1 expense for the ARO is $29,644 + $37,055 = $66,699. Over 10 years, accretion ($429,446) and depreciation of the ARC ($370,554) add up to the $800,000 dismantling cost. See [Asset Retirement Obligations (ASC 410-20)](/far/liabilities/current-liabilities-and-contingencies#asset-retirement-obligations-asc-410-20).",
+      "text": "The duty to dismantle exists when the facility goes into service. So Kodiak records it then, at present value (ASC 410-20):\n\n- **At recognition:** measure the asset retirement obligation at the present value of the cost, using the credit-adjusted risk-free rate. Add the same amount to the facility as the asset retirement cost.\n- **Each year:** the liability grows by **accretion expense**, and the asset retirement cost is **depreciated** over the useful life.\n\nThe facility's own $4,000,000 cost is a separate matter.\n\nSee [Asset Retirement Obligations (ASC 410-20)](/far/liabilities/current-liabilities-and-contingencies#asset-retirement-obligations-asc-410-20).",
       "followups": [
         "What if Kodiak's estimate of the cost rises later?",
         "What if the timing of dismantling were uncertain?",
         "What entry settles the ARO in Year 10?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00340.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00340.mcq-explain-choices": 1,
-    "MCQ-FAR-00340.mcq-concept": 1,
+    "MCQ-FAR-00340.mcq-concept": 2,
     "MCQ-FAR-00340.mcq-steps": 1
   }
 }

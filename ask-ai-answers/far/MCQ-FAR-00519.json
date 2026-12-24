@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00519.mcq-concept.v1",
+      "id": "MCQ-FAR-00519.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "When a contract is satisfied over time, revenue follows **progress** toward completion. The cost-to-cost input method measures progress as costs incurred to date over total estimated costs. Two rules drive this question.\n\nFirst, progress is **cumulative**, using the **latest estimate** of total costs at each year-end. Revenue for the year is cumulative revenue to date less the revenue recognized in earlier years.\n\nSecond, a revised cost estimate is a **change in estimate**. Its whole effect falls in the current year through this cumulative catch-up, and earlier years are not restated.\n\n| | Year 1 | Year 2 |\n|---|---:|---:|\n| Costs incurred to date | $800,000 | $1,560,000 |\n| Estimated total costs | $2,000,000 | $2,400,000 |\n| Percentage complete | 40% | 65% |\n| Cumulative revenue | $1,200,000 | $1,950,000 |\n| Revenue for the year | $1,200,000 | $750,000 |\n\nEach year's estimated total costs are costs to date plus estimated costs to complete: $800,000 + $1,200,000 in Year 1 and $1,560,000 + $840,000 in Year 2. The higher estimate lowers the progress on all the work done, so Year 2 absorbs the catch-up and recognizes $750,000. Billings do not enter the computation; they only determine the contract asset or contract liability. See [Satisfaction Over Time](/far/special-topics-and-transactions/revenue-recognition#satisfaction-over-time).",
+      "text": "Under the cost-to-cost method, progress is costs to date ÷ total estimated costs.\n\n- Progress is **cumulative**, using the **latest estimate**.\n- Year's revenue = cumulative revenue - revenue already recognized.\n- A changed estimate is a **change in estimate**: its effect falls in the current year, with no restatement.\n\nBillings do not affect revenue. They only decide the contract asset or liability.\n\nSee [Satisfaction Over Time](/far/special-topics-and-transactions/revenue-recognition#satisfaction-over-time).",
       "followups": [
         "What is cumulative gross profit at the end of Year 2?",
         "How would an output method measure progress instead?",
         "What if the estimated costs exceeded the contract price?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00519.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00519.mcq-explain-choices": 1,
-    "MCQ-FAR-00519.mcq-concept": 1,
+    "MCQ-FAR-00519.mcq-concept": 2,
     "MCQ-FAR-00519.mcq-steps": 1
   }
 }

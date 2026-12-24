@@ -3,33 +3,33 @@
   "hash": "c76e2aa81a0f",
   "answers": [
     {
-      "id": "MCQ-AUD-00350.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00350.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is an employee number was keyed wrong. Of the three batch totals, only the sum of employee numbers differs: 186,429 - 186,402 = 27. The count and the hours agree, so the error is in an employee number and nowhere else.\n\n**A time card was left out.** A missing time card would reduce the count from 40 to 39 and, almost certainly, reduce the total hours. Both agree after entry, so nothing was left out.\n\n**A time card was entered twice.** A duplicate would raise the count to 41 and add that card's hours to the total. Again, both agree.\n\n**An employee number was keyed wrong.** This is the answer. The sum of employee numbers is a hash total: a total of a field that means nothing in itself, computed only to show that the identifying data was entered exactly. It is the only total that moved, and it is 27 higher than it should be. A difference divisible by 9, like 27 = 9 × 3, often points to transposed digits. For example, employee 1047 keyed as 1074 adds 1,074 - 1,047 = 27.\n\n**The hours on a time card were keyed wrong.** A keying error in hours would change total hours, which agree at 1,620 before and after entry.\n\nThe error matters even though no amount changed. Left uncorrected, one employee's hours would be paid to another employee.",
+      "text": "The answer is an employee number was keyed wrong. Only the sum of employee numbers differs: 186,429 - 186,402 = 27.\n\n**A time card was left out.** A missing card would lower the count below 40 and change total hours. Both agree.\n\n**A time card was entered twice.** A duplicate would raise the count and the hours. Both agree.\n\n**An employee number was keyed wrong.** This is the answer. The sum of employee numbers is a hash total, a figure meaningless in itself that checks identifying data. A difference divisible by 9, like 27, often signals transposed digits.\n\n**The hours on a time card were keyed wrong.** That would change total hours, which agree at 1,620.",
       "followups": [
         "Why does a difference divisible by 9 suggest transposition?",
         "Which input control would stop the wrong number at entry?",
         "Is a batch total an input or processing control?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00350.mcq-concept.v1",
+      "id": "MCQ-AUD-00350.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests batch totals, an input control. When transactions are entered in a batch, someone computes totals before entry, the system computes the same totals after entry, and any difference shows that something changed on the way in.\n\nThere are three kinds, and each protects a different part of the data:\n\n| Batch total | What it sums | A difference means |\n|---|---|---|\n| Record count | The number of documents | A document was left out or entered twice |\n| Dollar or quantity total | A meaningful amount, such as hours | An amount was keyed wrong, or a document was lost or duplicated |\n| Hash total | A field with no meaning of its own, such as employee numbers | An identifier was keyed wrong |\n\nA hash total is the odd one. Adding up employee numbers produces a figure that means nothing, but that is the point: it exists only to show that the identifying data was entered exactly. Without it, a clerk could key every hour correctly and still credit the hours to the wrong person, and the count and hours totals would agree.\n\nThat is Polar's situation. The count agrees at 40 and the hours at 1,620, but the hash total is 186,429 - 186,402 = 27 too high. So an employee number was keyed wrong, most likely by transposing digits, since a difference divisible by 9 often points to a swap. See [Application Controls](/aud/internal-control/information-technology-controls#application-controls).",
+      "text": "Batch totals are computed before and after entry. A difference shows something changed on the way in.\n\n| Batch total | What it sums | A difference means |\n|---|---|---|\n| Record count | The number of documents | A document was left out or entered twice |\n| Dollar or quantity total | A meaningful amount, such as hours | An amount was keyed wrong, or a document was lost or duplicated |\n| Hash total | A field with no meaning of its own, such as employee numbers | An identifier was keyed wrong |\n\nA hash total matters because hours can all be keyed correctly yet credited to the wrong employee. Polar's count and hours agree but the hash total differs, so an employee number is wrong. See [Application Controls](/aud/internal-control/information-technology-controls#application-controls).",
       "followups": [
         "What other input controls work alongside batch totals?",
         "How do run-to-run totals differ from batch totals?",
         "How do output controls use totals?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00350.mcq-explain-choices": 1,
-    "MCQ-AUD-00350.mcq-concept": 1,
+    "MCQ-AUD-00350.mcq-explain-choices": 2,
+    "MCQ-AUD-00350.mcq-concept": 2,
     "MCQ-AUD-00350.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "c11b84be4178",
   "answers": [
     {
-      "id": "MCQ-AUD-00036.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00036.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to test the report's completeness and accuracy before using it as evidence. Professional skepticism includes a critical assessment of audit evidence, and that applies to a report from a system just as much as to an explanation from a person.\n\n**Use the report as given.** This is automation bias: over-relying on output from a system. An ERP report can look precise and still be incomplete, built on the wrong data, or age items incorrectly. That a system rather than a person produced it says nothing about whether it is reliable.\n\n**Obtain the controller's written representation.** A representation is a form of inquiry. Putting the controller's assurance in writing does not show that the report includes every item or ages each one correctly. The controller's remark that the report has worked for years is the same kind of assurance, and it is in the stem to tempt you to accept the report on faith.\n\n**Test the report's completeness and accuracy.** This is the answer. The skeptical question is \"How do I know this is complete and accurate?\" The auditor answers it with evidence, for example by agreeing the report's total to the general ledger and testing how it ages a sample of items, and only then relies on the report to test inventory valuation.\n\n**Refuse to use any report from Bear's systems.** This overstates skepticism. A skeptical auditor does not assume management is dishonest or that client information is worthless. Skepticism calls for evidence that the report is reliable, not for rejecting everything the client produces.",
+      "text": "The answer is to test the report's completeness and accuracy before using it as evidence. Skepticism means critically assessing evidence, including system reports.\n\n**Use the report as given.** This is automation bias. A system report can look precise and still be incomplete, use wrong data, or age items incorrectly.\n\n**Obtain the controller's written representation.** This is still inquiry. It does not show the report is complete or correctly aged.\n\n**Test the report's completeness and accuracy.** This is the answer. For example, agree its total to the general ledger and test the aging of a sample of items.\n\n**Refuse to use any report from Bear's systems.** This goes too far. Skepticism calls for evidence of reliability, not rejection.",
       "followups": [
         "Does the same testing apply to AI-generated analyses?",
         "What other biases affect how auditors use system output?",
         "How would I test the report's aging logic?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00036.mcq-concept.v1",
+      "id": "MCQ-AUD-00036.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what professional skepticism looks like when the evidence comes from a system rather than a person.\n\nProfessional skepticism is an attitude that includes a questioning mind, alertness to conditions that may indicate misstatement due to error or fraud, and a critical assessment of audit evidence. A skeptical auditor assumes neither that management is dishonest nor that it is unquestionably honest, and lets the evidence decide.\n\nThe chapter stresses that the attitude does not change with the source. Reports from the client's ERP system, schedules from data analytics, and analyses generated using artificial intelligence can look precise and still be incomplete, built on the wrong data, or simply wrong. The 2027 blueprint asks candidates to consider the relevance, reliability, and authenticity of information used as evidence, including information generated using technologies such as AI. Either way, the question is the same: how do I know this is complete and accurate?\n\nThe choices sit on a scale:\n\n| Response | Where it falls |\n|---|---|\n| Use the report because a system produced it, or because the controller vouches for it | Too little skepticism |\n| Test the report before relying on it | A neutral, questioning mind |\n| Refuse every report from Bear's systems | Too much skepticism |\n\nBear's aging report will drive the auditor's conclusion on inventory valuation, so if it leaves out items or ages them wrongly, that conclusion fails with it. Testing the report, such as agreeing its total to the general ledger and checking the aging on a sample of items, is the answer. See [Professional Skepticism](/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#professional-skepticism).",
+      "text": "**Professional skepticism** is a questioning mind, alertness to conditions that may indicate misstatement from error or fraud, and a critical assessment of audit evidence. It assumes neither that management is dishonest nor that it is unquestionably honest.\n\nIt applies to system reports, data analytics schedules, and AI analyses too. They can look precise and still be incomplete, built on wrong data, or wrong. So ask: how do I know this is complete and accurate?\n\nIf Bear's aging report leaves out or misages items, the valuation conclusion fails with it. So test it first. See [Professional Skepticism](/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#professional-skepticism).",
       "followups": [
         "What does automation bias look like in an audit?",
         "Why isn't the controller's long experience with the report enough?",
         "When does skepticism start in the audit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00036.mcq-explain-choices": 1,
-    "MCQ-AUD-00036.mcq-concept": 1,
+    "MCQ-AUD-00036.mcq-explain-choices": 2,
+    "MCQ-AUD-00036.mcq-concept": 2,
     "MCQ-AUD-00036.mcq-remember": 1
   }
 }

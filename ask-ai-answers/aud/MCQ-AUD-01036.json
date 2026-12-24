@@ -3,33 +3,33 @@
   "hash": "14a716a37a0e",
   "answers": [
     {
-      "id": "MCQ-AUD-01036.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01036.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is relationships with Polar that may bear on the firm's independence. Under PCAOB standards, communications with the audit committee may be oral or written unless a rule requires writing, and PCAOB Rule 3526 requires the firm to describe these relationships in writing.\n\n**Relationships with Polar that may bear on the firm's independence.** This is the answer. Rule 3526 requires the firm, before accepting an initial engagement and at least annually after that, to describe in writing all relationships that may reasonably be thought to bear on independence, discuss them with the audit committee, and document the discussion. In the annual communication, the firm also affirms its independence in writing.\n\n**Polar's critical accounting estimates and the auditor's conclusions.** This is an AS 1301 communication, required for issuers, but AS 1301 lets it be oral or written, as long as an oral communication is documented.\n\n**A disagreement with management over the scope of the audit.** Disagreements with management must be communicated before the report is issued, but no rule requires them in writing. An oral communication, documented, is acceptable.\n\n**Matters on which the team consulted outside the engagement team.** Difficult or contentious matters on which the auditor consulted are AS 1301 communications too, and they may also be oral or written.\n\nAll four matters must be communicated to Polar's committee before the auditor's report is issued; only the independence relationships must be in writing.",
+      "text": "The answer is relationships with Polar that may bear on the firm's independence. Under PCAOB standards, audit committee communications may be oral or written unless a rule requires writing. Rule 3526 requires writing for these relationships.\n\n**Relationships with Polar that may bear on the firm's independence.** This is the answer. The firm describes them in writing before a first engagement and at least annually after, discusses them with the committee, and documents the discussion.\n\n**Polar's critical accounting estimates and the auditor's conclusions.** AS 1301 requires this communication but allows it to be oral, if documented.\n\n**A disagreement with management over the scope of the audit.** It must be communicated before the report is issued, but no rule requires writing.\n\n**Matters on which the team consulted outside the engagement team.** AS 1301 also lets this be oral or written.",
       "followups": [
         "What does the annual independence affirmation have to say?",
         "How does the auditor document an oral communication?",
         "Do nonissuer auditors have to put disagreements in writing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01036.mcq-concept.v1",
+      "id": "MCQ-AUD-01036.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the form of an issuer auditor's communications with the audit committee.\n\nThe idea: PCAOB standards care that the audit committee hears certain matters, and hears them in time, more than how they are delivered. So the default is flexible, and writing is required only where a specific rule calls for it.\n\nThe rule: under PCAOB standards, communications with the audit committee may be oral or written unless a rule requires writing, and they must be made before the auditor's report is issued. Oral communications are documented. Rule 3526 is such a rule for independence.\n\n| Matter | Source | Form |\n|---|---|---|\n| Relationships that may bear on independence | Rule 3526 | Written description and a discussion; annual written affirmation of independence |\n| Critical accounting estimates | AS 1301 | Oral or written |\n| Disagreements with management | AS 1301 | Oral or written |\n| Matters consulted on outside the engagement team | AS 1301 | Oral or written |\n\nThe engagement partner at Polar wants to put in writing only what is required. Among these four matters, that is the independence relationships under Rule 3526. The other three may be oral, documented, as long as all four reach the committee before the report is issued. See [Form and Timing](/aud/completing-the-audit-and-reporting/communications-with-audit-committees#form-and-timing).",
+      "text": "PCAOB standards care that the audit committee hears certain matters in time, more than how it hears them. So communications may be oral or written unless a rule requires writing. They must be made before the auditor's report is issued, and oral ones are documented. Rule 3526 is a rule that requires writing, for independence.\n\n| Matter | Source | Form |\n|---|---|---|\n| Relationships that may bear on independence | Rule 3526 | Written description and a discussion; annual written affirmation of independence |\n| Critical accounting estimates | AS 1301 | Oral or written |\n| Disagreements with management | AS 1301 | Oral or written |\n| Matters consulted on outside the engagement team | AS 1301 | Oral or written |\n\nSo only the independence relationships must be in writing. See [Form and Timing](/aud/completing-the-audit-and-reporting/communications-with-audit-committees#form-and-timing).",
       "followups": [
         "When must the independence communication first be made?",
         "How do nonissuer rules on form differ?",
         "Who pre-approves the firm's non-audit services?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01036.mcq-explain-choices": 1,
-    "MCQ-AUD-01036.mcq-concept": 1,
+    "MCQ-AUD-01036.mcq-explain-choices": 2,
+    "MCQ-AUD-01036.mcq-concept": 2,
     "MCQ-AUD-01036.mcq-remember": 1
   }
 }

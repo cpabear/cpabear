@@ -6,9 +6,9 @@
       "hash": "54fc5002f4eb",
       "answers": [
         {
-          "id": "bar-deriving-government-wide-financial-statements.four-conversion-groups.card-plain.v1",
+          "id": "bar-deriving-government-wide-financial-statements.four-conversion-groups.card-plain.v2",
           "preset": "card-plain",
-          "text": "Governmental funds work like a checking account. They follow money coming in and going out soon, and say nothing about the building you own, the mortgage you owe, or the vacation pay you have promised.\n\nTo show the government's whole financial life, you put those missing pieces back. The first group adds the things it owns, the second adds what it borrowed, and the third adds earnings not yet collected and promises not yet paid.\n\nThe fourth is different. An internal service fund, such as a city garage, keeps full accrual books already, but it works for the city's own departments, so it joins governmental activities instead of standing with the utilities.",
+          "text": "Governmental funds track cash-like money in and out, not the buildings owned, the debt owed, or promised vacation pay. The first three groups add what is owned, what was borrowed, and unrecorded earnings and promises. Internal service funds, such as a city garage, already use full accrual, but join governmental activities because they serve city departments.",
           "followups": [
             "Do proprietary funds need any conversion?",
             "Which liabilities go in the third group?",
@@ -18,9 +18,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-deriving-government-wide-financial-statements.four-conversion-groups.card-example.v1",
+          "id": "bar-deriving-government-wide-financial-statements.four-conversion-groups.card-example.v2",
           "preset": "card-example",
-          "text": "On January 1, Cub City borrows $600,000 on a long-term note to buy a fire engine that will last 10 years. Interest of 5% is due each January 1.\n\nIn the capital projects fund, the $600,000 of proceeds and the $600,000 expenditure cancel, so fund balance does not change. The conversion at December 31 brings in what the fund leaves out:\n\n- **Capital assets:** an engine of $600,000, less $600,000 ÷ 10 = $60,000 of depreciation.\n- **Long-term debt:** a $600,000 note, plus 5% × $600,000 = $30,000 of accrued interest.\n\nGovernmental activities therefore end the year $60,000 + $30,000 = **$90,000 lower** in net position, though the fund shows no change at all.",
+          "text": "On January 1, Cub City borrows $600,000 on a note to buy a fire engine with a 10-year life. Interest of 5% is due each January 1. The fund shows no change: proceeds and expenditure cancel. At December 31, the conversion adds:\n\n- **Capital asset:** $600,000, less $60,000 depreciation.\n- **Debt:** the $600,000 note, plus $30,000 accrued interest.\n\nNet position is therefore $60,000 + $30,000 = **$90,000 lower**.",
           "followups": [
             "What happens next year when the interest is paid?",
             "Where does the depreciation appear in the statement of activities?",
@@ -30,9 +30,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-deriving-government-wide-financial-statements.four-conversion-groups.card-matters.v1",
+          "id": "bar-deriving-government-wide-financial-statements.four-conversion-groups.card-matters.v2",
           "preset": "card-matters",
-          "text": "A city council that reads only the fund statements sees whether there is money to spend this year. It cannot see that the roads are wearing out, that bonds fall due for the next twenty years, or that pension promises have outrun the money set aside for them.\n\nSkip one group and the picture tilts in a known direction. Without the debt and the pension liabilities, the city looks far richer than it is. Without the capital assets, it can look bankrupt. Residents deciding on a tax levy, and investors deciding on a bond, need all four before they can judge whether today's taxpayers are paying their own way.",
+          "text": "Fund statements show only whether there is money to spend this year, not worn-out roads or long-term debts and pensions. Leave out the debts and the city looks too rich. Leave out the capital assets and it can look bankrupt. Voters and bond investors need the whole picture to judge the city.",
           "followups": [
             "Which reconciliations does GASB require?",
             "Where are the reconciliations presented?",
@@ -43,9 +43,9 @@
         }
       ],
       "versions": {
-        "bar-deriving-government-wide-financial-statements.four-conversion-groups.card-plain": 1,
-        "bar-deriving-government-wide-financial-statements.four-conversion-groups.card-example": 1,
-        "bar-deriving-government-wide-financial-statements.four-conversion-groups.card-matters": 1
+        "bar-deriving-government-wide-financial-statements.four-conversion-groups.card-plain": 2,
+        "bar-deriving-government-wide-financial-statements.four-conversion-groups.card-example": 2,
+        "bar-deriving-government-wide-financial-statements.four-conversion-groups.card-matters": 2
       }
     },
     {
@@ -65,9 +65,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-deriving-government-wide-financial-statements.sale-of-capital-asset.card-steps.v1",
+          "id": "bar-deriving-government-wide-financial-statements.sale-of-capital-asset.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Record what the fund sees.** The General Fund has no equipment on its balance sheet, so all of the cash is an other financing source: $30,000.\n2. **Find the book value for the government-wide statements.** $100,000 - $80,000 = $20,000.\n3. **Compute the gain.** $30,000 - $20,000 = **$10,000**, reported in the statement of activities.\n4. **Reconcile the two.** Fund balances rose by $30,000 and net position by $10,000, so subtract $30,000 - $10,000 = **$20,000**.\n\nThe usual slip is to subtract the $10,000 gain. That would leave $20,000 of the sale in net position. The amount to take out is the book value, because that is the part of the cash that only replaced an asset.",
+          "text": "1. **Fund view:** the General Fund carries no equipment, so the $30,000 cash is an other financing source.\n2. **Book value:** $100,000 - $80,000 = $20,000.\n3. **Gain:** $30,000 - $20,000 = **$10,000** in the statement of activities.\n4. **Reconcile:** fund balances rose $30,000 but net position only $10,000, so subtract **$20,000**.\n\nSubtract the book value, not the gain.",
           "followups": [
             "What would the worksheet entry look like?",
             "How does a loss change the reconciling item?",
@@ -77,9 +77,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-deriving-government-wide-financial-statements.sale-of-capital-asset.card-matters.v1",
+          "id": "bar-deriving-government-wide-financial-statements.sale-of-capital-asset.card-matters.v2",
           "preset": "card-matters",
-          "text": "Selling old equipment can make a tight budget year look comfortable. The General Fund gets a one-time $30,000 that raises fund balance, and a council member may take it for a sign that taxes are covering costs.\n\nThe government-wide figure tells the fuller story: the government gave up a $20,000 asset to get that cash. If the full $30,000 were carried into the statement of activities, the government would report being $20,000 richer than it is, and a city that sold its trucks to pay its bills would seem to be improving. The other financing source label is a warning too, since it keeps the money out of revenues.",
+          "text": "A one-time $30,000 sale can make a tight budget year look comfortable in the General Fund. The government-wide statements show that only $10,000 is gain, because a $20,000 asset was given up. Without that, a city selling trucks to pay bills would look as if it were improving.",
           "followups": [
             "What other items are other financing sources?",
             "What happens when an asset is retired without proceeds?",
@@ -91,8 +91,8 @@
       ],
       "versions": {
         "bar-deriving-government-wide-financial-statements.sale-of-capital-asset.card-plain": 1,
-        "bar-deriving-government-wide-financial-statements.sale-of-capital-asset.card-steps": 1,
-        "bar-deriving-government-wide-financial-statements.sale-of-capital-asset.card-matters": 1
+        "bar-deriving-government-wide-financial-statements.sale-of-capital-asset.card-steps": 2,
+        "bar-deriving-government-wide-financial-statements.sale-of-capital-asset.card-matters": 2
       }
     },
     {
@@ -100,9 +100,9 @@
       "hash": "7f758931d2f5",
       "answers": [
         {
-          "id": "bar-deriving-government-wide-financial-statements.add-or-subtract-balances.card-plain.v1",
+          "id": "bar-deriving-government-wide-financial-statements.add-or-subtract-balances.card-plain.v2",
           "preset": "card-plain",
-          "text": "Start with what the funds say the government has available, then ask what they left out. If something good is missing, such as a courthouse, the starting figure is too low, so add it. If something owed is missing, such as bonds, the starting figure is too high, so subtract it.\n\nProperty taxes earned but not yet collectible are the odd one. The funds do show the receivable, but they park an equal deferred inflow beside it, so it adds nothing to fund balance. The fuller statements count it as earned, so it goes back in.\n\nYou never have to memorize a sign. Ask only whether the missing item makes the government better or worse off.",
+          "text": "Start with fund balances, then ask what the funds left out. Something owned that is missing, such as a courthouse, gets added. Something owed that is missing, such as bonds, gets subtracted. Unavailable property taxes are added too: the funds defer them, but the government-wide statements count them as earned.",
           "followups": [
             "Are taxes collected in advance added too?",
             "What about a bond premium?",
@@ -137,7 +137,7 @@
         }
       ],
       "versions": {
-        "bar-deriving-government-wide-financial-statements.add-or-subtract-balances.card-plain": 1,
+        "bar-deriving-government-wide-financial-statements.add-or-subtract-balances.card-plain": 2,
         "bar-deriving-government-wide-financial-statements.add-or-subtract-balances.card-example": 1,
         "bar-deriving-government-wide-financial-statements.add-or-subtract-balances.card-matters": 1
       }
@@ -194,9 +194,9 @@
       "hash": "1b4433a4c437",
       "answers": [
         {
-          "id": "bar-deriving-government-wide-financial-statements.change-in-net-position-computation.card-plain.v1",
+          "id": "bar-deriving-government-wide-financial-statements.change-in-net-position-computation.card-plain.v2",
           "preset": "card-plain",
-          "text": "Fund balances rose by $400,000, but the funds treat some events very differently from an ordinary business. They count borrowing as good news, because cash comes in, and buying a building as bad news, because cash goes out. They never mention the building wearing out.\n\nTo see whether the government got better off, undo those views. Buying a building only swapped cash for an asset, so give it back. Paying off debt made it no poorer, so give that back too. Borrowing made it no richer, so take it out. Then charge for the wear.\n\nHalf of the apparent improvement disappears, mainly because it was borrowed money.",
+          "text": "Funds treat borrowing as money coming in and buying a building as money going out, and they ignore wear. To see whether the government is better off, add back the building and the debt repaid, since neither made it poorer. Remove the borrowing and subtract depreciation. The $400,000 increase becomes $200,000.",
           "followups": [
             "What if no bonds had been issued this year?",
             "Why is principal paid not an expense?",
@@ -231,7 +231,7 @@
         }
       ],
       "versions": {
-        "bar-deriving-government-wide-financial-statements.change-in-net-position-computation.card-plain": 1,
+        "bar-deriving-government-wide-financial-statements.change-in-net-position-computation.card-plain": 2,
         "bar-deriving-government-wide-financial-statements.change-in-net-position-computation.card-steps": 1,
         "bar-deriving-government-wide-financial-statements.change-in-net-position-computation.card-matters": 1
       }
@@ -429,9 +429,9 @@
       "hash": "90dba5b58a24",
       "answers": [
         {
-          "id": "bar-deriving-government-wide-financial-statements.internal-service-fund-adjustments.card-plain.v1",
+          "id": "bar-deriving-government-wide-financial-statements.internal-service-fund-adjustments.card-plain.v2",
           "preset": "card-plain",
-          "text": "A city garage that repairs police cars is a bit like a family member who charges the household for cooking dinner. Money moves between pockets, but the family as a whole spent only what the groceries cost.\n\nSo for the family's own report, you do three things. Bring the garage in with everyone else, since it serves the household. Drop the charges between family members, because counting both the charge and the groceries would count dinner twice. Then, if the garage charged more than its costs, hand the extra back to the departments that paid it.\n\nWhat is left is what the repairs truly cost, charged to the departments that used them.",
+          "text": "A city garage that repairs police cars moves money within the same government. So for the government-wide view, bring the garage in with governmental activities, remove the internal bills so the cost is not counted twice, and give any profit or loss back to the departments that paid. What remains is the true cost of the repairs.",
           "followups": [
             "Where is the fund reported in the fund statements?",
             "What if the garage mainly serves an enterprise fund?",
@@ -466,7 +466,7 @@
         }
       ],
       "versions": {
-        "bar-deriving-government-wide-financial-statements.internal-service-fund-adjustments.card-plain": 1,
+        "bar-deriving-government-wide-financial-statements.internal-service-fund-adjustments.card-plain": 2,
         "bar-deriving-government-wide-financial-statements.internal-service-fund-adjustments.card-example": 1,
         "bar-deriving-government-wide-financial-statements.internal-service-fund-adjustments.card-matters": 1
       }

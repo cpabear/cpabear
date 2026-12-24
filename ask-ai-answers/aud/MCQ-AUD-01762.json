@@ -3,32 +3,32 @@
   "hash": "963306849ec9",
   "answers": [
     {
-      "id": "MCQ-AUD-01762.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01762.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to identify significant accounts, disclosures, and relevant assertions. AS 2201's top-down approach runs in a set order, and Honeycomb has finished the first two steps: the financial statement level and entity-level controls.\n\n**Select the process-level controls to test for each relevant assertion.** This is the last step, not the next one. The auditor cannot choose controls until it knows which accounts and assertions matter and where misstatements are likely to arise in them. Jumping here skips two steps.\n\n**Perform walkthroughs to understand the likely sources of misstatement.** Walkthroughs are the fourth step. They follow transactions from initiation through recording, but the auditor walks through the transactions that flow into the significant accounts, and it has not identified those yet. This choice puts the fourth step before the third.\n\n**Test the operating effectiveness of the controls over every account.** The top-down approach exists to avoid this. It narrows testing to the controls that address the risk of misstatement for each relevant assertion of the significant accounts, and it scales the evidence for each control to its risk.\n\n**Identify significant accounts, disclosures, and relevant assertions.** This is the third step and the right next move. Significant accounts and disclosures are those with a reasonable possibility of containing a material misstatement, and for each one the auditor identifies the assertions that matter.\n\n| Step | What the auditor does |\n|---|---|\n| 1 | Begins at the financial statement level, with the overall risks to ICFR |\n| 2 | Evaluates entity-level controls |\n| 3 | Identifies significant accounts and disclosures and their relevant assertions |\n| 4 | Understands the likely sources of misstatement, usually through walkthroughs |\n| 5 | Selects the controls to test and tests their design and operating effectiveness |\n\nPanda's 14 locations do not change the order of the steps.",
+      "text": "The answer is to identify significant accounts, disclosures, and relevant assertions. The first two steps of the top-down approach, the financial statement level and entity-level controls, are done.\n\n**Select the process-level controls to test for each relevant assertion.** This is the last step. It needs the accounts, assertions, and sources of misstatement first.\n\n**Perform walkthroughs to understand the likely sources of misstatement.** Walkthroughs follow identifying the significant accounts, so this skips a step.\n\n**Test the operating effectiveness of the controls over every account.** The approach exists to narrow testing, not test everything.\n\n**Identify significant accounts, disclosures, and relevant assertions.** This is the answer. Significant ones have a reasonable possibility of material misstatement.",
       "followups": [
         "Which controls count as entity-level controls?",
         "How can strong entity-level controls reduce process-level testing?",
         "Can the auditor use internal auditors' work in an ICFR audit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01762.mcq-concept.v2",
+      "id": "MCQ-AUD-01762.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests the order of AS 2201's top-down approach.\n\nThe idea: an auditor cannot test every control, so it starts with the big picture and works down to the controls that matter most. Each step narrows the field for the next one.\n\nThe rule lists five steps:\n\n1. Begin at the financial statement level, with an understanding of the overall risks to ICFR.\n2. Evaluate entity-level controls, such as the control environment, controls over management override, and the period-end financial reporting process. These can change how much testing is needed at the process level.\n3. Identify significant accounts and disclosures, those with a reasonable possibility of containing a material misstatement, and their relevant assertions.\n4. Understand the likely sources of misstatement, usually by performing walkthroughs.\n5. Select the controls that address the risk for each relevant assertion, and test their design and operating effectiveness.\n\nThroughout, the amount of evidence the auditor needs for each control depends on the risk associated with it.\n\nApplied to Panda: Honeycomb has understood the overall risks and evaluated the entity-level controls, so steps 1 and 2 are done, and step 3 comes next. Walkthroughs and the selection of controls both depend on knowing which accounts and assertions are significant, and testing the controls over every account is exactly what the top-down approach avoids.\n\nThe chapter's section [The Top-Down, Risk-Based Approach](/aud/completing-the-audit-and-reporting/reporting-on-internal-control#the-top-down-risk-based-approach) lists the steps and the entity-level controls.",
+      "text": "An auditor cannot test every control, so the AS 2201 approach works from the big picture down, each step narrowing the next:\n\n1. Understand the overall risks to ICFR at the financial statement level.\n2. Evaluate entity-level controls, such as the control environment, management override, and period-end reporting.\n3. Identify significant accounts and disclosures and their relevant assertions.\n4. Understand likely sources of misstatement, usually by walkthroughs.\n5. Select and test controls that address the risk for each relevant assertion.\n\nEvidence needed for each control depends on its risk. Panda is at step 3.\n\nSee [The Top-Down, Risk-Based Approach](/aud/completing-the-audit-and-reporting/reporting-on-internal-control#the-top-down-risk-based-approach).",
       "followups": [
         "What makes an account significant in an ICFR audit?",
         "What does a walkthrough involve?",
         "Why does the period-end financial reporting process matter so much?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01762.mcq-explain-choices": 2,
-    "MCQ-AUD-01762.mcq-concept": 2
+    "MCQ-AUD-01762.mcq-explain-choices": 3,
+    "MCQ-AUD-01762.mcq-concept": 3
   }
 }

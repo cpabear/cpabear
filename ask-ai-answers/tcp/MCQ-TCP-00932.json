@@ -3,32 +3,32 @@
   "hash": "80b4e38cbcf0",
   "answers": [
     {
-      "id": "MCQ-TCP-00932.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00932.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that Sam recognizes no gain, because he owns 125 of the 150 shares afterward. Section 351 covers transfers to an existing corporation, and the control test counts all the stock the transferors own immediately afterward, old shares and new.\n\n**Gain because his new shares are only a third.** The 50 new shares are a third of the 150 outstanding, but the test does not look only at the shares received in the exchange. It counts the 75 shares Sam already owned too, so he holds 125 of 150, about 83%.\n\n**Gain because §351 applies only at formation.** Section 351 applies whenever property is transferred to a corporation for its stock and the transferors have control afterward, whether the corporation is new or has existed for years.\n\n**Defers only if Lee also transfers property.** Bringing in another shareholder as a transferor helps only when the transferor alone falls short of 80%, as in the chapter's example where Dana would own 66.7% by herself. Sam already has control without Lee, so Lee's participation does not matter. Lee's 25 shares do not count, because Lee transfers nothing.\n\n**No gain, 125 of the 150 shares.** This is the answer. Sam's 83% meets the 80% control test and he receives only stock, so none of his $120,000 realized gain ($200,000 - $80,000) is recognized. His new shares take the land's $80,000 basis.",
+      "text": "The answer is that Sam recognizes no gain, because he owns 125 of the 150 shares afterward. Section 351 also covers existing corporations, and the control test counts old and new shares.\n\n**Gain because his new shares are only a third.** The test is not limited to the 50 new shares. Sam's 75 old shares count too, giving him about 83%.\n\n**He recognizes $120,000 of gain, because a transfer is tax-free only when a corporation is formed.** Section 351 applies to any transfer of property for stock if the transferors have control afterward, however old the corporation is.\n\n**Defers only if Lee also transfers property.** Another transferor is needed only when Sam alone falls short of 80%. Sam does not.\n\n**No gain, 125 of the 150 shares.** This is the answer. Sam holds 83% and receives only stock, so the $120,000 gain ($200,000 - $80,000) is deferred. The new shares take an $80,000 basis.",
       "followups": [
         "What if Sam owned only 50 shares before the exchange?",
         "How much property must Lee contribute to count?",
         "What if Sam also received $20,000 of cash?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00932.mcq-concept.v2",
+      "id": "MCQ-TCP-00932.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests §351 for a transfer to a corporation that already exists. The idea is the same as at formation: a shareholder who moves property into a corporation he controls is changing the form of his investment, not cashing out, so the gain is deferred.\n\nThe rule: no gain or loss is recognized when one or more persons transfer property to a corporation solely for its stock and the transferors own at least 80% of the voting power and 80% of each other class immediately afterward. In an existing corporation, the count includes the shares the transferors owned before the exchange, not only the new ones. Shares held by shareholders who transfer nothing do not count. If the transferor alone falls short, other shareholders can join by transferring property in the same transaction, as long as their property is not of relatively small value compared with the stock they already own.\n\nApplied to Sam: before the exchange he owns 75 of 100 shares. He receives 50 new shares, so afterward he owns 125 of 150, or 83%. That is control by himself, so §351 applies, and his $120,000 realized gain is deferred. Lee's shares are left out of the count, but Sam does not need them.\n\nThe chapter works through this rule in [Transfers to an Existing Corporation](/tcp/entity-tax-compliance/c-corporations#transfers-to-an-existing-corporation).",
+      "text": "No gain or loss is recognized when people transfer property to a corporation solely for stock and the transferors control it immediately afterward. Control means at least 80% of the voting power and 80% of each other class of stock.\n\nThis works for an existing corporation too. A transferor's old shares count along with the new ones. Shares of people who transfer nothing do not count.\n\nSam goes from 75 of 100 shares to 125 of 150, so Sam has control without Lee. See [Transfers to an Existing Corporation](/tcp/entity-tax-compliance/c-corporations#transfers-to-an-existing-corporation).",
       "followups": [
         "What if Sam's exchange left him with 75%?",
         "What counts as property of relatively small value?",
         "What basis does Sam take in his new shares?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-TCP-00932.mcq-explain-choices": 2,
-    "MCQ-TCP-00932.mcq-concept": 2
+    "MCQ-TCP-00932.mcq-explain-choices": 3,
+    "MCQ-TCP-00932.mcq-concept": 3
   }
 }

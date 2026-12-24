@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00939.mcq-concept.v1",
+      "id": "MCQ-BAR-00939.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what the **basic financial statements** include, and what sits around them in the annual comprehensive financial report.\n\nThe idea: the basic statements are the core that the auditor's opinion covers. GASB requires more information than that, but it places some of it outside the core, where it receives less audit work. The notes are inside the core: they explain the totals, so GASB treats them as part of the statements.\n\n| Item | Category |\n|---|---|\n| Government-wide statements, fund statements, and notes | Basic financial statements |\n| MD&A, before the basic statements | RSI |\n| Budgetary comparison, pension and OPEB, and modified approach schedules, after the notes | RSI |\n| Combining statements for nonmajor funds, after the RSI | Supplementary information |\n\nThe rule: the basic financial statements are the government-wide statements, the fund financial statements, and the notes. RSI is required by GASB but sits outside them and receives only limited audit procedures. Under GASB 103, budgetary comparisons are always RSI.\n\nApplied here: of the four items, only the pension note is part of the basic statements. The schedule of changes in the net pension liability covers the same plan but is RSI. See [Where the Notes Fit](/bar/governmental-financial-statements/notes-to-financial-statements#where-the-notes-fit).",
+      "text": "The basic financial statements are the government-wide statements, fund statements, and notes. The auditor's opinion covers them. Other information sits outside, with less audit work.\n\n| Item | Category |\n|---|---|\n| Statements and notes | Basic financial statements |\n| MD&A, budgetary comparisons, pension and OPEB schedules, modified approach schedules | RSI |\n| Combining statements for nonmajor funds | Supplementary information |\n\nSo placement decides, not topic: the pension note is basic, but the pension schedule is RSI.\n\nSee [Where the Notes Fit](/bar/governmental-financial-statements/notes-to-financial-statements#where-the-notes-fit).",
       "followups": [
         "What order do the notes usually follow?",
         "What's the difference between RSI and supplementary information?",
         "Where do the modified approach schedules go?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00939.mcq-explain-choices": 1,
-    "MCQ-BAR-00939.mcq-concept": 1,
+    "MCQ-BAR-00939.mcq-concept": 2,
     "MCQ-BAR-00939.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "f44c11125ba8",
   "answers": [
     {
-      "id": "MCQ-ISC-00482.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00482.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is keeping work data in a managed container that Bear can wipe alone. Containerization lets Bear erase its own data from a lost or departing employee's phone while leaving personal messages and photos untouched, which answers both Bear's concern and the employees'.\n\n**Requiring a six-digit passcode and encryption on every phone.** A passcode and encryption protect data on a lost phone, and they are sound BYOD requirements. But they give Bear no way to erase its data, and they do nothing for an employee who leaves with the phone and the passcode.\n\n**Erasing the entire phone whenever it is lost or its owner leaves.** A full wipe protects Bear's data, so it meets Bear's concern. But it destroys the employee's personal photos and messages, the very fear that keeps employees from enrolling. It fails the other half of the question.\n\n**Keeping work data in a managed container that Bear can wipe alone.** This is the answer. Containerization keeps work email, files, and approved apps in a separate, managed space on the phone. Bear controls only that space, so it can wipe the work container remotely (a selective wipe) without reaching the employee's personal content.\n\n**Requiring a minimum operating system version before granting access.** A minimum operating system version answers the risk of outdated, insecure devices. It does not let Bear erase its data, and it does not reassure employees about their privacy.\n\nThe question says \"both concerns,\" so the answer has to protect Bear's data and the employee's privacy at once. Only one choice does both. Bear's policy should also say plainly what it can and cannot see or erase on a personal phone.",
+      "text": "The answer is keeping work data in a managed container that Bear can wipe alone. Bear can erase its own data and leave personal messages and photos untouched.\n\n**Requiring a six-digit passcode and encryption on every phone.** These protect data on a lost phone, but they give Bear no way to erase it. They also do nothing when an employee leaves with the phone and passcode.\n\n**Erasing the entire phone whenever it is lost or its owner leaves.** This protects Bear's data but destroys personal photos and messages, which is the very fear that keeps employees from enrolling.\n\n**Keeping work data in a managed container that Bear can wipe alone.** This is the answer. Containerization keeps work email, files, and approved apps in a separate managed space. A selective wipe removes only that space.\n\n**Requiring a minimum operating system version before granting access.** This reduces the risk of outdated, insecure devices. It neither erases data nor reassures employees about privacy.",
       "followups": [
         "What should Bear's policy say about what it can see?",
         "How does mobile device management fit with containerization?",
         "Can a container also block unapproved apps?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00482.mcq-concept.v1",
+      "id": "MCQ-ISC-00482.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests BYOD (bring your own device) policies, and containerization in particular.\n\nA BYOD policy governs personal devices used for work. The organization controls those devices less than its own, so the policy has to compensate. The chapter pairs each BYOD risk with a response:\n\n| BYOD risk | Policy response |\n|---|---|\n| Data exposed when a device is lost or stolen | Require encryption, a passcode, and remote wipe |\n| Personal and work data mixed together | Use containerization to keep work data in a separate, managed space |\n| Outdated or insecure devices | Require a minimum operating system version and current updates |\n| Unapproved apps reaching corporate data | Allow access to corporate data only through approved apps |\n| Employee privacy concerns | State clearly what the organization can and cannot see or erase |\n\nContainerization does double duty. Because work data lives in its own managed space, the organization can make a **selective wipe**: when a phone is lost or its owner leaves, it erases the work container and leaves the owner's photos, messages, and apps alone. That answers the main privacy objection employees raise to enrolling a personal device.\n\nBear needs to erase its data from lost phones and departing employees' phones, and its employees refuse to enroll because they fear a full wipe or snooping. A passcode and a minimum operating system version do not let Bear erase anything; a full wipe works for Bear but confirms the employees' fears. Keeping work data in a managed container that Bear can wipe alone meets both concerns. See [BYOD and Mobile Devices](/isc/security/mitigation#byod-and-mobile-devices).",
+      "text": "A BYOD (bring your own device) policy covers personal devices used for work. The organization controls them less than its own, so the policy must make up for that. For example, it requires encryption and passcodes against loss, and it states what the organization can and cannot see or erase.\n\n**Containerization** keeps work data in a separate managed space on the phone. When the phone is lost or its owner leaves, the organization can make a **selective wipe**: it erases the work container and leaves photos, messages, and apps alone.\n\nThat meets both concerns here. Bear gets its data removed, and employees do not have to fear a full wipe. See [BYOD and Mobile Devices](/isc/security/mitigation#byod-and-mobile-devices).",
       "followups": [
         "What is the difference between a full and selective wipe?",
         "What did Illini Entertainment require before granting email access?",
         "Does containerization need mobile device management?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00482.mcq-explain-choices": 1,
-    "MCQ-ISC-00482.mcq-concept": 1,
+    "MCQ-ISC-00482.mcq-explain-choices": 2,
+    "MCQ-ISC-00482.mcq-concept": 2,
     "MCQ-ISC-00482.mcq-remember": 1
   }
 }

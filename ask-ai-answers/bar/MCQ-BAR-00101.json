@@ -3,45 +3,45 @@
   "hash": "3930bc84c22b",
   "answers": [
     {
-      "id": "MCQ-BAR-00101.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-00101.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $762,000. Work the cost flow with applied overhead to get cost of goods sold of $750,000, then close the $12,000 of underapplied overhead to it.\n\n**$732,000.** This gets cost of goods manufactured ($735,000) and the underapplied overhead ($12,000) right, but subtracts the $15,000 decrease in finished goods: $735,000 - $15,000 + $12,000. Finished goods fell from $80,000 to $65,000 because Kodiak sold more than it finished, so the decrease adds to cost of goods sold: $735,000 + $80,000 - $65,000 = $750,000.\n\n**$738,000.** This treats the $12,000 as overapplied and subtracts it: $750,000 - $12,000. Applied overhead is 10,000 hours × $25 = $250,000, and actual overhead was $262,000. Actual above applied is a debit balance, underapplied, so jobs were undercosted and closing the balance raises cost of goods sold.\n\n**$750,000.** This is cost of goods sold before the overhead adjustment. Jobs were charged $12,000 less overhead than Kodiak incurred, and the question says Kodiak closes that balance to cost of goods sold, so it must be added.\n\n**$762,000.** This is the answer. Cost of goods manufactured is $40,000 + $300,000 + $200,000 + $250,000 - $55,000 = $735,000. Cost of goods sold before adjustment is $735,000 + $80,000 - $65,000 = $750,000, and closing the $262,000 - $250,000 = $12,000 of underapplied overhead raises it to $762,000.\n\nThe $90,000 of selling and administrative expenses is there to distract. Those are period costs, expensed when incurred, and they never enter the inventory accounts or cost of goods sold.",
+      "text": "The answer is $762,000: cost of goods sold at applied overhead, plus the underapplied overhead.\n\n**$732,000.** This subtracts the $15,000 drop in finished goods. A drop means Kodiak sold more than it finished, so it adds.\n\n**$738,000.** This treats the gap as overapplied and subtracts $12,000. Actual overhead exceeds applied, so it is underapplied.\n\n**$750,000.** This stops before closing the overhead gap to cost of goods sold.\n\n**$762,000.** This is the answer. Applied overhead is $250,000, so cost of goods manufactured is $40,000 + $300,000 + $200,000 + $250,000 - $55,000 = $735,000. Add beginning finished goods of $80,000, subtract ending finished goods of $65,000, and add the $12,000 underapplied, for $762,000.",
       "followups": [
         "Why does a decrease in finished goods raise cost of goods sold?",
         "What if Kodiak prorated the $12,000 instead?",
         "How would overapplied overhead change cost of goods sold?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00101.mcq-concept.v2",
+      "id": "MCQ-BAR-00101.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests normal costing: jobs carry overhead at a predetermined rate during the year, and the gap between applied and actual overhead is cleaned up at year-end.\n\nThe idea: Kodiak cannot wait until December to learn its actual overhead before costing a trailer, so it applies overhead as work is done, at $25 per direct labor hour. Product costs then flow from Work in Process to Finished Goods to Cost of Goods Sold, all at applied overhead. Because the rate is an estimate, applied overhead rarely equals actual, and the difference sits in Manufacturing Overhead at year-end:\n\n- A **debit** balance (actual above applied) is **underapplied**: jobs are undercosted.\n- A **credit** balance (applied above actual) is **overapplied**: jobs are overcosted.\n\nAn immaterial balance, the usual case, is closed to cost of goods sold. A material one is prorated among Work in Process, Finished Goods, and Cost of Goods Sold.\n\nFor Kodiak:\n\n| Step | Amount |\n|---|--:|\n| Cost of goods manufactured: $40,000 + $300,000 + $200,000 + $250,000 - $55,000 | $735,000 |\n| Add beginning finished goods | 80,000 |\n| Less ending finished goods | (65,000) |\n| Cost of goods sold before adjustment | $750,000 |\n| Underapplied overhead: $262,000 - $250,000 | 12,000 |\n| Cost of goods sold | $762,000 |\n\nThe closing entry:\n\n```journal\nDec 31, Year 2\nDr. Cost of Goods Sold[x] 12,000\nCr. Manufacturing Overhead[clr] 12,000\n```\n\nSelling and administrative expenses are period costs and stay out of the flow entirely. See [Overapplied and Underapplied Overhead](/bar/business-analysis-historical/costing-methods#overapplied-and-underapplied-overhead).",
+      "text": "Under normal costing, the cost flow uses **applied** overhead: $25 × actual labor hours. At year-end, compare it with actual overhead:\n\n- Actual above applied: **underapplied**. Add it to cost of goods sold.\n- Applied above actual: **overapplied**. Subtract it.\n\nClosing to cost of goods sold suits an immaterial balance. A material one is usually prorated among work in process, finished goods, and cost of goods sold.\n\n```journal\nDec 31, Year 2\nDr. Cost of Goods Sold[x] 12,000\nCr. Manufacturing Overhead[clr] 12,000\n```\n\nSee [Overapplied and Underapplied Overhead](/bar/business-analysis-historical/costing-methods#overapplied-and-underapplied-overhead).",
       "followups": [
         "When should over- or underapplied overhead be prorated instead?",
         "What is the difference between normal and actual costing?",
         "How is the predetermined overhead rate set?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00101.mcq-steps.v2",
+      "id": "MCQ-BAR-00101.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Apply overhead.** 10,000 direct labor hours × $25 = $250,000. Use applied overhead, not actual, in the cost flow.\n2. **Compute cost of goods manufactured.** Beginning work in process + direct materials + direct labor + applied overhead - ending work in process: $40,000 + $300,000 + $200,000 + $250,000 - $55,000 = $735,000.\n3. **Compute cost of goods sold before adjustment.** Cost of goods manufactured + beginning finished goods - ending finished goods: $735,000 + $80,000 - $65,000 = $750,000.\n4. **Find the overhead balance.** Actual $262,000 - applied $250,000 = $12,000. Actual exceeds applied, so overhead is underapplied (a debit balance).\n5. **Close it to cost of goods sold.** Underapplied overhead adds: $750,000 + $12,000 = $762,000.\n6. **Leave out period costs.** The $90,000 of selling and administrative expenses never enters the inventory accounts.\n\nThe answer is $762,000.\n\nOn the exam, label the balance before you adjust: \"actual more than applied\" means underapplied, which adds to cost of goods sold; \"applied more than actual\" means overapplied, which subtracts.",
+      "text": "1. **Apply overhead.** 10,000 × $25 = $250,000.\n2. **Find cost of goods manufactured.** $40,000 + $300,000 + $200,000 + $250,000 - $55,000 = $735,000.\n3. **Find cost of goods sold.** $735,000 + $80,000 - $65,000 = $750,000.\n4. **Find the balance.** $262,000 - $250,000 = $12,000 underapplied.\n5. **Add it.** $750,000 + $12,000 = **$762,000**.",
       "followups": [
         "What if actual overhead had been $240,000?",
         "How would prime cost and conversion cost come out here?",
         "What journal entry applies overhead to the jobs?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00101.mcq-explain-choices": 2,
-    "MCQ-BAR-00101.mcq-concept": 2,
-    "MCQ-BAR-00101.mcq-steps": 2
+    "MCQ-BAR-00101.mcq-explain-choices": 3,
+    "MCQ-BAR-00101.mcq-concept": 3,
+    "MCQ-BAR-00101.mcq-steps": 3
   }
 }

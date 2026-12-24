@@ -3,33 +3,33 @@
   "hash": "dc51778b86af",
   "answers": [
     {
-      "id": "MCQ-BAR-00237.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00237.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is unit sales. Rank the assumptions by the swing in NPV across each one's plausible range, not by the effect of an equal 10% move, and check whether any range turns the NPV negative.\n\n**Unit sales.** This is the answer. Over its plausible range, unit sales move the NPV from ($50,000) to $170,000, a swing of $220,000, the widest of the four. It is also the only assumption whose range crosses zero, so it is the one that could reverse the decision.\n\n**Selling price.** Price has the largest effect in the 10% column, ±$95,000, but a 10% table treats every assumption as equally uncertain. A three-year contract with Grizzly's largest customer sets the price, so its plausible range is narrow: the NPV runs from $35,000 to $125,000, a swing of $90,000, and stays positive at the unfavorable end.\n\n**Labor cost.** Its swing is $115,000 - $20,000 = $95,000, well under half of the $220,000 for unit sales, and the NPV stays positive even at the unfavorable end. It ranks second, so it is worth checking after unit sales.\n\n**Discount rate.** It has the narrowest swing, $98,000 - $60,000 = $38,000, and the smallest effect in the 10% table, ±$12,000. It deserves the least attention.\n\nThe 10% column is the trap. It shows how strongly the NPV responds to each assumption, but not how likely each assumption is to miss by that much.",
+      "text": "The answer is unit sales. Rank each assumption by how far NPV swings across its plausible range, and check whether NPV can turn negative.\n\n**Unit sales.** This is the answer. NPV runs from ($50,000) to $170,000, a swing of $220,000. It is the only range that can make the project lose value.\n\n**Selling price.** A 10% move has the largest effect. But the contract keeps the range narrow, so NPV stays between $35,000 and $125,000.\n\n**Labor cost.** Its swing is $95,000, far less than for unit sales, and NPV stays positive.\n\n**Discount rate.** Its swing of $38,000 is the smallest, so it needs the least checking.",
       "followups": [
         "How is an assumption's plausible range chosen?",
         "What would the tornado chart look like here?",
         "Why does crossing zero matter so much?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00237.mcq-concept.v1",
+      "id": "MCQ-BAR-00237.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how to rank assumptions so management checks the right one first.\n\nThe idea: a 10% sensitivity table moves every assumption by the same percentage, which quietly treats them as equally uncertain. They are not. A price fixed by contract is unlikely to move 10%, while unit sales depend on the market. A **tornado ranking** fixes this by moving each assumption across its own plausible range, from the unfavorable end to the favorable end, and sorting by the **swing** between the two NPVs. Drawn as bars with the widest on top, the chart looks like a tornado.\n\nThen ask a second question: does any range cross zero? An assumption that can turn the NPV negative within its plausible range is one that could reverse the decision.\n\n| Assumption | Unfavorable end | Favorable end | Swing | Crosses zero? |\n|---|---:|---:|---:|---|\n| Unit sales | ($50,000) | $170,000 | $220,000 | Yes |\n| Labor cost | $20,000 | $115,000 | $95,000 | No |\n| Selling price | $35,000 | $125,000 | $90,000 | No |\n| Discount rate | $60,000 | $98,000 | $38,000 | No |\n\nUnit sales top the ranking and are the only assumption that can make the NPV negative, so management should verify them first. Price, first in the 10% table, falls to third once its narrow, contract-backed range is used. The chapter reaches the same conclusion about volume in Bear Co.'s automation case. See [Ranking the Assumptions: A Tornado Table](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#ranking-the-assumptions-a-tornado-table).",
+      "text": "A 10% sensitivity table treats all assumptions as equally uncertain. They are not. A contracted price is unlikely to move 10%, while unit sales depend on the market.\n\nA **tornado ranking** moves each assumption across its own plausible range and sorts by the swing in NPV. Then ask whether any range crosses zero, which means it could reverse the decision.\n\nHere unit sales top the ranking and can make NPV negative, so verify them first.\n\nSee [Ranking the Assumptions: A Tornado Table](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#ranking-the-assumptions-a-tornado-table).",
       "followups": [
         "What does it mean for a range to cross zero?",
         "How would I find where unit sales flip the decision?",
         "Does the 10% table have any use at all?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00237.mcq-explain-choices": 1,
-    "MCQ-BAR-00237.mcq-concept": 1,
+    "MCQ-BAR-00237.mcq-explain-choices": 2,
+    "MCQ-BAR-00237.mcq-concept": 2,
     "MCQ-BAR-00237.mcq-remember": 1
   }
 }

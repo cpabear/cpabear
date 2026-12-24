@@ -3,33 +3,33 @@
   "hash": "6f5576cbcef5",
   "answers": [
     {
-      "id": "MCQ-AUD-00616.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00616.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that one month is unlikely to represent the whole year. Examining every disbursement made in December is block selection, which takes a contiguous group, and the chapter calls it rarely appropriate on its own because one block seldom represents a full year.\n\n**One month is unlikely to represent the whole year.** This is the answer. The test asks whether disbursements throughout Year 1 were approved before payment. The other eleven months, about 4,500 - 400 = 4,100 disbursements, may have been handled by other people, under other procedures, or before a change in the control. December, the busiest month, may not even be typical of the rest. Random selection, or systematic selection with a random start, across the whole year would avoid the problem.\n\n**Larger disbursements are more likely to be selected.** That describes monetary unit selection, which picks every nth dollar. Here every December disbursement was examined, whatever its size.\n\n**The interval may line up with a pattern.** That is the weakness of systematic selection, which picks every nth item after a random start. Block selection uses no interval.\n\n**Block selection only in statistical sampling.** This has it backward. Block selection is not random-based, so it cannot support a statistical sample at all. And the question asks for the main weakness, which is that the block does not represent the population.",
+      "text": "The answer is that one month is unlikely to represent the whole year. Taking every disbursement made in December is block selection (one contiguous group), which is rarely appropriate on its own.\n\n**One month is unlikely to represent the whole year.** This is the answer. The other eleven months, about 4,500 - 400 = 4,100 disbursements, may have been handled by other people, under other procedures, or before a change in the control. Random or systematic selection across the whole year would fix this.\n\n**Larger disbursements are more likely to be selected.** That describes monetary unit selection, which picks every nth dollar. Here size played no part.\n\n**The interval may line up with a pattern.** That is the weakness of systematic selection, which picks every nth item after a random start. Block selection uses no interval.\n\n**Block selection only in statistical sampling.** This has it backward. Block selection is not random-based, so it cannot support a statistical sample at all.",
       "followups": [
         "How should the auditor select across the whole year?",
         "Can block selection ever be appropriate?",
         "Is testing all of December still audit sampling?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00616.mcq-concept.v1",
+      "id": "MCQ-AUD-00616.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests block selection and why it rarely works on its own. The point of a sample is that the items tested represent the population. A block, a contiguous group such as all the disbursements of one month, represents that stretch of time well and the rest of the period poorly.\n\nThe chapter's rule: block selection is rarely appropriate on its own, because one block seldom represents a full year. It is also not random-based, so it cannot support a statistical sample.\n\n| Method | How it works | What to watch for |\n|---|---|---|\n| Block | One contiguous group | Seldom represents the full period |\n| Systematic | Every nth item after a random start | A pattern that lines up with the interval |\n| Monetary unit | Every nth dollar | Larger items are more likely to be chosen, by design |\n\nPanda's auditor wants a conclusion about approvals for all of Year 1 but tested only December's 400 disbursements out of about 4,500. A control can operate differently across the year: under other staff, before a change in procedures, or in quieter months. Testing every item in December tells the auditor about December. Random selection, or systematic selection with a random start, across the whole year would give each month its chance to appear. That is why the main weakness is that one month is unlikely to represent the whole year. See [Selection Methods](/aud/audit-sampling/audit-sampling-concepts#selection-methods).",
+      "text": "A sample is useful only if the items tested represent the whole population. A block, such as all the disbursements of one month, shows that stretch of time and little about the rest of the period.\n\nSo block selection is rarely appropriate on its own, because one block seldom represents a full year. It is also not random-based, so it cannot support a statistical sample.\n\nPanda's auditor wants a conclusion about approvals for all of Year 1 but looked only at December. The control could have operated differently in other months, under other staff or procedures. Random selection, or systematic selection with a random start, gives every month a chance to appear. See [Selection Methods](/aud/audit-sampling/audit-sampling-concepts#selection-methods).",
       "followups": [
         "Why can't block selection support a statistical sample?",
         "How would haphazard selection compare here?",
         "What population should a full-year approval test use?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00616.mcq-explain-choices": 1,
-    "MCQ-AUD-00616.mcq-concept": 1,
+    "MCQ-AUD-00616.mcq-explain-choices": 2,
+    "MCQ-AUD-00616.mcq-concept": 2,
     "MCQ-AUD-00616.mcq-remember": 1
   }
 }

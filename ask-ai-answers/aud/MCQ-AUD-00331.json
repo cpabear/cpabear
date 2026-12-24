@@ -3,33 +3,33 @@
   "hash": "66f7903182ea",
   "answers": [
     {
-      "id": "MCQ-AUD-00331.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00331.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is evaluating the buyer's ability to pay the note. The note is $5,000,000 - $250,000 = $4,750,000, or 95% of the price, and the buyer was formed a month earlier with no other assets. Whether the sale is real depends on whether that buyer can pay.\n\n**Evaluating the buyer's ability to pay the note.** This is the answer. When the entity depends on the other party to pay a significant receivable, the auditor evaluates that party's financial capability. A buyer with no other assets may be able to pay only if the building's value holds or Ursa supplies the money. A sale to a buyer that can pay only with the seller's money, or by reselling the asset it bought, may have no economic substance at all.\n\n**Confirming the note's balance with the buyer at year-end.** A confirmation shows that the buyer acknowledges the $4,750,000 debt. It says nothing about whether the buyer can pay it.\n\n**Recomputing the gain from the sale price and the carrying amount.** Recomputing $5,000,000 - $3,000,000 = $2,000,000 tests the gain's arithmetic, not whether the transaction behind it has substance.\n\n**Inspecting the recorded deed that transfers title to the buyer.** The deed shows the legal form of the sale. A transaction can transfer title and still lack economic substance.\n\nThe other procedures for significant unusual transactions support this one: reading the sale documents and comparing their terms with management's explanations, and determining whether the sale was authorized and approved under Ursa's policies.",
+      "text": "The answer is evaluating the buyer's ability to pay the note. Of the $5,000,000 price, only $250,000 is cash. The note covers the other $4,750,000, and the new buyer has no other assets.\n\n**Evaluating the buyer's ability to pay the note.** This is the answer. A buyer with no other assets may be able to pay only with Ursa's money or by reselling the building.\n\n**Confirming the note's balance with the buyer at year-end.** It shows the buyer admits the debt, not that it can pay.\n\n**Recomputing the gain from the sale price and the carrying amount.** The gain is the sale price less the carrying amount, or $2,000,000. Checking it tests arithmetic, not whether the sale is real.\n\n**Inspecting the recorded deed that transfers title to the buyer.** The deed shows the legal form of the sale. Title can pass even when the sale has no economic substance.",
       "followups": [
         "What if Ursa's board never approved the sale?",
         "Why does a month-old buyer raise concern?",
         "How do these procedures apply under AU-C 240?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00331.mcq-concept.v1",
+      "id": "MCQ-AUD-00331.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the procedures for significant unusual transactions, and in particular the one aimed at the other party.\n\nThe idea: a sale is only as real as the buyer's ability to pay. If the seller receives almost nothing in cash and the buyer has nothing else, the sale may do little more than move an asset off the books and put a gain on the income statement.\n\nThe rule: evaluating the business rationale takes more than asking management for it. PCAOB AS 2401 spells out the procedures, and the same work supports the evaluation under AU-C 240:\n\n- read the underlying documentation, such as contracts and board minutes, and evaluate whether the terms are consistent with management's explanations and the other evidence;\n- determine whether the transaction was authorized and approved under the entity's established policies and procedures;\n- when the entity depends on the other party to pay a significant receivable or honor another obligation, evaluate that party's financial capability.\n\n| Ursa's sale | Amount |\n|---|---:|\n| Sale price | $5,000,000 |\n| Cash received | $250,000 |\n| Note from the buyer, 95% of the price | $4,750,000 |\n| Carrying amount | $3,000,000 |\n| Gain recorded | $2,000,000 |\n\nUrsa depends on a month-old buyer with no other assets for $4,750,000, and the $2,000,000 gain turns the year's loss into a profit. Confirming the note, recomputing the gain, and inspecting the deed all check form or arithmetic. Only evaluating the buyer's ability to pay goes to whether the sale has economic substance. See [Procedures for Significant Unusual Transactions](/aud/internal-control/limitations-of-controls-and-management-override#procedures-for-significant-unusual-transactions).",
+      "text": "A sale is only as real as the buyer's ability to pay.\n\nTo evaluate business rationale, the auditor reads the documents and compares them with management's explanations, checks authorization and approval, and, when the entity depends on the other party to pay a significant amount, evaluates that party's financial capability.\n\nUrsa depends on a month-old buyer with no other assets for 95% of the price, and the gain turns a loss into profit. See [Procedures for Significant Unusual Transactions](/aud/internal-control/limitations-of-controls-and-management-override#procedures-for-significant-unusual-transactions).",
       "followups": [
         "What should the auditor read besides the sale agreement?",
         "What does the auditor do if the sale lacks substance?",
         "Does a related-party buyer change these procedures?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00331.mcq-explain-choices": 1,
-    "MCQ-AUD-00331.mcq-concept": 1,
+    "MCQ-AUD-00331.mcq-explain-choices": 2,
+    "MCQ-AUD-00331.mcq-concept": 2,
     "MCQ-AUD-00331.mcq-remember": 1
   }
 }

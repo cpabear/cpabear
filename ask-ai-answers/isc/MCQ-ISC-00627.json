@@ -3,33 +3,33 @@
   "hash": "e1b053c65b1d",
   "answers": [
     {
-      "id": "MCQ-ISC-00627.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00627.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a data center operator that hosts and secures the payroll servers. A vendor is a subservice organization only when it performs services that are part of the service organization's system and its controls are necessary, together with the service organization's, to achieve the control objectives. The data center operator is the only vendor that meets both conditions.\n\n**A cleaning company that services the offices each night.** Nothing the cleaning company does is part of the payroll system provided to user entities, so it fails the first condition.\n\n**A law firm that drafts Bear Co.'s service agreements.** Drafting contracts supports Bear Co.'s business but is not part of the payroll services it provides to user entities, and no control objective depends on the law firm's controls. It fails the first condition.\n\n**A data center operator that hosts and secures the payroll servers.** This is the answer. Hosting is part of the payroll system, and the operator's physical access and environmental controls are needed, together with Bear Co.'s own controls, to protect the system and its data. Both conditions are met, so Bear Co.'s description must present it by the inclusive or the carve-out method.\n\n**A data entry firm whose every batch Bear Co. reconciles.** This is the closest call. The firm's work is part of the system, so it meets the first condition. But Bear Co. reconciles every batch to client control totals, and that control achieves the input objectives by itself, without relying on the firm's controls. It fails the second condition.",
+      "text": "The answer is a data center operator that hosts and secures the payroll servers. A subservice organization's services are part of the system, and its controls are needed to achieve the objectives.\n\n**A cleaning company that services the offices each night.** Its work is not part of the payroll system.\n\n**A law firm that drafts Bear Co.'s service agreements.** Drafting contracts is not part of the payroll service, and no control objective depends on it.\n\n**A data center operator that hosts and secures the payroll servers.** This is the answer. Hosting is part of the system, and its physical and environmental controls are needed.\n\n**A data entry firm whose every batch Bear Co. reconciles.** Its work is part of the system, but Bear Co.'s reconciliation achieves the objective without relying on the firm's controls.",
       "followups": [
         "How must Bear Co. present the data center operator?",
         "Is Kingfisher Industries a subservice organization of Bear Co.?",
         "How do the inclusive and carve-out methods differ?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00627.mcq-concept.v1",
+      "id": "MCQ-ISC-00627.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the two conditions that make a vendor a subservice organization.\n\nService organizations use many vendors, but only some of them matter to a SOC report: the ones woven into the system whose controls carry part of the load. A vendor is a subservice organization when:\n\n1. It performs services that are part of the service organization's system provided to user entities; and\n2. Its controls are necessary, in combination with the service organization's controls, to achieve the control objectives (SOC 1®) or the service commitments and system requirements (SOC 2®).\n\nIf the service organization's own controls over the vendor's work, such as reviewing every output the vendor produces, are enough by themselves, the vendor is not a subservice organization.\n\n| Vendor | Part of the system? | Its controls necessary? |\n|---|---|---|\n| Cleaning company | No | No |\n| Law firm drafting service agreements | No | No |\n| Data center operator hosting the payroll servers | Yes | Yes |\n| Data entry firm, every batch reconciled by Bear Co. | Yes | No |\n\nOnly the data center operator passes both tests: hosting is part of the payroll system, and its physical access and environmental controls are needed to protect the system and its data. That makes it the subservice organization, like Kingfisher Industries in the chapter's example. See [Subservice Organizations](/isc/soc-engagements/planning-and-performing-soc-engagements#subservice-organizations).",
+      "text": "A vendor is a subservice organization when both of these hold:\n\n1. It performs services that are part of the service organization's system provided to user entities; and\n2. Its controls are necessary, in combination with the service organization's controls, to achieve the control objectives (SOC 1®) or the service commitments and system requirements (SOC 2®).\n\nIf the service organization's own controls over the vendor's work, such as checking every output, are enough by themselves, the vendor is not one. Only the data center operator passes both tests. See [Subservice Organizations](/isc/soc-engagements/planning-and-performing-soc-engagements#subservice-organizations).",
       "followups": [
         "Why does reconciling every batch change the answer?",
         "What must the description say about a subservice organization?",
         "Can a SOC 2® engagement have subservice organizations too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00627.mcq-explain-choices": 1,
-    "MCQ-ISC-00627.mcq-concept": 1,
+    "MCQ-ISC-00627.mcq-explain-choices": 2,
+    "MCQ-ISC-00627.mcq-concept": 2,
     "MCQ-ISC-00627.mcq-remember": 1
   }
 }

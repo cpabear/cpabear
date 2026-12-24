@@ -3,33 +3,33 @@
   "hash": "87b5fee1b01a",
   "answers": [
     {
-      "id": "MCQ-ISC-00502.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00502.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is review and revision. Watching for substantial changes in the business and its technology, such as moving order processing to a cloud provider, and improving the approach to cyber risk in response is what this component covers.\n\n**Governance and culture.** This component covers the board's oversight of cyber risk and a culture in which security is everyone's job. Polar's risk committee is not setting oversight or shaping culture here; it is responding to a change.\n\n**Performance.** Performance covers identifying, assessing, and prioritizing individual cyber risks and choosing responses to them. The committee's work is broader: watching for substantial changes and asking whether the approach as a whole still works as intended. That is a different component, though the review may well lead to new risk assessments.\n\n**Review and revision.** This is the answer. The component covers watching for changes, such as new technology or new threats, that alter the organization's cyber risk, and improving its approach. A move to the cloud is exactly that kind of change.\n\n**Information, communication, and reporting.** This component covers getting cyber risk information to the right people, including regular reporting to the board. The committee's activity is reconsidering and improving the approach, not communicating about it.\n\nThe stem's verbs give it away: \"keeps watch for substantial changes,\" \"considers whether its approach still works,\" and \"improves it.\" Which component applies depends on the activity, not on who performs it, so the fact that a risk committee does the work does not point to governance.",
+      "text": "The answer is review and revision. It covers watching for substantial changes, such as a move to the cloud, and improving the approach to cyber risk.\n\n**Governance and culture.** This covers board oversight and a culture where security is everyone's job. The committee is responding to a change, not shaping these.\n\n**Performance.** This covers identifying, assessing, and responding to individual risks. The committee is checking whether the whole approach still works.\n\n**Review and revision.** This is the answer. A cloud move changes Polar's cyber risk, and the committee reconsiders and improves its approach.\n\n**Information, communication, and reporting.** This gets cyber risk information to the right people, including the board. Improving the approach is not communicating about it.",
       "followups": [
         "Which COSO guide covers cloud computing risk?",
         "What does the performance component include?",
         "How does the board receive cyber risk information?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00502.mcq-concept.v1",
+      "id": "MCQ-ISC-00502.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the five enterprise risk management components that COSO's *Managing Cyber Risk in a Digital Age* applies to cyber risk, and in particular the one that keeps the approach current.\n\nThe guide treats cyber risk as a business risk, managed with the same discipline as any other. The five components, applied to cyber risk:\n\n| Component | Applied to cyber risk |\n|---|---|\n| Governance and culture | The board oversees cyber risk; security is everyone's job |\n| Strategy and objective-setting | Cyber risk is considered in strategy; risk appetite is defined |\n| Performance | Cyber risks are identified, assessed, prioritized, and responded to |\n| Review and revision | The organization watches for changes that alter its cyber risk, and improves its approach |\n| Information, communication, and reporting | Cyber risk information reaches the right people, including the board |\n\nCyber risk does not stand still. New technology, new threats, and new ways of doing business change what an organization is exposed to, and an approach that fit last year may not fit now. **Review and revision** is the component that catches this: it watches for substantial changes and revises the approach so it keeps working.\n\nPolar's risk committee watches for substantial changes in Polar's business and technology. When order processing moves to a cloud provider, it considers whether its approach to cyber risk still works as intended and improves it. Watching for change and improving in response is review and revision. Performance would assess the individual risks the cloud move creates, but stepping back to check the approach as a whole belongs here. See [COSO Frameworks for Cyber Risk](/isc/security/mitigation#coso-frameworks-for-cyber-risk).",
+      "text": "COSO's guide applies the enterprise risk management components to cyber risk:\n\n| Component | Applied to cyber risk |\n|---|---|\n| Governance and culture | The board oversees cyber risk; security is everyone's job |\n| Strategy and objective-setting | Cyber risk is considered in strategy; risk appetite is defined |\n| Performance | Cyber risks are identified, assessed, prioritized, and responded to |\n| Review and revision | The organization watches for changes that alter its cyber risk, and improves its approach |\n| Information, communication, and reporting | Cyber risk information reaches the right people, including the board |\n\nTechnology, threats, and ways of doing business keep changing, so an approach that fit last year may not fit now. **Review and revision** watches for those changes and updates the approach. Polar's committee does this after the cloud move. See [COSO Frameworks for Cyber Risk](/isc/security/mitigation#coso-frameworks-for-cyber-risk).",
       "followups": [
         "Which component sets Polar's cyber risk appetite?",
         "How do the Trust Services Criteria relate to COSO?",
         "Why is cyber risk treated as a business risk?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00502.mcq-explain-choices": 1,
-    "MCQ-ISC-00502.mcq-concept": 1,
+    "MCQ-ISC-00502.mcq-explain-choices": 2,
+    "MCQ-ISC-00502.mcq-concept": 2,
     "MCQ-ISC-00502.mcq-remember": 1
   }
 }

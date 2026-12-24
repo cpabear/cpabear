@@ -3,32 +3,32 @@
   "hash": "6d75e5ca04f9",
   "answers": [
     {
-      "id": "MCQ-AUD-01551.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01551.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that Honeycomb may use Timberline's tests as far as Timberline's competence and objectivity allow. In an integrated audit, AS 2201 widens the circle of people whose work the auditor may use to include third parties working under the direction of management or the audit committee.\n\n**May use them, as far as competence and objectivity allow.** This is the answer. Honeycomb assesses Timberline's competence and objectivity, and the higher both are, the more of the work it may use. Purchasing is routine, so the lower risk also allows more use.\n\n**May not use them, since only internal auditors' work may be used.** This applies the narrower circle of a financial statement audit, where AU-C 610 deals with the internal audit function. AS 2201 adds other company personnel and third parties.\n\n**May not use them, since Timberline works under management's direction.** AS 2201 names third parties working under the direction of management or the audit committee. Being hired by management is not a bar; Honeycomb assesses Timberline's competence and objectivity as it would anyone else's.\n\n**May use them without assessing Timberline.** Being outside Kodiak does not establish competence or objectivity. Honeycomb assesses both first, and it does not use the work of people with a low degree of either, however strong the other quality is.\n\nTwo qualities and one more factor decide the extent of use: competence, objectivity, and the risk associated with the control. As the risk rises, Honeycomb does more of the work on that control itself.",
+      "text": "The answer is that Honeycomb may use Timberline's tests as far as Timberline's competence and objectivity allow. In an integrated audit, AS 2201 lets the auditor use third parties working for management or the audit committee.\n\n**May use them, as far as competence and objectivity allow.** This is the answer. The higher both are, the more can be used. Routine purchasing is also lower risk.\n\n**May not use them, since only internal auditors' work may be used.** That reflects the narrower AU-C 610 focus on internal audit. AS 2201 also covers other company staff and third parties.\n\n**May not use them, since Timberline works under management's direction.** AS 2201 expressly allows such third parties. Being hired by management is not a bar.\n\n**May use them without assessing Timberline.** Being outside Kodiak proves neither competence nor objectivity. Both must be assessed.",
       "followups": [
         "What if the purchasing manager tested her own controls?",
         "How does a control's risk change how much work is used?",
         "Could a firm hired by the audit committee be used too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01551.mcq-concept.v1",
+      "id": "MCQ-AUD-01551.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests whose work the auditor may use in an integrated audit of an issuer, and what decides how much.\n\nIn an integrated audit, the auditor reports on internal control over financial reporting as well as on the financial statements, and many people inside and around the company test controls. AS 2201 lets the auditor use the work of internal auditors, other company personnel, and third parties working under the direction of management or the audit committee.\n\nThe rule has three parts:\n\n1. **Competence and objectivity decide how much.** The higher both are, the more the auditor may use.\n2. **They are separate thresholds.** The auditor does not use the work of people with a low degree of objectivity, however competent, or a low level of competence, however objective.\n3. **Risk matters too.** As the risk associated with a control increases, the auditor does more of the work on that control itself.\n\nApplied to Kodiak: Timberline is a third party working under management's direction, so its tests are eligible. Honeycomb assesses Timberline's competence and objectivity, and because purchasing is routine, a lower-risk area, it can use more of the work than it could for a judgmental estimate. Timberline being an outside firm does not let Honeycomb skip the assessment.\n\nSee [Using the Work of Others in an Integrated Audit](/aud/audit-evidence-and-procedures/using-the-work-of-others#using-the-work-of-others-in-an-integrated-audit).",
+      "text": "In an integrated audit, many people test controls. AS 2201 lets the auditor use internal auditors, other company staff, and third parties working for management or the audit committee. The rule on how much has three parts:\n\n1. **Competence and objectivity.** The higher both are, the more the auditor may use.\n2. **Each is a threshold.** Low objectivity or low competence rules the work out, however strong the other.\n3. **Risk.** The riskier the control, the more the auditor tests it itself.\n\nTimberline is eligible, and purchasing is routine, so lower risk favors more use. See [Using the Work of Others in an Integrated Audit](/aud/audit-evidence-and-procedures/using-the-work-of-others#using-the-work-of-others-in-an-integrated-audit).",
       "followups": [
         "Which PCAOB standard covers internal audit outside an integrated audit?",
         "How does AS 2201 differ from AU-C 610 here?",
         "Would controls over the warranty reserve be treated differently?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01551.mcq-explain-choices": 1,
-    "MCQ-AUD-01551.mcq-concept": 1
+    "MCQ-AUD-01551.mcq-explain-choices": 2,
+    "MCQ-AUD-01551.mcq-concept": 2
   }
 }

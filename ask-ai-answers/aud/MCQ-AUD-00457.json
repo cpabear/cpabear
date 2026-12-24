@@ -3,33 +3,33 @@
   "hash": "2c91ac8faed6",
   "answers": [
     {
-      "id": "MCQ-AUD-00457.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00457.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is vouching Polar's seven investment purchases, which total $5,600,000. A population made up of a small number of large items is the classic case for examining every item: testing all seven costs little more than testing a few, and it leaves no sampling risk.\n\n**Vouching the seven investment purchases totaling $5,600,000.** This is the answer. The purchases average $5,600,000 ÷ 7 = $800,000 each, so each one is large, and there are few enough to test them all.\n\n**Vouching 14,000 sales invoices averaging $400 to shipping documents.** Thousands of small, similar items are where audit sampling is efficient. A sample supports a conclusion about all the invoices, about $5,600,000 in total (14,000 × $400), without examining each one by hand.\n\n**Confirming 2,500 customer balances, none over $10,000.** Many small balances can be confirmed on a sample basis. Sending a request to every customer is not needed to reach a conclusion about the total.\n\n**Inspecting 6,000 manual purchase orders for a manager's signed approval.** A manual control applied to thousands of documents is a typical use of attribute sampling, which supports a conclusion about how the control operated without inspecting every order. Examining all items also fits a calculation a system performs repetitively, which a tool can recheck for every item, but a manager's signature on paper is not that kind of test.\n\nNotice that the invoices and the investment purchases total about the same amount. What decides the method is not the dollar total but how it is spread: seven large items against thousands of small ones.",
+      "text": "The answer is vouching Polar's seven investment purchases, which total $5,600,000. A few large items are the classic case for testing every one.\n\n**Vouching the seven investment purchases totaling $5,600,000.** This is the answer. They average $5,600,000 ÷ 7 = $800,000 each. Testing all seven costs little and leaves no sampling risk.\n\n**Vouching 14,000 sales invoices averaging $400 to shipping documents.** These are many small, similar items, where sampling is efficient. Their total is 14,000 × $400 = $5,600,000.\n\n**Confirming 2,500 customer balances, none over $10,000.** With many small balances, a sample of confirmations can support a conclusion about the total.\n\n**Inspecting 6,000 manual purchase orders for a manager's signed approval.** A manual control over many documents is a typical use of attribute sampling.",
       "followups": [
         "When is selecting specific items better than sampling?",
         "Why does examining all items remove sampling risk?",
         "Could a data tool test all 14,000 invoices instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00457.mcq-concept.v1",
+      "id": "MCQ-AUD-00457.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the three means of **selecting items for testing** and when each fits.\n\nWhatever procedure the auditor uses, it must decide which items to apply it to. The standards describe three means, and the auditor may combine them:\n\n| Means of selection | When it fits | What the results describe |\n|---|---|---|\n| All items (100% examination) | A small number of large items; a significant risk other means do not address well enough; or a repetitive system calculation a tool can recheck for every item | The whole population, with no sampling risk |\n| Specific items | High-value or key items, items over an amount, unusual or risk-prone items | Only the items selected |\n| Audit sampling | A large population about which the auditor wants a conclusion without testing everything | The population, by projection, with sampling risk |\n\nApplied to Polar's four tests:\n\n- **Seven investment purchases, $5,600,000:** few and large, so examining all seven costs little more than a sample and removes sampling risk.\n- **14,000 sales invoices averaging $400:** many small, similar items, a natural fit for sampling.\n- **2,500 customer balances, none over $10,000:** also many small items, so a sample of confirmations reaches a conclusion about the total.\n- **6,000 manual purchase orders:** a manual control over many documents, a typical use of attribute sampling.\n\nSo examining every item is most appropriate for the seven investment purchases. See [Selecting Items for Testing](/aud/audit-evidence-and-procedures/audit-evidence#selecting-items-for-testing).",
+      "text": "There are three ways to select items for testing:\n\n| Means | When it fits |\n|---|---|\n| All items | A few large items, a significant risk other means miss, or a repetitive system calculation a tool can recheck |\n| Specific items | Large, key, unusual, or risky items |\n| Audit sampling | A large population needing a conclusion without testing everything |\n\nTesting all items leaves no sampling risk. Results from specific items describe only those items. Sampling results can be projected to the population. Polar's seven large purchases fit testing everything. See [Selecting Items for Testing](/aud/audit-evidence-and-procedures/audit-evidence#selecting-items-for-testing).",
       "followups": [
         "Can results from specific items be projected to the rest?",
         "When does a significant risk call for testing every item?",
         "How do automated tools change when 100% testing fits?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00457.mcq-explain-choices": 1,
-    "MCQ-AUD-00457.mcq-concept": 1,
+    "MCQ-AUD-00457.mcq-explain-choices": 2,
+    "MCQ-AUD-00457.mcq-concept": 2,
     "MCQ-AUD-00457.mcq-remember": 1
   }
 }

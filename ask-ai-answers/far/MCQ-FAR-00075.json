@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00075.mcq-steps.v1",
+      "id": "MCQ-FAR-00075.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **List the OCI items with their signs.** AFS gain +$30,000, translation loss -$10,000, net actuarial loss -$4,000.\n2. **Total OCI before tax.** $30,000 - $10,000 - $4,000 = $16,000.\n3. **Apply the rate to the net.** $16,000 × 25% = $4,000. The total is a gain, so the tax line is an expense that reduces OCI.\n4. **Check item by item.** $30,000 × 25% = $7,500 of tax, less benefits of $10,000 × 25% = $2,500 and $4,000 × 25% = $1,000: $7,500 - $2,500 - $1,000 = $4,000.\n5. **Finish the statement.** OCI net of tax is $16,000 - $4,000 = $12,000, and comprehensive income is $250,000 + $12,000 = $262,000. Net income is not needed for the tax line.\n\nThe answer is $4,000.\n\nOn the exam, give every OCI item its sign before you multiply by the tax rate.",
+      "text": "1. **Give each item its sign.** The AFS gain adds $30,000. The translation loss of $10,000 and the actuarial loss of $4,000 subtract.\n2. **Net them.** OCI before tax is $30,000 - $10,000 - $4,000 = $16,000.\n3. **Tax the net amount.** $16,000 × 25% = **$4,000**. This tax reduces OCI.\n4. **Ignore net income.** The $250,000 is not an OCI item.",
       "followups": [
         "What if the AFS item had been a loss?",
         "How does the aggregate line appear in the statement?",
         "What would comprehensive income be at a 30% rate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-FAR-00075.mcq-explain-choices": 1,
     "MCQ-FAR-00075.mcq-concept": 1,
-    "MCQ-FAR-00075.mcq-steps": 1
+    "MCQ-FAR-00075.mcq-steps": 2
   }
 }

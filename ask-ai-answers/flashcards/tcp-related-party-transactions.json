@@ -594,9 +594,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-related-party-transactions.related-sale-vs-wash-sale.card-matters.v1",
+          "id": "tcp-related-party-transactions.related-sale-vs-wash-sale.card-matters.v2",
           "preset": "card-matters",
-          "text": "Mixing up the two gives the buyer the wrong basis. If a preparer adds a sibling's disallowed loss to basis, as in a wash sale, the buyer may deduct a loss the law wiped out, and may report a long-term gain when the holding period only began at the purchase.\n\nThe scope matters as well. A client who sells bitcoin at a loss on an exchange and buys it back keeps the deduction under current law, because the wash sale rule covers only stock and securities. The same client who sells the bitcoin to a parent loses the deduction. First ask who the buyer was, and then what was sold.",
+          "text": "Confuse them and the buyer's basis is wrong: adding a sibling's disallowed loss to basis lets a lost loss be deducted. Scope differs too. Bitcoin sold at a loss and rebought on an exchange stays deductible, but sold to a parent, it does not. First ask who the buyer was.",
           "followups": [
             "How do I tell which rule applies?",
             "Which of the two is worse for the taxpayer?",
@@ -609,7 +609,7 @@
       "versions": {
         "tcp-related-party-transactions.related-sale-vs-wash-sale.card-plain": 1,
         "tcp-related-party-transactions.related-sale-vs-wash-sale.card-example": 1,
-        "tcp-related-party-transactions.related-sale-vs-wash-sale.card-matters": 1
+        "tcp-related-party-transactions.related-sale-vs-wash-sale.card-matters": 2
       }
     },
     {
@@ -676,9 +676,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-related-party-transactions.depreciable-property-controlled-entity.card-steps.v1",
+          "id": "tcp-related-party-transactions.depreciable-property-controlled-entity.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Find the gain:** $400,000 - $280,000 = $120,000.\n2. **Test the buyer.** Quinn owns 100%, which is more than 50%, so the corporation is a controlled entity.\n3. **Test the property in the buyer's hands.** The corporation will depreciate the building, so it counts.\n4. **Set the character.** Section 1239 makes the whole **$120,000** ordinary income.\n\nTo a stranger, a building depreciated straight-line would give Section 1231 gain, with the depreciation part taxed at no more than 25%.\n\nThe trap is to apply the ordinary recapture rules and stop there. For a straight-line building, that shows no ordinary income at all. If land were sold along with the building, its gain would have to be split off, because Section 1239 does not reach it.",
+          "text": "1. **Find the gain:** $400,000 - $280,000 = $120,000.\n2. **Test the buyer:** Quinn owns 100%, more than 50%.\n3. **Test the property:** the corporation will depreciate it.\n4. **Set the character:** §1239 makes all **$120,000** ordinary income.\n\nDo not apply only ordinary recapture, which shows none for a straight-line building. Land sold with it would not count.",
           "followups": [
             "How is a price divided between building and land?",
             "What if Quinn had sold at a loss?",
@@ -702,7 +702,7 @@
       ],
       "versions": {
         "tcp-related-party-transactions.depreciable-property-controlled-entity.card-plain": 1,
-        "tcp-related-party-transactions.depreciable-property-controlled-entity.card-steps": 1,
+        "tcp-related-party-transactions.depreciable-property-controlled-entity.card-steps": 2,
         "tcp-related-party-transactions.depreciable-property-controlled-entity.card-matters": 1
       }
     },
@@ -782,9 +782,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-related-party-transactions.federal-rate-categories.card-matters.v1",
+          "id": "tcp-related-party-transactions.federal-rate-categories.card-matters.v2",
           "preset": "card-matters",
-          "text": "Choosing the wrong row sets the wrong interest rate for the life of the loan. A family that writes a 10-year note at the short-term rate believes it has a safe loan, while the lender is treated as making a gift and has interest income that never arrived in cash.\n\nGetting it right is easy at the start: look up the rate for the correct term when the note is signed, and charge at least that much. The category also shapes the choice of terms. If the short-term rate is lower, a 3-year note lets a parent charge a child less than a longer one would, without any imputed interest.",
+          "text": "Use the wrong rate and it applies for the loan's life. A family's 10-year note charging the short-term rate looks safe, but the lender is treated as making a gift and has interest income never received. So look up the rate for the right term when the note is signed.",
           "followups": [
             "What should a family loan document include?",
             "Does the rate matter in a seller-financed sale?",
@@ -797,7 +797,7 @@
       "versions": {
         "tcp-related-party-transactions.federal-rate-categories.card-plain": 1,
         "tcp-related-party-transactions.federal-rate-categories.card-example": 1,
-        "tcp-related-party-transactions.federal-rate-categories.card-matters": 1
+        "tcp-related-party-transactions.federal-rate-categories.card-matters": 2
       }
     },
     {
@@ -1146,9 +1146,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-related-party-transactions.family-bargain-sale.card-steps.v1",
+          "id": "tcp-related-party-transactions.family-bargain-sale.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Find the parent's gain.** Compare the price with the entire basis: $100,000 - $70,000 = **$30,000**.\n2. **Find the gift.** Compare value with price: $160,000 - $100,000 = **$60,000**.\n3. **Find the child's basis.** Take the greater of the price ($100,000) or the parent's basis ($70,000): **$100,000**. No gift tax was paid, so nothing is added.\n4. **Check it.** The land has $160,000 - $70,000 = $90,000 of growth. The parent is taxed on $30,000, and $160,000 - $100,000 = $60,000 waits with the child.\n\nThe usual slip is to split the basis, as in a sale to a charity. That would give a basis of $43,750 for the sale part and a gain of $56,250, which is too high.",
+          "text": "1. **Find the parent's gain:** $100,000 - $70,000 entire basis = **$30,000**.\n2. **Find the gift:** $160,000 value - $100,000 price = **$60,000**.\n3. **Find the child's basis:** the greater of price ($100,000) or parent's basis ($70,000), so **$100,000**.\n\nDo not split the basis as in a charity sale. That would give a $56,250 gain.",
           "followups": [
             "What gain does the child have on a $170,000 sale?",
             "What if gift tax had been paid?",
@@ -1172,7 +1172,7 @@
       ],
       "versions": {
         "tcp-related-party-transactions.family-bargain-sale.card-plain": 1,
-        "tcp-related-party-transactions.family-bargain-sale.card-steps": 1,
+        "tcp-related-party-transactions.family-bargain-sale.card-steps": 2,
         "tcp-related-party-transactions.family-bargain-sale.card-matters": 1
       }
     }

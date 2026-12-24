@@ -15,20 +15,20 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-ISC-01193.mcq-concept.v1",
+      "id": "MCQ-ISC-01193.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests how a test of controls is described in a Type 2 SOC 2® report. Readers judge a result by how it was reached, so the description has to say exactly what the service auditor did.\n\nThe rule: each entry gives the criterion, the control as stated in the description, the test performed, and the results. The test description names the procedure (inquiry, inspection, observation, or reperformance) and says whether it covered all items or a selection, with the number tested. With no deviations, the result reads \"No exceptions noted.\" Conclusions, such as whether the control operated effectively, belong in the opinion.\n\nThe four procedures differ in what the service auditor does:\n\n| Procedure | What the service auditor does |\n|---|---|\n| Inquiry | Asks the people who perform the control |\n| Inspection | Examines documents, records, or settings |\n| Observation | Watches the control being performed |\n| Reperformance | Independently performs the control again |\n\nApplied to Polar: the service auditor took the banks' files, redid the reconciliation for 25 of the 250 business days, and agreed its totals to the supervisor's. That is reperformance of a selection, so the description reads \"Reperformed the reconciliation for a sample of 25 of the 250 business days,\" and the result reads \"No exceptions noted.\"\n\nSee [Writing the Test Result](/isc/soc-engagements/evaluating-soc-2-controls#writing-the-test-result).",
+      "text": "A Type 2 SOC 2® report describes each test so readers can judge the result by how it was reached.\n\nEach entry gives the criterion, control, test performed, and results. The test names the procedure and says whether it covered all items or a selection, with the number. With no deviations, the result reads \"No exceptions noted.\" Whether the control operated effectively belongs in the opinion.\n\n| Procedure | What the service auditor does |\n|---|---|\n| Inquiry | Asks the people who perform the control |\n| Inspection | Examines documents, records, or settings |\n| Observation | Watches the control being performed |\n| Reperformance | Independently performs the control again |\n\nRedoing the reconciliation for 25 of the 250 business days is reperformance of a selection.\n\nSee [Writing the Test Result](/isc/soc-engagements/evaluating-soc-2-controls#writing-the-test-result).",
       "followups": [
         "How would the entry change if differences were found?",
         "Why can't inquiry alone support operating effectiveness?",
         "Should the entry mention internal audit's work if used?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-ISC-01193.mcq-explain-choices": 1,
-    "MCQ-ISC-01193.mcq-concept": 1
+    "MCQ-ISC-01193.mcq-concept": 2
   }
 }

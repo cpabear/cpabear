@@ -3,33 +3,33 @@
   "hash": "182a4b518c42",
   "answers": [
     {
-      "id": "MCQ-ISC-00060.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00060.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is cloud-based recovery started on demand. It is the cheapest arrangement that can still bring the billing system back within the 4-hour recovery time objective.\n\nWork it in two passes: first drop anything too slow for 4 hours, then pick the cheapest of what is left.\n\n**A hot site leased for Kodiak's exclusive use.** A fully equipped facility with current systems and data takes over in minutes to hours, so it meets the objective. But it is the most expensive option, the full cost of a second facility all the time, so it fails the lowest-cost test.\n\n**A warm site with servers and connections in place.** The hardware is there, but systems and data must be loaded and brought up to date, which takes hours to days. It cannot be counted on to meet 4 hours.\n\n**A cold site with space, power, and cooling.** Equipment must be delivered and installed, which takes days to weeks. It is the cheapest site, but far too slow.\n\n**Cloud-based recovery started on demand.** This is the answer. Kodiak's billing system runs on virtual servers that can be copied, so they can be replicated to a cloud provider and started there in minutes to hours. Until a disaster, Kodiak pays mainly for storage, which makes it cheaper than a standing hot site.\n\nThe detail about virtual servers matters: it is what makes cloud-based recovery available to Kodiak. Kodiak should still test it, because a recovery that has never been started cannot be counted on to finish in 4 hours.",
+      "text": "The answer is cloud-based recovery started on demand. It is the cheapest choice that can still meet the 4-hour recovery time objective (RTO).\n\n**A hot site leased for Kodiak's exclusive use.** A hot site has current systems and data and can take over in minutes to hours. But Kodiak pays for a whole second facility all the time, so it is not the lowest cost.\n\n**A warm site with servers and connections in place.** Systems and data must still be loaded, which takes hours to days. It cannot be counted on to meet 4 hours.\n\n**A cold site with space, power, and cooling.** It is the cheapest site, but equipment must be delivered and installed. That takes days to weeks.\n\n**Cloud-based recovery started on demand.** This is the answer. Kodiak's virtual servers can be copied to a cloud provider and started there in minutes to hours, depending on the setup. Until a disaster, Kodiak pays mainly for storage.",
       "followups": [
         "When would a cold site be the right choice?",
         "Why does a hot site cost more than cloud recovery?",
         "Where does the 4-hour objective come from?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00060.mcq-concept.v1",
+      "id": "MCQ-ISC-00060.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how to choose a recovery site: meet the recovery time objective (RTO) first, then keep the cost down.\n\nA recovery site is where processing resumes if the primary site is lost, and the choice is a trade-off between cost and recovery speed:\n\n| Site | What it has | Time to resume | Cost |\n|---|---|---|---|\n| Hot site | Fully equipped, with current systems and data | Minutes to hours | Highest |\n| Warm site | Hardware and connections; systems and data must be loaded | Hours to days | Moderate |\n| Cold site | Space, power, and cooling only | Days to weeks | Lowest |\n| Cloud-based recovery | Systems and data replicated to a cloud provider, started on demand | Minutes to hours, depending on the setup | Mainly storage until used |\n\nThe rule is that the site must match the recovery objectives set in the business impact analysis. A system that must be back within 4 hours cannot rely on a cold site, and a warm site's hours to days cannot be counted on either.\n\nThat leaves the hot site and cloud-based recovery. Both can resume within hours, but the hot site carries the cost of a whole second facility every day, while cloud-based recovery, sometimes sold as disaster recovery as a service, costs mainly storage until a disaster starts the servers. Kodiak's billing system runs on virtual servers that can be copied elsewhere, so it is a natural fit. Cloud-based recovery is the lowest-cost arrangement that meets the 4-hour objective. See [Alternate Processing Sites](/isc/information-systems/availability#alternate-processing-sites).",
+      "text": "To choose a recovery site, first meet the recovery time objective (RTO), the longest acceptable time to restore a system. Then pick the lowest cost.\n\n| Site | Time to resume | Cost |\n|---|---|---|\n| Hot site | Minutes to hours | Highest |\n| Warm site | Hours to days | Moderate |\n| Cold site | Days to weeks | Lowest |\n| Cloud-based recovery | Minutes to hours, depending on the setup | Mainly storage until used |\n\nA 4-hour RTO rules out the cold site, and a warm site cannot be counted on. A hot site and the cloud can both be fast enough, but cloud-based recovery costs less. It suits Kodiak because its virtual servers can be copied elsewhere.\n\nSee [Alternate Processing Sites](/isc/information-systems/availability#alternate-processing-sites).",
       "followups": [
         "What is disaster recovery as a service?",
         "Does Kodiak still need to test the cloud recovery?",
         "How does the business impact analysis set the RTO?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00060.mcq-explain-choices": 1,
-    "MCQ-ISC-00060.mcq-concept": 1,
+    "MCQ-ISC-00060.mcq-explain-choices": 2,
+    "MCQ-ISC-00060.mcq-concept": 2,
     "MCQ-ISC-00060.mcq-remember": 1
   }
 }

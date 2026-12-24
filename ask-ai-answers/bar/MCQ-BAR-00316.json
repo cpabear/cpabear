@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00316.mcq-concept.v1",
+      "id": "MCQ-BAR-00316.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how to measure the cost of leasing in a **lease-or-buy** decision.\n\nThe idea: a company that leases equipment commits to fixed payments, much like a borrower does. So leasing is compared with buying the asset with borrowed money, and both alternatives are measured as a present value of after-tax cost. The lower one wins.\n\nTwo adjustments make the comparison fair:\n\n- **After-tax cash flows.** Lease payments are deductible (for a true lease for tax purposes), so each payment costs the lessee only payment × (1 - T).\n- **The after-tax cost of debt as the discount rate.** Because leasing substitutes for borrowing, its cash flows are discounted at what borrowing really costs after the interest deduction: 8% × (1 - 25%) = 6%.\n\n| Piece | Computation | Amount |\n|---|---|---:|\n| After-tax payment | $50,000 × 75% | $37,500 a year |\n| Discount rate | 8% × 75% | 6% |\n| Annuity factor, 4 periods at 6% | Given | 3.465106 |\n| PV of after-tax cost of leasing | $37,500 × 3.465106 | $129,941 |\n\nThe buy side is measured the same way: the price, less the present value of the depreciation tax savings, at the same 6%. Beyond the numbers, maintenance terms and the risk of obsolescence, which a lessor usually bears, can tip the decision. See [Lease or Buy Decisions](/bar/business-analysis-prospective/investment-alternatives#lease-or-buy-decisions).",
+      "text": "Leasing commits a company to fixed payments, much like borrowing. So compare leasing with borrowing to buy, using the present value of each one's after-tax cost. Choose the lower.\n\nFor the lease:\n\n- **Use after-tax payments.** When they are deductible, each costs payment × (1 - tax rate).\n- **Discount at the after-tax cost of debt.** Interest is deductible, so 8% borrowing really costs 6%.\n\nMaintenance terms and the risk of obsolescence can also affect the decision. See [Lease or Buy Decisions](/bar/business-analysis-prospective/investment-alternatives#lease-or-buy-decisions).",
       "followups": [
         "Who keeps the residual value in a lease?",
         "Why do the loan payments drop out of the buy side?",
         "What qualitative factors favor leasing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00316.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00316.mcq-explain-choices": 1,
-    "MCQ-BAR-00316.mcq-concept": 1,
+    "MCQ-BAR-00316.mcq-concept": 2,
     "MCQ-BAR-00316.mcq-steps": 1
   }
 }

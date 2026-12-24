@@ -3,33 +3,33 @@
   "hash": "19ed3a0d6ec0",
   "answers": [
     {
-      "id": "MCQ-ISC-00763.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00763.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is unmodified, since the two controls together meet the commitment. The criterion is judged considering every control that addresses it, and the expedited process closes the gap the monthly cycle leaves.\n\n**Unmodified, since the two controls together meet the commitment.** This is the answer. The expedited process is in Grizzly's description, was tested and operated effectively all year, and installs critical patches within 4 days, inside the 10-day commitment. So, considering both controls, the controls are suitably designed to meet the commitment, and there is nothing to modify.\n\n**Qualified, since the monthly cycle alone is too slow to meet 10 days.** On its own the monthly cycle would be a design deficiency, because it could leave a critical patch uninstalled for weeks. But the opinion is modified only when the criterion is not met considering all the controls that address it, and here it is met.\n\n**Adverse, since a design deficiency affects every criterion.** This fails twice. A design problem that leaves a criterion unmet leads to a qualified opinion when it is confined to that criterion, and adverse only when the problem is pervasive. And here the criterion is met, so there is no modification at all.\n\n**Not addressed, since only a Type 1 report gives a design opinion.** A Type 2 report also gives an opinion on suitability of design, and adds one on operating effectiveness.\n\nHad the expedited process been missing, or had it failed to operate effectively, the gap would modify the opinions on design and operating effectiveness for the related criterion.",
+      "text": "The answer is unmodified, since the two controls together meet the commitment. A criterion is judged considering every control that addresses it.\n\n**Unmodified, since the two controls together meet the commitment.** This is the answer. The expedited process is described, was effective all year, and patches within 4 days, inside the 10-day commitment.\n\n**Qualified, since the monthly cycle alone is too slow to meet 10 days.** Alone it would be deficient, but the opinion changes only when the criterion is unmet with all controls considered.\n\n**Adverse, since a design deficiency affects every criterion.** Adverse is for pervasive problems, and here the criterion is met.\n\n**Not addressed, since only a Type 1 report gives a design opinion.** A Type 2 report also gives a design opinion, and adds operating effectiveness.",
       "followups": [
         "What if the expedited process took 14 days?",
         "What conditions must the expedited process meet to count?",
         "What if the expedited process missed one critical patch?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00763.mcq-concept.v1",
+      "id": "MCQ-ISC-00763.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a design deficiency in one control is judged when another control addresses the same risk.\n\nThe idea: the opinion is about whether the criterion is met, not whether every single control would meet it alone. Controls often work as a team, with a slower routine process and a faster one for urgent cases. If the team, taken together, would meet the commitment, the design is suitable.\n\nThe rule: the opinion is modified only when, considering all the controls that address it, a criterion is not met. Another control counts only if it is in the description, was tested and operated effectively, and addresses the same risk in time to meet the commitment. A design deficiency that does leave a criterion unmet modifies the design opinion and, in a Type 2 report, the operating effectiveness opinion; the modification is qualified if confined to one or a few criteria and adverse if pervasive.\n\nApplied to Grizzly:\n\n| Control | Alone, meets 10 days? | In the description? | Tested and effective? |\n|---|---|---|---|\n| Monthly patch cycle | No: a critical patch could wait weeks | Yes | Not at issue |\n| Daily alert reading with installation within 4 days | Yes | Yes | Yes, all year |\n\nThe expedited process meets all three conditions and handles exactly the risk the monthly cycle cannot: critical patches. Together the controls would get a critical patch installed within 4 days.\n\nSo the opinion on suitability of design is unmodified for the related criterion. See [Other Controls That Address the Criterion](/isc/soc-engagements/evaluating-soc-2-controls#other-controls-that-address-the-criterion).",
+      "text": "The opinion asks whether the criterion is met, not whether each control would meet it alone. A slower routine process and a faster urgent one can work as a team.\n\nAnother control counts only if it is in the description, was tested and operated effectively, and addresses the risk in time. An opinion is modified only when a criterion is unmet with all its controls considered.\n\nGrizzly's expedited process handles exactly the critical patches the monthly cycle cannot, within 4 days.\n\nSee [Other Controls That Address the Criterion](/isc/soc-engagements/evaluating-soc-2-controls#other-controls-that-address-the-criterion).",
       "followups": [
         "Is the expedited process redundant or compensating?",
         "What if the expedited process weren't in the description?",
         "When does a design deficiency lead to an adverse opinion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00763.mcq-explain-choices": 1,
-    "MCQ-ISC-00763.mcq-concept": 1,
+    "MCQ-ISC-00763.mcq-explain-choices": 2,
+    "MCQ-ISC-00763.mcq-concept": 2,
     "MCQ-ISC-00763.mcq-remember": 1
   }
 }

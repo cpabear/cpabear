@@ -3,16 +3,16 @@
   "hash": "5f86fcfca2c4",
   "answers": [
     {
-      "id": "MCQ-AUD-01135.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01135.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a direct examination of the emissions. In a direct examination under AT-C 206, the practitioner does the measuring or evaluating against the criteria. No assertion from the responsible party is needed, and the opinion conveys the results of the practitioner's own measurement.\n\n**A direct examination of the emissions.** This is the answer. Kodiak has not measured its emissions and will not give an assertion, but it wants the CPA to measure them against a suitable, publicly available protocol and to express an opinion. That is exactly what a direct examination is for.\n\n**An assertion-based examination of the emissions.** An assertion-based examination under AT-C 205 starts from the responsible party's own measurement and the written assertion the practitioner requests. Kodiak has done neither, so this engagement does not fit.\n\n**A review of the emissions.** A review under AT-C 210 gives limited assurance and ends with a negative-form conclusion, not the opinion Kodiak asked for.\n\n**No examination, because one requires an assertion.** This was true before SSAE 21. Since SSAE 21 added AT-C 206, a practitioner may examine a subject matter without an assertion, as long as the criteria are suitable.\n\nKodiak's acceptance of responsibility for its emissions makes it the responsible party. What it lacks is a measurement and an assertion of its own, and a direct examination needs neither.",
+      "text": "The answer is a direct examination of the emissions. Under AT-C 206, the practitioner measures or evaluates against the criteria, with no assertion needed.\n\n**A direct examination of the emissions.** This is the answer. Kodiak has not measured its emissions, the criteria are suitable, and it wants an opinion.\n\n**An assertion-based examination of the emissions.** AT-C 205 starts from the responsible party's own measurement and written assertion. Kodiak has neither.\n\n**A review of the emissions.** A review gives limited assurance with a negative-form conclusion, not an opinion.\n\n**No examination, because one requires an assertion.** SSAE 21 added AT-C 206, which removed that requirement.",
       "followups": [
         "What did SSAE 21 change about examination engagements?",
         "How does the report differ when management gives an assertion?",
         "Must the CPA be independent of Kodiak here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-AUD-01135.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-AUD-01135.mcq-explain-choices": 1,
+    "MCQ-AUD-01135.mcq-explain-choices": 2,
     "MCQ-AUD-01135.mcq-concept": 1,
     "MCQ-AUD-01135.mcq-remember": 1
   }

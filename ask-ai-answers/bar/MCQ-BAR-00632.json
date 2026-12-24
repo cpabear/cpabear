@@ -3,33 +3,33 @@
   "hash": "0fcd451afc33",
   "answers": [
     {
-      "id": "MCQ-BAR-00632.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00632.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Do not consolidate Sun Bear, since Kodiak is its primary beneficiary.\" Sun Bear is a variable interest entity, so the VIE model decides who consolidates it, and Bear's majority of the votes does not.\n\n**Consolidate Sun Bear, since Bear owns most of its voting shares.** This applies the voting interest model, which would be right for an ordinary company. But the VIE analysis comes first, and Sun Bear's equity at risk is too small to finance its activities without additional subordinated financial support. For a VIE, a majority of the votes does not decide who consolidates.\n\n**Consolidate Sun Bear, since Bear absorbs losses through its 60% equity.** Bear's equity does expose it to Sun Bear's losses, but exposure is only half of the primary beneficiary test. The primary beneficiary must also have the power to direct the activities that most significantly affect Sun Bear's economic performance, and the management agreement gives that power to Kodiak.\n\n**Do not consolidate Sun Bear, since Kodiak is its primary beneficiary.** This is the answer. Kodiak makes Sun Bear's leasing and financing decisions under an agreement the equity holders cannot cancel, so it has the power. Its guarantee of all of Sun Bear's debt exposes it to losses that could be significant. Having both makes Kodiak the primary beneficiary, and only one party can be. Bear accounts for its interest without consolidating Sun Bear and discloses its involvement with the VIE.\n\n**Consolidate Sun Bear, since Kodiak holds none of its equity.** This assumes the primary beneficiary must be an equity holder. It need not be: ownership percentages do not decide it, and a party with no equity at all can have both power and economic exposure, as Kodiak does through its management agreement and its guarantee.",
+      "text": "The answer is Do not consolidate Sun Bear, since Kodiak is its primary beneficiary. Sun Bear is a variable interest entity, so the VIE model decides, not Bear's voting majority.\n\n**Consolidate Sun Bear, since Bear owns most of its voting shares.** That is the voting model, which applies only when the entity is not a VIE.\n\n**Consolidate Sun Bear, since Bear absorbs losses through its 60% equity.** Loss exposure is only half the test. Bear also needs power, which the agreement gives Kodiak.\n\n**Do not consolidate Sun Bear, since Kodiak is its primary beneficiary.** This is the answer. Kodiak has the power (decisions under an agreement owners cannot cancel) and the exposure (it guarantees all the debt). Bear discloses its involvement.\n\n**Consolidate Sun Bear, since Kodiak holds none of its equity.** A primary beneficiary need not own equity, so Kodiak can still consolidate.",
       "followups": [
         "Why does the VIE analysis come before the voting model?",
         "What does Bear disclose about its involvement with Sun Bear?",
         "Can a small equity holder ever be the primary beneficiary?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00632.mcq-concept.v1",
+      "id": "MCQ-BAR-00632.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the order of the two consolidation models and the two-part primary beneficiary test.\n\nA company consolidates any entity in which it has a controlling financial interest, and there are two routes to one. For most companies, votes show who is in charge, so the voting interest model consolidates the owner of more than 50% of the voting shares. Some entities, though, are built so that votes do not show who is really in charge or who bears the risks. Those are variable interest entities, and for them the VIE model looks past the votes to power and economic exposure. The VIE analysis always comes first: if the entity is a VIE, the voting interest model does not apply to it.\n\nA VIE is consolidated by its primary beneficiary, the one party that passes both tests:\n\n| Test | Bear | Kodiak |\n|---|---|---|\n| Power to direct the activities that most significantly affect performance | No: Kodiak makes the leasing and financing decisions | Yes, under a management agreement the equity holders cannot cancel |\n| Obligation to absorb losses, or right to receive benefits, that could be significant | Yes, through its 60% equity | Yes, through its guarantee of all of Sun Bear's debt |\n\nBear passes only the economics test; Kodiak passes both. So Kodiak consolidates all of Sun Bear and presents the other parties' equity in it as a noncontrolling interest. Bear does not consolidate Sun Bear, despite its 60% of the votes; it accounts for its interest without consolidation and discloses its involvement with the VIE. See [Two Ways to Have Control](/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#two-ways-to-have-control).",
+      "text": "A company consolidates what it controls. For ordinary companies, votes show control. Some entities are built so votes do not: VIEs. The VIE analysis comes first.\n\nThe primary beneficiary passes both tests:\n\n| Test | Bear | Kodiak |\n|---|---|---|\n| Power to direct the activities that most significantly affect performance | No: Kodiak makes the leasing and financing decisions | Yes, under a management agreement the equity holders cannot cancel |\n| Obligation to absorb losses, or right to receive benefits, that could be significant | Yes, through its 60% equity | Yes, through its guarantee of all of Sun Bear's debt |\n\nSo Kodiak consolidates Sun Bear and shows the others' equity as a noncontrolling interest. Bear does not, despite its 60%.\n\nSee [Two Ways to Have Control](/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#two-ways-to-have-control).",
       "followups": [
         "What if two parties had to approve every key decision?",
         "Is a guarantee of debt a variable interest?",
         "What made Sun Bear a VIE in the first place?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00632.mcq-explain-choices": 1,
-    "MCQ-BAR-00632.mcq-concept": 1,
+    "MCQ-BAR-00632.mcq-explain-choices": 2,
+    "MCQ-BAR-00632.mcq-concept": 2,
     "MCQ-BAR-00632.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "d9d4edd8011a",
   "answers": [
     {
-      "id": "MCQ-TCP-00346.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00346.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Stock basis reduced by the dividend part of the cash.\" The other three entries follow the rules; this one does not.\n\n**Stock basis increased by Grizzly's tax-exempt interest.** This entry is right. Tax-exempt income increases stock basis, even though it never enters AAA. Grizzly tracks it in the other adjustments account, but on Sam's Form 7203 it is an increase like any other income item.\n\n**Stock basis reduced by the land's FMV, not its basis to Grizzly.** This entry is right. Grizzly recognizes gain on distributing the land as if it sold it at FMV, the gain passes through and increases Sam's basis, and the distribution then reduces basis by the land's FMV. Sam also takes the land at FMV.\n\n**Debt basis restored first by the year's net increase.** This entry is right. Earlier losses reduced the loan's basis, and a net increase restores reduced debt basis, up to its original amount, before it increases stock basis.\n\n**Stock basis reduced by the dividend part of the cash.** This is the error. A distribution from an S corporation with AE&P comes out of AAA first, then AE&P, then remaining basis. The AAA layer and any return of basis reduce stock basis. The dividend layer out of AE&P does not, because Sam is taxed on it as a dividend.\n\nCorrecting the error raises Sam's ending stock basis by the amount of the dividend.",
+      "text": "The answer is \"Stock basis reduced by the dividend part of the cash.\"\n\n**Stock basis increased by Grizzly's tax-exempt interest.** This entry is right. Tax-exempt income increases stock basis.\n\n**Stock basis reduced by the land's FMV, not its basis to Grizzly.** This entry is right. Grizzly's gain on the land raises Sam's basis, and the distribution reduces it by the FMV.\n\n**Debt basis restored first by the year's net increase.** This entry is right. A net increase first restores reduced debt basis, up to the loan's original amount.\n\n**Stock basis reduced by the dividend part of the cash.** This is the answer, because the entry is wrong. A distribution comes from the accumulated adjustments account (AAA), then accumulated E&P (AE&P), then remaining basis. The AE&P layer is a taxable dividend, so it does not reduce basis.",
       "followups": [
         "How does the land's gain affect Grizzly's AAA?",
         "Which parts of Form 7203 show stock and debt basis?",
         "What other errors turn up often on Form 7203?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00346.mcq-concept.v1",
+      "id": "MCQ-TCP-00346.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the review of a shareholder's basis schedule, Form 7203, against the rules for stock and debt basis, and in particular how a dividend out of AE&P is treated.\n\nOne idea runs through every entry. Basis tracks what the shareholder has invested and been taxed on, less what has come out tax-free. Income, taxable or tax-exempt, adds to basis. A distribution reduces basis only to the extent it comes out tax-free; the part taxed as a dividend leaves basis alone.\n\n| Draft entry | Rule | Right? |\n|---|---|---|\n| Tax-exempt interest increases stock basis | All income items increase basis, tax-exempt included | Yes |\n| Land distribution reduces basis by FMV | Gain passes through first; distribution measured at FMV | Yes |\n| Net increase restores debt basis first | Reduced debt basis is restored before stock basis | Yes |\n| Dividend part of the cash reduces stock basis | Only the AAA layer and any return of basis reduce it | No |\n\nWith AE&P, Grizzly's cash came out in layers: AAA (tax-free, reduces basis), then AE&P (a dividend, taxed to Sam, no effect on basis), then any remaining basis. Reducing basis by the dividend would tax Sam twice on the same dollars: once as a dividend now, and again later, as a larger gain on a sale or a taxable distribution, because less basis would be left to cover it.\n\nSo the dividend entry is the error, and fixing it raises Sam's ending stock basis by the dividend. See [Reviewing Stock and Debt Basis Schedules](/tcp/entity-tax-compliance/s-corporations#reviewing-stock-and-debt-basis-schedules).",
+      "text": "Basis tracks what a shareholder has invested and been taxed on, less what has come out tax-free. So income, taxable or tax-exempt, adds to basis. A distribution reduces basis only to the extent it comes out tax-free.\n\nWith accumulated E&P (AE&P), Grizzly's cash comes out in layers:\n\n1. The accumulated adjustments account (AAA): tax-free, reduces basis.\n2. AE&P: a dividend, taxed to Sam, no effect on basis.\n3. Any remaining basis.\n\nReducing basis by the dividend would tax Sam twice: once on the dividend now, and again later, because less basis would be left to offset a sale or distribution. That makes the dividend entry the error. See [Reviewing Stock and Debt Basis Schedules](/tcp/entity-tax-compliance/s-corporations#reviewing-stock-and-debt-basis-schedules).",
       "followups": [
         "How would a guaranteed bank loan show up as an error?",
         "Why is Form 7203 the shareholder's form, not Grizzly's?",
         "What does Part III of Form 7203 show?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-TCP-00346.mcq-explain-choices": 1,
-    "MCQ-TCP-00346.mcq-concept": 1,
+    "MCQ-TCP-00346.mcq-explain-choices": 2,
+    "MCQ-TCP-00346.mcq-concept": 2,
     "MCQ-TCP-00346.mcq-remember": 1
   }
 }

@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00801.mcq-concept.v1",
+      "id": "MCQ-AUD-00801.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how related party findings affect the opinion. The chapter sorts them into three kinds of problem:\n\n| Problem | Example | Opinion |\n|---|---|---|\n| None: properly accounted for and disclosed | Purchases from a CEO-owned supplier, fully disclosed | Unmodified, with an optional emphasis-of-matter paragraph |\n| Misstatement: a departure from the framework | An undisclosed material transaction, or an unsupported arm's-length claim | Qualified or adverse |\n| Scope limitation: no sufficient appropriate evidence | Management will not provide records of transactions with a company the CEO owns | Qualified or disclaimer |\n\nWithin each row, pervasiveness picks the opinion: material but not pervasive is qualified; pervasive is adverse for a misstatement and a disclaimer for a scope limitation.\n\nWhen management imposes the limitation, the auditor also tells those charged with governance and considers what the refusal says about management's integrity and its other representations. When the possible effects are pervasive, withdrawal may be appropriate where practicable.\n\nPanda disclosed the relationship and the $900,000 of purchases, so nothing is shown to be misstated. But management withholds the contracts and invoices and blocks contact with the seller, and no other evidence is available: a scope limitation. With possible effects that are material but not pervasive, the opinion is qualified because of a scope limitation. See [Effect on the Auditor's Report](/aud/auditing-specific-accounts-and-transactions/auditing-related-parties#effect-on-the-auditors-report).",
+      "text": "Related party findings lead to three kinds of result:\n\n- **No problem** (properly accounted for and disclosed): unmodified, with an optional emphasis-of-matter paragraph.\n- **Misstatement** (such as an undisclosed material transaction): qualified, or adverse if pervasive.\n- **Scope limitation** (such as withheld records): qualified, or a disclaimer if the possible effects are pervasive.\n\nWhen management imposes the limitation, the auditor also tells those charged with governance and weighs what the refusal says about management's integrity and other representations. With pervasive possible effects, withdrawal may be appropriate where practicable.\n\nPanda disclosed the purchases, so no misstatement is shown. But management withholds the documents and blocks contact with the seller. That is a scope limitation that is not pervasive, so the opinion is qualified.\n\nSee [Effect on the Auditor's Report](/aud/auditing-specific-accounts-and-transactions/auditing-related-parties#effect-on-the-auditors-report).",
       "followups": [
         "Does the auditor tell those charged with governance?",
         "When is withdrawal appropriate for a related party limitation?",
         "What if Panda had left the purchases out of the notes?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00801.mcq-explain-choices": 1,
-    "MCQ-AUD-00801.mcq-concept": 1,
+    "MCQ-AUD-00801.mcq-concept": 2,
     "MCQ-AUD-00801.mcq-remember": 1
   }
 }

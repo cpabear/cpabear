@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00757.mcq-concept.v1",
+      "id": "MCQ-FAR-00757.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests whether membership dues are a contribution or an exchange, and what that means for timing.\n\nIn plain English, a contribution is a gift: the donor gets nothing of equal value back. An exchange is a sale: the member pays and receives something worth about the same. Dues that buy free admission, a magazine, and gift shop discounts worth about what members pay are a sale of a year of benefits.\n\nThe rule: dues that buy benefits of roughly equal value are an exchange transaction, not a contribution, so they follow ASC 606 and are earned over the membership period. Cash received before the benefits are provided is a contract liability, dues received in advance. It is not a restriction: no donor has limited anything, and the NFP still owes members their benefits.\n\nFor Grizzly, the $60,000 (400 × $150) is earned at $5,000 a month:\n\n```journal\nOct 1, Year 1\nDr. Cash[a] 60,000\nCr. Dues received in advance[l] 60,000\n```\n\n```journal\nDec 31, Year 1\nDr. Dues received in advance[l] 15,000\nCr. Membership dues[r] 15,000\n```\n\nThree months earned gives $15,000 of revenue, and $45,000 remains a liability. Grizzly's $36,000 of December dues for the next year is the same idea in [Membership Dues Received in Advance](/far/specialized-reporting/nfp-statement-of-financial-position#5-membership-dues-received-in-advance): none of that membership year had passed, so all of it was a liability.",
+      "text": "Dues that buy benefits worth about what members pay are an **exchange**, not a contribution. They follow ASC 606 and are earned over the membership period.\n\nCash received before the benefits are provided is a liability, **dues received in advance**. It is not a donor restriction.\n\nGrizzly has earned three of 12 months by December 31.\n\nSee [Membership Dues Received in Advance](/far/specialized-reporting/nfp-statement-of-financial-position#5-membership-dues-received-in-advance).",
       "followups": [
         "How does a contribution differ from an exchange?",
         "What if the membership had started on July 1?",
         "Are dues received in advance part of net assets?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00757.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00757.mcq-explain-choices": 1,
-    "MCQ-FAR-00757.mcq-concept": 1,
+    "MCQ-FAR-00757.mcq-concept": 2,
     "MCQ-FAR-00757.mcq-steps": 1
   }
 }

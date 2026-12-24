@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00791.mcq-concept.v1",
+      "id": "MCQ-AUD-00791.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what a change of lawyers can signal.\n\nIn plain English, a law firm that handled a client's cases for years and then resigned may have had a reason that matters to the audit. A lawyer may be required to resign when the client disregards the lawyer's advice on accounting for or disclosing a legal matter. So when the auditor learns that the entity has changed law firms or that its lawyer has resigned, it considers asking why.\n\nThe resignation fits with the chapter's other rules about the lawyer's response:\n\n- **It is not a scope limitation.** Nothing has been refused, and the auditor can still seek evidence.\n- **Management's explanation does not settle it.** Representations supplement other evidence; they do not replace the auditor's inquiry.\n- **The new firm cannot cover the whole year.** It knows only what it has handled since it took over.\n\nPolar's former firm handled its product liability litigation for years and resigned in November, Year 1. If it left because Polar ignored its advice on how to account for or disclose the cases, those cases may be misstated or missing from the statements. So the auditor most likely inquires about the reasons the former firm resigned. See [Limits on the Lawyer's Response](/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#limits-on-the-lawyers-response).",
+      "text": "A lawyer may be required to resign when the client disregards advice on accounting for or disclosing a legal matter. So a change of law firm or a resignation should lead the auditor to consider asking why.\n\nIt is not a scope limitation, since nothing has been refused. Management's \"routine\" explanation does not settle it, and the new firm knows only what it has handled. If Polar ignored the old firm's advice, the product liability cases may be misstated or missing. See [Limits on the Lawyer's Response](/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#limits-on-the-lawyers-response).",
       "followups": [
         "What if the inquiry reveals a disagreement over disclosure?",
         "Does the auditor also write to in-house counsel?",
         "Why isn't the new firm's response enough?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00791.mcq-explain-choices": 1,
-    "MCQ-AUD-00791.mcq-concept": 1,
+    "MCQ-AUD-00791.mcq-concept": 2,
     "MCQ-AUD-00791.mcq-remember": 1
   }
 }

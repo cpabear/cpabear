@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01013.mcq-concept.v1",
+      "id": "MCQ-BAR-01013.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how two facts, the kind of plan and the kind of contribution, decide an OPEB plan's RSI.\n\nThe idea: when an OPEB plan is administered through a qualifying trust, its reporting follows the pension model. Trust assets are set aside for good, so they are subtracted from the promised benefits. And when there is a measure of what the employer should contribute, the RSI shows whether it did.\n\n**First question: is there a qualifying trust?** Contributions are irrevocable, assets are dedicated to paying benefits under the plan's terms, and assets are legally protected from creditors. If yes, the employer reports a **net OPEB liability** (the total OPEB liability less plan fiduciary net position). If no, it reports the total OPEB liability.\n\n**Second question: is there a required contribution?** For a trust plan, a schedule of employer contributions is presented when an actuarially determined, statutory, or contractual contribution exists. A plan with no trust has no contribution schedule at all.\n\n| Bear City's facts | Result |\n|---|---|\n| The trust meets all three criteria | Net OPEB liability; schedule of changes in the net OPEB liability and related ratios |\n| Contributions are actuarially determined | Schedule of employer contributions |\n\nSo the answer is the net OPEB liability, and yes, a schedule of employer contributions. See [OPEB Schedules (GASB 74 and 75)](/bar/governmental-financial-statements/required-supplementary-information#opeb-schedules-gasb-74-and-75).",
+      "text": "Two questions decide an OPEB plan's RSI:\n\n- **Is there a qualifying trust?** Contributions are irrevocable, assets are dedicated to benefits, and assets are protected from creditors. If yes, report a **net** OPEB liability (total liability less plan net position). If no, report the total.\n- **Is there a required contribution?** A trust plan with an actuarially determined, statutory, or contractual contribution also presents a schedule of employer contributions.\n\nBear City meets both. See [OPEB Schedules (GASB 74 and 75)](/bar/governmental-financial-statements/required-supplementary-information#opeb-schedules-gasb-74-and-75).",
       "followups": [
         "What OPEB disclosures go in the notes, not RSI?",
         "What does a non-trust plan's note to the schedule say?",
         "Are OPEB schedules also built up prospectively?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-01013.mcq-explain-choices": 1,
-    "MCQ-BAR-01013.mcq-concept": 1,
+    "MCQ-BAR-01013.mcq-concept": 2,
     "MCQ-BAR-01013.mcq-remember": 1
   }
 }

@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00931.mcq-concept.v1",
+      "id": "MCQ-BAR-00931.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests GASB Statement No. 24's test for pass-through grants.\n\nThe idea: a government that receives a grant and hands it to someone else might be a mere courier, or it might be a participant in the program. A courier reports the money as passing through its hands; a participant reports it as its own revenue and spending. The test is whether the government is involved beyond handing over the cash.\n\n| Type of involvement | Examples |\n|---|---|\n| Administrative involvement | Monitoring secondary recipients for compliance; choosing eligible recipients or projects; discretion over how the money is allocated |\n| Direct financial involvement | Paying some program costs under a matching requirement; being liable for disallowed costs |\n\nWith **either** kind, the grant is the government's own: revenue when received, and expenditures when passed on, usually in a special revenue fund. With **neither**, the government is a **cash conduit**, and the grant is a fiduciary activity reported as additions and deductions in a custodial fund.\n\nBear City does not monitor the transit district, has no matching requirement, and has no discretion over the money, so it has no administrative involvement. But the grant agreement makes it liable for disallowed costs, which is direct financial involvement, and one kind is enough:\n\n```journal\nDr. Cash[a] 1,500,000\nCr. Grant Revenue[r] 1,500,000\n```\n\n```journal\nDr. Expenditures (grant to transit district)[xp] 1,500,000\nCr. Cash[a] 1,500,000\n```\n\nSee [Pass-Through Grants](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#pass-through-grants).",
+      "text": "Under GASB 24, a pass-through grant is the government's own if it has **either** kind of involvement:\n\n| Involvement | Examples |\n|---|---|\n| Administrative | Monitoring recipients; choosing recipients or projects; discretion over allocation |\n| Direct financial | Paying part of program costs under a match; liability for disallowed costs |\n\nThen it is revenue and expenditures, usually in a special revenue fund. With **neither**, the government is a **cash conduit** and uses a custodial fund.\n\nBear City has no administrative involvement, but its liability for disallowed costs is direct financial involvement. It records:\n\n```journal\nDr. Cash[a] 1,500,000\nCr. Grant Revenue[r] 1,500,000\n```\n\n```journal\nDr. Expenditures (grant to transit district)[xp] 1,500,000\nCr. Cash[a] 1,500,000\n```\n\nSee [Pass-Through Grants](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#pass-through-grants).",
       "followups": [
         "How would a cash conduit record the grant?",
         "Why does choosing the recipient count as involvement?",
         "Would a proprietary fund report expenses instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00931.mcq-explain-choices": 1,
-    "MCQ-BAR-00931.mcq-concept": 1,
+    "MCQ-BAR-00931.mcq-concept": 2,
     "MCQ-BAR-00931.mcq-remember": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00209.mcq-concept.v1",
+      "id": "MCQ-TCP-00209.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the two-part test for a qualified Roth IRA distribution, and what happens when only the age part is met.\n\nIn plain English, a Roth IRA's earnings come out tax-free only if the account has been open long enough and the owner has reached a qualifying event, most often age 59½. Meeting one test is not enough. When a withdrawal is not qualified, the ordering rules decide what is taxed, and the 10% additional tax is a separate question that turns on age.\n\nThe rules from the chapter:\n\n1. **Qualified distribution:** the owner's first Roth IRA was opened at least 5 years earlier, **and** the owner is 59½ or older, disabled, or deceased, or uses up to $10,000 for a first home. The five-year period begins January 1 of the year of the first contribution.\n2. **Nonqualified withdrawal:** contributions come out first (tax-free), then conversions, then earnings (ordinary income).\n3. **Additional tax:** 10% on taxable earnings, but only before 59½ and without an exception.\n\n| Test or step | Mia | Result |\n|---|---|---|\n| Five years | Period runs January 1, 2023, through December 31, 2027 | Not met in 2026 |\n| Age 59½ | 61 | Met |\n| Qualified? | | No |\n| Contributions out first | $18,000 | Tax-free |\n| Earnings next | $2,000 | Ordinary income |\n| Additional tax | Over 59½ | $0 |\n\nSo the answer is $2,000; $0. See [Roth IRA](/tcp/personal-financial-planning/#roth-ira).",
+      "text": "Roth IRA earnings come out tax-free only in a **qualified distribution**, which needs both of these:\n\n- At least five years since January 1 of the year of the owner's first Roth IRA contribution.\n- The owner is 59½ or older, disabled, or deceased, or uses up to $10,000 for a first home.\n\nIf a withdrawal is not qualified, contributions come out first (tax-free), then conversions, then earnings (ordinary income). The 10% additional tax is a separate question: it applies to taxable earnings only before 59½ and without an exception.\n\nMia meets the age test but not the five-year test. So some earnings are taxed, with no additional tax. See [Roth IRA](/tcp/personal-financial-planning/#roth-ira).",
       "followups": [
         "How does the first-home exception fit the two-part test?",
         "Would a 2028 withdrawal be entirely tax-free?",
         "Where do conversions fall in the withdrawal order?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00209.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00209.mcq-explain-choices": 1,
-    "MCQ-TCP-00209.mcq-concept": 1,
+    "MCQ-TCP-00209.mcq-concept": 2,
     "MCQ-TCP-00209.mcq-steps": 1
   }
 }

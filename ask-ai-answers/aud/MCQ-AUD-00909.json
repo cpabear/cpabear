@@ -3,33 +3,33 @@
   "hash": "8b61c43f2cbb",
   "answers": [
     {
-      "id": "MCQ-AUD-00909.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00909.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that no audit of it was required or performed. Because Bear does not have an integrated audit, the issuer report's Basis for Opinion section says so in plain words and states that it expresses no opinion on internal control.\n\n**That no audit of it was required or performed.** This is the answer. The report reads: \"The Company is not required to have, nor were we engaged to perform, an audit of its internal control over financial reporting.\" It goes on to say that the audit included obtaining an understanding of internal control, \"but not for the purpose of expressing an opinion on the effectiveness\" of it, and ends, \"Accordingly, we express no such opinion.\"\n\n**That the firm's separate report expresses an opinion on it.** This is what a larger public company's report says. When a company has an integrated audit, the report on the financial statements refers to the auditor's report on internal control. Bear is a smaller reporting company that is not required to have that audit, and the firm was not engaged to do one, so there is no separate report to refer to.\n\n**That internal control was effective, based on the audit of the statements.** An audit of the financial statements does require an understanding of internal control, but only to plan and perform the audit. That understanding is not a basis for concluding that controls are effective, and the report says expressly that it expresses no such opinion.\n\n**Nothing, because the report covers only the financial statements.** The opinion does cover only the financial statements, but the report does not stay silent about internal control. Whenever there is no integrated audit, the issuer report's Basis for Opinion section includes the sentences quoted above.",
+      "text": "The answer is that no audit of it was required or performed. Bear has no integrated audit (of both the statements and internal control), and the report says so.\n\n**That no audit of it was required or performed.** This is the answer. Basis for Opinion says Bear is not required to have, nor was the firm engaged to perform, such an audit: \"Accordingly, we express no such opinion.\"\n\n**That the firm's separate report expresses an opinion on it.** That happens only with an integrated audit, which Bear does not have.\n\n**That internal control was effective, based on the audit of the statements.** The auditor studies internal control only to plan the audit, which cannot show that controls are effective.\n\n**Nothing, because the report covers only the financial statements.** The report is not silent: it must say no opinion on internal control is given.",
       "followups": [
         "What does a larger public company's report say instead?",
         "Which other elements appear only in the issuer report?",
         "Does the nonissuer report say anything similar about internal control?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00909.mcq-concept.v1",
+      "id": "MCQ-AUD-00909.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what an issuer report says about internal control over financial reporting when there is no integrated audit.\n\nThe idea: readers of a public company's audit report might assume the auditor also vouched for the company's controls. Some issuers do get that opinion, in an integrated audit. Others, like a smaller reporting company that is not required to have one, do not. The report has to make clear which situation applies.\n\nThe rule, as the issuer sample shows it, is a short passage in the Basis for Opinion section with three parts:\n\n1. The company is not required to have, nor was the firm engaged to perform, an audit of its internal control over financial reporting.\n2. The audit included obtaining an understanding of internal control, but not for the purpose of expressing an opinion on its effectiveness.\n3. Accordingly, the firm expresses no such opinion.\n\nA company with an integrated audit gets a different sentence: a reference to the auditor's report on internal control.\n\nFor Bear, a smaller reporting company with no requirement and no engagement, the first version applies. The report does not stay silent, does not point to a separate report that does not exist, and does not draw a conclusion about effectiveness from the audit of the statements. It says that no audit of internal control was required or performed. See [Unmodified Opinion](/aud/completing-the-audit-and-reporting/sample-audit-reports#unmodified-opinion).",
+      "text": "Readers of an issuer's audit report might assume the auditor also vouched for the company's controls. That is true only in an integrated audit. So the report must make clear which situation applies.\n\nWhen there is no integrated audit, Basis for Opinion says three things:\n\n1. The company is not required to have, nor was the firm engaged to perform, an audit of its internal control over financial reporting.\n2. The auditor obtained an understanding of internal control, but not to give an opinion on its effectiveness.\n3. So the firm expresses no such opinion.\n\nBear has no requirement and no engagement, so this wording applies. See [Unmodified Opinion](/aud/completing-the-audit-and-reporting/sample-audit-reports#unmodified-opinion).",
       "followups": [
         "Why must the auditor understand internal control at all?",
         "Does the nonissuer report say the same thing about controls?",
         "Is understanding controls the same as testing them?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00909.mcq-explain-choices": 1,
-    "MCQ-AUD-00909.mcq-concept": 1,
+    "MCQ-AUD-00909.mcq-explain-choices": 2,
+    "MCQ-AUD-00909.mcq-concept": 2,
     "MCQ-AUD-00909.mcq-remember": 1
   }
 }

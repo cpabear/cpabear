@@ -3,33 +3,33 @@
   "hash": "04a0bd017809",
   "answers": [
     {
-      "id": "MCQ-AUD-00280.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00280.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the $90,000 cash payment to a consultant for unspecified services. AU-C 250 lists both unusual payments in cash and payments to consultants for unspecified services as information that may indicate noncompliance, and this payment has both features.\n\n**A $40,000 legal fee for drafting the credit agreement.** The service is documented and ordinary. Legal fees are a normal business expense, and nothing about this one's amount or purpose is unusual.\n\n**A $25,000 license fee to the state agency that regulates the trucks.** A payment to a regulator can sound like regulatory trouble, but a routine license fee is a normal cost of operating under regulation. Payments of fines or penalties would be an indicator; a license fee is not.\n\n**A $60,000 sales commission at the usual 3% rate.** The indicator in the standard is a commission or agent's fee that appears excessive compared with what the entity or its industry ordinarily pays, or with the services received. This one is at Grizzly's usual rate and goes to its regular agent, so it is not excessive, even though it is a large amount.\n\n**A $90,000 cash payment to a consultant for unspecified services.** This is the answer. Cash leaves a thin trail, and a payment with no description of what was bought has no visible business reason. Together they are a classic sign of possible bribery.\n\nAn indicator is not proof. The auditor follows up by obtaining an understanding of the matter and the information it needs to evaluate the possible effect on the statements.",
+      "text": "The answer is the $90,000 cash payment to a consultant for unspecified services. Both unusual cash payments and unspecified services are listed indicators.\n\n**A $40,000 legal fee for drafting the credit agreement.** This is a documented, ordinary expense with a clear business purpose.\n\n**A $25,000 license fee to the state agency that regulates the trucks.** A routine license fee is normal. Fines or penalties would be an indicator.\n\n**A $60,000 sales commission at the usual 3% rate.** Commissions are a concern when excessive. This one is at the usual rate.\n\n**A $90,000 cash payment to a consultant for unspecified services.** This is the answer. Cash leaves a thin trail, and no business purpose is shown.",
       "followups": [
         "What follow-up does the auditor perform on the cash payment?",
         "Would a commission at triple the usual rate be an indicator?",
         "Is a fine paid to a regulator an indicator?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00280.mcq-concept.v1",
+      "id": "MCQ-AUD-00280.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the indicators of possible noncompliance: what a violation looks like when it surfaces in ordinary audit work.\n\nFor other laws, the auditor's main defense beyond the specified procedures is staying alert, and that only works if the auditor recognizes the signs. AU-C 250 lists information that may indicate noncompliance. Some comes from outside the accounts: investigations by regulators, payments of fines or penalties, and adverse media comment. Other signs show up in the transactions the auditor tests:\n\n- Payments for unspecified services, or loans to consultants, related parties, employees, or government employees\n- Sales commissions or agent's fees that appear excessive compared with what the entity or its industry ordinarily pays, or with the services received\n- Purchases at prices well above or below market\n- Unusual payments in cash, purchases by cashier's checks payable to bearer, or transfers to numbered bank accounts\n- Unusual transactions with companies registered in tax havens\n- Unauthorized or improperly recorded transactions, or an information system without an adequate audit trail\n\nThe common thread is a payment that an ordinary business purpose does not explain.\n\nGrizzly's legal fee, license fee, and commission each have a documented purpose and a normal amount. The $90,000 payment fails on two counts: it was made in cash, and nothing says what the consultant did. That combination is what bribery often looks like.\n\nAn indicator is not proof. It is the reason to take the steps for possible noncompliance: understand the matter and gather the information needed to evaluate its effect. So the answer is the cash payment to a consultant for unspecified services. See [Indicators of Possible Noncompliance](/aud/audit-planning-and-risk-assessment/compliance-with-laws-and-regulations#indicators-of-possible-noncompliance).",
+      "text": "The auditor stays alert for signs of noncompliance. AU-C 250 indicators include:\n\n- Regulatory investigations, fines, or adverse media comment\n- Payments for unspecified services, or loans to consultants, related parties, or employees\n- Excessive commissions or agent's fees\n- Prices well above or below market\n- Unusual cash payments or transfers to numbered accounts\n- Unusual dealings with tax haven companies\n- Unauthorized or poorly recorded transactions\n\nThe common thread is a payment no ordinary business purpose explains. An indicator is not proof; the auditor follows it up.\n\nSee [Indicators of Possible Noncompliance](/aud/audit-planning-and-risk-assessment/compliance-with-laws-and-regulations#indicators-of-possible-noncompliance).",
       "followups": [
         "Why are purchases far above market prices a warning sign?",
         "Does AS 2405 list similar indicators for issuers?",
         "Does an indicator mean the auditor must report the payment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00280.mcq-explain-choices": 1,
-    "MCQ-AUD-00280.mcq-concept": 1,
+    "MCQ-AUD-00280.mcq-explain-choices": 2,
+    "MCQ-AUD-00280.mcq-concept": 2,
     "MCQ-AUD-00280.mcq-remember": 1
   }
 }

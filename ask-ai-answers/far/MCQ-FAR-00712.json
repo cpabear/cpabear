@@ -3,33 +3,33 @@
   "hash": "33e4c289126c",
   "answers": [
     {
-      "id": "MCQ-FAR-00712.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00712.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"An analysis by function and nature, in a statement or the notes.\" Every NFP, not only a voluntary health and welfare entity, must present an analysis of its expenses by both function and nature, and it may choose where to put it.\n\n**Nothing, because only voluntary health and welfare entities report it.** This is the former rule. Voluntary health and welfare entities used to be the only NFPs required to present a statement of functional expenses. The FASB replaced that rule, and now every NFP presents the analysis, so Bruin's status does not excuse it.\n\n**A separate statement of functional expenses, which every NFP must present.** A separate statement is one acceptable place for the analysis, but it is not required. The mistake is treating one option as the only option.\n\n**Natural classes in place of the functional classes on its statement.** This swaps one classification for the other. Reporting by nature does not replace reporting by function: Bruin keeps program services, management and general, and fundraising, and adds the analysis by nature.\n\n**An analysis by function and nature, in a statement or the notes.** This is the answer. The analysis must sit in one location: the face of the statement of activities, a separate statement of functional expenses, or the notes. Because Bruin already shows functions on the face, the simplest way to comply is a table in the notes that splits each natural expense, such as salaries, rent, and depreciation, among program services, management and general, and fundraising.\n\nThe fact that Bruin is not a voluntary health and welfare entity is there to pull you toward the old rule; it does not change the answer.",
+      "text": "The answer is \"An analysis by function and nature, in a statement or the notes.\" Every NFP must present it, but may choose where.\n\n**Nothing, because only voluntary health and welfare entities report it.** That is the old rule. Now every NFP reports it.\n\n**A separate statement of functional expenses, which every NFP must present.** A separate statement is one option, not a requirement.\n\n**Natural classes in place of the functional classes on its statement.** Nature does not replace function. Bruin keeps its functional classes and adds the analysis.\n\n**An analysis by function and nature, in a statement or the notes.** This is the answer.",
       "followups": [
         "What does a statement of functional expenses look like?",
         "Do the analysis totals have to agree with the statement of activities?",
         "Is depreciation a functional or a natural classification?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00712.mcq-concept.v1",
+      "id": "MCQ-FAR-00712.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how an NFP reports its expenses. There are two ways to slice the same costs:\n\n| Classification | Question it answers | Examples |\n|---|---|---|\n| Functional | What was the money spent for? | Program services, management and general, fundraising |\n| Natural | What kind of cost was it? | Salaries, rent, depreciation, supplies |\n\nDonors care about function, because it shows how much of the spending goes to the mission rather than to administration and fundraising. Nature shows what the organization actually buys. The rule combines them: every NFP reports expenses by function and also presents an analysis of expenses by both function and nature in one location. The location is the NFP's choice: the face of the statement of activities, a separate statement (often called a statement of functional expenses), or the notes.\n\nThe analysis is a grid. Each row is a natural class, each column a function, and the column totals agree with the functional expenses on the statement of activities. For example, a salaries row of $500,000 might split into $380,000 of program services, $80,000 of management and general, and $40,000 of fundraising.\n\nBruin already reports by function on its statement of activities, so it needs only the grid, in any of the three places. That is why the answer is \"An analysis by function and nature, in a statement or the notes.\" See [Financial Statements Overview](/far/specialized-reporting/not-for-profit-accounting#financial-statements-overview).",
+      "text": "NFP expenses can be sliced two ways:\n\n| Classification | Question it answers | Examples |\n|---|---|---|\n| Functional | What was the money spent for? | Program services, management and general, fundraising |\n| Natural | What kind of cost was it? | Salaries, rent, depreciation, supplies |\n\nEvery NFP reports expenses by function and also presents an analysis by **both** function and nature in one location: the face of the statement of activities, a separate statement, or the notes. Bruin already shows functions, so a table in the notes would do. See [Financial Statements Overview](/far/specialized-reporting/not-for-profit-accounting#financial-statements-overview).",
       "followups": [
         "Why do donors care about the program services share?",
         "Can the analysis go on the statement of activities itself?",
         "Which costs count as management and general?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-00712.mcq-explain-choices": 1,
-    "MCQ-FAR-00712.mcq-concept": 1,
+    "MCQ-FAR-00712.mcq-explain-choices": 2,
+    "MCQ-FAR-00712.mcq-concept": 2,
     "MCQ-FAR-00712.mcq-remember": 1
   }
 }

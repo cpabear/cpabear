@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01075.mcq-concept.v1",
+      "id": "MCQ-BAR-01075.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how GASB 100 reports accounting changes and error corrections.\n\nThe idea: some changes say last year's numbers were wrong or were built on a method the government no longer uses, so the opening balance is fixed. Others are new information about the future, so they affect only the years ahead. Retroactive changes go back into beginning net position; prospective ones do not.\n\nThe rule:\n\n| Change | How reported | Effect on beginning net position |\n|---|---|---|\n| Change in accounting principle | Retroactively | Restated for the cumulative effect |\n| Error correction | Retroactively | Restated for the cumulative effect |\n| Change to or within the financial reporting entity | Adjusts beginning balances of the current period | Adjusted |\n| Change in accounting estimate | Prospectively | None |\n\nThe restatement appears as an adjustment to beginning net position for each reporting unit affected, and the notes include a tabular reconciliation of each beginning balance as previously reported, the adjustments, and the balance as restated.\n\nFor Bear City, the understated depreciation is an error correction ($300,000 down), and adopting the new GASB standard is a change in accounting principle ($500,000 down). Lengthening useful lives is a change in estimate, so the $400,000 is ignored for beginning net position. Restated beginning net position is $10,000,000 - $300,000 - $500,000 = $9,200,000. See [Restating Beginning Net Position (GASB 100)](/bar/governmental-transactions-and-items/net-position-and-components#restating-beginning-net-position-gasb-100).",
+      "text": "GASB 100 treats changes differently:\n\n| Change | Effect on beginning net position |\n|---|---|\n| Change in accounting principle | Restated (retroactive) |\n| Error correction | Restated (retroactive) |\n| Change to or within the reporting entity | Beginning balance adjusted |\n| Change in accounting estimate | None (prospective) |\n\nHere, the missed depreciation is an error and the new standard is a change in principle, so both reduce the opening balance. Longer useful lives are a change in estimate. See [Restating Beginning Net Position (GASB 100)](/bar/governmental-transactions-and-items/net-position-and-components#restating-beginning-net-position-gasb-100).",
       "followups": [
         "How do I tell an estimate change from an error?",
         "Where does the restatement appear on the statements?",
         "Does fund balance get restated the same way?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01075.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01075.mcq-explain-choices": 1,
-    "MCQ-BAR-01075.mcq-concept": 1,
+    "MCQ-BAR-01075.mcq-concept": 2,
     "MCQ-BAR-01075.mcq-steps": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01140.mcq-concept.v1",
+      "id": "MCQ-BAR-01140.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how GASB 68 builds pension expense, and which changes in the net pension liability it defers.\n\nThe idea: pension expense measures the cost of the year's pension promises, not the cash the county sends the plan. Most changes in the net pension liability go straight into expense. A few, the ones that come from estimates and market swings, are spread over time so that a single year's surprise does not swamp the statement of activities.\n\n| Recognized immediately | Deferred, then recognized over time |\n|---|---|\n| Service cost | Experience differences: over the average remaining service lives of all employees |\n| Interest on the total pension liability | Assumption changes: same period |\n| Changes of benefit terms | Projected vs. actual earnings: closed five-year period |\n| Less projected earnings | |\n| Less employee contributions | |\n| Plan administrative expense | |\n\nEmployer contributions appear in neither column. They reduce the net pension liability but are not part of pension expense.\n\nFor Kodiak:\n\n| Component | Amount |\n|---|--:|\n| Service cost | $2,000,000 |\n| Interest | 3,500,000 |\n| Change of benefit terms | 900,000 |\n| Less projected earnings | (2,800,000) |\n| Less employee contributions | (600,000) |\n| Administrative expense | 100,000 |\n| One-fifth of the $1,500,000 earnings shortfall | 300,000 |\n| **Pension expense** | **$3,400,000** |\n\nThe other $1,200,000 of the shortfall waits as a deferred outflow of resources. See [Pension Expense](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#pension-expense).",
+      "text": "Pension expense measures the cost of the year's pension promises, not cash paid to the plan. Most changes in the net pension liability are expensed at once. Estimate changes and market swings are spread over time.\n\n| Recognized immediately | Deferred, then recognized over time |\n|---|---|\n| Service cost | Experience differences: over the average remaining service lives of all employees |\n| Interest on the total pension liability | Assumption changes: same period |\n| Changes of benefit terms | Projected vs. actual earnings: closed five-year period |\n| Less projected earnings | |\n| Less employee contributions | |\n| Plan administrative expense | |\n\nEmployer contributions are in neither column. They reduce the liability but are not expense.\n\nSee [Pension Expense](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#pension-expense).",
       "followups": [
         "Why does expense use projected earnings, not actual earnings?",
         "How would an assumption change be handled?",
         "Where do employer contributions after the measurement date go?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01140.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01140.mcq-explain-choices": 1,
-    "MCQ-BAR-01140.mcq-concept": 1,
+    "MCQ-BAR-01140.mcq-concept": 2,
     "MCQ-BAR-01140.mcq-steps": 1
   }
 }

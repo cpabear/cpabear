@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00633.mcq-concept.v1",
+      "id": "MCQ-AUD-00633.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This review question tests which controls suit attribute sampling. Attribute sampling evaluates each item on a yes/no basis: was the control performed as prescribed, or not? That only works when each item carries evidence the auditor can examine, such as a signature, initials, or a documented match.\n\n| Kind of control | Evidence of performance on each item? | How it is tested |\n|---|---|---|\n| Manual control that leaves documentary evidence | Yes | Attribute sample |\n| Automated control | Not needed; it runs the same way every time | One or a few instances, with effective IT general controls |\n| Control with no documentary trail, such as segregation of duties | No | Observation and inquiry |\n\nCub Entertainment's supervisor's initials on deposit summaries, the clerk's documented match of remittances to deposits, and the controller's signature on monthly reconciliations all leave a mark on each item, so each can be sampled. Separating the handling of cash from its recording leaves none: no document shows that the person who records receipts never touched the cash. The auditor tests it by observing who handles and who records cash, by inquiry, and by considering whether one person could do both. So that is the control the auditor would test by observation and inquiry rather than an attribute sample. See [How Attribute Sampling Works](/aud/audit-sampling/sampling-for-tests-of-controls#how-attribute-sampling-works).",
+      "text": "Attribute sampling asks of each item: was the control performed? That works only when each item carries evidence, such as a signature, initials, or a documented match.\n\n| Kind of control | How it is tested |\n|---|---|\n| Manual, leaving documentary evidence | Attribute sample |\n| Automated | One or a few instances, with effective IT general controls |\n| No documentary trail, such as segregation of duties | Observation and inquiry |\n\nAt Cub, the initials, the match, and the signature each leave a mark. Separating cash handling from recording leaves none. The auditor observes who does each job, asks, and considers whether one person could do both. See [How Attribute Sampling Works](/aud/audit-sampling/sampling-for-tests-of-controls#how-attribute-sampling-works).",
       "followups": [
         "Why does each item need evidence of performance?",
         "What is the sampling unit for a monthly reconciliation?",
         "Can one sample test the initials and the match together?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00633.mcq-explain-choices": 1,
-    "MCQ-AUD-00633.mcq-concept": 1,
+    "MCQ-AUD-00633.mcq-concept": 2,
     "MCQ-AUD-00633.mcq-remember": 1
   }
 }

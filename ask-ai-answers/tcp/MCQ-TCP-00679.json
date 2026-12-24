@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00679.mcq-concept.v1",
+      "id": "MCQ-TCP-00679.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the two separate events when a taxpayer is paid in a digital asset.\n\nIn plain English, being paid in bitcoin is the same as being paid in cash and then using the cash to buy bitcoin. The pay is taxed as pay, and whatever the bitcoin does afterward is an investment result.\n\nThe rules:\n\n1. A digital asset received for services, or as a mining or staking reward, is **ordinary income** equal to its fair market value when the taxpayer gains control of it. For an independent contractor, it is also subject to self-employment tax.\n2. The amount included in income becomes the asset's **basis**, and the holding period starts the next day.\n3. A later sale produces a **capital gain or loss** from that basis, long-term only if the asset is held more than one year after it was received.\n\nApplied to Kai:\n\n| Year | Event | Amount | Character |\n|---|---|---:|---|\n| 2026 | Paid 0.5 bitcoin for the project | $40,000 | Ordinary (self-employment) income |\n| 2027 | Sells for $46,000, basis $40,000 | $6,000 | Short-term capital gain |\n\nKai held the bitcoin from March 2, 2026, through February 15, 2027, less than one year, so the gain is short-term. That is why the answer is $40,000; $6,000. See [Digital Assets Received as Income](/tcp/property-transactions/gains-and-losses-on-asset-disposition#digital-assets-received-as-income).",
+      "text": "Being paid in bitcoin is like being paid in cash and then buying bitcoin with it. The pay is taxed as pay, and what the bitcoin does afterward is an investment result.\n\n- A digital asset received for services, or as a mining or staking reward, is ordinary income at its fair market value when you gain control of it. For an independent contractor, it is also subject to self-employment tax.\n- That income becomes the asset's basis, and the holding period starts the next day.\n- A later sale gives capital gain or loss, long-term only after more than one year.\n\nSo Kai has $40,000 of income in 2026 and a $6,000 short-term gain in 2027. See [Digital Assets Received as Income](/tcp/property-transactions/gains-and-losses-on-asset-disposition#digital-assets-received-as-income).",
       "followups": [
         "Does a later price drop reduce the income already reported?",
         "How is a staking reward taxed when received?",
         "Why does the holding period start March 2?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00679.mcq-steps.v1",
+      "id": "MCQ-TCP-00679.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Tax the receipt.** Kai received 0.5 bitcoin worth $40,000 for services on March 1, 2026: $40,000 of ordinary income for 2026, also subject to self-employment tax.\n2. **Set the basis.** The amount included in income becomes the basis: $40,000.\n3. **Start the holding period.** It begins the next day, March 2, 2026.\n4. **Compute the gain on the sale.** $46,000 - $40,000 = $6,000, in 2027.\n5. **Set the character.** From March 2, 2026, through February 15, 2027, is less than one year, so the $6,000 is short-term capital gain.\n6. **Answer in the order asked.** 2026 first, then 2027: $40,000; $6,000.\n\nAnswer: $40,000; $6,000.\n\nWhen an asset is received as pay, the income you report becomes its basis. If the choices include a gain equal to the whole sale price, someone forgot that step.",
+      "text": "1. **Tax the receipt.** The $40,000 of bitcoin is ordinary income for 2026, subject to self-employment tax.\n2. **Set the basis.** It equals the income: $40,000.\n3. **Compute the 2027 gain.** $46,000 - $40,000 = $6,000.\n4. **Set the character.** March 2, 2026 through February 15, 2027 is under a year, so it is short-term.\n\nAnswer: **$40,000; $6,000**.",
       "followups": [
         "What if Kai sold the bitcoin on March 2, 2027?",
         "How would a $34,000 sale price change the answer?",
         "Would a miner in business owe self-employment tax too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-TCP-00679.mcq-explain-choices": 1,
-    "MCQ-TCP-00679.mcq-concept": 1,
-    "MCQ-TCP-00679.mcq-steps": 1
+    "MCQ-TCP-00679.mcq-concept": 2,
+    "MCQ-TCP-00679.mcq-steps": 2
   }
 }

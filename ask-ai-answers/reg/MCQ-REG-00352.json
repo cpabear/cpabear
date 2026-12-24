@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00352.mcq-steps.v1",
+      "id": "MCQ-REG-00352.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Classify the building.** Dwelling-unit rent ÷ total rent = $123,000 ÷ ($123,000 + $27,000) = $123,000 ÷ $150,000 = 82%. That is at least 80%, so the building is residential rental property: 27.5-year straight-line.\n2. **Remove the land.** $1,058,000 - $200,000 = $858,000.\n3. **Compute a full year.** $858,000 ÷ 27.5 = $31,200.\n4. **Count the months under the mid-month convention.** Placed in service in May: half of May plus June through December = 7.5 months.\n5. **Compute 2026 depreciation.** $31,200 × 7.5/12 = $19,500.\n6. **Skip bonus depreciation.** A building's recovery period is longer than 20 years, so the election facts do not matter.\n\nThe answer is $19,500. On the exam, the 80% test uses rent, not floor space, so compute the percentage from the income figures before choosing 27.5 or 39 years.",
+      "text": "1. **Classify the building.** Apartment rent is $123,000 of $150,000, or 82%. At 80% or more, it is residential rental property: 27.5-year straight-line.\n2. **Remove the land.** $1,058,000 - $200,000 = $858,000.\n3. **Figure a full year.** $858,000 ÷ 27.5 = $31,200.\n4. **Count months.** Mid-month from May gives 7.5 months.\n5. **Compute 2026.** $31,200 × 7.5/12 = **$19,500**.\n\nA building gets no bonus depreciation. The 80% test uses rent, not floor space.",
       "followups": [
         "What would Polar's 2027 depreciation be?",
         "What if the building went into service in December?",
         "How would the deduction change over 39 years?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-REG-00352.mcq-explain-choices": 1,
     "MCQ-REG-00352.mcq-concept": 1,
-    "MCQ-REG-00352.mcq-steps": 1
+    "MCQ-REG-00352.mcq-steps": 2
   }
 }

@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-01085.mcq-concept.v1",
+      "id": "MCQ-AUD-01085.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the PCAOB's other-information standard differs from the AICPA's. Both give the auditor the same basic duty, but they differ in how the auditor's report handles it.\n\n| | AU-C 720 (nonissuers) | AS 2710 (issuers) |\n|---|---|---|\n| Duty | Read the other information and consider it | The same read-and-consider duty |\n| Terms for a problem | A misstatement of the other information | A material inconsistency with the statements, or a material misstatement of fact |\n| Separate section in the report | Yes, when the other information is obtained by the report date | No |\n| Unresolved problem with the other information | Describe it in the Other Information section, or in serious cases withhold the report or withdraw | For an inconsistency, consider an explanatory paragraph describing it, withholding the report, or withdrawing |\n\nUnder either standard, the opinion on the financial statements is not modified when the statements are right and only the other information is wrong.\n\nGrizzly is an issuer, its income statement correctly shows 12% growth, and its MD&A claims 30%. Management refuses to revise the MD&A, so the material inconsistency is unresolved. The auditor cannot use an Other Information section, which AS 2710 does not require, and has no basis to qualify the opinion. Among the actions AS 2710 lists, it considers adding an explanatory paragraph that describes the inconsistency. See [Issuers](/aud/completing-the-audit-and-reporting/other-information-in-audited-documents#issuers).",
+      "text": "The AICPA and PCAOB standards give the same basic duty, to read and consider other information, but the report handles it differently.\n\n| | AU-C 720 (nonissuers) | AS 2710 (issuers) |\n|---|---|---|\n| Separate report section | Yes, when information is obtained by the report date | No |\n| Unresolved inconsistency | Describe it in that section, or in serious cases withhold the report or withdraw | Consider an explanatory paragraph describing it, withholding the report, or withdrawing |\n\nUnder either, the opinion on the statements is not modified when only the other information is wrong.\n\nGrizzly is an issuer. Its statements show 12% growth and its MD&A claims 30%. So the auditor considers adding an explanatory paragraph that describes the inconsistency. See [Issuers](/aud/completing-the-audit-and-reporting/other-information-in-audited-documents#issuers).",
       "followups": [
         "Which documents does AS 2710 cover?",
         "Must the auditor corroborate the MD&A under AS 2710?",
         "What if Grizzly's income statement had been the error?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-01085.mcq-explain-choices": 1,
-    "MCQ-AUD-01085.mcq-concept": 1,
+    "MCQ-AUD-01085.mcq-concept": 2,
     "MCQ-AUD-01085.mcq-remember": 1
   }
 }

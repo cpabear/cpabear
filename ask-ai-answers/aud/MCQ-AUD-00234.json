@@ -3,33 +3,33 @@
   "hash": "e08ae8370df0",
   "answers": [
     {
-      "id": "MCQ-AUD-00234.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00234.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is yes, because its nature keeps it from being clearly trivial. A misstatement is clearly trivial only if it is clearly inconsequential, judged by its nature and circumstances as well as its size, and a deliberate understatement that triggers the controller's bonus is not.\n\n**No, below the $15,000 clearly trivial threshold.** The threshold measures size only. To be left out, a misstatement must also be inconsequential by nature, and one made on purpose to reach a bonus is far from it. The $15,000 figure screens out small errors that are inconsequential in every way.\n\n**No, far below performance materiality of $280,000.** Performance materiality is used to design procedures, not to decide which misstatements to accumulate. And size never settles the question alone: a small misstatement can matter because of what it does.\n\n**Yes, because its nature keeps it from being clearly trivial.** This is the answer. The same features that can make a small misstatement material, such as fraud or an increase in management's bonus, keep it from being clearly trivial. Kodiak's controller understated an accrued liability on purpose, which overstates income, to bring income up to his bonus level. The auditor accumulates the $6,000 and evaluates it with the other misstatements found during the audit.\n\n**Yes, but only if other misstatements bring the total above $15,000.** Whether this misstatement is accumulated does not depend on the others. Its nature alone keeps it from being clearly trivial, whatever the rest add up to.\n\nThe $400,000 overall materiality is not the test either. It is used at the end, to evaluate the uncorrected misstatements.",
+      "text": "The answer is yes, because its nature keeps it from being clearly trivial. Clearly trivial depends on nature and circumstances as well as size.\n\n**No, below the $15,000 clearly trivial threshold.** The threshold measures size only. A deliberate error to reach a bonus is not inconsequential.\n\n**No, far below performance materiality of $280,000.** Performance materiality is for designing procedures, not for choosing what to accumulate.\n\n**Yes, because its nature keeps it from being clearly trivial.** This is the answer. It involves intent and increases the controller's bonus.\n\n**Yes, but only if other misstatements bring the total above $15,000.** Its nature alone decides, whatever the other misstatements total.",
       "followups": [
         "Would an honest $6,000 error be accumulated?",
         "Could this $6,000 misstatement be material on its own?",
         "Why isn't performance materiality used to sort misstatements?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00234.mcq-concept.v1",
+      "id": "MCQ-AUD-00234.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what makes a misstatement clearly trivial. The auditor sets an amount below which misstatements are clearly trivial and are not accumulated. But the label means clearly inconsequential, and that is judged by a misstatement's nature and circumstances as well as its size. The dollar threshold is a screen for size; it does not override the rest.\n\nThe link is qualitative materiality. The chapter lists features that can make even a small misstatement material, a misstatement that:\n\n- Turns a profit into a loss, or a loss into a profit\n- Causes the entity to violate, or to appear to comply with, a debt covenant\n- Involves fraud or an illegal act\n- Increases management's bonus\n- Hides a change in earnings or another trend\n\nA misstatement with any of these features is not inconsequential, so it cannot be clearly trivial, however small.\n\nKodiak's $6,000 understatement of an accrued liability has two of them at once. The controller made it deliberately, which points to fraud, and he made it to bring income up to the level that triggers his bonus. So, although $6,000 is below the $15,000 threshold, it is accumulated and evaluated with the other misstatements found during the audit. Performance materiality of $280,000, which is for designing procedures, and the total of other misstatements have nothing to do with that decision.\n\nSo the auditor accumulates it, because its nature keeps it from being clearly trivial. See [Qualitative Materiality](/aud/audit-planning-and-risk-assessment/materiality#qualitative-materiality).",
+      "text": "**Clearly trivial** means clearly inconsequential, judged by nature and circumstances as well as size. A misstatement is not trivial if, for example, it:\n\n- Turns a profit into a loss, or a loss into a profit\n- Causes or hides a debt covenant violation\n- Involves fraud or an illegal act\n- Increases management's bonus\n- Hides a change in earnings or another trend\n\nKodiak's $6,000 error was deliberate and triggers a bonus, so it is accumulated despite being under $15,000. See [Qualitative Materiality](/aud/audit-planning-and-risk-assessment/materiality#qualitative-materiality).",
       "followups": [
         "Is clearly trivial the same as immaterial?",
         "How is the clearly trivial amount documented?",
         "Is the $6,000 material, or only not trivial?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00234.mcq-explain-choices": 1,
-    "MCQ-AUD-00234.mcq-concept": 1,
+    "MCQ-AUD-00234.mcq-explain-choices": 2,
+    "MCQ-AUD-00234.mcq-concept": 2,
     "MCQ-AUD-00234.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "6f54a97c57e5",
   "answers": [
     {
-      "id": "MCQ-AUD-01138.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01138.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the CPA's spouse owns 5% of Panda's common stock. Independence is required in every agreed-upon procedures engagement, but the AICPA Code applies a modified version of the rules: the practitioner must be independent only of the responsible party. Here that is Panda, whose receivables records are tested.\n\n**The CPA has a car loan from Kodiak Bank on normal lending terms.** Kodiak Bank is the engaging party, not the responsible party. The modified rules look only to the responsible party, so the CPA's relationships with the bank do not matter for this engagement.\n\n**The CPA's firm also audits Kodiak Bank's financial statements.** Serving the engaging party in another role does not impair independence here either. The independence question is about Panda.\n\n**The CPA's spouse owns 5% of Panda's common stock.** This is the answer. A spouse's direct financial interest is treated as the CPA's own, so it is as if the CPA owned 5% of Panda, and Panda is the one party the CPA must be independent of.\n\n**The CPA's spouse owns 5% of Kodiak Bank's common stock.** This would matter if the bank were the responsible party, but it is only the engaging party. Under the modified rules, the CPA need not be independent of the engaging party.\n\nThree of the four choices involve the bank. They sound serious because the bank hired the CPA, but who hires the CPA is not the test.",
+      "text": "The answer is that the CPA's spouse owns 5% of Panda's common stock. For agreed-upon procedures, the AICPA Code requires independence only of the responsible party, here Panda.\n\n**The CPA has a car loan from Kodiak Bank on normal lending terms.** The bank is the engaging party, not the responsible party.\n\n**The CPA's firm also audits Kodiak Bank's financial statements.** This concerns the engaging party too, so it does not matter.\n\n**The CPA's spouse owns 5% of Panda's common stock.** This is the answer. A spouse's direct financial interest is treated as the CPA's own.\n\n**The CPA's spouse owns 5% of Kodiak Bank's common stock.** It would matter only if the bank were the responsible party.",
       "followups": [
         "Does the modified rule apply to examinations too?",
         "Who is the responsible party when a bank engages the CPA?",
         "Does Panda have to give a written assertion here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01138.mcq-concept.v1",
+      "id": "MCQ-AUD-01138.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the modified independence rules for agreed-upon procedures. Every examination, review, and AUP engagement requires independence. An AUP engagement, though, often has two different parties: the engaging party, which hires the CPA and agrees to the procedures, and the responsible party, which is responsible for the subject matter. The AICPA Code applies a modified version of the independence rules to AUP engagements, and they look only to the responsible party.\n\n| Party | Role here | Must the CPA be independent of it? |\n|---|---|---|\n| Panda Industries | Responsible party: its receivables records are tested | Yes |\n| Kodiak Bank | Engaging party: it hires the CPA and agrees to the procedures | No |\n\nOnce the right party is identified, the usual rules decide whether a relationship with it is a problem. A spouse's direct financial interest is treated as the CPA's own, so the spouse's 5% of Panda's stock is, for independence purposes, the CPA's own direct financial interest in the responsible party. That impairs independence.\n\nThe car loan from Kodiak Bank, the firm's audit of the bank, and the spouse's stake in the bank all concern the engaging party, which the modified rules do not reach. So the spouse's 5% of Panda's common stock is the relationship that impairs independence. See [Agreed-Upon Procedures Engagements](/aud/attestation-and-review-engagements/attestation-engagements#agreed-upon-procedures-engagements).",
+      "text": "Agreed-upon procedures engagements often involve two parties: the engaging party, which hires the CPA and agrees to the procedures, and the responsible party, which is responsible for the subject matter. The modified independence rules look only to the responsible party.\n\n| Party | Role here | Independence needed? |\n|---|---|---|\n| Panda Industries | Responsible party | Yes |\n| Kodiak Bank | Engaging party | No |\n\nThe usual rules then apply to relationships with Panda. A spouse's direct financial interest counts as the CPA's own, so the 5% stake impairs independence. See [Agreed-Upon Procedures Engagements](/aud/attestation-and-review-engagements/attestation-engagements#agreed-upon-procedures-engagements).",
       "followups": [
         "Could a CPA on Panda's board perform these procedures?",
         "Do the modified rules apply in a review engagement?",
         "What else did SSAE 19 change for AUP engagements?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01138.mcq-explain-choices": 1,
-    "MCQ-AUD-01138.mcq-concept": 1,
+    "MCQ-AUD-01138.mcq-explain-choices": 2,
+    "MCQ-AUD-01138.mcq-concept": 2,
     "MCQ-AUD-01138.mcq-remember": 1
   }
 }

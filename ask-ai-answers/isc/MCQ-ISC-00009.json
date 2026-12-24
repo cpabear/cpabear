@@ -3,33 +3,33 @@
   "hash": "091217552a94",
   "answers": [
     {
-      "id": "MCQ-ISC-00009.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00009.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is IaaS, because Grizzly would control the operating system. Grizzly needs to control two layers, the operating system for the customer's hardening requirement and the middleware for its licensed database, and it wants to stop running hardware. IaaS gives exactly that split.\n\n**SaaS, because the provider would then run every layer of the system.** That is what SaaS does, and it is the problem. Under SaaS the provider runs its own application and everything beneath it, so Grizzly could neither install its licensed database nor apply the required configuration to the operating system. SaaS suits a standard business need that a packaged application meets.\n\n**PaaS, because the provider would supply the database and the tools.** Under PaaS the provider runs the operating system and middleware, and the customer accepts the provider's choices for those layers. Grizzly could not apply the contract's hardening, and it would be using the provider's database instead of the product it already licenses.\n\n**On-premises servers, because hardening cannot be done in the cloud.** The reason is false: Grizzly can harden the operating systems it runs in the cloud under IaaS. And staying on premises would keep the hardware Grizzly wants to give up.\n\n**IaaS, because Grizzly would control the operating system.** This is the answer. The provider runs the facilities, hardware, and virtualization layer, and Grizzly installs and manages everything above: the operating system, which it can harden as the contract requires, and the middleware, where it installs its licensed database. The price is the most work of any model, since Grizzly patches, configures, and monitors everything above the virtualization layer.",
+      "text": "The answer is IaaS, because Grizzly would control the operating system. It must harden that system and install its licensed database, without running hardware.\n\n**SaaS, because the provider would then run every layer of the system.** That is the problem: Grizzly could not install its database or harden the operating system.\n\n**PaaS, because the provider would supply the database and the tools.** The provider would also run the operating system, so Grizzly could not harden it. And Grizzly wants its own licensed database.\n\n**On-premises servers, because hardening cannot be done in the cloud.** That is false under IaaS. And Grizzly would keep the hardware it wants to give up.\n\n**IaaS, because Grizzly would control the operating system.** This is the answer. The provider runs the hardware and virtualization. Grizzly manages and patches everything above, including the operating system and database.",
       "followups": [
         "What extra work does IaaS put on Grizzly?",
         "When would PaaS be the better choice?",
         "Does Grizzly stay responsible for its data under IaaS?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00009.mcq-concept.v1",
+      "id": "MCQ-ISC-00009.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how to choose a cloud service model: by asking which layers of the stack the organization must control itself.\n\nThe models trade control for convenience. Each step from IaaS toward SaaS hands more of the stack to the provider. The customer has less to build, patch, and staff, but also less say over how the layers it no longer runs are set up.\n\n| Model | Suits a company that | The customer controls |\n|---|---|---|\n| IaaS | Must control the operating system and middleware | Everything above the virtualization layer |\n| PaaS | Writes its own applications and wants to stop managing servers, operating systems, and databases | Its applications and data |\n| SaaS | Has a standard need that a packaged application meets | Configuration, users, and data |\n\nThe chapter gives three reasons to choose IaaS: to install database software the company already licenses, to apply a hardened configuration that a regulator or a customer's contract requires, or to move an existing application to the cloud without rewriting it.\n\nGrizzly has the first two. Its licensed database product sits in the middleware layer, and the customer's hardening requirement applies to the operating system. Both layers stay with the customer only under IaaS, and Grizzly's wish to stop buying and maintaining hardware rules out staying on premises. So IaaS is the best fit, as it was for the legacy cost accounting system in the chapter's Bear Co. example.\n\nWhatever the model, the choice shifts operating work, not accountability: Grizzly stays responsible for its data, its users' access, and its configuration. See [Choosing a Service Model](/isc/information-systems/it-infrastructure#choosing-a-service-model).",
+      "text": "Choose a cloud service model by asking which layers you must control yourself. Moving from IaaS to SaaS hands more to the provider: less work, but less control.\n\n| Model | Suits a company that | The customer controls |\n|---|---|---|\n| IaaS | Must control the operating system and middleware | Everything above the virtualization layer |\n| PaaS | Writes its own applications and wants to stop managing servers, operating systems, and databases | Its applications and data |\n| SaaS | Has a standard need that a packaged application meets | Configuration, users, and data |\n\nIaaS fits a company that must install software it already licenses, apply a required hardened configuration, or move an application without rewriting it. Grizzly has the first two needs.\n\nIn every model, the customer stays responsible for its data, access, and configuration. See [Choosing a Service Model](/isc/information-systems/it-infrastructure#choosing-a-service-model).",
       "followups": [
         "Why did Bear Co. send its email to SaaS?",
         "What does \"shifts operating work, not accountability\" mean?",
         "Can a SaaS customer change the application's code?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00009.mcq-explain-choices": 1,
-    "MCQ-ISC-00009.mcq-concept": 1,
+    "MCQ-ISC-00009.mcq-explain-choices": 2,
+    "MCQ-ISC-00009.mcq-concept": 2,
     "MCQ-ISC-00009.mcq-remember": 1
   }
 }

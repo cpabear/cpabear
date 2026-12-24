@@ -3,33 +3,33 @@
   "hash": "132db06d1bf6",
   "answers": [
     {
-      "id": "MCQ-ISC-00454.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00454.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a software supply chain compromise. The attackers broke into the vendor's development systems and put a backdoor into the update before it was signed, so the vendor's own trusted product delivered the attack.\n\n**A software supply chain compromise.** This is the answer. In a supply chain compromise, the attacker targets a trusted supplier so that the supplier's own product carries the attack. Panda did everything right on its side: it downloaded the update from the vendor's official website, and the update was digitally signed by the vendor. The malicious code was already inside before the signature was applied.\n\n**A vendor holding more access than it needs.** This threat is about vendor accounts or connections into the organization's network. The vendor itself had no access to Panda's network here. The attackers came in through the vendor's product.\n\n**An insecure API in a partner integration.** Insecure APIs are flawed interfaces between an organization's systems and a partner's. No interface was exploited; the malicious code arrived inside a software update.\n\n**Credential stuffing against a customer portal.** Credential stuffing tries stolen passwords in bulk against a login page. No passwords were used; the backdoor came with the update.\n\nThe official website and the vendor's digital signature are the details that make this attack so hard to stop. Checking the signature would not have caught it, because the update was signed after the backdoor was inserted. That is why the controls also include vendor due diligence, tracking of third-party components, and limiting and monitoring what the vendor's software can reach on Panda's network.",
+      "text": "The answer is a software supply chain compromise. Attackers put a backdoor into the vendor's update before it was signed, so a trusted product delivered the attack.\n\n**A software supply chain compromise.** This is the answer. The attacker targets a trusted supplier so that the supplier's own product carries the attack. The official download and signature were genuine, but the code inside was not safe.\n\n**A vendor holding more access than it needs.** This concerns vendor accounts or connections into the network. This vendor had none.\n\n**An insecure API in a partner integration.** This is a flawed interface between systems. None was exploited.\n\n**Credential stuffing against a customer portal.** This tries stolen passwords on a login page. No passwords were used.",
       "followups": [
         "Why didn't the digital signature reveal the backdoor?",
         "What does tracking third-party components involve?",
         "How do SOC reports help assess vendor risk?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00454.mcq-concept.v1",
+      "id": "MCQ-ISC-00454.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how to determine the threats an organization faces through its connections with outside parties, and in particular through its supply chain.\n\nThe chapter's starting point is that every connection to an outside party is a path in or out. It lists the main connections, each with its typical threats:\n\n| Connection | Threats |\n|---|---|\n| Vendors with access | A compromised vendor becomes the attacker's way in; vendors may hold more access than they need |\n| Customer portals | Web application attacks, credential stuffing, DDoS |\n| Partner integrations | Insecure APIs, or a compromised partner system sending bad data or commands |\n| Software and hardware supply chain | Malicious code inserted into a trusted product or update |\n\nThe supply chain row is easy to overlook because it involves no connection in the usual sense. The organization buys or downloads a product, and the attack comes inside it. The attacker targets the supplier precisely because the supplier is trusted.\n\nPanda downloaded a routine update to its network monitoring software from the vendor's official website, and the vendor had signed it. But attackers had broken into the vendor's development systems and inserted a backdoor before the signing, and that backdoor gave them access to Panda's network. No vendor account was used, no partner interface was exploited, and no passwords were tried. Malicious code arrived in a trusted product, so this is a software supply chain compromise.\n\nThe chapter's controls are vendor due diligence, verifying software integrity, and tracking third-party components. Because the signature was applied after the backdoor went in, limiting and monitoring what the vendor's software can reach also matters. See [Determining the Threats to an Organization](/isc/security/threats-and-attacks#determining-the-threats-to-an-organization).",
+      "text": "Every outside connection is a path in or out. The main ones are vendors with access, customer portals, partner integrations, and the software and hardware supply chain.\n\nThe supply chain is easy to overlook because the attack arrives inside a product the organization trusts. Panda's update was downloaded from the official site and signed by the vendor, but the backdoor went in before signing.\n\nThe controls are vendor due diligence, verifying software integrity, and tracking third-party components. Because signing came too late here, also limit and monitor what the software can reach.\n\nSee [Determining the Threats to an Organization](/isc/security/threats-and-attacks#determining-the-threats-to-an-organization).",
       "followups": [
         "What threats come through a customer portal?",
         "How should Panda limit what monitoring software can reach?",
         "Why do attackers target suppliers instead of victims directly?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00454.mcq-explain-choices": 1,
-    "MCQ-ISC-00454.mcq-concept": 1,
+    "MCQ-ISC-00454.mcq-explain-choices": 2,
+    "MCQ-ISC-00454.mcq-concept": 2,
     "MCQ-ISC-00454.mcq-remember": 1
   }
 }

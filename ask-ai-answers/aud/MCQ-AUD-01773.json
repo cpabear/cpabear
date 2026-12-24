@@ -3,32 +3,32 @@
   "hash": "67d7996ca3b5",
   "answers": [
     {
-      "id": "MCQ-AUD-01773.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01773.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the written representations the auditor is requesting. AU-C 260 requires four communications only when someone charged with governance does not also manage the entity, and this is one of them.\n\n**Disagreements with management about the scope of the audit.** Disagreements about accounting, the scope of the audit, or the wording of the report are core significant findings. The auditor communicates them for every entity, whether or not they were resolved and whoever sits on the board.\n\n**Significant difficulties encountered in performing the audit.** Long delays in getting information, an unreasonably short deadline, and similar difficulties are also core findings. The requirement does not depend on the governance structure.\n\n**Circumstances that will change the form of the auditor's report.** These are among the other significant matters the auditor communicates in every audit, so that those charged with governance are not surprised by the report.\n\n**The written representations the auditor is requesting.** This is the answer. Managers already know which representations they have been asked to sign, because they sign them. Panda's three outside directors do not, so AU-C 260 requires the auditor to tell the board.\n\nThe four communications that depend on governance structure all concern things management already knows:\n\n| Required only when someone charged with governance does not manage | Why management already knows |\n|---|---|\n| Material corrected misstatements the audit brought to management's attention | Management made the corrections |\n| Significant findings discussed with management | Management took part in the discussion |\n| The auditor's views on management's consultations with other accountants | Management did the consulting |\n| The written representations requested | Management signs them |\n\nPanda's 600 employees play no part in the answer.",
+      "text": "The answer is the written representations the auditor is requesting. This is one of four communications AU-C 260 requires only when someone charged with governance does not also manage the entity.\n\n**Disagreements with management about the scope of the audit.** These are core significant findings, communicated in every audit, resolved or not.\n\n**Significant difficulties encountered in performing the audit.** These are also core findings, whatever the governance structure.\n\n**Circumstances that will change the form of the auditor's report.** These are communicated in every audit, so those in governance are not surprised by the report.\n\n**The written representations the auditor is requesting.** This is the answer. Managers know which representations they are asked to sign. Panda's three outside directors do not.",
       "followups": [
         "What counts as a significant difficulty encountered in the audit?",
         "What if every Panda director were also an officer?",
         "Must disagreements be communicated if they were resolved?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01773.mcq-concept.v2",
+      "id": "MCQ-AUD-01773.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests how the entity's governance structure changes what the auditor must communicate under AU-C 260.\n\nThe idea: most significant findings go to those charged with governance in every audit, because they are news to the people overseeing the financial reporting process. A few, though, concern things management already knows, such as the representations management is asked to sign. When everyone who governs also manages, telling them again would add nothing, so those communications are required only when someone in governance stands apart from management.\n\nThe rule: AU-C 260 requires four communications only when someone charged with governance does not also manage the entity:\n\n1. Material corrected misstatements that the audit brought to management's attention\n2. Significant findings discussed with management\n3. The auditor's views on matters on which management consulted other accountants\n4. The written representations the auditor is requesting\n\nThe other significant findings, such as the qualitative aspects of the accounting practices, significant difficulties, disagreements with management, and circumstances that will change the auditor's report, are required in every case.\n\nApplied here: Panda's board includes three outside directors who take no part in management. They would not otherwise know which representations the auditor is requesting, so the auditor communicates them. The disagreements, the difficulties, and the circumstances affecting the report would be communicated even if every director were an officer.\n\nSee [Significant Findings from the Audit](/aud/completing-the-audit-and-reporting/communications-with-audit-committees#significant-findings-from-the-audit).",
+      "text": "Most significant findings are news to whoever oversees financial reporting, so they are communicated in every audit. A few concern things management already knows. When everyone who governs also manages, repeating them would add nothing.\n\nSo AU-C 260 requires these four only when someone charged with governance does not also manage:\n\n1. Material corrected misstatements that the audit brought to management's attention\n2. Significant findings discussed with management\n3. The auditor's views on matters on which management consulted other accountants\n4. The written representations the auditor is requesting\n\nPanda's three outside directors take no part in management, so the auditor tells the board about the representations. See [Significant Findings from the Audit](/aud/completing-the-audit-and-reporting/communications-with-audit-committees#significant-findings-from-the-audit).",
       "followups": [
         "How does this work for a company run by its sole owner?",
         "What are the qualitative aspects of accounting practices?",
         "Which corrected misstatements go to a nonissuer's board?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01773.mcq-explain-choices": 2,
-    "MCQ-AUD-01773.mcq-concept": 2
+    "MCQ-AUD-01773.mcq-explain-choices": 3,
+    "MCQ-AUD-01773.mcq-concept": 3
   }
 }

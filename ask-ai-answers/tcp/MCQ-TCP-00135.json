@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00135.mcq-concept.v1",
+      "id": "MCQ-TCP-00135.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the excess business loss limit combines a married couple's business results.\n\nIn plain English, §461(l) caps how far business losses can reach into other kinds of income in one year. The cap works on net business results: business losses first offset business income, from either spouse on a joint return, and then, up to the threshold, wages and investment income. Anything beyond that is carried forward.\n\nThe rule: the excess business loss is the amount by which total deductions from all trades or businesses exceed total business income and gains plus the threshold, $512,000 for joint filers and $256,000 for other filers in 2026. Wages, interest, dividends, and other portfolio income are not business income.\n\n| Drew and Jesse | Amount |\n|---|---:|\n| Drew's sole proprietorship loss | ($800,000) |\n| Jesse's S corporation income | 120,000 |\n| Net business loss | ($680,000) |\n| Joint threshold | 512,000 |\n| Excess business loss | ($168,000) |\n\nThe $168,000 becomes part of the couple's NOL carried to 2027. The other $632,000 of Drew's loss is allowed in 2026: $120,000 against the S corporation income and $512,000 against the wages and dividends. See [Excess Business Loss Limitation (IRC §461(l))](/tcp/passive-activity-and-at-risk-loss-limitations/#excess-business-loss-limitation-irc-461l).",
+      "text": "§461(l) caps how far business losses can reach into other income in one year. On a joint return, business losses first offset business income from either spouse. Beyond that, they can offset wages and investment income only up to the threshold.\n\nThe excess business loss is total business deductions minus total business income and gains, minus the threshold: $512,000 joint, $256,000 for others in 2026. Wages, interest, and dividends are not business income.\n\nSo Jesse's S corporation income reduces the net loss, but Jesse's wages do not. The excess joins the NOL carried to 2027. See [Excess Business Loss Limitation (IRC §461(l))](/tcp/passive-activity-and-at-risk-loss-limitations/#excess-business-loss-limitation-irc-461l).",
       "followups": [
         "Why are dividends left out of business income?",
         "How is the NOL deduction limited in 2027?",
         "Does this limit apply before or after the passive rules?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00135.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00135.mcq-explain-choices": 1,
-    "MCQ-TCP-00135.mcq-concept": 1,
+    "MCQ-TCP-00135.mcq-concept": 2,
     "MCQ-TCP-00135.mcq-steps": 1
   }
 }

@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00273.mcq-concept.v1",
+      "id": "MCQ-AUD-00273.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the two levels at which the auditor responds to assessed fraud risks.\n\n| Level | What it does | AU-C 240's examples |\n|---|---|---|\n| Overall | Affects how the whole audit is conducted | More experienced staff and closer supervision; evaluating whether management's choice of accounting policies, especially for subjective measurements and complex transactions, suggests fraudulent reporting; building unpredictability into the audit |\n| Assertion level | Changes the nature, timing, and extent of procedures for particular accounts and assertions | Confirming contract terms with customers in addition to balances; counting inventory at year-end at locations chosen without notice |\n\nA quick way to tell them apart: an assertion-level response is aimed at an account, a stream of transactions, or an assertion. An overall response is not; it changes who does the work, how closely it is directed, or how the audit as a whole is approached.\n\nAt Cub Entertainment, confirming film licensing terms targets licensing revenue, testing sales on either side of year-end targets merchandise cutoff, and counting merchandise at locations chosen without notice targets inventory. Each is aimed at its own account. Assigning staff with more experience and providing closer supervision is aimed at none of them; it strengthens the whole engagement. That is the overall response. See [5. Respond to the Assessed Risks](/aud/audit-planning-and-risk-assessment/fraud-risk#5-respond-to-the-assessed-risks).",
+      "text": "AU-C 240 has two levels of response to fraud risk:\n\n- **Overall** responses affect how the whole audit is run. Examples are more experienced staff and closer supervision, evaluating whether accounting policy choices suggest fraudulent reporting, and unpredictability.\n- **Assertion-level** responses change the nature, timing, and extent of procedures for particular accounts, such as confirming contract terms or counting inventory without notice.\n\nAsk whether the response is aimed at one account or assertion. Staffing and supervision are not.\n\nSee [5. Respond to the Assessed Risks](/aud/audit-planning-and-risk-assessment/fraud-risk#5-respond-to-the-assessed-risks).",
       "followups": [
         "Is unpredictability an overall or an assertion-level response?",
         "What responses fit a risk of misappropriation?",
         "Why confirm contract terms as well as balances?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00273.mcq-explain-choices": 1,
-    "MCQ-AUD-00273.mcq-concept": 1,
+    "MCQ-AUD-00273.mcq-concept": 2,
     "MCQ-AUD-00273.mcq-remember": 1
   }
 }

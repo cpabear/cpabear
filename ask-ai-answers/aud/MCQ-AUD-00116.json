@@ -3,33 +3,33 @@
   "hash": "2bbd42223f62",
   "answers": [
     {
-      "id": "MCQ-AUD-00116.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00116.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to withdraw where permitted and inform those charged with governance. When the auditor does not agree to a change in the terms and management will not let the original audit continue, the auditor withdraws where law or regulation permits, communicates the circumstances to those charged with governance, and considers any obligation to report them to others.\n\n**Withdraw where permitted and inform those charged with governance.** This is the answer. The firm found evidence of fictitious sales, the CFO then asked for a compilation, and the firm concluded the change was not justified. With management refusing to let the audit go on, the firm withdraws where permitted, tells those charged with governance why, and determines whether it has any legal, contractual, or other obligation to report the circumstances to others, such as owners or regulators.\n\n**Perform the compilation, with no reference to the audit in the report.** Omitting any reference to the original engagement is the rule after a justified change. This request follows the discovery of a problem, so the firm should not agree to the change at all.\n\n**Perform the compilation, and describe the fictitious sales in the report.** The firm should not perform the compilation, because the change is not justified. A compilation would let Ursa avoid the consequences of what the audit found, whatever the report said.\n\n**Issue an audit report disclaiming an opinion because of the scope limitation.** Management has stopped the audit rather than limited a procedure within it. The standard's response to an unjustified change that management will not reverse is withdrawal where permitted, not a disclaimer.",
+      "text": "The answer is to withdraw where permitted and inform those charged with governance. This applies when the auditor rejects a change and management will not let the audit continue.\n\n**Withdraw where permitted and inform those charged with governance.** This is the answer. The firm also determines whether it has any legal, contractual, or other obligation to report the circumstances to others, such as owners or regulators.\n\n**Perform the compilation, with no reference to the audit in the report.** Silence about the audit is the rule after a justified change. This change is not justified.\n\n**Perform the compilation, and describe the fictitious sales in the report.** The firm should not perform it at all. It would let Ursa avoid the consequences of the audit findings.\n\n**Issue an audit report disclaiming an opinion because of the scope limitation.** Management has ended the audit, not just limited a procedure. The response is withdrawal where permitted.",
       "followups": [
         "What makes a request to change the engagement justified?",
         "What might the firm have to report to others?",
         "What if law or regulation did not permit withdrawal?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00116.mcq-concept.v1",
+      "id": "MCQ-AUD-00116.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what the auditor does when management asks to change an audit for the wrong reason and then will not let the audit continue.\n\n**Is the change justified?** An auditor agrees to change an audit to a lower level of service only with reasonable justification, such as a change in what users need or a misunderstanding about the service. A change is not justified when it is an attempt to avoid an unfavorable result, for example when the request follows the auditor's discovery of a problem. Ursa's CFO asked for a compilation soon after the firm found evidence of fictitious sales near year-end, the textbook case of an unjustified request.\n\n**What if management will not let the audit continue?** If the auditor does not agree to the change and management will not allow the original engagement to continue, the auditor should:\n\n1. withdraw from the engagement, where law or regulation permits;\n2. communicate the circumstances to those charged with governance; and\n3. determine whether there is any obligation, legal, contractual, or otherwise, to report the circumstances to others, such as owners or regulators.\n\nThe chapter's Polar example runs the same way: problems with revenue recognition, then a request to convert to a compilation, then refusal, discussion with those charged with governance, and consideration of withdrawal.\n\nA disclaimer belongs to an audit that reaches the reporting stage without enough evidence. Here management has ended the audit, so the answer is withdrawal where permitted and communication with those charged with governance. See [Changes in the Terms of the Engagement](/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#changes-in-the-terms-of-the-engagement).",
+      "text": "A change to a lower level of service needs reasonable justification, such as a change in users' needs or a misunderstanding about the service. A request that tries to avoid an unfavorable result is not justified, and one that follows a finding like the fictitious sales here is such a request.\n\nIf the auditor does not agree and management will not let the audit continue, the auditor should:\n\n1. withdraw, where law or regulation permits;\n2. communicate the circumstances to those charged with governance; and\n3. determine whether there is any legal, contractual, or other obligation to report them to others, such as owners or regulators.\n\nSee [Changes in the Terms of the Engagement](/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#changes-in-the-terms-of-the-engagement).",
       "followups": [
         "What does a report say after a justified change?",
         "How does the auditor weigh the work left to finish the audit?",
         "Could the firm agree to a review instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00116.mcq-explain-choices": 1,
-    "MCQ-AUD-00116.mcq-concept": 1,
+    "MCQ-AUD-00116.mcq-explain-choices": 2,
+    "MCQ-AUD-00116.mcq-concept": 2,
     "MCQ-AUD-00116.mcq-remember": 1
   }
 }

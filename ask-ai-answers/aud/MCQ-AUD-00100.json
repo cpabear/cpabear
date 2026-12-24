@@ -3,33 +3,33 @@
   "hash": "fd45f8b09a71",
   "answers": [
     {
-      "id": "MCQ-AUD-00100.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00100.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to decline, because of the expected disclaimer of opinion. When management imposes a scope limitation that the auditor believes will result in a disclaimer of opinion, the auditor should not accept the engagement as an audit unless law or regulation requires it.\n\n**Accept, and disclaim an opinion when the audit is complete.** This knowingly starts an audit that cannot end in an opinion. A disclaimer gives the lender nothing to rely on, and the standards stop the auditor from accepting on those terms when it can see the disclaimer coming.\n\n**Accept, and describe the limitation in the engagement letter.** The engagement letter documents the agreed terms. Writing the limitation into it does not remove the limitation or make the evidence about inventory and receivables available.\n\n**Accept, and qualify the opinion for the scope limitation.** A qualified opinion fits a scope limitation whose possible effects are material but not pervasive. With inventory and receivables at 70% of total assets, the firm has concluded the limitation would require a disclaimer, so a qualification does not fit.\n\n**Decline, because of the expected disclaimer of opinion.** This is the answer. Grizzly meets both preconditions, an acceptable framework and management's acknowledgment of its responsibilities, but that is not the only test. A management-imposed limitation this severe, known before acceptance, means the firm should decline the audit, since no law or regulation requires it.",
+      "text": "The answer is to decline, because of the expected disclaimer of opinion. If management limits the scope so that the auditor expects to disclaim, the auditor should not accept the audit unless law or regulation requires it.\n\n**Accept, and disclaim an opinion when the audit is complete.** This starts an audit the firm already knows cannot end in an opinion, which the standards do not allow here.\n\n**Accept, and describe the limitation in the engagement letter.** Writing it down does not remove it or produce the missing evidence.\n\n**Accept, and qualify the opinion for the scope limitation.** A qualification fits possible effects that are material but not pervasive. With 70% of total assets affected, the firm has concluded it would disclaim.\n\n**Decline, because of the expected disclaimer of opinion.** This is the answer. Both preconditions are met, but that is not enough. No law requires the audit.",
       "followups": [
         "Would a less severe limitation allow the firm to accept?",
         "What if a law required Grizzly to be audited?",
         "Could Grizzly get a review instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00100.mcq-concept.v1",
+      "id": "MCQ-AUD-00100.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests a rule that sits beside the preconditions for an audit. Meeting both preconditions, an acceptable framework and management's acknowledgment of its responsibilities, does not guarantee that the auditor should accept.\n\nThe idea is simple: an audit exists to produce an opinion that users can rely on. If management restricts the auditor's work so much that the auditor already expects to disclaim an opinion on the financial statements as a whole, the engagement cannot achieve its purpose. So the rule is that when management imposes a limitation on the scope of the work that the auditor believes will result in a disclaimer, the auditor should decline the engagement as an audit, unless law or regulation requires it.\n\nGrizzly's case runs through it in order:\n\n1. **Preconditions:** U.S. GAAP is acceptable, and management will acknowledge its responsibilities. Both are met.\n2. **Scope:** management will not allow the firm to observe the inventory count or confirm receivables, which make up 70% of total assets.\n3. **Expected result:** the firm concludes the limitation would lead it to disclaim an opinion.\n4. **Law or regulation:** none requires the audit. The lender's requirement is a contract term, not a law.\n\nSo the firm declines. The lender's need for audited statements is real, but an audit that ends in a disclaimer would not meet it either. See [Preconditions for an Audit](/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#preconditions-for-an-audit).",
+      "text": "Meeting both preconditions (an acceptable framework and management's acknowledgment of its responsibilities) does not guarantee that the auditor should accept.\n\nAn audit exists to give an opinion users can rely on. If management's limitation on scope is expected to cause a disclaimer, the auditor should decline the audit, unless law or regulation requires it.\n\nHere Grizzly blocks the inventory count and receivable confirmations, covering 70% of total assets. The firm expects to disclaim. A lender's demand is a contract term, not a law, so the firm declines.\n\nSee [Preconditions for an Audit](/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#preconditions-for-an-audit).",
       "followups": [
         "What responsibilities must management acknowledge before an audit?",
         "How does a qualified opinion differ from a disclaimer?",
         "Does this rule apply when continuing an existing audit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00100.mcq-explain-choices": 1,
-    "MCQ-AUD-00100.mcq-concept": 1,
+    "MCQ-AUD-00100.mcq-explain-choices": 2,
+    "MCQ-AUD-00100.mcq-concept": 2,
     "MCQ-AUD-00100.mcq-remember": 1
   }
 }

@@ -3,28 +3,28 @@
   "hash": "949815f6b023",
   "answers": [
     {
-      "id": "MCQ-FAR-01157.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-01157.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $80,000; $420,000. An indefinite-lived intangible is not amortized; it is tested for impairment at least annually by comparing its carrying amount with fair value, and a loss is never reversed.\n\n**$0; $450,000.** This treats the 10 years left on the registration as the trademark's life, so it applies the finite-lived recoverability test, which the cash flows pass, and then amortizes $50,000 in Year 4. But Bear intends and is able to renew the registration at little cost, so nothing limits the life: the trademark is indefinite-lived.\n\n**$0; $500,000.** This applies the recoverability test for finite-lived intangibles. Undiscounted cash flows of $650,000 exceed the $500,000 carrying amount, so that test finds no loss. Indefinite-lived intangibles skip that step and compare carrying amount directly with fair value.\n\n**$80,000; $378,000.** This gets the loss right but then amortizes the $420,000 over 10 years ($42,000 in Year 4). An impairment loss alone does not make the life finite; Bear's plans have not changed, so the trademark keeps being tested, not amortized.\n\n**$80,000; $420,000.** This is the answer. The $500,000 carrying amount exceeds the $420,000 fair value, so Bear writes the trademark down by $80,000. In Year 4 there is no amortization, and the rise in fair value to $430,000 is not recognized, because impairment losses are never reversed.\n\n| | Finite-lived | Indefinite-lived |\n|---|---|---|\n| Amortized? | Yes | No |\n| Impairment test | Recoverability, then fair value | Carrying amount vs. fair value |\n| Tested when | A triggering event occurs | At least annually |\n| Reversal | Never | Never |",
+      "text": "The answer is $80,000; $420,000. An indefinite-lived intangible is not amortized. It is tested by comparing carrying amount with fair value, and a loss is never reversed.\n\n**$0; $450,000.** This treats the 10 years left on the registration as its life. Bear can and will renew it, so the life is indefinite.\n\n**$0; $500,000.** This uses the recoverability test for finite-lived assets. Indefinite-lived ones skip it.\n\n**$80,000; $378,000.** The loss is right, but it then amortizes $420,000 over 10 years. A loss alone does not make the life finite.\n\n**$80,000; $420,000.** This is the answer. The loss is $500,000 - $420,000 = $80,000. In Year 4 there is no amortization or write-up.",
       "followups": [
         "What would make the trademark's life finite?",
         "Can Bear start with a qualitative assessment?",
         "Is goodwill tested the same way?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-01157.mcq-concept.v1",
+      "id": "MCQ-FAR-01157.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests the accounting for an indefinite-lived intangible: no amortization, an annual fair value test, and no reversal.\n\nThe idea: some intangibles have no foreseeable end. A trademark that a company intends and is able to renew forever, at little cost, can keep producing cash flows indefinitely, so there is no period to spread its cost over. Instead, the company checks each year that the asset is still worth what the books say.\n\nThe rule: an intangible has an indefinite life when no legal, regulatory, contractual, competitive, or economic factor limits the period of its cash flows. It is not amortized. It is tested for impairment at least annually, and more often after a triggering event, by comparing carrying amount with fair value, with no recoverability step. The entity also reassesses each period whether the life is still indefinite. An impairment loss alone does not make the life finite, and the loss is never reversed.\n\nFor Bear, the 10 years left on the registration do not limit the life, because Bear will renew. At December 31, Year 3, the $500,000 carrying amount exceeds the $420,000 fair value, so the loss is $80,000; the $650,000 of undiscounted cash flows is irrelevant. Bear's plans have not changed, so the trademark is not amortized in Year 4, and the rise in fair value to $430,000 is ignored. The carrying amount stays at $420,000.\n\nThe chapter explains this under [Indefinite-Lived Intangibles and Goodwill](/far/assets/intangible-assets#indefinite-lived-intangibles-and-goodwill).",
+      "text": "An intangible has an indefinite life when no legal, regulatory, contractual, competitive, or economic factor limits its cash flows.\n\n- It is not amortized.\n- It is tested at least annually, and after a triggering event, by comparing carrying amount with fair value. There is no recoverability step.\n- The entity reassesses the life each period. A loss alone does not make it finite.\n- The loss is never reversed.\n\nBear will renew, so the 10 years left on the registration do not limit the life.\n\nSee [Indefinite-Lived Intangibles and Goodwill](/far/assets/intangible-assets#indefinite-lived-intangibles-and-goodwill).",
       "followups": [
         "What happens if Bear decides to stop using the trademark?",
         "Why don't undiscounted cash flows matter here?",
         "Must Bear reassess the trademark's life every year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-01157.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01157.mcq-explain-choices": 1,
-    "MCQ-FAR-01157.mcq-concept": 1,
+    "MCQ-FAR-01157.mcq-explain-choices": 2,
+    "MCQ-FAR-01157.mcq-concept": 2,
     "MCQ-FAR-01157.mcq-steps": 1
   }
 }

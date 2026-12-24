@@ -3,16 +3,16 @@
   "hash": "f43bd0fce0ce",
   "answers": [
     {
-      "id": "MCQ-REG-01043.mcq-explain-choices.v2",
+      "id": "MCQ-REG-01043.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $4,000; $0. After netting within each group, a net short-term capital loss offsets the long-term groups starting with the highest rate: the 28% group, then the 25% group, then the 0/15/20% group.\n\nFirst, the groups: a net short-term loss of $4,000 - $22,000 = $18,000; a 28% group gain of $10,000 (antiques are collectibles); a 25% group gain of $12,000 of unrecaptured §1250 gain; and a 0/15/20% group gain of $5,000.\n\n**$0; $4,000.** This applies the $18,000 short-term loss to the 25% group before the 28% group. That wipes out the $12,000 unrecaptured §1250 gain and leaves $6,000 to reduce the antiques gain to $4,000. The order is reversed: the 28% group comes first.\n\n**$0; $9,000.** This applies the loss starting with the lowest-rate group. It uses $5,000 against the stock gain, $12,000 against the 25% group, and the last $1,000 against the antiques, leaving $9,000 at 28%. That shelters the lightly taxed gains and leaves the most heavily taxed one, the opposite of the rule.\n\n**$4,000; $0.** This is the answer. The $18,000 loss eliminates the $10,000 collectibles gain, and the remaining $8,000 reduces the $12,000 unrecaptured §1250 gain to $4,000. The $5,000 stock gain is untouched.\n\n**$12,000; $10,000.** This leaves the short-term loss in its own group, so neither long-term group is reduced. A net loss in one group offsets net gains in the others.\n\n| Group | Before | Offset | After |\n|---|---:|---:|---:|\n| Short-term | ($18,000) | 18,000 | $0 |\n| 28% | 10,000 | (10,000) | 0 |\n| 25% | 12,000 | (8,000) | 4,000 |\n| 0/15/20% | 5,000 | 0 | 5,000 |",
+      "text": "The answer is $4,000; $0. A net short-term loss offsets the long-term groups starting with the highest rate: 28%, then 25%, then 0/15/20%. Here the short-term loss is $22,000 - $4,000 = $18,000.\n\n**$0; $4,000.** This applies the loss to the 25% group before the 28% group. The 28% group comes first.\n\n**$0; $9,000.** This starts with the lowest rate. The loss should absorb the most heavily taxed gain first.\n\n**$4,000; $0.** This is the answer. The $18,000 loss wipes out the $10,000 antiques gain. The other $8,000 cuts the $12,000 §1250 gain to $4,000.\n\n**$12,000; $10,000.** This leaves the short-term loss in its own group. A net loss in one group offsets gains in the others.",
       "followups": [
         "What if Lena's short-term items netted to a gain?",
         "How is a net loss in the 28% group applied?",
         "How is the remaining $5,000 stock gain taxed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-01043.mcq-concept.v2",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-01043.mcq-explain-choices": 2,
+    "MCQ-REG-01043.mcq-explain-choices": 3,
     "MCQ-REG-01043.mcq-concept": 2,
     "MCQ-REG-01043.mcq-steps": 2
   }

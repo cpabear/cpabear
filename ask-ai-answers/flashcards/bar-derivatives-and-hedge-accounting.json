@@ -335,9 +335,9 @@
       "hash": "84cceb3be870",
       "answers": [
         {
-          "id": "bar-derivatives-and-hedge-accounting.bifurcation-criteria.card-plain.v1",
+          "id": "bar-derivatives-and-hedge-accounting.bifurcation-criteria.card-plain.v2",
           "preset": "card-plain",
-          "text": "Splitting a contract in two is work, so the rules ask for it only when it would show something readers cannot already see. Each condition is a reason to stop:\n\n- If the feature belongs naturally in the contract, there is nothing foreign to pull out.\n- If the whole contract is already at fair value through earnings, the feature's ups and downs are already reported.\n- If the feature would not be a derivative standing alone, pulling it out would not make it one.\n\nOnly a feature that clears all three gets its own line at fair value. One \"no\" and it stays where it is.",
+          "text": "Splitting a contract is extra work, so it is required only when it shows something readers would otherwise miss. Each condition can stop it. A feature that naturally belongs in the contract stays. So does one in a contract already at fair value through earnings, or one that would not be a derivative on its own.",
           "followups": [
             "Which features are not clearly and closely related?",
             "How is the split measured at the start?",
@@ -372,7 +372,7 @@
         }
       ],
       "versions": {
-        "bar-derivatives-and-hedge-accounting.bifurcation-criteria.card-plain": 1,
+        "bar-derivatives-and-hedge-accounting.bifurcation-criteria.card-plain": 2,
         "bar-derivatives-and-hedge-accounting.bifurcation-criteria.card-example": 1,
         "bar-derivatives-and-hedge-accounting.bifurcation-criteria.card-matters": 1
       }
@@ -1428,9 +1428,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-derivatives-and-hedge-accounting.forecasted-purchase-reclassification.card-steps.v1",
+          "id": "bar-derivatives-and-hedge-accounting.forecasted-purchase-reclassification.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **How much of the hedged cost has reached earnings?** Products with 25% of the copper have been sold.\n2. **Reclassify the same share.** 25% × $80,000 = **$20,000**.\n3. **Which line?** Copper reaches earnings through cost of goods sold, so the gain goes there and reduces it:\n\n```journal\nDr. Other Comprehensive Income[oci] 20,000\nCr. Cost of Goods Sold[x] 20,000\n```\n\n4. **What stays?** $80,000 - $20,000 = $60,000 remains in AOCI for the 75% not yet sold: 75% × $80,000 = $60,000.\n\nTwo slips are common: releasing the whole $80,000 when the copper is bought, and crediting the gain to inventory. Buying copper does not affect earnings, and the inventory stays at the price paid.",
+          "text": "1. **Find the share that has reached earnings:** products using 25% of the copper were sold.\n2. **Reclassify that share:** 25% × $80,000 = **$20,000**.\n3. **Put it in cost of goods sold**, reducing it, since that is where the copper's cost hits earnings.\n\n```journal\nDr. Other Comprehensive Income[oci] 20,000\nCr. Cost of Goods Sold[x] 20,000\n```\n\nThe remaining $80,000 - $20,000 = $60,000 stays in AOCI. Do not release it at the copper purchase or credit it to inventory.",
           "followups": [
             "What if the hedge had an $80,000 loss?",
             "At what cost is the copper in inventory?",
@@ -1454,7 +1454,7 @@
       ],
       "versions": {
         "bar-derivatives-and-hedge-accounting.forecasted-purchase-reclassification.card-plain": 1,
-        "bar-derivatives-and-hedge-accounting.forecasted-purchase-reclassification.card-steps": 1,
+        "bar-derivatives-and-hedge-accounting.forecasted-purchase-reclassification.card-steps": 2,
         "bar-derivatives-and-hedge-accounting.forecasted-purchase-reclassification.card-matters": 1
       }
     },

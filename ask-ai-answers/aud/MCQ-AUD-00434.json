@@ -3,33 +3,33 @@
   "hash": "ccfffb7939e3",
   "answers": [
     {
-      "id": "MCQ-AUD-00434.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00434.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to evaluate the deviations' cause and effect on its planned reliance. The service auditor's unmodified opinion says the control objectives were achieved. Panda's auditor asks a narrower question: whether the specific control it plans to rely on, the second approval of each new employee, operated well enough to support its own risk assessment. The 3 missing approvals in 40 additions tested bear directly on that.\n\n**Rely on the control as planned, because the opinion is unmodified.** The opinion addresses whether control objectives were achieved, and the service auditor may conclude that an objective was achieved despite a few deviations, for example because other controls supporting it worked. That does not settle whether this one control is reliable enough for Panda's audit.\n\n**Evaluate the deviations' cause and effect on its planned reliance.** This is the answer. Panda's auditor considers why the approvals were missed and whether the lapses were isolated or a sign that the control was skipped. Depending on what it finds, it may reduce reliance and obtain more evidence at Panda, for example by testing Panda's own controls over new employees or doing more substantive work on payroll.\n\n**Ask the service auditor to modify its opinion on the control objective.** Whether a control objective was achieved is the service auditor's judgment. The user auditor responds through its own audit, not by changing someone else's report.\n\n**Treat the deviations as misstatements in Panda's payroll expense.** A deviation is a failure of a control, not a misstatement. It may increase the risk that payroll is misstated, which the auditor addresses with further procedures, but it is not itself an error in the amounts.\n\nThe trap is the unmodified opinion. A user auditor reads past the opinion to the tests and results for each control it relies on.",
+      "text": "The answer is to evaluate the deviations' cause and effect on its planned reliance. The auditor must ask whether this approval control worked well enough to rely on.\n\n**Rely on the control as planned, because the opinion is unmodified.** An objective can be achieved despite deviations, for example through other controls. That does not make this control reliable.\n\n**Evaluate the deviations' cause and effect on its planned reliance.** This is the answer. The auditor asks why 3 of the 40 approvals were missed, and may rely less and test more at Panda.\n\n**Ask the service auditor to modify its opinion on the control objective.** That opinion is the service auditor's judgment. The user auditor responds in its own audit.\n\n**Treat the deviations as misstatements in Panda's payroll expense.** A deviation is a control failure, not an error in the amounts, though it may raise misstatement risk.",
       "followups": [
         "Why would the opinion be unmodified despite deviations?",
         "What makes a deviation isolated rather than systematic?",
         "Which Panda controls over new employees could be tested?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00434.mcq-concept.v1",
+      "id": "MCQ-AUD-00434.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a user auditor reads deviations in a SOC 1 Type 2 report that carries an unmodified opinion.\n\nThe idea: the service auditor and the user auditor ask different questions. The service auditor asks whether the controls achieved each control objective. The user auditor asks whether the particular controls it relies on worked well enough for its own client's assertions. A yes to the first is not automatically a yes to the second.\n\nThe rule: a Type 2 report describes every test and its results, including deviations, items in the sample for which a control did not operate as described. The service auditor may still conclude that an objective was achieved, for example because the deviations were isolated or because other controls supporting the same objective worked. The user auditor cannot stop at the opinion. For each control it plans to rely on, it reads the results and considers the nature and cause of any deviations; an isolated lapse is different from a control that was skipped for a month. Deviations may lead it to reduce reliance and obtain more evidence at the user entity, even under an unmodified opinion.\n\n| | Service auditor | User auditor |\n|---|---|---|\n| Question | Was each control objective achieved? | Did the controls it relies on operate well enough? |\n| Looks at | The service organization's controls as a whole | The controls relevant to its client's assertions |\n\nPanda's auditor relies on the second approval of new employees, and 3 of the 40 additions tested lacked it. So it evaluates the deviations' cause and their effect on its planned reliance. See [Deviations in an Unmodified Report](/aud/internal-control/soc-reports#deviations-in-an-unmodified-report).",
+      "text": "The service auditor and the user auditor ask different questions. The service auditor asks whether the controls achieved each control objective. The user auditor asks whether the controls it relies on worked well enough for its client.\n\nSo a clean opinion is not enough. A Type 2 report describes every test, including deviations, which are cases where a control did not operate as described. The user auditor considers their nature and cause. An isolated lapse differs from a control skipped for a month. Deviations may lead it to rely less and gather more evidence at the user entity.\n\nPanda's auditor relies on the second approval, so the 3 missed approvals matter to its plan. See [Deviations in an Unmodified Report](/aud/internal-control/soc-reports#deviations-in-an-unmodified-report).",
       "followups": [
         "What if the deviations all happened in one month?",
         "How would a qualified opinion on the objective change things?",
         "Where else can Panda's auditor get evidence about new employees?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00434.mcq-explain-choices": 1,
-    "MCQ-AUD-00434.mcq-concept": 1,
+    "MCQ-AUD-00434.mcq-explain-choices": 2,
+    "MCQ-AUD-00434.mcq-concept": 2,
     "MCQ-AUD-00434.mcq-remember": 1
   }
 }

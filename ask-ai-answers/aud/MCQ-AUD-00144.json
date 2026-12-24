@@ -3,33 +3,33 @@
   "hash": "0fc468c2f0b2",
   "answers": [
     {
-      "id": "MCQ-AUD-00144.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00144.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a statement that the audit was not designed to find every deficiency. AU-C 265's written communication must include context explaining that the audit was performed to express an opinion on the financial statements, that the auditor considered internal control only to design audit procedures and is not expressing an opinion on its effectiveness, and that this consideration was not designed to identify all deficiencies.\n\n**Management's plan for correcting each deficiency.** AU-C 265 does not require the auditor's communication to include management's planned responses. The communication may describe them, and management may write its own response, but neither is a required element. The required content is the definitions, the descriptions and potential effects, the context about the limits of the audit, and a restricted-use alert.\n\n**A statement that no other significant deficiencies were found.** The auditor may not state in writing that no significant deficiencies were identified, because the audit was not designed to find them, and such a statement could be read as assurance on internal control. Saying that no others were found gives the same unwarranted assurance, just about the rest of the system.\n\n**A statement that the audit was not designed to find every deficiency.** This is the answer. It is part of the required context, and it does the opposite of the forbidden statement: it tells the committee not to read the letter as a complete list.\n\n**A statement that Panda may share the letter with its lenders and investors.** The letter carries an alert restricting its use to management, those charged with governance, others within the organization, and any governmental authority to which the auditor must report. Lenders and investors are outside that group.\n\nThe two \"statement\" choices that sound reassuring are the traps. The letter is required to lower expectations, not raise them.",
+      "text": "The answer is a statement that the audit was not designed to find every deficiency. AU-C 265 requires the letter to explain the audit's limits.\n\n**Management's plan for correcting each deficiency.** This treats management's plan as required content. The letter may describe planned responses, but it does not have to.\n\n**A statement that no other significant deficiencies were found.** The auditor may not write that none were found, or that no others were. The audit was not designed to find them all, so this would sound like assurance on internal control.\n\n**A statement that the audit was not designed to find every deficiency.** This is the answer. It tells the committee not to read the letter as a complete list.\n\n**A statement that Panda may share the letter with its lenders and investors.** The letter must restrict its use to management, governance, others within the organization, and required governmental authorities.",
       "followups": [
         "Why can't the letter say no other deficiencies exist?",
         "Can management's response be bound with the letter?",
         "Who may use the written communication?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00144.mcq-concept.v1",
+      "id": "MCQ-AUD-00144.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the required content of the auditor's written communication of significant deficiencies and material weaknesses. In plain English, the letter has to say what was found and also make clear what the audit was not, so that no one mistakes it for an opinion on internal control.\n\nUnder AU-C 265, the written communication to those charged with governance includes:\n\n1. the **definition** of a material weakness and, where relevant, of a significant deficiency;\n2. a **description** of the deficiencies and an explanation of their **potential effects**;\n3. **context** explaining that the audit was performed to express an opinion on the financial statements, that the auditor considered internal control only to design audit procedures and expresses no opinion on its effectiveness, and that the consideration was not designed to identify all deficiencies; and\n4. an **alert restricting use** to management, those charged with governance, others within the organization, and any governmental authority to which the auditor must report.\n\nOne statement is forbidden: a written communication stating that no significant deficiencies were identified. Because the audit was not designed to find them, it could be misunderstood as assurance on internal control.\n\nHoneycomb's draft for Panda already covers the first two elements. Of the choices, only the statement that the audit was not designed to find every deficiency belongs to the required elements. Management's plan is optional, \"no other significant deficiencies\" is the forbidden statement in another form, and permission to share with lenders and investors contradicts the restricted-use alert. See [Communicating Deficiencies](/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#communicating-deficiencies).",
+      "text": "The letter must say what was found and make clear that it is not an opinion on internal control. Under AU-C 265 it includes:\n\n1. The **definition** of a material weakness and, where relevant, of a significant deficiency.\n2. A **description** of the deficiencies and their potential effects.\n3. **Context**: the audit was to express an opinion on the financial statements, internal control was considered only to design procedures, no opinion is expressed on it, and not all deficiencies may have been identified.\n4. An **alert restricting use** of the letter.\n\nThe auditor may not state in writing that no significant deficiencies were found. See [Communicating Deficiencies](/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#communicating-deficiencies).",
       "followups": [
         "When is the written communication due for Panda?",
         "Must the letter define a significant deficiency every time?",
         "How are deficiencies that only merit management's attention handled?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00144.mcq-explain-choices": 1,
-    "MCQ-AUD-00144.mcq-concept": 1,
+    "MCQ-AUD-00144.mcq-explain-choices": 2,
+    "MCQ-AUD-00144.mcq-concept": 2,
     "MCQ-AUD-00144.mcq-remember": 1
   }
 }

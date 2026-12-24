@@ -3,33 +3,33 @@
   "hash": "8cfd2e9e5dd3",
   "answers": [
     {
-      "id": "MCQ-AUD-00038.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00038.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to add sources such as sales staff, industry data, and trade reports. AU-C 315 requires risk assessment procedures designed so they are not biased toward obtaining evidence that may be corroborative or toward excluding evidence that may be contradictory, and a plan built only on the CFO and controller can hear only management's story.\n\n**Add sources such as sales staff, industry data, and trade reports.** This is the answer. People outside the accounting function and sources outside the entity give the team a picture management did not prepare. If the business really is unchanged, those sources will say so; if it is not, they are where the contradicting evidence will show up.\n\n**Ask the CFO and controller to confirm their explanations in writing.** This repeats the same source in a different form. A written version of management's account is no more able to contradict management's account than the interview was.\n\n**Rely on last year's risk assessment, since management reports no changes.** This builds the plan on two things that both favor corroboration: last year's conclusions and management's word that nothing changed. The procedures would have no way to surface evidence that the business has changed.\n\n**Postpone skepticism until substantive testing.** Skepticism applies from planning onward, and this requirement is specifically about how the risk assessment procedures themselves are designed. By the time substantive testing starts, a biased risk assessment has already decided where the team looks.\n\nRevenue growth of 4%, in line with the industry, is there to distract. It may be consistent with an unchanged business, but it does not remove the requirement to design procedures that could find otherwise.",
+      "text": "The answer is to add sources such as sales staff, industry data, and trade reports. A plan built only on the CFO and controller hears only management's story.\n\n**Add sources such as sales staff, industry data, and trade reports.** This is the answer. These sources can show information that contradicts management's account.\n\n**Ask the CFO and controller to confirm their explanations in writing.** A written reply comes from the same people. It adds nothing that could contradict their view.\n\n**Rely on last year's risk assessment, since management reports no changes.** This accepts management's word and looks for no contrary evidence, so a real change could be missed.\n\n**Postpone skepticism until substantive testing.** Skepticism applies from planning. A biased risk assessment would already have decided where the team looks.",
       "followups": [
         "Who outside accounting should the team interview?",
         "How does this requirement relate to confirmation bias?",
         "What external sources count for risk assessment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00038.mcq-concept.v1",
+      "id": "MCQ-AUD-00038.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the standards build skepticism into the design of risk assessment procedures.\n\nThe idea: a team that has already decided where the risks are tends to look for information that confirms that picture. If all the information comes from management, the picture is management's, and any risk management overlooks or prefers not to mention stays hidden.\n\nThe rule: AU-C 315 requires the auditor to design and perform risk assessment procedures in a manner that is not biased toward obtaining evidence that may be corroborative or toward excluding evidence that may be contradictory. In practice, the auditor draws on more than one source, inside and outside the entity:\n\n| Kind of source | Examples |\n|---|---|\n| Inside, outside accounting | Sales staff, in-house legal counsel, internal auditors |\n| Outside the entity | Industry data, regulators' reports, analysts' reports, news coverage |\n\nInformation that contradicts management's view is not a nuisance to explain away; it is often the first sign of a risk. In the chapter's example, Grizzly's sales managers and trade publications revealed deep price cuts that the CFO's account left out, pointing to inventory carried above net realizable value.\n\nPolar's plan relies on two people from the same finance function, both saying the business is unchanged. A written confirmation from them or last year's assessment adds nothing that could contradict that account. Adding sales staff, industry data, and trade reports does, so that is the change that meets the requirement. See [Risk Assessment Procedures Designed Without Bias](/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#risk-assessment-procedures-designed-without-bias).",
+      "text": "If all information comes from management, risks management overlooks or prefers not to mention stay hidden.\n\nSo AU-C 315 requires risk assessment procedures that are not biased toward obtaining corroborative evidence or toward excluding contradictory evidence. In practice, use several sources:\n\n| Kind of source | Examples |\n|---|---|\n| Inside, outside accounting | Sales staff, in-house legal counsel, internal auditors |\n| Outside the entity | Industry data, regulators' reports, analysts' reports, news coverage |\n\nInformation that contradicts management is often the first sign of a risk. Polar's plan uses two people in the same finance function, so it needs outside and non-accounting sources. See [Risk Assessment Procedures Designed Without Bias](/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#risk-assessment-procedures-designed-without-bias).",
       "followups": [
         "How did outside sources change Grizzly's risk assessment?",
         "Why are people outside accounting useful to interview?",
         "What should the team do with contradicting evidence?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00038.mcq-explain-choices": 1,
-    "MCQ-AUD-00038.mcq-concept": 1,
+    "MCQ-AUD-00038.mcq-explain-choices": 2,
+    "MCQ-AUD-00038.mcq-concept": 2,
     "MCQ-AUD-00038.mcq-remember": 1
   }
 }

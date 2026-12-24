@@ -3,33 +3,33 @@
   "hash": "7d9d0750d8d4",
   "answers": [
     {
-      "id": "MCQ-REG-00059.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00059.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the burden stays with Grizzly, because it refused a reasonable IRS request. Under §7491, the burden of proof on a factual issue shifts to the IRS only if the taxpayer introduces credible evidence and meets every condition, and cooperating with the IRS's reasonable requests is one of them.\n\n**The burden shifts to the IRS, because Grizzly introduced credible evidence.** Credible evidence is the starting point, not the whole test. The taxpayer must also have complied with the substantiation requirements, kept the required records, cooperated with reasonable IRS requests, and, for a corporation, met the net worth limit.\n\n**The burden shifts to the IRS, because Grizzly's net worth is under $7 million.** Grizzly's $5 million net worth does meet the limit for a corporation, partnership, or trust. But the net worth limit is only one condition, and meeting it does not make up for failing another.\n\n**The burden stays with Grizzly, because it refused a reasonable IRS request.** This is the answer. The cooperation condition covers reasonable requests for witnesses, information, documents, meetings, and interviews. Grizzly refused the IRS's reasonable request to interview its controller, so the burden of proving that it paid the $90,000 of fees stays with Grizzly.\n\n**The burden stays with Grizzly, because a corporation can never shift the burden.** This overstates the net worth condition. A corporation can shift the burden if its net worth is no more than $7 million and it meets the other conditions. Grizzly would have qualified if it had cooperated.",
+      "text": "The answer is that the burden stays with Grizzly, because it refused a reasonable IRS request. The burden shifts only if the taxpayer offers credible evidence and meets every condition, including cooperating with the IRS.\n\n**The burden shifts to the IRS, because Grizzly introduced credible evidence.** Credible evidence is only the start. The conditions must also be met.\n\n**The burden shifts to the IRS, because Grizzly's net worth is under $7 million.** Its $5 million net worth does meet that limit. But meeting one condition does not excuse failing another.\n\n**The burden stays with Grizzly, because it refused a reasonable IRS request.** This is the answer. Cooperation covers reasonable requests for interviews, and Grizzly refused to let the IRS interview its controller.\n\n**The burden stays with Grizzly, because a corporation can never shift the burden.** A corporation can shift it if its net worth is no more than $7 million and it meets the other conditions.",
       "followups": [
         "What if Grizzly's net worth were $9 million?",
         "Does an individual face any net worth limit?",
         "Who bears the burden in a penalty dispute?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00059.mcq-concept.v1",
+      "id": "MCQ-REG-00059.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests when the burden of proof shifts from the taxpayer to the IRS.\n\nIn plain English, the taxpayer normally has to prove the income, deductions, and credits on a return. §7491 makes an exception for a taxpayer who has done everything right: kept the records, played fair with the IRS, and brought real evidence to court. That taxpayer can make the IRS prove the facts instead.\n\nThe rule: in a court proceeding, the burden of proof on a **factual issue** shifts to the IRS if the taxpayer introduces **credible evidence** on that issue and meets three conditions:\n\n1. The taxpayer complied with the substantiation requirements for the item.\n2. The taxpayer kept all the records the Code requires and **cooperated** with the IRS's reasonable requests for witnesses, information, documents, meetings, and interviews.\n3. A corporation, partnership, or trust has a **net worth of no more than $7 million**. Individuals face no net worth limit.\n\nGrizzly checks almost every box: credible evidence, the required records, and a $5 million net worth, under the $7 million limit. It fails cooperation, because it refused a reasonable request to interview its controller. Every condition must be met, so one failure keeps the burden on Grizzly. See [When the Burden of Proof Shifts to the IRS](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#when-the-burden-of-proof-shifts-to-the-irs).",
+      "text": "The taxpayer normally has the burden of proof. In court, it shifts to the IRS on a **factual issue** if the taxpayer introduces **credible evidence** and:\n\n1. complied with the substantiation requirements;\n2. kept the required records and **cooperated** with reasonable IRS requests for witnesses, information, documents, meetings, and interviews; and\n3. if a corporation, partnership, or trust, has a **net worth of no more than $7 million**.\n\nEvery condition must be met. Grizzly refused an interview, so the burden stays with it. See [When the Burden of Proof Shifts to the IRS](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#when-the-burden-of-proof-shifts-to-the-irs).",
       "followups": [
         "Does the shift apply to legal questions too?",
         "What if the IRS used statistics to reconstruct income?",
         "What is the IRS's burden of production for penalties?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00059.mcq-explain-choices": 1,
-    "MCQ-REG-00059.mcq-concept": 1,
+    "MCQ-REG-00059.mcq-explain-choices": 2,
+    "MCQ-REG-00059.mcq-concept": 2,
     "MCQ-REG-00059.mcq-remember": 1
   }
 }

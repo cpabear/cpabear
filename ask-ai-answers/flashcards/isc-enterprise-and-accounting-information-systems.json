@@ -382,9 +382,9 @@
       "hash": "89c5d2a62682",
       "answers": [
         {
-          "id": "isc-enterprise-and-accounting-information-systems.audit-trail-elements.card-plain.v1",
+          "id": "isc-enterprise-and-accounting-information-systems.audit-trail-elements.card-plain.v2",
           "preset": "card-plain",
-          "text": "A package you order has a tracking number, a list of who scanned it and when, and a record of each place it passed through. If it goes missing, you can see where the story stops.\n\nAn audit trail does that for a transaction. The number tells you which sale you are looking at. The names and times tell you who touched it. The links lead from the order to the shipment to the invoice to the books. And the change log answers the question people most like to avoid: was it altered later, and by whom? Unlike paper, none of it exists unless the system was built to keep it.",
+          "text": "Like package tracking, an audit trail shows what happened to a transaction. The identifier says which sale. Names and times say who touched it. Links connect order, shipment, invoice, and books. Change logs show whether it was altered later. None exists unless the system is built to keep it.",
           "followups": [
             "How do you trace backward from the financial statements?",
             "What breaks an audit trail most often?",
@@ -419,7 +419,7 @@
         }
       ],
       "versions": {
-        "isc-enterprise-and-accounting-information-systems.audit-trail-elements.card-plain": 1,
+        "isc-enterprise-and-accounting-information-systems.audit-trail-elements.card-plain": 2,
         "isc-enterprise-and-accounting-information-systems.audit-trail-elements.card-example": 1,
         "isc-enterprise-and-accounting-information-systems.audit-trail-elements.card-matters": 1
       }
@@ -782,9 +782,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-enterprise-and-accounting-information-systems.consensus-vs-smart-contract.card-matters.v1",
+          "id": "isc-enterprise-and-accounting-information-systems.consensus-vs-smart-contract.card-matters.v2",
           "preset": "card-matters",
-          "text": "They fail in different ways, so they need different questions. If the rules for agreement are weak, false records can be accepted, and every member then holds the same false copy. If a smart contract is badly written, the records may be perfect and the money still goes to the wrong place, automatically, every time its condition is met.\n\nWith an ordinary payment, a clerk might notice something odd and hold the check. Here nobody stands between the condition and the cash. So the time to review the program is before it runs, and the company that skipped that review pays for each mistake until someone finds it.",
+          "text": "They fail differently. Weak consensus lets false records be accepted and copied to everyone. A badly written smart contract can send money to the wrong place automatically, with correct records and no clerk to stop it. So review the program before it runs.",
           "followups": [
             "How is a smart contract like an RPA bot?",
             "What makes a record on a blockchain hard to alter?",
@@ -797,7 +797,7 @@
       "versions": {
         "isc-enterprise-and-accounting-information-systems.consensus-vs-smart-contract.card-plain": 1,
         "isc-enterprise-and-accounting-information-systems.consensus-vs-smart-contract.card-example": 1,
-        "isc-enterprise-and-accounting-information-systems.consensus-vs-smart-contract.card-matters": 1
+        "isc-enterprise-and-accounting-information-systems.consensus-vs-smart-contract.card-matters": 2
       }
     },
     {
@@ -829,9 +829,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-enterprise-and-accounting-information-systems.blockchain-and-the-ledger.card-matters.v1",
+          "id": "isc-enterprise-and-accounting-information-systems.blockchain-and-the-ledger.card-matters.v2",
           "preset": "card-matters",
-          "text": "Believing that the blockchain \"is the accounting\" leads a company to stop asking whether anything was missed on the way to the ledger. Sales that never crossed over are left out of the financial statements, and lenders and owners see figures that are too low without any warning.\n\nThe keys carry a different risk. Whoever has them can move the company's digital assets, and there may be no bank to call to reverse it. If one employee holds the only key, that person could take the assets, or lose the key and leave the company unable to reach them. Both are ordinary questions of custody in a new setting.",
+          "text": "Treating the blockchain as the accounting hides transactions that never reach the ledger, so statements understate without warning. Private keys also matter: whoever holds them can move the digital assets, often with no bank to reverse it. One person with the only key could take or lose them.",
           "followups": [
             "How does access control apply to private keys?",
             "What does reconciliation prove, and not prove?",
@@ -844,7 +844,7 @@
       "versions": {
         "isc-enterprise-and-accounting-information-systems.blockchain-and-the-ledger.card-plain": 1,
         "isc-enterprise-and-accounting-information-systems.blockchain-and-the-ledger.card-example": 1,
-        "isc-enterprise-and-accounting-information-systems.blockchain-and-the-ledger.card-matters": 1
+        "isc-enterprise-and-accounting-information-systems.blockchain-and-the-ledger.card-matters": 2
       }
     },
     {
@@ -946,9 +946,9 @@
       "hash": "9da2d8218677",
       "answers": [
         {
-          "id": "isc-enterprise-and-accounting-information-systems.which-input-check.card-plain.v1",
+          "id": "isc-enterprise-and-accounting-information-systems.which-input-check.card-plain.v2",
           "preset": "card-plain",
-          "text": "Each check asks one narrow question about what was typed.\n\n- **Validity:** is this on our list at all?\n- **Range:** is this a sensible size?\n- **Completeness:** is anything blank?\n- **Check digit:** does this long number hang together?\n\nThe last is the least familiar. An extra digit is built into the number by a formula. When someone mistypes a digit, the formula gives a different result from the one in the number, and the system knows that something is off, even without a list to compare with. To choose a check, name what is wrong with the entry: unknown, too big, missing, or misspelled.",
+          "text": "Each check asks one question. **Validity:** is it on the list? **Range:** is the size sensible? **Completeness:** is anything blank? **Check digit:** does a formula built into the number still work? A mistyped digit breaks the formula, so no list is needed. Pick by what is wrong: unknown, too big, missing, or mistyped.",
           "followups": [
             "What does a duplicate check do?",
             "How is a batch total different from these checks?",
@@ -983,7 +983,7 @@
         }
       ],
       "versions": {
-        "isc-enterprise-and-accounting-information-systems.which-input-check.card-plain": 1,
+        "isc-enterprise-and-accounting-information-systems.which-input-check.card-plain": 2,
         "isc-enterprise-and-accounting-information-systems.which-input-check.card-example": 1,
         "isc-enterprise-and-accounting-information-systems.which-input-check.card-matters": 1
       }
@@ -1052,9 +1052,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-enterprise-and-accounting-information-systems.hash-total.card-steps.v1",
+          "id": "isc-enterprise-and-accounting-information-systems.hash-total.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Add the vendor numbers before processing.** There is one invoice for each vendor, so each number counts once: 110 + 225 + 340 = 675. This is the hash total to expect.\n2. **Compare it with the total after processing.** 675 - 450 = 225, so the total is 225 short.\n3. **Look for what would explain the gap.** A record that drops out takes its vendor number with it, and 225 is exactly one of the three numbers. What is left adds up to the new total: 110 + 340 = 450.\n\nSo **vendor 225's record was most likely dropped**. The difference is a clue rather than proof, so someone should still find the invoice and process it.",
+          "text": "1. **Expected hash total:** 110 + 225 + 340 = 675.\n2. **Difference:** 675 - 450 = 225.\n3. **Match it:** 225 is one vendor's number, and 110 + 340 = 450.\n\nSo **vendor 225's record was most likely dropped**. It is a clue, not proof, so find the invoice and process it.",
           "followups": [
             "What if the total had come out too high?",
             "What if vendor 340 were typed as 304?",
@@ -1078,7 +1078,7 @@
       ],
       "versions": {
         "isc-enterprise-and-accounting-information-systems.hash-total.card-plain": 1,
-        "isc-enterprise-and-accounting-information-systems.hash-total.card-steps": 1,
+        "isc-enterprise-and-accounting-information-systems.hash-total.card-steps": 2,
         "isc-enterprise-and-accounting-information-systems.hash-total.card-matters": 1
       }
     },

@@ -15,33 +15,33 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00273.mcq-concept.v1",
+      "id": "MCQ-FAR-00273.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what happens when an equity method investee's losses wipe out the investment.\n\nUnder the equity method, the investor records its share of the investee's losses, reducing the investment. But an investor that has not guaranteed the investee's obligations or committed to provide more support generally stops once the investment reaches zero. The equity method is suspended, not abandoned:\n\n- The investor keeps track of its share of the losses it did not recognize.\n- When the investee returns to profit, the investor's share of income first absorbs those unrecognized losses.\n- Only the income beyond them is recognized.\n\nFor Bear:\n\n| Item | Amount |\n|---|---:|\n| Carrying amount, January 1, Year 2 | $100,000 |\n| Share of Year 2 loss recognized (40% × $300,000 = $120,000, limited to the carrying amount) | (100,000) |\n| Carrying amount, December 31, Year 2 | $0 |\n| Unrecognized losses carried forward | $20,000 |\n| Share of Year 3 income (40% × $150,000) | $60,000 |\n| Less unrecognized losses absorbed | (20,000) |\n| Equity in earnings, Year 3 | $40,000 |\n\nThe investment's carrying amount is back to $40,000 at December 31, Year 3. That is why the answer is $40,000. See [Core Mechanics](/far/assets/investments#core-mechanics).",
+      "text": "An investor that has not guaranteed the investee's debts or committed more support generally stops recording losses at a zero carrying amount. The equity method is **suspended**, not ended:\n\n- The investor tracks its share of the unrecorded losses.\n- Later income first absorbs them.\n- Only the income beyond them is recorded.\n\nSo Bear's $60,000 share in Year 3, less $20,000, gives $40,000. See [Core Mechanics](/far/assets/investments#core-mechanics).",
       "followups": [
         "Why does the investor stop recording losses at zero?",
         "How would excess amortization affect the suspended losses?",
         "What entry records Bear's Year 2 share of the loss?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00273.mcq-steps.v1",
+      "id": "MCQ-FAR-00273.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute Bear's share of the Year 2 loss.** 40% × $300,000 = $120,000.\n2. **Limit it to the carrying amount.** Bear has no guarantee or commitment, so it recognizes only $100,000, and the investment falls to zero.\n3. **Track the rest.** $120,000 - $100,000 = $20,000 of losses unrecognized.\n4. **Compute Bear's share of Year 3 income.** 40% × $150,000 = $60,000.\n5. **Absorb the unrecognized losses first.** $60,000 - $20,000 = $40,000.\n6. **Check the balance.** The investment goes from $0 to $0 + $40,000 = $40,000 at December 31, Year 3, and no unrecognized losses remain.\n\nBear reports $40,000 of equity in earnings for Year 3.\n\nOn the exam, check for a guarantee or a commitment to support the investee. Without one, losses stop at zero; with one, the investor keeps recording them.",
+      "text": "1. **Year 2 loss share.** 40% × $300,000 = $120,000.\n2. **Limit it** to the $100,000 carrying amount.\n3. **Track the rest.** $120,000 - $100,000 = $20,000.\n4. **Year 3 income share.** 40% × $150,000 = $60,000.\n5. **Absorb the unrecorded loss.** $60,000 - $20,000 = **$40,000**.",
       "followups": [
         "What if Polar's Year 2 loss were $200,000?",
         "Does a commitment to fund Polar count like a guarantee?",
         "How are investee dividends recorded under the equity method?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-FAR-00273.mcq-explain-choices": 1,
-    "MCQ-FAR-00273.mcq-concept": 1,
-    "MCQ-FAR-00273.mcq-steps": 1
+    "MCQ-FAR-00273.mcq-concept": 2,
+    "MCQ-FAR-00273.mcq-steps": 2
   }
 }

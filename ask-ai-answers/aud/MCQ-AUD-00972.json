@@ -3,33 +3,33 @@
   "hash": "a87bc4fc2685",
   "answers": [
     {
-      "id": "MCQ-AUD-00972.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00972.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is an unmodified opinion, with an emphasis-of-matter paragraph citing Note 9. The lawsuit is properly accounted for and disclosed, the auditor has the evidence it needs, and it judges the matter fundamental to users' understanding. That is the case for an emphasis-of-matter paragraph, which leaves the opinion unmodified.\n\n**A qualified opinion, with a basis paragraph that describes the lawsuit.** A qualified opinion answers a material misstatement or an inability to obtain sufficient appropriate evidence. Neither exists here. Management accrues no loss because the outcome cannot be predicted, describes the lawsuit and the uncertainty in Note 9 as GAAP requires, and the auditor finds the disclosure adequate. An uncertainty about the future is not a misstatement.\n\n**An unmodified opinion, with an other-matter paragraph on the lawsuit.** An other-matter paragraph covers matters that are not presented or disclosed in the statements, such as a predecessor auditor's report. The lawsuit is disclosed in Note 9, so the paragraph that points to it is an emphasis-of-matter paragraph.\n\n**An unmodified opinion, with an emphasis-of-matter paragraph citing Note 9.** This is the answer. Unusually important litigation is one of the matters the auditor may choose to emphasize. The paragraph goes in its own section with a heading that includes \"Emphasis of Matter,\" refers to the lawsuit and Note 9, and states that the opinion is not modified with respect to the matter.\n\n**A disclaimer of opinion, because the lawsuit's outcome cannot be predicted.** A disclaimer answers an inability to obtain sufficient appropriate evidence. Here the evidence is sufficient. The outcome is uncertain, and that uncertainty is the subject of the disclosure, not a gap in the audit.\n\nThe stem's note that the engagement does not include key audit matters closes one more door: had the auditor been reporting key audit matters and the lawsuit been one of them, it would be described in that section instead.",
+      "text": "The answer is an unmodified opinion, with an emphasis-of-matter paragraph citing Note 9. The lawsuit is properly disclosed, the evidence is sufficient, and the auditor considers it fundamental to users' understanding.\n\n**A qualified opinion, with a basis paragraph that describes the lawsuit.** A qualification needs a material misstatement or missing evidence. Neither exists. An uncertain outcome is not a misstatement.\n\n**An unmodified opinion, with an other-matter paragraph on the lawsuit.** Other-matter paragraphs cover matters not presented or disclosed in the statements. The lawsuit is disclosed in Note 9.\n\n**An unmodified opinion, with an emphasis-of-matter paragraph citing Note 9.** This is the answer. Unusually important litigation may be emphasized. The paragraph refers to the note and states that the opinion is not modified.\n\n**A disclaimer of opinion, because the lawsuit's outcome cannot be predicted.** A disclaimer answers a lack of sufficient appropriate evidence. Here the evidence is sufficient; only the outcome is unknown.",
       "followups": [
         "How would a key audit matters section change this report?",
         "Could the auditor leave out the emphasis paragraph entirely?",
         "What wording does an emphasis-of-matter paragraph use?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00972.mcq-concept.v1",
+      "id": "MCQ-AUD-00972.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how an auditor reports an uncertainty that is properly disclosed. The plain-English idea: uncertainty is not error. If the statements tell readers the truth about an unknown outcome, they are fairly presented, and the opinion stays unmodified. The auditor may still want readers to notice the matter, and the emphasis-of-matter paragraph is the tool for that.\n\nUnder AU-C 706, an emphasis-of-matter paragraph refers to a matter appropriately presented or disclosed in the statements that, in the auditor's judgment, is fundamental to users' understanding of them. It appears in a separate section with a heading that includes \"Emphasis of Matter,\" refers to the matter and the note, and states that the opinion is not modified. For uncertain litigation, the paragraph is the auditor's choice, not a requirement.\n\nApplied to Kodiak, three questions settle it:\n\n1. **Is there a misstatement?** No. Management accrues no loss because the outcome cannot be predicted and describes the lawsuit in Note 9 as GAAP requires, and the auditor finds the disclosure adequate.\n2. **Is there a scope limitation?** No. The auditor has sufficient appropriate evidence about the lawsuit.\n3. **Is the matter disclosed and fundamental?** Yes. A claim equal to about 30% of equity is described in Note 9, and the auditor considers it fundamental.\n\nThe engagement does not include key audit matters, so the emphasis section is the right home. The report gives an unmodified opinion, with an emphasis-of-matter paragraph citing Note 9. See [When It Is the Auditor's Choice](/aud/completing-the-audit-and-reporting/emphasis-of-matter-and-other-matter-paragraphs#when-it-is-the-auditors-choice).",
+      "text": "Uncertainty is not error. If the statements tell readers the truth about an unknown outcome, they are fairly presented, and the opinion stays unmodified.\n\nThe auditor may still draw attention to it. Under AU-C 706, an emphasis-of-matter paragraph refers to a matter appropriately presented or disclosed that, in the auditor's judgment, is fundamental to users' understanding. It has its own section, with a heading that includes \"Emphasis of Matter,\" and says the opinion is not modified. For uncertain litigation it is a choice, not a requirement.\n\nKodiak's case fits: proper disclosure in Note 9, sufficient evidence, and a fundamental matter.\n\nSee [When It Is the Auditor's Choice](/aud/completing-the-audit-and-reporting/emphasis-of-matter-and-other-matter-paragraphs#when-it-is-the-auditors-choice).",
       "followups": [
         "How would an issuer's auditor report this lawsuit?",
         "What other matters might the auditor choose to emphasize?",
         "Must the auditor tell the audit committee about the paragraph?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00972.mcq-explain-choices": 1,
-    "MCQ-AUD-00972.mcq-concept": 1,
+    "MCQ-AUD-00972.mcq-explain-choices": 2,
+    "MCQ-AUD-00972.mcq-concept": 2,
     "MCQ-AUD-00972.mcq-remember": 1
   }
 }

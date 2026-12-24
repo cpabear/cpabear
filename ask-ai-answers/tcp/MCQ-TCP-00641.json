@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00641.mcq-concept.v1",
+      "id": "MCQ-TCP-00641.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the one-way netting rule when liabilities run in both directions and cash changes hands too.\n\nLiabilities are netted against each other because swapping one mortgage for another leaves the taxpayer with debt either way: only the side that comes out owing less has really been paid. Cash received is different. It is money in hand, and taking on more debt in the same deal does not undo it.\n\nThe rules:\n\n1. Net the liabilities. Liability relief is boot received only to the extent it exceeds the liabilities assumed (and any cash paid).\n2. Cash received is boot received on its own, never offset by liabilities assumed.\n3. Gain is recognized to the extent of net boot received, up to the realized gain.\n\n| Polar | Amount |\n|---|---:|\n| Mortgage relieved | $100,000 |\n| Mortgage assumed | (180,000) |\n| Net liability relief | None; $80,000 net assumed |\n| Cash received | $30,000 |\n| Net boot received | $30,000 |\n| Realized gain | $350,000 |\n| Recognized gain | $30,000 |\n\nSo Polar recognizes $30,000. Had the cash gone the other way, Polar would have recognized nothing, because cash paid does offset liability relief. See [Example 4: Liabilities on Both Sides](/tcp/property-transactions/nontaxable-disposition-of-assets#example-4-liabilities-on-both-sides).",
+      "text": "When both sides have mortgages, the mortgages are netted, because swapping one for another still leaves you in debt. Cash received is different: it is money in hand, and taking on more debt does not undo it.\n\nThe rules:\n\n1. Liability relief is boot received only to the extent it exceeds the liabilities you assume (and any cash you pay).\n2. Cash you receive is boot, never offset by liabilities you assume.\n3. Gain is recognized up to the net boot, but no more than the realized gain.\n\nPolar sheds a $100,000 mortgage but assumes a $180,000 one, so it has no net liability relief. The $30,000 of cash is still boot, and Polar recognizes $30,000. See [Example 4: Liabilities on Both Sides](/tcp/property-transactions/nontaxable-disposition-of-assets#example-4-liabilities-on-both-sides).",
       "followups": [
         "What if Polar's mortgage had been $250,000 instead?",
         "Why can cash paid offset relief but not cash received?",
         "How is Polar's basis in the warehouse computed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00641.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00641.mcq-explain-choices": 1,
-    "MCQ-TCP-00641.mcq-concept": 1,
+    "MCQ-TCP-00641.mcq-concept": 2,
     "MCQ-TCP-00641.mcq-steps": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "672466c1bbaa",
   "answers": [
     {
-      "id": "MCQ-AUD-00614.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00614.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to project only the misstatements in the 60 to the smaller balances. Grizzly's auditor combined two approaches: it selected specific items (every balance over $200,000) and drew an audit sample (60 balances at random from the other 3,000). Each part is used differently.\n\n**Project the misstatements in all 72 to the whole account.** This treats the 12 large balances as part of the sample. They were chosen because they exceed a threshold, not to represent anything, so a misstatement in one of them is an actual misstatement in that balance, counted in full. Projecting it would also spread it across balances it says nothing about.\n\n**Project only the misstatements in the 60 to the smaller balances.** This is the answer. The 60 were drawn at random from the 3,000 smaller balances, so they represent those 3,000 and nothing else. Their misstatements are projected to that group, and the auditor then considers the projection together with the actual misstatements found in the 12 large balances.\n\n**Evaluate the 60 as an attribute sample.** Attribute sampling measures how often a control fails. Confirming balances for existence is a test of details, which measures dollars of misstatement with variables sampling.\n\n**Project nothing.** Choosing the 12 deliberately does not keep the random selection of the other 60 from being an audit sample. Their misstatements must be projected, or the 3,000 smaller balances, 100% - 45% = 55% of the account, would go unevaluated.",
+      "text": "The answer is to project only the misstatements in the 60 to the smaller balances. The 12 large balances are specific items; the 60 are an audit sample.\n\n**Project the misstatements in all 72 to the whole account.** The 12 were chosen for their size, not to represent others. Their errors are counted as actual misstatements, not projected.\n\n**Project only the misstatements in the 60 to the smaller balances.** This is the answer. The 60 represent the other 3,000. The auditor adds the projection to the actual errors in the 12.\n\n**Evaluate the 60 as an attribute sample.** Attribute sampling measures how often a control fails. This test measures dollars of misstatement.\n\n**Project nothing.** Picking the 12 deliberately does not change that the 60 were sampled. Skipping projection leaves the 3,000 balances unevaluated.",
       "followups": [
         "How are actual and projected misstatements considered together?",
         "Which variables sampling methods could evaluate the 60?",
         "What if one large balance were misstated by $50,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00614.mcq-concept.v1",
+      "id": "MCQ-AUD-00614.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This review question combines two ideas from the chapter: what counts as audit sampling, and which sampling method fits the procedure.\n\n**Specific items versus a sample.** Testing every item over a threshold is selecting specific items. The results tell the auditor about those items only, so any misstatement found is counted in full and not projected. Choosing items at random from the rest is audit sampling: a procedure applied to less than 100% of a population so the items are expected to be representative, with the results projected to that population.\n\n**Method and procedure.** A test of controls uses attribute sampling, which measures a deviation rate. A test of details, such as confirming receivables, uses variables sampling, which measures dollars of misstatement.\n\nAt Grizzly the two ideas fit together like this:\n\n| Part of the account | How it was chosen | What happens to its misstatements |\n|---|---|---|\n| 12 balances over $200,000, 45% of the account | Specific items | Counted in full as actual misstatements |\n| 3,000 remaining balances, 55% of the account | Random sample of 60 | Projected to the 3,000 with variables sampling |\n\nThe auditor then considers the projected misstatement in the smaller balances together with the actual misstatements in the large ones. So the answer is to project only the misstatements in the 60 to the smaller balances. See [What Counts as Audit Sampling](/aud/audit-sampling/audit-sampling-concepts#what-counts-as-audit-sampling).",
+      "text": "Choosing every item over a threshold is **selecting specific items**: their misstatements are counted in full and not projected. Choosing items at random from the rest is **audit sampling**: the results are projected to that population.\n\n| Part of the account | How it was chosen | What happens to its misstatements |\n|---|---|---|\n| 12 balances over $200,000, 45% of the account | Specific items | Counted in full as actual misstatements |\n| 3,000 remaining balances, 55% of the account | Random sample of 60 | Projected to the 3,000 with variables sampling |\n\nA test of details measures dollars, so it uses variables sampling, not attribute sampling. The auditor then combines the projection with the actual errors in the large balances. See [What Counts as Audit Sampling](/aud/audit-sampling/audit-sampling-concepts#what-counts-as-audit-sampling).",
       "followups": [
         "Is this the same as stratifying the population?",
         "What is the sampling unit in this test?",
         "Why is confirming receivables a test of details?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00614.mcq-explain-choices": 1,
-    "MCQ-AUD-00614.mcq-concept": 1,
+    "MCQ-AUD-00614.mcq-explain-choices": 2,
+    "MCQ-AUD-00614.mcq-concept": 2,
     "MCQ-AUD-00614.mcq-remember": 1
   }
 }

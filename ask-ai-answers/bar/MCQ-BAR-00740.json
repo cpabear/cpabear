@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00740.mcq-concept.v1",
+      "id": "MCQ-BAR-00740.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what makes up the net investment in a sales-type lease when the lessor expects the asset back.\n\nThe idea: Grizzly has two claims after commencement. One is on Polar, for the four payments. The other is on the equipment itself, which comes back at the end of the lease with some value left. Both are assets, and both are measured at present value.\n\nThe rule: the net investment has two parts.\n\n- The **lease receivable**: the present value, at the rate implicit in the lease, of the lease payments, including any residual guaranteed by the lessee or a third party.\n- The **unguaranteed residual asset**: the present value of the part of the expected residual that no one guarantees.\n\n| Part | Calculation | Amount |\n|---|---|--:|\n| Lease receivable | $50,000 × 3.465106 | $173,255 |\n| Unguaranteed residual asset | $20,000 × 0.792094 | $15,842 |\n| Net investment | | $189,097 |\n\nAt commencement, Grizzly records both parts and its sale:\n\n```journal\nJan 1, Year 1\nDr. Lease Receivable[a] 173,255\nDr. Unguaranteed Residual Asset[a] 15,842\nDr. Cost of Goods Sold[x] 124,158\nCr. Sales Revenue[r] 173,255\nCr. Equipment Inventory[a] 140,000\n```\n\nThe net investment equals fair value because the implicit rate is, by definition, the rate that discounts the payments and the residual to the asset's fair value. See [Variation: An Unguaranteed Residual](/bar/technical-accounting-combinations-and-reporting/leases#variation-an-unguaranteed-residual).",
+      "text": "Grizzly has two claims after commencement: the payments from Polar, and the equipment that comes back with value left in it. Both are measured at present value, at the rate implicit in the lease.\n\n- **Lease receivable:** the lease payments, including any residual guaranteed by the lessee or a third party.\n- **Unguaranteed residual asset:** the expected residual that no one guarantees.\n\nNo one guarantees the $20,000, so it is the second part.\n\nSee [Variation: An Unguaranteed Residual](/bar/technical-accounting-combinations-and-reporting/leases#variation-an-unguaranteed-residual).",
       "followups": [
         "Why is the residual left out of cost of goods sold?",
         "How much interest does Grizzly earn in Year 1?",
         "Would a direct financing lease give a different net investment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00740.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00740.mcq-explain-choices": 1,
-    "MCQ-BAR-00740.mcq-concept": 1,
+    "MCQ-BAR-00740.mcq-concept": 2,
     "MCQ-BAR-00740.mcq-steps": 1
   }
 }

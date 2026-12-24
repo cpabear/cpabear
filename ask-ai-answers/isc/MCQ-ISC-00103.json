@@ -3,33 +3,33 @@
   "hash": "dcacc1da3f17",
   "answers": [
     {
-      "id": "MCQ-ISC-00103.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00103.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that a developer could disable a gate and deploy an unreviewed change. Kodiak's controls live in the pipeline: the review required before merge and the automated tests that must pass before deployment. Whoever can edit the pipeline's configuration can remove those gates, and at Kodiak that is all 30 developers, with no review of their edits.\n\n**A developer could disable a gate and deploy an unreviewed change.** This is the answer. The pipeline's configuration file is itself a control point. A developer could edit it to drop the review requirement or skip a failing test, then push code straight to production. Because edits to the file need no review, no one else would have to agree, and the pipeline's own controls would be switched off by the person they are meant to control. Changes to the pipeline need the same independent review as changes to code.\n\n**Changes are approved by other developers rather than by an IT manager.** Review and approval by someone other than the author is the independent authorization CI/CD relies on. It need not come from a manager; what matters is that the author cannot approve their own change.\n\n**Changes reach production with no manual release step by operations staff.** Automatic deployment of changes that pass the gates is an acceptable design. In CI/CD the controls move into the pipeline rather than depending on a person pressing a button.\n\n**Changes are deployed many times a day, too often to be tested.** Every change is tested automatically before it can deploy, so frequent deployment is not itself a weakness. Automation is what makes testing at that pace possible.\n\nThe three wrong choices describe features of a normal CI/CD design. The weakness is the one fact that lets someone turn the design off.",
+      "text": "The answer is that a developer could disable a gate and deploy an unreviewed change. The pipeline's controls can be switched off by editing its configuration file.\n\n**A developer could disable a gate and deploy an unreviewed change.** This is the answer. All 30 developers can edit the file without review, so one could remove the review or a test.\n\n**Changes are approved by other developers rather than by an IT manager.** Approval by someone other than the author is independent enough.\n\n**Changes reach production with no manual release step by operations staff.** Automatic release after passing the gates is a normal design.\n\n**Changes are deployed many times a day, too often to be tested.** Every change is tested automatically before it can deploy, so frequent release is not itself a weakness.",
       "followups": [
         "Who should be able to edit the pipeline's configuration?",
         "What should the pipeline log for the auditor?",
         "How would an auditor check that gates cannot be skipped?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00103.mcq-concept.v1",
+      "id": "MCQ-ISC-00103.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how change controls work in continuous integration and continuous deployment (CI/CD).\n\nThe idea in plain English: in CI/CD, developers merge code frequently, each merge triggers automated builds and tests, and code that passes is released to production automatically, sometimes many times a day. No one presses a release button. The control objectives (authorized, tested, segregated) do not change, but the controls move into the pipeline.\n\nThe rule: the chapter lists four features of a controlled pipeline.\n\n| Feature | What it means |\n|---|---|\n| Authorization moves earlier | A change cannot be merged until someone other than its author has reviewed and approved it |\n| Automated tests become gates | The pipeline stops any change that fails a required test, and no one can skip a gate |\n| The pipeline itself is protected | Changes to the pipeline's configuration need the same control as changes to code |\n| The trail is complete | Every build, test result, approval, and deployment is logged |\n\nApplied to Kodiak, the first two features are in place: independent review before merge, and unit, integration, and regression tests that gate deployment. The third is missing. All 30 developers can edit the pipeline's configuration file, and edits need no review. Since whoever controls the configuration controls the gates, any developer could remove the review requirement or a test gate and deploy a change no one else saw. That is the most direct risk. Peer approval, the lack of a manual release step, and frequent deployments are normal parts of the design. See [Continuous Integration and Continuous Deployment (CI/CD)](/isc/information-systems/change-management#continuous-integration-and-continuous-deployment-cicd).",
+      "text": "CI/CD (continuous integration and continuous deployment) builds, tests, and releases code automatically. The control goals stay the same, but the controls sit in the pipeline:\n\n- Someone other than the author approves before merging.\n- Automated tests block failing changes.\n- The pipeline's configuration is protected like code.\n- Every build, test, approval, and deployment is logged.\n\nKodiak lacks the third. Whoever controls the configuration controls the gates.\n\nSee [Continuous Integration and Continuous Deployment (CI/CD)](/isc/information-systems/change-management#continuous-integration-and-continuous-deployment-cicd).",
       "followups": [
         "What deficiency did the auditor find at Illini Security?",
         "Can a developer ever approve their own merge?",
         "Why does CI/CD need a complete log?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00103.mcq-explain-choices": 1,
-    "MCQ-ISC-00103.mcq-concept": 1,
+    "MCQ-ISC-00103.mcq-explain-choices": 2,
+    "MCQ-ISC-00103.mcq-concept": 2,
     "MCQ-ISC-00103.mcq-remember": 1
   }
 }

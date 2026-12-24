@@ -3,16 +3,16 @@
   "hash": "a227e6279549",
   "answers": [
     {
-      "id": "MCQ-BAR-00197.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00197.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $56,000. External financing needed is the increase in assets that must grow with sales, less the increase in spontaneous liabilities, less the addition to retained earnings. Sales rise by $5,000,000 × 20% = $1,000,000, to $6,000,000, so the need is $300,000 - $100,000 - $144,000 = $56,000.\n\n**$56,000.** This is the answer. Current assets rise by 30% × $1,000,000 = $300,000. Payables and accruals rise by 10% × $1,000,000 = $100,000. Retained earnings grow by Year 2 net income of $6,000,000 × 4% = $240,000, less dividends of 40% × $240,000 = $96,000, or $144,000. Fixed assets do not grow, because Polar has spare capacity.\n\n**$80,000.** This bases the addition to retained earnings on Year 1 sales: $5,000,000 × 4% × 60% = $120,000, so $300,000 - $100,000 - $120,000 = $80,000. The earnings retained in Year 2 come from Year 2's projected sales.\n\n**$156,000.** This leaves out the $100,000 increase in payables and accruals: $300,000 - $144,000. Those liabilities grow with sales on their own and finance part of the new current assets.\n\n**$456,000.** This also grows fixed assets with sales. Fixed assets have run at $2,000,000 ÷ $5,000,000 = 40% of sales, and 40% × $1,000,000 = $400,000, so the need becomes $700,000 - $100,000 - $144,000 = $456,000. With spare capacity, Polar can support the higher sales with the plant it already has.",
+      "text": "The answer is $56,000. Sales rise $1,000,000, to $6,000,000. External financing is the growth in assets, less the growth in payables and accruals, less the earnings Polar keeps. Fixed assets do not grow, because they have spare capacity.\n\n**$56,000.** This is the answer. Current assets need $300,000 more. Liabilities supply $100,000, and retained earnings supply $144,000.\n\n**$80,000.** This figures retained earnings on Year 1's $5,000,000 of sales, giving $120,000. Year 2 profit comes from Year 2 sales.\n\n**$156,000.** This leaves out the $100,000 rise in payables and accruals. That rise finances part of the new assets.\n\n**$456,000.** This also grows fixed assets by $400,000. Spare capacity means Polar can support the higher sales without that spending.",
       "followups": [
         "What if Polar paid no dividends in Year 2?",
         "How might Polar raise the $56,000?",
         "Why don't notes payable grow with sales?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00197.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-00197.mcq-explain-choices": 1,
+    "MCQ-BAR-00197.mcq-explain-choices": 2,
     "MCQ-BAR-00197.mcq-concept": 1,
     "MCQ-BAR-00197.mcq-steps": 1
   }

@@ -3,33 +3,33 @@
   "hash": "462227cc458a",
   "answers": [
     {
-      "id": "MCQ-AUD-01191.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01191.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that it must decline the review but may compile the statements. A review requires independence; a compilation does not, provided the report states that the accountant is not independent.\n\n**It must decline the review but may compile the statements.** This is the answer. The team member's direct financial interest in Polar impairs the firm's independence, which rules out the review the bank wants. Birch & Burrow could still compile the statements, with a final paragraph stating \"We are not independent with respect to Polar Inc.\" But a compilation gives no assurance, so it would not meet the bank's requirement; the bank would need another, independent CPA for the review.\n\n**It must decline any engagement on Polar's financial statements.** This goes too far. A lack of independence bars a review or an audit, not every service. A compilation, with the independence statement in its report, and a preparation engagement are both still possible.\n\n**It may perform the review if its report states that it is not independent.** Disclosing a lack of independence is how a compilation report handles it. A review gives limited assurance, and independence is required for it, so no disclosure can make the review possible.\n\n**It may perform agreed-upon procedures, which do not require independence.** The premise is wrong. Agreed-upon procedures engagements are attestation engagements, and they require independence of the responsible party, here Polar. Birch & Burrow could not perform them either.\n\nBirch & Burrow's long history as Polar's accountant does not change any of this. Independence turns on the financial interest, not the relationship's length.",
+      "text": "The answer is that it must decline the review but may compile the statements. A review requires independence. A compilation does not, if the report says the accountant is not independent.\n\n**It must decline the review but may compile the statements.** This is the answer. The team member's direct financial interest impairs independence. A compilation gives no assurance, so the bank would need another firm for the review.\n\n**It must decline any engagement on Polar's financial statements.** This goes too far. A compilation and a preparation are still possible.\n\n**It may perform the review if its report states that it is not independent.** Disclosure works only for compilations. No disclosure makes a review possible.\n\n**It may perform agreed-upon procedures, which do not require independence.** They do require independence of the responsible party, here Polar.",
       "followups": [
         "What would the compilation report say about independence?",
         "Must the firm explain why it is not independent?",
         "Does a preparation engagement disclose a lack of independence?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01191.mcq-concept.v1",
+      "id": "MCQ-AUD-01191.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests which engagements require independence. The logic is that independence protects assurance: a reader can rely on an opinion or a conclusion only if the CPA has no stake in the client. Engagements that give no assurance on the financial statements can go ahead without it.\n\n| Engagement | Assurance | Independence required? |\n|---|---|---|\n| Preparation (AR-C 70) | None | No, and its absence is not disclosed |\n| Compilation (AR-C 80) | None | No, but the report must say so |\n| Review (AR-C 90) | Limited | Yes |\n| Audit or examination | Reasonable | Yes |\n| Agreed-upon procedures (AT-C 215) | None | Yes, of the responsible party |\n\nAgreed-upon procedures are the row that surprises people: they give no assurance, yet as attestation engagements they still require independence of the responsible party.\n\nPolar's bank wants limited assurance, which only a review among these engagements provides on the financial statements, and a review requires independence. Birch & Burrow's team member holds a direct financial interest in Polar, so the firm must decline the review. It could compile the statements, stating in its report that it is not independent, but that gives the bank no assurance. So Birch & Burrow must decline the review but may compile the statements. See [Comparing the Reports](/aud/attestation-and-review-engagements/sample-accountant-reports#comparing-the-reports).",
+      "text": "Independence protects assurance. A reader relies on a conclusion only if the CPA has no stake in the client.\n\n| Engagement | Assurance | Independence required? |\n|---|---|---|\n| Preparation (AR-C 70) | None | No, and its absence is not disclosed |\n| Compilation (AR-C 80) | None | No, but the report must say so |\n| Review (AR-C 90) | Limited | Yes |\n| Audit or examination | Reasonable | Yes |\n| Agreed-upon procedures (AT-C 215) | None | Yes, of the responsible party |\n\nAgreed-upon procedures give no assurance but, as attestation engagements, still require independence of the responsible party.\n\nThe bank wants limited assurance, which needs a review, and the firm is not independent. So it declines the review but may compile. See [Comparing the Reports](/aud/attestation-and-review-engagements/sample-accountant-reports#comparing-the-reports).",
       "followups": [
         "Why does agreed-upon procedures work require independence?",
         "Who must the practitioner be independent of in attestation work?",
         "Can the firm give reasons for its lack of independence?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01191.mcq-explain-choices": 1,
-    "MCQ-AUD-01191.mcq-concept": 1,
+    "MCQ-AUD-01191.mcq-explain-choices": 2,
+    "MCQ-AUD-01191.mcq-concept": 2,
     "MCQ-AUD-01191.mcq-remember": 1
   }
 }

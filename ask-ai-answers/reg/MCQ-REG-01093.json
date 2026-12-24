@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-01093.mcq-concept.v1",
+      "id": "MCQ-REG-01093.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests how much of a taxpayer's Social Security benefits is taxable. The idea is that benefits are tax free for retirees with modest income and become partly taxable as other income rises, up to a ceiling of 85%.\n\nThe measuring stick is provisional income: AGI before the benefits, plus tax-exempt interest, plus half of the benefits. It is compared with two base amounts fixed by statute: $32,000 and $44,000 for a joint return ($25,000 and $34,000 for a single filer).\n\n- Below the first base amount, nothing is taxable.\n- Between the base amounts, the taxable portion is the lesser of 50% of the benefits or 50% of provisional income above the first base amount.\n- Above the second base amount, it is the lesser of 85% of the benefits or the sum of 85% of provisional income above the second base amount and the smaller of 50% of the benefits or $6,000 ($4,500 for a single filer).\n\nHal and Iva's provisional income is $40,000 + $4,000 + $12,000 = $56,000, above $44,000. The sum is 85% × $12,000 = $10,200, plus $6,000, or $16,200, below the $20,400 ceiling, so $16,200 is taxable.\n\nSee [Retirement Income and Social Security](/reg/taxation-of-individuals/gross-income#retirement-income-and-social-security).",
+      "text": "Social Security is tax free at modest income and becomes partly taxable, up to 85%, as other income rises.\n\nThe measure is provisional income: AGI before benefits, plus tax-exempt interest, plus half the benefits. The joint base amounts are $32,000 and $44,000 ($25,000 and $34,000 single).\n\n- Below the first: nothing is taxable.\n- Between: the lesser of 50% of benefits or 50% of the excess over the first.\n- Above the second: the lesser of 85% of benefits, or 85% of the excess over the second plus the smaller of 50% of benefits or $6,000 ($4,500 single).\n\nProvisional income is $56,000, so 85% × ($56,000 - $44,000) + $6,000 = $16,200, below 85% of benefits, $20,400.\n\nSee [Retirement Income and Social Security](/reg/taxation-of-individuals/gross-income#retirement-income-and-social-security).",
       "followups": [
         "Why is municipal bond interest added back?",
         "What if one spouse filed separately?",
         "Does the senior deduction change provisional income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-01093.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-01093.mcq-explain-choices": 1,
-    "MCQ-REG-01093.mcq-concept": 1,
+    "MCQ-REG-01093.mcq-concept": 2,
     "MCQ-REG-01093.mcq-steps": 1
   }
 }

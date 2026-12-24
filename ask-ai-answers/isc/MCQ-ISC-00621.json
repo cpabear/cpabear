@@ -3,33 +3,33 @@
   "hash": "29474a611ab6",
   "answers": [
     {
-      "id": "MCQ-ISC-00621.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00621.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that Honeycomb & Hollow staff monitored Bear Co.'s security alerts as a control during Year 2. Operating or monitoring a control for an attest client is a management responsibility, and the firm would then be testing its own work.\n\n**A partner owns shares of Grizzly Inc., a user entity.** The service auditor must be independent of the service organization, Bear Co., not of each user entity. A financial interest in one of Bear Co.'s customers does not impair independence for Bear Co.'s examination.\n\n**The firm also audits Grizzly Inc., a user entity.** Auditing a user entity's financial statements does not involve the firm in Bear Co.'s controls, and independence from user entities is not required.\n\n**The firm's staff monitored Bear Co.'s security alerts as a control.** This is the answer. Monitoring security alerts as a control is operating it, which is a management responsibility. Doing it for Bear Co. creates management participation and self-review threats: in the Year 2 examination, the firm would be testing a control its own staff performed. Performing management responsibilities for an attest client impairs independence whatever the safeguards.\n\n**The firm told management whether a vendor is a subservice organization.** Answering management's questions, while management makes its own decisions and prepares its own description, is not a management responsibility and does not impair independence.\n\nThe carve-out method in the stem settles one more point: Honeycomb & Hollow does not need to be independent of Bear Co.'s subservice organization either.",
+      "text": "The answer is that the firm's staff monitored Bear Co.'s security alerts as a control. Operating or monitoring a control for an attest client is a management responsibility.\n\n**A partner owns shares of Grizzly Inc., a user entity.** Independence is required from the service organization, Bear Co., not from each user entity.\n\n**The firm also audits Grizzly Inc., a user entity.** Auditing a customer does not involve the firm in Bear Co.'s controls.\n\n**The firm's staff monitored Bear Co.'s security alerts as a control.** This is the answer. In the Year 2 examination, the firm would be testing a control its own staff performed.\n\n**The firm told management whether a vendor is a subservice organization.** This is advice. Management still decides and prepares its own description.",
       "followups": [
         "Which threat arises if the firm promotes Bear Co.'s services?",
         "Could the firm do a readiness assessment for Bear Co.?",
         "What if Bear Co. used the inclusive method instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00621.mcq-concept.v1",
+      "id": "MCQ-ISC-00621.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests two independence rules: whom the service auditor must be independent of, and what kinds of work for that client impair independence.\n\n**Whom.** The service auditor must be independent of the service organization, under the AICPA Code of Professional Conduct. It need not be independent of user entities, and it needs to be independent of a subservice organization only under the inclusive method.\n\n**What impairs it.** The usual threats apply:\n\n| Threat | Example in a SOC engagement |\n|---|---|\n| Self-review | The firm helped design or implement the controls it is now examining |\n| Management participation | The firm operates or monitors controls for the service organization |\n| Advocacy | The firm promotes the service organization's services to prospective customers |\n| Familiarity | Long, close relationships between the engagement team and service organization management |\n\nApplied to Bear Co.: the partner's shares in Grizzly and the firm's audit of Grizzly both concern a user entity, so neither matters. Telling management whether a vendor is a subservice organization is advice; management still decides and prepares its own description. Monitoring Bear Co.'s security alerts during Year 2 is different. It is operating a control, a management responsibility that creates management participation and self-review threats, because the firm would later test that same control. Performing management responsibilities for an attest client impairs independence whatever the safeguards. See [Independence](/isc/soc-engagements/planning-and-performing-soc-engagements#independence).",
+      "text": "The service auditor must be independent of the service organization under the AICPA Code of Professional Conduct. It need not be independent of user entities, and it must be independent of a subservice organization only under the inclusive method.\n\nThe usual threats to independence:\n\n| Threat | Example in a SOC engagement |\n|---|---|\n| Self-review | The firm helped design or implement the controls it is now examining |\n| Management participation | The firm operates or monitors controls for the service organization |\n| Advocacy | The firm promotes the service organization's services to prospective customers |\n| Familiarity | Long, close relationships between the engagement team and service organization management |\n\nMonitoring alerts as a control is management participation. It also creates self-review, since the firm would later test that control. Performing management responsibilities impairs independence whatever the safeguards. See [Independence](/isc/soc-engagements/planning-and-performing-soc-engagements#independence).",
       "followups": [
         "Does designing a client's controls create a self-review threat?",
         "When must the firm be independent of a subservice organization?",
         "What would a familiarity threat look like here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00621.mcq-explain-choices": 1,
-    "MCQ-ISC-00621.mcq-concept": 1,
+    "MCQ-ISC-00621.mcq-explain-choices": 2,
+    "MCQ-ISC-00621.mcq-concept": 2,
     "MCQ-ISC-00621.mcq-remember": 1
   }
 }

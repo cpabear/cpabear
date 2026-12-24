@@ -3,33 +3,33 @@
   "hash": "280f26cdfd8a",
   "answers": [
     {
-      "id": "MCQ-FAR-00343.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00343.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to disclose the obligation and why its fair value cannot be estimated. A conditional asset retirement obligation is recognized only when its fair value can be reasonably estimated. Polar cannot estimate when, if ever, it will demolish or renovate, so it recognizes nothing yet but tells readers about the obligation.\n\n**Disclose it and why its fair value cannot be estimated.** This is the answer. The legal duty exists, so readers need to know about it. Without any basis for estimating the settlement dates, no fair value can be measured, so Polar discloses the obligation and the reasons, and recognizes the liability in the first period in which it can make a reasonable estimate.\n\n**Accrue the low end of the range of possible removal costs.** This borrows the loss contingency rule for a range of estimates. An asset retirement obligation is measured at fair value, a present value, and without an estimate of timing there is no way to discount the cost. A range of removal costs alone does not produce a fair value.\n\n**Recognize the present value assuming the earliest possible date.** Picking a date is not a reasonable estimate. Polar has no basis for estimating the possible settlement dates, so any date it chose would be arbitrary, and the result would not be fair value.\n\n**Neither recognize nor disclose it until the timing is known.** The obligation exists even though it is not recognized. Leaving it out of the notes would hide a real legal duty from readers. Polar must disclose it and the reasons its fair value cannot be reasonably estimated.",
+      "text": "The answer is to disclose the obligation and why its fair value cannot be estimated. Polar has no basis for estimating when it will demolish or renovate, so it records nothing yet.\n\n**Disclose it and why its fair value cannot be estimated.** This is the answer. Polar records the liability in the first period it can make a reasonable estimate.\n\n**Accrue the low end of the range of possible removal costs.** That is a loss contingency rule. An asset retirement obligation is a present value, which needs timing.\n\n**Recognize the present value assuming the earliest possible date.** Picking a date without a basis is arbitrary and does not give fair value.\n\n**Neither recognize nor disclose it until the timing is known.** The legal duty exists now, so leaving it out of the notes would hide it.",
       "followups": [
         "What would let Polar recognize the obligation later?",
         "How would Polar measure it once dates can be estimated?",
         "How is this different from a loss contingency?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00343.mcq-concept.v1",
+      "id": "MCQ-FAR-00343.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what happens when a conditional asset retirement obligation cannot be measured.\n\nIn plain English: the law requires Polar to remove the asbestos if it ever demolishes or renovates the museum. That duty is real. But a liability is recorded at fair value, the present value of the expected cost, and present value needs timing. Polar plans to keep the building indefinitely and has no basis for guessing when it might act, so it cannot compute a fair value.\n\nThe rule (ASC 410-20):\n\n| Situation | Accounting |\n|---|---|\n| Fair value can be reasonably estimated, even with uncertain timing | Recognize the ARO at an expected present value |\n| Fair value cannot be reasonably estimated, for example because the range of settlement dates cannot be estimated | Recognize nothing yet; disclose the obligation and why its fair value cannot be estimated |\n| Later, enough information becomes available | Recognize the liability in the first period a reasonable estimate can be made |\n\nUncertain timing alone is not a reason to wait. In the chapter's warehouse example, Grizzly weights two possible demolition dates by their probabilities and recognizes its obligation. Polar cannot even estimate the possible dates, so it is in the second row: disclose the obligation and why its fair value cannot be estimated. See [Conditional Asset Retirement Obligations](/far/liabilities/current-liabilities-and-contingencies#conditional-asset-retirement-obligations).",
+      "text": "A liability for an asset retirement obligation is recorded at fair value, a present value, which needs timing. Polar cannot estimate when, if ever, it will act, so it cannot compute one.\n\n| Situation | Accounting |\n|---|---|\n| Fair value can be reasonably estimated, even with uncertain timing | Recognize the ARO at an expected present value |\n| Fair value cannot be reasonably estimated, for example because the range of settlement dates cannot be estimated | Recognize nothing yet; disclose the obligation and why its fair value cannot be estimated |\n| Later, enough information becomes available | Recognize the liability in the first period a reasonable estimate can be made |\n\nUncertain timing alone is not a reason to wait. Polar is different because it cannot even estimate the possible dates.\n\nSee [Conditional Asset Retirement Obligations](/far/liabilities/current-liabilities-and-contingencies#conditional-asset-retirement-obligations).",
       "followups": [
         "How is an expected present value computed for an ARO?",
         "What counts as a reasonable estimate of settlement dates?",
         "Does Polar add anything to the building's cost now?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-00343.mcq-explain-choices": 1,
-    "MCQ-FAR-00343.mcq-concept": 1,
+    "MCQ-FAR-00343.mcq-explain-choices": 2,
+    "MCQ-FAR-00343.mcq-concept": 2,
     "MCQ-FAR-00343.mcq-remember": 1
   }
 }

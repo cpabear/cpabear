@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00105.mcq-concept.v1",
+      "id": "MCQ-BAR-00105.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the bridge between weighted average and FIFO equivalent units.\n\nBoth methods count the same work in ending work in process and in the units started and completed during June. The only difference is the beginning inventory. Weighted average counts all the work in the beginning units, including the 30% done in May. FIFO counts only the 70% done in June. So:\n\nFIFO equivalent units = weighted average equivalent units - (beginning units × percent complete at the start of the period)\n\n| Work counted | Weighted average | FIFO |\n|---|---:|---:|\n| Beginning units: work done in May (10,000 × 30%) | 3,000 | 0 |\n| Beginning units: work done in June (10,000 × 70%) | 7,000 | 7,000 |\n| Started and completed in June | 37,200 | 37,200 |\n| Ending work in process (8,000 × 60%) | 4,800 | 4,800 |\n| **Equivalent units** | **52,000** | **49,000** |\n\nThe started-and-completed figure comes from the weighted average count: units completed are 52,000 - 4,800 = 47,200, and 47,200 - 10,000 = 37,200.\n\nThe bridge is a one-step shortcut: 52,000 - 3,000 = 49,000. The trap is the percentage. The 30% is the work already done when June began, and that is what comes out. The remaining 70% is June's work and stays in both counts. See [Why the Two Methods Differ](/bar/business-analysis-historical/costing-methods#why-the-two-methods-differ).",
+      "text": "The two methods differ only on beginning inventory. Weighted average counts all its work, including last month's. FIFO counts only this month's.\n\n**FIFO equivalent units = weighted average equivalent units - (beginning units × percent complete at the start)**\n\nSubtract the 30% done in May. The other 70% is June's work and stays in both counts. Ending work in process is counted the same way under both.\n\nSee [Why the Two Methods Differ](/bar/business-analysis-historical/costing-methods#why-the-two-methods-differ).",
       "followups": [
         "What if the question gave the work remaining instead?",
         "Why does ending work in process not affect the difference?",
         "Which count gives June's cost per equivalent unit under FIFO?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00105.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00105.mcq-explain-choices": 1,
-    "MCQ-BAR-00105.mcq-concept": 1,
+    "MCQ-BAR-00105.mcq-concept": 2,
     "MCQ-BAR-00105.mcq-steps": 1
   }
 }

@@ -312,9 +312,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-government-wide-financial-statements.items-below-general-revenues.card-matters.v1",
+          "id": "bar-government-wide-financial-statements.items-below-general-revenues.card-matters.v2",
           "preset": "card-matters",
-          "text": "Mix a one-time event into the ordinary lines, and people draw the wrong lesson from the year. If the cost of a flood sat inside public works, the service would seem to have doubled in price, and residents might blame the department. If a one-time gain from selling a park sat in general revenues, the council could build a budget on money that will never come again.\n\nThe endowment gift has its own trap. That money can never be spent, or not for a long time, so it does not help pay for services. Shown with taxes, it would make the city look better able to cover its costs than it is.",
+          "text": "Mixing one-time items into ordinary lines misleads. A flood inside public works would make the service look twice as costly. A park sale gain in general revenues might be budgeted again. An endowment gift cannot be spent on services now, so showing it with taxes overstates the city's means.",
           "followups": [
             "Are an event's inflows and outflows netted?",
             "In what order do these items appear?",
@@ -327,7 +327,7 @@
       "versions": {
         "bar-government-wide-financial-statements.items-below-general-revenues.card-plain": 1,
         "bar-government-wide-financial-statements.items-below-general-revenues.card-example": 1,
-        "bar-government-wide-financial-statements.items-below-general-revenues.card-matters": 1
+        "bar-government-wide-financial-statements.items-below-general-revenues.card-matters": 2
       }
     },
     {

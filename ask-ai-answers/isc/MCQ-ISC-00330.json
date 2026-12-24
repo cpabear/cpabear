@@ -3,33 +3,33 @@
   "hash": "aa043da5a036",
   "answers": [
     {
-      "id": "MCQ-ISC-00330.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00330.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is change management over the match's tolerance and rules. Once the ERP does the match, whoever can change its tolerance or rules can change which invoices pass, so the configuration itself needs protecting.\n\n**Change management over the match's tolerance and rules.** This is the answer. An automated match runs the same way every time, but only as long as its configuration stays as approved. If someone widened the 2% tolerance, or changed a rule, invoices that should go to the exception queue would pass without notice. Changes to the tolerance and rules need approval, testing, and a record, under the ERP's IT general controls, with roles that restrict who can make them.\n\n**A callback to the vendor before any bank account change.** This belongs to the vendor master control in step 1. Polar needs it whether or not the match is automated, so it is not a control the change requires.\n\n**The AP manager's approval of invoices over $10,000.** Approval of large invoices was required before the change and stays in place in the improved process. Automating the match does not create the need for it.\n\n**A monthly reconciliation of the AP subledger to the ledger.** The reconciliation was performed before the change and still is. It confirms that the two ledgers agree, which does nothing about the new risk that the automated match is altered.\n\nThe other new needs that come with this change are tests of the automated match itself and someone who works the exception queue.",
+      "text": "The answer is change management over the match's tolerance and rules. Once the ERP matches, anyone who can change its settings can change which invoices pass.\n\n**Change management over the match's tolerance and rules.** This is the answer. Widening the 2% tolerance would let bad invoices pass unnoticed. Changes need approval, testing, and a record, with restricted roles.\n\n**A callback to the vendor before any bank account change.** This is the vendor master control from step 1, needed with or without automation.\n\n**The AP manager's approval of invoices over $10,000.** It existed before the change and stays. Automation does not create the need.\n\n**A monthly reconciliation of the AP subledger to the ledger.** It was done before and only checks that two ledgers agree, not whether the match was altered.",
       "followups": [
         "What tests would show the automated match works as configured?",
         "Who should be able to change the match tolerance?",
         "What happens to invoices in the exception queue?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00330.mcq-concept.v1",
+      "id": "MCQ-ISC-00330.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the chapter's principle that every improvement needs controls of its own.\n\nThe idea in plain English: when a control moves from a person to the system, the risk changes shape. A clerk might skip a match or make a mistake on one invoice. A configured match does not skip or tire, but a single change to its settings changes how every invoice is treated. So the new risk is no longer \"the clerk forgets\"; it is \"someone alters the configuration.\" The control has to move with the risk, to the configuration.\n\nThe rule, from the chapter's table of changes and the controls each needs: configuring the ERP calls for change management over the configuration, roles that separate duties, and tests of each automated control.\n\n| Before the change | After the change |\n|---|---|\n| The clerk matches invoices by hand | The ERP matches every invoice within a 2% tolerance |\n| Risk: matches skipped or done badly | Risk: tolerance or rules changed without approval |\n| Control: the clerk performs the match | Controls: change management over the tolerance and rules, restricted roles, tests of the automated match, someone working the exception queue |\n\nApplied to Polar Inc., the improved process moves the three-way match from the clerk's lane to the ERP lane. The callback, the manager's approval over $10,000, and the monthly reconciliation were needed before this change and are still needed after it, but none of them guards the new automated match. Change management over its tolerance and rules does. See [The Improved Process](/isc/data-management/reconciling-and-improving-processes#the-improved-process).",
+      "text": "Every improvement needs controls of its own. When a control moves from a person to the system, the risk moves too. A clerk may skip or botch one match. A configured match does not skip, but one settings change affects every invoice.\n\nSo configuring the ERP calls for change management over the configuration, roles that separate duties, and tests of each automated control, plus someone to work the exception queue.\n\nPolar's match moved to the ERP, so change management over its tolerance and rules is the new control.\n\nSee [The Improved Process](/isc/data-management/reconciling-and-improving-processes#the-improved-process).",
       "followups": [
         "What controls does an RPA bot need instead?",
         "Why do IT general controls matter for an automated control?",
         "How does the improved process handle the clerk's time?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00330.mcq-explain-choices": 1,
-    "MCQ-ISC-00330.mcq-concept": 1,
+    "MCQ-ISC-00330.mcq-explain-choices": 2,
+    "MCQ-ISC-00330.mcq-concept": 2,
     "MCQ-ISC-00330.mcq-remember": 1
   }
 }

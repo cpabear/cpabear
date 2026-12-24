@@ -6,9 +6,9 @@
       "hash": "784265eee1ae",
       "answers": [
         {
-          "id": "far-lease-accounting.control-the-use.card-plain.v1",
+          "id": "far-lease-accounting.control-the-use.card-plain.v2",
           "preset": "card-plain",
-          "text": "Rent a car and you have the keys: you decide where it goes and when, and nobody else gets any use out of it. Take a taxi and the company picks the car, picks the driver, and may send a different one tomorrow. All you bought is a ride.\n\nAccounting draws the same line. When the customer calls the shots on a particular asset and gets nearly all of the good from it, the customer holds that asset for a while, so the contract is a lease. When the supplier keeps those decisions and only has to deliver a result, the customer has bought a service.",
+          "text": "Rent a car and you decide where it goes, and only you use it: a lease. Take a taxi and the company chooses the car and driver: a service. A lease exists when the customer directs a specific asset's use and gets nearly all its benefits.",
           "followups": [
             "What makes an asset \"identified\"?",
             "What if the supplier can swap the asset?",
@@ -43,7 +43,7 @@
         }
       ],
       "versions": {
-        "far-lease-accounting.control-the-use.card-plain": 1,
+        "far-lease-accounting.control-the-use.card-plain": 2,
         "far-lease-accounting.control-the-use.card-example": 1,
         "far-lease-accounting.control-the-use.card-matters": 1
       }
@@ -711,9 +711,9 @@
       "hash": "522718000537",
       "answers": [
         {
-          "id": "far-lease-accounting.lessee-discount-rate.card-plain.v1",
+          "id": "far-lease-accounting.lessee-discount-rate.card-plain.v2",
           "preset": "card-plain",
-          "text": "To turn future rent into today's dollars, you need an interest rate. The best one is the rate built into the deal itself, the return the lessor earns. But that depends on the lessor's own estimates, such as what the asset will be worth afterward, so the lessee often cannot work it out.\n\nThe fallback is a question that the lessee can answer: what would we pay to borrow this much, for about this long, with collateral behind the loan? That is the incremental borrowing rate. For a private company even that may be hard to pin down, so it may use a risk-free rate, such as that of U.S. Treasury securities.",
+          "text": "You need a rate to discount future rent. The best is the lessor's built-in return, but the lessee often cannot work it out. Then use what you would pay to borrow. Private companies may elect a risk-free rate.",
           "followups": [
             "Can a public company elect the risk-free rate?",
             "Does a lower rate make the liability larger?",
@@ -748,7 +748,7 @@
         }
       ],
       "versions": {
-        "far-lease-accounting.lessee-discount-rate.card-plain": 1,
+        "far-lease-accounting.lessee-discount-rate.card-plain": 2,
         "far-lease-accounting.lessee-discount-rate.card-example": 1,
         "far-lease-accounting.lessee-discount-rate.card-matters": 1
       }

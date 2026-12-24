@@ -3,32 +3,32 @@
   "hash": "f22117635faf",
   "answers": [
     {
-      "id": "MCQ-TCP-00950.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00950.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that Riley transfers all of the stock of both corporations to a new corporation. A consolidated return requires an affiliated group, and an affiliated group requires a common parent that is a corporation, not an individual.\n\n**Riley transfers all of the stock of both to a new corporation.** This is the answer. The new corporation directly owns 100% of the vote and value of both Den Builders and Honey Supply, and it is an includible corporation, so it is a common parent. The three corporations form an affiliated group and can file one consolidated return, with a Form 1122 from each subsidiary in the first year.\n\n**Riley signs Form 1122 as the individual owner of both corporations.** Form 1122 is a subsidiary's consent to be included in a group's consolidated return. It is not a way to create a group, and an individual cannot be the common parent.\n\n**Den Builders buys 75% of the Honey Supply stock from Riley.** Den Builders would then be a parent corporation, but 75% falls short of the 80% vote and value test. Riley's remaining 25% cannot be added, because stock owned by an individual never counts toward the test.\n\n**Each corporation signs Form 1122 consenting to one return.** Consent comes after affiliation, not before. Den Builders and Honey Supply are a brother-sister controlled group: they share an owner, but neither owns the other and there is no parent corporation, so there is no group for them to consent to.\n\nThe key contrast: a brother-sister controlled group can have an individual at the top, but an affiliated group cannot.",
+      "text": "The answer is that Riley transfers all of the stock of both to a new corporation. An affiliated group needs a corporate common parent, not an individual.\n\n**Riley transfers all of the stock of both to a new corporation.** This is the answer. The new corporation owns 100% of both, so it is the common parent. Each subsidiary files Form 1122 in the first year.\n\n**Riley signs Form 1122 as the individual owner of both corporations.** Form 1122 is a subsidiary's consent to join a group's return. It cannot create a group or make an individual the parent.\n\n**Den Builders buys 75% of the Honey Supply stock from Riley.** 75% fails the 80% vote and value test. Riley's other 25% cannot be added, because an individual's stock never counts.\n\n**Each corporation signs Form 1122 consenting to one return.** Consent cannot create affiliation. Neither corporation owns the other, so there is no group.",
       "followups": [
         "Would Den Builders buying 80% of Honey Supply work?",
         "Which forms would the new group file in its first year?",
         "Could an S corporation be the new common parent?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00950.mcq-concept.v1",
+      "id": "MCQ-TCP-00950.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests the difference between a brother-sister controlled group and an affiliated group.\n\nThe idea: a consolidated return lets a parent corporation and its subsidiaries report as one taxpayer. That requires a parent corporation at the top. Two corporations that simply share an individual owner are related, but neither owns the other, so there is nothing to consolidate.\n\nThe rule: under §1504(a), an affiliated group has a common parent that is an includible corporation and directly owns at least 80% of the vote and value of at least one other includible corporation, and every other member is owned at that level by members. Stock owned by individuals never counts toward the 80% test. Two corporations owned by the same person are a brother-sister controlled group, and they cannot file a consolidated return.\n\nApplied here: as things stand, Den Builders and Honey Supply cannot file together, and no consent form changes that. If Riley moves the stock of both into a new corporation, that corporation directly owns 100% of each and becomes the common parent, so the three can file one consolidated return. Honey Supply's losses could then offset Den Builders' income in the same year.\n\nSee [The Affiliated Group](/tcp/entity-tax-compliance/consolidated-returns#the-affiliated-group) for the ownership tests and the brother-sister rule.",
+      "text": "A consolidated return needs a parent corporation at the top. Two corporations owned by the same individual are related, but neither owns the other. They form a brother-sister controlled group, which cannot file a consolidated return.\n\nUnder §1504(a), an affiliated group has an includible common parent that directly owns at least 80% of the vote and value of at least one other includible corporation. Every other member must be owned at that level by members. Stock held by individuals does not count.\n\nSo consent forms cannot help Den Builders and Honey Supply. A new parent owning both can, and then Honey Supply's losses could offset Den Builders' income.\n\nSee [The Affiliated Group](/tcp/entity-tax-compliance/consolidated-returns#the-affiliated-group).",
       "followups": [
         "What if Den Builders owned 80% of Honey Supply directly?",
         "Must the new parent own 80% of both vote and value?",
         "Which corporations can never be members of the group?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-TCP-00950.mcq-explain-choices": 1,
-    "MCQ-TCP-00950.mcq-concept": 1
+    "MCQ-TCP-00950.mcq-explain-choices": 2,
+    "MCQ-TCP-00950.mcq-concept": 2
   }
 }

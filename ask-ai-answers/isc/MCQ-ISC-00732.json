@@ -3,33 +3,33 @@
   "hash": "053cd850a416",
   "answers": [
     {
-      "id": "MCQ-ISC-00732.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00732.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is inspecting the setup and tracing one recent termination. A Type 1 report covers design and implementation as of a date, and that is the evidence those two procedures give.\n\n**Testing a sample of 25 terminations from January through June.** A sample of instances drawn across a period is a test of operating effectiveness. That belongs in a Type 2 report, which covers a period. Panda's Type 1 report speaks only as of June 30, Year 2.\n\n**Inquiring of the identity manager how the control works.** Inquiry is a reasonable place to start, but on its own it cannot show that the control is designed as described or that it is actually in place. Design and implementation evidence combines inquiry with inspection of settings and a walkthrough.\n\n**Testing every termination recorded during the year to date.** This is a test of operation over a period, broader even than a sample. More testing is not better here: it answers a question the Type 1 report does not ask.\n\n**Inspecting the setup and tracing one recent termination.** This is the answer. Inspecting the identity system's configuration shows how the control is designed, and walking one termination through it, from HR's record to the disabled accounts, confirms the control is in place. Together with inquiry, that is the evidence for design and implementation as of the report date.\n\nIf Panda later moves to a Type 2 report, the service auditor will add tests of operating effectiveness across that report's period.",
+      "text": "The answer is inspecting the setup and tracing one recent termination. A Type 1 report covers design and implementation as of a date.\n\n**Testing a sample of 25 terminations from January through June.** Sampling across a period tests operating effectiveness, which belongs in a Type 2 report.\n\n**Inquiring of the identity manager how the control works.** Inquiry alone cannot show that the control is designed as described or actually in place.\n\n**Testing every termination recorded during the year to date.** This tests operation over a period, which a Type 1 report does not address.\n\n**Inspecting the setup and tracing one recent termination.** This is the answer. The settings show the design. Tracing one termination from HR's record to disabled accounts shows the control is in place. Together with inquiry, that is enough.",
       "followups": [
         "What does the Type 1 opinion cover besides design?",
         "How would a design deficiency affect this Type 1 report?",
         "When would Panda's report include operating deviations?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00732.mcq-concept.v1",
+      "id": "MCQ-ISC-00732.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what a Type 1 SOC 2 report covers, and so which evidence a Type 1 engagement needs.\n\nThe idea: a Type 1 report is a snapshot. It says the system was described fairly and the controls were suitably designed and in place on one date. It says nothing about how the controls performed over time, so there is nothing to sample.\n\nThe rule:\n\n| | Type 1 | Type 2 |\n|---|---|---|\n| Covers | Description, design, and implementation | The same, plus operating effectiveness |\n| Timing | As of a date | Throughout a period |\n| Evidence | Inquiry, inspection of policies and settings, a walkthrough | Adds tests of instances drawn from across the period |\n| Operating deviations? | None, since operation is not tested | Yes, where instances failed |\n\nA design deficiency still matters in a Type 1 report: it goes straight to the opinion on design.\n\nApplied to Panda: the report is as of June 30, Year 2, so the service auditor needs evidence that the automated removal is designed to disable accounts within 24 hours and that it is actually set up that way. Inspecting the identity system's configuration covers design, and tracing one recent termination through it shows the control is implemented. A sample of 25 terminations, or all of them, would test operation from January through June, which this report does not cover.\n\nSo the procedure that fits is inspecting the setup and tracing one recent termination. See [Type 1 and Type 2 Engagements](/isc/soc-engagements/evaluating-soc-2-controls#type-1-and-type-2-engagements).",
+      "text": "A Type 1 report is a snapshot: the system was described fairly, and the controls were suitably designed and in place on one date. It says nothing about performance over time, so there is nothing to sample.\n\nA Type 2 report adds operating effectiveness throughout a period, tested on instances drawn from across it. A Type 1 engagement uses inquiry, inspection of policies and settings, and a walkthrough. A design deficiency still affects its design opinion.\n\nPanda's report is as of June 30, so inspecting the identity system's setup and tracing one termination fits.\n\nSee [Type 1 and Type 2 Engagements](/isc/soc-engagements/evaluating-soc-2-controls#type-1-and-type-2-engagements).",
       "followups": [
         "Is a walkthrough the same as a test of one?",
         "Why does inquiry alone fall short for design?",
         "What changes when Panda moves to a Type 2 report?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00732.mcq-explain-choices": 1,
-    "MCQ-ISC-00732.mcq-concept": 1,
+    "MCQ-ISC-00732.mcq-explain-choices": 2,
+    "MCQ-ISC-00732.mcq-concept": 2,
     "MCQ-ISC-00732.mcq-remember": 1
   }
 }

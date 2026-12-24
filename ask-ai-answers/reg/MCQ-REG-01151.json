@@ -3,16 +3,16 @@
   "hash": "e4e98a52fd60",
   "answers": [
     {
-      "id": "MCQ-REG-01151.mcq-explain-choices.v1",
+      "id": "MCQ-REG-01151.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $5,000. A loss from a business in which the owner does not materially participate is passive, and passive losses can offset only passive income. Rental income is passive regardless of participation, unless the owner is a real estate professional.\n\n**$0.** This lets Theo's $40,000 of Grizzly income absorb the whole loss. Theo works full time in Grizzly's business, so he materially participates, and its income is nonpassive. A passive loss cannot offset nonpassive income.\n\n**$3,000.** This lets the $2,000 of bond interest absorb part of the loss along with the rental income: $14,000 - $9,000 - $2,000. Interest is portfolio income, not passive income, so it cannot absorb a passive loss.\n\n**$5,000.** This is the answer. The Kodiak loss is passive because Theo does not work in its business. The only passive income it can offset is the $9,000 from Bear Lofts, a rental activity, so $14,000 - $9,000 = $5,000 is suspended.\n\n**$14,000.** This treats the Bear Lofts income as nonpassive, which leaves no passive income to absorb the loss. A rental activity is passive however much the owner participates, unless the owner is a real estate professional. Theo is not, so the rental income is passive and absorbs $9,000 of the loss.\n\n| Income | Classification | Absorbs the Kodiak loss? |\n|---|---|---|\n| Grizzly, $40,000 | Nonpassive (material participation) | No |\n| Bear Lofts, $9,000 | Passive (rental activity) | Yes |\n| Bond interest, $2,000 | Portfolio | No |",
+      "text": "The answer is $5,000. Kodiak's loss is passive because Theo does not work there. Passive losses offset only passive income, and rental income is passive unless the owner is a real estate professional.\n\n**$0.** This lets Grizzly's $40,000 absorb the loss. Theo works full time there, so that income is nonpassive.\n\n**$3,000.** This also lets the $2,000 of bond interest absorb some loss: $14,000 - $9,000 - $2,000. Interest is portfolio income, not passive income.\n\n**$5,000.** This is the answer. Only the $9,000 of Bear Lofts rental income is passive, so $14,000 - $9,000 = $5,000 is suspended.\n\n**$14,000.** This treats the rental income as nonpassive. A rental activity is passive however much the owner participates, and Theo is not a real estate professional.",
       "followups": [
         "What happens to the suspended $5,000 next year?",
         "Would the answer change if Theo worked full time at Kodiak?",
         "Does owning 25% of Kodiak matter for passive treatment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-01151.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-01151.mcq-explain-choices": 1,
+    "MCQ-REG-01151.mcq-explain-choices": 2,
     "MCQ-REG-01151.mcq-concept": 1,
     "MCQ-REG-01151.mcq-steps": 1
   }

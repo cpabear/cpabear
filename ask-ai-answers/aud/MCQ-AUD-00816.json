@@ -3,33 +3,33 @@
   "hash": "63f322825dff",
   "answers": [
     {
-      "id": "MCQ-AUD-00816.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00816.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to modify the opinion before releasing the report. The fact came to light after the March 5 report date but before the March 12 release, the allowance is understated, and management refuses to fix it, so the auditor changes the report before it goes out. Here that means a qualified opinion, because the misstatement is material but not pervasive.\n\n**Release the report as dated.** The report date ends the auditor's search for new information, but it does not let the auditor ignore what it learns. The customer's weakness existed at year-end, so had the auditor known of it on March 5, the report might have been different. A fact like that must be dealt with before the report goes out.\n\n**Dual date the report for the bankruptcy and release it with an unmodified opinion.** Dual dating applies when management revises the statements for the new matter and the auditor audits the revision. Grizzly's management refuses, so the statements stay misstated, and an unmodified opinion would be wrong whatever the date.\n\n**Release the report and then notify known users not to rely on it.** Acting to prevent reliance is the response when management fails to act after the report has already been released. Releasing a report the auditor knows is wrong, only to tell users to ignore it, makes no sense when the auditor can still change the report itself.\n\n**Modify the opinion before releasing the report.** This is the answer. The customer's balance was past due at December 31, Year 1, and its problems had been building for more than a year, so the bankruptcy is evidence of a condition at the balance sheet date. If management will not make a revision the auditor believes is necessary, the auditor modifies the opinion before release.",
+      "text": "The answer is to modify the opinion before releasing the report. The fact came to light after the report date but before the March 12 release, the allowance is understated, and management refuses to fix it.\n\n**Release the report as dated.** The report date ends the search, but the auditor cannot ignore what it learns. This customer's weakness existed at year-end.\n\n**Dual date the report for the bankruptcy and release it with an unmodified opinion.** Dual dating applies when management revises the statements. Here it refuses, so an unmodified opinion would be wrong.\n\n**Release the report and then notify known users not to rely on it.** That is for refusals after release. The auditor can still change the report now.\n\n**Modify the opinion before releasing the report.** This is the answer. The balance was past due at December 31 and the problems had built for over a year, so the bankruptcy shows a year-end condition. The material, not pervasive misstatement calls for a qualified opinion.",
       "followups": [
         "What if management had increased the allowance instead?",
         "What if the uncollectible amount were pervasive?",
         "What if the auditor learned this after March 12?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00816.mcq-concept.v1",
+      "id": "MCQ-AUD-00816.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the auditor handles a fact it learns between the report date and the report release date (the date it gives the entity permission to use the report).\n\nA subsequently discovered fact is one that becomes known after the report date and that, had it been known then, might have caused the auditor to revise the report. When such a fact comes to light **before release**, the auditor:\n\n1. discusses it with management and, when appropriate, those charged with governance;\n2. determines whether the statements need revision; and\n3. if they do, asks how management intends to address it.\n\nWhat happens next depends on management:\n\n| Management's response | The auditor's response |\n|---|---|\n| Revises the statements | Audits the revision; dual dates the report or dates it later |\n| Refuses a necessary revision | Modifies the opinion before releasing the report |\n\nFor Grizzly, the customer's large balance was already past due at December 31, Year 1, and its financial problems had been building for over a year, so the March 3 bankruptcy confirms that the receivable was impaired at year-end. The allowance for credit losses is understated, and management refuses to increase it. The report has not been released, so the auditor still controls it: it modifies the opinion, and because the misstatement is material but not pervasive, the opinion is qualified. Preventing reliance on a report is for refusals after release. See [Before the Report Is Released](/aud/completing-the-audit-and-reporting/subsequent-events#before-the-report-is-released).",
+      "text": "A fact learned after the report date but before release, which might have changed the report, is handled this way:\n\n1. Discuss it with management and, when appropriate, those charged with governance.\n2. Determine whether the statements need revision.\n3. If so, ask how management intends to address it.\n\nIf management revises, the auditor audits the revision and dual dates or redates the report. If it refuses a necessary revision, the auditor modifies the opinion before release.\n\nGrizzly's customer was already failing at year-end, so the allowance is understated. Management refuses, so the opinion is qualified, the misstatement being material but not pervasive.\n\nSee [Before the Report Is Released](/aud/completing-the-audit-and-reporting/subsequent-events#before-the-report-is-released).",
       "followups": [
         "Why is this bankruptcy a recognized event?",
         "How does dual dating limit the auditor's responsibility?",
         "What does preventing reliance on a report involve?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00816.mcq-explain-choices": 1,
-    "MCQ-AUD-00816.mcq-concept": 1,
+    "MCQ-AUD-00816.mcq-explain-choices": 2,
+    "MCQ-AUD-00816.mcq-concept": 2,
     "MCQ-AUD-00816.mcq-remember": 1
   }
 }

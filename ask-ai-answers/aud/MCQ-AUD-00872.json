@@ -3,33 +3,33 @@
   "hash": "bcb7ebabdc58",
   "answers": [
     {
-      "id": "MCQ-AUD-00872.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00872.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is unmodified on the balance sheet and qualified on the income statement. The auditor's report covers each statement presented, and the opinions need not match.\n\n**Unmodified; unmodified.** Opening inventory enters Year 2 cost of sales, so the unverified December 31, Year 1, amount could misstate Year 2 net income. The income statement cannot receive a clean opinion.\n\n**Unmodified; qualified.** This is the answer. The auditor observed the December 31, Year 2, count and obtained sufficient appropriate evidence for every balance sheet amount, so the opinion on the balance sheet is unmodified. Cost of sales depends on the unverified opening inventory, and the possible effects on the income statement are material but not pervasive, so the opinion on the income statement is qualified.\n\n**Unmodified; disclaimer.** A disclaimer on the income statement would fit if the possible effects were pervasive. The facts say they are material but not pervasive, which calls for a qualified opinion.\n\n**Qualified; qualified.** The limitation does not reach the balance sheet. An error in opening inventory flows through cost of sales and net income during Year 2, and by year-end it has reversed, so the ending balances, which the auditor fully supported, are unaffected.\n\nThis is not a piecemeal opinion. The auditor issues separate opinions on separate statements, and no opinion covers the statements as a whole.",
+      "text": "The answer is unmodified on the balance sheet and qualified on the income statement. Each statement gets its own opinion, and they need not match.\n\n**Unmodified; unmodified.** Opening inventory enters Year 2 cost of sales. Because it is unverified, the income statement cannot be unmodified.\n\n**Unmodified; qualified.** This is the answer. Every balance sheet amount is supported. The possible effects on the income statement are material but not pervasive, so it is qualified.\n\n**Unmodified; disclaimer.** A disclaimer would need pervasive possible effects, and these are not.\n\n**Qualified; qualified.** The limitation does not reach the ending balance sheet. An opening inventory error reverses through Year 2 net income by year-end.",
       "followups": [
         "Would the cash flow statement also get a qualified opinion?",
         "What if the possible effects were pervasive?",
         "Why doesn't the opening error affect ending retained earnings?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00872.mcq-concept.v1",
+      "id": "MCQ-AUD-00872.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how an auditor can give different opinions on different statements, using the most common case: unverified opening inventory in a first-year audit.\n\nThe auditor's report covers each statement presented, and the opinion need not be the same for all of them. Opening inventory shows why. The ending balance sheet depends on ending inventory, which the auditor can observe. Cost of sales depends on opening inventory too:\n\nCost of sales = opening inventory + purchases - ending inventory\n\nIf opening inventory is wrong, Year 2 cost of sales and net income are wrong by the same amount, and the statements of retained earnings and cash flows, which build on net income, are affected too. But the error does not reach the ending balance sheet: the misstated opening inventory also sits in beginning retained earnings, and the opposite error in Year 2 net income offsets it by year-end.\n\n| Statement | Depends on opening inventory? | Opinion |\n|---|---|---|\n| Balance sheet at December 31, Year 2 | No | Unmodified |\n| Income, retained earnings, and cash flows for Year 2 | Yes | Qualified if material but not pervasive; disclaimer if pervasive |\n\nPanda has never been audited, the auditor observed the Year 2 count and supported every balance sheet amount, and the possible effects on the income statement are material but not pervasive. So the opinions are unmodified on the balance sheet and qualified on the income statement. This is not a piecemeal opinion, because no opinion covers the statements as a whole. See [Different Opinions on Different Statements](/aud/completing-the-audit-and-reporting/forming-an-opinion-and-reporting#different-opinions-on-different-statements).",
+      "text": "The report covers each statement presented, and the opinions can differ. In a first audit, the auditor may observe ending inventory but not verify opening inventory.\n\nCost of sales = opening inventory + purchases - ending inventory. So an opening inventory error changes Year 2 cost of sales and net income, and with them retained earnings and cash flows. It does not reach the ending balance sheet: the same error in beginning retained earnings offsets the one in net income.\n\nThe balance sheet gets an unmodified opinion. The other statements get a qualified opinion if the possible effects are material but not pervasive, and a disclaimer if pervasive. See [Different Opinions on Different Statements](/aud/completing-the-audit-and-reporting/forming-an-opinion-and-reporting#different-opinions-on-different-statements).",
       "followups": [
         "How is this different from a piecemeal opinion?",
         "What if the balance sheet also had a problem?",
         "Does this case arise only in first-year audits?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00872.mcq-explain-choices": 1,
-    "MCQ-AUD-00872.mcq-concept": 1,
+    "MCQ-AUD-00872.mcq-explain-choices": 2,
+    "MCQ-AUD-00872.mcq-concept": 2,
     "MCQ-AUD-00872.mcq-remember": 1
   }
 }

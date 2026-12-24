@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00478.mcq-concept.v1",
+      "id": "MCQ-REG-00478.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "Investment interest is interest on money borrowed to buy taxable investments, such as a margin loan. The Code lets an investor deduct it, but only against the income the investments produce: the deduction is limited to **net investment income**, and any excess carries forward indefinitely. It is an itemized deduction.\n\nNet investment income is investment income, such as taxable interest, nonqualified dividends, and short-term capital gains on investments, less any deductible investment expenses. Qualified dividends and net long-term capital gain are left out, because they are taxed at the lower capital gain rates. A taxpayer may elect to have them taxed at ordinary rates instead, and then they count. The election can cover just the amount needed.\n\n| Theo's income | Counts without the election? |\n|---|---|\n| $5,000 taxable interest | Yes |\n| $3,000 qualified dividends | No |\n| $8,000 net long-term capital gain | No |\n\nWithout the election, net investment income is $5,000, so Theo deducts $5,000 of his $12,000 and carries $7,000 to 2027. An election covering $7,000 of his dividends and gains would let him deduct all $12,000 now, at the cost of the lower rate on that $7,000. He did not elect, so the answer is $5,000; $7,000. See [Investment Interest](/reg/taxation-of-individuals/adjustments-and-deductions#investment-interest).",
+      "text": "Investment interest is interest on money borrowed to buy taxable investments, such as a margin loan. The deduction is limited to net investment income, and the excess carries forward indefinitely.\n\nNet investment income includes taxable interest and short-term gains, less investment expenses. It leaves out qualified dividends and net long-term capital gain, which get lower rates, unless the taxpayer elects to tax them at ordinary rates.\n\nTheo does not elect, so net investment income is $5,000. He deducts $5,000 and carries $7,000 forward. See [Investment Interest](/reg/taxation-of-individuals/adjustments-and-deductions#investment-interest).",
       "followups": [
         "When is making the election worth it?",
         "Do short-term capital gains count as investment income?",
         "Is investment interest deductible with the standard deduction?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00478.mcq-steps.v1",
+      "id": "MCQ-REG-00478.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Classify the interest.** The margin loan bought taxable stocks and bonds, so the $12,000 is investment interest.\n2. **List the investment income.** Taxable interest $5,000, qualified dividends $3,000, and net long-term capital gain $8,000.\n3. **Remove the items taxed at lower rates.** Theo makes no election, so the $3,000 of qualified dividends and the $8,000 of net long-term capital gain drop out.\n4. **Find net investment income.** $5,000, with no investment expenses to subtract.\n5. **Apply the limit.** Deduct the lesser of $12,000 or $5,000: $5,000.\n6. **Carry the rest forward.** $12,000 - $5,000 = $7,000, to 2027 and later years without a time limit.\n\nThe answer is $5,000; $7,000. On the exam, look for the election in the stem. A stem that says the taxpayer does not elect is telling you to leave out qualified dividends and net long-term capital gain.",
+      "text": "1. **Classify the interest.** The margin loan makes the $12,000 investment interest.\n2. **List the income:** $5,000 interest, $3,000 qualified dividends, $8,000 long-term gain.\n3. **Drop the lower-rate items.** With no election, the dividends and gain come out.\n4. **Apply the limit:** deduct $5,000.\n5. **Carry forward:** $12,000 - $5,000 = $7,000.\n6. **Answer:** $5,000; $7,000.",
       "followups": [
         "What if Theo elected to include $7,000 of gains?",
         "What if the $8,000 gain were short-term instead?",
         "What if Theo's taxable interest were $15,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-REG-00478.mcq-explain-choices": 1,
-    "MCQ-REG-00478.mcq-concept": 1,
-    "MCQ-REG-00478.mcq-steps": 1
+    "MCQ-REG-00478.mcq-concept": 2,
+    "MCQ-REG-00478.mcq-steps": 2
   }
 }

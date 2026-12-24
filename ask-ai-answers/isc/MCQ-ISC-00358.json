@@ -3,33 +3,33 @@
   "hash": "e356b6db0eda",
   "answers": [
     {
-      "id": "MCQ-ISC-00358.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00358.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that Ursa is treated as a controller, because it decides the purposes and means. Under Article 28, a processor that determines the purposes and means of processing is considered a controller for that processing, with a controller's obligations.\n\n**As a controller, because it decides the purposes and means.** This is the answer. Nobody told Ursa to build a market research product. It chose to analyze Sun Bear's customer records for its own product, sold to its own clients, so it decided both why the data is processed and how. For that processing, Ursa must meet the principles, have a lawful basis, and answer to data subjects, as any controller must.\n\n**As a processor, because its contract with Sun Bear meets the GDPR.** The contract covers processing on Sun Bear's documented instructions: hosting its customer records. Processing that Ursa decides on for its own purposes falls outside that contract, so Ursa cannot claim to be a processor for it. The role follows what Ursa does, not what its contract says.\n\n**As a processor, because Sun Bear remains liable for the data.** Sun Bear is the controller only for the processing whose purposes and means it determines. It did not decide on the market research and did not even know about it, so it is not the controller of that processing.\n\n**As a sub-processor that needs Sun Bear's written authorization.** Written authorization governs a processor's use of another processor to carry out the controller's work. In the market research, Ursa is not acting for Sun Bear at all, so the sub-processor rules do not describe it.\n\nUrsa has also broken its contract with Sun Bear, which bound it to act only on Sun Bear's instructions.",
+      "text": "The answer is that Ursa is treated as a controller, because it decides the purposes and means. Article 28 treats a processor that does so as a controller for that processing.\n\n**As a controller, because it decides the purposes and means.** This is the answer. Ursa chose to build its own product from the records, deciding why and how.\n\n**As a processor, because its contract with Sun Bear meets the GDPR.** The contract covers only processing on Sun Bear's instructions. Roles follow what Ursa does.\n\n**As a processor, because Sun Bear remains liable for the data.** Sun Bear neither decided on nor knew of this processing, so it is not its controller.\n\n**As a sub-processor that needs Sun Bear's written authorization.** That rule covers hiring another processor for the controller's work. Ursa is not acting for Sun Bear here.",
       "followups": [
         "What does an Article 28 contract require of a processor?",
         "Who answers to customers about the market research?",
         "How does a processor properly engage another processor?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00358.mcq-concept.v1",
+      "id": "MCQ-ISC-00358.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the line between a controller and a processor, and what happens when a processor crosses it.\n\nThe idea: under the GDPR, roles are defined by function, not by contract. The **controller** is the organization that decides the purposes and means of processing: why the data is used and how. The **processor** processes personal data on the controller's behalf, only on its documented instructions.\n\nArticle 28 deals with a processor that stops following instructions and starts deciding for itself. A processor that determines the purposes and means of processing is treated as a controller for that processing.\n\n| Activity | Who decides why and how | Ursa's role |\n|---|---|---|\n| Hosting Sun Bear's customer records | Sun Bear | Processor |\n| Building a market research product from those records | Ursa | Controller |\n\nOne organization can hold both roles at once, for different processing. Ursa remains Sun Bear's processor for the hosting it was hired to do. For the market research, it took over the decisions, so it takes on the controller's obligations: meeting the principles, having a lawful basis, and answering to data subjects. It has also broken its contract, which bound it to act only on Sun Bear's instructions.\n\nSo Ursa is treated as a controller for the market research processing. See [When a Processor Hires Another Processor](/isc/regulations-standards-and-frameworks/#when-a-processor-hires-another-processor).",
+      "text": "Under the GDPR, roles follow function, not contract. The **controller** decides why and how data is used. The **processor** acts only on the controller's documented instructions. A processor that decides purposes and means for itself becomes a controller for that processing.\n\n| Activity | Who decides why and how | Ursa's role |\n|---|---|---|\n| Hosting Sun Bear's customer records | Sun Bear | Processor |\n| Building a market research product from those records | Ursa | Controller |\n\nSo one organization can hold both roles. Ursa stays processor for hosting but is controller for the market research, with all the controller's obligations. It has also broken its contract.\n\nSee [When a Processor Hires Another Processor](/isc/regulations-standards-and-frameworks/#when-a-processor-hires-another-processor).",
       "followups": [
         "Can one company be a controller and a processor at once?",
         "What is Sun Bear's role for the hosting?",
         "Does Ursa still owe Sun Bear breach notices for hosting?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00358.mcq-explain-choices": 1,
-    "MCQ-ISC-00358.mcq-concept": 1,
+    "MCQ-ISC-00358.mcq-explain-choices": 2,
+    "MCQ-ISC-00358.mcq-concept": 2,
     "MCQ-ISC-00358.mcq-remember": 1
   }
 }

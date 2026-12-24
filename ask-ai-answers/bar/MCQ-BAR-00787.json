@@ -3,33 +3,33 @@
   "hash": "c90a79158c7e",
   "answers": [
     {
-      "id": "MCQ-BAR-00787.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00787.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"North, South, and East.\" A segment needs to meet only one of the three 10% tests. The thresholds are:\n\n- **Revenue:** 10% × $9,000,000 = $900,000.\n- **Profit or loss:** combined profits are $900,000 + $200,000 + $110,000 = $1,210,000 and combined losses $150,000 + $30,000 = $180,000. The greater is $1,210,000, so the threshold is $121,000.\n- **Assets:** 10% × $20,000,000 = $2,000,000.\n\n**North only.** This requires a segment to meet all three tests, as only North does. Meeting any one test is enough, so South (revenue and profit) and East (loss) are reportable as well.\n\n**North and South.** This leaves out East because it reported a loss. The profit or loss test uses the absolute amount, and East's $150,000 loss exceeds the $121,000 threshold.\n\n**North, South, and East.** This is the answer. North meets all three tests. South meets the revenue test ($1,000,000) and the profit test ($200,000), though its $1,900,000 of assets fall just short. East meets only the profit or loss test, which is enough. West and Central meet none.\n\n**North, South, East, and West.** This sets the profit or loss threshold at 10% of the net result, $1,210,000 - $180,000 = $1,030,000, or $103,000, which West's $110,000 profit meets. Against the correct $121,000 threshold, West falls short, and its revenue and assets fail too.\n\nThe three reportable segments have $8,300,000 of the $9,000,000 of revenue, about 92%, so the 75% test needs no more segments.",
+      "text": "The answer is \"North, South, and East.\" Meeting any one 10% test is enough. The thresholds are $900,000 of revenue, $121,000 of profit or loss (10% of $1,210,000 of profits), and $2,000,000 of assets.\n\n**North only.** This requires a segment to pass all three tests. One test is enough, so others qualify too.\n\n**North and South.** This drops East for its loss. The test uses absolute amounts, and $150,000 exceeds $121,000.\n\n**North, South, and East.** This is the answer. North meets all three tests, South meets revenue and profit, and East meets profit or loss. West and Central meet none.\n\n**North, South, East, and West.** This uses 10% of the net result, $103,000, which West's $110,000 passes. Against $121,000, West fails.",
       "followups": [
         "What if East's loss had been $100,000?",
         "Why isn't net segment profit used as the base?",
         "Why doesn't South's asset shortfall matter?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00787.mcq-concept.v1",
+      "id": "MCQ-BAR-00787.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the three 10% tests combine to identify reportable segments.\n\nThe idea: a segment can be significant in different ways. It might bring in a lot of revenue, produce a large profit or a large loss, or hold a large share of the assets. ASC 280 treats any one of these as enough to make a segment worth reporting on its own.\n\nThe rule: an operating segment is a reportable segment if it meets **any one** of three tests: revenue at least 10% of combined segment revenue; the absolute amount of profit or loss at least 10% of the greater of combined profits or combined losses; or assets at least 10% of combined segment assets.\n\n| Segment | Revenue at least $900,000? | Profit or loss at least $121,000? | Assets at least $2,000,000? | Reportable? |\n|---|---|---|---|---|\n| North | Yes | Yes | Yes | Yes |\n| South | Yes | Yes | No | Yes |\n| East | No | Yes ($150,000 loss) | No | Yes |\n| West | No | No | No | No |\n| Central | No | No | No | No |\n\nThen the 75% check: North, South, and East have $8,300,000 of the $9,000,000 of external revenue, more than 75%, so nothing is added. West and Central go into \"all other.\"\n\nEach of North, South, and East has at least one \"Yes,\" which is why those three are the answer. See [The Quantitative Tests](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#the-quantitative-tests).",
+      "text": "A segment can be significant in different ways, so an operating segment is reportable if it meets **any one** of these:\n\n- Revenue of at least 10% of combined segment revenue.\n- Profit or loss, in absolute amount, of at least 10% of the greater of combined profits or combined losses.\n- Assets of at least 10% of combined segment assets.\n\nNorth, South, and East each meet at least one. They also have $8,300,000 of the $9,000,000 of external revenue, above the 75% minimum.\n\nSee [The Quantitative Tests](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#the-quantitative-tests).",
       "followups": [
         "Could Kodiak report West separately anyway?",
         "Could West and Central be combined into one segment?",
         "What if the three had less than 75% of revenue?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00787.mcq-explain-choices": 1,
-    "MCQ-BAR-00787.mcq-concept": 1,
+    "MCQ-BAR-00787.mcq-explain-choices": 2,
+    "MCQ-BAR-00787.mcq-concept": 2,
     "MCQ-BAR-00787.mcq-remember": 1
   }
 }

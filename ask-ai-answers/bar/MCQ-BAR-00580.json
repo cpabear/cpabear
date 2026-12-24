@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00580.mcq-concept.v1",
+      "id": "MCQ-BAR-00580.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the difference between R&D and the other costs that surround a new product.\n\nThe idea: a new product draws spending from all over the company. Lawyers protect it, marketers study demand for it, and the head office supports everyone. ASC 730 captures only the research effort itself, so a cost does not become R&D just because it relates to a new product.\n\nThe rule: R&D expense includes salaries, wages, and benefits of employees engaged in R&D, materials consumed, contract services for the entity's own R&D, and a reasonable allocation of indirect costs clearly related to R&D. It excludes, among others, legal work on patent applications or litigation, market research and market testing, and general and administrative costs not clearly related to R&D.\n\n| Cost | R&D? | Reported as |\n|---|---|---|\n| R&D salaries, $300,000 | Yes | R&D expense |\n| Materials consumed, $60,000 | Yes | R&D expense |\n| Overhead clearly related to R&D, $40,000 | Yes | R&D expense |\n| Patent application legal fees, $25,000 | No | Legal cost; may be capitalized as part of the patent |\n| Market research, $35,000 | No | Selling and marketing |\n| General administrative costs, $55,000 | No | General and administrative |\n\nR&D expense is $300,000 + $60,000 + $40,000 = $400,000. See [Example: Bear Co. Computes R&D Expense](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#example-bear-co-computes-rd-expense).",
+      "text": "A new product draws spending from all over a company. ASC 730 counts only the research effort, so a cost is not R&D just because it relates to a new product.\n\nR&D includes R&D staff pay and benefits, materials consumed, contract services for your own R&D, and a reasonable share of indirect costs clearly related to it. It excludes legal work on patents or litigation, market research and testing, and general costs not clearly related to R&D.\n\nSo only the first three costs count. See [Example: Bear Co. Computes R&D Expense](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#example-bear-co-computes-rd-expense).",
       "followups": [
         "Is market testing of a prototype treated like market research?",
         "Does a purchased patent ever count as R&D expense?",
         "What other legal costs fall outside R&D?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00580.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00580.mcq-explain-choices": 1,
-    "MCQ-BAR-00580.mcq-concept": 1,
+    "MCQ-BAR-00580.mcq-concept": 2,
     "MCQ-BAR-00580.mcq-steps": 1
   }
 }

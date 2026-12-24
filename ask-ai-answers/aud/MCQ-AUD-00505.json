@@ -3,33 +3,33 @@
   "hash": "5dc7a26b5e46",
   "answers": [
     {
-      "id": "MCQ-AUD-00505.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00505.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is inquiry of the payroll manager and inspection of a Year 2 review. Under AU-C 330, before using prior-audit evidence about a control, the auditor confirms that the control has not changed through inquiry combined with observation or inspection.\n\n**Inquiry of the payroll manager and inspection of a Year 2 review.** This is the answer. The payroll manager's answer that nothing changed is inquiry. Inspecting a review performed in Year 2 corroborates it: the auditor can see that the review still works as it did when it was tested in Year 1. That is the combination the standard requires.\n\n**Inquiry of the payroll manager and of the controller.** Asking two people is still inquiry alone, and inquiry alone is never sufficient, however many people are asked. The second answer adds a second opinion, not a second kind of evidence.\n\n**A written representation from management that it has not changed.** A written representation is management's word on paper. It does not replace evidence, and the auditor must still corroborate inquiry with observation or inspection.\n\n**A comparison of Year 2 payroll expense with Year 1.** An analytical comparison is a substantive procedure about the amount of the expense. It says nothing about whether the monthly review of rate changes has changed. A 4% rise could come from raises, new hires, or a dozen other causes.\n\nThe 4% rise in payroll expense is there to distract. It is a matter for Honeycomb's substantive procedures. If inquiry and inspection had shown that the review changed, Honeycomb would have to test it in Year 2.",
+      "text": "The answer is \"Inquiry of the payroll manager and inspection of a Year 2 review.\" Before using prior-audit evidence, the auditor confirms no change through inquiry combined with observation or inspection.\n\n**Inquiry of the payroll manager and inspection of a Year 2 review.** This is the answer. The inspected review backs up what the manager says.\n\n**Inquiry of the payroll manager and of the controller.** Asking two people is still only inquiry, which is never enough alone.\n\n**A written representation from management that it has not changed.** This is management's word in writing. It does not replace corroboration.\n\n**A comparison of Year 2 payroll expense with Year 1.** This tests the amount of expense, not the control. A 4% rise could have many causes.",
       "followups": [
         "What if the inspected Year 2 review looked different?",
         "Would observing a review also satisfy the requirement?",
         "When must Honeycomb test this review again?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00505.mcq-concept.v1",
+      "id": "MCQ-AUD-00505.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the condition a nonissuer's auditor must meet before using evidence about a control from a prior audit.\n\nAU-C 330 allows the shortcut, but only for a control the auditor has confirmed has **not changed**. That confirmation needs more than someone's say-so: it requires inquiry combined with observation or inspection. The reason comes from the procedures themselves. Inquiry is a useful start, but inquiry alone is never sufficient evidence about a control, so it has to be corroborated by something the auditor sees.\n\nThe full rule for prior-audit evidence:\n\n- Confirm the control has not changed, through inquiry combined with observation or inspection. A changed control is tested in the current audit.\n- Test an unchanged control at least once in every third audit, and test some controls in each audit.\n- Test controls that address a significant risk in the current period.\n\nPanda's review of payroll rate changes was tested in Year 1 and does not address a significant risk, so the Year 1 evidence can be used in Year 2 if the review has not changed. Asking the payroll manager and then inspecting a review performed in Year 2 meets the requirement. Asking a second person, getting a written representation, or comparing payroll expense with last year does not: the first two are still someone's word, and the last tests the expense, not the control. See [Using Evidence From Prior Audits](/aud/audit-evidence-and-procedures/tests-of-controls#using-evidence-from-prior-audits).",
+      "text": "A nonissuer's auditor may use prior-audit evidence about a control only after confirming the control has **not changed**. That takes inquiry combined with observation or inspection, because inquiry alone is never sufficient.\n\nIf the control has changed, it is tested in the current audit. An unchanged one must still be tested at least once every third audit. Controls over significant risks are tested every time.\n\nPanda's review addresses no significant risk, so asking the payroll manager and inspecting a Year 2 review is enough.\n\nSee [Using Evidence From Prior Audits](/aud/audit-evidence-and-procedures/tests-of-controls#using-evidence-from-prior-audits).",
       "followups": [
         "What would Honeycomb look for when inspecting the Year 2 review?",
         "Would an issuer's auditor need to retest the review?",
         "Could the 4% payroll rise signal a change in the review?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00505.mcq-explain-choices": 1,
-    "MCQ-AUD-00505.mcq-concept": 1,
+    "MCQ-AUD-00505.mcq-explain-choices": 2,
+    "MCQ-AUD-00505.mcq-concept": 2,
     "MCQ-AUD-00505.mcq-remember": 1
   }
 }

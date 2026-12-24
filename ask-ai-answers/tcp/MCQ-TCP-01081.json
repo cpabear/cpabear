@@ -3,16 +3,16 @@
   "hash": "af1aa1d4eb79",
   "answers": [
     {
-      "id": "MCQ-TCP-01081.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-01081.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $180,000; $400,000. A shareholder's amount realized in a corporate liquidation is the cash plus the FMV of the property, less any liability the shareholder assumes or takes the property subject to. The property's basis is its FMV.\n\n**$130,000; $400,000.** This leaves the $50,000 of cash out of the amount realized: $400,000 - $150,000 - $120,000 = $130,000. The cash is part of what Sam receives for his stock, so it counts.\n\n**$180,000; $250,000.** The gain is right, but this gives the building a basis equal to Sam's net equity in it, $400,000 - $150,000. The mortgage reduces what Sam realizes for his stock, not the building's basis. A shareholder taxed under §331 takes the property at its full FMV.\n\n**$180,000; $400,000.** This is the answer. Amount realized: $50,000 + $400,000 - $150,000 = $300,000. Gain: $300,000 - $120,000 = $180,000, a capital gain. Basis in the building: $400,000.\n\n**$330,000; $400,000.** This ignores the mortgage: $50,000 + $400,000 - $120,000. Sam takes the building subject to a $150,000 debt, so he really receives only $250,000 of net value from it.\n\nThe building's $180,000 adjusted basis belongs to Panda, not Sam, and matters only for Panda's own gain, $400,000 - $180,000 = $220,000. Because the building is worth more than the mortgage, §336(b), which treats property as worth at least the liability it is subject to, does not change Panda's gain.",
+      "text": "The answer is $180,000; $400,000. The amount realized is cash plus the property's FMV, less the liability taken on. The building's basis is its FMV.\n\n**$130,000; $400,000.** This leaves out the $50,000 of cash: $400,000 - $150,000 - $120,000 = $130,000. The cash counts.\n\n**$180,000; $250,000.** The mortgage reduces the amount realized, not the building's basis. A §331 shareholder takes full FMV.\n\n**$180,000; $400,000.** This is the answer. Amount realized is $50,000 + $400,000 - $150,000 = $300,000, and $300,000 - $120,000 = $180,000 of capital gain. The building's basis is $400,000.\n\n**$330,000; $400,000.** This ignores the mortgage: $50,000 + $400,000 - $120,000. Sam takes the building subject to $150,000 of debt.",
       "followups": [
         "What if the mortgage had been $450,000?",
         "How is Panda's gain affected by the mortgage?",
         "What if Sam's stock basis were $400,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-01081.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-01081.mcq-explain-choices": 1,
+    "MCQ-TCP-01081.mcq-explain-choices": 2,
     "MCQ-TCP-01081.mcq-concept": 1,
     "MCQ-TCP-01081.mcq-steps": 1
   }

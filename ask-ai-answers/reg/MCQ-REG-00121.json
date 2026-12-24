@@ -3,16 +3,16 @@
   "hash": "3f8365864e68",
   "answers": [
     {
-      "id": "MCQ-REG-00121.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00121.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that a contract was formed on June 6, when Kodiak mailed its acceptance. Under the mailbox rule, an acceptance sent by an authorized means takes effect when it is dispatched. Offers, revocations, rejections, and counteroffers take effect only when received.\n\n**No contract was formed, because Polar revoked the offer on June 5.** This treats the revocation as effective when mailed. A revocation is effective only when the offeree receives it, and Kodiak received it on June 7. On June 6 the offer was still open.\n\n**A contract was formed on June 6, when Kodiak mailed its acceptance.** This is the answer. Polar made its offer by mail, so mail was an authorized means of acceptance. Kodiak's acceptance took effect the moment it was mailed, a day before the revocation arrived. A revocation that arrives after a contract is formed comes too late to matter.\n\n**No contract was formed, because the revocation arrived before the acceptance.** This compares the arrival dates: June 7 for the revocation, June 9 for the acceptance. But the two do not race on the same terms. The acceptance counts from June 6, when it was sent, and the revocation from June 7, when it was received, so the acceptance comes first.\n\n**A contract was formed on June 9, when Polar received the acceptance.** This reaches the right result, a contract, on the wrong date. It applies the receipt rule to the acceptance, the one communication that is effective on dispatch.\n\nBecause this is a contract for consulting services, the common law governs, and these are its rules.",
+      "text": "The answer is that a contract was formed on June 6, when Kodiak mailed its acceptance. Under the mailbox rule, acceptance by an authorized means is effective when sent. A revocation is effective only when received.\n\n**No contract was formed, because Polar revoked the offer on June 5.** Mailing the revocation did nothing. It took effect on June 7, when it arrived.\n\n**A contract was formed on June 6, when Kodiak mailed its acceptance.** This is the answer. Polar used mail, so mail was authorized, and the contract was formed a day before the revocation arrived.\n\n**No contract was formed, because the revocation arrived before the acceptance.** Arrival dates are the wrong comparison. The acceptance counts from June 6, the revocation from June 7.\n\n**A contract was formed on June 9, when Polar received the acceptance.** A contract did form, but on dispatch, not receipt.",
       "followups": [
         "What makes a means of acceptance authorized?",
         "What if Polar had phoned to revoke on June 5?",
         "Would the UCC change anything here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00121.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-00121.mcq-explain-choices": 1,
+    "MCQ-REG-00121.mcq-explain-choices": 2,
     "MCQ-REG-00121.mcq-concept": 1,
     "MCQ-REG-00121.mcq-remember": 1
   }

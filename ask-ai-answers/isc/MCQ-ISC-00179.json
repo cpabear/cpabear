@@ -3,33 +3,33 @@
   "hash": "da3a979e2f49",
   "answers": [
     {
-      "id": "MCQ-ISC-00179.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00179.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that foreign key enforcement was off when those invoices were saved. The query lists orphans, and orphans behind a declared foreign key mean the rule was not applied when those rows went in.\n\n**The query lists customers with no invoices, which the design allows.** The query starts from Invoices and left-joins Customers, so every invoice is kept, and `WHERE c.CustomerID IS NULL` keeps the invoices with no matching customer. Listing customers with no invoices would need the tables the other way around, with Customers on the left.\n\n**Foreign key enforcement was off when those invoices were saved.** This is the answer. An enforced foreign key refuses an orphan, so three orphans mean the rule was not applied when those rows were saved. Typical causes are enforcement switched off for a bulk load or migration, a constraint added without checking the rows already in the table, or, in SQLite, enforcement never turned on (`PRAGMA foreign_keys = ON`).\n\n**The three invoices have no CustomerID, which the left join reports as unmatched.** CustomerID is declared `NOT NULL`, so an invoice with no CustomerID would have been refused. These invoices carry a CustomerID that has no match in Customers.\n\n**Deleting the customers cascaded, leaving their invoices without a parent.** This fails twice. The key uses `RESTRICT`, which refuses to delete a customer that still has invoices. And even a cascade would have deleted the invoices along with the customers, leaving no orphans behind.\n\nThe auditor would investigate the three invoices (are the customers real?), have enforcement turned on, and run the orphan check on every relationship.",
+      "text": "The answer is that foreign key enforcement was off when those invoices were saved. The query lists invoices with no matching customer, called orphans, which an enforced key would refuse.\n\n**The query lists customers with no invoices, which the design allows.** It starts from Invoices, so it lists invoices without a customer, not the reverse.\n\n**Foreign key enforcement was off when those invoices were saved.** This is the answer. Enforcement may be disabled for a bulk load, or never switched on, as in SQLite by default.\n\n**The three invoices have no CustomerID, which the left join reports as unmatched.** CustomerID is `NOT NULL`, so every invoice has one. It just matches no customer.\n\n**Deleting the customers cascaded, leaving their invoices without a parent.** The key is `RESTRICT`, and a cascade would delete the invoices too, leaving no orphans.",
       "followups": [
         "How would the query change to find customers without invoices?",
         "What does PRAGMA foreign_keys = ON do in SQLite?",
         "Which other rules can short data queries test?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00179.mcq-concept.v1",
+      "id": "MCQ-ISC-00179.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the chapter's point that declared is not the same as enforced. A constraint in the schema shows what the designer intended; only the data shows whether the rule was applied.\n\nThe two can differ for several reasons. Administrators can disable foreign key and check constraints, usually to speed up a bulk load or a migration. Some databases let a constraint be added or re-enabled without checking the rows already in the table. And SQLite does not enforce foreign keys at all unless each connection turns enforcement on.\n\nSo the examiner tests the data. The orphan check is a left join from the child to the parent, keeping the rows where the parent side is missing:\n\n```sql\nSELECT i.InvoiceID, i.CustomerID, i.Amount\nFROM Invoices AS i\nLEFT JOIN Customers AS c ON i.CustomerID = c.CustomerID\nWHERE c.CustomerID IS NULL;\n```\n\nThe left join keeps every invoice. Where an invoice's CustomerID matches no customer, the customer columns come back NULL, and the `WHERE` keeps exactly those rows. In a database that applies referential integrity, the query returns nothing.\n\nPanda's returns three invoices. Their CustomerIDs are not NULL, because the field is `NOT NULL`, and a `RESTRICT` delete could not have orphaned them. What remains is that the rule was not applied when those invoices were saved: foreign key enforcement was off. See [Declared Is Not the Same as Enforced](/isc/data-management/relational-databases#declared-is-not-the-same-as-enforced).",
+      "text": "A constraint in the schema shows what was intended. Only the data shows whether it was applied, because constraints can be disabled, added without checking old rows, or, in SQLite, left unenforced.\n\nThe **orphan check** left-joins child to parent and keeps rows where the parent side is NULL, which happens exactly where an invoice matches no customer. It should return nothing. Panda's three invoices, with `NOT NULL` and `RESTRICT` in place, mean enforcement was off when they were saved. See [Declared Is Not the Same as Enforced](/isc/data-management/relational-databases#declared-is-not-the-same-as-enforced).",
       "followups": [
         "What query tests for duplicate primary key values?",
         "Does turning enforcement back on fix the three orphans?",
         "How does SELECT DISTINCT test a coded field?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00179.mcq-explain-choices": 1,
-    "MCQ-ISC-00179.mcq-concept": 1,
+    "MCQ-ISC-00179.mcq-explain-choices": 2,
+    "MCQ-ISC-00179.mcq-concept": 2,
     "MCQ-ISC-00179.mcq-remember": 1
   }
 }

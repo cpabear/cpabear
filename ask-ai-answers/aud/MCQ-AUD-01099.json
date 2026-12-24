@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-01099.mcq-concept.v1",
+      "id": "MCQ-AUD-01099.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a review report is dated. In plain English, the date tells readers how far the auditor's work runs: up to that day, the auditor knows of no material modifications that should be made. So the date is tied to when the work ended, not to the period covered or to what happens to the report later.\n\nA review report under AU-C 930 includes:\n\n- a title that includes the word independent (\"Independent Auditor's Review Report\");\n- an addressee and an identification of the interim information reviewed;\n- a statement that management is responsible for the interim information;\n- a statement that the review was conducted under the applicable standards, consists principally of analytical procedures and inquiries, is substantially less in scope than an audit, and expresses no opinion;\n- the conclusion that the auditor is not aware of any material modifications that should be made; and\n- the firm's signature and the date, which is the date the review procedures were completed.\n\nPanda's timeline:\n\n| Date | Event |\n|---|---|\n| June 30, Year 2 | End of the quarter reviewed |\n| August 6, Year 2 | Review procedures, including written representations, completed |\n| August 9, Year 2 | Report delivered to Panda |\n| August 15, Year 2 | Panda sends the report to its lender |\n\nOnly August 6 marks the completion of the review procedures, so the report bears that date. See [The Review Report](/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#the-review-report).",
+      "text": "The report date shows how far the auditor's work runs. So it is tied to when the work ended, not to the period reviewed or to delivery of the report.\n\nThe review report is dated the day the review procedures were completed. Those include obtaining management's written representations.\n\nPanda's procedures ended on August 6, Year 2. June 30 is only the quarter end, August 9 is delivery to Panda, and August 15 is when Panda sends it to the lender. See [The Review Report](/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#the-review-report).",
       "followups": [
         "Must the auditor be independent to issue the report?",
         "What does the report say about the scope of a review?",
         "What is the exact wording of the review conclusion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-01099.mcq-explain-choices": 1,
-    "MCQ-AUD-01099.mcq-concept": 1,
+    "MCQ-AUD-01099.mcq-concept": 2,
     "MCQ-AUD-01099.mcq-remember": 1
   }
 }

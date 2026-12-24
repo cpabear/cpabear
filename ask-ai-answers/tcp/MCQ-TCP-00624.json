@@ -3,28 +3,28 @@
   "hash": "3408869c54f6",
   "answers": [
     {
-      "id": "MCQ-TCP-00624.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00624.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $90,000. A distribution within 2 years of a contribution is presumed to be part of a sale, and because the cash is less than the land's value, Sam is treated as selling only part of it.\n\n**$0.** This treats the cash as an ordinary distribution, tax-free because $150,000 is less than Sam's $200,000 outside basis. That would be right if the distribution came more than 2 years after the contribution. At 18 months, §707(a)(2)(B) presumes a disguised sale, and no facts rebut it.\n\n**$90,000.** This is the answer. The cash pays for $150,000 ÷ $500,000 = 30% of the land. Sam's amount realized is $150,000, and his basis in the part sold is 30% × $200,000 = $60,000, so his gain is $150,000 - $60,000 = $90,000.\n\n**$150,000.** This treats the whole distribution as gain, with no basis set against it. In a part sale, the seller allocates basis to the part sold in proportion to the cash received, here $60,000.\n\n**$300,000.** This treats the whole parcel as sold: $500,000 - $200,000 = $300,000. Only the part paid for by the distribution is sold. Sam contributed the other 70% tax-free, with a carryover basis of 70% × $200,000 = $140,000.\n\nSam's $200,000 outside basis is there to distract. It would matter under the ordinary distribution rules, which the disguised sale presumption sets aside.",
+      "text": "The answer is $90,000. A distribution within 2 years of a contribution is presumed to be a sale, here of part of the land.\n\n**$0.** This treats the cash as an ordinary distribution within basis. At 18 months, §707(a)(2)(B) presumes a disguised sale.\n\n**$90,000.** This is the answer. The cash pays for $150,000 ÷ $500,000 = 30% of the land. Basis sold is 30% × $200,000 = $60,000, so gain is $150,000 - $60,000 = $90,000.\n\n**$150,000.** This sets no basis against the cash. A part sale carries a proportional share of basis.\n\n**$300,000.** This treats the whole parcel as sold. The other 70% was contributed tax-free.",
       "followups": [
         "What if Grizzly had distributed the $150,000 three years later?",
         "What facts could rebut the sale presumption?",
         "What if Grizzly had distributed $500,000 instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00624.mcq-concept.v1",
+      "id": "MCQ-TCP-00624.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the **disguised sale** rule of §707(a)(2)(B).\n\nIn plain English, contributing property and then taking cash back out can be a sale dressed up as two tax-free steps. A partner who wants to sell land to a partnership could contribute it under §721 and have the partnership distribute the price a few months later as a tax-free return of basis. The disguised sale rule looks at the substance: if the distribution is related to the contribution, the two together are a sale.\n\nThe rule: a contribution and a related distribution within **2 years** of each other are presumed to be a sale; after 2 years, they are presumed not to be. The facts can rebut either presumption. When the cash is less than the property's value, the partner sells only part of the property and contributes the rest:\n\n| Sam's transaction | Amount |\n|---|---:|\n| Fraction sold: $150,000 ÷ $500,000 | 30% |\n| Amount realized | $150,000 |\n| Basis of the part sold: 30% × $200,000 | 60,000 |\n| Gain recognized | $90,000 |\n| Basis of the 70% contributed: 70% × $200,000 | $140,000 |\n\nThe stem rules out the usual exceptions: the cash is not a guaranteed payment or a normal operating cash flow distribution. Signs of a disguised sale include a short gap, a distribution close to the property's value, and a partner who bore little risk meanwhile. See [Disguised Sales (§707(a)(2)(B))](/tcp/entity-tax-planning/tax-planning-for-partnerships#disguised-sales-707a2b).",
+      "text": "A partner could contribute land and then take cash back as a tax-free distribution. The **disguised sale** rule of §707(a)(2)(B) treats related steps as a sale.\n\nA contribution and distribution within **2 years** are presumed a sale; after 2 years, presumed not. Facts can rebut either way. When cash is less than the property's value, the partner sells only that fraction and contributes the rest, with a proportional share of basis on each.\n\nSo Sam sold 30% of the land. Signs of a sale include a short gap, cash near the property's value, and a partner who bore little risk meanwhile. See [Disguised Sales (§707(a)(2)(B))](/tcp/entity-tax-planning/tax-planning-for-partnerships#disguised-sales-707a2b).",
       "followups": [
         "Can a distribution after 2 years still be a sale?",
         "How does this differ from §737?",
         "Does the 70% contributed part carry Sam's built-in gain?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00624.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00624.mcq-explain-choices": 1,
-    "MCQ-TCP-00624.mcq-concept": 1,
+    "MCQ-TCP-00624.mcq-explain-choices": 2,
+    "MCQ-TCP-00624.mcq-concept": 2,
     "MCQ-TCP-00624.mcq-steps": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "e7066434c777",
   "answers": [
     {
-      "id": "MCQ-AUD-00557.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00557.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a foreign key, measured on a nominal scale. On each invoice, the customer number refers to the primary key of the customers table, which makes it a foreign key, and as a label it is nominal data.\n\n**A primary key, measured on a nominal scale.** The scale is right, but the key type is not. A primary key uniquely identifies each record in its own table, and the invoices table's primary key is the invoice number. A customer number repeats on every invoice to that customer, so it cannot identify each invoice uniquely. It is the primary key of the customers table, not of the invoices table.\n\n**A foreign key, measured on a nominal scale.** This is the answer. A foreign key is a field in one table that refers to the primary key of another, which is how tables are linked. That link is what lets the auditor join each invoice to its customer's record and compare it with the credit limit.\n\n**A foreign key, measured on an ordinal scale.** Ordinal data have a meaningful order, such as risk ratings. A customer number is a label whose digits rank nothing; a higher customer number is not more of anything than a lower one.\n\n**A foreign key, measured on a ratio scale.** Being made of digits does not make a field a quantity. Adding or averaging customer numbers produces a meaningless result, while a ratio scale supports all arithmetic.\n\nAs nominal data, customer numbers are useful for counting and grouping, such as counting invoices per customer, but not for arithmetic.",
+      "text": "The answer is a foreign key, measured on a nominal scale. On an invoice, the customer number points to the primary key of the customers table, and it is only a label.\n\n**A primary key, measured on a nominal scale.** A primary key identifies each record in its own table. In the invoices table that is the invoice number, since customer numbers repeat.\n\n**A foreign key, measured on a nominal scale.** This is the answer. A foreign key links to another table's primary key, which lets the auditor join invoices to credit limits.\n\n**A foreign key, measured on an ordinal scale.** Ordinal data have a meaningful order. A higher customer number is not more of anything.\n\n**A foreign key, measured on a ratio scale.** Digits do not make a quantity. Adding customer numbers means nothing.",
       "followups": [
         "How would the auditor join the two tables?",
         "Which fields in the invoices table are ratio data?",
         "Why does normalization keep the credit limit out of invoices?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00557.mcq-concept.v1",
+      "id": "MCQ-AUD-00557.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question combines two ideas from working with data: how relational tables are linked, and measurement scales.\n\n**Keys.** In a relational database, a **primary key** uniquely identifies each record in its own table: the customer number in the customers table, the invoice number in the invoices table. A **foreign key** is a field in one table that refers to the primary key of another, and it is how tables are linked. The same field can be both: the customer number is the primary key of the customers table, and when it appears on each invoice it is a foreign key. Because a normalized design stores each fact once, the credit limit lives only in the customers table, so the auditor must join the tables through that foreign key to compare invoices with credit limits.\n\n**Scales.** The type of data decides which analyses make sense:\n\n| Scale | Meaning | Example |\n|---|---|---|\n| Nominal | Labels with no order | Customer number, vendor ID |\n| Ordinal | Order, unequal gaps | Risk ratings |\n| Interval | Equal gaps, no true zero | Calendar dates |\n| Ratio | Equal gaps and a true zero | Dollar amounts |\n\nA customer number is a label. It identifies a customer but has no order or size that means anything, so it is nominal, useful for counting and grouping but not arithmetic.\n\nTogether, the customer number in the invoices table is a foreign key, measured on a nominal scale. See [Relational Databases](/aud/audit-evidence-and-procedures/audit-data-analytics#relational-databases).",
+      "text": "**Keys.** A **primary key** uniquely identifies each record in its own table. A **foreign key** is a field in one table that refers to another table's primary key. The customer number is the primary key of the customers table and a foreign key on invoices. Because credit limits are stored only in the customers table, the auditor joins the two.\n\n**Scales.**\n\n| Scale | Meaning | Example |\n|---|---|---|\n| Nominal | Labels with no order | Customer number, vendor ID |\n| Ordinal | Order, unequal gaps | Risk ratings |\n| Interval | Equal gaps, no true zero | Calendar dates |\n| Ratio | Equal gaps and a true zero | Dollar amounts |\n\nA customer number has no order or size, so it is nominal, good for counting and grouping only.\n\nSee [Relational Databases](/aud/audit-evidence-and-procedures/audit-data-analytics#relational-databases).",
       "followups": [
         "What problem does normalization prevent?",
         "Could the invoice number ever be a foreign key?",
         "What analyses suit nominal data like customer numbers?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00557.mcq-explain-choices": 1,
-    "MCQ-AUD-00557.mcq-concept": 1,
+    "MCQ-AUD-00557.mcq-explain-choices": 2,
+    "MCQ-AUD-00557.mcq-concept": 2,
     "MCQ-AUD-00557.mcq-remember": 1
   }
 }

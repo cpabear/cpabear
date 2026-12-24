@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00268.mcq-concept.v1",
+      "id": "MCQ-FAR-00268.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how an available-for-sale bond bought at a discount is tracked at two amounts at once.\n\n- **Amortized cost, for interest income.** Interest income is measured exactly as for a held-to-maturity bond: the effective interest method applied to amortized cost, never to fair value. Amortizing the discount raises amortized cost toward face.\n- **Fair value, for the balance sheet.** At each reporting date, the unrealized holding gain or loss is fair value minus amortized cost, and the change in that gap goes to OCI.\n\nKeeping the layers apart stops the same increase from being counted twice. Part of the bonds' rise in value since purchase is simply the discount being earned as interest; only the rest is a holding gain.\n\nFor Panda:\n\n| Item | Amount |\n|---|---:|\n| Price, January 1, Year 1 | $478,938 |\n| Discount amortization ($28,736 interest income - $25,000 cash) | 3,736 |\n| Amortized cost, December 31, Year 1 | $482,674 |\n| Fair value, December 31, Year 1 | 490,000 |\n| Unrealized holding gain in OCI | $7,326 |\n\n```journal\nDec 31, Year 1\nDr. Investment in AFS securities[a] 7,326\nCr. Unrealized gain on AFS (OCI)[oci] 7,326\n```\n\nThe bonds are reported at their $490,000 fair value. That is why the gain in OCI is $7,326. See [Available-for-Sale Bonds Bought at a Discount or Premium](/far/assets/investments#available-for-sale-bonds-bought-at-a-discount-or-premium).",
+      "text": "An available-for-sale bond is tracked two ways:\n\n- **Amortized cost** drives interest income, by the effective interest method. A discount's amortization raises it toward face.\n- **Fair value** goes on the balance sheet. The gap between fair value and amortized cost goes to OCI.\n\nSo part of the rise since purchase is interest already earned. Only the rest, $7,326, is a holding gain. See [Available-for-Sale Bonds Bought at a Discount or Premium](/far/assets/investments#available-for-sale-bonds-bought-at-a-discount-or-premium).",
       "followups": [
         "How is Year 2's unrealized gain or loss measured?",
         "What would Year 2 interest income be?",
         "What if fair value had been $480,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00268.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00268.mcq-explain-choices": 1,
-    "MCQ-FAR-00268.mcq-concept": 1,
+    "MCQ-FAR-00268.mcq-concept": 2,
     "MCQ-FAR-00268.mcq-steps": 1
   }
 }

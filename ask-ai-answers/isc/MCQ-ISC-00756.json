@@ -3,33 +3,33 @@
   "hash": "72b75253679e",
   "answers": [
     {
-      "id": "MCQ-ISC-00756.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00756.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the opinion on operating effectiveness only. The controls were suitably designed and failed to operate for five weeks, and operating deviations that leave a criterion unmet modify only the opinion on operating effectiveness.\n\n**The opinion on operating effectiveness only.** This is the answer. Required multi-factor authentication on the VPN, plus a daily review of alerts on any change to that setting, would meet CC6.1 if both operated as designed. For five weeks neither did: the upgrade switched the setting off, and the alerts went unreviewed. With no other control addressing the risk, CC6.1 is not met, and because the problem is confined to that criterion, the opinion on operating effectiveness is qualified.\n\n**The opinion on suitability of design only.** The design is suitable. A required setting backed by a daily review of changes to it is a sound way to meet CC6.1. The failure was in operation. And even a real design deficiency would not stop at the design opinion in a Type 2 report; it would reach operating effectiveness too.\n\n**The opinions on suitability of design and operating effectiveness.** Both opinions are modified when the design is deficient. Here the controls were suitably designed and failed to operate, which affects only operating effectiveness. An automated setting that is switched off is an operating deviation, not a design flaw.\n\n**No opinion, since no unauthorized access occurred.** Whether harm occurred is not the test. For five weeks, no control provided reasonable assurance, so CC6.1 was not met. The clean sign-in logs are a fact the rule does not use.\n\nThe results also report the deviations in both controls: the setting being off for five weeks and the alerts left unreviewed.",
+      "text": "The answer is the opinion on operating effectiveness only. The controls were suitably designed but failed to operate for five weeks.\n\n**The opinion on operating effectiveness only.** This is the answer. Required MFA plus daily alert review would meet CC6.1, but neither operated for five weeks. With no other control, the opinion is qualified for CC6.1.\n\n**The opinion on suitability of design only.** The design is sound. Also, a real design deficiency in a Type 2 report would reach operating effectiveness too.\n\n**The opinions on suitability of design and operating effectiveness.** That is for a design deficiency. A setting switched off is an operating deviation.\n\n**No opinion, since no unauthorized access occurred.** Harm is not the test. For five weeks, nothing gave reasonable assurance.",
       "followups": [
         "Would the description opinion change if an incident occurred?",
         "How would the results describe the five weeks?",
         "What if a second control had covered the gap?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00756.mcq-concept.v1",
+      "id": "MCQ-ISC-00756.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the opinion effect of operating deviations, and how to tell them from a design deficiency when an automated setting is involved.\n\nThe idea: a setting that is correct on paper and correct in the system, but switched off for a while, is a control that did not run as designed for that time. The design was never the issue; the execution was. So the finding stays on the operating side.\n\nThe rule: an operating deviation is an instance in which a suitably designed control did not operate as designed, which for an automated control includes being turned off or changed. The opinion is modified only when, considering all controls that address it, a criterion is not met:\n\n- operating deviations that leave a criterion unmet modify **only** the opinion on operating effectiveness;\n- a design deficiency modifies the opinion on design and, in a Type 2 report, operating effectiveness too;\n- the modification is qualified when confined to one or a few criteria, adverse when pervasive.\n\nWhether harm occurred is not the test.\n\nApplied to Bear Co.:\n\n| Control | Suitably designed? | Operated as designed? |\n|---|---|---|\n| VPN set to require multi-factor authentication | Yes | No: off for five weeks after an upgrade |\n| Daily review of alerts on changes to that setting | Yes | No: alerts unreviewed during those weeks |\n\nNo other control addressed the risk, so CC6.1 was not met, even though sign-in logs show no unauthorized access. The problem is confined to CC6.1.\n\nSo only the opinion on operating effectiveness is modified, and it is qualified, with a paragraph before the opinion explaining the matter. See [When the Opinion Is Modified](/isc/soc-engagements/evaluating-soc-2-controls#when-the-opinion-is-modified).",
+      "text": "A setting that is right by design but switched off for a while is a control that did not operate as designed. For an automated control, being turned off or changed is an operating deviation.\n\nThe opinion is modified only when a criterion is not met. Operating deviations modify only the operating effectiveness opinion. A design deficiency also modifies the design opinion. The modification is qualified when confined and adverse when pervasive. Harm is not the test.\n\nBear Co.'s VPN MFA was off and alerts went unreviewed for five weeks, affecting only CC6.1.\n\nSee [When the Opinion Is Modified](/isc/soc-engagements/evaluating-soc-2-controls#when-the-opinion-is-modified).",
       "followups": [
         "Why is a switched-off setting not a design deficiency?",
         "When would this become an adverse opinion?",
         "Do both controls' deviations appear in the results?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00756.mcq-explain-choices": 1,
-    "MCQ-ISC-00756.mcq-concept": 1,
+    "MCQ-ISC-00756.mcq-explain-choices": 2,
+    "MCQ-ISC-00756.mcq-concept": 2,
     "MCQ-ISC-00756.mcq-remember": 1
   }
 }

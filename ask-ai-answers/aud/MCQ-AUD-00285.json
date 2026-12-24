@@ -3,33 +3,33 @@
   "hash": "9d493b251948",
   "answers": [
     {
-      "id": "MCQ-AUD-00285.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00285.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a qualified opinion or a disclaimer of opinion. Management has prevented the auditor from obtaining evidence to evaluate whether noncompliance occurred or what its effect would be. That is a scope limitation, which leads to a qualified opinion, or a disclaimer if the possible effects are pervasive.\n\n**An unmodified opinion, because no violation has been proven.** A violation does not have to be proven to affect the report. The auditor needs sufficient appropriate evidence to conclude that the statements are fairly presented, and without evidence about whether the export violation occurred or what penalties might follow, it cannot reach that conclusion.\n\n**A qualified opinion or a disclaimer of opinion.** This is the answer. The auditor cannot tell whether the statements are misstated, because management blocked the sources of evidence and no other evidence is available. A qualified opinion fits if the possible effects are material but not pervasive; a disclaimer fits if they are pervasive.\n\n**A qualified opinion or an adverse opinion.** These respond to a material misstatement the auditor has identified, such as an unrecorded liability for fines that management will not correct. Here the auditor does not know whether there is a misstatement at all.\n\n**An unmodified opinion with an emphasis-of-matter paragraph.** An emphasis-of-matter paragraph draws attention to a matter that is already properly presented or disclosed. It cannot make up for evidence the auditor could not obtain.\n\nManagement's refusal to let the auditor speak with its lawyers also calls management's integrity into question, which the auditor weighs in the rest of the audit.",
+      "text": "The answer is a qualified opinion or a disclaimer of opinion. Management blocked the evidence about whether a violation occurred and what it would cost. That is a scope limitation.\n\n**An unmodified opinion, because no violation has been proven.** A violation need not be proven to affect the report. Without enough evidence, the auditor cannot conclude the statements are fairly presented.\n\n**A qualified opinion or a disclaimer of opinion.** This is the answer. It is qualified if the possible effects are material but not pervasive, and a disclaimer if they are pervasive.\n\n**A qualified opinion or an adverse opinion.** These respond to a misstatement the auditor has identified. Here it cannot tell whether one exists.\n\n**An unmodified opinion with an emphasis-of-matter paragraph.** That paragraph highlights a matter already properly presented or disclosed. It cannot replace missing evidence.",
       "followups": [
         "Should the auditor tell Grizzly's governance about the refusal?",
         "What if management let the auditor see the lawyers' files?",
         "How does the letter to the lawyers help evaluate penalties?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00285.mcq-concept.v1",
+      "id": "MCQ-AUD-00285.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how noncompliance affects the auditor's report, and in particular the difference between a misstatement and a scope limitation.\n\nThe opinion depends on what the auditor knows. If it has the evidence and the statements reflect the noncompliance properly, nothing needs modifying. If it has the evidence and the statements are wrong, the problem is a misstatement. If it cannot get the evidence, the problem is a scope limitation. Each leads to a different pair of opinions:\n\n| Situation | Effect on the opinion |\n|---|---|\n| Noncompliance properly recorded and disclosed | Unmodified |\n| Material misstatement from noncompliance that management will not correct | Qualified or adverse |\n| Not enough evidence to evaluate whether noncompliance occurred or its effect | Qualified or disclaimer (scope limitation) |\n| Noncompliance raises substantial doubt about going concern | A separate going concern section |\n\nWithin each pair, pervasiveness decides: qualified when the effect, or the possible effect, is material but not pervasive, and adverse or disclaimer when it is pervasive.\n\nGrizzly's management has refused access to the lawyers handling the export matter and to their files, and no other evidence exists about whether a violation occurred or what it would cost. The auditor cannot say the statements are misstated, so adverse does not fit, and it cannot say they are fairly presented, so unmodified does not fit. This is the third row: a qualified opinion or a disclaimer of opinion, depending on whether the possible effects are pervasive. See [Effect on the Auditor's Report](/aud/audit-planning-and-risk-assessment/compliance-with-laws-and-regulations#effect-on-the-auditors-report).",
+      "text": "The opinion depends on what the auditor knows. Evidence that the statements are wrong points to a misstatement. No way to get evidence points to a scope limitation.\n\n| Situation | Effect on the opinion |\n|---|---|\n| Noncompliance properly recorded and disclosed | Unmodified |\n| Material misstatement from noncompliance that management will not correct | Qualified or adverse |\n| Not enough evidence to evaluate whether noncompliance occurred or its effect | Qualified or disclaimer (scope limitation) |\n| Noncompliance raises substantial doubt about going concern | A separate going concern section |\n\nPervasiveness decides within each pair: adverse or disclaimer only if the effect, or possible effect, is pervasive.\n\nGrizzly's auditor cannot get the evidence, so this is a scope limitation. See [Effect on the Auditor's Report](/aud/audit-planning-and-risk-assessment/compliance-with-laws-and-regulations#effect-on-the-auditors-report).",
       "followups": [
         "Why can't an emphasis-of-matter paragraph fix a scope limitation?",
         "Does management's refusal affect its other representations?",
         "What if the penalties were known and unrecorded?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00285.mcq-explain-choices": 1,
-    "MCQ-AUD-00285.mcq-concept": 1,
+    "MCQ-AUD-00285.mcq-explain-choices": 2,
+    "MCQ-AUD-00285.mcq-concept": 2,
     "MCQ-AUD-00285.mcq-remember": 1
   }
 }

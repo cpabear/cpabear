@@ -3,33 +3,33 @@
   "hash": "1f391a78412b",
   "answers": [
     {
-      "id": "MCQ-ISC-00090.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00090.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is integration testing. The developers have already tested the sales tax module on its own; the QA team is now checking whether it passes each invoice's tax amount correctly to two other modules, accounts receivable and the general ledger. That is a test of components working together.\n\n**Unit testing.** Unit testing checks one component on its own, and the developers have already done it for the rewritten module. The QA team's test is about how the module hands data to other modules, which a unit test cannot see.\n\n**Integration testing.** This is the answer. Integration testing confirms that components work correctly when combined, such as a tax amount passing from one module to the next. Each module can work correctly by itself and still pass the wrong figure, in the wrong field, or not at all, to the next. Only a test of the connections finds that.\n\n**System testing.** System testing checks the entire system against its specifications. The QA team's test is narrower: it focuses on the connections between three modules, not the complete billing system end to end.\n\n**User acceptance testing.** Acceptance testing confirms that the system meets users' business requirements, usually as the last step before deployment, and the users or the business owner perform it. This test is run by QA and checks how modules pass data to each other, not whether the business accepts the change.\n\nTesting widens in scope as a change moves toward production: one component, then components together, then the whole system, then the business's sign-off.",
+      "text": "The answer is integration testing. The QA team checks whether the tax amount passes correctly between modules.\n\n**Unit testing.** This checks one component alone. The developers already did it for the tax module.\n\n**Integration testing.** This is the answer. It checks that components work together. A module can work alone yet pass the wrong figure to receivables or the ledger.\n\n**System testing.** This checks the whole system against its specifications. The team is checking only the links between three modules.\n\n**User acceptance testing.** Users or the business owner confirm the system meets their needs, usually before deployment. QA is doing this test.",
       "followups": [
         "Who normally runs integration and system testing?",
         "What would system testing check after this?",
         "Would rerunning old invoice tests be integration testing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00090.mcq-concept.v1",
+      "id": "MCQ-ISC-00090.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the levels of testing, which widen in scope as a change moves toward production.\n\nThe idea in plain English: a change is tested in layers. First each piece is checked on its own, then the pieces are checked together, then the whole system, and finally the business confirms the result meets its needs. Each layer catches problems the layer before it cannot see.\n\n| Test type | Scope | Typical owner |\n|---|---|---|\n| Unit | One component or module | Developers |\n| Integration | Components working together | QA or test team |\n| System | The entire system against its specifications | QA or test team |\n| Acceptance | The business requirements | Users or the business owner |\n\nIntegration testing exists because a module can be correct on its own and still fail at its edges. The sales tax module might calculate every amount correctly but hand receivables the pre-tax figure, round it differently, or post it to the wrong ledger account.\n\nApplied to Bear Co., the developers rewrote the sales tax module and tested it alone, which is unit testing. The QA team then checks whether the module passes each invoice's tax amount correctly to accounts receivable and the general ledger. The test is about the connections between three modules, not about one module (unit), the entire system (system), or the business's requirements (acceptance). That makes it integration testing. See [Types of Testing](/isc/information-systems/change-management#types-of-testing).",
+      "text": "Testing widens as a change nears production.\n\n| Test | Scope | Usually done by |\n|---|---|---|\n| Unit | One component | Developers |\n| Integration | Components working together | QA or test team |\n| System | The whole system | QA or test team |\n| Acceptance | Business requirements | Users or business owner |\n\nA module can be correct alone and still fail where it connects, for example by sending the pre-tax figure. Integration testing finds that kind of error.\n\nSee [Types of Testing](/isc/information-systems/change-management#types-of-testing).",
       "followups": [
         "Where does regression testing fit among these levels?",
         "Why should users, not IT, run acceptance testing?",
         "What are acceptance criteria, and when are they set?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00090.mcq-explain-choices": 1,
-    "MCQ-ISC-00090.mcq-concept": 1,
+    "MCQ-ISC-00090.mcq-explain-choices": 2,
+    "MCQ-ISC-00090.mcq-concept": 2,
     "MCQ-ISC-00090.mcq-remember": 1
   }
 }

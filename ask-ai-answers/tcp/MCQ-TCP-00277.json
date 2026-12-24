@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00277.mcq-concept.v1",
+      "id": "MCQ-TCP-00277.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a consolidated group computes its charitable deduction.\n\nThe idea: the group is taxed as one corporation, so it gets one charitable computation. The members' gifts go into one pool, and the floor and cap are measured on the group's combined income. That helps a member with little or no income of its own, whose gifts would be worth nothing on a separate return.\n\nThe rule: all members' contributions are added together and deducted above a 1% floor and up to a 10% cap of adjusted CTI. Adjusted CTI is CTI computed before the charitable deduction, the DRD, and any NOL or capital loss carryback. The 1% floor, from the One Big Beautiful Bill Act, applies to tax years beginning after December 31, 2025, and the group meets it once, on its combined income.\n\n| | Amount |\n|---|---:|\n| Panda Industries' contributions | $90,000 |\n| Panda Retail's contributions | 40,000 |\n| Total contributions | $130,000 |\n| Cap: 10% × $1,800,000 | $180,000 |\n| Floor: 1% × $1,800,000 | $18,000 |\n| Deduction: $130,000 - $18,000 | $112,000 |\n\nThe total is under the cap, so the floor is the only reduction. Panda Retail's loss does not keep its $40,000 out; the loss is already reflected in the $1,800,000. See [Items Computed for the Group as a Whole](/tcp/entity-tax-compliance/consolidated-returns#items-computed-for-the-group-as-a-whole).",
+      "text": "A group gets one charitable computation. All members' gifts are added, then deducted above a 1% floor and up to a 10% cap of adjusted CTI. Adjusted CTI is consolidated taxable income before the charitable deduction, the DRD, and NOL or capital loss carrybacks. The 1% floor applies to tax years beginning after 2025.\n\nPooling means a loss member's gifts still count. Panda Retail's loss is already in the $1,800,000 and does not keep its $40,000 out. See [Items Computed for the Group as a Whole](/tcp/entity-tax-compliance/consolidated-returns#items-computed-for-the-group-as-a-whole).",
       "followups": [
         "Why does the group meet the floor only once?",
         "How would Panda Retail's gifts fare on a separate return?",
         "Does the DRD come before the charitable deduction?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00277.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00277.mcq-explain-choices": 1,
-    "MCQ-TCP-00277.mcq-concept": 1,
+    "MCQ-TCP-00277.mcq-concept": 2,
     "MCQ-TCP-00277.mcq-steps": 1
   }
 }

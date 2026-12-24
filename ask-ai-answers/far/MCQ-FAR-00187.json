@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00187.mcq-concept.v1",
+      "id": "MCQ-FAR-00187.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how write-offs and recoveries flow through the allowance, and why credit loss expense is a plug to the required balance.\n\nUnder the allowance method, expense is recognized when the allowance is built, not when an account goes bad. So during the year:\n\n- A **write-off** removes a specific account from receivables and from the allowance. It creates no expense.\n- A **recovery** first reinstates the account, crediting the allowance, and then records the cash collected.\n\nAt year-end, the aging schedule gives the **required ending balance**. Credit loss expense is whatever adjustment brings the allowance there.\n\nGrizzly's allowance, in order:\n\n| Allowance for credit losses | Amount |\n|---|---:|\n| Beginning credit balance | $20,000 |\n| Less: write-offs | (26,000) |\n| Add: recoveries | 4,000 |\n| Unadjusted balance (debit) | (2,000) |\n| Add: credit loss expense | 27,000 |\n| **Required ending balance** | **$25,000** |\n\nThe write-offs exceeded the beginning balance plus recoveries, so the allowance went into a $2,000 debit before the adjustment. The year-end entry has to cover that and still reach $25,000:\n\n```journal\nDec 31, Year 2\nDr. Credit loss expense[x] 27,000\nCr. Allowance for credit losses[ca] 27,000\n```\n\nSee [Recording the Allowance, Write-Offs, and Recoveries](/far/assets/cash-and-receivables#recording-the-allowance-write-offs-and-recoveries).",
+      "text": "Under the allowance method, expense is recorded when the allowance is built, not when an account goes bad.\n\n- A **write-off** lowers receivables and the allowance. No expense.\n- A **recovery** reinstates the account, which credits the allowance, and then records the cash.\n\nAt year-end, the aging schedule gives the **required ending balance**. Expense is whatever brings the allowance there. Here write-offs left a debit balance, so expense must cover it too. See [Recording the Allowance, Write-Offs, and Recoveries](/far/assets/cash-and-receivables#recording-the-allowance-write-offs-and-recoveries).",
       "followups": [
         "Does a write-off change net receivables?",
         "How would the receivables rollforward show these items?",
         "What if the aging required only $15,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00187.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00187.mcq-explain-choices": 1,
-    "MCQ-FAR-00187.mcq-concept": 1,
+    "MCQ-FAR-00187.mcq-concept": 2,
     "MCQ-FAR-00187.mcq-steps": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "eecd8e874483",
   "answers": [
     {
-      "id": "MCQ-ISC-00253.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00253.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is `FROM Customers AS c LEFT JOIN Invoices AS i`. A right join keeps every row of the second table, so swapping the tables and making it a left join keeps the same table whole.\n\n**`FROM Customers AS c LEFT JOIN Invoices AS i`.** This is the answer. The original right join keeps every customer, the table on its right, with invoices matched where possible: seven matched rows plus Sun Bear Sporting with a NULL invoice, 8 rows. Putting Customers first in a left join keeps the same table whole and returns the same 8 rows.\n\n**`FROM Customers AS c INNER JOIN Invoices AS i`.** An inner join keeps only matched rows, so Sun Bear Sporting, which has no invoices, drops out, leaving 7 rows.\n\n**`FROM Customers AS c FULL OUTER JOIN Invoices AS i`.** A full outer join keeps every row from both tables, so it adds orphan invoice 5007 with no customer name, for 9 rows.\n\n**`FROM Invoices AS i LEFT JOIN Customers AS c`.** This changes the join type without swapping the tables, so it reverses which table is kept whole. Every invoice is kept: orphan invoice 5007 comes in with a NULL customer name, and Sun Bear Sporting drops out. It also returns 8 rows, so a record count alone would not reveal that the rows are different.",
+      "text": "The answer is `FROM Customers AS c LEFT JOIN Invoices AS i`. The original right join keeps every customer, so swapping the tables and using a left join keeps the same table whole.\n\n**`FROM Customers AS c LEFT JOIN Invoices AS i`.** This is the answer. It keeps all customers, with their matching invoices, for the same 8 rows.\n\n**`FROM Customers AS c INNER JOIN Invoices AS i`.** An inner join keeps only matches, so Sun Bear Sporting, with no invoices, drops out, leaving 7 rows.\n\n**`FROM Customers AS c FULL OUTER JOIN Invoices AS i`.** This keeps every row from both tables, so it adds orphan invoice 5007 with no customer name, for 9 rows.\n\n**`FROM Invoices AS i LEFT JOIN Customers AS c`.** This keeps every invoice instead of every customer. Invoice 5007 comes in and Sun Bear Sporting drops out. It also returns 8 rows, so a record count alone would miss the difference.",
       "followups": [
         "Why do many analysts write only left joins?",
         "How many rows would the full outer join return?",
         "Does the order of tables matter in an inner join?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00253.mcq-concept.v1",
+      "id": "MCQ-ISC-00253.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how right and left joins relate. A join of this kind is directional: one table is kept whole, and the other only contributes matches.\n\n- A **left join** keeps every row of the table written first, to the left of the words `LEFT JOIN`.\n- A **right join** keeps every row of the table written second.\n\nSo any right join can be rewritten as a left join by swapping the tables: `A RIGHT JOIN B` returns the same rows as `B LEFT JOIN A`.\n\n| `FROM` clause | Table kept whole | Sun Bear Sporting | Invoice 5007 |\n|---|---|---|---|\n| `Invoices RIGHT JOIN Customers` | Customers | Kept | Dropped |\n| `Customers LEFT JOIN Invoices` | Customers | Kept | Dropped |\n| `Invoices LEFT JOIN Customers` | Invoices | Dropped | Kept |\n\nThe right join in the question keeps every customer, so the rewrite must keep every customer too: Customers moves to the front, and the join becomes a left join. That is why `FROM Customers AS c LEFT JOIN Invoices AS i` returns the same rows. Many analysts write only left joins, with the table that must be complete written first, which makes a query easier to review. See [Right and Full Outer Joins](/isc/data-management/sql-joins-and-query-review#right-and-full-outer-joins).",
+      "text": "Right and left joins keep one table whole. The other only supplies matches.\n\n- A **left join** keeps every row of the table written first.\n- A **right join** keeps every row of the table written second.\n\nSo `A RIGHT JOIN B` returns the same rows as `B LEFT JOIN A`. The question's join keeps Customers, so the rewrite puts Customers first in a left join. Many analysts write only left joins, with the table that must be complete first, because that is easier to review. See [Right and Full Outer Joins](/isc/data-management/sql-joins-and-query-review#right-and-full-outer-joins).",
       "followups": [
         "Which table should go first for a completeness test?",
         "Is there a reverse for a full outer join?",
         "What does the right join return for Sun Bear Sporting?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00253.mcq-explain-choices": 1,
-    "MCQ-ISC-00253.mcq-concept": 1,
+    "MCQ-ISC-00253.mcq-explain-choices": 2,
+    "MCQ-ISC-00253.mcq-concept": 2,
     "MCQ-ISC-00253.mcq-remember": 1
   }
 }

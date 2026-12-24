@@ -3,33 +3,33 @@
   "hash": "10f73caf2d5f",
   "answers": [
     {
-      "id": "MCQ-AUD-00156.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00156.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the managing partner; at least annually. SQMS 1 gives the firm's managing partner (or equivalent) ultimate responsibility and accountability for the system of quality management, and that individual evaluates the system, on behalf of the firm, at least annually.\n\n**Each engagement partner; at least annually.** Engagement partners are responsible for managing and achieving quality on their own engagements under AU-C 220. That is engagement-level responsibility. The firm's system as a whole has one person at the top, the managing partner or equivalent.\n\n**The partner in charge of monitoring; at least annually.** SQMS 1 does assign other individuals operational responsibility: for the system as a whole, for independence, and for monitoring and remediation. Running the monitoring process does not move ultimate responsibility, though. Delegating the work leaves the accountability with the managing partner, which is the point of the stem's first sentence.\n\n**The managing partner; every three years.** The person is right, but the cycle is borrowed from the PCAOB, which inspects firms that audit 100 or fewer issuers at least every three years. SQMS 1 requires the firm's own evaluation of its system at least annually.\n\n**The managing partner; at least annually.** This is the answer. At least once a year, the managing partner evaluates whether the system is providing reasonable assurance that its objectives are being achieved, and reaches a conclusion on the firm's behalf.",
+      "text": "The answer is the managing partner; at least annually. SQMS 1 gives the managing partner (or equivalent) ultimate responsibility, and that person evaluates the system at least annually.\n\n**Each engagement partner; at least annually.** Engagement partners answer for quality on their own engagements (AU-C 220), not the firm's whole system.\n\n**The partner in charge of monitoring; at least annually.** That partner has operational responsibility only. Ultimate responsibility stays with the managing partner.\n\n**The managing partner; every three years.** The person is right. Three years is the PCAOB inspection cycle for firms with 100 or fewer issuers.\n\n**The managing partner; at least annually.** This is the answer.",
       "followups": [
         "What conclusions can the annual evaluation reach?",
         "Who else gets operational responsibility under SQMS 1?",
         "Is the managing partner's evaluation reported to a regulator?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00156.mcq-concept.v1",
+      "id": "MCQ-AUD-00156.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how SQMS 1 assigns responsibility for the firm's system of quality management to people, and how often the system is evaluated.\n\nThe idea is accountability. A system with no one answerable for it tends to drift, so SQMS 1 puts one person at the top and lets others run the day-to-day work:\n\n| Role | Who | Responsible for |\n|---|---|---|\n| Ultimate responsibility and accountability | The managing partner (or equivalent) | The system of quality management as a whole |\n| Operational responsibility | Other individuals the firm assigns | The system as a whole, independence, and monitoring and remediation |\n| Engagement-level responsibility | Each engagement partner, under AU-C 220 | Quality on his or her own engagements |\n\nThe rule on timing: at least annually, the individual with ultimate responsibility evaluates, on behalf of the firm, whether the system is providing reasonable assurance that its objectives are being achieved.\n\nApplied to Honeycomb & Hollow, the managing partner has handed operational responsibility for monitoring and remediation to another partner. That partner runs the process, but the managing partner still answers for the system and still performs the evaluation, at least once a year. The three-year cycle belongs to PCAOB inspections of firms with 100 or fewer issuer clients, not to the firm's own evaluation.\n\nSo the answer is the managing partner; at least annually. See [A Risk-Based Approach](/aud/ethics-professional-responsibilities-and-general-principles/quality-management#a-risk-based-approach).",
+      "text": "SQMS 1 puts one person at the top and lets others do the day-to-day work:\n\n- **Ultimate responsibility:** the managing partner (or equivalent), for the whole system.\n- **Operational responsibility:** assigned individuals, for the system, independence, and monitoring and remediation.\n- **Engagement responsibility:** each engagement partner (AU-C 220).\n\nAt least annually, the person with ultimate responsibility evaluates, for the firm, whether the system gives reasonable assurance its objectives are met. Handing monitoring to another partner does not move this. See [A Risk-Based Approach](/aud/ethics-professional-responsibilities-and-general-principles/quality-management#a-risk-based-approach).",
       "followups": [
         "What does reasonable assurance mean for a quality system?",
         "When does the evaluation conclude \"except for\" a deficiency?",
         "How does QC 1000 handle the annual evaluation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00156.mcq-explain-choices": 1,
-    "MCQ-AUD-00156.mcq-concept": 1,
+    "MCQ-AUD-00156.mcq-explain-choices": 2,
+    "MCQ-AUD-00156.mcq-concept": 2,
     "MCQ-AUD-00156.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "5abd30b95029",
   "answers": [
     {
-      "id": "MCQ-ISC-00652.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00652.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to treat it as a deviation in Bear Co.'s control over monitoring Kingfisher. The carve-out method excludes Kingfisher's controls from Bear Co.'s examination, but Bear Co.'s own controls for monitoring Kingfisher stay in, and the service auditor tests them.\n\n**As a deviation in Kingfisher's CSOCs, reported in Bear Co.'s results.** Under the carve-out method, Kingfisher's controls are excluded and not evaluated in Bear Co.'s examination; the description lists them as CSOCs that Bear Co. assumes Kingfisher performs. The two physical access exceptions are Kingfisher's, and Kingfisher's own report already presents them. What the service auditor found is something else: what Bear Co. did, or did not do, with that report.\n\n**As a deviation in Bear Co.'s control over monitoring Kingfisher.** This is the answer. Bear Co.'s description says its vendor manager reviews Kingfisher's report each year, evaluates each exception, and follows up on those that affect Bear Co. The vendor manager read and signed off on the report but did not evaluate or follow up on the two physical access exceptions. A deviation is an instance in which a control did not operate as designed, and this is one.\n\n**As outside the examination, since Kingfisher's controls are carved out.** The carve-out removes Kingfisher's controls, not Bear Co.'s controls over Kingfisher. Those are part of Bear Co.'s system and are tested.\n\n**As a matter for Kingfisher's own service auditor to report.** Kingfisher's service auditor has already done that: the exceptions are in Kingfisher's report. The failure to evaluate and follow up on them happened at Bear Co.\n\nThe sign-off is the trap in the stem. It shows the report was read, but the control as described has three steps, and a signature shows only the first.",
+      "text": "The answer is to treat it as a deviation in Bear Co.'s control over monitoring Kingfisher. Carve-out excludes Kingfisher's controls but not Bear Co.'s controls for monitoring it.\n\n**As a deviation in Kingfisher's CSOCs, reported in Bear Co.'s results.** Kingfisher's controls are not evaluated in Bear Co.'s examination. The failure here is Bear Co.'s.\n\n**As a deviation in Bear Co.'s control over monitoring Kingfisher.** This is the answer. The description says the vendor manager evaluates and follows up on each exception, and that did not happen.\n\n**As outside the examination, since Kingfisher's controls are carved out.** Bear Co.'s monitoring controls are part of its system and are tested.\n\n**As a matter for Kingfisher's own service auditor to report.** The exceptions are already in Kingfisher's report. The missed follow-up happened at Bear Co.",
       "followups": [
         "Does this deviation mean CC9.2 was not met?",
         "Would the treatment differ under the inclusive method?",
         "How does the service auditor test Bear Co.'s review of Kingfisher's report?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00652.mcq-concept.v1",
+      "id": "MCQ-ISC-00652.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what the carve-out method leaves inside the examination.\n\nThe idea: carving out a vendor removes the vendor's controls from the report, but not the service organization's responsibility for watching the vendor. Bear Co. depends on Kingfisher, so it needs its own controls that tell it whether Kingfisher is doing its part. Those monitoring controls are Bear Co.'s, and they are examined like any other Bear Co. control.\n\nThe rule:\n\n| Under the carve-out method | Treatment in the service organization's examination |\n|---|---|\n| The subservice organization's controls | Excluded, listed in the description as CSOCs, not tested |\n| The service organization's controls for monitoring the subservice organization | Part of the service organization's system, tested |\n\nA deviation is an instance in which a control did not operate as designed. The service auditor investigates the nature and cause of every deviation and reports it, with the number of items tested and the number and nature of the deviations.\n\nApplied to Bear Co.: its description promises a three-step control: review Kingfisher's report, evaluate each exception, and follow up on those that affect Bear Co. The vendor manager did the first step and skipped the other two for the two physical access exceptions. That is a deviation in Bear Co.'s monitoring control. The service auditor reports it in Bear Co.'s results, investigates its cause, and considers whether the related criterion, such as CC9.2 on vendor risk, was still met. See [Inclusive and Carve-Out Methods](/isc/soc-engagements/planning-and-performing-soc-engagements#inclusive-and-carve-out-methods).",
+      "text": "Carving out a vendor removes its controls from the report, not the service organization's duty to watch it.\n\n| Under the carve-out method | Treatment in the service organization's examination |\n|---|---|\n| The subservice organization's controls | Excluded, listed in the description as CSOCs, not tested |\n| The service organization's controls for monitoring the subservice organization | Part of the service organization's system, tested |\n\nBear Co. described three steps: review the report, evaluate each exception, and follow up on those that affect it. A sign-off shows only the first. The missed steps are a deviation, which the service auditor investigates and reports. It also considers whether criteria such as CC9.2 on vendor risk were met. See [Inclusive and Carve-Out Methods](/isc/soc-engagements/planning-and-performing-soc-engagements#inclusive-and-carve-out-methods).",
       "followups": [
         "What must a carve-out description say about Kingfisher?",
         "Why do large cloud hosts rarely accept the inclusive method?",
         "How do Bear Co.'s users get assurance about Kingfisher's controls?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00652.mcq-explain-choices": 1,
-    "MCQ-ISC-00652.mcq-concept": 1,
+    "MCQ-ISC-00652.mcq-explain-choices": 2,
+    "MCQ-ISC-00652.mcq-concept": 2,
     "MCQ-ISC-00652.mcq-remember": 1
   }
 }

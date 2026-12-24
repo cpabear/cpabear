@@ -3,28 +3,28 @@
   "hash": "d0f3eccbf2aa",
   "answers": [
     {
-      "id": "MCQ-FAR-01394.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-01394.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $380,000. Net assets with donor restrictions hold only what donors have restricted; amounts Bruin owes are liabilities, however they arrived.\n\n**$380,000.** This is the answer: $40,000 for the unspent literacy gift, $90,000 for the reading center pledge, and $250,000 for the permanent endowment. Each is a gift a donor has limited by purpose, time, or perpetuity.\n\n**$410,000.** This keeps the $30,000 of dues. Dues paid for benefits worth about what members pay are an exchange, and when paid in advance they are a contract liability under ASC 606. No donor has restricted anything; Bruin owes its members a year of benefits.\n\n**$440,000.** This keeps the $60,000 grant advance. The grant has a barrier, opening a second center by June 30, Year 2, and a right of return, so it is conditional. Conditional is not the same as restricted: cash received before the barrier is overcome is a refundable advance, a liability.\n\n**$470,000.** This accepts the draft total, which includes both liabilities. On a simulation, this is the kind of discrepancy the task wants you to find: the restriction note must add to net assets with donor restrictions on the face, and neither may include amounts Bruin owes.\n\n| Item | Amount | Belongs in |\n|---|---:|---|\n| Literacy gift | $40,000 | Net assets with donor restrictions |\n| Reading center pledge, net | 90,000 | Net assets with donor restrictions |\n| Permanent endowment | 250,000 | Net assets with donor restrictions |\n| Grant advance | 60,000 | Liabilities: refundable advance |\n| Dues for Year 2 | 30,000 | Liabilities: dues received in advance |",
+      "text": "The answer is $380,000. Net assets with donor restrictions hold only what donors have restricted. Amounts Bruin owes are liabilities.\n\n**$380,000.** This is the answer: $40,000 literacy gift + $90,000 reading center pledge + $250,000 permanent endowment.\n\n**$410,000.** This keeps the $30,000 of dues. Dues paid ahead for benefits of equal value are a liability, not a donor restriction.\n\n**$440,000.** This keeps the $60,000 grant advance. It is conditional and refundable, so it is a liability.\n\n**$470,000.** This accepts the draft total, which includes both the grant advance and the dues. Both are liabilities.",
       "followups": [
         "What would Bruin's corrected liabilities include?",
         "When does the grant advance become revenue?",
         "How must the restriction note tie to the statement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-01394.mcq-concept.v1",
+      "id": "MCQ-FAR-01394.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests two of the chapter's common traps: treating a conditional advance or prepaid dues as donor-restricted.\n\nThe idea: a restriction is a donor's limit on how or when a gift may be used. It describes resources the NFP has. A liability describes something the NFP owes. Money that may have to be returned, or that pays for benefits not yet delivered, is owed, not restricted.\n\nThe rules:\n\n- **Conditional is not the same as restricted.** A condition needs a barrier plus a right of return or release. Cash received before the barrier is overcome is a refundable advance, a liability. A restriction changes the class of net assets, not the timing of revenue.\n- **Dues paid in advance are a liability, not a restriction.** Exchange revenue received before it is earned is a contract liability under ASC 606.\n- **Make everything tie.** The restriction detail in the notes must add to net assets with donor restrictions on the face.\n\nApplied to Bruin: the literacy gift, the reading center pledge, and the endowment are donor restrictions, $380,000 in all. The $60,000 grant advance waits on a barrier and must be returned if Bruin fails, so it is a refundable advance. The $30,000 of dues pays for Year 2 benefits, so it is dues received in advance. The draft's $470,000 overstates net assets with donor restrictions by $90,000, and liabilities are understated by the same amount.\n\nSee [Checks and Common Traps](/far/specialized-reporting/nfp-statement-of-financial-position#checks-and-common-traps).",
+      "text": "A **restriction** is a donor's limit on how or when the NFP may use a gift it has. A **liability** is something the NFP owes.\n\n- Cash under a conditional promise (a barrier plus a right of return or release) is a refundable advance until the barrier is overcome.\n- Exchange dues paid ahead are a contract liability.\n- The restriction detail in the notes must add to net assets with donor restrictions on the face.\n\nSo the draft's grant advance and dues come out. Always test each line before trusting a total. See [Checks and Common Traps](/far/specialized-reporting/nfp-statement-of-financial-position#checks-and-common-traps).",
       "followups": [
         "Does fixing the draft change Bruin's total net assets?",
         "What other traps does the chapter list?",
         "How does Grizzly's restriction note add up?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-01394.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01394.mcq-explain-choices": 1,
-    "MCQ-FAR-01394.mcq-concept": 1,
+    "MCQ-FAR-01394.mcq-explain-choices": 2,
+    "MCQ-FAR-01394.mcq-concept": 2,
     "MCQ-FAR-01394.mcq-steps": 1
   }
 }

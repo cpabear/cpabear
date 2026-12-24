@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-01011.mcq-concept.v1",
+      "id": "MCQ-AUD-01011.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests who receives the auditor's written communications in an audit of ICFR, and the one case that skips the audit committee.\n\nThe idea is that each finding goes to the people in a position to act on it, and a finding never goes only to the people it criticizes. AS 2201 requires these written communications:\n\n| Finding | Communicated in writing to |\n|---|---|\n| Material weaknesses | Management and the audit committee, before the ICFR report is issued |\n| Significant deficiencies | The audit committee |\n| All deficiencies, of any severity | Management, telling the audit committee that it has done so |\n| Ineffective oversight by the audit committee | The board of directors |\n\nThe last row is the one this question tests. The audit committee normally sits at the top of the auditor's chain of communication, because it oversees management and financial reporting. When the auditor concludes that the committee's own oversight of Polar's external financial reporting and ICFR is ineffective, the conclusion moves up one level, to the board, which oversees the committee. The same conclusion is also an indicator of a material weakness.\n\nSo the auditor communicates its conclusion about Polar's audit committee in writing to the board of directors. See [Communicating Deficiencies](/aud/completing-the-audit-and-reporting/reporting-on-internal-control#communicating-deficiencies).",
+      "text": "Each finding goes to those who can act on it, and never only to those it criticizes. Under AS 2201, the written communications are:\n\n| Finding | Communicated in writing to |\n|---|---|\n| Material weaknesses | Management and the audit committee, before the ICFR report is issued |\n| Significant deficiencies | The audit committee |\n| All deficiencies, of any severity | Management, telling the audit committee that it has done so |\n| Ineffective oversight by the audit committee | The board of directors |\n\nThe last row decides this question. The audit committee normally sits at the top of the chain, but when its own oversight is ineffective, the conclusion goes to the board, which oversees it. This is also an indicator of a material weakness.\n\nSee [Communicating Deficiencies](/aud/completing-the-audit-and-reporting/reporting-on-internal-control#communicating-deficiencies).",
       "followups": [
         "Why must material weaknesses be communicated before the report?",
         "Can the auditor communicate significant deficiencies orally?",
         "What are the other indicators of a material weakness?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-01011.mcq-explain-choices": 1,
-    "MCQ-AUD-01011.mcq-concept": 1,
+    "MCQ-AUD-01011.mcq-concept": 2,
     "MCQ-AUD-01011.mcq-remember": 1
   }
 }

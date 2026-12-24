@@ -15,33 +15,33 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00278.mcq-concept.v2",
+      "id": "MCQ-TCP-00278.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests the consolidated netting of capital and §1231 items.\n\nThe idea: these items have limits that only make sense on a net figure, so the group nets them across all members before applying any limit. One member's capital loss offsets another's capital gain, and the character of §1231 results is decided on the group's total.\n\nThe rules:\n\n1. **§1231 first.** All members' §1231 gains and losses are netted. A net gain is treated as long-term capital gain; a net loss is ordinary.\n2. **Capital next.** All members' capital gains and losses, plus any net §1231 gain, are netted. A consolidated net capital loss cannot offset ordinary income; it carries back 3 years and forward 5 as short-term.\n\n| Item | Member | How it nets | Effect on CTI |\n|---|---|---|---:|\n| Ordinary income | All | | $600,000 |\n| §1231 loss on equipment | Kodiak Realty | Net §1231 loss, ordinary | (15,000) |\n| Long-term capital gain | Cub Supply | Capital: $10,000 - $30,000 = a $20,000 net loss | 0 |\n| Long-term capital loss | Bear Co. | Same netting | 0 |\n| CTI | | | $585,000 |\n\nBecause the §1231 net is a loss, it does not join the capital netting; it reduces ordinary income. The capital net is a loss, so it adds nothing to CTI and is carried to other years. See [Items Computed for the Group as a Whole](/tcp/entity-tax-compliance/consolidated-returns#items-computed-for-the-group-as-a-whole).",
+      "text": "The group nets these items across all members before applying any limit, in this order:\n\n1. **§1231:** net all gains and losses. A net gain becomes long-term capital gain; a net loss is ordinary.\n2. **Capital:** net all capital gains and losses, plus any net §1231 gain. A consolidated net capital loss cannot offset ordinary income. It carries back 3 years and forward 5 as short-term.\n\nHere the $15,000 §1231 loss reduces ordinary income. The capital items net to a $20,000 loss, which adds nothing. See [Items Computed for the Group as a Whole](/tcp/entity-tax-compliance/consolidated-returns#items-computed-for-the-group-as-a-whole).",
       "followups": [
         "What is the 5-year lookback for net §1231 gains?",
         "Does the DRD also wait for the group computation?",
         "What if Bear Co.'s capital loss were only $5,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00278.mcq-steps.v2",
+      "id": "MCQ-TCP-00278.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Start with ordinary income.** $400,000 + $200,000 + $0 = $600,000.\n2. **Net the §1231 items across the group.** Only Kodiak Realty's $15,000 loss. A net §1231 loss is ordinary.\n3. **Net the capital items across the group.** $10,000 - $30,000 = a $20,000 consolidated net capital loss. No net §1231 gain joins it, since the §1231 net was a loss.\n4. **Apply the capital loss limit.** A net capital loss cannot reduce ordinary income, so it adds nothing to CTI. It carries back 3 years, then forward 5.\n5. **Compute CTI.** $600,000 - $15,000 = $585,000.\n\nThe answer is $585,000.\n\nOn the exam, net §1231 items before capital items, because the §1231 result decides where it goes. A net §1231 gain joins the capital netting; a net §1231 loss goes straight against ordinary income.",
+      "text": "1. **Ordinary income.** $400,000 + $200,000 = $600,000.\n2. **§1231.** Only the $15,000 loss, so it is ordinary.\n3. **Capital.** $10,000 - $30,000 = a $20,000 net loss.\n4. **Limit.** That loss cannot offset ordinary income.\n5. **CTI.** $600,000 - $15,000 = $585,000.\n\nThe answer is $585,000.",
       "followups": [
         "How is CTI taxed once it is computed?",
         "Are the capital items left out of separate taxable income?",
         "Is the carried capital loss long-term or short-term?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-TCP-00278.mcq-explain-choices": 2,
-    "MCQ-TCP-00278.mcq-concept": 2,
-    "MCQ-TCP-00278.mcq-steps": 2
+    "MCQ-TCP-00278.mcq-concept": 3,
+    "MCQ-TCP-00278.mcq-steps": 3
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00091.mcq-concept.v1",
+      "id": "MCQ-TCP-00091.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the excise tax for a missed RMD and how correcting the shortfall reduces it.\n\nThe idea: the law wants the required amount out of the IRA each year, so a shortfall draws a penalty tax, but the penalty is cut when the client fixes the mistake promptly.\n\n| Situation | Excise tax on the shortfall |\n|---|---:|\n| Shortfall not corrected in time | 25% |\n| Missed amount taken and Form 5329 filed within the correction window | 10% |\n| IRS waives it for a reasonable error being corrected, on the client's request | 0% |\n\nThe correction window generally ends with the second year after the year of the shortfall, or earlier if the IRS assesses the tax or mails a deficiency notice first.\n\nLeslie's 2026 RMD was $30,000 and $18,000 came out, so the shortfall is $12,000. Leslie withdrew it in March 2027 and filed Form 5329 with the 2026 return, well inside a window that runs to the end of 2028, with no IRS notice. Leslie did not ask for a waiver, so the 10% rate applies: 10% × $12,000 = $1,200. The $12,000 itself is 2027 income, because that is when Leslie received it. See [Required Minimum Distributions](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#required-minimum-distributions).",
+      "text": "A missed RMD draws an excise tax on the shortfall:\n\n| Situation | Rate |\n|---|---|\n| Not corrected in time | 25% |\n| Missed amount taken and Form 5329 filed in the correction window | 10% |\n| IRS waives it for reasonable error, on request | 0% |\n\nThe window generally ends with the second year after the shortfall year, or earlier if the IRS assesses the tax or mails a deficiency notice. Leslie is well inside it. The $12,000 is 2027 income.\n\nSee [Required Minimum Distributions](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#required-minimum-distributions).",
       "followups": [
         "Why can't an RMD be rolled over?",
         "Do the first dollars out each year count toward the RMD?",
         "What if Leslie found the error in 2029?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00091.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00091.mcq-explain-choices": 1,
-    "MCQ-TCP-00091.mcq-concept": 1,
+    "MCQ-TCP-00091.mcq-concept": 2,
     "MCQ-TCP-00091.mcq-steps": 1
   }
 }

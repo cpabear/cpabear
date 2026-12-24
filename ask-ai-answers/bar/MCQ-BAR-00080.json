@@ -3,28 +3,28 @@
   "hash": "2795be640979",
   "answers": [
     {
-      "id": "MCQ-BAR-00080.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00080.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $235. Job 52 costs $3,000 of materials, $2,700 of labor, and $1,350 of overhead applied at Sun Bear's machine hour rate, or $7,050 for 30 cases.\n\n**$190.** This leaves out overhead: ($3,000 + $2,700) ÷ 30 = $190. Every job carries its share of overhead through the predetermined rate, even though overhead cannot be traced to it.\n\n**$235.** This is the answer. The rate is $720,000 ÷ 48,000 machine hours = $15. The job's 90 machine hours carry 90 × $15 = $1,350 of overhead, and labor is 150 hours × $18 = $2,700. Total cost is $3,000 + $2,700 + $1,350 = $7,050, and $7,050 ÷ 30 = $235.\n\n**$265.** This uses the right $15 rate but multiplies it by the job's 150 direct labor hours: 150 × $15 = $2,250 of overhead, and ($3,000 + $2,700 + $2,250) ÷ 30 = $265. A rate is applied to the base it was built on, machine hours.\n\n**$310.** This builds the rate on direct labor hours, $720,000 ÷ 30,000 = $24, and applies 150 × $24 = $3,600: ($3,000 + $2,700 + $3,600) ÷ 30 = $310. Sun Bear's allocation base is machine hours.\n\nThe $750,000 of actual overhead is there to distract. Under normal costing, the job cost sheet carries applied overhead; the gap between actual and applied overhead is dealt with at year-end.",
+      "text": "The answer is $235. Job 52's cost is materials, labor, and applied overhead, divided by 30 cases.\n\n**$190.** This leaves out overhead. Labor is 150 hours × $18 = $2,700, so it is just ($3,000 + $2,700) ÷ 30.\n\n**$235.** This is the answer. The rate is $720,000 ÷ 48,000 = $15 a machine hour, so overhead is 90 × $15 = $1,350. Then ($3,000 + $2,700 + $1,350) ÷ 30 = $235.\n\n**$265.** This applies the $15 machine hour rate to the 150 labor hours. A rate must be applied to the base it was built on.\n\n**$310.** This builds a $24 rate on labor hours, $720,000 ÷ 30,000. Sun Bear applies overhead on machine hours.",
       "followups": [
         "When would a company use machine hours as its base?",
         "Why does the job cost sheet ignore actual overhead?",
         "How would a direct labor cost base change the rate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00080.mcq-concept.v1",
+      "id": "MCQ-BAR-00080.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a job cost sheet is built under normal costing: actual direct costs plus overhead applied at a predetermined rate.\n\nThe cost of a job has three parts. Direct materials and direct labor are traced to the job from requisitions and time records. Overhead cannot be traced, so it is applied:\n\n- The **predetermined rate** is estimated overhead ÷ the estimated allocation base, set at the start of the year.\n- **Applied overhead** is that rate × the job's actual use of the same base.\n\nThe second point is where this question sets its trap. Sun Bear builds its rate on machine hours, so the rate must be applied to the job's machine hours, not its labor hours. A machine hour rate times labor hours, or a rate built on the wrong base, gives a number with no meaning.\n\n| Cost | Computation | Amount |\n|---|---|---:|\n| Direct materials | Given | $3,000 |\n| Direct labor | 150 hours × $18 | $2,700 |\n| Overhead applied | 90 machine hours × ($720,000 ÷ 48,000) | $1,350 |\n| **Total job cost** | | **$7,050** |\n| **Cost per case** | $7,050 ÷ 30 | **$235** |\n\nActual overhead of $750,000 does not touch the cost sheet. The overhead on a job is an estimate, the rate times the job's hours, and the difference from actual overhead is closed at year-end. See [The Job Cost Sheet](/bar/business-analysis-historical/costing-methods#the-job-cost-sheet).",
+      "text": "Under normal costing, a job's cost is actual direct materials, actual direct labor, and applied overhead.\n\n- **Predetermined rate** = estimated overhead ÷ estimated allocation base.\n- **Applied overhead** = rate × the job's actual use of the **same** base.\n\nSun Bear's base is machine hours, so the rate is applied to the job's 90 machine hours, not its 150 labor hours. Actual overhead of $750,000 does not go on the job cost sheet.\n\nSee [The Job Cost Sheet](/bar/business-analysis-historical/costing-methods#the-job-cost-sheet).",
       "followups": [
         "What is the cost per case used for?",
         "How is the job cost sheet tied to Work in Process?",
         "What if Sun Bear applied overhead on labor cost instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00080.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-00080.mcq-explain-choices": 1,
-    "MCQ-BAR-00080.mcq-concept": 1,
+    "MCQ-BAR-00080.mcq-explain-choices": 2,
+    "MCQ-BAR-00080.mcq-concept": 2,
     "MCQ-BAR-00080.mcq-steps": 1
   }
 }

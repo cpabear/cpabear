@@ -3,33 +3,33 @@
   "hash": "b21469124dc8",
   "answers": [
     {
-      "id": "MCQ-ISC-00706.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00706.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to assess the deviations' effect on Bear Co. and follow up on them. Reviewing a subservice organization's SOC report counts as monitoring only if the review does something with what it finds.\n\n**Assess the deviations' effect on Bear Co. and follow up on them.** This is the answer. A review that counts as monitoring reads the opinion and the deviations, evaluates how each deviation affects the service organization, and follows up. Here Bear Co. might ask Kingfisher how it corrected its quarterly access reviews and check its own controls over which Bear Co. staff may enter the data center. Done and documented, that is a control the service auditor can test.\n\n**File the report, since Kingfisher's controls are carved out of scope.** Carving Kingfisher out keeps its controls out of the service auditor's tests, not out of Bear Co.'s monitoring. Obtaining and filing a report is not a control, because it tells Bear Co. nothing about whether Kingfisher's controls work.\n\n**Add the deviations to the service auditor's results of tests.** The results of tests describe the service auditor's tests of Bear Co.'s controls, and they are the service auditor's, not Bear Co.'s. Kingfisher's controls are carved out and are not tested in Bear Co.'s examination.\n\n**Remove the CSOC for physical access from Bear Co.'s description.** A CSOC states what Bear Co. assumes Kingfisher does. Deviations in Kingfisher's report do not remove the assumption; Bear Co.'s system still depends on Kingfisher restricting physical access. The deviations are what Bear Co.'s monitoring must evaluate.",
+      "text": "The answer is to assess the deviations' effect on Bear Co. and follow up on them. Reading a vendor's SOC report is monitoring only if Bear Co. acts on what it finds.\n\n**Assess the deviations' effect on Bear Co. and follow up on them.** This is the answer. For example, Bear Co. might ask Kingfisher how it fixed its access reviews and check its own list of staff allowed into the data center.\n\n**File the report, since Kingfisher's controls are carved out of scope.** Carve-out removes Kingfisher's controls from the examination's tests, not from Bear Co.'s monitoring. Filing tells Bear Co. nothing.\n\n**Add the deviations to the service auditor's results of tests.** Those results describe the service auditor's tests of Bear Co.'s controls, not Kingfisher's.\n\n**Remove the CSOC for physical access from Bear Co.'s description.** Bear Co. still relies on Kingfisher to restrict access.",
       "followups": [
         "What else should Bear Co.'s review of the report check?",
         "What if Kingfisher's report covered only six months?",
         "What makes Bear Co.'s review a control the auditor can test?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00706.mcq-concept.v1",
+      "id": "MCQ-ISC-00706.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what makes the review of a subservice organization's SOC report a real monitoring control.\n\nThe idea: under the carve-out method, the service auditor does not test Kingfisher's controls. Bear Co.'s monitoring of Kingfisher is often the only control over Kingfisher's work that the service auditor tests. So the monitoring has to be real: it has to tell Bear Co. whether Kingfisher's controls work, and lead to action when they do not.\n\nThe rule: obtaining a vendor's SOC report is not a control. A review that counts:\n\n1. checks that the report covers the services the service organization uses and enough of its period,\n2. reads the opinion and any deviations,\n3. evaluates how the deviations affect the service organization and follows up on them, and\n4. confirms that the service organization performs the CUECs the vendor's report lists.\n\nThe chapter's Bear Co. example describes such a review: within 30 days of receiving Kingfisher's SOC 2® Type 2 report, the IT director reads it, confirms it covers the data center hosting Bear Co.'s servers, evaluates each deviation for its effect on Bear Co., confirms Bear Co. performs the CUECs the report lists, and records the review in a memo the chief information officer approves.\n\nThis year's report shows deviations in Kingfisher's quarterly reviews of who may enter its data centers. The third step applies directly: Bear Co. should assess their effect on Bear Co. and follow up on them. See [Monitoring a Subservice Organization](/isc/soc-engagements/the-system-description#monitoring-a-subservice-organization).",
+      "text": "Under carve-out, Bear Co.'s monitoring is often the only control over Kingfisher's work that gets tested, so it must be real. Just obtaining a SOC report is not a control.\n\nA review that counts:\n\n1. checks that the report covers the services used and enough of the period,\n2. reads the opinion and deviations,\n3. evaluates each deviation's effect and follows up, and\n4. confirms the organization performs the CUECs the report lists.\n\nThis year's report shows deviations in the access review, so step 3 applies.\n\nSee [Monitoring a Subservice Organization](/isc/soc-engagements/the-system-description#monitoring-a-subservice-organization).",
       "followups": [
         "What monitoring works when a vendor has no SOC report?",
         "Why is a contract clause not a monitoring control?",
         "What is a CSOC, and where is it presented?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00706.mcq-explain-choices": 1,
-    "MCQ-ISC-00706.mcq-concept": 1,
+    "MCQ-ISC-00706.mcq-explain-choices": 2,
+    "MCQ-ISC-00706.mcq-concept": 2,
     "MCQ-ISC-00706.mcq-remember": 1
   }
 }

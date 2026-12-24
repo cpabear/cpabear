@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00337.mcq-concept.v1",
+      "id": "MCQ-TCP-00337.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the difference between AAA and stock basis, and why it matters when an S corporation has AE&P.\n\nAAA looks like stock basis, but it measures something narrower: roughly, the taxable income the shareholders have already been taxed on and not yet taken out. It is a corporate account, reported on Schedule M-2 of Form 1120-S, while stock basis belongs to the shareholder. Three items move one but not the other:\n\n| Item | Stock basis | AAA |\n|---|---|---|\n| Tax-exempt income and related expenses | Increase or decrease | No effect (tracked in OAA) |\n| Contributions of money or property | Increase | No effect |\n| Losses | Stop at zero | Can go below zero |\n\nBecause distributions come out of AAA, then AE&P, then basis, the dividend layer begins where AAA ends. For Panda:\n\n- AAA: $20,000 + $40,000 = $60,000. The $6,000 of tax-exempt interest stays out.\n- Stock basis: $50,000 + $40,000 + $6,000 = $96,000.\n- Distribution: $60,000 from AAA, tax-free, then $15,000 from AE&P as a dividend.\n- Ending basis: $96,000 - $60,000 = $36,000, since the dividend does not reduce it.\n\nThe answer is $15,000; $36,000. The tax-exempt interest is still in Dana's basis and in OAA, and it can come out tax-free only after AE&P is gone. See [What AAA Leaves Out](/tcp/entity-tax-compliance/s-corporations#what-aaa-leaves-out).",
+      "text": "AAA is narrower than stock basis. It tracks, roughly, taxable income already taxed to shareholders and not distributed. Stock basis includes everything the shareholder has invested or been taxed on.\n\nTax-exempt income raises basis but not AAA (it goes to the other adjustments account). Contributions raise basis only. Losses can push AAA below zero but not basis. Distributions come from AAA, then AE&P, then basis.\n\nSo the $6,000 of interest raises basis only. The dividend is what exceeds AAA.\n\nSee [What AAA Leaves Out](/tcp/entity-tax-compliance/s-corporations#what-aaa-leaves-out).",
       "followups": [
         "What is the other adjustments account used for?",
         "Would a cash contribution by Dana increase AAA?",
         "What does a reviewer check on Schedule M-2?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00337.mcq-steps.v1",
+      "id": "MCQ-TCP-00337.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Update AAA for taxable income only.** $20,000 + $40,000 = $60,000. The $6,000 of tax-exempt interest goes to OAA, not AAA.\n2. **Update stock basis for all income.** $50,000 + $40,000 + $6,000 = $96,000.\n3. **Take the first layer from AAA.** $60,000 of the $75,000 is tax-free and reduces basis to $96,000 - $60,000 = $36,000.\n4. **Take the next layer from AE&P.** $75,000 - $60,000 = $15,000, well within Panda's $30,000 of AE&P, is a dividend. It does not reduce basis.\n5. **Check for anything left.** Nothing remains to come out of basis, and Panda has $30,000 - $15,000 = $15,000 of AE&P left.\n6. **Answer in the order asked.** Dividend, then ending basis: $15,000; $36,000.\n\nWhen a question gives tax-exempt income and AE&P together, keep two running balances, AAA and basis, side by side. The tax-exempt item goes into only one of them.",
+      "text": "1. **Update AAA for taxable income.** $20,000 + $40,000 = $60,000.\n2. **Update basis for all income.** $50,000 + $40,000 + $6,000 = $96,000.\n3. **Take AAA.** $60,000 is tax-free, leaving basis at $36,000.\n4. **Take AE&P.** The other $75,000 - $60,000 = $15,000 is a dividend, which does not reduce basis.\n\nThe answer is **$15,000; $36,000**.",
       "followups": [
         "What if the distribution had been $100,000?",
         "What is Panda's AAA at year-end?",
         "How would a $10,000 contribution by Dana change this?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-TCP-00337.mcq-explain-choices": 1,
-    "MCQ-TCP-00337.mcq-concept": 1,
-    "MCQ-TCP-00337.mcq-steps": 1
+    "MCQ-TCP-00337.mcq-concept": 2,
+    "MCQ-TCP-00337.mcq-steps": 2
   }
 }

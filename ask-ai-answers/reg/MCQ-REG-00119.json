@@ -3,33 +3,33 @@
   "hash": "1dccf003ce83",
   "answers": [
     {
-      "id": "MCQ-REG-00119.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00119.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the agreement to sell a used delivery van to a 17-year-old. The choices test the labels courts use for a contract's legal effect, and only one describes a contract that a party may choose to cancel.\n\n**An oral agreement to buy land for $90,000.** This contract is valid but unenforceable. A contract for land falls within the Statute of Frauds, so a court will not enforce it without a writing signed by the party against whom enforcement is sought. Unenforceable is a different label from voidable: the contract is valid, and the problem is proof in court, not a party's option to cancel.\n\n**An agreement with a competitor to fix prices.** This is void, not voidable. Price fixing is illegal, and a contract with an illegal purpose has no legal effect at all. There is nothing for either party to cancel, enforce, or ratify.\n\n**An agreement to sell a used delivery van to a 17-year-old.** This is the answer. A minor may disaffirm most contracts, so the contract is valid but voidable at the minor's option. Grizzly, the adult party, is bound unless the minor chooses to cancel.\n\n**A written agreement for services that both parties have fully performed.** This label describes how far performance has gone, not the contract's legal effect: it is an executed contract. Being written and fully performed gives neither party a right to cancel it.\n\nThe $90,000 price does not matter. Any contract to sell land falls within the Statute of Frauds, whatever the amount.",
+      "text": "The answer is the agreement to sell a used delivery van to a 17-year-old. A minor may disaffirm it, so it is voidable.\n\n**An oral agreement to buy land for $90,000.** This is unenforceable, not voidable. The Statute of Frauds requires a signed writing for land, so the problem is proof in court, not a right to cancel.\n\n**An agreement with a competitor to fix prices.** This is void. It is illegal, so there is nothing to cancel or ratify.\n\n**An agreement to sell a used delivery van to a 17-year-old.** This is the answer. Grizzly, the adult, is bound unless the minor chooses to cancel.\n\n**A written agreement for services that both parties have fully performed.** This is an executed contract, which describes performance. It gives no one a right to cancel.",
       "followups": [
         "What makes an agreement void rather than voidable?",
         "How long does a minor have to disaffirm?",
         "Which defenses make a contract voidable?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00119.mcq-concept.v1",
+      "id": "MCQ-REG-00119.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how courts label a contract by its legal effect. A valid contract is fully enforceable, and three other labels describe contracts that fall short in different ways:\n\n| Label | What it means | Example from the choices |\n|---|---|---|\n| Void | No legal effect at all; there was never a contract | Fixing prices with a competitor |\n| Voidable | Valid, but one party may choose to cancel it | Selling a van to a 17-year-old |\n| Unenforceable | Valid, but a court will not enforce it | An oral contract for land |\n\nA second set of labels describes how far performance has gone. An executory contract still has performance owed by at least one party; an executed contract has been fully performed by both. The services contract in the last choice is executed, which says nothing about a right to cancel.\n\nThe mark of a voidable contract is that it works unless the protected party decides otherwise. A minor may disaffirm most contracts until shortly after reaching the age of majority, while the adult on the other side stays bound. Contracts induced by fraud, duress, or undue influence work the same way: the wronged party chooses. So Grizzly's sale to the 17-year-old is the voidable one. See [Types of Contracts](/reg/business-law/contracts#types-of-contracts).",
+      "text": "A valid contract is fully enforceable. Three labels describe contracts that fall short:\n\n| Label | What it means | Example from the choices |\n|---|---|---|\n| Void | No legal effect at all; there was never a contract | Fixing prices with a competitor |\n| Voidable | Valid, but one party may choose to cancel it | Selling a van to a 17-year-old |\n| Unenforceable | Valid, but a court will not enforce it | An oral contract for land |\n\n\"Executory\" and \"executed\" describe something else: whether performance is still owed.\n\nA voidable contract works unless the protected party decides to cancel. Examples are a minor's contract and one induced by fraud, duress, or undue influence. So the sale to the 17-year-old is voidable.\n\nSee [Types of Contracts](/reg/business-law/contracts#types-of-contracts).",
       "followups": [
         "Can Grizzly cancel the van sale on its own?",
         "Is a quasi-contract a real contract?",
         "How does a unilateral contract differ from a bilateral one?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00119.mcq-explain-choices": 1,
-    "MCQ-REG-00119.mcq-concept": 1,
+    "MCQ-REG-00119.mcq-explain-choices": 2,
+    "MCQ-REG-00119.mcq-concept": 2,
     "MCQ-REG-00119.mcq-remember": 1
   }
 }

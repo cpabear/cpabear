@@ -300,9 +300,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-reporting-on-internal-control.compensating-control-precision.card-example.v1",
+          "id": "aud-reporting-on-internal-control.compensating-control-precision.card-example.v2",
           "preset": "card-example",
-          "text": "At Polar Inc., a public company, the control that matches receiving reports to vendor invoices has stopped working. Materiality is $500,000. Two people do reviews that might make up for it:\n\n- The **president** looks at total purchases each quarter and asks about swings above $3,000,000. An error of $900,000 would not raise a question. Not precise enough.\n- The **purchasing manager** compares every invoice above $20,000 to a receiving report before the month closes. The invoices below that come to $150,000 a year in total. Errors that could be material would be caught.\n\nThe president's review does not reduce the deficiency's severity. The manager's can, once the auditor has tested it and found it effective.",
+          "text": "At public company Polar Inc., invoice matching has failed, and materiality is $500,000.\n\nThe president's quarterly review flags only swings above $3,000,000, so a $900,000 error passes. It does not compensate. A purchasing manager matching every invoice over $20,000 leaves only $150,000 a year unchecked. Once tested and found effective, that review can compensate.",
           "followups": [
             "Must the auditor test a compensating control?",
             "What if the manager could change the invoices too?",
@@ -326,7 +326,7 @@
       ],
       "versions": {
         "aud-reporting-on-internal-control.compensating-control-precision.card-plain": 1,
-        "aud-reporting-on-internal-control.compensating-control-precision.card-example": 1,
+        "aud-reporting-on-internal-control.compensating-control-precision.card-example": 2,
         "aud-reporting-on-internal-control.compensating-control-precision.card-matters": 1
       }
     },
@@ -347,9 +347,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-reporting-on-internal-control.who-hears-about-deficiencies.card-example.v1",
+          "id": "aud-reporting-on-internal-control.who-hears-about-deficiencies.card-example.v2",
           "preset": "card-example",
-          "text": "The auditor of Panda Industries, a public company, ends its integrated audit with six deficiencies: one material weakness, over inventory pricing, one significant deficiency, over vendor changes, and four minor ones, such as unsigned time sheets.\n\n- **Management** gets all six in writing.\n- **The audit committee** gets the material weakness and the significant deficiency in writing, and is told that management received the full list.\n- **The public** learns only of the material weakness, through the adverse ICFR opinion.\n\nThe letter about the inventory weakness goes out before the ICFR report does. If the auditor only mentioned the vendor problem to the committee over the phone, it would not have met the requirement.",
+          "text": "Panda Industries' auditor finds one material weakness, one significant deficiency, and four minor ones.\n\nManagement gets all six in writing. The audit committee gets the first two in writing and is told management has the full list. The public learns only of the material weakness, through an adverse ICFR opinion. Material weaknesses are communicated before the ICFR report is issued.",
           "followups": [
             "What if management had already reported the weakness itself?",
             "Must the auditor go looking for the minor ones?",
@@ -373,7 +373,7 @@
       ],
       "versions": {
         "aud-reporting-on-internal-control.who-hears-about-deficiencies.card-plain": 1,
-        "aud-reporting-on-internal-control.who-hears-about-deficiencies.card-example": 1,
+        "aud-reporting-on-internal-control.who-hears-about-deficiencies.card-example": 2,
         "aud-reporting-on-internal-control.who-hears-about-deficiencies.card-matters": 1
       }
     },
@@ -629,9 +629,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-reporting-on-internal-control.management-report-elements.card-example.v1",
+          "id": "aud-reporting-on-internal-control.management-report-elements.card-example.v2",
           "preset": "card-example",
-          "text": "Panda Industries, a large accelerated filer, drafts this: \"Management is responsible for adequate internal control over financial reporting. We believe that our controls served us well during the year. Our auditors have issued an attestation report on them.\"\n\nThe first and last elements are there. Two are missing or wrong:\n\n- **No framework.** The reader cannot tell what the controls were measured against.\n- **No conclusion at year-end.** \"Served us well during the year\" is not a statement that ICFR was effective **as of December 31**.\n\nThe fix is one sentence: \"Based on the COSO 2013 framework, management concluded that ICFR was effective as of December 31.\" If Panda leaves the draft as it is, the auditor has to modify its own report.",
+          "text": "Panda Industries, a large accelerated filer, writes that management is responsible for ICFR, controls \"served us well,\" and auditors issued an attestation report.\n\nIt omits the framework and the year-end conclusion. It should say that, using COSO 2013, management concluded ICFR was effective as of December 31. Left unfixed, the auditor must modify its own report.",
           "followups": [
             "What if Panda had found a material weakness?",
             "Would a non-accelerated filer need all four?",
@@ -655,7 +655,7 @@
       ],
       "versions": {
         "aud-reporting-on-internal-control.management-report-elements.card-plain": 1,
-        "aud-reporting-on-internal-control.management-report-elements.card-example": 1,
+        "aud-reporting-on-internal-control.management-report-elements.card-example": 2,
         "aud-reporting-on-internal-control.management-report-elements.card-matters": 1
       }
     },

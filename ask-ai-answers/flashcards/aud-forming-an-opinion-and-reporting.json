@@ -300,9 +300,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-forming-an-opinion-and-reporting.component-vs-referred-to-auditor.card-example.v1",
+          "id": "aud-forming-an-opinion-and-reporting.component-vs-referred-to-auditor.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. is private and owns two companies that other firms audit.\n\n**Kodiak Co.** For the group audit, the group auditor tells the other firm which risks to test and what materiality to use, then reviews its files. That firm is a **component auditor**. The group report does not mention it.\n\n**Cub Co.** already has its own audit for its bank. The group auditor reads that firm's report, checks that the firm is independent and competent, and relies on the report without directing the work. That firm is a **referred-to auditor**. The group report says that other auditors audited Cub and that it represents 15% of the group's total assets and 12% of its revenue.",
+          "text": "Private Grizzly Inc. owns two companies that other firms audit.\n\nFor Kodiak Co., the group auditor directs the other firm's work and reviews its files. That firm is a component auditor and is not mentioned in the group report.\n\nFor Cub Co., the group auditor relies on another firm's separate report without directing it. That referred-to auditor is mentioned, with the portion of the group it audited.",
           "followups": [
             "What must be true before making reference to Cub's auditor?",
             "What if Cub's auditor were not independent?",
@@ -326,7 +326,7 @@
       ],
       "versions": {
         "aud-forming-an-opinion-and-reporting.component-vs-referred-to-auditor.card-plain": 1,
-        "aud-forming-an-opinion-and-reporting.component-vs-referred-to-auditor.card-example": 1,
+        "aud-forming-an-opinion-and-reporting.component-vs-referred-to-auditor.card-example": 2,
         "aud-forming-an-opinion-and-reporting.component-vs-referred-to-auditor.card-matters": 1
       }
     },

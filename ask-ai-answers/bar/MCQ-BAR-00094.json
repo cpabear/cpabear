@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00094.mcq-concept.v1",
+      "id": "MCQ-BAR-00094.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests transferred-in cost: how a later department in a process treats the cost of the units it receives from the department before it.\n\nWhen Mixing finishes a gallon of ice cream mix, the gallon moves to Freezing with its Mixing cost attached. That cost is debited to Freezing's Work in Process and becomes **transferred-in cost**. From Freezing's point of view, it is like a material added at the very start of the process: a gallon cannot enter Freezing without it. So in Freezing:\n\n- Every gallon in process has 100% of its transferred-in cost.\n- Conversion is counted by the share of Freezing's own work done.\n- Transferred-in cost and conversion are counted separately, like materials and conversion in the first department.\n\n| July 31 work in process, 5,000 gallons | Equivalent units | Cost per unit | Cost |\n|---|---:|---:|---:|\n| Transferred-in (100%) | 5,000 | $15.00 | $75,000 |\n| Conversion (60%) | 3,000 | 6.00 | 18,000 |\n| **Ending work in process** | | | **$93,000** |\n\nThe 60% describes Freezing's own work only. It says nothing about the mix, which arrived complete from Mixing. Equivalent units of transferred-in cost and of conversion are therefore 5,000 and 3,000. See [FIFO](/bar/business-analysis-historical/costing-methods#fifo).",
+      "text": "When units move to the next department, their cost moves with them. Here the gallons move from Mixing to Freezing. In that department, their cost is called **transferred-in cost**.\n\nIt acts like a material added at the very start:\n\n- Every unit in process has 100% of its transferred-in cost.\n- Conversion counts only the share of this department's work done.\n\nThe two are counted separately, under both weighted average and FIFO.\n\nSee [FIFO](/bar/business-analysis-historical/costing-methods#fifo).",
       "followups": [
         "Is transferred-in cost ever less than 100% complete?",
         "What happens to Freezing's cost when gallons are finished?",
         "Why is Mixing's cost treated like a material?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00094.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00094.mcq-explain-choices": 1,
-    "MCQ-BAR-00094.mcq-concept": 1,
+    "MCQ-BAR-00094.mcq-concept": 2,
     "MCQ-BAR-00094.mcq-steps": 1
   }
 }

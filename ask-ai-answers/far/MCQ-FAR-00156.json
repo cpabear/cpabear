@@ -3,33 +3,33 @@
   "hash": "1d29f5e35d83",
   "answers": [
     {
-      "id": "MCQ-FAR-00156.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00156.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Income taxes paid, broken down by federal, state, and foreign.\" Under the current requirements (ASU 2023-09), every entity, public or private, discloses income taxes paid in that detail.\n\n**Income taxes paid, broken down by federal, state, and foreign.** This is the answer. All entities disclose income taxes paid, net of refunds, by federal, state, and foreign taxes, and further by any individual jurisdiction that accounts for 5% or more of total income taxes paid. Kodiak also discloses pretax income from continuing operations split between domestic and foreign, and income tax expense split among federal, state, and foreign.\n\n**A tabular rate reconciliation in both percentages and dollars.** Only a public business entity presents the tabular reconciliation with its eight required categories. Kodiak, as a private company, describes its significant reconciling items qualitatively instead.\n\n**The possible change in unrecognized tax benefits over 12 months.** This was required under the old rules, but ASU 2023-09 removed it for all entities. A question that treats it as required is testing the old rules.\n\n**Temporary differences on subsidiaries with no deferred tax liability.** This disclosure, the cumulative temporary differences on investments in subsidiaries and joint ventures for which no deferred tax liability is recognized, was also removed by ASU 2023-09.\n\nThe pattern: the taxes paid breakdown applies to everyone, the rate table is for public business entities only, and two older disclosures are gone for everyone.",
+      "text": "The answer is \"Income taxes paid, broken down by federal, state, and foreign.\" Every entity must give this under the current income tax disclosure rules, whether public or private.\n\n**Income taxes paid, broken down by federal, state, and foreign.** This is the answer. The amounts are net of refunds, and any single jurisdiction with 5% or more of the total is also shown.\n\n**A tabular rate reconciliation in both percentages and dollars.** Only public business entities must present this table. Kodiak describes its significant reconciling items in words instead.\n\n**The possible change in unrecognized tax benefits over 12 months.** This disclosure used to be required, but it has been removed for all entities.\n\n**Temporary differences on subsidiaries with no deferred tax liability.** This older disclosure has also been removed for all entities, so Kodiak need not give it.",
       "followups": [
         "What does a qualitative rate reconciliation look like?",
         "What is the 5% rule in a public company's reconciliation?",
         "When did these disclosures become testable?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00156.mcq-concept.v1",
+      "id": "MCQ-FAR-00156.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests which income tax disclosures apply to an entity that is not a public business entity under ASU 2023-09.\n\nThe income tax note explains two things: why the effective tax rate differs from the statutory rate, and where the cash paid for taxes went. ASU 2023-09 expanded the note, but it split the requirements by type of entity.\n\n| Disclosure | Public business entity | Other entities |\n|---|---|---|\n| Income taxes paid, net of refunds, by federal, state, and foreign (and jurisdictions of 5% or more) | Required | Required |\n| Pretax income split between domestic and foreign | Required | Required |\n| Tax expense split among federal, state, and foreign | Required | Required |\n| Rate reconciliation | Table in percentages and dollars, eight categories | Qualitative description of significant items |\n| Range of possible changes in unrecognized tax benefits over 12 months | Removed | Removed |\n| Temporary differences on subsidiaries with no deferred tax liability | Removed | Removed |\n\nKodiak is private, so it falls in the right-hand column. It must disclose income taxes paid by federal, state, and foreign taxes, along with the domestic and foreign split of pretax income and the federal, state, and foreign split of tax expense. It does not present the rate table, and neither of the two older disclosures is required of anyone. So the taxes paid breakdown is the answer. See [Income Taxes (ASU 2023-09)](/far/financial-statement-presentation/notes-to-financial-statements#income-taxes-asu-2023-09).",
+      "text": "ASU 2023-09 sets income tax disclosures partly by type of entity:\n\n| Disclosure | Public business entity | Other entities |\n|---|---|---|\n| Income taxes paid by federal, state, and foreign | Required | Required |\n| Pretax income split, domestic and foreign | Required | Required |\n| Tax expense split, federal, state, and foreign | Required | Required |\n| Rate reconciliation | Table, eight categories | Qualitative description |\n\nTwo older disclosures are gone for everyone: the 12-month range for unrecognized tax benefits, and temporary differences on subsidiaries with no deferred tax liability.\n\nKodiak is private, so of the four choices only the taxes paid breakdown is required. See [Income Taxes (ASU 2023-09)](/far/financial-statement-presentation/notes-to-financial-statements#income-taxes-asu-2023-09).",
       "followups": [
         "What are the eight categories in the rate reconciliation?",
         "How does the 5% jurisdiction test work for taxes paid?",
         "What is the effective tax rate, exactly?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-00156.mcq-explain-choices": 1,
-    "MCQ-FAR-00156.mcq-concept": 1,
+    "MCQ-FAR-00156.mcq-explain-choices": 2,
+    "MCQ-FAR-00156.mcq-concept": 2,
     "MCQ-FAR-00156.mcq-remember": 1
   }
 }

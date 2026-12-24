@@ -3,16 +3,16 @@
   "hash": "dafaeca25aa7",
   "answers": [
     {
-      "id": "MCQ-TCP-00930.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00930.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $38,000. A corporate capital loss carries back 3 years, earliest year first, but a carryback cannot create or increase an NOL in the carryback year, so the loss used in 2023 is capped at that year's taxable income.\n\n**$20,000.** This carries $30,000 back to 2023, the whole of that year's net capital gain. But 2023 also had an $18,000 operating loss, so taxable income was only $12,000. Absorbing $30,000 would turn it into an $18,000 NOL, which the carryback rule does not allow. Only $12,000 is used there.\n\n**$35,000.** This also deducts $3,000 against 2026 ordinary income, as an individual could. A corporation's capital losses offset only capital gains, in the loss year and every year they reach, so the $250,000 of ordinary income absorbs none of the loss.\n\n**$38,000.** This is the answer. Polar uses $12,000 in 2023 and nothing in 2024 or 2025, which had no capital gains, and carries the remaining $50,000 - $12,000 = $38,000 forward.\n\n**$50,000.** This carries the whole loss forward, the treatment of a post-2017 NOL. A corporation's net capital loss carries back 3 years first, and 2023 is within that window.\n\nThe $38,000 reaches 2027 through 2031 as a short-term capital loss, whatever its character in 2026, and it can offset only capital gains in those years. The $12,000 carryback produces a refund of 21% × $12,000 = $2,520.",
+      "text": "The answer is $38,000. The loss carries back to 2023 first, but a carryback cannot create an NOL there. Only $12,000, 2023's taxable income, can be used.\n\n**$20,000.** This uses $30,000 against all of 2023's capital gain. An $18,000 operating loss left only $12,000 of taxable income, so $30,000 would create an NOL.\n\n**$35,000.** This also deducts $3,000 from 2026 ordinary income. Only individuals can do that. A corporation's capital losses offset only capital gains.\n\n**$38,000.** This is the answer. $12,000 is used in 2023, and 2024 and 2025 have no gains. So $50,000 - $12,000 = $38,000 carries forward.\n\n**$50,000.** This skips the carryback. A corporate capital loss must go back 3 years before it goes forward.",
       "followups": [
         "What if 2023 had no operating loss?",
         "How long can the $38,000 be carried forward?",
         "Does the carryforward keep its long-term character?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00930.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00930.mcq-explain-choices": 1,
+    "MCQ-TCP-00930.mcq-explain-choices": 2,
     "MCQ-TCP-00930.mcq-concept": 1,
     "MCQ-TCP-00930.mcq-steps": 1
   }

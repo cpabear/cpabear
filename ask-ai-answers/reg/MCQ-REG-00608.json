@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00608.mcq-concept.v1",
+      "id": "MCQ-REG-00608.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how basis comes out of a traditional IRA. Nondeductible contributions give the owner basis, tracked from year to year on Form 8606. Basis does not come out first. Every distribution is partly a tax-free return of basis and partly taxable, in the ratio of total basis to the combined value of all of the taxpayer's traditional, SEP, and SIMPLE IRAs, wherever they are held:\n\n$$\\text{Nontaxable part} = \\text{Distribution} \\times \\frac{\\text{Total basis}}{\\text{Year-end value of all IRAs} + \\text{Distributions during the year}}$$\n\nThe year's distributions are added back because they left the accounts before year-end.\n\nFor Tess, the denominator is $30,000 + $100,000 + $20,000 = $150,000. The pretax rollover IRA counts even though it is held elsewhere and has no basis of its own. So:\n\n- Ratio: $15,000 ÷ $150,000 = 10%\n- Nontaxable part: 10% × $20,000 = $2,000\n- Taxable part: $20,000 - $2,000 = $18,000\n\nThe chapter names two common review errors, and both lead somewhere wrong here: copying a box 2a amount that shows the whole distribution as taxable, as the draft did with its $20,000, and computing the ratio with only the account that paid the distribution, which gives $14,000. Roth IRAs follow a different rule, contributions first, which is why recovering all $15,000 of basis first is wrong for Tess. See [Nondeductible IRA Contributions and Form 8606](/reg/taxation-of-individuals/how-to-review-form-1040#nondeductible-ira-contributions-and-form-8606).",
+      "text": "Nondeductible contributions give a traditional IRA owner basis, tracked on Form 8606. Basis does not come out first. Each distribution is part tax-free basis and part taxable, pro rata across **all** of the taxpayer's traditional, SEP, and SIMPLE IRAs:\n\n$$\\text{Nontaxable part} = \\text{Distribution} \\times \\frac{\\text{Total basis}}{\\text{Year-end value of all IRAs} + \\text{Distributions during the year}}$$\n\nThe year's distributions are added back because they left before year-end.\n\nSo Tess's pretax rollover IRA counts, even though it is elsewhere and has no basis. Leaving it out gives the wrong ratio, and copying box 2a as fully taxable ignores basis. Roth IRAs, unlike these, return contributions first. See [Nondeductible IRA Contributions and Form 8606](/reg/taxation-of-individuals/how-to-review-form-1040#nondeductible-ira-contributions-and-form-8606).",
       "followups": [
         "What happens to Tess's remaining $13,000 of basis?",
         "Does the 10% additional tax apply to Tess?",
         "Would a SEP IRA also go into the ratio?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00608.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00608.mcq-explain-choices": 1,
-    "MCQ-REG-00608.mcq-concept": 1,
+    "MCQ-REG-00608.mcq-concept": 2,
     "MCQ-REG-00608.mcq-steps": 1
   }
 }

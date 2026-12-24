@@ -194,9 +194,9 @@
       "hash": "800e75a69415",
       "answers": [
         {
-          "id": "bar-working-capital-management.matching-principle-financing.card-plain.v1",
+          "id": "bar-working-capital-management.matching-principle-financing.card-plain.v2",
           "preset": "card-plain",
-          "text": "You would not buy a house with a loan due in 90 days, nor take out a 30-year loan for a bag of groceries. The loan should last about as long as the thing it pays for.\n\nA company does the same. A factory, and the stock it can never do without, will be needed for years, so long-term money pays for them. The extra stock for a busy season will be cash again in a few months, so a short loan fits: the goods sell, customers pay, and the loan is paid off out of that very cash.\n\nThat way, each debt comes due when the money to pay it is there.",
+          "text": "A loan should last about as long as what it pays for. A company uses long-term money for factories and the stock it always needs. Extra inventory for a busy season turns back into cash in months, so a short loan fits: it is repaid as goods sell and customers pay.",
           "followups": [
             "How does the conservative strategy differ?",
             "What are permanent current assets?",
@@ -231,7 +231,7 @@
         }
       ],
       "versions": {
-        "bar-working-capital-management.matching-principle-financing.card-plain": 1,
+        "bar-working-capital-management.matching-principle-financing.card-plain": 2,
         "bar-working-capital-management.matching-principle-financing.card-example": 1,
         "bar-working-capital-management.matching-principle-financing.card-matters": 1
       }
@@ -241,9 +241,9 @@
       "hash": "9a19d2b66d16",
       "answers": [
         {
-          "id": "bar-working-capital-management.rolled-over-notes-strategy.card-plain.v1",
+          "id": "bar-working-capital-management.rolled-over-notes-strategy.card-plain.v2",
           "preset": "card-plain",
-          "text": "A 90-day note says, \"I will have this money back soon.\" Permanent current assets say, \"This money is never coming back while we are open.\" Put the two together and the company is counting on being lent the money again, every 90 days, for as long as it is in business.\n\nThat is a bet, and betting is what makes the strategy aggressive. In normal times it pays, because short loans usually cost less.\n\nThe test is simple: is short-term debt paying for anything that will still be there at the slowest point of the year? If yes, it is aggressive. If it pays only for the seasonal peak, it is matching.",
+          "text": "Permanent current assets never turn into spare cash while the business runs. Financing them with 90-day notes means relying on new loans every 90 days, which is a bet, so it is aggressive. The test: does short-term debt fund anything still there at the slowest point of the year?",
           "followups": [
             "What if all seasonal needs are financed long term?",
             "What does \"rolling over\" a note mean?",
@@ -278,7 +278,7 @@
         }
       ],
       "versions": {
-        "bar-working-capital-management.rolled-over-notes-strategy.card-plain": 1,
+        "bar-working-capital-management.rolled-over-notes-strategy.card-plain": 2,
         "bar-working-capital-management.rolled-over-notes-strategy.card-example": 1,
         "bar-working-capital-management.rolled-over-notes-strategy.card-matters": 1
       }
@@ -335,9 +335,9 @@
       "hash": "9e657d4c894a",
       "answers": [
         {
-          "id": "bar-working-capital-management.refinancing-risk.card-plain.v1",
+          "id": "bar-working-capital-management.refinancing-risk.card-plain.v2",
           "preset": "card-plain",
-          "text": "Suppose you buy a car with a loan that comes due every three months, and each time you ask the bank to lend you the money again. It works until the day the bank says no. You cannot repay, because the money is in the car.\n\nRefinancing risk is that \"no\". The aggressive company runs it all the time, because its short loan has gone into things it cannot sell off without shrinking the business.\n\nA seasonal loan is different. It went into goods that were meant to be sold, and once they are, the money is back. The company does not need a second yes.",
+          "text": "If a car loan came due every three months, you would be stuck the day the bank said no, because the money is in the car. An aggressive company does this with assets it cannot sell without shrinking. A seasonal loan is repaid when the goods sell, so no renewal is needed.",
           "followups": [
             "How does interest rate risk differ from refinancing risk?",
             "What can a company do to lower this risk?",
@@ -372,7 +372,7 @@
         }
       ],
       "versions": {
-        "bar-working-capital-management.refinancing-risk.card-plain": 1,
+        "bar-working-capital-management.refinancing-risk.card-plain": 2,
         "bar-working-capital-management.refinancing-risk.card-example": 1,
         "bar-working-capital-management.refinancing-risk.card-matters": 1
       }
@@ -429,9 +429,9 @@
       "hash": "0a854b639560",
       "answers": [
         {
-          "id": "bar-working-capital-management.inverted-yield-curve.card-plain.v1",
+          "id": "bar-working-capital-management.inverted-yield-curve.card-plain.v2",
           "preset": "card-plain",
-          "text": "Lenders usually want extra pay for tying up their money longer, so a one-year loan tends to be cheaper than a ten-year loan. An aggressive company lives off that gap: it borrows short, again and again, and pockets the difference.\n\nOnce in a while the market flips, and short loans cost **more** than long ones. That is an inverted yield curve. The company is still renewing its loans every few months and still at the bank's mercy, and now it pays extra for the privilege.\n\nYou take a risk in order to be paid for it. Here the pay is gone and the risk is still there.",
+          "text": "Short loans usually cost less than long ones, and an aggressive company borrows short again and again to pocket the difference. When the yield curve inverts, short loans cost more. The company still must keep renewing them, so it takes the same risk but gets no saving.",
           "followups": [
             "Is short-term debt always cheaper?",
             "What should an aggressive company do when this happens?",
@@ -466,7 +466,7 @@
         }
       ],
       "versions": {
-        "bar-working-capital-management.inverted-yield-curve.card-plain": 1,
+        "bar-working-capital-management.inverted-yield-curve.card-plain": 2,
         "bar-working-capital-management.inverted-yield-curve.card-example": 1,
         "bar-working-capital-management.inverted-yield-curve.card-matters": 1
       }
@@ -676,9 +676,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-working-capital-management.growth-and-cash-needs.card-steps.v1",
+          "id": "bar-working-capital-management.growth-and-cash-needs.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **See what grows.** With the same days, receivables rise with sales, and inventory and payables rise with cost of goods sold. Each grows 10%.\n2. **So the net amount grows 10% too.** $2,000,000 × 10% = **$200,000** of added financing.\n3. **Pick the kind of money.** The need stays for as long as sales stay higher, so it is a permanent need. Matching calls for **long-term** debt or equity.\n\nA common slip is to forget that payables grow as well and to finance the whole rise in receivables and inventory. Another is to choose a 90-day loan because the assets are \"current\". They are, but they will be replaced as fast as they turn into cash.",
+          "text": "1. **What grows:** with days unchanged, receivables follow sales, and inventory and payables follow cost of goods sold, each up 10%.\n2. **Added financing:** $2,000,000 × 10% = **$200,000**.\n3. **Type:** the need lasts while sales stay higher, so use **long-term** debt or equity.\n\nDo not forget that payables grow too.",
           "followups": [
             "What if sales grew 10% but cost did not?",
             "How is each balance worked out after growth?",
@@ -702,7 +702,7 @@
       ],
       "versions": {
         "bar-working-capital-management.growth-and-cash-needs.card-plain": 1,
-        "bar-working-capital-management.growth-and-cash-needs.card-steps": 1,
+        "bar-working-capital-management.growth-and-cash-needs.card-steps": 2,
         "bar-working-capital-management.growth-and-cash-needs.card-matters": 1
       }
     },
@@ -864,9 +864,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-working-capital-management.net-float.card-steps.v1",
+          "id": "bar-working-capital-management.net-float.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Disbursement float.** Checks written but not yet cleared: 5 × $50,000 = $250,000. The bank has not taken these out, so its balance is **higher** than the books.\n2. **Collection float.** Deposits recorded but not yet available: 2 × $60,000 = $120,000. The bank does not count these yet, so its balance is **lower**.\n3. **Net them.** $250,000 - $120,000 = **$130,000**, with the available bank balance above the book balance.\n\nThe usual slips are adding the two, which gives $370,000, and mixing up which balance is higher. Ask what the bank does not know yet: here it is mostly checks on their way out, so the bank thinks there is more money than there is.",
+          "text": "1. **Disbursement float:** checks not yet cleared: 5 × $50,000 = $250,000. The bank balance is higher than the books.\n2. **Collection float:** deposits not yet available: 2 × $60,000 = $120,000. The bank balance is lower.\n3. **Net:** $250,000 - $120,000 = **$130,000**, with the available bank balance higher.\n\nDo not add the two floats.",
           "followups": [
             "What if checks cleared in only 2 days?",
             "What if the company wrote fewer checks?",
@@ -890,7 +890,7 @@
       ],
       "versions": {
         "bar-working-capital-management.net-float.card-plain": 1,
-        "bar-working-capital-management.net-float.card-steps": 1,
+        "bar-working-capital-management.net-float.card-steps": 2,
         "bar-working-capital-management.net-float.card-matters": 1
       }
     },

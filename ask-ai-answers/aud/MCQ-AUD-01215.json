@@ -3,33 +3,33 @@
   "hash": "fbf1662090b3",
   "answers": [
     {
-      "id": "MCQ-AUD-01215.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01215.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the nonprofit whose awards all come from one program that requires no financial statement audit. An auditee may elect a program-specific audit only if it expends federal awards under one federal program and that program's statutes, regulations, and award terms do not require a financial statement audit.\n\n**One program, no financial statement audit required.** This is the answer. The nonprofit meets both conditions, so it may elect to have the auditor report on just that program: the program's financial statements (at a minimum, a schedule of its expenditures), internal control over the program, and compliance with its requirements.\n\n**Two programs, neither requiring a financial statement audit.** Passing the second condition is not enough. The election is available only to an auditee that expends awards under one federal program. With two, the nonprofit needs a single audit, just as the chapter's Cub Arts Council would with even $50,000 under a second program.\n\n**One program that requires a financial statement audit.** The single program passes the first condition, but when the program's statutes, regulations, or award terms require a financial statement audit, the auditee cannot elect a program-specific audit.\n\n**R&D grants from three agencies, with no advance approval.** R&D is stricter. A program-specific audit of R&D is allowed only if all of the R&D awards come from the same federal agency (or the same agency and the same pass-through entity) and that agency or pass-through entity approves it in advance. Three agencies and no approval fail both extra conditions.\n\nThe $1,300,000 is the same for all four entities, so it does not separate them; it only puts each one over the $1,000,000 threshold.",
+      "text": "The answer is the nonprofit whose awards all come from one program that requires no financial statement audit. A program-specific audit needs both conditions.\n\n**One program, no financial statement audit required.** This is the answer. It meets both conditions, so the auditor may report on that program alone.\n\n**Two programs, neither requiring a financial statement audit.** The election is only for an auditee with one program. Two programs mean a single audit.\n\n**One program that requires a financial statement audit.** When the program's statutes, regulations, or award terms require that audit, the election is not available.\n\n**R&D grants from three agencies, with no advance approval.** R&D qualifies only if all awards come from one federal agency (or the same agency and the same pass-through entity) and it approves in advance. This fails both.",
       "followups": [
         "What does a program-specific audit report on?",
         "Can R&D awards through one pass-through entity qualify?",
         "Does a program-specific auditor select major programs?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01215.mcq-concept.v1",
+      "id": "MCQ-AUD-01215.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the narrow alternative to a single audit. The default for an entity that expends $1,000,000 or more of federal awards is a single audit: the financial statements, the SEFA, major program selection, and compliance testing. When all of its federal money comes from one program, the Uniform Guidance lets it elect a narrower program-specific audit, but only in limited cases.\n\nThe conditions:\n\n1. The auditee expends federal awards under **only one federal program**.\n2. That program's statutes, regulations, and award terms **do not require a financial statement audit** of the auditee.\n3. For **R&D**, also: all the R&D awards come from the same federal agency (or the same agency and the same pass-through entity), and that agency or pass-through entity **approves in advance**.\n\nA program-specific audit does not audit the entity's financial statements or select major programs. It reports on the one program: its financial statements (at a minimum, a schedule of its expenditures), internal control over the program, and compliance with its requirements.\n\nApplied here, the nonprofit with two programs fails the first condition, the nonprofit whose program requires a financial statement audit fails the second, and the university fails the R&D conditions. Only the nonprofit with one program and no required financial statement audit meets every condition, so it may elect a program-specific audit. See [Program-Specific Audits](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#program-specific-audits).",
+      "text": "An entity that expends $1,000,000 or more of federal awards normally needs a single audit. It may instead elect a narrower program-specific audit only if:\n\n1. It expends awards under **only one federal program**.\n2. That program's statutes, regulations, and award terms **do not require a financial statement audit**.\n3. For **R&D**, all awards also come from the same federal agency (or the same agency and pass-through entity), which **approves in advance**.\n\nA program-specific audit covers only that program: its financial statements (at least a schedule of expenditures), internal control, and compliance. It does not audit the entity's financial statements or select major programs. See [Program-Specific Audits](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#program-specific-audits).",
       "followups": [
         "What if the nonprofit also had a tiny second program?",
         "Who gives advance approval for an R&D program-specific audit?",
         "Does a program-specific audit include an opinion on the financial statements?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01215.mcq-explain-choices": 1,
-    "MCQ-AUD-01215.mcq-concept": 1,
+    "MCQ-AUD-01215.mcq-explain-choices": 2,
+    "MCQ-AUD-01215.mcq-concept": 2,
     "MCQ-AUD-01215.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "4044d8f20df2",
   "answers": [
     {
-      "id": "MCQ-ISC-00431.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00431.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is distributed denial of service; availability. Millions of requests from tens of thousands of infected devices kept customers from reaching the store, and no data was changed or taken.\n\n**Distributed denial of service; availability.** This is the answer. A DDoS attack floods a server, application, or network with traffic from many sources at once, here a botnet of infected home routers and cameras, so legitimate users cannot reach it. Its target is availability: six hours without a working store on the busiest day of the year.\n\n**Distributed denial of service; confidentiality.** The attack is named correctly, but the objective is wrong. Confidentiality is about keeping information from people who should not see it, and the stem says no data was taken. A DDoS attack makes a system unusable; it does not disclose anything.\n\n**Ransomware; availability.** Ransomware also denies access, so the objective half sounds right. But ransomware does it by encrypting the victim's data and demanding payment for the key. Panda's data was not encrypted and no payment was demanded; its servers were overwhelmed with traffic.\n\n**Worm; integrity.** The routers and cameras may well have been infected by self-spreading malware, which is how botnets are often built. But the attack on Panda is the flood of traffic, not the infection of the devices, and integrity is about unauthorized changes to data. No data was changed.\n\nThe timing on the busiest shopping day explains why the attacker chose that day, since lost availability costs the most then, but it does not change the type of attack.",
+      "text": "The answer is distributed denial of service; availability. Millions of requests from infected devices kept customers from reaching the store, and no data was changed or taken.\n\n**Distributed denial of service; availability.** This is the answer. A DDoS attack floods a target with traffic from many sources, here a botnet of routers and cameras, so real users cannot get in.\n\n**Distributed denial of service; confidentiality.** The attack is right, but confidentiality is about disclosure, and nothing was taken.\n\n**Ransomware; availability.** Ransomware also denies access, but by encrypting data and demanding payment. Panda's data was not encrypted.\n\n**Worm; integrity.** A worm may have infected the devices, but the attack on Panda is the traffic flood. No data was changed, so integrity was not the target.",
       "followups": [
         "How do attackers build a botnet from home devices?",
         "Why might a DDoS attack be used as a distraction?",
         "What controls protect a customer portal from DDoS?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00431.mcq-concept.v1",
+      "id": "MCQ-ISC-00431.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what a distributed denial of service attack is and which part of security it attacks.\n\nIn plain English, a DDoS attack is a traffic jam made on purpose. The attacker sends so much traffic at a server, application, or network, from so many sources at once, that real users cannot get through. The sources are usually a **botnet**: computers and devices the attacker has compromised and now controls.\n\nThe rule to remember is the security objective. A DDoS attack targets **availability**, not confidentiality or integrity:\n\n| Objective | What it protects | Affected by a DDoS attack? |\n|---|---|---|\n| Confidentiality | Information from people who should not see it | No, nothing is disclosed |\n| Integrity | Data from unauthorized change | No, nothing is changed |\n| Availability | Access for legitimate users | Yes, users cannot reach the system |\n\nAttackers sometimes use a DDoS attack as a distraction while they try something else, so the security team should keep watching for other activity during one.\n\nAt Panda, millions of requests a minute came from tens of thousands of infected routers and cameras, the online store was unreachable for six hours, and no data was changed or taken. That is a DDoS attack aimed at availability. It is not ransomware, which encrypts data, and the infection that built the botnet is not the attack on Panda. See [Distributed Denial of Service (DDoS)](/isc/security/threats-and-attacks#distributed-denial-of-service-ddos).",
+      "text": "A DDoS attack is a traffic jam made on purpose. Many sources, usually a **botnet** of compromised devices, flood a server, application, or network until real users cannot get through.\n\n| Objective | What it protects | Affected by a DDoS attack? |\n|---|---|---|\n| Confidentiality | Information from people who should not see it | No, nothing is disclosed |\n| Integrity | Data from unauthorized change | No, nothing is changed |\n| Availability | Access for legitimate users | Yes, users cannot reach the system |\n\nAttackers sometimes use a DDoS attack to distract from something else, so the security team should watch for other activity.\n\nSee [Distributed Denial of Service (DDoS)](/isc/security/threats-and-attacks#distributed-denial-of-service-ddos).",
       "followups": [
         "How did the Mirai botnet recruit its devices?",
         "Does ransomware also attack confidentiality?",
         "What is a botnet, and who controls it?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00431.mcq-explain-choices": 1,
-    "MCQ-ISC-00431.mcq-concept": 1,
+    "MCQ-ISC-00431.mcq-explain-choices": 2,
+    "MCQ-ISC-00431.mcq-concept": 2,
     "MCQ-ISC-00431.mcq-remember": 1
   }
 }

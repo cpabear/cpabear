@@ -3,33 +3,33 @@
   "hash": "075b1bee7fd8",
   "answers": [
     {
-      "id": "MCQ-FAR-00018.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00018.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Leaning toward the lower estimate is a bias that impairs neutrality.\" The current framework does not include conservatism or prudence at all, either as a qualitative characteristic or as a constraint, so the controller is right.\n\n**Conservatism is part of faithful representation, so the CFO is right.** Faithful representation has three components: complete, neutral, and free from error. Conservatism is not one of them, and a built-in tilt toward lower numbers would conflict with the neutral component.\n\n**Conservatism is an enhancing characteristic, so lower estimates are preferred.** The enhancing characteristics are comparability, verifiability, timeliness, and understandability. Conservatism is not among them.\n\n**Conservatism is a constraint on reporting, like the cost constraint.** Some older study materials list conservatism as a constraint, which is why this choice sounds familiar. In the current framework, cost is the only pervasive constraint on what is reported.\n\n**Leaning toward the lower estimate is a bias that impairs neutrality.** This is the answer. Neutral information is free from bias in selection or presentation, in either direction. A policy of always picking the lower of two equally supported estimates is a bias toward understatement. It also tends to reverse: assets or income understated this year usually mean income overstated in a later year, when the item is used up, sold, or settled.\n\nSome GAAP rules are asymmetric on purpose, such as not recognizing a gain contingency until it is realized. Those come from specific standards, not from a general principle that lets Bear choose the lower number.",
+      "text": "The answer is \"Leaning toward the lower estimate is a bias that impairs neutrality.\" The current framework has no conservatism, so the controller is right.\n\n**Conservatism is part of faithful representation, so the CFO is right.** Its parts are complete, neutral, and free from error. Conservatism would conflict with neutrality.\n\n**Conservatism is an enhancing characteristic, so lower estimates are preferred.** The enhancing characteristics are comparability, verifiability, timeliness, and understandability.\n\n**Conservatism is a constraint on reporting, like the cost constraint.** Some older materials say so, but cost is the only pervasive constraint now.\n\n**Leaning toward the lower estimate is a bias that impairs neutrality.** This is the answer. Neutral means free from bias in either direction.",
       "followups": [
         "How does an understatement reverse in a later year?",
         "Why are gain contingencies not recognized until realized?",
         "What is the only pervasive constraint now?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00018.mcq-concept.v1",
+      "id": "MCQ-FAR-00018.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests why the current framework leaves out conservatism.\n\nConservatism, also called prudence, is the older idea that, when in doubt, a preparer should choose the estimate that reports lower assets and lower income. The FASB's view is that a deliberate tilt toward understatement is still a bias. Neutral information is free from bias in selection or presentation, in either direction, so conservatism would be inconsistent with neutrality. The current framework lists it neither as a qualitative characteristic nor as a constraint.\n\nUnderstatement also reverses. In the chapter's example, Grizzly Inc.'s best estimate of its warranty obligation is $100,000. If its controller records $150,000 \"to be safe,\" this year's income is understated by $50,000, and a later year's income is overstated by the same $50,000 when the excess turns out not to be needed. Neutral reporting records the best estimate.\n\nThat does not make every GAAP rule symmetrical. A loss contingency is accrued when a loss is probable and can be reasonably estimated, while a gain contingency usually waits until it is realized, and inventory is written down below cost but never written up above it. Those are choices the FASB made in specific standards, not a general license to lean toward the lower number.\n\nFor Bear, with two estimates equally well supported, nothing in the framework favors the lower one. That is why the answer is that leaning toward the lower estimate is a bias that impairs neutrality. See [Neutrality and Conservatism](/far/introduction-and-conceptual-framework/conceptual-framework#neutrality-and-conservatism).",
+      "text": "Conservatism (or prudence) says that, when in doubt, report lower assets and income. The FASB rejects it: a deliberate tilt downward is still bias, so it conflicts with neutrality.\n\nUnderstatement also tends to reverse. If Grizzly's best warranty estimate is $100,000 but it records $150,000 \"to be safe,\" this year's income is $50,000 too low. A later year's is then $50,000 too high.\n\nSome specific standards are one-sided. For example, a gain contingency usually waits until it is realized. That is not a general license to pick the lower number.\n\nSee [Neutrality and Conservatism](/far/introduction-and-conceptual-framework/conceptual-framework#neutrality-and-conservatism).",
       "followups": [
         "Is the inventory write-down rule a form of conservatism?",
         "What if one estimate were better supported than the other?",
         "How does neutrality differ from freedom from error?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-00018.mcq-explain-choices": 1,
-    "MCQ-FAR-00018.mcq-concept": 1,
+    "MCQ-FAR-00018.mcq-explain-choices": 2,
+    "MCQ-FAR-00018.mcq-concept": 2,
     "MCQ-FAR-00018.mcq-remember": 1
   }
 }

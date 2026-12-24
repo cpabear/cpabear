@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00847.mcq-concept.v1",
+      "id": "MCQ-BAR-00847.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how net position splits into its three components, and why unrestricted is computed last.\n\nThe idea: net position is one total, assets less liabilities (Bear County has no deferred items). The three components divide that total by how free the government is to use it. Net investment in capital assets and restricted net position each have a definition; unrestricted is whatever is left.\n\n| Component | Definition | Bear County |\n|---|---|---|\n| Net investment in capital assets | Capital assets, net, less the debt used to acquire them | $50,000,000 - $30,000,000 = $20,000,000 |\n| Restricted | Restricted assets less related liabilities | $1,000,000 |\n| Unrestricted | The residual | $2,800,000 |\n| Total net position | Assets less liabilities | $23,800,000 |\n\nTotal net position is assets of $9,000,000 + $2,000,000 + $50,000,000 = $61,000,000, less liabilities of $500,000 + $30,000,000 + $700,000 + $6,000,000 = $37,200,000.\n\nLiabilities that are neither capital-related debt nor payable from restricted assets, here the accounts payable, compensated absences, and net pension liability, all land in unrestricted net position. That is why a large pension liability can leave a government with little unrestricted net position, as it does Bear County. See [Step 3: Statement of Net Position](/bar/governmental-financial-statements/government-wide-financial-statements#step-3-statement-of-net-position).",
+      "text": "Net position is assets less liabilities (Bear County has no deferred items). It splits into three parts by how free the government is to use it:\n\n- **Net investment in capital assets:** net capital assets less the debt used to acquire them.\n- **Restricted:** restricted assets less related liabilities.\n- **Unrestricted:** whatever is left, so compute it last.\n\nLiabilities that are neither capital debt nor paid from restricted assets, such as the pension, fall in unrestricted. So a large pension can leave little unrestricted net position. See [Step 3: Statement of Net Position](/bar/governmental-financial-statements/government-wide-financial-statements#step-3-statement-of-net-position).",
       "followups": [
         "How do deferred outflows affect these components?",
         "Would a board designation make cash restricted?",
         "How does total net position tie to the statement of activities?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00847.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00847.mcq-explain-choices": 1,
-    "MCQ-BAR-00847.mcq-concept": 1,
+    "MCQ-BAR-00847.mcq-concept": 2,
     "MCQ-BAR-00847.mcq-steps": 1
   }
 }

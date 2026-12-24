@@ -3,28 +3,28 @@
   "hash": "a85313920871",
   "answers": [
     {
-      "id": "MCQ-REG-01232.mcq-explain-choices.v1",
+      "id": "MCQ-REG-01232.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $3,500. A business bad debt is deducted when a specific receivable becomes worthless, and an accrual-method owner, who has already included the fees in income, has basis in them.\n\n**$0.** This applies the rule for a cash-method owner, who never included unpaid fees in income and so has no basis in them. Sarah uses the accrual method: she reported the fees as income when she billed them, so the receivables have basis, and when they become worthless she deducts them.\n\n**$3,500.** This is the answer. The receivables were for fees already included in income, they became wholly worthless during 2026, and Sarah wrote them off. That is a business bad debt, an ordinary deduction on Schedule C.\n\n**$4,500.** This adds the $1,000 personal loan to Sarah's nephew. A loan made for a personal reason is a nonbusiness bad debt. Because it is wholly worthless, it is deductible, but only as a short-term capital loss on Schedule D, never on Schedule C.\n\n**$7,500.** This adds the $4,000 increase in the allowance for credit losses. The allowance is an estimate of future losses on receivables that have not yet gone bad, which the financial statements record as an expense. The tax deduction waits until a specific receivable actually becomes worthless, so the estimate is not deductible.\n\n| Item | Treatment |\n|---|---|\n| Worthless receivables written off | $3,500 business bad debt, Schedule C |\n| Increase in the allowance | Not deductible |\n| Worthless personal loan | $1,000 short-term capital loss, Schedule D |",
+      "text": "The answer is $3,500. A business bad debt is deducted when a specific receivable becomes worthless. Sarah has basis in it because accrual accounting already put the fee in income.\n\n**$0.** This is the cash-method rule, where unpaid fees have no basis. Sarah uses the accrual method.\n\n**$3,500.** This is the answer. These receivables were in income, became wholly worthless, and were written off.\n\n**$4,500.** This adds the nephew's $1,000 loan. A personal loan is a short-term capital loss on Schedule D, not Schedule C.\n\n**$7,500.** This adds the $4,000 allowance increase. It is an estimate, and no specific receivable has gone bad.",
       "followups": [
         "What if one receivable were only partly worthless?",
         "What if Sarah used the cash method instead?",
         "Is a worthless loan to a supplier deductible?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-01232.mcq-concept.v1",
+      "id": "MCQ-REG-01232.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests when a business bad debt is deductible. The idea: a deduction for an uncollected amount makes sense only if the amount was already counted as income, or if real money went out. And the loss must actually happen to a particular debt; an estimate is not enough.\n\nThe rule: a business bad debt is an ordinary deduction when a specific receivable becomes wholly or partly worthless. Only an accrual-method owner can deduct an uncollected sale or fee, because only an accrual-method owner has already included it in income. A loan made for a business reason is a business bad debt under either method, while a personal loan that goes bad is a nonbusiness bad debt, deductible only when wholly worthless, as a short-term capital loss on Schedule D.\n\nApplied to Sarah:\n\n- The $3,500 of receivables were included in income under the accrual method and became worthless in 2026, so they are a business bad debt on Schedule C.\n- The $4,000 increase in the allowance is an estimate for receivables that are still outstanding. No specific receivable has gone bad, so there is no deduction yet.\n- The $1,000 loan to her nephew is personal: a $1,000 short-term capital loss on Schedule D.\n\nHer Schedule C bad debt deduction is $3,500.\n\nThe chapter compares the methods in [Bad debts](/reg/taxation-of-entities/sole-proprietorship#bad-debts).",
+      "text": "A business bad debt is an ordinary deduction when a specific receivable or loan becomes wholly or partly worthless. An estimate is not enough.\n\nAn uncollected fee has basis only if already included in income, as under the accrual method. A business loan qualifies under either method. A personal loan is a nonbusiness bad debt, deductible only when wholly worthless, as a short-term capital loss.\n\nSo only Sarah's $3,500 of written-off receivables goes on Schedule C. The allowance increase is not deductible, and the nephew's loan goes on Schedule D.\n\nSee [Bad debts](/reg/taxation-of-entities/sole-proprietorship#bad-debts).",
       "followups": [
         "When is a partly worthless personal loan deductible?",
         "Can a cash-method owner deduct a worthless supplier loan?",
         "Is a bad debt I collect later taxable?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-01232.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-REG-01232.mcq-explain-choices": 1,
-    "MCQ-REG-01232.mcq-concept": 1,
+    "MCQ-REG-01232.mcq-explain-choices": 2,
+    "MCQ-REG-01232.mcq-concept": 2,
     "MCQ-REG-01232.mcq-steps": 1
   }
 }

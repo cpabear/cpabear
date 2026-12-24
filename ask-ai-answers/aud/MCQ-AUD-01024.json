@@ -3,33 +3,33 @@
   "hash": "9c3878548737",
   "answers": [
     {
-      "id": "MCQ-AUD-01024.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01024.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to explain to the audit committee why the method is not the best fit. When the auditor considers a significant accounting practice acceptable under the framework but not the most appropriate to the entity's circumstances, AU-C 260 has the auditor explain why to those charged with governance.\n\n**Propose an adjustment to bring the allowance to the auditor's amount.** The allowance falls within the auditor's range of reasonable amounts, so it is not misstated. An acceptable practice, correctly applied, gives no misstatement to adjust.\n\n**Express a qualified opinion because of management's choice of method.** The opinion is modified only for a material misstatement or an inability to obtain sufficient appropriate evidence. An acceptable method that produces an amount within the auditor's range is neither.\n\n**Say nothing further, since the method is acceptable under GAAP.** Acceptability settles whether the statements are misstated, not what the auditor communicates. The auditor's views on the qualitative aspects of accounting practices go beyond whether each policy is allowed, so the auditor still tells the committee why it sees the practice as a poor fit.\n\n**Explain to the audit committee why the method is not the best fit.** This is the answer. Panda now has several years of its own collection history, which the auditor believes would better reflect Panda's customers than industry rates. That view goes to the committee, which can take it up with management.\n\nThe fact that net income exceeded budget is there to distract. It might make a reader wonder about bias, but it does not change the rule: the method is acceptable, the amount is not misstated, and the communication is still required.",
+      "text": "The answer is to explain to the audit committee why the method is not the best fit. AU-C 260 calls for this when an accounting practice is acceptable under the framework but not the most appropriate for the entity.\n\n**Propose an adjustment to bring the allowance to the auditor's amount.** The allowance is within the auditor's range of reasonable amounts, so there is no misstatement to adjust.\n\n**Express a qualified opinion because of management's choice of method.** A method choice alone is not a basis: there is no material misstatement or missing evidence.\n\n**Say nothing further, since the method is acceptable under GAAP.** Acceptability settles whether there is a misstatement, not what the auditor communicates about quality.\n\n**Explain to the audit committee why the method is not the best fit.** This is the answer. Panda's own collection history would, in the auditor's view, better reflect its customers than industry rates.",
       "followups": [
         "What if the allowance fell outside the auditor's range?",
         "What else falls under qualitative aspects of accounting practices?",
         "Would an issuer's auditor communicate this differently?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01024.mcq-concept.v1",
+      "id": "MCQ-AUD-01024.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the auditor's views on the **quality**, not only the acceptability, of an entity's accounting practices.\n\nThe idea in plain English: GAAP often allows more than one method, and a method can be allowed yet still a poor fit for the entity. The auditor's job in communicating with those charged with governance is to give a candid view of how good the reporting is, not just whether it passes.\n\nThe rule: when the auditor considers a significant accounting practice acceptable under the applicable framework but not the most appropriate to the entity's circumstances, AU-C 260 has the auditor explain why to those charged with governance. This is a communication, not a misstatement.\n\n| Situation | What the auditor does |\n|---|---|\n| Amount outside the range of reasonable amounts | Treats it as a misstatement: proposes an adjustment, and the opinion may be affected |\n| Acceptable method, amount within the range, but a poor fit | No adjustment and no modified opinion; explains to the committee why the method is not the most appropriate |\n\nPanda's allowance uses industry loss rates and falls within the auditor's range, so nothing is misstated. But Panda now has its own collection history, which the auditor believes would better reflect its customers. The auditor explains that view to the audit committee, so the committee can take it up with management. The chapter's Kodiak warranty example in [Practices That Are Acceptable but Not Most Appropriate](/aud/completing-the-audit-and-reporting/communications-with-audit-committees#practices-that-are-acceptable-but-not-most-appropriate) follows the same pattern.",
+      "text": "GAAP often allows more than one method, and an allowed method can still be a poor fit. In communicating with those charged with governance, the auditor says how good the accounting is, not just whether it passes.\n\n| Situation | What the auditor does |\n|---|---|\n| Amount outside the range of reasonable amounts | Treats it as a misstatement: proposes an adjustment, and the opinion may be affected |\n| Acceptable method, amount within the range, but a poor fit | No adjustment and no modified opinion; explains to the committee why the method is not the most appropriate |\n\nPanda's allowance is within the range, so nothing is misstated. Its industry loss rates are simply not the best fit now that it has its own history. See [Practices That Are Acceptable but Not Most Appropriate](/aud/completing-the-audit-and-reporting/communications-with-audit-committees#practices-that-are-acceptable-but-not-most-appropriate).",
       "followups": [
         "Can the audit committee make management change the method?",
         "Why isn't a poor-fit method a misstatement?",
         "How does management's estimation process get communicated?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01024.mcq-explain-choices": 1,
-    "MCQ-AUD-01024.mcq-concept": 1,
+    "MCQ-AUD-01024.mcq-explain-choices": 2,
+    "MCQ-AUD-01024.mcq-concept": 2,
     "MCQ-AUD-01024.mcq-remember": 1
   }
 }

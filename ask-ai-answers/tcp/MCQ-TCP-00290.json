@@ -3,33 +3,33 @@
   "hash": "8ceed0bf5945",
   "answers": [
     {
-      "id": "MCQ-TCP-00290.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00290.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that Kodiak Realty cannot rejoin the group for about five years. A corporation that leaves a consolidated group generally cannot be included in that group's consolidated return again until the 61st month beginning after the end of its tax year in which it stopped being a member, unless the IRS waives the rule (§1504(a)(3)).\n\n**Rejoins the group the day after the repurchase.** That is the rule for a corporation joining a group for the first time: it becomes a member at the end of the day it is bought. A corporation that has left the group is barred from coming back for about five years, even though Bear Co. again owns all of its stock.\n\n**Rejoins the group as of January 1, 2028.** This ignores the five-year bar and also backdates membership. Even a first-time member joins only at the end of the day it is bought, not at the start of the year.\n\n**May choose each year whether to be in the group's return.** Membership is not elective member by member. Once the bar ends, a corporation that meets the 80% test must be included.\n\n**Cannot rejoin the group for about five years.** This is the answer. Kodiak Realty left at the end of 2026, so after the March 1, 2028, repurchase it files separate returns until the bar ends, about five years after it left.\n\nThe bar keeps a group from moving a subsidiary in and out of its return to suit each year's results. The IRS has not waived it here.",
+      "text": "The answer is that Kodiak Realty cannot rejoin the group for about five years. A former member generally cannot return until the 61st month after the tax year in which it left, unless the IRS waives the rule.\n\n**Rejoins the group the day after the repurchase.** That is the rule for a first-time member, not a former one.\n\n**Rejoins the group as of January 1, 2028.** This ignores the five-year bar. It also backdates membership, which even a first-time member cannot do.\n\n**May choose each year whether to be in the group's return.** Membership is not elective member by member. A corporation that qualifies must be included.\n\n**Cannot rejoin the group for about five years.** This is the answer. It files separately until the bar ends.",
       "followups": [
         "When exactly does Kodiak Realty's bar end?",
         "Does Kodiak Realty take group losses with it when it leaves?",
         "What happens to deferred intercompany gains when Kodiak Realty leaves?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00290.mcq-concept.v1",
+      "id": "MCQ-TCP-00290.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the bar on a former member rejoining the group.\n\nThe idea: if a group could sell a subsidiary and buy it back whenever it liked, it could choose year by year whether the subsidiary's results go on the group's return, which is exactly what the every-member rule forbids. The five-year bar closes that route.\n\nThe rule: a corporation that leaves a group generally cannot rejoin the same group's consolidated return until the 61st month beginning after the end of its tax year in which it stopped being a member, unless the IRS waives the rule (§1504(a)(3)).\n\n| Situation | When it joins the group's return |\n|---|---|\n| A corporation the group buys for the first time | From the day after it is bought |\n| A former member the group buys back | Not until the 61st month after the end of the tax year in which it left, unless the IRS waives the bar |\n\nKodiak Realty's tax year in which it left ended on December 31, 2026, so the bar runs until the 61st month after that, January 2032. Bear Co. bought it back on March 1, 2028, only 14 months after it left, and the IRS has not waived the rule. So Kodiak Realty files separate returns until the bar ends, even though Bear Co. owns all of its stock. See [Members Joining and Leaving](/tcp/entity-tax-compliance/consolidated-returns#members-joining-and-leaving).",
+      "text": "Without a bar, a group could sell a subsidiary and buy it back to choose each year whether it is included. So a corporation that leaves generally cannot rejoin that group's consolidated return until the 61st month beginning after the end of its tax year in which it left. The IRS can waive this (§1504(a)(3)).\n\nKodiak Realty's year of departure ended December 31, 2026, so the bar runs until January 2032. The March 2028 repurchase does not help. See [Members Joining and Leaving](/tcp/entity-tax-compliance/consolidated-returns#members-joining-and-leaving).",
       "followups": [
         "Why would a group move a subsidiary in and out?",
         "Does Kodiak Realty need its own Form 7004 after it leaves?",
         "What if Kodiak Realty had never been a member before?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-TCP-00290.mcq-explain-choices": 1,
-    "MCQ-TCP-00290.mcq-concept": 1,
+    "MCQ-TCP-00290.mcq-explain-choices": 2,
+    "MCQ-TCP-00290.mcq-concept": 2,
     "MCQ-TCP-00290.mcq-remember": 1
   }
 }

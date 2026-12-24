@@ -3,33 +3,33 @@
   "hash": "da41b591459f",
   "answers": [
     {
-      "id": "MCQ-AUD-00934.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00934.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"or the results of its operations or its cash flows.\" The adverse opinion says the statements \"do not present fairly the financial position of Bear Co. ... or the results of its operations or its cash flows,\" because none of the three is fairly presented.\n\n**\"do not present fairly, in all material respects.\"** The first three words are right, but an adverse opinion drops \"in all material respects.\" That phrase is part of saying the statements are fair; an adverse opinion does not say they are fair in any material respect, so the qualifier has nothing to qualify.\n\n**\"or the results of its operations or its cash flows.\"** This is the answer. In the unmodified wording, the statements present fairly the financial position \"and\" the results of operations \"and\" cash flows. Turning a negative on that list changes \"and\" to \"or\": the statements do not present fairly the position, or the results, or the cash flows. None of the three passes.\n\n**\"and the results of its operations and its cash flows.\"** That is the wording of an unmodified or qualified opinion, which says the statements present all three fairly. Keeping \"and\" after \"do not present fairly\" would suggest only the combination fails, not each item.\n\n**\"except for the effects of the matter described.\"** \"Except for\" signals a qualified opinion, used when a misstatement is material but not pervasive. Bear's failure to consolidate is pervasive, which is why the opinion is adverse.",
+      "text": "The answer is \"or the results of its operations or its cash flows.\" An adverse opinion says the statements \"do not present fairly\" the financial position, or the results, or the cash flows.\n\n**\"do not present fairly, in all material respects.\"** An adverse opinion drops \"in all material respects,\" which belongs only to a statement that something is fair.\n\n**\"or the results of its operations or its cash flows.\"** This is the answer. The unmodified wording joins the three with \"and.\" In the negative, it becomes \"or,\" because none of the three passes.\n\n**\"and the results of its operations and its cash flows.\"** This is the unmodified or qualified wording, which says all three are fair.\n\n**\"except for the effects of the matter described.\"** This signals a qualified opinion. Bear's failure to consolidate is pervasive, so the opinion is adverse.",
       "followups": [
         "How does the issuer adverse opinion sentence read?",
         "What does the adverse opinion's opening phrase say?",
         "Why does an adverse report still say \"We have audited\"?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00934.mcq-concept.v1",
+      "id": "MCQ-AUD-00934.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the precise wording of an adverse opinion, which the exam likes to quote.\n\nIn plain English: an unmodified opinion says the statements are fair, in all material respects, on three counts: financial position, results of operations, and cash flows. An adverse opinion says the opposite on every count. Two small edits do that work.\n\nThe nonissuer adverse opinion sentence reads that, \"because of the significance of the matter discussed in the Basis for Adverse Opinion section of our report,\" the statements \"do not present fairly the financial position of Bear Co. as of December 31, 20X2 and 20X1, or the results of its operations or its cash flows for the years then ended.\"\n\n| Unmodified | Adverse |\n|---|---|\n| \"present fairly, in all material respects\" | \"do not present fairly\" |\n| \"and the results of its operations and its cash flows\" | \"or the results of its operations or its cash flows\" |\n\nThe first edit drops \"in all material respects,\" which belongs only to a statement that something is fair. The second turns \"and\" into \"or,\" because the auditor is saying that none of the three is fairly presented.\n\nFor Bear, the failure to consolidate Cub Credit reaches many elements, so the opinion is adverse, and of the four phrases, only \"or the results of its operations or its cash flows\" appears in its opinion sentence. See [Adverse Opinion](/aud/completing-the-audit-and-reporting/sample-audit-reports#adverse-opinion).",
+      "text": "An unmodified opinion says the statements are fair, in all material respects, on financial position, results of operations, and cash flows. An adverse opinion says they are not fair on any of them. Two edits do that:\n\n| Unmodified | Adverse |\n|---|---|\n| \"present fairly, in all material respects\" | \"do not present fairly\" |\n| \"and the results of its operations and its cash flows\" | \"or the results of its operations or its cash flows\" |\n\nFailing to consolidate affects many elements, so the opinion is adverse. See [Adverse Opinion](/aud/completing-the-audit-and-reporting/sample-audit-reports#adverse-opinion).",
       "followups": [
         "Which phrase signals each other type of opinion?",
         "Does the adverse report keep the evidence statement?",
         "Are key audit matters permitted with an adverse opinion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00934.mcq-explain-choices": 1,
-    "MCQ-AUD-00934.mcq-concept": 1,
+    "MCQ-AUD-00934.mcq-explain-choices": 2,
+    "MCQ-AUD-00934.mcq-concept": 2,
     "MCQ-AUD-00934.mcq-remember": 1
   }
 }

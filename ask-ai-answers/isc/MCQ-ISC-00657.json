@@ -3,33 +3,33 @@
   "hash": "d9f9d55490b9",
   "answers": [
     {
-      "id": "MCQ-ISC-00657.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00657.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to discuss it with management and reassess its integrity. When management refuses a requested representation, the service auditor first discusses the matter with management, reconsiders management's integrity and the reliability of other evidence, and only then decides what action to take.\n\n**Issue an unmodified opinion, since no fraud was found in testing.** Finding no fraud does not replace management's representation. The service auditor's procedures are not designed to find every instance of fraud, which is exactly why it asks management to confirm what management knows. A refusal is a scope limitation that usually rules out an unmodified opinion.\n\n**Withdraw at once, since every representation must be provided.** Withdrawal is one possible outcome, but it is not the first step. The service auditor first discusses the refusal with management and weighs what it means; depending on what it learns, the result may be a qualified opinion, a disclaimer, or withdrawal.\n\n**Accept an oral representation in place of the written one.** Representations must be written. An oral assurance does not meet the requirement, and management has already declined to put this one in writing.\n\n**Discuss it with management and reassess its integrity.** This is the answer. Striking out the fraud representation and calling the subject \"confidential\" raises serious doubts, since it leaves open whether management knows of fraud it is not disclosing. The service auditor discusses the matter, reconsiders whether it can trust management's other representations and evidence, and then decides among a qualified opinion, a disclaimer, or withdrawal.\n\nThat this is a SOC 1® engagement changes nothing: written representations are required in every SOC 1® and SOC 2® engagement.",
+      "text": "The answer is to discuss it with management and reassess its integrity. A refused representation calls for discussion first, then a decision on what action to take.\n\n**Issue an unmodified opinion, since no fraud was found in testing.** Testing is not designed to find every fraud. A refusal is a scope limitation that usually rules out an unmodified opinion.\n\n**Withdraw at once, since every representation must be provided.** Withdrawal is one possible outcome, but the auditor first discusses the refusal with management.\n\n**Accept an oral representation in place of the written one.** Representations must be written, and management has already declined to write this one.\n\n**Discuss it with management and reassess its integrity.** This is the answer. Striking out the fraud representation raises doubt about whether management is hiding fraud and whether its other evidence can be trusted.",
       "followups": [
         "As of what date should the letter be signed?",
         "What if management refused to reaffirm its assertion?",
         "Which other representations does management normally provide?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00657.mcq-concept.v1",
+      "id": "MCQ-ISC-00657.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the service auditor responds when management refuses a written representation.\n\nThe idea: some things only management can tell the service auditor, such as fraud it knows about. The service auditor's own procedures are not designed to find every instance. So when management will not confirm, in writing, that it has disclosed all known fraud, the service auditor loses evidence it cannot get any other way, and it has to ask what the refusal says about management itself.\n\nThe rule: the service auditor must obtain written representations from management in every SOC 1® and SOC 2® engagement. If management refuses to provide requested representations, the service auditor:\n\n1. Discusses the matter with management.\n2. Reconsiders management's integrity and the reliability of other evidence, including other representations.\n3. Takes appropriate action.\n\nThe refusal is a scope limitation. It usually rules out an unmodified opinion, and depending on which representations are missing, it can lead to a qualified opinion, a disclaimer, or withdrawal from the engagement.\n\nApplied to Bear Co.: management signed the letter but struck out the fraud representation, calling the subject confidential. The service auditor found no fraud, but its procedures could not be expected to find every instance. So its first step is to discuss the refusal with management and reassess management's integrity; only then does it decide on the opinion or on withdrawal. See [Management's Written Representations](/isc/soc-engagements/planning-and-performing-soc-engagements#managements-written-representations).",
+      "text": "Some things only management can tell the auditor, such as fraud it knows about. Refusing to confirm that all known fraud was disclosed removes evidence the auditor cannot get elsewhere.\n\nWhen management refuses a requested representation, the service auditor:\n\n1. Discusses the matter with management.\n2. Reconsiders management's integrity and the reliability of other evidence, including other representations.\n3. Takes appropriate action.\n\nThe refusal is a scope limitation. It usually rules out an unmodified opinion and can lead to a qualified opinion, a disclaimer, or withdrawal. See [Management's Written Representations](/isc/soc-engagements/planning-and-performing-soc-engagements#managements-written-representations).",
       "followups": [
         "Does a refused representation always lead to a disclaimer?",
         "Which representation covers events after the period?",
         "Who gives representations when a vendor is included?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00657.mcq-explain-choices": 1,
-    "MCQ-ISC-00657.mcq-concept": 1,
+    "MCQ-ISC-00657.mcq-explain-choices": 2,
+    "MCQ-ISC-00657.mcq-concept": 2,
     "MCQ-ISC-00657.mcq-remember": 1
   }
 }

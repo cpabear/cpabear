@@ -3,33 +3,33 @@
   "hash": "326c9c0e8351",
   "answers": [
     {
-      "id": "MCQ-FAR-00107.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00107.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"The number of common shares authorized, issued, and outstanding.\" Short details that explain a single line item are often shown in parentheses on the face of the balance sheet; longer explanations go in the notes.\n\n**The terms of its guarantee of an affiliate's bank loan.** A guarantee, like other contingencies and commitments, needs a description: what Bear guaranteed, for how much, and what would make it pay. That is a note disclosure, not a parenthetical.\n\n**Principal payments due on its debt in each of the next five years.** Debt maturities are a note disclosure. The balance sheet itself shows only the split between the current and noncurrent portions of the debt.\n\n**A warehouse fire after year-end, before the statements were issued.** The fire arose after the balance sheet date, so it is a nonrecognized subsequent event. It changes no line item at December 31 and is disclosed in the notes.\n\n**The number of common shares authorized, issued, and outstanding.** This is the answer. Share counts, like the par value of stock and the allowance for credit losses, are commonly shown in parentheses beside the related line, as in \"Common stock, $1 par, 50,000 shares issued.\"\n\nThe report format in the stem does not change anything. Listing assets above liabilities and equity, rather than side by side, affects the layout, not what goes on the face and what goes in the notes.",
+      "text": "The answer is \"The number of common shares authorized, issued, and outstanding.\" Short details about one line often go in parentheses on the balance sheet. Longer explanations go in notes.\n\n**The terms of its guarantee of an affiliate's bank loan.** A guarantee needs a description: what Bear guaranteed, for how much, and what would make it pay. That belongs in a note.\n\n**Principal payments due on its debt in each of the next five years.** Debt maturities go in the notes. The balance sheet shows only the current and noncurrent portions.\n\n**A warehouse fire after year-end, before the statements were issued.** The fire arose after year-end, so it is a nonrecognized subsequent event. It changes no December 31 line and is disclosed in the notes.\n\n**The number of common shares authorized, issued, and outstanding.** This is the answer. Share counts and par value are commonly shown beside the stock line, as in \"Common stock, $1 par, 50,000 shares issued.\"",
       "followups": [
         "What other details are shown parenthetically on the balance sheet?",
         "How do the account and report formats differ?",
         "Which subsequent events change the balance sheet amounts?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00107.mcq-concept.v1",
+      "id": "MCQ-FAR-00107.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests where information about balance sheet items is reported: on the face, in parentheses, or in the notes.\n\nThe face of the balance sheet shows line items and their amounts. Some short details that explain a single line are shown **parenthetically**, right beside it, so a reader sees them without turning to the notes. Anything that needs more than a few words goes in the **notes**.\n\n| On the face, in parentheses | In the notes |\n|---|---|\n| Allowance for credit losses | Accounting policies |\n| Accumulated depreciation | Contingencies and guarantees |\n| Par value of stock | Debt and lease maturities |\n| Shares authorized, issued, and outstanding | Fair value information, related party transactions |\n| | Subsequent events |\n\nThe chapter's Grizzly Inc. equity section shows the pattern: \"Preferred stock, $100 par, 1,000 shares issued\" and \"Treasury stock (2,000 shares at cost)\" carry their details in the line itself.\n\nOf Bear's four items, only the share counts are a short detail of one line. The guarantee, the five-year maturity schedule, and the warehouse fire each need explanation, so they are note disclosures. The report format, with assets above liabilities and equity, does not change this. See [Format and Disclosures](/far/financial-statement-presentation/balance-sheet#format-and-disclosures).",
+      "text": "The face of the balance sheet shows line items and amounts. A short detail about one line can be shown **parenthetically**, right beside it. Anything that needs more than a few words goes in the **notes**.\n\n| On the face, in parentheses | In the notes |\n|---|---|\n| Allowance for credit losses | Accounting policies |\n| Accumulated depreciation | Contingencies and guarantees |\n| Par value of stock | Debt and lease maturities |\n| Shares authorized, issued, and outstanding | Fair value information, related party transactions |\n| | Subsequent events |\n\nOf Bear's four items, only the share counts are a short detail of one line. See [Format and Disclosures](/far/financial-statement-presentation/balance-sheet#format-and-disclosures).",
       "followups": [
         "Is accumulated depreciation always shown on the face?",
         "Why are debt maturities left to the notes?",
         "What goes in the accounting policies note?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-00107.mcq-explain-choices": 1,
-    "MCQ-FAR-00107.mcq-concept": 1,
+    "MCQ-FAR-00107.mcq-explain-choices": 2,
+    "MCQ-FAR-00107.mcq-concept": 2,
     "MCQ-FAR-00107.mcq-remember": 1
   }
 }

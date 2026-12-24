@@ -159,9 +159,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-sample-audit-letters.internal-control-letter-gaps.card-example.v1",
+          "id": "aud-sample-audit-letters.internal-control-letter-gaps.card-example.v2",
           "preset": "card-example",
-          "text": "The auditor of Cub Co., a private company, drafts a letter that disclaims an opinion on internal control, defines the terms, and reports that no one reviews manual journal entries, a material weakness, and what could go wrong as a result.\n\nTwo sentences are still needed:\n\n- \"Our consideration was not designed to identify all deficiencies that might be material weaknesses or significant deficiencies, and others may exist that were not identified.\"\n- \"This communication is intended solely for the information and use of management, the board of directors, and others within the organization.\"\n\nIf Cub had to file the letter with a government agency under law, the alert would name that agency too.",
+          "text": "Cub Co.'s auditor drafts a letter disclaiming an opinion on internal control, defining terms, and reporting a material weakness: nobody reviews manual journal entries.\n\nTwo things are missing. It must say the work was not designed to find all deficiencies. It must restrict use to management, those charged with governance, others within Cub, and any required government authority.",
           "followups": [
             "Must the letter put a dollar amount on each deficiency?",
             "Can management's written response be included?",
@@ -185,7 +185,7 @@
       ],
       "versions": {
         "aud-sample-audit-letters.internal-control-letter-gaps.card-plain": 1,
-        "aud-sample-audit-letters.internal-control-letter-gaps.card-example": 1,
+        "aud-sample-audit-letters.internal-control-letter-gaps.card-example": 2,
         "aud-sample-audit-letters.internal-control-letter-gaps.card-matters": 1
       }
     },

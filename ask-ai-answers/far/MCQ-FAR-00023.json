@@ -15,21 +15,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00023.mcq-concept.v1",
+      "id": "MCQ-FAR-00023.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the difference between revenues and gains. Under Chapter 4 of SFAC No. 8:\n\n- **Revenues** are inflows or other enhancements of assets (or settlements of liabilities) from delivering or producing goods, rendering services, or carrying out other activities.\n- **Gains** are increases in equity from transactions and other events and circumstances, except those that result from revenues or investments by owners.\n\nGains are now defined by what they are not. Chapter 4 dropped the old phrases \"ongoing major or central operations\" for revenues and \"peripheral or incidental\" for gains, but the familiar distinction holds, because the Codification's definition of revenue in ASC 606 still refers to an entity's ongoing major or central operations. So the dividing line is the nature of the activity, not its effect on net assets. A gain is also reported net, as the excess of the proceeds over the carrying amount.\n\nPanda manufactures, sells, installs, and repairs appliances. Toaster sales, installation billings, and repair fees all come from those central operations, so they are revenue. The forklift is equipment Panda uses in its warehouse, and selling it is outside those operations, so the profit is a gain. The chapter's own example is the same: for Bear Co., a retailer, selling merchandise produces revenue, while selling a delivery truck at a profit produces a gain. See [Income Statement Elements](/far/introduction-and-conceptual-framework/conceptual-framework#income-statement-elements).",
+      "text": "- **Revenues** are inflows or other increases in assets (or settlements of liabilities) from delivering or producing goods, rendering services, or other activities.\n- **Gains** are increases in equity other than from revenues or investments by owners.\n\nWhat separates them is the kind of activity, not the effect on equity. ASC 606 still ties revenue to ongoing major or central operations. A gain is also reported net: proceeds minus carrying amount.\n\nPanda's sales, installations, and repairs are central, so they are revenue. Selling a warehouse forklift is not.\n\nSee [Income Statement Elements](/far/introduction-and-conceptual-framework/conceptual-framework#income-statement-elements).",
       "followups": [
         "What makes a loss different from an expense?",
         "How would a forklift dealer classify this sale?",
         "What phrases did Chapter 4 drop from the definitions?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-FAR-00023.mcq-explain-choices": 1,
-    "MCQ-FAR-00023.mcq-concept": 1,
+    "MCQ-FAR-00023.mcq-concept": 2,
     "MCQ-FAR-00023.mcq-remember": 1
   }
 }

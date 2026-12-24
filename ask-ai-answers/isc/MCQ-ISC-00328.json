@@ -3,33 +3,33 @@
   "hash": "f70209d47749",
   "answers": [
     {
-      "id": "MCQ-ISC-00328.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00328.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is deviation; control gap. The controller's approval is a sound control performed the wrong way, and the override is a hole in the design that lets a large entry post with no approval at all.\n\n**Control gap; control gap.** The override is a control gap, but the approval itself is not. Requiring the controller's approval of manual entries over $50,000 is a well-designed control. Giving that approval by email instead of in the ERP is performing it other than as designed, which is a deviation.\n\n**Control gap; deviation.** This reverses the two. The approval is the well-designed control that was performed outside the system, a deviation. The override is the design flaw, because the system lets the senior accountant post a large entry whether or not anyone approved it.\n\n**Deviation; control gap.** This is the answer. Approving by email is a deviation: the control exists in the design, but performed this way it leaves no evidence in the system and cannot be tested from system data. The override is a control gap: the narrative says the controller approves before an entry posts, but the accountant's role lets him post without that approval, so the control would fail even if everyone did their jobs.\n\n**Deviation; deviation.** The emailed approvals are a deviation, but the override is not a failure to perform a control. It is a feature of the accountant's ERP role, a hole in the design that would let a large entry post unapproved.\n\nThe fixes match the two findings: let the controller approve in the ERP while traveling, for example through mobile workflow approval; remove the override from the accountant's role; and review a report of large entries posted without the controller's approval in the system.",
+      "text": "The answer is deviation; control gap. The approval is a sound control performed the wrong way. The override is a design hole that lets a large entry post unapproved.\n\n**Control gap; control gap.** The approval is well designed. Giving it by email instead of in the ERP is a deviation.\n\n**Control gap; deviation.** This reverses them. The approval was performed outside the system, and the override is the design flaw.\n\n**Deviation; control gap.** This is the answer. Email approval leaves no evidence in the ERP. The override lets the senior accountant post without approval, so the control would fail even if everyone did their jobs.\n\n**Deviation; deviation.** The override is not a failure to perform a control. It is a feature of the accountant's ERP role.",
       "followups": [
         "Why can't emailed approvals be tested from system data?",
         "How does Polar's case show the same pattern?",
         "What report would catch entries posted by override?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00328.mcq-concept.v1",
+      "id": "MCQ-ISC-00328.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the chapter's point that one difference can be both a deviation and a control gap.\n\nThe two classifications answer different questions. A **deviation** is a failure in operation: a well-designed control is not performed, or not performed as designed. A **control gap** is a deficiency in design: no control addresses the risk, including a control that would fail even if performed perfectly. When a workaround involves both a person doing a control the wrong way and a system that allows it, each part gets its own label.\n\nThe chapter's example is an approval given by email instead of in the system: that is a deviation, and if the system lets the item be released without it, that is a control gap too. Kodiak's journal entries have the same shape:\n\n| Finding | Design or operation? | Classification |\n|---|---|---|\n| The controller approves large entries by email when traveling | The approval is well designed but performed outside the ERP | Deviation |\n| The senior accountant's role can post them by override | The system allows a large entry to post with no approval at all | Control gap |\n\nThe deviation matters because an approval by email leaves no evidence in the ERP, so it cannot be shown or tested from system data. The gap matters because nothing stops a large entry from posting without any approval.\n\nEach finding gets its own fix. Mobile workflow approval addresses the cause of the deviation, the controller's travel. Removing the override from the accountant's role closes the gap. A review of large entries posted without the controller's approval in the system detects anything that still slips through. See [Solution: The Reconciliation](/isc/data-management/reconciling-and-improving-processes#solution-the-reconciliation).",
+      "text": "A **deviation** is a failure in operation: a well-designed control not performed as designed. A **control gap** is a design flaw: no control addresses the risk, or one would fail even if performed perfectly.\n\nOne situation can contain both. An emailed approval is a deviation; a system that lets the item post without it is a control gap.\n\nFix each: give the controller mobile workflow approval while traveling, remove the accountant's override, and review large entries posted without approval in the system.\n\nSee [Solution: The Reconciliation](/isc/data-management/reconciling-and-improving-processes#solution-the-reconciliation).",
       "followups": [
         "What caused Polar's manager to approve by email?",
         "Would mobile approval alone fix both findings?",
         "Who should review the report of overridden entries?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00328.mcq-explain-choices": 1,
-    "MCQ-ISC-00328.mcq-concept": 1,
+    "MCQ-ISC-00328.mcq-explain-choices": 2,
+    "MCQ-ISC-00328.mcq-concept": 2,
     "MCQ-ISC-00328.mcq-remember": 1
   }
 }

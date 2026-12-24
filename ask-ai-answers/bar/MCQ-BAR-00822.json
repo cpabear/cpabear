@@ -3,33 +3,33 @@
   "hash": "f0f17de8fc5a",
   "answers": [
     {
-      "id": "MCQ-BAR-00822.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00822.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"Net asset statements plus accumulated plan benefit information.\" Panda's plan promises a benefit from a formula, 1.5% of final average salary for each year of service, so it is a defined benefit plan, and a defined benefit plan reports its obligation as well as its net assets.\n\n**Net asset statements only, with no benefit information.** This is the set for a defined contribution plan, whose benefit is simply the account balance. A plan that promises a benefit from a formula has an obligation to report.\n\n**Net asset statements plus accumulated plan benefit information.** This is the answer. The plan presents the statement of net assets available for benefits and the statement of changes in net assets available for benefits, plus the actuarial present value of accumulated plan benefits and the significant effects of the factors that changed it, as separate statements, combined with the net asset statements, or in the notes.\n\n**Net asset statements plus a statement of cash flows.** A defined benefit pension plan that reports under ASC 960 is not required to present a statement of cash flows. What it adds to the net asset statements is benefit information.\n\n**The sponsor's funded status and net periodic pension cost amounts.** These belong in Panda's own statements under ASC 715. The plan's statements report the plan's own net assets and accumulated plan benefits, not the sponsor's amounts.\n\nThe other facts point the same way: Panda contributes what its actuary recommends, so it bears the investment risk, and the assets sit in a single pool rather than in individual accounts.",
+      "text": "The answer is \"Net asset statements plus accumulated plan benefit information.\" A benefit set by formula makes this a defined benefit plan, which reports its obligation.\n\n**Net asset statements only, with no benefit information.** That is enough for a defined contribution plan, but this plan promises a set benefit.\n\n**Net asset statements plus accumulated plan benefit information.** This is the answer. The benefit information, including significant changes, may be separate statements, combined, or in notes.\n\n**Net asset statements plus a statement of cash flows.** A plan under ASC 960 need not present cash flows.\n\n**The sponsor's funded status and net periodic pension cost amounts.** These belong in Panda's own statements under ASC 715.",
       "followups": [
         "What would make this a defined contribution plan instead?",
         "When is a plan encouraged to present a statement of cash flows?",
         "How does the plan's funded status come out of its statements?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00822.mcq-concept.v1",
+      "id": "MCQ-BAR-00822.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question combines two steps the chapter teaches: identify the kind of plan, then list what its statements include.\n\n**Identify the plan.** The deciding fact is what the sponsor promises. Panda promises each retiree 1.5% of final average salary for each year of service, a specified benefit from a formula. That makes it a defined benefit plan under ASC 960. Two other facts confirm it: Panda contributes what the actuary recommends, so poor returns mean larger contributions and the sponsor bears the investment risk, and the assets sit in one pool, with no individual accounts.\n\n**List the required statements.**\n\n| Required | Defined benefit | Defined contribution |\n|---|---|---|\n| Statement of net assets available for benefits | Yes | Yes |\n| Statement of changes in net assets available for benefits | Yes | Yes |\n| Actuarial present value of accumulated plan benefits, and the changes in it | Yes, as statements or in the notes | No |\n| Statement of cash flows | Not required | Not required |\n\nThe sponsor's funded status and net periodic pension cost belong to Panda's own pension accounting under ASC 715, not to the plan's statements. So Panda's plan presents the net asset statements plus accumulated plan benefit information. See [Required Financial Statements](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#required-financial-statements).",
+      "text": "First identify the plan. Panda promises a benefit from a formula, so it is a **defined benefit** plan under ASC 960. Panda also bears the investment risk, and there are no individual accounts.\n\nIt must present:\n\n- A statement of net assets available for benefits.\n- A statement of changes in net assets available for benefits.\n- The actuarial present value of accumulated plan benefits and the changes in it, as statements or in notes.\n\nA cash flow statement is not required.\n\nSee [Required Financial Statements](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#required-financial-statements).",
       "followups": [
         "As of what date is the benefit information measured?",
         "Must the benefit information all be in one place?",
         "Who bears the investment risk in a 401(k) plan?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00822.mcq-explain-choices": 1,
-    "MCQ-BAR-00822.mcq-concept": 1,
+    "MCQ-BAR-00822.mcq-explain-choices": 2,
+    "MCQ-BAR-00822.mcq-concept": 2,
     "MCQ-BAR-00822.mcq-remember": 1
   }
 }

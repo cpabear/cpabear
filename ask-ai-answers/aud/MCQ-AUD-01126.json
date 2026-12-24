@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-01126.mcq-concept.v1",
+      "id": "MCQ-AUD-01126.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what revenue means on the cash basis, and how to reach it from billing records.\n\nUnder the pure cash basis, there are no receivables, payables, accruals, or deferrals; the statements show cash received and cash paid. So the revenue line in a statement of revenues collected and expenses paid is the cash collected from clients during the year, not the amount billed.\n\nWhen the records give billings and the unpaid invoices at each end of the year, convert billings to collections. Invoices unpaid at the start of the year could be collected during it, and invoices unpaid at the end were not:\n\n| Item | Amount |\n|---|---:|\n| Billings in Year 2 | $900,000 |\n| Add: unpaid invoices at January 1 | 70,000 |\n| Less: unpaid invoices at December 31 | (110,000) |\n| Revenues collected | $860,000 |\n\nThe stem says no invoices were written off, so nothing left the unpaid balance without cash coming in, and the roll gives the cash received. Billings of $900,000 would be the accrual-basis figure, which has no place on this statement. The $620,000 of expenses paid goes on the same statement but does not change revenues collected. See [Cash Basis](/aud/completing-the-audit-and-reporting/special-purpose-frameworks#cash-basis).",
+      "text": "Cash-basis statements show only cash received and paid. So \"revenues collected\" is the cash collected, not the amount billed.\n\nTo get there from billings, add invoices unpaid at the start, which could be collected this year, and subtract invoices unpaid at the end, which were not:\n\n| Item | Amount |\n|---|---:|\n| Billings | $900,000 |\n| Add unpaid at January 1 | 70,000 |\n| Less unpaid at December 31 | (110,000) |\n| Revenues collected | $860,000 |\n\nWith no write-offs, nothing else left the unpaid balance. Expenses paid do not change this line. See [Cash Basis](/aud/completing-the-audit-and-reporting/special-purpose-frameworks#cash-basis).",
       "followups": [
         "What title goes on Sloth Bear's other cash-basis statement?",
         "How would unpaid vendor bills affect expenses paid?",
         "Does the report on these statements restrict its use?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01126.mcq-steps.v1",
+      "id": "MCQ-AUD-01126.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Identify the basis.** Sloth Bear prepares cash-basis statements, so revenue is the cash collected in Year 2, not the $900,000 billed.\n2. **Start with billings.** $900,000 billed during Year 2.\n3. **Add the beginning unpaid invoices.** The $70,000 unpaid at January 1 could be collected in Year 2: $900,000 + $70,000 = $970,000.\n4. **Subtract the ending unpaid invoices.** The $110,000 still unpaid at December 31 was not collected: $970,000 - $110,000 = $860,000.\n5. **Check for write-offs.** There were none, so nothing else came out of the unpaid balance without cash.\n6. **Set aside the expenses.** The $620,000 paid is reported as expenses paid and does not change revenues collected.\n\nSloth Bear reports revenues collected of $860,000.\n\nOn the exam, check the direction: when unpaid invoices rise during the year, here by $40,000, cash collected is less than billings.",
+      "text": "1. **Identify the basis.** Cash basis, so revenue means cash collected, not the $900,000 billed.\n2. **Add beginning unpaid invoices.** $900,000 + $70,000 = $970,000.\n3. **Subtract ending unpaid invoices.** $970,000 - $110,000 = $860,000. The $110,000 has not arrived.\n4. **Ignore other items.** No write-offs occurred, and the $620,000 of expenses paid is a separate line.\n\nRevenues collected are **$860,000**.",
       "followups": [
         "What if Sloth Bear had written off $10,000 of invoices?",
         "Do the year-end unpaid invoices appear anywhere in the statements?",
         "Would Year 2 revenue under GAAP be $900,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-01126.mcq-explain-choices": 1,
-    "MCQ-AUD-01126.mcq-concept": 1,
-    "MCQ-AUD-01126.mcq-steps": 1
+    "MCQ-AUD-01126.mcq-concept": 2,
+    "MCQ-AUD-01126.mcq-steps": 2
   }
 }

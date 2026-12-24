@@ -30,9 +30,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-controls-in-business-processes.control-type-matching.card-matters.v1",
+          "id": "aud-controls-in-business-processes.control-type-matching.card-matters.v2",
           "preset": "card-matters",
-          "text": "The types act at different moments, and a company needs more than one. If all it has is a monthly reconciliation, it learns of a $60,000 payment to a false vendor about three weeks after the money left. If all it has is approvals, it never hears about what slipped past them.\n\nFor the auditor, the type also says what evidence to expect. An approval leaves a name and a date, a lock leaves a setting, and a split of duties leaves nothing at all, so someone has to look at who has access to what. Ask for the wrong thing, and a missing control can go unnoticed.",
+          "text": "The types act at different times, so a company needs several. Reconciliations alone catch a payment to a false vendor only after the money is gone. Approvals alone miss whatever slips past them. The type also tells the auditor what evidence to seek, such as a signature, a system setting, or a list of access rights.",
           "followups": [
             "What is the difference between preventive and detective controls?",
             "How does the auditor test segregation of duties?",
@@ -45,7 +45,7 @@
       "versions": {
         "aud-controls-in-business-processes.control-type-matching.card-plain": 1,
         "aud-controls-in-business-processes.control-type-matching.card-example": 1,
-        "aud-controls-in-business-processes.control-type-matching.card-matters": 1
+        "aud-controls-in-business-processes.control-type-matching.card-matters": 2
       }
     },
     {
@@ -946,9 +946,9 @@
       "hash": "52cb3f364574",
       "answers": [
         {
-          "id": "aud-controls-in-business-processes.fixed-asset-direction.card-plain.v1",
+          "id": "aud-controls-in-business-processes.fixed-asset-direction.card-plain.v2",
           "preset": "card-plain",
-          "text": "Take the list and go looking for each item, and you will discover what is on the list but gone. Start with the items in the room and look for each on the list, and you will discover what is there but was never written down.\n\nNeither walk can do the other's job. A scrapped machine is not in the room, so you will never bump into it. A machine that was never listed will not send you anywhere. So the starting point decides what you can find: from the list, things that do not exist; from the floor, things that are missing from the list.",
+          "text": "Start from the register and look for each item, and you find assets listed but gone. Start from the floor and look up each item in the register, and you find assets never recorded.\n\nNeither direction can do the other's job. The place you start decides which problem you can see.",
           "followups": [
             "Does the same logic apply to inventory counts?",
             "Why might an asset's cost be expensed?",
@@ -983,7 +983,7 @@
         }
       ],
       "versions": {
-        "aud-controls-in-business-processes.fixed-asset-direction.card-plain": 1,
+        "aud-controls-in-business-processes.fixed-asset-direction.card-plain": 2,
         "aud-controls-in-business-processes.fixed-asset-direction.card-example": 1,
         "aud-controls-in-business-processes.fixed-asset-direction.card-matters": 1
       }
@@ -993,9 +993,9 @@
       "hash": "238f319805e6",
       "answers": [
         {
-          "id": "aud-controls-in-business-processes.register-to-ledger-reconciliation.card-plain.v1",
+          "id": "aud-controls-in-business-processes.register-to-ledger-reconciliation.card-plain.v2",
           "preset": "card-plain",
-          "text": "If two people copy down the same wrong phone number, comparing their notes will not help. The notes agree. You have to dial.\n\nThe register and the ledger are both told about an asset by the same paperwork. When a machine is scrapped and no one sends a notice, neither hears of it, so both go on listing it and both go on depreciating it. Setting them side by side shows a perfect match. The only way to learn that the machine is gone is to go and look for it, and the person looking should not be one of those who may have lost it.",
+          "text": "The register and the ledger get their information from the same paperwork. If a machine is scrapped and nobody reports it, both still list it, and both keep depreciating it. So they agree, though both are wrong.\n\nOnly going to look for the machine shows that it is gone.",
           "followups": [
             "What errors does this reconciliation find?",
             "What should a disposal notice contain?",
@@ -1030,7 +1030,7 @@
         }
       ],
       "versions": {
-        "aud-controls-in-business-processes.register-to-ledger-reconciliation.card-plain": 1,
+        "aud-controls-in-business-processes.register-to-ledger-reconciliation.card-plain": 2,
         "aud-controls-in-business-processes.register-to-ledger-reconciliation.card-example": 1,
         "aud-controls-in-business-processes.register-to-ledger-reconciliation.card-matters": 1
       }
@@ -1346,9 +1346,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-controls-in-business-processes.extent-of-control-work.card-matters.v1",
+          "id": "aud-controls-in-business-processes.extent-of-control-work.card-matters.v2",
           "preset": "card-matters",
-          "text": "Too small a sample can miss a whole season. If the auditor looks at two weeks in October and both are fine, nobody learns that the reviews stopped for six weeks in the summer, when overtime was at its highest. Wages from that stretch were never questioned, and the auditor has cut the testing of payroll on the strength of the control.\n\nWhere the items fall matters as much as how many there are: ten weeks all taken from November say nothing about spring. The opposite waste is real too. Examining 30 items just to show that a control exists spends the client's money on a settled question.",
+          "text": "Seeing a control work once shows only that it exists and is in use. A weekly review could still have stopped for six busy summer weeks. So the auditor samples across the period, especially when relying on the control to do less substantive testing. A sample that misses that stretch gives false comfort.",
           "followups": [
             "What does \"period of reliance\" mean?",
             "How does planned reliance change the sample size?",
@@ -1361,7 +1361,7 @@
       "versions": {
         "aud-controls-in-business-processes.extent-of-control-work.card-plain": 1,
         "aud-controls-in-business-processes.extent-of-control-work.card-example": 1,
-        "aud-controls-in-business-processes.extent-of-control-work.card-matters": 1
+        "aud-controls-in-business-processes.extent-of-control-work.card-matters": 2
       }
     },
     {
@@ -1898,9 +1898,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-controls-in-business-processes.revenue-control-match.card-example.v1",
+          "id": "aud-controls-in-business-processes.revenue-control-match.card-example.v2",
           "preset": "card-example",
-          "text": "One week at Koala Co.:\n\n- A clerk tries to type $70 for an item priced at $80. The field is locked, and the invoice goes out at $80.\n- On December 30, a salesperson asks for an invoice on an order that ships on January 4. The system has no shipment, so it makes no invoice.\n- A truck leaves with $5,600 of goods, and the overnight transfer to billing skips it. The next morning's report lists the shipment as not invoiced, and the billing supervisor bills it.\n\nThe second control could not have helped with the third problem. A system that bills only the shipments it knows about cannot bill one it was never told about.",
+          "text": "At Koala Co., a clerk tries to bill $70 for an $80 item, but the price field is locked. A salesperson asks for an invoice before the goods ship, but the system refuses without a shipment.\n\nThen $5,600 of goods leaves and never reaches billing. Only the next morning's shipments-not-invoiced report catches it, and it gets billed.",
           "followups": [
             "What if nobody had read the morning report?",
             "Why does the December 30 request matter?",
@@ -1924,7 +1924,7 @@
       ],
       "versions": {
         "aud-controls-in-business-processes.revenue-control-match.card-plain": 1,
-        "aud-controls-in-business-processes.revenue-control-match.card-example": 1,
+        "aud-controls-in-business-processes.revenue-control-match.card-example": 2,
         "aud-controls-in-business-processes.revenue-control-match.card-matters": 1
       }
     },

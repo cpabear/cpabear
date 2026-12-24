@@ -3,33 +3,33 @@
   "hash": "02d27b62f45c",
   "answers": [
     {
-      "id": "MCQ-REG-00208.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00208.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is both Polar Co. and the promoter. A promoter who signs a contract for a corporation not yet formed is personally liable on it. The corporation becomes liable too once it adopts the contract, and the promoter stays liable unless the other party agrees to a novation releasing the promoter.\n\n**Both Polar Co. and the promoter.** This is the answer. Polar's board adopted the lease, and Polar paid rent under it, so Polar is liable. The landlord never agreed to release the promoter, so there was no novation, and the promoter is still liable. The landlord may recover the unpaid rent from either one.\n\n**Polar Co. only, because its board adopted the lease.** Adoption adds Polar as a liable party; it does not remove the promoter. Only a novation does that, and a novation needs the landlord's agreement.\n\n**The promoter only, because Polar did not exist when the lease was signed.** Polar was not bound by the lease when it came into existence, since a corporation is not bound by a promoter's contracts automatically. But it became bound when its board adopted the lease.\n\n**Neither, because a corporation cannot be bound by a contract signed before it existed.** This gets both parties wrong. The promoter is personally liable from the moment of signing, and a corporation can take on a pre-incorporation contract by adopting it.",
+      "text": "The answer is both Polar Co. and the promoter. A promoter who signs for a corporation not yet formed is personally liable. Adoption makes the corporation liable too, and the promoter stays liable unless there is a novation (the other party agrees to release the promoter).\n\n**Both Polar Co. and the promoter.** This is the answer. Polar adopted the lease, and the landlord never released the promoter. The landlord may recover from either.\n\n**Polar Co. only, because its board adopted the lease.** Adoption adds Polar. It does not remove the promoter.\n\n**The promoter only, because Polar did not exist when the lease was signed.** Polar was not bound at first, but it became bound when its board adopted the lease.\n\n**Neither, because a corporation cannot be bound by a contract signed before it existed.** The promoter is liable from signing, and a corporation can adopt the contract later.",
       "followups": [
         "What if the landlord had agreed to a novation?",
         "Who files the articles of incorporation?",
         "When does a corporation legally come into existence?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00208.mcq-concept.v1",
+      "id": "MCQ-REG-00208.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests liability on contracts a promoter signs before a corporation exists.\n\nA corporation exists only once its articles of incorporation are filed. Before then, there is no corporation to bind, so the person who signs for the future corporation, the promoter, is personally liable on the contract. After incorporation, the corporation can take the contract on, but taking it on does not by itself let the promoter off.\n\n| Event | Corporation liable? | Promoter liable? |\n|---|---|---|\n| Promoter signs before incorporation | No | Yes |\n| Corporation adopts the contract, expressly or by accepting its benefits | Yes | Yes, still |\n| Other party agrees to a novation substituting the corporation | Yes | No, released |\n\nA novation is an agreement in which the other party accepts the corporation in place of the promoter. It needs the other party's consent, because it gives up that party's claim against the promoter.\n\nPolar's board adopted the lease, and Polar paid three months' rent, so Polar is liable. The landlord never agreed to release the promoter, so there was no novation, and the promoter remains liable. The landlord may recover the unpaid rent from Polar or from the promoter. See [Formation](/reg/business-law/business-structures#formation).",
+      "text": "A corporation does not exist until its articles are filed. So a promoter who signs for it beforehand is personally liable. The corporation can take the contract on later, but that does not by itself release the promoter.\n\n| Event | Corporation liable? | Promoter liable? |\n|---|---|---|\n| Promoter signs before incorporation | No | Yes |\n| Corporation adopts, expressly or by accepting benefits | Yes | Yes, still |\n| Other party agrees to a novation substituting the corporation | Yes | No |\n\nA novation needs the other party's consent, because that party gives up a claim against the promoter. Polar adopted the lease, but the landlord agreed to no novation. See [Formation](/reg/business-law/business-structures#formation).",
       "followups": [
         "What must the articles of incorporation state?",
         "Who adopts a corporation's bylaws?",
         "Can paying rent alone count as adopting the lease?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00208.mcq-explain-choices": 1,
-    "MCQ-REG-00208.mcq-concept": 1,
+    "MCQ-REG-00208.mcq-explain-choices": 2,
+    "MCQ-REG-00208.mcq-concept": 2,
     "MCQ-REG-00208.mcq-remember": 1
   }
 }

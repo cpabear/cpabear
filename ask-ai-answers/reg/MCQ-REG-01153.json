@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-01153.mcq-concept.v1",
+      "id": "MCQ-REG-01153.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests what happens to a capital loss carryforward in a later year. The idea is that an unused capital loss is not a separate deduction waiting for ordinary income. It is a loss that moves into the next year and joins that year's capital gains and losses as if it had happened then.\n\nThe rule: an individual may deduct up to $3,000 of net capital loss against ordinary income each year ($1,500 for married filing separately). Any excess carries forward indefinitely and keeps its short-term or long-term character. In the later year, the carryforward joins the netting: a short-term carryforward goes into the short-term group, and a long-term carryforward into the long-term group. The $3,000 limit applies only to whatever net capital loss remains after that netting.\n\nApplied to Ravi: his $5,000 short-term carryforward joins his $7,000 short-term gain, leaving a $2,000 net short-term gain. His long-term items net to $6,000 - $1,000 = a $5,000 net long-term gain. Both groups end with gains, so the carryforward is used up in full against the short-term gain, and the $3,000 limit does not apply because there is no net loss.\n\nThe chapter covers this in [Annual Deduction Limit and Carryforward](/reg/taxation-of-individuals/loss-limitations#annual-deduction-limit-and-carryforward).",
+      "text": "An unused capital loss carries forward and keeps its short-term or long-term character. In the later year it joins that year's netting, as if it happened then. The $3,000 limit on deducting against ordinary income ($1,500 married filing separately) applies only to a net loss left after netting.\n\nRavi's $5,000 carryforward reduces his short-term gain. Both groups still end in gains, so the limit never applies. See [Annual Deduction Limit and Carryforward](/reg/taxation-of-individuals/loss-limitations#annual-deduction-limit-and-carryforward).",
       "followups": [
         "Can an individual carry capital losses back to earlier years?",
         "Which loss does the $3,000 deduction use up first?",
         "How long can a capital loss carryforward last?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-01153.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-01153.mcq-explain-choices": 1,
-    "MCQ-REG-01153.mcq-concept": 1,
+    "MCQ-REG-01153.mcq-concept": 2,
     "MCQ-REG-01153.mcq-steps": 1
   }
 }

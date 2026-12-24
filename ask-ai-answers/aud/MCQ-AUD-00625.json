@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00625.mcq-concept.v1",
+      "id": "MCQ-AUD-00625.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how planned reliance sets the tolerable deviation rate, and how the tolerable rate drives sample size.\n\nThe **tolerable deviation rate** is the highest rate of deviation the auditor can accept and still rely on the control at the planned level. The auditor sets it before selecting the sample, based on how much reliance it plans to place on the control.\n\nThe chain runs like this:\n\n1. **More reliance** means the control replaces more substantive testing.\n2. So the auditor can tolerate **less deviation**: a lower tolerable rate.\n3. Showing that the true rate is below a lower limit takes **more evidence**: a larger sample.\n\nThe tolerable rate moves opposite to sample size. In the chapter's figures, at 95% confidence with no deviations expected, a 5% tolerable rate requires 59 items, and doubling it to 10% cuts the sample to 29. At the far end, if the auditor plans no reliance at all, the control is not tested.\n\nBear plans heavy reliance on the three-way match (Control 1), to greatly reduce its substantive tests of accounts payable, and only moderate reliance on the review of monthly sales reports (Control 2). So Control 1 gets a lower tolerable rate and a larger sample. See [Tolerable Deviation Rate](/aud/audit-sampling/sampling-for-tests-of-controls#tolerable-deviation-rate).",
+      "text": "The **tolerable deviation rate** is the highest rate of deviation the auditor can accept and still rely on the control as planned. It is set before selecting the sample.\n\n1. **More reliance** means the control replaces more substantive testing.\n2. So the auditor tolerates **less deviation**.\n3. Proving the true rate is below a lower limit takes a **larger sample**.\n\nAt 95% confidence with no deviations expected, a 5% tolerable rate needs 59 items and 10% needs 29. So Bear's heavily relied-on match gets the tighter limit and more items. See [Tolerable Deviation Rate](/aud/audit-sampling/sampling-for-tests-of-controls#tolerable-deviation-rate).",
       "followups": [
         "Which other factors drive attribute sample size?",
         "How does the confidence level affect the sample?",
         "Why does population size matter so little?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00625.mcq-explain-choices": 1,
-    "MCQ-AUD-00625.mcq-concept": 1,
+    "MCQ-AUD-00625.mcq-concept": 2,
     "MCQ-AUD-00625.mcq-remember": 1
   }
 }

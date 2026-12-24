@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01010.mcq-concept.v1",
+      "id": "MCQ-BAR-01010.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the RSI schedule a cost-sharing employer presents in place of the full rollforward.\n\nThe idea: in a cost-sharing plan, many employers pool their obligations, so no single employer has a pension liability of its own to roll forward. Each reports a share of the plan's collective net pension liability, usually based on its share of contributions, and its RSI is built around that share.\n\nThe schedule of the employer's proportionate share of the net pension liability shows, for each of ten years:\n\n| Column | Grizzly |\n|---|--:|\n| Proportion of the collective net pension liability | 1.5% |\n| Proportionate share (amount) | $3,000,000 |\n| Covered payroll | $2,500,000 |\n| Proportionate share as a percentage of covered payroll | 120.0% |\n| Plan fiduciary net position as a percentage of the total pension liability | 77.8% |\n\nThe collective net pension liability is $900,000,000 - $700,000,000 = $200,000,000, and Grizzly's share is 1.5% × $200,000,000 = $3,000,000. Relating it to Grizzly's own covered payroll gives $3,000,000 ÷ $2,500,000 = 120.0%. The last column, 77.8%, is the plan's funded ratio, the same for every employer. The $350,000 contribution belongs in the separate schedule of employer contributions. See [Schedules for Cost-Sharing Employers](/bar/governmental-financial-statements/required-supplementary-information#schedules-for-cost-sharing-employers).",
+      "text": "In a cost-sharing plan, many employers pool their obligations, so none has its own liability to roll forward. Each reports a share of the plan's collective net pension liability, usually based on its share of contributions.\n\nThe schedule of proportionate share shows, for ten years, the employer's proportion, the dollar share, covered payroll, the share as a percentage of payroll, and the plan's funded ratio, which is the same for every employer. See [Schedules for Cost-Sharing Employers](/bar/governmental-financial-statements/required-supplementary-information#schedules-for-cost-sharing-employers).",
       "followups": [
         "As of what date is this schedule measured?",
         "How does a single employer's first schedule differ?",
         "What would a proportion of 2.0% change?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01010.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01010.mcq-explain-choices": 1,
-    "MCQ-BAR-01010.mcq-concept": 1,
+    "MCQ-BAR-01010.mcq-concept": 2,
     "MCQ-BAR-01010.mcq-steps": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "16b8fca7592b",
   "answers": [
     {
-      "id": "MCQ-REG-00204.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00204.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is running daily operations and signing the LP's contracts with suppliers. Under RULPA, a limited partner who participates in control of the business can lose limited liability to third parties who reasonably believed she was a general partner, and running the business and signing its contracts is exactly that conduct.\n\n**Advising the general partner on marketing strategy.** Consulting with and advising a general partner is on RULPA's list of acts that are not participating in control. Lee can offer views; the general partner still decides.\n\n**Voting to remove the general partner for misconduct.** Voting on the admission or removal of a general partner is also on the protected list, along with votes on dissolution and a sale of substantially all the assets. These are fundamental matters an investor may weigh in on.\n\n**Working for the LP as a salaried employee in its warehouse.** Working for the partnership as an employee or contractor is protected too. Lee takes direction; she does not run the business.\n\n**Running daily operations and signing the LP's contracts with suppliers.** This is the answer. Here Lee acts like a general partner toward the very suppliers she deals with, so a supplier could reasonably believe she is one. That is participating in control, and it can make her personally liable to those suppliers.\n\nUnder newer statutes based on the 2001 uniform act, the control rule is gone, and Lee would keep limited liability even here. The question says the state follows RULPA, so the control rule applies.",
+      "text": "The answer is running daily operations and signing the LP's contracts with suppliers. Under the Revised Uniform Limited Partnership Act (RULPA), a limited partner who takes part in control can be liable to third parties who reasonably believe, from that conduct, that the partner is a general partner.\n\n**Advising the general partner on marketing strategy.** Advising a general partner is on the list of acts that are not control. The general partner still decides.\n\n**Voting to remove the general partner for misconduct.** Voting on admitting or removing a general partner is also protected.\n\n**Working for the LP as a salaried employee in its warehouse.** Working for the LP as an employee or contractor is not control. Lee takes direction and does not run the business.\n\n**Running daily operations and signing the LP's contracts with suppliers.** This is the answer. This is management. Suppliers dealing with Lee could reasonably take Lee for a general partner.",
       "followups": [
         "Can a limited partner guarantee the LP's debts safely?",
         "What does a general partner's liability look like?",
         "Would Lee be liable in a state using the 2001 act?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00204.mcq-concept.v1",
+      "id": "MCQ-REG-00204.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a limited partner can lose limited liability under the Revised Uniform Limited Partnership Act (RULPA).\n\nA limited partnership pairs at least one general partner, who manages the business and has unlimited liability, with at least one limited partner, who invests but does not manage and whose liability is limited to her capital contribution. The bargain is liability protection in exchange for staying out of control.\n\nUnder RULPA, a limited partner who participates in control of the business can be personally liable to third parties who transact business with the LP reasonably believing, from her conduct, that she is a general partner. RULPA also lists activities that are not participating in control:\n\n- Working for the LP as an employee or contractor\n- Consulting with and advising a general partner\n- Guaranteeing the LP's debts\n- Voting on fundamental matters, such as dissolution, a sale of substantially all the assets, or the admission or removal of a general partner\n\nLee's advising, her vote to remove the general partner, and her warehouse job all appear on that list. Running daily operations and signing supplier contracts does not: it is management, and a supplier dealing with her could reasonably take her for a general partner. That is the act most likely to make Lee personally liable.\n\nNewer statutes based on the 2001 uniform act drop the control rule, but this LP is organized under RULPA, and the control rule still appears on the exam. See [Limited Partnership](/reg/business-law/business-structures#limited-partnership).",
+      "text": "A limited partnership pairs general partners, who manage and have unlimited liability, with limited partners, who risk only their contributions. The trade is protection for staying out of control.\n\nUnder RULPA, a limited partner who participates in control can be liable to third parties who do business with the LP reasonably believing, from that conduct, that the partner is a general partner. These are not control:\n\n- Working for the LP as an employee or contractor\n- Consulting with and advising a general partner\n- Guaranteeing the LP's debts\n- Voting on fundamental matters, such as dissolution, selling substantially all assets, or admitting or removing a general partner\n\nDaily management is not on the list. Newer statutes based on the 2001 act drop the control rule. See [Limited Partnership](/reg/business-law/business-structures#limited-partnership).",
       "followups": [
         "How is a limited partnership formed?",
         "Does a limited partner's withdrawal dissolve the LP?",
         "Who can bind a limited partnership to a contract?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00204.mcq-explain-choices": 1,
-    "MCQ-REG-00204.mcq-concept": 1,
+    "MCQ-REG-00204.mcq-explain-choices": 2,
+    "MCQ-REG-00204.mcq-concept": 2,
     "MCQ-REG-00204.mcq-remember": 1
   }
 }

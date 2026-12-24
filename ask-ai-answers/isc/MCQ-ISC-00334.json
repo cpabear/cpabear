@@ -3,33 +3,33 @@
   "hash": "e4da7fae8995",
   "answers": [
     {
-      "id": "MCQ-ISC-00334.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00334.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is agreement of the invoices' count and total to the old system. The risk named is that invoices are lost or changed in the move, and only a comparison of what arrived with what left can detect that.\n\n**Approval of the conversion plan by the project steering committee.** Approving the plan is part of project governance, which a system change needs. But approval happens before the move and looks at the plan, not the data. It cannot show whether the 3,200 invoices arrived intact.\n\n**Training for AP clerks on the new system before it goes live.** Training prepares the clerks to use the new system well. It does nothing to check the data moved into it.\n\n**Agreement of the invoices' count and total to the old system.** This is the answer. After the move, the number of open invoices in the new system and their total are compared with the same figures from the old system: 3,200 invoices and $4.6 million. A missing invoice lowers the count, a duplicated one raises it, and a changed amount moves the total, so a difference shows something went wrong. A hash total of invoice numbers, or a comparison invoice by invoice, adds detail and catches errors that happen to offset, such as one invoice dropped and another of the same amount duplicated.\n\n**Restriction of access to the new system by user role.** Role-based access controls who can use the new system and what they can do. It does not tell anyone whether the converted data is complete and accurate.\n\nAll four belong in a well-run system change, but only one addresses this risk. The chapter lists the controls a system change needs as project governance, testing, controls over data conversion, and review after go-live; the conversion control is the one aimed at lost or altered data.",
+      "text": "The answer is agreement of the invoices' count and total to the old system. Only comparing what arrived with what left detects lost or changed invoices.\n\n**Approval of the conversion plan by the project steering committee.** Approval precedes the move and examines the plan, not the data.\n\n**Training for AP clerks on the new system before it goes live.** It helps clerks use the system but checks none of the data.\n\n**Agreement of the invoices' count and total to the old system.** This is the answer. The new system should show 3,200 invoices totaling $4.6 million. A hash total or invoice-by-invoice comparison also catches offsetting errors.\n\n**Restriction of access to the new system by user role.** This controls who can use the system, not whether converted data is complete.",
       "followups": [
         "What is a hash total, and what does it catch?",
         "What errors would a count and total comparison miss?",
         "What should the review after go-live look at?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00334.mcq-concept.v1",
+      "id": "MCQ-ISC-00334.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the controls a system change needs, and which of them addresses data conversion risk.\n\nIn plain English: a new system can remove whole categories of manual work, but moving to it carries its own risks. One of the largest is the move itself. When thousands of records are extracted from the old system and loaded into the new one, some can be dropped, duplicated, or altered on the way. The way to know is to compare what came out with what went in.\n\nThe rule from the chapter's table of improvements and their controls: a system change needs project governance, testing, controls over data conversion, and review after go-live. Each answers a different risk:\n\n| Control | Risk it addresses |\n|---|---|\n| Project governance, such as steering committee approval | A poorly planned or unapproved project |\n| Testing | A system that does not work as intended |\n| Controls over data conversion, such as agreeing counts and totals | Records lost, duplicated, or changed in the move |\n| Review after go-live | Problems that appear once the system is in use |\n\nGrizzly is moving 3,200 open vendor invoices, totaling $4.6 million, over a weekend. Agreeing the count and total loaded into the new system to the same figures from the old system shows whether any invoice was lost or changed. Because two errors can offset, such as one invoice dropped and another of the same amount duplicated, a hash total of invoice numbers or a comparison invoice by invoice adds assurance. Plan approval, training, and access restrictions are needed too, but none of them would detect a missing invoice. See [Choosing Improvements](/isc/data-management/reconciling-and-improving-processes#choosing-improvements).",
+      "text": "Moving to a new system carries risks of its own. A big one is conversion: records can be dropped, duplicated, or altered. A system change needs:\n\n| Control | Risk it addresses |\n|---|---|\n| Project governance, such as steering committee approval | A poorly planned or unapproved project |\n| Testing | A system that does not work as intended |\n| Controls over data conversion, such as agreeing counts and totals | Records lost, duplicated, or changed in the move |\n| Review after go-live | Problems that appear once the system is in use |\n\nAgreeing count and total shows whether Grizzly's invoices survived the weekend move. Because errors can offset, such as one invoice dropped and another of equal amount duplicated, a hash total of invoice numbers or a line-by-line comparison adds assurance.\n\nSee [Choosing Improvements](/isc/data-management/reconciling-and-improving-processes#choosing-improvements).",
       "followups": [
         "Why is a system change riskier than configuring the ERP?",
         "Would agreeing the count alone be enough here?",
         "How do the four system-change controls differ in timing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00334.mcq-explain-choices": 1,
-    "MCQ-ISC-00334.mcq-concept": 1,
+    "MCQ-ISC-00334.mcq-explain-choices": 2,
+    "MCQ-ISC-00334.mcq-concept": 2,
     "MCQ-ISC-00334.mcq-remember": 1
   }
 }

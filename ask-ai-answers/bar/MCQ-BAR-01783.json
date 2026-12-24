@@ -3,28 +3,28 @@
   "hash": "ddc4c580ea90",
   "answers": [
     {
-      "id": "MCQ-BAR-01783.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-01783.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $442,000. Nonspendable fund balance covers amounts not in spendable form and amounts that must be kept intact; anything that can be spent, or whose proceeds are already restricted, goes elsewhere.\n\n**$42,000.** This counts only the inventory ($30,000) and the prepaid insurance ($12,000). It leaves out the permanent fund's principal, perhaps because a donor imposed the requirement and that sounds like a restriction. But principal that must be kept intact cannot be spent at all, so it is nonspendable. Only the earnings it produces can be spent.\n\n**$442,000.** This is the answer: $30,000 + $12,000 + $400,000. The inventory and prepaid insurance are not in spendable form, and the principal must be kept intact.\n\n**$467,000.** This adds the $25,000 of permanent fund earnings. The donor allows the earnings to be spent on cemetery care, so they are spendable resources with an outside constraint: restricted fund balance.\n\n**$592,000.** This adds the $150,000 of housing loans. Long-term receivables are normally nonspendable, but when their collections are already restricted, committed, or assigned, they go in that classification instead. The federal grant requires the collections to fund new housing loans, so the loans are restricted.\n\n| Item | Classification |\n|---|---|\n| Supplies inventory | Nonspendable |\n| Prepaid insurance | Nonspendable |\n| Permanent fund principal | Nonspendable |\n| Permanent fund earnings | Restricted |\n| Housing loans receivable | Restricted |",
+      "text": "The answer is $442,000. Nonspendable fund balance covers amounts not in spendable form and amounts that must be kept intact.\n\n**$42,000.** This leaves out the $400,000 of permanent fund principal. It must be kept intact, so it cannot be spent and is nonspendable.\n\n**$442,000.** This is the answer: $30,000 of inventory, $12,000 of prepaid insurance, and $400,000 of principal.\n\n**$467,000.** This adds the $25,000 of permanent fund earnings. They may be spent on cemetery care, so they are restricted, not nonspendable.\n\n**$592,000.** This adds the $150,000 of housing loans. The federal grant restricts what the collections can fund, so the loans are restricted.",
       "followups": [
         "When does a long-term receivable stay nonspendable?",
         "How is permanent fund principal shown in net position?",
         "What happens to nonspendable balance when inventory is used?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-01783.mcq-concept.v1",
+      "id": "MCQ-BAR-01783.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests nonspendable fund balance. The idea is simple: part of a fund's balance is tied up in things that cannot be spent, either because of what they are or because someone requires them to be kept.\n\nThe rule has two legs:\n\n- **Not in spendable form.** Inventory and prepaid items will be used, not spent. Long-term receivables and property acquired for resale are included too, unless the proceeds when collected or sold are already restricted, committed, or assigned. In that case they go in that classification instead.\n- **Required to be kept intact.** The principal of a permanent fund, which a donor or a law requires the government to keep, is the classic example.\n\nNonspendable does not mean never spent; it means not spendable now.\n\nApplied to Bear City: the general fund's inventory ($30,000) and prepaid insurance ($12,000) are not in spendable form, and the permanent fund's principal ($400,000) must be kept intact, for total nonspendable fund balance of $442,000. The permanent fund's earnings can be spent on cemetery care, so they are restricted. The housing loans' collections are restricted by the federal grant, so the loans are restricted rather than nonspendable.\n\nThe chapter explains both legs in [Nonspendable](/bar/governmental-transactions-and-items/fund-balances-and-components#nonspendable).",
+      "text": "Fund balance is nonspendable when it is either:\n\n- **Not in spendable form:** inventory, prepaid items, and long-term receivables or property held for resale. Receivables or resale property whose proceeds are already restricted, committed, or assigned go there instead.\n- **Required to be kept intact:** such as permanent fund principal.\n\nSo the inventory, prepaid insurance, and principal count. The earnings and loans are restricted. Nonspendable does not mean the money is never used, only that it cannot be spent now. See [Nonspendable](/bar/governmental-transactions-and-items/fund-balances-and-components#nonspendable).",
       "followups": [
         "Is property held for resale always nonspendable?",
         "Why are the permanent fund's earnings restricted?",
         "What if the loan collections had no constraint?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01783.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01783.mcq-explain-choices": 1,
-    "MCQ-BAR-01783.mcq-concept": 1,
+    "MCQ-BAR-01783.mcq-explain-choices": 2,
+    "MCQ-BAR-01783.mcq-concept": 2,
     "MCQ-BAR-01783.mcq-steps": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00901.mcq-concept.v1",
+      "id": "MCQ-BAR-00901.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests where fees charged to new customers belong under GASB 103, and why investment income is not operating.\n\nThe idea: GASB 103 does not define operating revenue directly. It lists five nonoperating categories (subsidies, contributions to endowments, financing items, disposals of capital assets and inventory, and investment income and expenses), and everything else is operating. A fee that pays for a service the utility performs, such as hooking up a house, is part of the day-to-day business. A fee that helps pay for the system itself, its capacity, is a contribution toward capital assets.\n\nThe rule from the chapter: connection fees that only recover the cost of hooking up a new customer are operating revenue. Fees that also help pay for system capacity, often called system development or capital recovery fees, are capital contributions, reported with the other nonoperating revenues.\n\n| Item | Amount | Classification |\n|---|--:|---|\n| Charges for sewer service | $7,000,000 | Operating revenue |\n| Connection fees, hookup cost only | 250,000 | Operating revenue |\n| System development fees for plant capacity | 900,000 | Capital contribution: other nonoperating |\n| Investment income | 120,000 | Other nonoperating |\n\nTotal operating revenues are $7,000,000 + $250,000 = $7,250,000. The name of a fee matters less than what it pays for. See [Example](/bar/governmental-financial-statements/proprietary-funds-financial-statements#example).",
+      "text": "GASB 103 lists five nonoperating categories: subsidies, contributions to endowments, financing items, disposals of capital assets and inventory, and investment income and expenses. Everything else is operating.\n\nFor new-customer fees, ask what the fee pays for:\n\n- **Only the cost of hooking up:** operating revenue.\n- **System capacity** (system development or capital recovery fees): capital contribution, reported with other nonoperating revenue.\n\nSee [Example](/bar/governmental-financial-statements/proprietary-funds-financial-statements#example).",
       "followups": [
         "How would a developer's donated sewer lines be reported?",
         "Could investment income ever be operating revenue?",
         "What subtotal follows the capital contributions?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00901.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00901.mcq-explain-choices": 1,
-    "MCQ-BAR-00901.mcq-concept": 1,
+    "MCQ-BAR-00901.mcq-concept": 2,
     "MCQ-BAR-00901.mcq-steps": 1
   }
 }

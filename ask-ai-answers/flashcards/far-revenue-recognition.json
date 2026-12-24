@@ -241,9 +241,9 @@
       "hash": "873fdb8c536b",
       "answers": [
         {
-          "id": "far-revenue-recognition.modification-treatment.card-plain.v1",
+          "id": "far-revenue-recognition.modification-treatment.card-plain.v2",
           "preset": "card-plain",
-          "text": "A customer changes the order partway through. What kind of change is it?\n\n- **Really a new order.** They want extra items at the normal price. Leave the old deal alone and treat the extras as their own sale.\n- **A fresh start for the rest.** What is left can stand apart from what was delivered, but the price was renegotiated. Close the book on the past and spread the money still to come over the goods still to come.\n- **A change to one job in progress.** Adding a room to a half-built house changes the whole house. You cannot cut the job in two, so you remeasure all of it and correct the total today.",
+          "text": "When a customer changes an order partway through, ask what kind of change it is.\n\n- **Really a new order:** distinct extras at normal price. Treat them separately.\n- **A fresh start for the rest:** what is left is distinct from what was delivered. Leave past revenue alone and spread the remaining money over it.\n- **A change to one job:** what is left is not distinct. Correct the total now.",
           "followups": [
             "What makes the added goods distinct?",
             "How does the prospective method work in numbers?",
@@ -265,9 +265,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-revenue-recognition.modification-treatment.card-matters.v1",
+          "id": "far-revenue-recognition.modification-treatment.card-matters.v2",
           "preset": "card-matters",
-          "text": "The three treatments put the same total revenue in different periods, so the wrong one misstates more than one year. Suppose a seller treats discounted extra units as a separate contract. The units still due from the first order go out at the old, higher price, and the cheap ones come later. Revenue is overstated now and understated later.\n\nOn a construction job, the error is ignoring the past. If a design change makes the whole project more or less profitable, part of that belongs to work already done. A bank that releases loan money as the project advances needs to see the updated position, not last month's.",
+          "text": "The treatments give the same total revenue but put it in different periods, so a wrong choice misstates more than one year. Treating discounted extra units as a separate contract overstates revenue now. On a building job, skipping the catch-up ignores how a design change affects work already done.",
           "followups": [
             "When is a modification a separate contract?",
             "Is a catch-up adjustment a restatement of earlier years?",
@@ -278,9 +278,9 @@
         }
       ],
       "versions": {
-        "far-revenue-recognition.modification-treatment.card-plain": 1,
+        "far-revenue-recognition.modification-treatment.card-plain": 2,
         "far-revenue-recognition.modification-treatment.card-example": 1,
-        "far-revenue-recognition.modification-treatment.card-matters": 1
+        "far-revenue-recognition.modification-treatment.card-matters": 2
       }
     },
     {
@@ -711,9 +711,9 @@
       "hash": "c7fd609f2487",
       "answers": [
         {
-          "id": "far-revenue-recognition.significant-financing.card-plain.v1",
+          "id": "far-revenue-recognition.significant-financing.card-plain.v2",
           "preset": "card-plain",
-          "text": "When delivery and payment are far apart, a loan is hiding inside the sale.\n\nIf the customer pays two years after getting the goods, the seller has lent it the price. Part of what comes in later is interest, not a better price for the goods. If the customer pays two years ahead, the customer is the lender, and the seller has had the use of its money. That costs something too, even when nobody mentions interest.\n\nSo the accounting pulls the two apart: a sale and a loan with interest. For gaps of a year or less, the interest is usually too small to bother with.",
+          "text": "A long gap between delivery and payment hides a loan inside the sale. If the customer pays late, the seller is the lender and earns interest. If the customer pays early, the seller is the borrower and has interest expense. A gap expected to be a year or less can be ignored.",
           "followups": [
             "What if the gap were exactly one year?",
             "Why does prepayment make revenue larger than the cash?",
@@ -748,7 +748,7 @@
         }
       ],
       "versions": {
-        "far-revenue-recognition.significant-financing.card-plain": 1,
+        "far-revenue-recognition.significant-financing.card-plain": 2,
         "far-revenue-recognition.significant-financing.card-example": 1,
         "far-revenue-recognition.significant-financing.card-matters": 1
       }
@@ -1040,9 +1040,9 @@
       "hash": "23133f1824f5",
       "answers": [
         {
-          "id": "far-revenue-recognition.over-time-criteria.card-plain.v1",
+          "id": "far-revenue-recognition.over-time-criteria.card-plain.v2",
           "preset": "card-plain",
-          "text": "Does the customer receive this bit by bit, or all at once at the end? The three criteria are three ways of getting it bit by bit.\n\n- They use the service up as it happens, like an office being cleaned.\n- The thing is growing in their hands, like an extension on a building they own.\n- The thing is so particular to them that the seller could not readily sell it to anyone else, and they must pay for what is done so far even if they walk away.\n\nIf none fits, the seller is making its own inventory until the day of the handover.",
+          "text": "The question is whether the customer gets the work bit by bit. Any one of these shows it:\n\n- They use up the service as it happens, like office cleaning.\n- They control the thing as it is built, like an extension on their building.\n- The seller has no other use for it, and the customer must pay for work done so far.\n\nIf none fits, revenue waits until control passes.",
           "followups": [
             "What does alternative use mean?",
             "How is progress measured once a criterion is met?",
@@ -1052,9 +1052,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-revenue-recognition.over-time-criteria.card-example.v1",
+          "id": "far-revenue-recognition.over-time-criteria.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co. builds a machine to one customer's unusual specifications, in Koala's own plant. The customer does not control it during construction, so the first two criteria fail. No one else could use it without a costly rebuild, so it has no alternative use. That leaves the right to payment.\n\n- **If the customer cancels, it must pay for all work done, with a reasonable profit.** Criterion 3 is met, so revenue is recognized **over time**.\n- **If the customer cancels, it loses only a 5% deposit.** Koala has no right to payment for its work, so revenue waits until **control passes**, such as at delivery.\n\nThe machine is the same. The contract terms decide.",
+          "text": "Koala Co. builds a machine to one customer's unusual specifications in Koala's own plant. The customer does not control it during construction. No one else could use it without a costly rebuild, so it has no alternative use. The contract terms on payment decide:\n\n- **On cancellation, the customer pays for all work done plus a reasonable profit:** revenue is recognized **over time**.\n- **On cancellation, it loses only a 5% deposit:** revenue waits until **control passes**, such as at delivery.",
           "followups": [
             "What if the machine were a standard model?",
             "Which method would measure Koala's progress?",
@@ -1077,8 +1077,8 @@
         }
       ],
       "versions": {
-        "far-revenue-recognition.over-time-criteria.card-plain": 1,
-        "far-revenue-recognition.over-time-criteria.card-example": 1,
+        "far-revenue-recognition.over-time-criteria.card-plain": 2,
+        "far-revenue-recognition.over-time-criteria.card-example": 2,
         "far-revenue-recognition.over-time-criteria.card-matters": 1
       }
     },

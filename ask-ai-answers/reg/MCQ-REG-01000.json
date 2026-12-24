@@ -3,28 +3,28 @@
   "hash": "e4cf37fe78db",
   "answers": [
     {
-      "id": "MCQ-REG-01000.mcq-explain-choices.v1",
+      "id": "MCQ-REG-01000.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $36,000. Under RULPA, when the agreement is silent, profits and losses are allocated in proportion to the contributions the LP has received and not returned. Fay's returned $30,000 no longer counts.\n\n**$20,000.** This divides the loss equally among the three partners: $60,000 ÷ 3. Equal sharing is the default for a general partnership. A limited partnership's default follows the money, because its partners usually invest very different amounts.\n\n**$30,000.** This uses the contributions as originally made: $30,000 + $90,000 + $60,000 = $180,000, of which Eli's $90,000 is 50%, and 50% × $60,000 = $30,000. The mistake is counting the $30,000 returned to Fay. Only contributions received and not returned count, so Fay's counts as $30,000.\n\n**$36,000.** This is the answer. The contributions received and not returned are $30,000 (Dana) + $90,000 (Eli) + $30,000 (Fay) = $150,000. Eli's share is $90,000 ÷ $150,000 = 60%, and 60% × $60,000 = $36,000.\n\n**$45,000.** This leaves out the general partner and divides the loss only between the limited partners: $90,000 ÷ $120,000 = 75%, and 75% × $60,000 = $45,000. Dana's contribution counts like anyone else's, and her management role does not take her out of the ratio.\n\n| Partner | Counted contribution | Share | Loss allocated |\n|---|---:|---:|---:|\n| Dana | $30,000 | 20% | $12,000 |\n| Eli | $90,000 | 60% | $36,000 |\n| Fay | $30,000 | 20% | $12,000 |\n| Total | $150,000 | 100% | $60,000 |",
+      "text": "The answer is $36,000. Under the Revised Uniform Limited Partnership Act, if the agreement is silent, losses follow contributions received and not returned. Fay's returned $30,000 drops out.\n\n**$20,000.** This splits equally, $60,000 ÷ 3 = $20,000. That is the general partnership default.\n\n**$30,000.** This counts Fay's full $60,000, so the total is $180,000 and Eli's share 50%. The $30,000 returned to Fay must be removed.\n\n**$36,000.** This is the answer. Counted contributions are $30,000 + $90,000 + $30,000 = $150,000. Eli has 60%, and 60% × $60,000 = $36,000.\n\n**$45,000.** This leaves out Dana. The limited partners' counted contributions are $90,000 + $30,000 = $120,000, and $90,000 ÷ $120,000 = 75% of $60,000. The general partner's contribution counts too.",
       "followups": [
         "How would distributions be divided under the same default?",
         "What if Fay had promised another $20,000 not yet paid?",
         "Does a $36,000 loss allocation make Eli liable to creditors?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-01000.mcq-concept.v1",
+      "id": "MCQ-REG-01000.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests the default rule for sharing profits and losses in a limited partnership. The idea is that an LP's partners usually put in very different amounts, so the default follows the money rather than the number of partners. A general partnership, where partners are presumed equal, does the opposite.\n\nThe rule under RULPA: if the partnership agreement does not say how profits and losses are shared, they are allocated in proportion to the value of each partner's contributions that the LP has **received and not returned**. Distributions follow the same ratio. A promised contribution not yet paid does not count, and neither does one that has been paid back. The agreement controls when it sets a different ratio.\n\nApplied to Panda Ventures:\n\n- Dana contributed $30,000 and got nothing back: $30,000 counts.\n- Eli contributed $90,000 and got nothing back: $90,000 counts.\n- Fay contributed $60,000 but got $30,000 back: only $30,000 counts.\n\nThe total is $150,000, and Eli's share is 60%. His allocation of the $60,000 loss is $36,000. Dana's role as manager does not change the ratio; it changes her liability and authority, not her share.\n\nOne more point the chapter stresses: whatever loss is allocated to a limited partner, his liability for the LP's debts stays limited to his contribution. See [Profits, Losses, and Distributions](/reg/business-law/business-structures#profits-losses-and-distributions).",
+      "text": "Limited partnership partners often invest very different amounts, so the default follows the money. A general partnership, by contrast, splits equally.\n\nUnder the Revised Uniform Limited Partnership Act, when the agreement is silent, profits and losses are shared by the value of contributions **received and not returned**. Unpaid promises and returned amounts do not count. The agreement controls if it sets another ratio.\n\nSo Fay counts only for what remains invested, and Dana's management role does not change the ratio. A limited partner's share of a loss does not raise liability for debts beyond the contribution. See [Profits, Losses, and Distributions](/reg/business-law/business-structures#profits-losses-and-distributions).",
       "followups": [
         "Would the answer change if Panda were a general partnership?",
         "Can the agreement give Dana a larger share of profits?",
         "How would a $90,000 profit be allocated?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-01000.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-REG-01000.mcq-explain-choices": 1,
-    "MCQ-REG-01000.mcq-concept": 1,
+    "MCQ-REG-01000.mcq-explain-choices": 2,
+    "MCQ-REG-01000.mcq-concept": 2,
     "MCQ-REG-01000.mcq-steps": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "7fa457f878f5",
   "answers": [
     {
-      "id": "MCQ-AUD-00158.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00158.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is firm policies that address the threat to objectivity. SQMS 2 does not set a waiting period for a former engagement partner who becomes the engagement quality reviewer. It requires the firm's policies on reviewer eligibility to address the threat to objectivity that the appointment creates.\n\n**No restriction, since the partner has left the engagement team.** Leaving the team does not remove the threat. The Year 5 audit still rests on judgments the partner made in Years 1 through 3, or on judgments that grew out of them, and reviewing them would mean reviewing his or her own past decisions. That self-review threat is exactly what the firm's policies must address.\n\n**A two-year wait before the partner may serve as reviewer.** This is the fixed cooling-off period in PCAOB AS 1220, which governs issuer audits: a person who served as engagement partner on either of the two audits before the one under review cannot be its reviewer. Bear is a nonissuer, so the AICPA's SQMS 2 applies, and it sets no fixed period.\n\n**Firm policies that address the threat to objectivity.** This is the answer. The firm may meet the requirement with a cooling-off period of its own, and a suitable length depends on the facts and circumstances of the engagement, such as how much the significant judgments have changed since the partner led it.\n\n**A five-year wait before the partner may serve as reviewer.** This is the five-year time-out that the SEC's rotation rules impose on the lead and concurring partners of an issuer. It does not apply to a nonissuer audit, and it is a partner rotation rule, not the AICPA's eligibility rule for reviewers.",
+      "text": "The answer is firm policies that address the threat to objectivity. SQMS 2 sets no waiting period for a former engagement partner who becomes reviewer.\n\n**No restriction, since the partner has left the engagement team.** The partner would be reviewing work built on their own past judgments. That self-review threat remains.\n\n**A two-year wait before the partner may serve as reviewer.** This is PCAOB AS 1220's rule for issuers. Bear is a nonissuer.\n\n**Firm policies that address the threat to objectivity.** This is the answer. The firm may set its own cooling-off period based on the facts.\n\n**A five-year wait before the partner may serve as reviewer.** Five years is the SEC time-out for rotating off an issuer, not a reviewer rule for a nonissuer.",
       "followups": [
         "What qualifications must an engagement quality reviewer have?",
         "Could this partner review Year 5 if Bear were an issuer?",
         "Does the concurring partner rotate like the lead partner?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00158.mcq-concept.v1",
+      "id": "MCQ-AUD-00158.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the AICPA and the PCAOB keep an engagement quality reviewer objective when the candidate once led the engagement.\n\nThe idea is simple: it is hard to evaluate one's own decisions objectively. A partner who led Bear's audits in Years 1 through 3 shaped significant judgments that later audits build on. Reviewing the Year 5 audit would partly mean reviewing that partner's own work, a self-review threat.\n\nThe two standards handle the threat differently:\n\n| | AICPA (SQMS 2), nonissuers | PCAOB (AS 1220), issuers |\n|---|---|---|\n| Rule | Firm policies must address the threat to objectivity when a former engagement partner is appointed as reviewer | Fixed cooling-off period |\n| Length | No fixed period; a firm may set its own, based on the facts and circumstances | Two years: barred if engagement partner on either of the two audits before the one under review |\n\nUnder SQMS 2, a suitable cooling-off period depends on the facts, such as how much the significant judgments have changed since the individual led the engagement. If Bear were an issuer, the fixed rule would bar this partner from the Year 5 review, because Year 3, one of the two audits before it, was the partner's.\n\nBear is a nonissuer, and the firm's policies call for the review, so SQMS 2 governs. What it requires is firm policies that address the threat to objectivity. See [Who Can Serve](/aud/ethics-professional-responsibilities-and-general-principles/quality-management#who-can-serve).",
+      "text": "It is hard to judge your own decisions objectively. A former engagement partner reviewing the same client risks reviewing work they shaped.\n\n- **AICPA (SQMS 2), nonissuers:** firm policies must address the threat to objectivity. There is no fixed period; a firm may set one based on the facts, such as how much the significant judgments have changed.\n- **PCAOB (AS 1220), issuers:** a two-year cooling-off. Anyone who was engagement partner on either of the two audits before the one under review is barred.\n\nBear is a nonissuer, so SQMS 2 applies. See [Who Can Serve](/aud/ethics-professional-responsibilities-and-general-principles/quality-management#who-can-serve).",
       "followups": [
         "What else must a reviewer have besides objectivity?",
         "What does the reviewer actually do on the engagement?",
         "Is the concurring partner the same as the engagement quality reviewer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00158.mcq-explain-choices": 1,
-    "MCQ-AUD-00158.mcq-concept": 1,
+    "MCQ-AUD-00158.mcq-explain-choices": 2,
+    "MCQ-AUD-00158.mcq-concept": 2,
     "MCQ-AUD-00158.mcq-remember": 1
   }
 }

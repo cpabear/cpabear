@@ -3,28 +3,28 @@
   "hash": "eb7f299200e6",
   "answers": [
     {
-      "id": "MCQ-REG-01111.mcq-explain-choices.v1",
+      "id": "MCQ-REG-01111.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Lori's brother, 40, who is permanently and totally disabled. A disabled person meets the age test at any age, and the rule that a qualifying child must be younger than the taxpayer does not apply to him.\n\n**Her brother, 40, who is permanently and totally disabled.** This is the answer. A sibling is a close relative. A person who is permanently and totally disabled meets the age test at any age, even if older than the taxpayer. He lives with Lori all year and does not provide more than half of his own support. There is no gross income test for a qualifying child, so any income he has does not matter.\n\n**Her niece, 17, who provides more than half of her own support.** A niece is a descendant of a sibling, so she is a close relative, and at 17 she meets the age test. But a qualifying child must not provide more than half of his or her own support, and she does.\n\n**Her cousin, 12, whose parents died in 2024.** Age and residency are fine, but a cousin is not a close relative. The qualifying child test reaches children, stepchildren, eligible foster children, siblings, step-siblings, half-siblings, and their descendants, not the children of aunts and uncles. Because he lives with Lori all year, he could still be her qualifying relative.\n\n**Her son, 21, who works full time and attends school part time.** A child who is 19 or older at year-end meets the age test only as a full-time student under 24 or if permanently and totally disabled. A part-time student does not qualify. He too could be a qualifying relative if his gross income is under the limit.",
+      "text": "The answer is Lori's brother, 40, who is permanently and totally disabled. A disabled person passes the age test at any age, even if older than the taxpayer.\n\n**Her brother, 40, who is permanently and totally disabled.** This is the answer. A sibling is a close relative, he lives with her all year, and he does not provide over half of his support.\n\n**Her niece, 17, who provides more than half of her own support.** She passes age and relationship, but a qualifying child must not provide over half of their own support.\n\n**Her cousin, 12, whose parents died in 2024.** A cousin is not a close relative for this test. Living with Lori all year, he could still be a qualifying relative.\n\n**Her son, 21, who works full time and attends school part time.** At 19 or older, he must be a full-time student under 24 or permanently and totally disabled. Part-time study does not count.",
       "followups": [
         "Could the cousin be Lori's qualifying relative instead?",
         "What if Lori's brother were not disabled?",
         "Does the son's income affect the qualifying child test?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-01111.mcq-concept.v1",
+      "id": "MCQ-REG-01111.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests the qualifying child tests, which the chapter calls the CARES test.\n\nThe idea: a qualifying child is a young (or disabled) close relative who lives with the taxpayer and is not self-supporting. The tests are:\n\n| Test | Requirement |\n|---|---|\n| Close relative | Child, stepchild, eligible foster child, sibling, step-sibling, half-sibling, or a descendant of any of them |\n| Age | Under 19 at year-end, under 24 and a full-time student, or permanently and totally disabled at any age; younger than the taxpayer unless disabled |\n| Residency | Same main home as the taxpayer for more than half the year |\n| Exempt from gross income test | Any amount of income is allowed |\n| Support | The child does not provide more than half of his or her own support |\n\nApplied to Lori's relatives: her brother is a sibling, and his disability satisfies the age test at 40 and lifts the younger-than-the-taxpayer rule, so he is her qualifying child. Her niece is a close relative of the right age but fails the support test. Her cousin fails the close relative test, because cousins are not on the list. Her son, at 21 and studying only part time, fails the age test.\n\nA relative who fails these tests is not necessarily lost as a dependent. The cousin, for example, lives with Lori all year and could be her qualifying relative.\n\nSee [Qualifying Child: The CARES Test](/reg/taxation-of-individuals/filing-status#qualifying-child-the-cares-test) for the tiebreaker rules.",
+      "text": "A qualifying child must pass five tests, known as CARES: a close relative; under 19, or under 24 and a full-time student, or permanently and totally disabled (and younger than the taxpayer unless disabled); same main home for over half the year; exempt from any gross income test; and not providing over half of their own support.\n\nLori's brother passes, since disability meets the age test at any age. The niece fails support, the cousin fails relationship, and the son fails age. See [Qualifying Child: The CARES Test](/reg/taxation-of-individuals/filing-status#qualifying-child-the-cares-test).",
       "followups": [
         "What happens if two taxpayers can claim the same child?",
         "Does time away at college count as living at home?",
         "Who keeps head of household after a Form 8332 release?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-01111.mcq-remember.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-REG-01111.mcq-explain-choices": 1,
-    "MCQ-REG-01111.mcq-concept": 1,
+    "MCQ-REG-01111.mcq-explain-choices": 2,
+    "MCQ-REG-01111.mcq-concept": 2,
     "MCQ-REG-01111.mcq-remember": 1
   }
 }

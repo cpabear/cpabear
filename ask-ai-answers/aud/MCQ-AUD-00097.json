@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00097.mcq-concept.v1",
+      "id": "MCQ-AUD-00097.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests where a compilation sits among the SSARSs services for a nonissuer's financial statements. Each step up the ladder adds work and, eventually, assurance.\n\n| Service | What the accountant does | Assurance | Result |\n|---|---|---|---|\n| Preparation (AR-C 70) | Prepares the statements | None | No report; a \"no assurance is provided\" legend on each page |\n| Compilation (AR-C 80) | Helps present the information as statements, then reads them for appropriate form and obvious material misstatements | None | A compilation report stating no audit or review was performed and no assurance is provided |\n| Review (AR-C 90) | Inquiry, analytical procedures, written representations | Limited | A conclusion: not aware of any material modifications |\n\nAn audit sits above all three, with procedures such as confirmations that test the records against outside evidence.\n\nThe compilation's defining step is the reading. The accountant does not verify the information management provides; it reads the finished statements to consider whether they are appropriate in form and free from obvious material misstatements. The word \"obvious\" matters: the accountant acts on what stands out, without procedures designed to find what does not.\n\nHoneycomb is compiling Kodiak's Year 2 statements and will issue a compilation report, so its work is to help present the statements and read them for obvious material misstatements. See [Other Engagements: Attestation and Accounting and Review Services](/aud/ethics-professional-responsibilities-and-general-principles/nature-and-scope-of-engagements#other-engagements-attestation-and-accounting-and-review-services).",
+      "text": "SSARS services add work, and eventually assurance, step by step:\n\n| Service | What the accountant does | Assurance | Result |\n|---|---|---|---|\n| Preparation (AR-C 70) | Prepares the statements | None | No report; a \"no assurance is provided\" legend on each page |\n| Compilation (AR-C 80) | Helps present the information as statements, then reads them for appropriate form and obvious material misstatements | None | A compilation report stating no audit or review was performed and no assurance is provided |\n| Review (AR-C 90) | Inquiry, analytical procedures, written representations | Limited | A conclusion: not aware of any material modifications |\n\nThe compilation's key step is reading. The accountant does not verify management's information. The accountant acts on what obviously stands out, without procedures to find what does not.\n\nSee [Other Engagements: Attestation and Accounting and Review Services](/aud/ethics-professional-responsibilities-and-general-principles/nature-and-scope-of-engagements#other-engagements-attestation-and-accounting-and-review-services).",
       "followups": [
         "Does a compilation require independence?",
         "What does SSARS 27 change about preparation engagements?",
         "Why does a review give more assurance than a compilation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00097.mcq-explain-choices": 1,
-    "MCQ-AUD-00097.mcq-concept": 1,
+    "MCQ-AUD-00097.mcq-concept": 2,
     "MCQ-AUD-00097.mcq-remember": 1
   }
 }

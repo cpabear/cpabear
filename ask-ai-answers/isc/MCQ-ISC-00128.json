@@ -3,33 +3,33 @@
   "hash": "208cda8d7788",
   "answers": [
     {
-      "id": "MCQ-ISC-00128.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00128.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is entity integrity. Entity integrity requires every table to have a primary key whose values are unique and never NULL. InvoiceID is meant to identify each invoice, so two different invoices numbered 5003 show that the key is not being enforced.\n\n**Entity integrity.** This is the answer. A primary key exists so that each row can be told apart from every other. With two invoices sharing 5003, a payment applied to invoice 5003 could clear the wrong one, and a lookup of 5003 returns two invoices. Once one invoice is renumbered, declaring InvoiceID the primary key lets the database refuse a duplicate.\n\n**Referential integrity.** Referential integrity requires each foreign key, such as an invoice's CustomerID, to match an existing record in the parent table. Nothing suggests either invoice points to a missing customer. The problem is the invoices' own number.\n\n**Domain integrity.** Domain integrity keeps each value within its field's type, format, and allowed range. 5003 is a perfectly valid invoice number; the problem is that it appears twice.\n\n**Normalization to third normal form.** Normalization puts each field in the right table so that each fact is stored in one place. A duplicated primary key is a failure of the key itself, whatever the table's design.\n\nThe different customers and amounts show that these are two real invoices, not one invoice entered twice. Either way, the key must be unique.",
+      "text": "The answer is entity integrity. It requires every table to have a primary key whose values are unique and never NULL (empty). Two invoices numbered 5003 break that.\n\n**Entity integrity.** This is the answer. With a repeated number, a payment to invoice 5003 could clear the wrong one. Declaring InvoiceID the primary key, after renumbering one invoice, would block duplicates.\n\n**Referential integrity.** This requires each foreign key, such as CustomerID, to match a record in the parent table. No missing customer is suggested.\n\n**Domain integrity.** This checks a value's type, format, and range. 5003 is a valid number; it just appears twice.\n\n**Normalization to third normal form.** Normalization stores each fact once by placing fields in the right tables. A repeated key is a failure of the key itself.",
       "followups": [
         "What constraint would stop a duplicate InvoiceID?",
         "Can a primary key value ever be NULL?",
         "How does a data dictionary fit with these integrity rules?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00128.mcq-concept.v1",
+      "id": "MCQ-ISC-00128.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the three data integrity rules a relational database applies through constraints.\n\nThe idea: a relational database stores data in tables linked by keys, and three rules keep those tables trustworthy. Each rule guards something different.\n\n| Rule | What it requires | What a failure looks like |\n|---|---|---|\n| Entity integrity | Every table has a primary key whose values are unique and never NULL | Two invoices share one InvoiceID |\n| Referential integrity | Every foreign key value matches a record in the parent table | An invoice points to a deleted customer |\n| Domain integrity | Every value fits its field's type, format, and allowed values | An invoice date of February 30 |\n\nNormalization is a separate design idea: it puts each fact in one place so that it is updated once.\n\nBear's Invoices table has two different invoices, for different customers and amounts, both numbered 5003, though InvoiceID is meant to identify each invoice. A primary key that repeats fails the first rule, so the database is not applying entity integrity. The practical risk is that anything keyed on the invoice number, such as applying a payment, could reach the wrong invoice. Renumbering one invoice and declaring InvoiceID the primary key keeps it from happening again. See [Relational Database Structure](/isc/data-management/#relational-database-structure).",
+      "text": "A relational database links tables with keys, and three rules keep them trustworthy:\n\n| Rule | What it requires | What a failure looks like |\n|---|---|---|\n| Entity integrity | A primary key with unique, non-NULL values | Two invoices share one InvoiceID |\n| Referential integrity | Each foreign key matches a record in the parent table | An invoice points to a deleted customer |\n| Domain integrity | Each value fits its field's type, format, and allowed values | An invoice date of February 30 |\n\nNormalization is a separate design idea: each fact is stored once. Bear's repeated 5003 is an entity integrity failure. See [Relational Database Structure](/isc/data-management/#relational-database-structure).",
       "followups": [
         "How does referential integrity prevent orphaned invoices?",
         "Why is a duplicate key not a normalization problem?",
         "What would a domain integrity failure look like here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00128.mcq-explain-choices": 1,
-    "MCQ-ISC-00128.mcq-concept": 1,
+    "MCQ-ISC-00128.mcq-explain-choices": 2,
+    "MCQ-ISC-00128.mcq-concept": 2,
     "MCQ-ISC-00128.mcq-remember": 1
   }
 }

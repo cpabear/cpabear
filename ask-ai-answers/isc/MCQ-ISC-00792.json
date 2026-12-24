@@ -3,33 +3,33 @@
   "hash": "a0e5af8b26f4",
   "answers": [
     {
-      "id": "MCQ-ISC-00792.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00792.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to add an emphasis paragraph and leave the opinion unmodified. Polar's description discloses the replacement properly, and an emphasis-of-matter paragraph exists to point users to exactly that kind of disclosure.\n\n**Add an emphasis paragraph and leave the opinion unmodified.** This is the answer. An emphasis-of-matter paragraph draws users' attention to a matter that is appropriately presented or disclosed in the description or the assertion and that the service auditor judges fundamental to users' understanding. It refers only to what is already disclosed and does not modify the opinion. The description meets the description criteria and the controls were suitably designed and operated effectively, so the opinion stays unmodified.\n\n**Qualify the opinion on the description to highlight the change.** A qualified opinion is not a highlighter. It is for a material misstatement or a scope limitation confined to part of the report. The description presents the change appropriately, before and after, so there is nothing to qualify.\n\n**Disclaim an opinion on the controls for the months before the change.** A disclaimer is for a pervasive inability to obtain evidence. The service auditor obtained evidence for the whole period, including January through June, and concluded the controls operated effectively. A change in the middle of the period is not a gap in the evidence.\n\n**Add an emphasis paragraph and qualify the opinion for the change.** This mixes two tools that answer different problems. Emphasis points to a matter that is presented appropriately, so by itself it never calls for a modified opinion. If something were wrong enough to qualify, the matter would not be appropriately presented, and emphasis would not fit.\n\nOn the exam, check the condition first: is the matter properly disclosed? If yes, emphasis is available and the opinion is unaffected.",
+      "text": "The answer is to add an emphasis paragraph and leave the opinion unmodified. The replacement is properly disclosed and fundamental to users' understanding.\n\n**Add an emphasis paragraph and leave the opinion unmodified.** This is the answer. An emphasis-of-matter paragraph points users to a matter properly presented in the description or assertion. It does not modify the opinion.\n\n**Qualify the opinion on the description to highlight the change.** Qualification is for a material misstatement or scope limitation, not for highlighting. The change is presented properly.\n\n**Disclaim an opinion on the controls for the months before the change.** A disclaimer is for a pervasive lack of evidence. The service auditor got evidence for the whole period.\n\n**Add an emphasis paragraph and qualify the opinion for the change.** Emphasis points to a properly presented matter. That gives no reason to qualify.",
       "followups": [
         "How is an other-matter paragraph different from emphasis?",
         "What if Polar's description had left out the replacement?",
         "Must the description disclose significant changes during the period?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00792.mcq-concept.v1",
+      "id": "MCQ-ISC-00792.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what an emphasis-of-matter paragraph is for and what it does to the opinion.\n\nThe idea: sometimes a report is clean, but one matter is so important that the service auditor wants to make sure no user misses it. A mid-year replacement of the identity management system is a good example. Users reading about access controls need to know that two different setups operated during Year 2.\n\nThe attestation standards (AT-C section 205) let the service auditor add an emphasis-of-matter paragraph to draw users' attention to a matter that is appropriately presented or disclosed in the description or the assertion and that, in the service auditor's judgment, is fundamental to users' understanding. Two limits go with it: the paragraph refers only to information already disclosed, and it does not modify the opinion.\n\nThree tools are easy to confuse:\n\n| Tool | Used when | Effect on the opinion |\n|---|---|---|\n| Emphasis-of-matter paragraph | A matter is appropriately disclosed and fundamental to users' understanding | None |\n| Other-matter paragraph | Something not in the description or assertion is relevant to understanding the engagement, the service auditor's responsibilities, or the report | None |\n| Modified opinion | The description is misstated, controls fail, or evidence is missing | Qualified, adverse, or disclaimer |\n\nPolar's description discloses the July replacement and describes the access controls before and after it, the description meets the criteria, and the controls were effective. Nothing calls for a modification, but the change is fundamental to how users read the report. So the service auditor may add an emphasis paragraph pointing to the disclosure and leave the opinion unmodified. See [Emphasis-of-Matter Paragraphs](/isc/soc-engagements/reporting-on-soc-engagements#emphasis-of-matter-paragraphs).",
+      "text": "Sometimes a report is clean but one matter is so important that users should not miss it.\n\nAT-C section 205 lets the service auditor add an emphasis-of-matter paragraph for a matter that is appropriately presented or disclosed in the description or assertion, and fundamental to users' understanding. It refers only to what is already disclosed and does not modify the opinion.\n\n| Tool | Used when | Effect on the opinion |\n|---|---|---|\n| Emphasis-of-matter paragraph | Disclosed matter is fundamental to users | None |\n| Other-matter paragraph | A matter not in the description or assertion is relevant to understanding the engagement or report | None |\n| Modified opinion | Misstatement, failed controls, or missing evidence | Qualified, adverse, or disclaimer |\n\nSee [Emphasis-of-Matter Paragraphs](/isc/soc-engagements/reporting-on-soc-engagements#emphasis-of-matter-paragraphs).",
       "followups": [
         "Can an emphasis paragraph point to the assertion?",
         "Is an emphasis paragraph ever required?",
         "When would an other-matter paragraph fit a SOC report?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00792.mcq-explain-choices": 1,
-    "MCQ-ISC-00792.mcq-concept": 1,
+    "MCQ-ISC-00792.mcq-explain-choices": 2,
+    "MCQ-ISC-00792.mcq-concept": 2,
     "MCQ-ISC-00792.mcq-remember": 1
   }
 }

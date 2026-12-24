@@ -3,33 +3,33 @@
   "hash": "c984b2a19451",
   "answers": [
     {
-      "id": "MCQ-FAR-00823.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00823.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"At June 30, Year 3, and December 31, Year 2.\" A 10-Q compares the current balance sheet with the one at the end of the preceding fiscal year, the most recent audited balance sheet.\n\n**At June 30, Year 3, and March 31, Year 3.** This compares with the end of the preceding quarter. The comparative balance sheet in a 10-Q is at the end of the preceding fiscal year, not the preceding quarter.\n\n**At June 30, Year 3, and June 30, Year 2.** This borrows the income statement's comparison. Income statements compare the current quarter and year to date with the same periods a year earlier, but the balance sheet is compared with the preceding fiscal year-end.\n\n**At June 30, Year 3, and both June 30 and December 31, Year 2.** A balance sheet at the end of the same quarter a year earlier is added only when it is needed to understand the effect of seasonal swings on the company's financial condition. The stem says Grizzly's business is not seasonal, so this extra balance sheet is not required.\n\n**At June 30, Year 3, and December 31, Year 2.** This is the answer. Item 1 presents the balance sheet at the end of the current quarter, June 30, Year 3, and at the end of the preceding fiscal year, December 31, Year 2.\n\nGrizzly's accelerated filer status sets its 10-Q deadline but has no effect on which balance sheets it presents.",
+      "text": "The answer is \"At June 30, Year 3, and December 31, Year 2.\" A 10-Q compares the current balance sheet with the one at the preceding fiscal year-end.\n\n**At June 30, Year 3, and March 31, Year 3.** The comparison is with the last year-end, not the last quarter.\n\n**At June 30, Year 3, and June 30, Year 2.** Year-earlier comparisons apply to income statements, not the balance sheet.\n\n**At June 30, Year 3, and both June 30 and December 31, Year 2.** The June 30, Year 2, balance sheet is added only when needed to show seasonal effects. Grizzly is not seasonal.\n\n**At June 30, Year 3, and December 31, Year 2.** This is the answer: the current quarter-end and the preceding fiscal year-end.",
       "followups": [
         "Which income statements does Grizzly's second-quarter 10-Q present?",
         "What periods does the 10-Q statement of cash flows cover?",
         "What would change if Grizzly's business were seasonal?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00823.mcq-concept.v1",
+      "id": "MCQ-FAR-00823.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests which comparative periods the condensed statements in Item 1 of a 10-Q present. The idea is that each statement is compared with the most useful earlier figure. For flows of activity, such as revenue and expenses, that is the same period a year ago, so seasonal patterns line up. For the balance sheet, a snapshot, it is the latest audited balance sheet, at the end of the preceding fiscal year.\n\n| Statement | Periods presented |\n|---|---|\n| Balance sheet | The end of the current quarter and the end of the preceding fiscal year |\n| Income statement and statement of comprehensive income | The current quarter and the year to date, and the same periods of the preceding year |\n| Statement of cash flows | The year to date and the same period of the preceding year |\n\nA balance sheet at the end of the same quarter of the preceding year is added only when it is needed to show the effect of seasonal swings.\n\nFor Grizzly's 10-Q for the quarter ended June 30, Year 3:\n\n- Balance sheets at June 30, Year 3, and December 31, Year 2\n- Income statements for the three and six months ended June 30, Year 3 and Year 2\n- Statements of cash flows for the six months ended June 30, Year 3 and Year 2\n\nGrizzly is not seasonal, so no June 30, Year 2, balance sheet is needed, and the answer is June 30, Year 3, and December 31, Year 2. See [Periods Presented in a 10-Q](/far/specialized-reporting/public-company-reporting#periods-presented-in-a-10-q).",
+      "text": "Each 10-Q statement is compared with the most useful earlier figure. Activity, such as revenue, is compared with the same period a year ago, so seasons line up. The balance sheet is compared with the latest audited one.\n\n| Statement | Periods presented |\n|---|---|\n| Balance sheet | The end of the current quarter and the end of the preceding fiscal year |\n| Income statement and statement of comprehensive income | The current quarter and the year to date, and the same periods of the preceding year |\n| Statement of cash flows | The year to date and the same period of the preceding year |\n\nA balance sheet from the same quarter-end a year earlier is added only when needed to show seasonal effects, which Grizzly does not have. See [Periods Presented in a 10-Q](/far/specialized-reporting/public-company-reporting#periods-presented-in-a-10-q).",
       "followups": [
         "How do the periods differ in a third-quarter 10-Q?",
         "What does the first-quarter 10-Q show for the year to date?",
         "Which statements are included in Item 1?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-00823.mcq-explain-choices": 1,
-    "MCQ-FAR-00823.mcq-concept": 1,
+    "MCQ-FAR-00823.mcq-explain-choices": 2,
+    "MCQ-FAR-00823.mcq-concept": 2,
     "MCQ-FAR-00823.mcq-remember": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "9fb318f1adcf",
   "answers": [
     {
-      "id": "MCQ-REG-00375.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00375.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to leave regular MACRS and note that the seller is a related party. Used property qualifies for bonus depreciation only if the taxpayer did not use it before and did not acquire it from a related party. Polar passes the first condition but not the second: Grizzly owns 90% of Polar.\n\n**Add 100% bonus depreciation, because Polar had never used the forklift.** This checks only Polar's own prior use. A used asset must pass both conditions, and buying it from a 90% owner fails the related-party condition.\n\n**Add 20% bonus depreciation, the rate for used property placed in service in 2026.** There is no separate rate for used property: qualifying used property gets the same rate as new property. The 20% rate is for property acquired before January 20, 2025, and this forklift does not qualify at any rate.\n\n**Leave regular MACRS and note that the seller is a related party.** This is the answer. The draft is right as reported, so the reviewer changes nothing and clears the message with a workpaper note explaining why.\n\n**Elect out of bonus depreciation for 7-year property to clear the message.** An election out covers every 7-year asset placed in service during the year, so it would give up the allowance on any other 7-year additions. It is also unnecessary, because the forklift does not qualify anyway, and the review method never changes an input just to make a message go away.",
+      "text": "The answer is to leave regular MACRS and note that the seller is a related party. Used property gets bonus only if the taxpayer never used it and did not buy it from a related party. Grizzly owns 90% of Polar.\n\n**Add 100% bonus depreciation, because Polar had never used the forklift.** This checks only one condition. The related-party purchase fails.\n\n**Add 20% bonus depreciation, the rate for used property placed in service in 2026.** Used property has no separate rate, and this forklift qualifies at none.\n\n**Leave regular MACRS and note that the seller is a related party.** This is the answer. The draft is right, so write a workpaper note.\n\n**Elect out of bonus depreciation for 7-year property to clear the message.** This would give up bonus on every other 7-year addition, and it is unnecessary.",
       "followups": [
         "How does Kodiak's forklift differ from Polar's?",
         "What if Polar had used the forklift before buying it?",
         "Which used assets can get 100% bonus depreciation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00375.mcq-concept.v1",
+      "id": "MCQ-REG-00375.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the two conditions used property must meet to qualify for bonus depreciation, and how a reviewer clears a message that is right as reported.\n\nBonus depreciation covers used property as well as new, at the same rate, as long as the used asset:\n\n1. was not used by the taxpayer before it acquired the asset, and\n2. was not acquired from a related party.\n\n| | Kodiak's forklift (exercise) | Polar's forklift |\n|---|---|---|\n| Used by the buyer before? | No | No |\n| Bought from a related party? | No, from an unrelated dealer | Yes, Grizzly owns 90% of Polar |\n| Bonus depreciation | 100% | None |\n\nNot every message points to an error. The reviewer traces the asset to its source and applies the rule; if the schedule is right as reported, the response is a workpaper note, not a change. Polar's draft shows regular MACRS with no special allowance, which is correct, so the reviewer clears the message with a note citing the seller's relationship to Polar. Electing out of bonus depreciation for the whole 7-year class to silence the message would be the wrong fix. See [Messages Raised by the Software](/reg/property-transactions/reviewing-a-depreciation-schedule#messages-raised-by-the-software).",
+      "text": "Used property gets bonus depreciation, at the same rate as new, only if the taxpayer did not use it before and did not acquire it from a related party.\n\n| | Kodiak's forklift (exercise) | Polar's forklift |\n|---|---|---|\n| Used by the buyer before? | No | No |\n| Bought from a related party? | No, from an unrelated dealer | Yes, Grizzly owns 90% of Polar |\n| Bonus depreciation | 100% | None |\n\nNot every message points to an error. The reviewer traces the asset to its source; if the schedule is right, the answer is a workpaper note, not a change.\n\nSee [Messages Raised by the Software](/reg/property-transactions/reviewing-a-depreciation-schedule#messages-raised-by-the-software).",
       "followups": [
         "Would Polar's forklift qualify for Section 179 instead?",
         "Why is electing out a bad way to clear the message?",
         "What should the reviewer's workpaper note say?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00375.mcq-explain-choices": 1,
-    "MCQ-REG-00375.mcq-concept": 1,
+    "MCQ-REG-00375.mcq-explain-choices": 2,
+    "MCQ-REG-00375.mcq-concept": 2,
     "MCQ-REG-00375.mcq-remember": 1
   }
 }

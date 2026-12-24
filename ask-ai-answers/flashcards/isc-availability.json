@@ -100,9 +100,9 @@
       "hash": "42d09caa4031",
       "answers": [
         {
-          "id": "isc-availability.recovery-plan-tests.card-plain.v1",
+          "id": "isc-availability.recovery-plan-tests.card-plain.v2",
           "preset": "card-plain",
-          "text": "Think about preparing for a fire. You can sit around a table and discuss who leaves by which door. You can act it out with a pretend fire. You can go further each time, until you empty the building on a working day.\n\nRecovery tests climb the same ladder. In a **tabletop exercise** nothing is switched on at all. In a **parallel test** the backup systems really start, but customers are still using the main ones. In a **full interruption test** the main systems are turned off, and the company runs on the backup. Each step proves more, costs more, and does more harm if it goes wrong.",
+          "text": "The tests get more like a real disaster. A **tabletop exercise** only talks it through. A **simulation** acts it out. A **parallel test** starts the backup systems while the main ones still serve customers. A **full interruption test** switches over for real, proving the most but risking the most harm.",
           "followups": [
             "Which test should a company start with?",
             "What problems do tests usually reveal?",
@@ -137,7 +137,7 @@
         }
       ],
       "versions": {
-        "isc-availability.recovery-plan-tests.card-plain": 1,
+        "isc-availability.recovery-plan-tests.card-plain": 2,
         "isc-availability.recovery-plan-tests.card-example": 1,
         "isc-availability.recovery-plan-tests.card-matters": 1
       }
@@ -476,9 +476,9 @@
       "hash": "2777cfb51a38",
       "answers": [
         {
-          "id": "isc-availability.raid-failures-survived.card-plain.v1",
+          "id": "isc-availability.raid-failures-survived.card-plain.v2",
           "preset": "card-plain",
-          "text": "RAID makes several disks act as one, so that a broken disk need not stop the system. The levels differ in how much spare information they keep.\n\nRAID 0 keeps none, so losing any disk loses everything. RAID 1 keeps a full second copy. RAID 5 is cleverer: it stores **parity**, which works like a sum. If you know that three numbers were 4, 7, and 5 and add up to 16, you can lose the 7 and still work it out: 16 - 4 - 5 = 7. One lost disk can be recalculated, but not two. RAID 6 keeps a second set of parity, so it can recover two.",
+          "text": "RAID makes several disks act as one so a broken disk need not stop the system. RAID 0 keeps no spare copy, so any loss is total. RAID 1 keeps a full copy. RAID 5 keeps **parity**, a kind of checksum that can rebuild one lost disk. RAID 6 keeps two sets, so two.",
           "followups": [
             "What is striping?",
             "How does RAID 10 combine the two ideas?",
@@ -513,7 +513,7 @@
         }
       ],
       "versions": {
-        "isc-availability.raid-failures-survived.card-plain": 1,
+        "isc-availability.raid-failures-survived.card-plain": 2,
         "isc-availability.raid-failures-survived.card-example": 1,
         "isc-availability.raid-failures-survived.card-matters": 1
       }
@@ -535,9 +535,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-availability.raid-usable-space.card-steps.v1",
+          "id": "isc-availability.raid-usable-space.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Find the total space.** 8 × 2 TB = 16 TB. This is what the disks hold before any protection.\n2. **RAID 5: take off one disk.** Parity uses the space of one disk, so 8 - 1 = 7 disks hold data, and 7 × 2 TB = **14 TB**.\n3. **RAID 6: take off two disks.** Two sets of parity use two disks' worth, so 8 - 2 = 6 disks hold data, and 6 × 2 TB = **12 TB**.\n4. **RAID 10: take half.** Every disk has a twin with the same contents, so 16 TB ÷ 2 = **8 TB**.\n\nThe usual slip is to take off 1 TB instead of one **disk** for RAID 5, which gives 15 TB. The space given up is always a whole disk's worth, whatever size the disks are.",
+          "text": "1. **Total:** 8 × 2 TB = 16 TB.\n2. **RAID 5:** one disk's worth goes to parity: 7 × 2 TB = **14 TB**.\n3. **RAID 6:** two disks' worth go to parity: 6 × 2 TB = **12 TB**.\n4. **RAID 10:** every disk is mirrored: 16 TB ÷ 2 = **8 TB**.\n\nSubtract whole disks, not 1 TB, which would wrongly give 15 TB.",
           "followups": [
             "What would five 4 TB disks give?",
             "How many failures does each of these survive?",
@@ -561,7 +561,7 @@
       ],
       "versions": {
         "isc-availability.raid-usable-space.card-plain": 1,
-        "isc-availability.raid-usable-space.card-steps": 1,
+        "isc-availability.raid-usable-space.card-steps": 2,
         "isc-availability.raid-usable-space.card-matters": 1
       }
     },
@@ -582,9 +582,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-availability.bia-purpose.card-example.v1",
+          "id": "isc-availability.bia-purpose.card-example.v2",
           "preset": "card-example",
-          "text": "Polar Inc. goes through its systems. If orders stop for a day, it loses about $250,000 in sales. If payroll is late, it may break the law and will certainly lose its employees' trust. If the training website is down for a month, hardly anyone would care.\n\nThen comes a surprise. A small program prints shipping labels, and nobody had thought of it as important. Without labels, though, nothing can leave the warehouse, so losing it for a day costs as much as losing the order system.\n\nPolar moves the label program to the top of the list. Its recovery costs little, and the analysis was the only thing that pointed to it.",
+          "text": "Polar Inc. reviews its systems. A day without orders loses about $250,000 in sales. A late payroll may break the law. A month without the training website would barely matter.\n\nA small program that prints shipping labels turns out to be critical, since nothing can ship without it. Polar moves it to the top.",
           "followups": [
             "What recovery objectives might the label program get?",
             "How would the impact change after a week?",
@@ -608,7 +608,7 @@
       ],
       "versions": {
         "isc-availability.bia-purpose.card-plain": 1,
-        "isc-availability.bia-purpose.card-example": 1,
+        "isc-availability.bia-purpose.card-example": 2,
         "isc-availability.bia-purpose.card-matters": 1
       }
     },
@@ -617,9 +617,9 @@
       "hash": "3e97b2b101c6",
       "answers": [
         {
-          "id": "isc-availability.bia-steps.card-plain.v1",
+          "id": "isc-availability.bia-steps.card-plain.v2",
           "preset": "card-plain",
-          "text": "Each step needs the answer from the one before, which is the easiest way to remember the order.\n\nYou cannot say what a stoppage would cost until you have listed what could stop. You cannot say how quickly something must be back until you know what each hour costs. You cannot work out which people and equipment you need until you know how quick you have to be. And you cannot put everything in line until all of that is on the table. The two targets in the middle are the **RTO**, how soon it must be running again, and the **RPO**, how much recent work may be lost.",
+          "text": "Each step needs the one before. List what could stop, then work out what each stoppage costs. That tells you how fast each must be back (**RTO**) and how much recent work you can lose (**RPO**). Then you know what people and equipment are needed, and can rank what to restore first.",
           "followups": [
             "What kinds of impact are assessed in step 2?",
             "What counts as a resource in step 4?",
@@ -654,7 +654,7 @@
         }
       ],
       "versions": {
-        "isc-availability.bia-steps.card-plain": 1,
+        "isc-availability.bia-steps.card-plain": 2,
         "isc-availability.bia-steps.card-example": 1,
         "isc-availability.bia-steps.card-matters": 1
       }

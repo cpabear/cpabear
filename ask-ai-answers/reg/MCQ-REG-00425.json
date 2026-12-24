@@ -3,33 +3,33 @@
   "hash": "d39165f1a00b",
   "answers": [
     {
-      "id": "MCQ-REG-00425.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00425.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is married filing separately, because they made no election. Hiro is married on December 31, a joint return is closed to a couple with a nonresident alien spouse unless they elect to treat that spouse as a resident, and he has no qualifying person for head of household.\n\n**Single, because Yuki is a nonresident alien.** Hiro is married on December 31, and a spouse's nonresident status does not change that. Single is only for a taxpayer who is unmarried on the last day of the year.\n\n**Head of household, because Hiro pays all the costs of the home.** This half-applies a real rule. A nonresident alien spouse is disregarded for head of household, so Hiro could file as head of household if a qualifying person lived with him for more than half the year. Paying the home's costs is only one of the three requirements, and no one but Yuki lives with him.\n\n**Married filing jointly, because they are married on December 31.** Being married on December 31 is necessary but not enough. A couple may not file jointly if either spouse was a nonresident alien at any time during the year, unless they elect to treat that spouse as a U.S. resident, and Hiro and Yuki made no election.\n\n**Married filing separately, because they made no election.** This is the answer. Without the election, the joint return is unavailable; single is unavailable because Hiro is married; and head of household fails for lack of a qualifying person. Married filing separately is what is left.\n\nYuki's lack of U.S. income does not change the result. The bar on a joint return turns on her residence status, not on how much she earns.",
+      "text": "The answer is married filing separately. Hiro is married on December 31, a joint return needs the election for a nonresident alien spouse, and there is no qualifying person for head of household.\n\n**Single, because Yuki is a nonresident alien.** Hiro is still married. Single is only for unmarried taxpayers.\n\n**Head of household, because Hiro pays all the costs of the home.** A nonresident alien spouse is disregarded, but Hiro also needs a qualifying person in the home over half the year.\n\n**Married filing jointly, because they are married on December 31.** A nonresident alien spouse bars a joint return without the election.\n\n**Married filing separately, because they made no election.** This is the answer. Yuki's lack of U.S. income does not matter.",
       "followups": [
         "What if Hiro and Yuki made the resident election?",
         "What if Hiro's young son lived with them all year?",
         "Who counts as a qualifying person for head of household?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00425.mcq-concept.v1",
+      "id": "MCQ-REG-00425.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests who may file a joint return, and what a married taxpayer files when a joint return is closed.\n\nA joint return has three conditions. The taxpayers must be married on December 31 (or one spouse must have died during the year), both must agree and sign, and neither may be a nonresident alien at any time during the year, unless the couple elects to treat the nonresident spouse as a U.S. resident. The election puts that spouse's worldwide income on the joint return.\n\nWithout the election, a U.S. citizen married to a nonresident alien is still married, so single is off the table. Two statuses remain:\n\n| Status | What it needs | Hiro |\n|---|---|---|\n| Head of household | A qualifying person in the home for more than half the year, and more than half of the home's costs (the nonresident spouse is disregarded) | Pays the costs, but has no qualifying person |\n| Married filing separately | Married on December 31 | Qualifies |\n\nHiro pays all the costs of the home, but no one besides Yuki lives there, and she is disregarded for head of household rather than counted as a qualifying person. So Hiro files as married filing separately. If his dependent child lived with him for more than half the year, he would file as head of household instead. See [1. Married Filing Jointly (MFJ)](/reg/taxation-of-individuals/filing-status#1-married-filing-jointly-mfj).",
+      "text": "A joint return requires marriage on December 31 (or a spouse's death during the year), agreement and signatures, and no nonresident alien spouse at any time in the year, unless the couple elects to treat that spouse as a resident. The election puts that spouse's worldwide income on the return.\n\nWithout it, a U.S. citizen married to a nonresident alien is still married, so two statuses remain. Head of household needs a qualifying person in the home over half the year and more than half its costs, disregarding the nonresident spouse. Hiro pays the costs but has no one else at home. So Hiro files separately. A dependent child living there over half the year would change that.\n\nSee [1. Married Filing Jointly (MFJ)](/reg/taxation-of-individuals/filing-status#1-married-filing-jointly-mfj).",
       "followups": [
         "What income goes on a joint return after the election?",
         "Could a dependent parent qualify Hiro for head of household?",
         "What benefits does married filing separately give up?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00425.mcq-explain-choices": 1,
-    "MCQ-REG-00425.mcq-concept": 1,
+    "MCQ-REG-00425.mcq-explain-choices": 2,
+    "MCQ-REG-00425.mcq-concept": 2,
     "MCQ-REG-00425.mcq-remember": 1
   }
 }

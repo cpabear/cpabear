@@ -288,9 +288,9 @@
       "hash": "dcf84521a60d",
       "answers": [
         {
-          "id": "far-statement-of-changes-in-stockholders-equity.what-adjusts-opening-balance.card-plain.v1",
+          "id": "far-statement-of-changes-in-stockholders-equity.what-adjusts-opening-balance.card-plain.v2",
           "preset": "card-plain",
-          "text": "The opening balance is a record of the past. Reach back and change it only when the past was reported in a way that no longer stands.\n\nIf an old year had a mistake in it, the record was wrong, so it is fixed. If the company switches to a different accounting method, old years are redone the new way, so that all the years can be compared. But a new estimate is just a better guess about the future. When you decide that a truck will last eight years instead of five, last year's guess was still fair at the time. You simply go on from here with the new one.",
+          "text": "Change the opening balance only when past reporting no longer stands. An error made it wrong. A new accounting principle generally means redoing old years so they compare. When an estimate changes, such as a truck lasting longer, the old one was fair at the time, so only current and future years change.",
           "followups": [
             "What about a change in depreciation method?",
             "Is the adjustment shown net of tax?",
@@ -300,9 +300,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-statement-of-changes-in-stockholders-equity.what-adjusts-opening-balance.card-example.v1",
+          "id": "far-statement-of-changes-in-stockholders-equity.what-adjusts-opening-balance.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. presents only its Year 3 statements, and its tax rate is 25%. Three things happen in Year 3:\n\n- It finds that $16,000 of Year 1 rent was never recorded. This is an **error**, so opening retained earnings falls by $16,000 × 75% = $12,000.\n- It changes its inventory method from average cost to FIFO. This is a **change in principle**, so earlier years are recomputed under FIFO, and their total effect, net of tax, adjusts the opening balance.\n- It decides that its trucks will last eight years instead of five. This is a **change in estimate**. The opening balance stays put, and depreciation is lower in Year 3 and later.",
+          "text": "Grizzly Inc. presents only Year 3, with a 25% tax rate.\n\n- **Error:** $16,000 of Year 1 rent was never recorded. Opening retained earnings falls $16,000 × 75% = $12,000.\n- **Change in principle:** average cost to FIFO. Recompute earlier years and adjust the opening balance for the after-tax effect.\n- **Change in estimate:** trucks now last eight years, not five. The opening balance stays; depreciation falls from Year 3 on.",
           "followups": [
             "What if Year 2 were presented as well?",
             "What entry corrects the unrecorded rent?",
@@ -325,8 +325,8 @@
         }
       ],
       "versions": {
-        "far-statement-of-changes-in-stockholders-equity.what-adjusts-opening-balance.card-plain": 1,
-        "far-statement-of-changes-in-stockholders-equity.what-adjusts-opening-balance.card-example": 1,
+        "far-statement-of-changes-in-stockholders-equity.what-adjusts-opening-balance.card-plain": 2,
+        "far-statement-of-changes-in-stockholders-equity.what-adjusts-opening-balance.card-example": 2,
         "far-statement-of-changes-in-stockholders-equity.what-adjusts-opening-balance.card-matters": 1
       }
     },
@@ -347,9 +347,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-statement-of-changes-in-stockholders-equity.comparative-error-correction.card-steps.v1",
+          "id": "far-statement-of-changes-in-stockholders-equity.comparative-error-correction.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Find the earliest year presented.** It is Year 2, so the Year 1 error has to go through the January 1, Year 2, balance.\n2. **Year 1 error, net of tax.** $20,000 × (1 - 25%) = **$15,000**. Expense was too low, so retained earnings was too high: reduce it.\n3. **Year 2 error, net of tax.** $8,000 × 75% = **$6,000**. Year 2 is presented, so restate its net income down.\n4. **Check Year 3's opening balance.** It is $15,000 + $6,000 = $21,000 lower than first reported, by simply carrying forward.\n\nThe slip is to adjust January 1, Year 3, for the $21,000. That would count both errors twice. It would be right only if Year 3 were presented alone.",
+          "text": "1. **Find the earliest year presented:** Year 2.\n2. **Year 1 error, net of tax:** $20,000 × (1 - 25%) = **$15,000**. Reduce January 1, Year 2, retained earnings.\n3. **Year 2 error, net of tax:** $8,000 × 75% = **$6,000**. Restate Year 2 net income down.\n4. **Check.** Year 3 opens $15,000 + $6,000 = $21,000 lower.\n\nDo not also adjust January 1, Year 3, which counts both errors twice.",
           "followups": [
             "How is the restated opening balance presented?",
             "What if the expense had been overstated?",
@@ -373,7 +373,7 @@
       ],
       "versions": {
         "far-statement-of-changes-in-stockholders-equity.comparative-error-correction.card-plain": 1,
-        "far-statement-of-changes-in-stockholders-equity.comparative-error-correction.card-steps": 1,
+        "far-statement-of-changes-in-stockholders-equity.comparative-error-correction.card-steps": 2,
         "far-statement-of-changes-in-stockholders-equity.comparative-error-correction.card-matters": 1
       }
     },
@@ -382,9 +382,9 @@
       "hash": "d192c9178bce",
       "answers": [
         {
-          "id": "far-statement-of-changes-in-stockholders-equity.noncontrolling-interest-rollforward.card-plain.v1",
+          "id": "far-statement-of-changes-in-stockholders-equity.noncontrolling-interest-rollforward.card-plain.v2",
           "preset": "card-plain",
-          "text": "The parent owns 70% of another company, and outside investors own the other 30%. The combined statements include all of that company, so they have a column that tracks what belongs to the outsiders.\n\nThe outsiders get 30% of whatever happens. The company earns, and their share goes up by 30% of it. It has other gains, and they get 30% of those. It pays a dividend, and they take home 30% of it in cash, so what they have left inside falls. The other 70% of the dividend goes to the parent. That is one pocket paying another, and it never touches the outsiders' share.",
+          "text": "Outside investors own 30% of the subsidiary. So their balance goes up by 30% of its income and OCI and down by 30% of its dividends. The other 70% of the dividends goes to the parent, which does not touch their share.",
           "followups": [
             "Where is noncontrolling interest shown on the balance sheet?",
             "What happens if the subsidiary has a loss?",
@@ -419,7 +419,7 @@
         }
       ],
       "versions": {
-        "far-statement-of-changes-in-stockholders-equity.noncontrolling-interest-rollforward.card-plain": 1,
+        "far-statement-of-changes-in-stockholders-equity.noncontrolling-interest-rollforward.card-plain": 2,
         "far-statement-of-changes-in-stockholders-equity.noncontrolling-interest-rollforward.card-steps": 1,
         "far-statement-of-changes-in-stockholders-equity.noncontrolling-interest-rollforward.card-matters": 1
       }

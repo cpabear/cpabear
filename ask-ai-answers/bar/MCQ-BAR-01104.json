@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01104.mcq-concept.v1",
+      "id": "MCQ-BAR-01104.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests where capital assets are reported, which depends on the measurement focus of each set of statements.\n\nThe idea: statements that measure economic resources (government-wide, proprietary funds, fiduciary funds) report capital assets and depreciate them. Governmental funds measure current financial resources, and a fire truck or police car is not a resource they can spend, so they report its purchase as an expenditure.\n\n| Reporting level | Capital assets? | Depreciation? |\n|---|---|---|\n| Government-wide statements | Yes | Yes |\n| Proprietary fund statements | Yes | Yes |\n| Governmental fund statements | No | No |\n\nApplied to Bear City:\n\n| Purchase | Fund statements | Government-wide statements |\n|---|---|---|\n| Police cars, $300,000 (General Fund) | Capital outlay expenditure | Capital asset of governmental activities |\n| Pump, $200,000 (enterprise fund) | Capital asset of the enterprise fund | Capital asset of business-type activities |\n\nThe General Fund's entry is an expenditure:\n\n```journal\nDr. Expenditures (Capital Outlay)[xp] 300,000\nCr. Cash[a] 300,000\n```\n\nThe cars reach the government-wide statements through the conversion adjustments, while the pump is already an asset in its fund. Capital outlay expenditures are $300,000, and government-wide capital assets grow by $500,000. See [Where Capital Assets Are Reported](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#where-capital-assets-are-reported).",
+      "text": "Where an asset is reported depends on what each statement measures.\n\n- The **government-wide** and **proprietary fund** statements measure economic resources. They report capital assets and depreciate them.\n- **Governmental funds** measure current financial resources. A police car cannot be spent, so its purchase is a capital outlay expenditure, not an asset.\n\nSo the police cars are an expenditure in the General Fund and a capital asset government-wide. The pump is already an asset in its enterprise fund. See [Where Capital Assets Are Reported](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#where-capital-assets-are-reported).",
       "followups": [
         "Do fiduciary funds report capital assets too?",
         "What does the capitalization threshold decide here?",
         "Why don't governmental funds report capital assets?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01104.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01104.mcq-explain-choices": 1,
-    "MCQ-BAR-01104.mcq-concept": 1,
+    "MCQ-BAR-01104.mcq-concept": 2,
     "MCQ-BAR-01104.mcq-steps": 1
   }
 }

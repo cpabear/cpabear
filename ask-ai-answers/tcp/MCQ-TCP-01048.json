@@ -3,16 +3,16 @@
   "hash": "6f265bd52fcc",
   "answers": [
     {
-      "id": "MCQ-TCP-01048.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-01048.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $22,500. When distributions exceed DNI, income required to be distributed currently carries out DNI first, and every share of DNI carries a proportionate part of each class of income.\n\n**$15,000.** This gives Dana all taxable interest first, so only $45,000 - $30,000 = $15,000 of taxable interest is left for Sam. Classes of income do not come out in an order. Each distribution carries out its share of each class, so a quarter of Dana's DNI is tax-exempt too.\n\n**$22,500.** This is the answer. Dana's required $30,000 is first tier and uses $30,000 of the $60,000 of DNI. The other $30,000 goes to Sam, and 75% of it is taxable interest: $30,000 × 75% = $22,500.\n\n**$28,125.** This shares DNI among all $80,000 of distributions: $50,000 / $80,000 × $60,000 = $37,500 of DNI, 75% of it taxable. The tier rules come first: Dana's required income absorbs DNI before any discretionary distribution does.\n\n**$30,000.** This gets the tiers right but treats all of the DNI left for Sam as taxable. Tax-exempt interest is $15,000 / $60,000 = 25% of DNI, and Sam's share keeps that character, so $7,500 of his $30,000 is tax-exempt.\n\n| Beneficiary | Distribution | DNI carried out | Taxable interest | Tax-exempt interest | Corpus |\n|---|---:|---:|---:|---:|---:|\n| Dana (first tier) | $30,000 | $30,000 | $22,500 | $7,500 | $0 |\n| Sam (second tier) | $50,000 | $30,000 | $22,500 | $7,500 | $20,000 |",
+      "text": "The answer is $22,500. Required income carries out DNI first, and every share of DNI carries a proportionate part of each class.\n\n**$15,000.** This gives Dana all taxable interest first, leaving $45,000 - $30,000. Classes do not come out in order, so a quarter of Dana's share is tax-exempt too.\n\n**$22,500.** This is the answer. Dana's first-tier $30,000 uses half of the $60,000 of DNI. Sam gets the other $30,000, and 75% is taxable: $30,000 × 75% = $22,500.\n\n**$28,125.** This spreads DNI over all $80,000 of distributions: $50,000 / $80,000 × $60,000 = $37,500, then takes 75%. The tier rules come first, so Dana's required income absorbs DNI before Sam's distribution.\n\n**$30,000.** The tiers are right, but not all of Sam's DNI is taxable. Tax-exempt interest is $15,000 / $60,000 = 25% of DNI, so $7,500 of the $30,000 is tax-exempt.",
       "followups": [
         "What if Dana's required amount were $70,000?",
         "How much is the trust's distribution deduction?",
         "Would two second-tier beneficiaries share DNI equally?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-01048.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-01048.mcq-explain-choices": 1,
+    "MCQ-TCP-01048.mcq-explain-choices": 2,
     "MCQ-TCP-01048.mcq-concept": 1,
     "MCQ-TCP-01048.mcq-steps": 1
   }

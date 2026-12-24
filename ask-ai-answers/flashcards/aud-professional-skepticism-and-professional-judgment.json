@@ -547,9 +547,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "aud-professional-skepticism-and-professional-judgment.name-the-bias.card-matters.v1",
+          "id": "aud-professional-skepticism-and-professional-judgment.name-the-bias.card-matters.v2",
           "preset": "card-matters",
-          "text": "The three do not all push in the same direction. Fear from a news story usually makes the auditor see *too much* risk, and the wasted hours come out of areas that needed them. An old reserve or an unchecked tool usually makes the auditor see *too little*, and a misstatement goes through.\n\nNaming the bias tells the team which correction to make. The first needs facts about this client's industry. The second needs a fresh calculation from this year's data. The third needs a check on what went into the tool. A general reminder to be careful fixes none of them, and the reserve stays too low.",
+          "text": "The biases push in different directions, so each needs its own fix. Availability bias can make the auditor see too much risk and waste hours. Anchoring and automation bias can hide misstatements, so recalculate from this year's data and check the tool's inputs. \"Be careful\" fixes none of them.",
           "followups": [
             "What structural measures reduce bias?",
             "Can a bias make an audit inefficient but still correct?",
@@ -562,7 +562,7 @@
       "versions": {
         "aud-professional-skepticism-and-professional-judgment.name-the-bias.card-plain": 1,
         "aud-professional-skepticism-and-professional-judgment.name-the-bias.card-example": 1,
-        "aud-professional-skepticism-and-professional-judgment.name-the-bias.card-matters": 1
+        "aud-professional-skepticism-and-professional-judgment.name-the-bias.card-matters": 2
       }
     },
     {

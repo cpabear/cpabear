@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00637.mcq-concept.v1",
+      "id": "MCQ-FAR-00637.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "A dividend from a subsidiary to its parent is not income to the group. The cash just moves from Polar's account to Bear's, and a company cannot earn income by paying itself.\n\nUnder the cost method, Bear's own books record the dividends it receives as dividend income. The consolidation worksheet removes that income and puts all of Polar's revenues and expenses in its place:\n\n```journal\nDec 31, Year 2\nDr. Dividend income[r] 45,000\nCr. Dividends declared (Polar)[ce] 45,000\n```\n\nBear's share is 75% × $60,000 = $45,000. The other $15,000 went to the noncontrolling shareholders. It left the group, so it is not eliminated against income; it simply reduces the noncontrolling interest's balance in equity.\n\nAfter the elimination, consolidated net income is:\n\n| Item | Amount |\n|---|---:|\n| Bear's separate net income | $400,000 |\n| Less: dividend income from Polar | (45,000) |\n| Add: Polar's net income | 100,000 |\n| Consolidated net income | $455,000 |\n\nThat total belongs to two groups of owners: $25,000 (25% × $100,000) to the noncontrolling interest and $430,000 to Bear. The question asks for consolidated net income, the amount before that split, so the answer is $455,000. See [Intercompany Balances and Transactions](/far/special-topics-and-transactions/consolidated-financial-statements#intercompany-balances-and-transactions).",
+      "text": "A dividend from a subsidiary to its parent is not income to the group. The cash only moves within it.\n\nUnder the cost method, Bear records the dividend as income. The worksheet removes that income and brings in all of Polar's revenues and expenses instead.\n\nBear's 75% share of the dividend is $45,000. The other $15,000 left the group, so it reduces the noncontrolling interest in equity.\n\nConsolidated net income is the total before it is split between Bear and the noncontrolling interest.\n\nSee [Intercompany Balances and Transactions](/far/special-topics-and-transactions/consolidated-financial-statements#intercompany-balances-and-transactions).",
       "followups": [
         "Why is net income attributable to Bear $430,000?",
         "Does the elimination differ under the equity method?",
         "Do intercompany interest charges change consolidated net income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00637.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00637.mcq-explain-choices": 1,
-    "MCQ-FAR-00637.mcq-concept": 1,
+    "MCQ-FAR-00637.mcq-concept": 2,
     "MCQ-FAR-00637.mcq-steps": 1
   }
 }

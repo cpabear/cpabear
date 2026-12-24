@@ -3,16 +3,16 @@
   "hash": "4d99aa2938f7",
   "answers": [
     {
-      "id": "MCQ-REG-01087.mcq-explain-choices.v1",
+      "id": "MCQ-REG-01087.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $4,000; $600. Stock received for services is compensation at its fair market value when received, and that value becomes the employee's basis, so only later appreciation is gain.\n\n**$0; $4,600.** This waits until the sale to tax the shares and treats Leo as having no basis in them. Compensation paid in property is income when the employee receives it, not when he sells it, so the whole $4,600 of proceeds is not gain.\n\n**$4,000; $600.** This is the answer. The shares are compensation of 100 × $40 = $4,000 in February. That $4,000 is Leo's basis, so the November sale for 100 × $46 = $4,600 produces a $600 gain, short-term because he held the shares for less than a year.\n\n**$4,000; $4,600.** This includes the shares as compensation but then gives them a zero basis, so the same $4,000 is taxed twice, once as wages and again as gain. The amount included as compensation becomes basis.\n\n**$4,600; $0.** This measures the compensation at the November sale price. Compensation is fixed at the value on the day Leo receives the shares; the $6 a share of later appreciation is a capital gain, not wages.\n\nTwo facts play no part: the $1 par value, which says nothing about what the shares are worth, and the $85,000 salary, which is compensation but not from the shares.",
+      "text": "The answer is $4,000; $600. Stock received for services is compensation at its value when received, which becomes the basis.\n\n**$0; $4,600.** Property pay is income when received, not when sold, and it creates basis.\n\n**$4,000; $600.** This is the answer: 100 × $40 = $4,000. The sale, 100 × $46 = $4,600, gives a $600 short-term gain.\n\n**$4,000; $4,600.** This includes the $4,000 as compensation but then gives the shares no basis, so the same $4,000 is taxed again as gain.\n\n**$4,600; $0.** Compensation is fixed at the receipt-date value. The later $6 a share is capital gain.\n\nThe $1 par value and the salary play no part.",
       "followups": [
         "What if Leo had held the shares for over a year?",
         "How would a bitcoin bonus be treated instead?",
         "What if Leo sold the shares for $35 each?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-01087.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-01087.mcq-explain-choices": 1,
+    "MCQ-REG-01087.mcq-explain-choices": 2,
     "MCQ-REG-01087.mcq-concept": 1,
     "MCQ-REG-01087.mcq-steps": 1
   }

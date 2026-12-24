@@ -3,28 +3,28 @@
   "hash": "13f829cb4273",
   "answers": [
     {
-      "id": "MCQ-TCP-00681.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-00681.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $52,000. The casualty items are netted with each other first, and because the casualty loss is larger, both stay out of §1231 as a net ordinary loss.\n\n**$27,000.** This puts the $25,000 casualty loss into the main netting and drops the $10,000 casualty gain: $60,000 - $8,000 - $25,000 = $27,000. The two casualty items are netted together first, and their net result decides where both go.\n\n**$37,000.** This puts both casualty items into the main netting: $60,000 - $8,000 + $10,000 - $25,000 = $37,000. Because the casualty loss exceeds the casualty gain, the pair nets to a $15,000 loss, which is ordinary and never enters §1231.\n\n**$52,000.** This is the answer. The casualty items net to $10,000 - $25,000 = a $15,000 loss, an ordinary loss outside §1231. The main netting is the land's $60,000 gain less the equipment's $8,000 loss: $60,000 - $8,000 = $52,000.\n\n**$62,000.** This keeps the casualty gain in §1231 and leaves the casualty loss out: $60,000 - $8,000 + $10,000 = $62,000. The gain and loss are netted together first, so neither can go its own way.\n\nThe other facts close doors rather than open them. The shed's straight-line depreciation means its gain has no recapture to strip out, Dana's decision not to replace the property means no gain is deferred, and the clean five-year history means no lookback. With no prior losses, all $52,000 is long-term capital gain.",
+      "text": "The answer is $52,000. The casualty items are netted with each other first. Because the loss is larger, both stay out of §1231.\n\n**$27,000.** This puts the $25,000 casualty loss in the main netting and drops the casualty gain. The two casualty items are netted together first.\n\n**$37,000.** This puts both casualty items in the main netting. They net to a $15,000 loss, which is ordinary and never enters §1231.\n\n**$52,000.** This is the answer. $10,000 - $25,000 is a $15,000 ordinary loss. The main netting is $60,000 land gain - $8,000 equipment loss = $52,000.\n\n**$62,000.** This keeps the casualty gain and leaves the casualty loss out: $60,000 - $8,000 + $10,000. The two cannot be split.",
       "followups": [
         "What if the casualty gain had been $30,000?",
         "Is the $15,000 net casualty loss limited like a capital loss?",
         "Where does the equipment's $8,000 loss go?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00681.mcq-concept.v2",
+      "id": "MCQ-TCP-00681.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests the two-stage §1231 netting, with casualty and theft items netted first.\n\nIn plain English, casualty and theft results on business property get a preliminary test of their own. If they produce a net loss, that loss is ordinary and goes straight to the return. Only a net casualty gain joins the main §1231 pot.\n\nThe rules:\n\n1. Net casualty and theft gains and losses on business property held more than one year among themselves.\n2. If the **losses exceed the gains**, both are ordinary and stay out of §1231.\n3. Otherwise, the net casualty gain joins the main netting with the other §1231 gains and losses.\n4. A net §1231 gain is long-term capital gain (after the lookback); a net §1231 loss is ordinary.\n\nApplied to Dana:\n\n| Stage | Items | Net | Treatment |\n|---|---|---:|---|\n| Casualty netting | $10,000 gain, $25,000 loss | ($15,000) | Ordinary loss, outside §1231 |\n| Main netting | $60,000 land gain, $8,000 equipment loss | $52,000 | Net §1231 gain |\n\nDana has no §1231 losses in the prior five years, so the whole $52,000 is long-term capital gain. That is why the answer is $52,000. See [The §1231 Netting Process](/tcp/property-transactions/gains-and-losses-on-asset-disposition#the-1231-netting-process).",
+      "text": "Casualty and theft results on business property held more than one year get a preliminary netting of their own.\n\n- If the losses exceed the gains, both are ordinary and stay out of §1231.\n- Otherwise, the net casualty gain joins the main netting with the other §1231 gains and losses.\n- A net §1231 gain is long-term capital gain (after the lookback). A net §1231 loss is ordinary.\n\nDana's casualty loss is the larger one, so only the land and equipment sales are netted. With no prior losses, the net gain is all long-term. See [The §1231 Netting Process](/tcp/property-transactions/gains-and-losses-on-asset-disposition#the-1231-netting-process).",
       "followups": [
         "Why do casualty losses get netted separately first?",
         "Does the lookback rule apply to the $15,000 casualty loss?",
         "What happens when casualty gains exceed casualty losses?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00681.mcq-steps.v2",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00681.mcq-explain-choices": 2,
-    "MCQ-TCP-00681.mcq-concept": 2,
+    "MCQ-TCP-00681.mcq-explain-choices": 3,
+    "MCQ-TCP-00681.mcq-concept": 3,
     "MCQ-TCP-00681.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00317.mcq-steps.v1",
+      "id": "MCQ-REG-00317.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Identify the method and rate.** The equipment is 7-year property, so it uses 200% declining balance: 2 ÷ 7 a year.\n2. **Compute the first year.** The half-year convention applied in 2025: $245,000 × 2/7 × 1/2 = $35,000.\n3. **Find the basis not yet recovered.** $245,000 - $35,000 = $210,000 at the start of 2026.\n4. **Compute the second year at a full year.** The convention does not apply again: $210,000 × 2/7 = $60,000.\n5. **Check the switch to straight-line.** $210,000 spread over the 6.5 years left is $210,000 ÷ 6.5, about $32,300. That is less than $60,000, so declining balance continues.\n6. **Leave out the land.** The $120,000 parcel is never depreciable.\n\nThe answer is $60,000. On the exam, check it against the table if one is given: 24.49% × $245,000 is about $60,000.",
+      "text": "1. **First year, half a year.** $245,000 × 2/7 × 1/2 = $35,000.\n2. **Basis left.** $245,000 - $35,000 = $210,000.\n3. **Second year.** The half-year cut does not apply again in 2026, so take a full year: $210,000 × 2/7 = **$60,000**.\n4. **Check straight-line.** $210,000 ÷ 6.5 is about $32,300, so declining balance continues.",
       "followups": [
         "What if the equipment were 5-year property instead?",
         "What if Polar had claimed bonus depreciation in 2025?",
         "How would a Section 179 election change the 2026 deduction?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-REG-00317.mcq-explain-choices": 1,
     "MCQ-REG-00317.mcq-concept": 1,
-    "MCQ-REG-00317.mcq-steps": 1
+    "MCQ-REG-00317.mcq-steps": 2
   }
 }

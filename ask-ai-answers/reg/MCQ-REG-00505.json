@@ -3,16 +3,16 @@
   "hash": "182549dc1425",
   "answers": [
     {
-      "id": "MCQ-REG-00505.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00505.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to report it on Form 1040, line 2a, and increase her stock basis by it. The interest keeps its tax-exempt character when it passes through, and the basis increase keeps it from being taxed later.\n\n**Report it on line 2a, and increase her stock basis.** This is the answer. Line 2a is where tax-exempt interest is reported but not taxed. Dana's stock basis rises by the $4,000, just as it does for her share of taxable income.\n\n**Report it on line 2a, and leave her stock basis unchanged.** This gets the reporting right but misses the basis increase. If Dana's basis stayed put, the $4,000 would come back as $4,000 of extra gain, or a smaller loss, when she sells her shares, and income that is supposed to be exempt would end up taxed after all.\n\n**Report it on Schedule B as taxable interest, and increase her stock basis.** This gets the basis right but loses the character. Each K-1 item keeps the character it had at the entity, so interest that was tax-exempt to Salmon Entertainment is tax-exempt to Dana. Schedule B is for taxable interest and dividends from a K-1.\n\n**Leave it off Form 1040, and leave her stock basis unchanged.** This ignores the item because it is not taxed, and makes both mistakes at once. Tax-exempt interest is still reported on line 2a, and it still increases basis.\n\nThe two halves of each choice test separate rules: where the item is reported, and what it does to basis. Only one choice gets both right.",
+      "text": "The answer is to report it on Form 1040, line 2a, and increase her stock basis by it. It stays tax-exempt, and the basis increase keeps it from being taxed later.\n\n**Report it on line 2a, and increase her stock basis.** This is the answer. Line 2a reports tax-exempt interest without taxing it.\n\n**Report it on line 2a, and leave her stock basis unchanged.** Without the basis increase, the $4,000 would be taxed as extra gain when she sells.\n\n**Report it on Schedule B as taxable interest, and increase her stock basis.** K-1 items keep their character, so it is not taxable.\n\n**Leave it off Form 1040, and leave her stock basis unchanged.** It must still be reported on line 2a, and it still raises basis.",
       "followups": [
         "Why would extra basis matter when Dana sells?",
         "Does a distribution change Dana's stock basis?",
         "Where do dividends from the K-1 go?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00505.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-00505.mcq-explain-choices": 1,
+    "MCQ-REG-00505.mcq-explain-choices": 2,
     "MCQ-REG-00505.mcq-concept": 1,
     "MCQ-REG-00505.mcq-remember": 1
   }

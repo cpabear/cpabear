@@ -15,21 +15,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00121.mcq-concept.v1",
+      "id": "MCQ-FAR-00121.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests when gross reporting, the general rule for the statement of cash flows, gives way to net reporting. Showing receipts and payments on separate lines lets readers see how much the entity borrowed, repaid, bought, and sold, not only the net change. Netting hides that, so it is allowed only where the gross flows would tell readers little.\n\nThere are two exceptions:\n\n1. **Quick turnover, large amounts, short maturities.** Receipts and payments for investments (other than cash equivalents), loans receivable, and debt may be reported net when the original maturity is three months or less. Amounts due on demand count as three months or less.\n2. **Cash held for customers.** An entity may report net the cash flows of items for which it is substantively holding or disbursing cash on behalf of its customers, such as a bank's demand deposits or a broker's customer accounts.\n\nThe three-month cutoff is the same one that defines cash equivalents. Equipment, longer-term investments, and longer-term debt never qualify, however large their volume.\n\nGrizzly's 60-day notes payable are debt with an original maturity under three months, so they qualify. If Grizzly drew $900,000 and repaid $850,000 under such notes, it could show one financing line of $50,000 in net borrowings. The two-year loans, six-month certificates, and trucks all stay gross. See [When Cash Flows May Be Reported Net](/far/financial-statement-presentation/statement-of-cash-flows#when-cash-flows-may-be-reported-net).",
+      "text": "Cash flows are normally reported **gross**, so readers see how much was borrowed, repaid, bought, and sold. Net reporting is allowed in two cases:\n\n1. **Quick turnover, large amounts, short maturities.** This covers investments (other than cash equivalents), loans receivable, and debt with original maturities of three months or less. Amounts due on demand count.\n2. **Cash held for customers,** such as a bank's demand deposits or a broker's customer accounts.\n\nEquipment and longer-term items never qualify. So only Grizzly's 60-day notes may be netted.\n\nSee [When Cash Flows May Be Reported Net](/far/financial-statement-presentation/statement-of-cash-flows#when-cash-flows-may-be-reported-net).",
       "followups": [
         "Does net reporting change net cash from financing activities?",
         "How does the three-month rule relate to cash equivalents?",
         "Can a bank report customer deposits and withdrawals net?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-FAR-00121.mcq-explain-choices": 1,
-    "MCQ-FAR-00121.mcq-concept": 1,
+    "MCQ-FAR-00121.mcq-concept": 2,
     "MCQ-FAR-00121.mcq-remember": 1
   }
 }

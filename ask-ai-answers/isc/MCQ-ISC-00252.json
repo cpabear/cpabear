@@ -3,16 +3,16 @@
   "hash": "3c720aeaf112",
   "answers": [
     {
-      "id": "MCQ-ISC-00252.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00252.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is two rows: receipt D-13 and deposit D-14. A full outer join keeps the unmatched rows of both tables, and the `WHERE` clause keeps only those.\n\n**No rows.** This is what an inner join would return. It keeps only the matched pairs, D-11 and D-12, and in a matched pair neither reference is NULL, so the `WHERE` clause removes everything.\n\n**One row: receipt D-13, which has no deposit.** This is a left join's result. Starting from Receipts, it keeps D-13 with NULL bank columns but has no row for D-14, which is not in Receipts.\n\n**One row: deposit D-14, which has no receipt.** This is a right join's result. It keeps every bank deposit, so D-14 appears with NULL receipt columns, but receipt D-13 is dropped.\n\n**Two rows: receipt D-13 and deposit D-14.** This is the answer. The full outer join returns four rows: D-11 and D-12 matched, D-13 with NULL bank columns, and D-14 with NULL receipt columns. `WHERE r.DepositRef IS NULL OR d.DepositRef IS NULL` keeps the last two.\n\nThe two rows are the reconciling items, and each needs follow-up. D-13 is $2,500 recorded in the books but not in the bank's file, perhaps a deposit in transit or cash recorded and never deposited. D-14 is $1,500 in the bank that the books do not show. Only a full outer join finds both kinds of exception in one query.",
+      "text": "The answer is two rows: receipt D-13 and deposit D-14. A full outer join keeps the unmatched rows of both tables, and `WHERE` keeps only those.\n\n**No rows.** This treats it as an inner join, which keeps only matched pairs. Neither reference is NULL in a pair, so `WHERE` would remove them all.\n\n**One row: receipt D-13, which has no deposit.** This is a left join from Receipts. It would miss D-14, which is not in Receipts.\n\n**One row: deposit D-14, which has no receipt.** This is a right join, keeping only the bank side's unmatched rows. It would miss D-13.\n\n**Two rows: receipt D-13 and deposit D-14.** This is the answer. The join returns D-11 and D-12 matched, D-13 with no bank side, and D-14 with no receipt side. The `IS NULL` tests keep the last two.",
       "followups": [
         "Could two left joins do the same job?",
         "Why does the WHERE clause test both DepositRef columns?",
         "What should treasury do about deposit D-14?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-ISC-00252.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-ISC-00252.mcq-explain-choices": 1,
+    "MCQ-ISC-00252.mcq-explain-choices": 2,
     "MCQ-ISC-00252.mcq-concept": 1,
     "MCQ-ISC-00252.mcq-remember": 1
   }

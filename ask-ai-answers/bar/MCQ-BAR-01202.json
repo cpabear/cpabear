@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01202.mcq-concept.v1",
+      "id": "MCQ-BAR-01202.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a governmental fund classifies its expenditures. The statement of revenues, expenditures, and changes in fund balances sorts them two ways.\n\n**Character** says what kind of spending it was. There are four:\n\n| Character | What it covers | Bear City, Year 2 |\n|---|---|--:|\n| Current | Salaries, supplies, services | $960,000 |\n| Intergovernmental | Payments to other governments | 80,000 |\n| Capital outlay | Acquiring capital assets | 250,000 |\n| Debt service | Principal and interest | 120,000 |\n| Total | | $1,410,000 |\n\n**Function** says what the spending was for: general government, public safety, public works, health and welfare, culture and recreation, and so on. The two classifications cut across each other. The police salaries are current by character and public safety by function; the parks supplies are current by character and culture and recreation by function.\n\nThe question asks only for the current character, so it comes down to sorting each item. Salaries and supplies are the ordinary costs of operating departments, which is what current means. The sweeper buys a capital asset, the note payments repay borrowing, and the grant goes to another government, so each falls into another character. That leaves $900,000 + $60,000 = $960,000. See [Expenditures Under Modified Accrual](/bar/governmental-transactions-and-items/expenditures-and-expenses#expenditures-under-modified-accrual).",
+      "text": "Governmental funds classify expenditures two ways. **Function** says what the spending was for, such as public safety. **Character** says what kind it was:\n\n| Character | What it covers | Bear City, Year 2 |\n|---|---|--:|\n| Current | Salaries, supplies, services | $960,000 |\n| Intergovernmental | Payments to other governments | 80,000 |\n| Capital outlay | Acquiring capital assets | 250,000 |\n| Debt service | Principal and interest | 120,000 |\n| Total | | $1,410,000 |\n\nThe question asks only for the current character, so sort each item.\n\nSee [Expenditures Under Modified Accrual](/bar/governmental-transactions-and-items/expenditures-and-expenses#expenditures-under-modified-accrual).",
       "followups": [
         "Why is interest grouped with principal rather than current?",
         "How do the government-wide statements report the street sweeper?",
         "Which function would the street sweeper fall under?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01202.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01202.mcq-explain-choices": 1,
-    "MCQ-BAR-01202.mcq-concept": 1,
+    "MCQ-BAR-01202.mcq-concept": 2,
     "MCQ-BAR-01202.mcq-steps": 1
   }
 }

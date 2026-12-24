@@ -3,33 +3,33 @@
   "hash": "4721ae5ba311",
   "answers": [
     {
-      "id": "MCQ-AUD-00053.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00053.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the AICPA Code and GAGAS, so the stricter rule governs. Independence rules stack rather than replace each other: the AICPA Code applies to AICPA members in all engagements, and an audit performed under Government Auditing Standards adds the GAO's requirements on top.\n\n**GAGAS only, because it replaces the AICPA Code for this audit.** GAGAS does not displace the Code. Honeycomb & Hollow's partners are AICPA members, and the Code applies to members in every engagement, including one performed under Government Auditing Standards.\n\n**The AICPA Code and the SEC and PCAOB rules for public entities.** The SEC and PCAOB rules apply to auditors of issuers and SEC-registered broker-dealers. Bear City is a government, not an issuer, so those rules do not reach this audit. \"Public\" in the sense of a public-sector entity is not the same as a public company.\n\n**The AICPA Code and GAGAS, so the stricter rule governs.** This is the answer. Because the firm must satisfy both sets of rules at once, wherever they differ, the stricter one controls in practice.\n\n**The AICPA Code only, because the city is a nonissuer.** It is true that the city is a nonissuer, but for a nonissuer the Code applies plus state board rules and, where relevant, GAO or DOL requirements. The terms of the city's federal awards call for an audit under Government Auditing Standards, which makes the GAO's requirements relevant.",
+      "text": "The answer is the AICPA Code and GAGAS, so the stricter rule governs. Independence rules stack: the Code applies to AICPA members in all engagements, and Government Auditing Standards add the GAO's requirements.\n\n**GAGAS only, because it replaces the AICPA Code for this audit.** GAGAS does not replace the Code. The firm's partners are AICPA members, so the Code still applies.\n\n**The AICPA Code and the SEC and PCAOB rules for public entities.** SEC and PCAOB rules apply to auditors of issuers and SEC-registered broker-dealers. A city government is not an issuer. A public-sector entity is not a public company.\n\n**The AICPA Code and GAGAS, so the stricter rule governs.** This is the answer. The firm must meet both, so where they differ, the stricter one controls.\n\n**The AICPA Code only, because the city is a nonissuer.** A nonissuer audit can still bring in GAO or DOL requirements. The city's federal awards require Government Auditing Standards, so GAGAS applies.",
       "followups": [
         "How do GAGAS independence rules differ from the AICPA Code?",
         "Which rules apply to an ERISA plan audit?",
         "Do state boards of accountancy add independence rules too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00053.mcq-concept.v1",
+      "id": "MCQ-AUD-00053.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the different independence rulebooks fit together.\n\nIn plain English: an auditor does not pick one rulebook. Every rulebook that applies to the auditor or the engagement applies at once, so the auditor ends up following the strictest requirement on each point.\n\nThe chapter's table shows who sets which rules:\n\n| Body | Applies to |\n|---|---|\n| AICPA | AICPA members in all engagements |\n| SEC | Auditors of issuers |\n| PCAOB | Registered firms auditing issuers and SEC-registered broker-dealers |\n| GAO | Audits and attestation engagements performed under Government Auditing Standards |\n| DOL | Audits of employee benefit plans subject to ERISA |\n\nThe rules stack rather than replace each other. For a nonissuer audit, the Code applies, plus any state board rules and, where relevant, GAO or DOL requirements.\n\nApplying that to Bear City: the firm's partners are AICPA members, so the Code applies. The audit is performed under Government Auditing Standards because the city's federal awards require it, so GAGAS applies too. The city is not an issuer, so the SEC and PCAOB rules do not. With two rulebooks in force, the firm meets both, and where they differ the stricter requirement governs. See [Who Sets the Rules](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#who-sets-the-rules).",
+      "text": "An auditor does not pick one set of independence rules. Every set that applies to the auditor or the engagement applies at once.\n\n| Body | Applies to |\n|---|---|\n| AICPA | AICPA members in all engagements |\n| SEC | Auditors of issuers |\n| PCAOB | Registered firms auditing issuers and SEC-registered broker-dealers |\n| GAO | Audits and attestation engagements performed under Government Auditing Standards |\n| DOL | Audits of employee benefit plans subject to ERISA |\n\nFor a nonissuer, the Code applies, plus any state board rules and, where relevant, GAO or DOL requirements. Here the partners are AICPA members, and the federal awards bring in GAGAS. Where the two differ, follow the stricter.\n\nSee [Who Sets the Rules](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#who-sets-the-rules).",
       "followups": [
         "What makes GAGAS stricter about nonaudit services?",
         "Do SEC rules apply to SEC-registered broker-dealers?",
         "Which rules apply when an AICPA member audits an issuer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00053.mcq-explain-choices": 1,
-    "MCQ-AUD-00053.mcq-concept": 1,
+    "MCQ-AUD-00053.mcq-explain-choices": 2,
+    "MCQ-AUD-00053.mcq-concept": 2,
     "MCQ-AUD-00053.mcq-remember": 1
   }
 }

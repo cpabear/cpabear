@@ -3,45 +3,45 @@
   "hash": "5e9d746469d4",
   "answers": [
     {
-      "id": "MCQ-REG-00503.mcq-explain-choices.v2",
+      "id": "MCQ-REG-00503.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $2,000. Opal nets the K-1's $15,000 §1231 gain with her own $9,000 §1231 loss for a $6,000 net §1231 gain, and the five-year lookback makes the first $4,000 of it ordinary income: $6,000 - $4,000 = $2,000.\n\n**$2,000.** This is the answer. The K-1 states the partnership's §1231 gain separately so that Opal can combine it with her own §1231 items on Form 4797: $15,000 - $9,000 = $6,000. Her $4,000 net §1231 loss from 2024 falls within the five preceding years and has not been recaptured, so $4,000 of the net gain is ordinary income, and the remaining $2,000 is long-term capital gain.\n\n**$6,000.** This nets the K-1 gain with the van loss but skips the lookback. Opal deducted the 2024 net §1231 loss in full as an ordinary loss, so the same amount of a later net §1231 gain is taxed as ordinary income before any of it gets capital gain treatment.\n\n**$11,000.** This applies the lookback to the K-1 gain alone, $15,000 - $4,000, and leaves out the van. The van was business property held four years, so its $9,000 loss is a §1231 loss, and Opal nets it with the K-1 gain before the lookback.\n\n**$15,000.** This treats the partnership's net §1231 gain as a long-term capital gain on its own. A §1231 item has no character until the owner nets all of his or her §1231 items for the year and applies the lookback, which only the owner can do.\n\nThe $40,000 of ordinary business income is there to distract. It is ordinary income in any case and plays no part in the §1231 netting.",
+      "text": "The answer is $2,000. Opal nets the K-1's $15,000 gain with her $9,000 loss for $6,000, and the five-year lookback makes $4,000 of it ordinary.\n\n**$2,000.** This is the answer. $15,000 - $9,000 = $6,000. Her unrecaptured 2024 loss of $4,000 turns that much into ordinary income, leaving $2,000.\n\n**$6,000.** This nets correctly but skips the lookback, which makes $4,000 of the net gain ordinary income.\n\n**$11,000.** This applies the lookback to the K-1 gain alone and leaves out the van, a §1231 loss.\n\n**$15,000.** This treats the partnership gain as capital gain by itself. Only the owner can net and apply the lookback. The $40,000 of ordinary income plays no part.",
       "followups": [
         "Is any of the 2024 loss left to recapture later?",
         "What if the van had sold at a $20,000 loss?",
         "Why can't Kodiak Partners apply the lookback itself?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00503.mcq-concept.v2",
+      "id": "MCQ-REG-00503.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests why a partnership reports §1231 items on their own K-1 line instead of folding them into ordinary business income.\n\nA gain or loss on business property held more than a year gets its character only after all of the taxpayer's §1231 items for the year are netted. A net gain is taxed as long-term capital gain, and a net loss is an ordinary loss, deductible in full. Then the lookback: a net §1231 gain is ordinary income to the extent of the taxpayer's net §1231 losses from the five preceding years that have not yet been recaptured. Owners of the same partnership have different §1231 items and different histories, so only each owner can do this.\n\nOpal's netting on Form 4797:\n\n| Item | Amount |\n|---|---:|\n| Net §1231 gain from the K-1 | $15,000 |\n| Loss on her own van | (9,000) |\n| Net §1231 gain | 6,000 |\n| Recaptured as ordinary income (2024 loss) | (4,000) |\n| Long-term capital gain | $2,000 |\n\nHad the partnership folded its $15,000 into ordinary business income, or labeled it a capital gain, Opal could not have netted it with her van loss or applied her own lookback. Separate statement lets each owner reach the right answer for his or her own facts: here, $2,000 of long-term capital gain. See [Netting Section 1231 Items at the Owner Level](/reg/taxation-of-individuals/pass-through-entity-reporting#netting-section-1231-items-at-the-owner-level).",
+      "text": "A gain or loss on business property held over a year gets its character only after all the taxpayer's §1231 items are netted. A net gain is long-term capital gain; a net loss is ordinary.\n\nBut a net gain is ordinary to the extent of unrecaptured §1231 losses from the five previous years. Each owner has different items and history, so the partnership reports the gain separately.\n\nOpal's $15,000 less $9,000 is $6,000, less $4,000 recaptured, leaving $2,000. See [Netting Section 1231 Items at the Owner Level](/reg/taxation-of-individuals/pass-through-entity-reporting#netting-section-1231-items-at-the-owner-level).",
       "followups": [
         "How is a net §1231 loss treated?",
         "Where does the $2,000 go after Form 4797?",
         "Would Opal's partners get the same result?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00503.mcq-steps.v2",
+      "id": "MCQ-REG-00503.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Set aside the ordinary business income.** The $40,000 is ordinary income in any case and does not enter the §1231 netting.\n2. **Gather every §1231 item for 2026.** The $15,000 net §1231 gain from the K-1 and the $9,000 §1231 loss on the van, which was business property held four years.\n3. **Net them.** $15,000 - $9,000 = $6,000 net §1231 gain.\n4. **Apply the lookback.** The year ended in a net gain, so check the five preceding years, 2021 through 2025. The only item is the 2024 net §1231 loss of $4,000, none of it recaptured yet.\n5. **Recapture as ordinary income.** The smaller of the $6,000 net gain and the $4,000 unrecaptured loss: $4,000 is ordinary income.\n6. **The rest is long-term capital gain.** $6,000 - $4,000 = $2,000.\n\nThe answer is $2,000.\n\nOn the exam, do the netting before the lookback, and run the lookback only when the year ends in a net §1231 gain. A net §1231 loss is ordinary anyway.",
+      "text": "1. **Set aside ordinary business income,** $40,000.\n2. **Gather §1231 items:** $15,000 gain and $9,000 van loss.\n3. **Net them:** $15,000 - $9,000 = $6,000.\n4. **Apply the lookback.** The only prior loss is $4,000 from 2024.\n5. **Recapture $4,000** as ordinary income.\n6. **Keep the rest:** $6,000 - $4,000 = **$2,000** of long-term capital gain.",
       "followups": [
         "What if Opal had no 2024 loss?",
         "What if the 2024 loss had been $8,000?",
         "Would a 2020 §1231 loss count in the lookback?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00503.mcq-explain-choices": 2,
-    "MCQ-REG-00503.mcq-concept": 2,
-    "MCQ-REG-00503.mcq-steps": 2
+    "MCQ-REG-00503.mcq-explain-choices": 3,
+    "MCQ-REG-00503.mcq-concept": 3,
+    "MCQ-REG-00503.mcq-steps": 3
   }
 }

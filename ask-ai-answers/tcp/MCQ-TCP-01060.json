@@ -3,28 +3,28 @@
   "hash": "c889cb6f1afa",
   "answers": [
     {
-      "id": "MCQ-TCP-01060.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-01060.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $85,000. Passive income such as dividends, interest, royalties, and real property rent is generally excluded, but the exclusion does not reach payments from a controlled entity that reduce its taxable income, or rent that depends on the tenant's profits.\n\n**$25,000.** This counts the royalties but treats the warehouse rent as excluded rent from real property. Rent from real property is excluded only if it does not depend on the tenant's income or profits. Rent set at 10% of the tenant's net profits does, so all $60,000 is unrelated business income.\n\n**$60,000.** This counts the rent but leaves out the royalties. Grizzly Supply is a controlled entity, because the foundation owns more than 50% of it, and royalties from a controlled entity are unrelated business income to the extent they reduce its taxable income. Grizzly Supply deducts all $25,000.\n\n**$85,000.** This is the answer: $25,000 of royalties plus $60,000 of rent.\n\n**$125,000.** This also adds the $40,000 of dividends from Grizzly Supply. The controlled entity rule reaches interest, rents, royalties, and annuities, which the subsidiary deducts. Dividends do not reduce the subsidiary's taxable income, and dividends from a controlled entity stay excluded.\n\n| Item | Amount | Unrelated? |\n|---|---:|---|\n| Dividends from the 60%-owned subsidiary | $40,000 | No |\n| Royalties from the subsidiary, deducted | 25,000 | Yes |\n| Rent based on the tenant's net profits | 60,000 | Yes |\n| Interest on corporate bonds | 15,000 | No |\n\nThe bond interest is excluded passive income, because the foundation has no debt.",
+      "text": "The answer is $85,000. Passive income is usually excluded, but not a controlled entity's deductible payments, or rent based on the tenant's profits.\n\n**$25,000.** This omits the warehouse rent. Rent based on the tenant's net profits is not excluded.\n\n**$60,000.** This omits the royalties. Grizzly Supply is more than 50% owned and deducts them, so they are taxed.\n\n**$85,000.** This is the answer: $25,000 of royalties plus $60,000 of rent.\n\n**$125,000.** This adds the $40,000 of dividends. Dividends do not reduce the subsidiary's taxable income, so they stay excluded.",
       "followups": [
         "What if the warehouse rent were a fixed amount?",
         "What if the foundation owned only 40% of Grizzly Supply?",
         "Is income from S corporation stock unrelated business income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-01060.mcq-concept.v2",
+      "id": "MCQ-TCP-01060.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests the kinds of income that are unrelated business income even though they look passive.\n\nThe idea: passive investment income is generally excluded from UBTI because earning it does not compete with taxable businesses. But the Code closes two gaps. A controlled subsidiary could strip its taxable income out to its exempt parent with deductible payments, and a landlord sharing in the tenant's profits is really taking part in the tenant's business.\n\nThe rules from the chapter:\n\n- **Controlled entity payments.** Interest, rents, royalties, and annuities from an entity the organization owns more than 50% are unrelated business income to the extent they reduce the controlled entity's taxable income. Dividends from a controlled entity stay excluded.\n- **Rents.** Rent from real property is excluded, but rent based on the tenant's net profits is unrelated business income.\n\nApplied to Grizzly Foundation: it owns 60% of Grizzly Supply, so Grizzly Supply is a controlled entity. Its royalties are deductible to it, and it deducts all $25,000, so they are unrelated business income. Its dividends stay excluded. The warehouse rent is set at 10% of the tenant's net profits, so all $60,000 is unrelated business income. The bond interest is ordinary excluded passive income. Gross unrelated business income is $85,000.\n\nThe list is in [Types of Unrelated Business Income](/tcp/entity-tax-compliance/tax-exempt-organizations#types-of-unrelated-business-income).",
+      "text": "Passive income is usually excluded from UBTI, but two gaps are closed:\n\n- **Controlled entity payments.** Interest, rent, royalties, and annuities from an entity more than 50% owned are taxed to the extent they reduce its taxable income. Dividends stay excluded.\n- **Profit-based rent.** Real property rent based on the tenant's net profits is taxed.\n\nSo the $25,000 of deducted royalties and the $60,000 of rent count, for $85,000. The bond interest stays excluded, since there is no debt. See [Types of Unrelated Business Income](/tcp/entity-tax-compliance/tax-exempt-organizations#types-of-unrelated-business-income).",
       "followups": [
         "How is rent for a furnished building split?",
         "Is an exempt partner's share of partnership income taxed?",
         "When does debt make dividends taxable?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-01060.mcq-steps.v2",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-01060.mcq-explain-choices": 2,
-    "MCQ-TCP-01060.mcq-concept": 2,
+    "MCQ-TCP-01060.mcq-explain-choices": 3,
+    "MCQ-TCP-01060.mcq-concept": 3,
     "MCQ-TCP-01060.mcq-steps": 2
   }
 }

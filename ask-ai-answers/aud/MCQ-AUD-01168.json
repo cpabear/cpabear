@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-01168.mcq-concept.v1",
+      "id": "MCQ-AUD-01168.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests two additions a compilation report can carry, and how they differ from a preparation engagement. The basic compilation report is short: management's responsibility, the statements compiled, the statement that the compilation was performed under SSARSs, the statement that the accountant did not audit or review the statements, was not required to verify the information, and gives no opinion, conclusion, or assurance, and the signature, city and state, and date. Two facts in this stem each add something:\n\n| Fact | Compilation | Preparation, for comparison |\n|---|---|---|\n| Management elects to omit substantially all disclosures | The report adds a paragraph saying so | The omission is clearly indicated on the face of the statements |\n| The accountant is not independent | The report states it; reasons are optional, but if given, all must be given | Never disclosed; there is no report |\n\nOmitting substantially all disclosures is not a departure from GAAP when it is not intended to mislead, so there is nothing to qualify, and a compilation report has no conclusion in any case.\n\nPolar's management has elected to omit the disclosures, and the omission is not meant to mislead its bank, so the compilation report must include a paragraph noting management's election. Because the spouse owns 6% of Polar, the report also states that the CPA is not independent, but it need not say why. See [The Compilation Report](/aud/attestation-and-review-engagements/accounting-and-review-services#the-compilation-report).",
+      "text": "The basic compilation report says management is responsible, the accountant did not audit or review and was not required to verify, and gives no assurance. Two facts add to it:\n\n| Fact | Compilation | Preparation, for comparison |\n|---|---|---|\n| Management elects to omit substantially all disclosures | The report adds a paragraph saying so | The omission is clearly indicated on the face of the statements |\n| The accountant is not independent | The report states it; reasons are optional, but if given, all must be given | Never disclosed; there is no report |\n\nAn omission not meant to mislead is not a departure to qualify, and a compilation has no conclusion.\n\nSo Polar's report notes the election and the lack of independence, without needing to say why. See [The Compilation Report](/aud/attestation-and-review-engagements/accounting-and-review-services#the-compilation-report).",
       "followups": [
         "What exact wording discloses the lack of independence?",
         "What date goes on the compilation report?",
         "Is a representation letter needed for this compilation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-01168.mcq-explain-choices": 1,
-    "MCQ-AUD-01168.mcq-concept": 1,
+    "MCQ-AUD-01168.mcq-concept": 2,
     "MCQ-AUD-01168.mcq-remember": 1
   }
 }

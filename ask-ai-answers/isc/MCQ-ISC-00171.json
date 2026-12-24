@@ -3,33 +3,33 @@
   "hash": "da10676cceba",
   "answers": [
     {
-      "id": "MCQ-ISC-00171.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00171.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is in neither report. With no `CHECK` on Status, the database saves 'Pd', and each report tests for exact values that 'Pd' does not match.\n\n**In the paid-invoices report only.** This reads 'Pd' as an abbreviation of Paid, the way a person would. The report's condition is `Status = 'Paid'`, an exact comparison of text, and 'Pd' is a different value, so the condition is false.\n\n**In the receivables aging only.** This assumes the invoice stays where it was before the clerk's change. The aging selects Open and Disputed invoices, and the status is no longer Open. Changing it to 'Pd' took the invoice out of the aging without putting it anywhere else.\n\n**In both reports.** The two reports test for different values, so a row can meet at most one of their conditions, and 'Pd' meets neither.\n\n**In neither report.** This is the answer. The field's only rules are its data type, `VARCHAR(10)`, and `NOT NULL`, so the database accepts any text of up to 10 characters. 'Pd' is not 'Paid', 'Open', or 'Disputed', so both reports skip invoice 3318. As far as they are concerned, it is neither paid nor outstanding, and together they no longer account for every invoice.\n\nThe customer's full payment is there to pull attention toward what the clerk meant. Reports read what was stored. `CHECK (Status IN ('Open', 'Paid', 'Disputed'))`, or a lookup table of statuses, would have refused 'Pd'.",
+      "text": "The answer is in neither report. With no `CHECK`, the database saves 'Pd', which matches neither report's exact test.\n\n**In the paid-invoices report only.** The report tests `Status = 'Paid'` exactly, so 'Pd' does not count, whatever the clerk meant.\n\n**In the receivables aging only.** The aging selects Open and Disputed. The status is no longer Open, so the invoice has left it.\n\n**In both reports.** The reports test for different values, and 'Pd' matches neither.\n\n**In neither report.** This is the answer. `VARCHAR(10) NOT NULL` accepts any short text. 'Pd' is not Paid, Open, or Disputed, so both reports skip it. A `CHECK` on the allowed values would have refused it.",
       "followups": [
         "How would an auditor find other invoices with unrecognized statuses?",
         "Would a lookup table of statuses work better here?",
         "Does NOT NULL do anything useful for Status?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00171.mcq-concept.v1",
+      "id": "MCQ-ISC-00171.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests domain integrity: every value in a field must belong to the field's domain, the set of values that make sense for it, defined by data type, size, format, allowed values or range, and whether it may be empty.\n\nThe plain-English idea: a database does not know what a clerk meant. It stores what was typed and compares it exactly. If the schema accepts anything that fits the data type, a typo or an abbreviation becomes a new \"status\" that no report was written for.\n\nBeyond the data type, two constraints apply the rule. `NOT NULL` requires a value, and `CHECK` tests each value against a condition:\n\n```sql\nStatus VARCHAR(10) NOT NULL CHECK (Status IN ('Open', 'Paid', 'Disputed'))\n```\n\nGrizzly's schema has the type and `NOT NULL` but not the `CHECK`, so the database tests only that Status is text of up to 10 characters and is not missing. 'Pd' passes both tests and is saved. Then each report applies its own filter:\n\n| Report | Condition | Does 'Pd' meet it? |\n|---|---|---|\n| Paid invoices | Status = 'Paid' | No |\n| Receivables aging | Status = 'Open' or 'Disputed' | No |\n\nSo invoice 3318 is in neither report, and the two reports together no longer cover every invoice. The data dictionary allowed only three values, but a dictionary rule with no constraint behind it is a rule nobody enforces. See [Domain Integrity](/isc/data-management/relational-databases#domain-integrity).",
+      "text": "Domain integrity means each value belongs to the set that makes sense for its field. A database does not guess what a clerk meant. It stores what was typed and compares it exactly.\n\nThe data type and `NOT NULL` accept any short text. A `CHECK` restricts it to the allowed list:\n\n```sql\nStatus VARCHAR(10) NOT NULL CHECK (Status IN ('Open', 'Paid', 'Disputed'))\n```\n\nWithout it, 'Pd' is saved and no report filter matches it, so the reports no longer cover every invoice. A dictionary rule with no constraint behind it is not enforced. See [Domain Integrity](/isc/data-management/relational-databases#domain-integrity).",
       "followups": [
         "What does a CHECK do when Status is NULL?",
         "How would SELECT DISTINCT Status expose the problem?",
         "When is a lookup table better than a CHECK list?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00171.mcq-explain-choices": 1,
-    "MCQ-ISC-00171.mcq-concept": 1,
+    "MCQ-ISC-00171.mcq-explain-choices": 2,
+    "MCQ-ISC-00171.mcq-concept": 2,
     "MCQ-ISC-00171.mcq-remember": 1
   }
 }

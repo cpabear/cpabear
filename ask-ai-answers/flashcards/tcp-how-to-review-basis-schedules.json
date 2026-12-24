@@ -6,9 +6,9 @@
       "hash": "f3c359f4022b",
       "answers": [
         {
-          "id": "tcp-how-to-review-basis-schedules.four-review-steps.card-plain.v1",
+          "id": "tcp-how-to-review-basis-schedules.four-review-steps.card-plain.v2",
           "preset": "card-plain",
-          "text": "An owner's basis works like a bank balance that can never be overdrawn. Money put in and income raise it; cash taken out and losses lower it. The review asks four things in turn: is each entry real, were the entries made in the right order, did the year start from the right balance, and what on the tax return has to change?\n\nOrder matters because of the floor at zero. When cash out and losses together are more than the balance, whichever comes last is the one left uncovered. If that is a distribution, there is a taxable gain. If it is a loss, the deduction waits. The same amounts can give two different tax bills.",
+          "text": "Basis is like a bank balance that cannot go below zero. Check that each entry is real, that entries are in the right order, and that the year starts from last year's balance, then fix the return. Order matters because whatever comes last may be left uncovered: a distribution becomes a gain, while a loss waits.",
           "followups": [
             "What is the correct order for an S corporation shareholder?",
             "Which documents support a loan on the schedule?",
@@ -30,9 +30,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-how-to-review-basis-schedules.four-review-steps.card-matters.v1",
+          "id": "tcp-how-to-review-basis-schedules.four-review-steps.card-matters.v2",
           "preset": "card-matters",
-          "text": "A basis error does not stay in one year. This year's ending balance is next year's beginning balance, so one mistyped loan or one skipped carryforward is copied forward until somebody goes back to the source.\n\nThe harm runs both ways. Basis that is too high lets the owner deduct losses that should wait and take out cash that should be taxed, which later means tax, interest, and an amended return. Basis that is too low makes the owner pay on a gain that never existed. A reviewer who stops at \"the schedule is wrong\" has not finished either: until the fix reaches the form it affects, the client's tax does not change.",
+          "text": "This year's ending basis starts next year's, so one error carries forward. Too high lets the owner deduct or withdraw money that should be taxed. Too low taxes a gain that never existed. A fix changes nothing until it reaches the return.",
           "followups": [
             "How do I check last year's carryforwards?",
             "What is wrong with plugging a line to agree?",
@@ -43,9 +43,9 @@
         }
       ],
       "versions": {
-        "tcp-how-to-review-basis-schedules.four-review-steps.card-plain": 1,
+        "tcp-how-to-review-basis-schedules.four-review-steps.card-plain": 2,
         "tcp-how-to-review-basis-schedules.four-review-steps.card-example": 1,
-        "tcp-how-to-review-basis-schedules.four-review-steps.card-matters": 1
+        "tcp-how-to-review-basis-schedules.four-review-steps.card-matters": 2
       }
     },
     {
@@ -77,9 +77,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-how-to-review-basis-schedules.item-l-cross-check.card-matters.v1",
+          "id": "tcp-how-to-review-basis-schedules.item-l-cross-check.card-matters.v2",
           "preset": "card-matters",
-          "text": "Item L sits right on the K-1, so it is tempting to use it as basis. For a partner with a share of debt, that is too low, and the partner pays for it.\n\nSay a partner has $5,000 of capital and $30,000 of liabilities before a $20,000 loss. Real basis is $35,000, so the whole loss clears the basis limit. Someone using item L alone would allow $5,000 and suspend $15,000 of a loss the partner could have used now. The same shortcut turns ordinary cash distributions into gains that are not owed. The two-box sum takes a minute and catches both mistakes before the return goes out.",
+          "text": "Using item L alone ignores liabilities. A partner with $5,000 of capital and $30,000 of liabilities has $35,000 of basis, enough for a $20,000 loss. Item L alone would allow $5,000 and suspend $15,000. It can also show false gains on cash distributions.",
           "followups": [
             "Does item L always understate basis?",
             "Can item L be negative while basis is zero?",
@@ -92,7 +92,7 @@
       "versions": {
         "tcp-how-to-review-basis-schedules.item-l-cross-check.card-plain": 1,
         "tcp-how-to-review-basis-schedules.item-l-cross-check.card-example": 1,
-        "tcp-how-to-review-basis-schedules.item-l-cross-check.card-matters": 1
+        "tcp-how-to-review-basis-schedules.item-l-cross-check.card-matters": 2
       }
     },
     {
@@ -124,9 +124,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-how-to-review-basis-schedules.losses-first-election.card-matters.v1",
+          "id": "tcp-how-to-review-basis-schedules.losses-first-election.card-matters.v2",
           "preset": "card-matters",
-          "text": "For a shareholder short on basis, the election decides how much of the loss is usable now. Suppose it lets $8,000 more through and the shareholder pays tax at 32%: that is $8,000 × 32% = $2,560 kept this year, if the other loss limits allow the loss.\n\nIt is not free money. The leftover expenses come back to reduce later basis, which can block a future loss or leave less room for a tax-free distribution. And a shareholder with plenty of basis gains nothing, since the losses would have fit anyway, yet is bound in later years. The preparer should run the numbers before checking the box, not check it by habit.",
+          "text": "If the election lets $8,000 more loss through, a 32% taxpayer keeps $8,000 × 32% = $2,560 this year, if other loss limits allow. But leftover expenses reduce later basis, and the election binds later years. With plenty of basis, it gains nothing. So do not check it by habit.",
           "followups": [
             "When is the election a bad idea?",
             "Which other limits can still stop the loss?",
@@ -139,7 +139,7 @@
       "versions": {
         "tcp-how-to-review-basis-schedules.losses-first-election.card-plain": 1,
         "tcp-how-to-review-basis-schedules.losses-first-election.card-example": 1,
-        "tcp-how-to-review-basis-schedules.losses-first-election.card-matters": 1
+        "tcp-how-to-review-basis-schedules.losses-first-election.card-matters": 2
       }
     },
     {
@@ -206,9 +206,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-how-to-review-basis-schedules.net-increase.card-steps.v1",
+          "id": "tcp-how-to-review-basis-schedules.net-increase.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Find the net increase.** Take the year's income minus all of its decreases, here the distribution: $45,000 - $15,000 = $30,000.\n2. **Check the room in the loan.** Debt basis cannot go above the face amount: $60,000 - $25,000 = $35,000 of room, so the whole $30,000 fits.\n3. **Restore debt basis first:** $25,000 + $30,000 = **$55,000**.\n4. **Finish stock basis.** Income adds $45,000, the distribution takes $15,000, and the restoration takes $30,000: $45,000 - $15,000 - $30,000 = **$0**.\n\nThe usual slip is to send the full $45,000 of income to the loan. That fills its $35,000 of room and leaves only $10,000 of stock basis for the $15,000 distribution, which creates a $5,000 gain that does not exist.",
+          "text": "1. **Find the net increase:** $45,000 income - $15,000 distributions = $30,000.\n2. **Check the loan's room:** $60,000 face - $25,000 = $35,000, so all of it fits.\n3. **Restore debt basis:** $25,000 + $30,000 = **$55,000**.\n4. **Finish stock basis:** $45,000 - $15,000 - $30,000 = **$0**.\n\nSending income to the loan first fills its $35,000 of room and leaves only $10,000 of stock basis for the distribution, a false $5,000 gain.",
           "followups": [
             "What if income had been $60,000?",
             "What if the company had made no distributions?",
@@ -232,7 +232,7 @@
       ],
       "versions": {
         "tcp-how-to-review-basis-schedules.net-increase.card-plain": 1,
-        "tcp-how-to-review-basis-schedules.net-increase.card-steps": 1,
+        "tcp-how-to-review-basis-schedules.net-increase.card-steps": 2,
         "tcp-how-to-review-basis-schedules.net-increase.card-matters": 1
       }
     },
@@ -265,9 +265,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-how-to-review-basis-schedules.related-company-loan.card-matters.v1",
+          "id": "tcp-how-to-review-basis-schedules.related-company-loan.card-matters.v2",
           "preset": "card-matters",
-          "text": "The paperwork alone can decide whether an owner deducts a loss. Suppose the S corporation passes $50,000 of losses to Riley, who has no stock basis. With the direct loan between companies, none of it is deductible this year. With a back-to-back loan in place, all of it would clear the basis limit, worth $50,000 × 24% = $12,000 at a 24% rate.\n\nBecause one person controls both companies, the direct transfer is the easy one to make, and nobody thinks about the note until tax time. By then the year has closed. The preparer who claims the loss anyway is relying on debt that does not exist, and Riley pays the tax back with interest.",
+          "text": "The paperwork can decide the deduction. If Riley has no stock basis and $50,000 of losses, the direct loan allows none this year. A back-to-back loan would allow all, worth $12,000 at 24%. By tax time the year has closed, and claiming it anyway means repaying tax with interest.",
           "followups": [
             "What must the two notes in a back-to-back loan show?",
             "Does controlling the lender ever create debt basis?",
@@ -280,7 +280,7 @@
       "versions": {
         "tcp-how-to-review-basis-schedules.related-company-loan.card-plain": 1,
         "tcp-how-to-review-basis-schedules.related-company-loan.card-example": 1,
-        "tcp-how-to-review-basis-schedules.related-company-loan.card-matters": 1
+        "tcp-how-to-review-basis-schedules.related-company-loan.card-matters": 2
       }
     },
     {
@@ -312,9 +312,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-how-to-review-basis-schedules.guaranteed-payment-and-basis.card-matters.v1",
+          "id": "tcp-how-to-review-basis-schedules.guaranteed-payment-and-basis.card-matters.v2",
           "preset": "card-matters",
-          "text": "The mistake is easy to make because the payment appears on the K-1 as income, and income usually raises basis. Adding $30,000 here gives the partner $30,000 of basis with nothing behind it.\n\nThe cushion then hides real tax. A distribution that should produce a gain looks tax-free, or a loss that should be suspended is deducted. If neither happens, the error surfaces when the partner sells: the gain is $30,000 too low, which at a 15% rate is $4,500 of underpaid tax. Partners who get the same payment every year build up the error every year, so the correction can be large by the time a reviewer finds it.",
+          "text": "The payment shows as income on the K-1, so adding it to basis is tempting. The extra $30,000 has nothing behind it. It can hide a taxable distribution or let through a loss that should be suspended. On sale, the gain is $30,000 too low, or $4,500 of tax at 15%. Yearly payments compound the error.",
           "followups": [
             "How would the K-1 cross-check catch this error?",
             "Can a wrong increase be fixed in a later year?",
@@ -327,7 +327,7 @@
       "versions": {
         "tcp-how-to-review-basis-schedules.guaranteed-payment-and-basis.card-plain": 1,
         "tcp-how-to-review-basis-schedules.guaranteed-payment-and-basis.card-example": 1,
-        "tcp-how-to-review-basis-schedules.guaranteed-payment-and-basis.card-matters": 1
+        "tcp-how-to-review-basis-schedules.guaranteed-payment-and-basis.card-matters": 2
       }
     },
     {
@@ -359,9 +359,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-how-to-review-basis-schedules.partner-draws.card-matters.v1",
+          "id": "tcp-how-to-review-basis-schedules.partner-draws.card-matters.v2",
           "preset": "card-matters",
-          "text": "Many partners live on their draws, and early in the year they often have little basis. Testing each payment as it goes out would tax them on a gain in the spring and then again on the income that funds it. A partner with $5,000 of basis, $24,000 of draws, and $30,000 of income would show a $19,000 gain that never happened.\n\nThe rule does not forgive draws that income never catches up with. If the profits fall short, the excess over basis is still a gain at year-end. So a partner who draws on hoped-for profits in a weak year should know before December that a tax bill may be coming, while there is still time to leave some cash in.",
+          "text": "Partners often live on draws when their basis is low. Testing each draw when paid would create false gains: $5,000 of basis, $24,000 of draws, and $30,000 of income would show $19,000 of gain. But if profits fall short, the excess is still a gain at year-end.",
           "followups": [
             "How is the gain on excess draws reported?",
             "Do increases in partnership debt help cover draws?",
@@ -374,7 +374,7 @@
       "versions": {
         "tcp-how-to-review-basis-schedules.partner-draws.card-plain": 1,
         "tcp-how-to-review-basis-schedules.partner-draws.card-example": 1,
-        "tcp-how-to-review-basis-schedules.partner-draws.card-matters": 1
+        "tcp-how-to-review-basis-schedules.partner-draws.card-matters": 2
       }
     },
     {
@@ -453,9 +453,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-how-to-review-basis-schedules.guarantee-llc-vs-s-corporation.card-matters.v1",
+          "id": "tcp-how-to-review-basis-schedules.guarantee-llc-vs-s-corporation.card-matters.v2",
           "preset": "card-matters",
-          "text": "Banks ask for the same guarantee from both kinds of owners, so owners expect the same tax result. An S corporation shareholder who signs for $80,000 and then deducts losses against it has no basis to support them. The deduction is disallowed, and tax and interest are due.\n\nIn an LLC the surprise lands on someone else. A loan nobody guaranteed is shared by the members' profits, so each has some basis from it. Once one member signs alone, the whole loan moves to that member, and the others' shares drop. For them the drop counts as cash received, and it can be a taxable gain if their basis is low.",
+          "text": "Banks ask for the same guarantee, so owners expect the same tax result. An S shareholder who deducts $80,000 of losses against it has no basis, and owes tax and interest. In an LLC, a sole guarantor takes the whole loan, so other members' basis drops. That can give them a taxable gain.",
           "followups": [
             "How does a shareholder get basis from a bank loan?",
             "Why does a drop in debt share count as cash?",
@@ -468,7 +468,7 @@
       "versions": {
         "tcp-how-to-review-basis-schedules.guarantee-llc-vs-s-corporation.card-plain": 1,
         "tcp-how-to-review-basis-schedules.guarantee-llc-vs-s-corporation.card-example": 1,
-        "tcp-how-to-review-basis-schedules.guarantee-llc-vs-s-corporation.card-matters": 1
+        "tcp-how-to-review-basis-schedules.guarantee-llc-vs-s-corporation.card-matters": 2
       }
     },
     {
@@ -500,9 +500,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-how-to-review-basis-schedules.different-loss-and-profit-shares.card-matters.v1",
+          "id": "tcp-how-to-review-basis-schedules.different-loss-and-profit-shares.card-matters.v2",
           "preset": "card-matters",
-          "text": "Each partner's share of debt goes straight into basis, so a wrong ratio moves room for losses from one partner to the other. Split the recourse loan 50/50, and Kim's basis is $30,000 too low while Dana's is $30,000 too high.\n\nKim then suspends losses that were deductible, even though Kim is the one who would have to pay the lender. Dana deducts losses or takes out cash that the correct basis would not cover, and owes the tax later. Both returns are wrong because of one line. When a partnership agreement has two sets of percentages, the reviewer needs to know which loans are recourse before touching either schedule.",
+          "text": "Debt shares go straight into basis. Split the recourse loan 50/50 and Kim's basis is $30,000 too low, so deductible losses are suspended. Dana's is $30,000 too high, so Dana deducts or withdraws what basis cannot cover. First find which loans are recourse.",
           "followups": [
             "Which document gives the loss and profit shares?",
             "Where does the K-1 report each kind of debt?",
@@ -515,7 +515,7 @@
       "versions": {
         "tcp-how-to-review-basis-schedules.different-loss-and-profit-shares.card-plain": 1,
         "tcp-how-to-review-basis-schedules.different-loss-and-profit-shares.card-steps": 1,
-        "tcp-how-to-review-basis-schedules.different-loss-and-profit-shares.card-matters": 1
+        "tcp-how-to-review-basis-schedules.different-loss-and-profit-shares.card-matters": 2
       }
     },
     {
@@ -594,9 +594,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-how-to-review-basis-schedules.suspended-loss-next-year.card-matters.v1",
+          "id": "tcp-how-to-review-basis-schedules.suspended-loss-next-year.card-matters.v2",
           "preset": "card-matters",
-          "text": "Put the old loss in the wrong place and two amounts on the return go wrong at once. Say an owner starts at zero with $9,000 suspended, then has $12,000 of income and $7,000 of distributions. Done correctly, the cash comes out tax-free, $5,000 of the loss clears basis, and $4,000 keeps waiting.\n\nIf the loss jumps ahead of the distribution, all $9,000 is deducted, only $3,000 of basis is left for the cash, and a false $4,000 gain appears. The opposite mistake is to forget the carryforward altogether. No form reminds the owner, and a deduction they were owed goes unused until someone compares last year's schedule with this one.",
+          "text": "Order matters. Say an owner starts at zero with $9,000 suspended, then has $12,000 of income and $7,000 of distributions. Properly, the cash is tax-free and $5,000 of loss is used. Loss first would create a false $4,000 gain. Forgetting the carryforward loses the deduction.",
           "followups": [
             "How can an owner make room for a suspended loss?",
             "How do I tell which limit suspended a loss?",
@@ -609,7 +609,7 @@
       "versions": {
         "tcp-how-to-review-basis-schedules.suspended-loss-next-year.card-plain": 1,
         "tcp-how-to-review-basis-schedules.suspended-loss-next-year.card-example": 1,
-        "tcp-how-to-review-basis-schedules.suspended-loss-next-year.card-matters": 1
+        "tcp-how-to-review-basis-schedules.suspended-loss-next-year.card-matters": 2
       }
     },
     {
@@ -617,9 +617,9 @@
       "hash": "8ea9223a4c5b",
       "answers": [
         {
-          "id": "tcp-how-to-review-basis-schedules.suspended-losses-on-sale.card-plain.v1",
+          "id": "tcp-how-to-review-basis-schedules.suspended-losses-on-sale.card-plain.v2",
           "preset": "card-plain",
-          "text": "Losses get stuck for different reasons, and the reason decides what a sale does to them.\n\nA loss stuck for **basis** means the shareholder never had enough invested to cover it. It can be used only by putting more in or leaving earnings in, and once the stock is gone, there is no investment left to build up. The loss ends there, and the buyer does not get it.\n\nA loss stuck as **passive** was covered by real investment. It was only waiting for the right kind of income, or for the owner to leave for good. A full taxable sale to an outsider is leaving for good, so it comes out.",
+          "text": "The reason a loss is stuck decides its fate. A **basis** loss means you lacked enough investment to cover it. Once the stock is gone, it dies, and the buyer does not get it. A **passive** loss was covered by investment but waited for passive income or a full exit. A full taxable sale frees it.",
           "followups": [
             "What if only half of the stock is sold?",
             "What happens to these losses if the stock is given away?",
@@ -641,9 +641,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-how-to-review-basis-schedules.suspended-losses-on-sale.card-matters.v1",
+          "id": "tcp-how-to-review-basis-schedules.suspended-losses-on-sale.card-matters.v2",
           "preset": "card-matters",
-          "text": "Once the sale closes, nothing can bring a basis-suspended loss back. A $12,000 loss that would have saved $12,000 × 32% = $3,840 at a 32% rate is worth nothing the next day.\n\nBefore closing, there may be a way out: a contribution or a direct loan to the corporation adds basis and can let the loss through that year. It pays only if the shareholder gets that money back, in a higher price or a repayment, so it should be weighed, not assumed.\n\nThe buyer has a stake too. A buyer who pays extra for the company's \"unused losses\" has bought nothing, because these belonged to the seller alone.",
+          "text": "After the sale, a basis-suspended loss is gone. A $12,000 loss at 32% would have saved $3,840. Before closing, a contribution or direct loan can add basis and free it. That pays only if you get the money back through a higher price or repayment.",
           "followups": [
             "Do at-risk suspended losses survive a sale?",
             "Which form shows losses suspended for basis?",
@@ -654,9 +654,9 @@
         }
       ],
       "versions": {
-        "tcp-how-to-review-basis-schedules.suspended-losses-on-sale.card-plain": 1,
+        "tcp-how-to-review-basis-schedules.suspended-losses-on-sale.card-plain": 2,
         "tcp-how-to-review-basis-schedules.suspended-losses-on-sale.card-example": 1,
-        "tcp-how-to-review-basis-schedules.suspended-losses-on-sale.card-matters": 1
+        "tcp-how-to-review-basis-schedules.suspended-losses-on-sale.card-matters": 2
       }
     }
   ]

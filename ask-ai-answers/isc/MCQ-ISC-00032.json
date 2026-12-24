@@ -3,33 +3,33 @@
   "hash": "24238177fb1b",
   "answers": [
     {
-      "id": "MCQ-ISC-00032.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00032.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the balance omits the payment, since payments post only in the nightly run. Grizzly's cash receipts application uses batch processing: checks are keyed during the day, but the customer master file is updated only when the batch runs that night.\n\n**It reflects the payment, since each check updates the account when keyed.** That would be online real-time processing, where each transaction updates the master files as soon as it is entered. Grizzly's application collects the day's checks and posts them in one run each night, so keying a check does not change the balance.\n\n**It omits the payment, since the bank has not yet cleared the check.** The conclusion is right, but the reason is wrong. The AIS posts a payment to the customer's account when the batch runs, not when the bank clears the check. Had the check been keyed yesterday, last night's run would have posted it, even with the check still uncleared.\n\n**It omits the payment, since payments post only in the nightly run.** This is the answer. Between runs, the master files are out of date. The $40,000 check keyed that morning will not reduce the customer's balance until tonight's run, so at 3 p.m. the clerk sees a balance that still shows the $40,000 as owed, overstating what the customer owes.\n\n**It omits the payment, since credit clerks cannot see cash receipts.** The clerk is looking at the customer's balance in the master file, not at the cash receipts application. Who can see that application has nothing to do with whether the balance is current.\n\nThe two-day bank clearing is there to distract. It offers a reason that sounds plausible but does not drive what the AIS shows.",
+      "text": "The answer is that the balance omits the payment, since payments post only in the nightly run. This is batch processing.\n\n**It reflects the payment, since each check updates the account when keyed.** That is online real-time processing. Here checks wait for the nightly run.\n\n**It omits the payment, since the bank has not yet cleared the check.** Right conclusion, wrong reason. Posting depends on the batch run, not on the bank clearing the check.\n\n**It omits the payment, since payments post only in the nightly run.** This is the answer. At 3 p.m. the master file is out of date, so the $40,000 still shows as owed.\n\n**It omits the payment, since credit clerks cannot see cash receipts.** The clerk reads the customer's balance, not the cash receipts application. Access does not affect how current it is.",
       "followups": [
         "What would real-time posting change for the credit clerk?",
         "Why does batch processing suit batch totals?",
         "Can one system mix batch and real-time processing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00032.mcq-concept.v1",
+      "id": "MCQ-ISC-00032.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the difference between batch and online real-time processing, and what it means for how current the records are.\n\nIn **batch processing**, transactions are collected over a period and processed together in one run: a day's customer checks become a cash receipts run. It is efficient for large volumes of similar transactions and suits batch totals, because each batch has a clear beginning and end. Its drawback is timing: between runs, the master files are out of date.\n\nIn **online real-time processing**, each transaction updates the master files as soon as it is entered, so the next person who looks sees current figures. Without a batch to total, it relies on edit checks at entry, access controls, and logs of each transaction, user, and time.\n\n| | Batch | Real-time |\n|---|---|---|\n| When the master file changes | When the run executes | When each transaction is entered |\n| A customer's balance at 3 p.m. | As of the last run | Current |\n| Main input control | Batch totals | Edit checks at entry |\n\nGrizzly keys checks during the day and posts them each night, which is batch processing. The $40,000 keyed in the morning waits in the day's batch, so at 3 p.m. the customer's balance still includes it as owed. The bank's clearing schedule plays no part: the AIS posts when the batch runs. That is why the balance omits the payment because payments post only in the nightly run, and why the credit clerk is looking at a balance that overstates what the customer owes. See [Batch and Real-Time Processing](/isc/information-systems/enterprise-and-accounting-information-systems#batch-and-real-time-processing).",
+      "text": "In **batch processing**, transactions are collected and processed together in one run. It suits large volumes and batch totals, but master files are out of date between runs. In **online real-time processing**, each transaction updates the files as it is entered, and edit checks at entry take the place of batch totals.\n\nGrizzly posts the day's checks each night, so it uses batch processing. The morning's check has not posted by 3 p.m., and the clerk sees a balance that overstates what the customer owes. See [Batch and Real-Time Processing](/isc/information-systems/enterprise-and-accounting-information-systems#batch-and-real-time-processing).",
       "followups": [
         "How does a real-time system rebuild its files after a failure?",
         "Why is payroll usually run as a batch?",
         "What logs does real-time processing depend on?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00032.mcq-explain-choices": 1,
-    "MCQ-ISC-00032.mcq-concept": 1,
+    "MCQ-ISC-00032.mcq-explain-choices": 2,
+    "MCQ-ISC-00032.mcq-concept": 2,
     "MCQ-ISC-00032.mcq-remember": 1
   }
 }

@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00240.mcq-concept.v1",
+      "id": "MCQ-AUD-00240.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the inherent risk factors. Inherent risk is the susceptibility of an assertion to a misstatement that could be material, before considering any related controls. SAS 145 asks the auditor to assess it by considering the inherent risk factors, the characteristics of events or conditions that make a misstatement more likely:\n\n| Factor | What it captures | Examples |\n|---|---|---|\n| Complexity | Information that is hard to prepare or calculate | Derivatives, complex consolidations |\n| Subjectivity | Limits on objectivity because judgment is needed | Fair value estimates, allowances |\n| Change | Events or conditions that alter the business or its reporting | New standards, new systems, acquisitions |\n| Uncertainty | Amounts that cannot be measured precisely | Litigation outcomes, warranty reserves |\n| Susceptibility to management bias or other fraud risk factors | Pressure or opportunity to shade the numbers or take assets | Earnings-based bonuses, cash |\n\nChange raises inherent risk because new processes, and often new people, handle the reporting for the first time. Errors are more likely the first time a process runs.\n\nPanda had three such events in Year 2: an acquisition, a newly effective standard, and a move to a new cloud-based general ledger. The stem then closes off the other factors: routine, fixed-price transactions are neither complex nor uncertain, and amounts that need little judgment are not subjective. So the factor these facts most directly raise is change. See [Inherent Risk and the Inherent Risk Factors](/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#inherent-risk-and-the-inherent-risk-factors).",
+      "text": "Inherent risk is how susceptible an assertion is to material misstatement, before considering controls. The inherent risk factors make a misstatement more likely:\n\n| Factor | What it captures | Examples |\n|---|---|---|\n| Complexity | Information that is hard to prepare or calculate | Derivatives, complex consolidations |\n| Subjectivity | Limits on objectivity because judgment is needed | Fair value estimates, allowances |\n| Change | Events or conditions that alter the business or its reporting | New standards, new systems, acquisitions |\n| Uncertainty | Amounts that cannot be measured precisely | Litigation outcomes, warranty reserves |\n| Susceptibility to management bias or other fraud risk factors | Pressure or opportunity to shade the numbers or take assets | Earnings-based bonuses, cash |\n\nChange raises risk because new processes, often with new people, handle the reporting for the first time.\n\nSee [Inherent Risk and the Inherent Risk Factors](/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#inherent-risk-and-the-inherent-risk-factors).",
       "followups": [
         "How do likelihood and magnitude fit with these factors?",
         "Is inherent risk assessed before or after controls?",
         "Which factor would a fair value estimate raise?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00240.mcq-explain-choices": 1,
-    "MCQ-AUD-00240.mcq-concept": 1,
+    "MCQ-AUD-00240.mcq-concept": 2,
     "MCQ-AUD-00240.mcq-remember": 1
   }
 }

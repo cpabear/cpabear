@@ -3,33 +3,33 @@
   "hash": "bf4fa0531b7c",
   "answers": [
     {
-      "id": "MCQ-ISC-00485.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00485.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is pursue. Bear deliberately takes on more cyber risk, by moving ordering to a mobile app, to achieve better performance, 20% higher sales, and the added risk falls within the appetite the board has set.\n\n**Accept.** Accepting means taking no action to change the severity of a risk that already exists. Bear has not left an existing risk alone; it has chosen to take on a new and larger one in order to perform better. Because in both cases the organization lives with a risk, accept is the most tempting wrong choice.\n\n**Avoid.** Avoiding would mean declining the app so that the risk never arises, as when a company drops a planned online store whose risk exceeds its appetite. Bear went ahead with the app.\n\n**Pursue.** This is the answer. Pursuing means taking on more risk to achieve better performance, here the expected rise in sales, while staying within the risk appetite. COSO adds this response to the usual four so that a deliberate decision to take on more risk for a better result has its own name.\n\n**Share.** Sharing transfers part of a risk to another party, such as an insurer or a specialist provider. Nothing in Bear's decision moves any of the risk to someone else.\n\nThe stem's two key facts are the 20% sales increase (the performance Bear is seeking) and the added risk falling within the appetite (the condition pursuing must meet).",
+      "text": "The answer is pursue. Bear deliberately takes on more cyber risk to get better performance, a 20% rise in sales, and stays within its risk appetite.\n\n**Accept.** Accepting means taking no action to change the severity of a risk that already exists. Bear has instead chosen to take on new risk in order to perform better.\n\n**Avoid.** Avoiding would mean declining the app so the risk never arises. Bear went ahead.\n\n**Pursue.** This is the answer. Pursuing means taking on more risk to achieve better performance, here higher sales. The added risk must fit within the risk appetite, and it does.\n\n**Share.** Sharing transfers part of a risk to another party, such as an insurer or a specialist provider. Bear moves none of the risk to anyone else.",
       "followups": [
         "What if the app's risk exceeded Bear's appetite?",
         "Could Bear pursue the risk and reduce it too?",
         "Who sets the cyber risk appetite?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00485.mcq-concept.v1",
+      "id": "MCQ-ISC-00485.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the difference between two of COSO's five risk responses, accept and pursue.\n\nAfter a risk is assessed, COSO's ERM framework has management choose a response: accept, avoid, pursue, reduce, or share. Most security controls reduce risk, and the other responses are easy to tell apart, except accept and pursue, because in both the organization ends up living with a risk.\n\n| Response | Starting point | What the organization does | Why |\n|---|---|---|---|\n| Accept | A risk that already exists | Takes no action to change its severity | It is already within the appetite |\n| Pursue | An opportunity that brings more risk | Deliberately takes on the added risk | It expects better performance, and the risk fits within the appetite |\n\nAccepting leaves an existing risk as it is. Pursuing is a choice to increase exposure because the expected gain is worth it. Both are bounded by the risk appetite set under strategy and objective-setting: a risk beyond the appetite must be reduced, shared, or avoided instead.\n\nBear's board learned that the mobile app would increase its exposure to cyber attacks but was expected to raise sales by 20%. The added risk fell within the appetite, and Bear went ahead. That is a deliberate decision to take on more risk for better performance, which COSO calls pursue. The chapter's own example of pursue is the same: launching a mobile app that holds customer data, to grow sales. See [Choosing a Risk Response](/isc/security/mitigation#choosing-a-risk-response).",
+      "text": "Accept and pursue are easy to confuse, because in both the organization ends up living with a risk. The difference is the starting point:\n\n| Response | Starting point | What the organization does | Why |\n|---|---|---|---|\n| Accept | A risk that already exists | Takes no action to change its severity | It is already within the appetite |\n| Pursue | An opportunity that brings more risk | Deliberately takes on the added risk | It expects better performance, within the appetite |\n\nBoth are limited by risk appetite, the amount of risk the organization will accept. Bear chose to add risk for higher expected sales, within that limit, so it chose pursue. See [Choosing a Risk Response](/isc/security/mitigation#choosing-a-risk-response).",
       "followups": [
         "What would avoiding the app's risk look like?",
         "Which risks does COSO say may simply be accepted?",
         "How does insurance fit among the five responses?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00485.mcq-explain-choices": 1,
-    "MCQ-ISC-00485.mcq-concept": 1,
+    "MCQ-ISC-00485.mcq-explain-choices": 2,
+    "MCQ-ISC-00485.mcq-concept": 2,
     "MCQ-ISC-00485.mcq-remember": 1
   }
 }

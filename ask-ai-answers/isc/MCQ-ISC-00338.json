@@ -3,33 +3,33 @@
   "hash": "dea447f0c4ee",
   "answers": [
     {
-      "id": "MCQ-ISC-00338.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00338.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is agreeing the batch's count and total to the ERP proposal. That comparison ties what the bank is about to pay back to what the ERP proposed, so an added payment or a changed amount shows up as a difference before the treasurer approves.\n\n**Agreeing the batch's count and total to the ERP proposal.** This is the answer. Between the export and the upload, the payment file sits in a shared folder where someone could add a payment or change an amount. An added payment raises the batch's count and total, and a changed amount moves the total, so comparing both with the ERP's payment proposal before approval catches either.\n\n**Having the treasurer also approve each invoice in the ERP.** Invoice approval happens before the payment file exists. It cannot detect a change made to the file afterward, and the treasurer would still be approving an altered batch in the portal with nothing to compare it to.\n\n**Having a second analyst upload the file each week.** A second person moving the same file compares nothing. An altered file would be uploaded just the same, whoever clicks the button.\n\n**Reconciling the AP subledger to the ledger each month.** Both ledgers record the payments the ERP proposed, so they would still agree with each other after the file was altered. The reconciliation looks at the books, not at what the bank paid.\n\nThe case also recommends restricting the folder, or sending the file from the ERP to the bank over a secured connection, which removes the exposure. Those stronger measures matter for one change the count and total would miss: a bank account number changed in the file with no change in amount.",
+      "text": "The answer is agreeing the batch's count and total to the ERP proposal. It catches an added payment or changed amount before the treasurer approves.\n\n**Agreeing the batch's count and total to the ERP proposal.** This is the answer. The file sits in a shared folder where it could be altered. An added payment changes count and total, and a changed amount changes the total.\n\n**Having the treasurer also approve each invoice in the ERP.** Invoice approval comes before the payment file exists, so it cannot detect later changes.\n\n**Having a second analyst upload the file each week.** A second person moving the file compares nothing, so an altered file still goes through.\n\n**Reconciling the AP subledger to the ledger each month.** Both ledgers record what the ERP proposed, so they agree even if the file was altered.",
       "followups": [
         "How would a secured connection to the bank remove the risk?",
         "What could catch a changed bank account in the file?",
         "Why is the treasurer's approval alone not enough?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00338.mcq-concept.v1",
+      "id": "MCQ-ISC-00338.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how to protect data as it moves between systems, using a control total that ties the output back to its source.\n\nIn plain English, whenever data leaves one system and enters another by hand, through an export, a shared folder, and an upload, there is a gap where it can be changed. An approval at the far end does not help if the approver cannot tell what changed. What closes the gap is a comparison: the receiving end is agreed back to the sending end, so any change shows as a difference.\n\nThe rule, as the case applies it to Polar's ACH payments: agree the batch's count and total to the ERP's payment proposal before the treasurer approves, or send the file from the ERP to the bank over a secured connection, and restrict the folder.\n\n| Change to the file | Caught by count and total? |\n|---|---|\n| A payment added | Yes, the count and total rise |\n| An amount changed | Yes, the total moves |\n| A bank account number changed, same amount | No, a stronger measure is needed |\n\nApplied to Polar Inc., the weakness was spotted in the walkthrough notes: no one compares the portal's batch total with the ERP payment proposal. The treasurer's approval and the bank's second-user rule are real controls, but they would approve an altered batch. Agreeing count and total fills that hole for added payments and changed amounts. Invoice approvals come too early, a second uploader checks nothing, and the subledger reconciliation compares two records of the same proposal. See [Solution: The Reconciliation](/isc/data-management/reconciling-and-improving-processes#solution-the-reconciliation).",
+      "text": "Data that moves by export, shared folder, and upload can be changed along the way. Approval at the far end does not help if the approver cannot tell what changed. Agreeing the receiving end back to the sending end does.\n\nFor Polar's ACH payments: agree the batch's count and total to the ERP proposal before approval, or send the file over a secured connection, and restrict the folder.\n\nCount and total would miss a bank account changed with no change in amount, so the stronger measures matter.\n\nSee [Solution: The Reconciliation](/isc/data-management/reconciling-and-improving-processes#solution-the-reconciliation).",
       "followups": [
         "Why was the ACH change still a documentation update?",
         "What other weaknesses did the walkthrough find in payments?",
         "What would restricting the shared folder involve?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00338.mcq-explain-choices": 1,
-    "MCQ-ISC-00338.mcq-concept": 1,
+    "MCQ-ISC-00338.mcq-explain-choices": 2,
+    "MCQ-ISC-00338.mcq-concept": 2,
     "MCQ-ISC-00338.mcq-remember": 1
   }
 }

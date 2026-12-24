@@ -3,16 +3,16 @@
   "hash": "0c9a2cbb8b40",
   "answers": [
     {
-      "id": "MCQ-REG-00755.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00755.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $20,000. For business property that is damaged but not destroyed, the loss before insurance is the lesser of the decline in fair market value and the adjusted basis: the lesser of $80,000 - $20,000 = $60,000 and $50,000, or $50,000. The $30,000 of insurance reduces it to $20,000.\n\n**$19,900.** This subtracts the $100 floor from $20,000. The floor applies only to an individual's personal casualty losses. A corporation deducts a casualty loss on business property as an ordinary loss, with no $100 floor and no 10%-of-AGI limit.\n\n**$20,000.** This is the answer. $50,000 - $30,000 = $20,000, an ordinary deduction.\n\n**$30,000.** This starts from the $60,000 decline in value: $60,000 - $30,000. A loss on property that is only damaged is limited to its adjusted basis when that is lower, and the truck's $50,000 basis is lower than the $60,000 decline.\n\n**$50,000.** This ignores the insurance. A casualty loss is deductible only to the extent it is not compensated by insurance or other reimbursement.\n\nThe fact that the truck was repaired confirms it was damaged, not destroyed, which is why the lesser-of test applies. The repairs themselves are not part of the loss: Panda's basis in the truck falls by the $50,000 loss measured before insurance (the $30,000 recovered plus the $20,000 deducted) and then rises by the cost of the repairs.",
+      "text": "The answer is $20,000. For damaged business property, the loss before insurance is the lesser of the drop in value and the adjusted basis. The drop is $80,000 - $20,000 = $60,000 and the basis is $50,000. $50,000 - $30,000 of insurance = $20,000.\n\n**$19,900.** This subtracts the $100 floor. That floor applies only to individuals' personal casualty losses.\n\n**$20,000.** This is the answer. A corporation deducts it as an ordinary loss.\n\n**$30,000.** This uses the drop in value: $60,000 - $30,000. The loss on damaged property is limited to the lower adjusted basis.\n\n**$50,000.** This ignores insurance. Only the uncompensated loss is deductible.",
       "followups": [
         "What if the flood had destroyed the truck completely?",
         "Is the $20,000 an ordinary loss or a capital loss?",
         "What is Panda's basis in the truck after the flood?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00755.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-00755.mcq-explain-choices": 1,
+    "MCQ-REG-00755.mcq-explain-choices": 2,
     "MCQ-REG-00755.mcq-concept": 1,
     "MCQ-REG-00755.mcq-steps": 1
   }

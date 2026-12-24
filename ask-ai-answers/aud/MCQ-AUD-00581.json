@@ -3,33 +3,33 @@
   "hash": "b986a60215bf",
   "answers": [
     {
-      "id": "MCQ-AUD-00581.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00581.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to inform those charged with governance and assess the implications. Under AU-C 505, when management's refusal to allow a confirmation is unreasonable, or alternative procedures fail, the auditor communicates with those charged with governance and determines the implications for the audit and the opinion. Either condition is enough, and here the first is met.\n\n**Express a qualified opinion because of the scope limitation.** A scope limitation arises when the auditor cannot obtain sufficient appropriate evidence. The January payment of the full $1,200,000, matched to the year-end invoices, is relevant and reliable evidence that the balance existed, so the refusal did not keep the auditor from getting the evidence.\n\n**Take no further action, since the alternative procedures succeeded.** Success with alternative procedures settles the evidence about the balance, not the refusal itself. An unreasonable refusal is communicated whatever the alternative procedures show, and it may point to a fraud risk elsewhere in the audit.\n\n**Inform those charged with governance and assess the implications.** This is the answer. The auditor found the reason unreasonable, because confirmation requests are routine, so the communication is required. The auditor also considers what the refusal means for the rest of the audit, including any fraud risk, and for the opinion.\n\n**Withdraw from the engagement.** Withdrawal is far too severe. The auditor has good evidence about the balance and considers what the refusal implies for the rest of the audit.",
+      "text": "The answer is to inform those charged with governance and assess the implications. Under AU-C 505, this is required when management's refusal is unreasonable, or when alternative procedures fail. Either one is enough, and the first applies here.\n\n**Express a qualified opinion because of the scope limitation.** There is no scope limitation. The January payment of the full $1,200,000, matched to year-end invoices, is good evidence that the balance existed.\n\n**Take no further action, since the alternative procedures succeeded.** Success settles the balance, not the refusal. An unreasonable refusal is still communicated, and it may signal fraud risk.\n\n**Inform those charged with governance and assess the implications.** This is the answer. Confirmations are routine, so the reason was unreasonable. The auditor also weighs what the refusal means for the rest of the audit, including fraud risk, and for the opinion.\n\n**Withdraw from the engagement.** This is far too severe. The auditor has good evidence about the balance.",
       "followups": [
         "Why might an unreasonable refusal suggest a fraud risk?",
         "What if the customer had not paid in January?",
         "Who are those charged with governance at a company like Bear?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00581.mcq-concept.v1",
+      "id": "MCQ-AUD-00581.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the two separate triggers in the procedures for a management refusal, and what each one leads to.\n\nWhen management refuses to let the auditor confirm a balance, the auditor asks why and seeks evidence about the reason, evaluates the implications for the assessed risks, including fraud, and performs alternative procedures. Then two questions decide what follows:\n\n| Question | If the answer is yes |\n|---|---|\n| Is the refusal unreasonable? | Communicate with those charged with governance and determine the implications for the audit and the opinion |\n| Did alternative procedures fail to provide sufficient evidence? | The same communication, and a scope limitation, which leads to a qualified opinion or a disclaimer |\n\nThe triggers are independent. An unreasonable refusal is communicated even when the alternative procedures work, because the refusal is itself information: management tried to keep the auditor away from a customer without a good reason. A scope limitation, on the other hand, follows only from missing evidence.\n\nApplied to Bear: the reason, that a request would annoy the customer during contract talks, is unreasonable, since confirmation requests are routine. That alone requires the auditor to inform those charged with governance and assess the implications, including any fraud risk. But the January payment of the full $1,200,000, matched to the year-end invoices, provides sufficient evidence about the balance, so no scope limitation and no qualified opinion follow. See [When Management Refuses to Allow a Confirmation](/aud/audit-evidence-and-procedures/external-confirmations#when-management-refuses-to-allow-a-confirmation).",
+      "text": "When management refuses a confirmation, the auditor asks why, checks the reason, weighs the effect on assessed risks including fraud, and performs alternative procedures. Then two separate questions apply:\n\n| Question | If the answer is yes |\n|---|---|\n| Is the refusal unreasonable? | Communicate with those charged with governance and determine the implications for the audit and the opinion |\n| Did alternative procedures fail to provide sufficient evidence? | The same communication, and a scope limitation, which leads to a qualified opinion or a disclaimer |\n\nAn unreasonable refusal is communicated even if the alternative procedures work, because management tried to keep the auditor from a customer without good reason. A scope limitation comes only from missing evidence.\n\nBear's reason is unreasonable, but the January payment supplied the evidence. See [When Management Refuses to Allow a Confirmation](/aud/audit-evidence-and-procedures/external-confirmations#when-management-refuses-to-allow-a-confirmation).",
       "followups": [
         "What reasons for a refusal would the auditor accept?",
         "How would the opinion change if the payment never came?",
         "Does the same rule apply in an issuer audit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00581.mcq-explain-choices": 1,
-    "MCQ-AUD-00581.mcq-concept": 1,
+    "MCQ-AUD-00581.mcq-explain-choices": 2,
+    "MCQ-AUD-00581.mcq-concept": 2,
     "MCQ-AUD-00581.mcq-remember": 1
   }
 }

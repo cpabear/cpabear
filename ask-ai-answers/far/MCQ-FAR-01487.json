@@ -3,16 +3,16 @@
   "hash": "75b7adf8100f",
   "answers": [
     {
-      "id": "MCQ-FAR-01487.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-01487.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is Overstated; overstated. The record that matches the source document is right, and here that is Grizzly's: it returned the cartons and recorded the debit memo correctly. The vendor's statement is simply behind.\n\n**No effect; no effect.** This treats the reversal as harmless because the subledger now agrees with the statement. Agreement reached by undoing a valid entry makes Grizzly's records wrong. Its books now carry $3,600 too much on each line.\n\n**No effect; overstated.** This sees the $3,600 credit put back into accounts payable but misses the debit that comes with it. Reversing the debit memo restores both sides of the original entry, so the returned cartons go back into inventory too.\n\n**Understated; understated.** This runs the reversal in the wrong direction. The debit memo reduced inventory and payables; reversing it raises both.\n\n**Overstated; overstated.** This is the answer. The reversal debits inventory and credits accounts payable for $3,600. Inventory now includes cartons that are in Sun Bear's warehouse, and payables include an amount Grizzly no longer owes. The staff's entry was:\n\n```journal\nDec 31, Year 2\nDr. Inventory[a] 3,600\n    Cr. Accounts payable[l] 3,600\n```\n\nThat entry should be reversed. The debit memo is a timing difference on the vendor's side: it stays on the vendor statement reconciliation as a reconciling item until Sun Bear issues its credit, and Grizzly asks Sun Bear for that credit memo. No entry is needed in Grizzly's books.",
+      "text": "The answer is Overstated; overstated. Grizzly recorded the return correctly. The vendor's statement is just behind, so reversing the debit memo made Grizzly's books wrong.\n\n**No effect; no effect.** Matching the statement by undoing a valid entry still misstates both accounts by $3,600.\n\n**No effect; overstated.** Reversing the memo also puts the $3,600 of cartons back into inventory, not only payables.\n\n**Understated; understated.** The memo lowered inventory and payables, so reversing it raises both.\n\n**Overstated; overstated.** This is the answer. Inventory includes cartons Sun Bear now has, and payables include money Grizzly no longer owes.",
       "followups": [
         "What if Grizzly had never recorded the debit memo?",
         "How does a payment in transit differ from this?",
         "When does the debit memo stop being a reconciling item?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-01487.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01487.mcq-explain-choices": 1,
+    "MCQ-FAR-01487.mcq-explain-choices": 2,
     "MCQ-FAR-01487.mcq-concept": 1,
     "MCQ-FAR-01487.mcq-remember": 1
   }

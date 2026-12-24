@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00943.mcq-concept.v1",
+      "id": "MCQ-BAR-00943.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how **GASB 104** changed the capital asset note for assets a government uses but does not own.\n\nThe idea: a building the county owns and a building it has the right to use for 10 years are different assets. Readers judging the county's capital assets need to see how much it owns outright and how much it only has the right to use, so GASB 104 keeps them apart.\n\nThe rule: GASB 104 requires separate disclosure of:\n\n- **lease assets** (GASB 87), by major class of underlying asset,\n- the **intangible right-to-use assets** an operator recognizes in a public-private or public-public partnership (GASB 94), also by major class of underlying asset,\n- **subscription assets** from subscription-based IT arrangements (GASB 96), and\n- **other intangible assets**.\n\nA right to use a building is never lumped in with buildings the government owns.\n\nApplied here: Grizzly County's $4,000,000 lease asset goes on its own lease asset line for buildings, with its own accumulated amortization, apart from the $45,000,000 of owned buildings. The section's sample rollforward shows the same layout: a separate lease assets group with its own accumulated amortization line. The lease liability is reported in the long-term liabilities note. See [Capital Assets and Infrastructure](/bar/governmental-financial-statements/notes-to-financial-statements#capital-assets-and-infrastructure).",
+      "text": "Owning a building and having the right to use one are different. **GASB 104** keeps them apart so readers can see each. It requires separate disclosure of:\n\n- **lease assets** (GASB 87), by major class of underlying asset\n- **intangible right-to-use assets** of an operator in public-private or public-public partnerships (GASB 94), also by major class\n- **subscription assets** for IT arrangements (GASB 96)\n- **other intangible assets**\n\nGrizzly shows its $4,000,000 on a separate lease line for buildings. The lease liability goes in the long-term liabilities note.\n\nSee [Capital Assets and Infrastructure](/bar/governmental-financial-statements/notes-to-financial-statements#capital-assets-and-infrastructure).",
       "followups": [
         "What's the other GASB 104 capital asset requirement?",
         "Are subscription assets broken down by class too?",
         "How is a partnership operator's right-to-use asset disclosed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00943.mcq-explain-choices": 1,
-    "MCQ-BAR-00943.mcq-concept": 1,
+    "MCQ-BAR-00943.mcq-concept": 2,
     "MCQ-BAR-00943.mcq-remember": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00957.mcq-concept.v1",
+      "id": "MCQ-BAR-00957.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the **capital asset note** rolls accumulated depreciation forward, and what stays out of it.\n\nThe idea: accumulated depreciation is a running total of the cost already used up on the assets still on hand. It grows with each year's depreciation and shrinks when an asset leaves, because that asset's share leaves with it. Lease assets keep their own running total, accumulated amortization, so they never mix in.\n\nThe rule: the capital asset note presents a rollforward for each major class (beginning, increases, decreases, ending), with accumulated depreciation shown the same way. Under GASB 104, lease assets are disclosed separately, by major class of underlying asset, with their own accumulated amortization.\n\n| Accumulated depreciation, owned capital assets | Amount |\n|---|--:|\n| Balance, July 1, Year 1 | $20,000,000 |\n| Increase: depreciation expense | 2,500,000 |\n| Decrease: equipment sold | (600,000) |\n| Balance, June 30, Year 2 | $21,900,000 |\n\nThe equipment's $1,000,000 cost is a decrease in the equipment class, not in accumulated depreciation. The $400,000 of lease amortization goes on the separate accumulated amortization line for lease assets. The $300,000 of proceeds affects only the $100,000 loss on the sale. See [Capital Assets and Infrastructure](/bar/governmental-financial-statements/notes-to-financial-statements#capital-assets-and-infrastructure).",
+      "text": "Accumulated depreciation rolls forward like the asset classes: beginning balance, plus the year's depreciation, less accumulated depreciation on disposed assets. The note does this for each major class.\n\n- A sale removes the asset's **cost** from its class and its **accumulated depreciation** from this balance.\n- **Lease assets** have their own accumulated amortization line (GASB 104), so lease amortization stays out.\n\nThe $300,000 of proceeds affects only the $100,000 loss on sale.\n\nSee [Capital Assets and Infrastructure](/bar/governmental-financial-statements/notes-to-financial-statements#capital-assets-and-infrastructure).",
       "followups": [
         "Where does the lease amortization line appear in the note?",
         "Why are land and construction in progress not depreciated?",
         "What would the equipment class show for the sale?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00957.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00957.mcq-explain-choices": 1,
-    "MCQ-BAR-00957.mcq-concept": 1,
+    "MCQ-BAR-00957.mcq-concept": 2,
     "MCQ-BAR-00957.mcq-steps": 1
   }
 }

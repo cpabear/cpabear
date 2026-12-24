@@ -3,16 +3,16 @@
   "hash": "7f7b00ca1bae",
   "answers": [
     {
-      "id": "MCQ-REG-00034.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00034.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is an engagement review once every three years. Kodiak's highest level of service is reviews, and under the AICPA's program a firm whose highest level of service is reviews or compilations has an engagement review, once every three years.\n\n**No peer review, because it performs no audits.** This draws the line in the wrong place. The board makes peer review a condition of renewing the permit of any firm that performs attest or compilation services, not only audits. A firm that only prepares tax returns and provides consulting needs none, but Kodiak's reviews and compilations bring it in.\n\n**An engagement review once every three years.** This is the answer. Kodiak performs reviews and compilations but no audits or examinations, so its peer review looks at a sample of its engagements rather than its whole quality system. Under the AICPA's program, which most boards rely on, the review comes once every three years.\n\n**An engagement review every year.** The type is right, but the timing is not. Peer reviews under the AICPA's program come once every three years.\n\n**A system review once every three years.** The timing is right, but the type is not. A system review, which evaluates a firm's whole system for managing the quality of its work, is for firms that perform audits or examinations under the attestation standards. Kodiak performs neither.\n\nKodiak's tax work is there to distract. Tax returns alone would require no peer review, and they do not change the type of review that its reviews and compilations call for.",
+      "text": "The answer is an engagement review once every three years. Kodiak's highest level of service is reviews. Under the AICPA's program, a firm whose highest service is reviews or compilations has an engagement review.\n\n**No peer review, because it performs no audits.** The requirement covers any firm that performs attest or compilation services, not only audits. Kodiak's reviews and compilations count.\n\n**An engagement review once every three years.** This is the answer. It looks at a sample of the firm's engagements.\n\n**An engagement review every year.** The type is right, but the AICPA's program reviews a firm once every three years.\n\n**A system review once every three years.** A system review is for firms that perform audits, or examinations under the attestation standards. Kodiak performs neither.",
       "followups": [
         "What would change if Kodiak started doing audits?",
         "Does a firm doing only tax work need peer review?",
         "Who runs the peer review program most boards rely on?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00034.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-00034.mcq-explain-choices": 1,
+    "MCQ-REG-00034.mcq-explain-choices": 2,
     "MCQ-REG-00034.mcq-concept": 1,
     "MCQ-REG-00034.mcq-remember": 1
   }

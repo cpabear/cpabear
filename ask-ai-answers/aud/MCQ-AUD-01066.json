@@ -3,33 +3,33 @@
   "hash": "f63bfdf6d7d4",
   "answers": [
     {
-      "id": "MCQ-AUD-01066.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-01066.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the report covers the adjustments but gives no assurance on Year 1 as a whole. Honeycomb & Hollow audited the restatement adjustments, not the rest of Polar's Year 1 statements, so the adjustments are all it can speak to.\n\n**An opinion on the restated Year 1 statements as a whole.** That is what a continuing auditor does when it audited both years and the prior period is restated. Here another firm audited Year 1. Auditing the adjustments gives Honeycomb & Hollow no basis for an opinion on everything else in the Year 1 statements.\n\n**Reports on the adjustments, no assurance on Year 1 as a whole.** This is the answer. Polar engaged the firm to audit the adjustments, and the firm is satisfied with them, so its report adds a paragraph stating that it audited the adjustments described in the relevant note, that in its opinion they are appropriate and have been properly applied, and that it was not engaged to audit, review, or apply any procedures to the Year 1 statements other than with respect to the adjustments. It therefore expresses no opinion or any other form of assurance on those statements as a whole.\n\n**Omits any mention of the predecessor's report.** The predecessor will not reissue its report, so the successor's other-matter paragraph still describes it: other auditors audited Year 1, the date of their report, and the type of opinion. Because Year 1 was restated, the paragraph adds that the predecessor reported on the statements before the restatement.\n\n**Names the predecessor and describes its missed error.** The successor does not name the predecessor unless the predecessor's practice was acquired by or merged with its own, and its report does not comment on the predecessor's audit.\n\nThe report also carries an emphasis-of-matter paragraph about the restatement, which AU-C 708 requires because Year 1 was restated to correct a material misstatement. That paragraph is required whether or not the successor audits the adjustments.",
+      "text": "The answer is that the report covers the adjustments but gives no assurance on Year 1 as a whole. The firm audited only the restatement adjustments.\n\n**An opinion on the restated Year 1 statements as a whole.** Only a continuing auditor could. Auditing adjustments gives no basis for the rest.\n\n**Reports on the adjustments, no assurance on Year 1 as a whole.** This is the answer. The report says the adjustments are appropriate and properly applied, and that the firm was not engaged to audit, review, or apply procedures to Year 1 beyond them.\n\n**Omits any mention of the predecessor's report.** An other-matter paragraph still says other auditors audited Year 1, the date and opinion type, and that they reported before the restatement.\n\n**Names the predecessor and describes its missed error.** The predecessor is not named unless its practice was acquired by or merged with the successor's, and the report does not comment on its audit.\n\nAU-C 708 also requires an emphasis-of-matter paragraph on the restatement.",
       "followups": [
         "What if the predecessor agreed to reissue its report?",
         "What does a continuing auditor's report say after a restatement?",
         "What does the successor do first when it finds the error?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01066.mcq-concept.v2",
+      "id": "MCQ-AUD-01066.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests what a successor auditor can say about a prior period it did not audit, once that period has been restated.\n\nThe idea is that an auditor gives assurance only on what it audited. Honeycomb & Hollow audited Polar's Year 2 statements and, because Polar engaged it to, the adjustments that restated Year 1. It did not audit the rest of Year 1, so its report has to describe its limited work on Year 1 exactly.\n\nWhen a predecessor audited the prior period, its report is not reissued, and the prior period has been restated, the successor's report includes:\n\n| Paragraph | What it says |\n|---|---|\n| Other-matter paragraph | Other auditors audited Year 1, the date of their report, and the type of opinion, and they reported on the statements before the restatement |\n| Paragraph on the adjustments (only if engaged and satisfied) | The successor audited the adjustments described in the note; in its opinion they are appropriate and properly applied; it was not engaged to audit, review, or apply procedures to Year 1 other than the adjustments, so it gives no opinion or other assurance on Year 1 as a whole |\n| Emphasis-of-matter paragraph | Required by AU-C 708, because Year 1 was restated to correct a material misstatement |\n\nThe predecessor is not named, absent an acquisition or merger of the practices.\n\nCompare a continuing auditor, which audited both years: after a restatement it expresses an opinion on the restated prior period itself, with an emphasis-of-matter paragraph. A successor that audited only the adjustments has no basis for that.\n\nApplied to Polar, the firm audited the adjustments and found them appropriate and properly applied, so its report covers the adjustments and states that it gives no opinion or other assurance on Year 1 as a whole. See [When the Prior Period Needs Revision](/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#when-the-prior-period-needs-revision).",
+      "text": "An auditor assures only what it audited: Year 2 and the Year 1 adjustments.\n\nWhen a predecessor audited the prior period, its report is not reissued, and the period was restated, the successor's report includes:\n\n| Paragraph | What it says |\n|---|---|\n| Other-matter paragraph | Other auditors audited Year 1, the date of their report, and the type of opinion, and they reported on the statements before the restatement |\n| Paragraph on the adjustments (only if engaged and satisfied) | The successor audited the adjustments described in the note; in its opinion they are appropriate and properly applied; it was not engaged to audit, review, or apply procedures to Year 1 other than the adjustments, so it gives no opinion or other assurance on Year 1 as a whole |\n| Emphasis-of-matter paragraph | Required by AU-C 708, because Year 1 was restated to correct a material misstatement |\n\nOnly a continuing auditor could opine on the restated Year 1. See [When the Prior Period Needs Revision](/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#when-the-prior-period-needs-revision).",
       "followups": [
         "Does the emphasis-of-matter paragraph modify the opinion?",
         "What if Polar had not engaged the firm for the adjustments?",
         "Can management refuse to tell the predecessor about the error?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01066.mcq-explain-choices": 2,
-    "MCQ-AUD-01066.mcq-concept": 2,
+    "MCQ-AUD-01066.mcq-explain-choices": 3,
+    "MCQ-AUD-01066.mcq-concept": 3,
     "MCQ-AUD-01066.mcq-remember": 2
   }
 }

@@ -3,28 +3,28 @@
   "hash": "ab9eb93e80e9",
   "answers": [
     {
-      "id": "MCQ-FAR-00191.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00191.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $11,000. The note is recorded at its present value, $100,000, and Year 2 interest is 10% of the carrying amount at the start of Year 2, $110,000.\n\n**$11,000.** This is the answer. The note's present value is $133,100 × 0.751315 = $100,000 (rounded). Year 1 interest of $100,000 × 10% = $10,000 raises the carrying amount to $110,000, and Year 2 interest is $110,000 × 10% = $11,000.\n\n**$11,033.** This spreads the $33,100 discount evenly over the three years: $33,100 ÷ 3 = $11,033. That is the straight-line method. The effective interest method applies the market rate to the carrying amount, so interest income grows each year as the carrying amount grows: $10,000, then $11,000, then $12,100.\n\n**$12,100.** This applies 10% to the carrying amount at the end of Year 2, $121,000, which gives Year 3's interest. Interest for a year is based on the carrying amount at the start of that year.\n\n**$13,310.** This applies 10% to the $133,100 face amount: $133,100 × 10% = $13,310. The face amount already includes three years of interest, so the market rate is applied to the note's present value, its carrying amount, not its face.\n\nThe Year 2 entry amortizes part of the discount to interest income:\n\n```journal\nDec 31, Year 2\nDr. Discount on notes receivable[ca] 11,000\nCr. Interest income[r] 11,000\n```",
+      "text": "The answer is $11,000. The note is recorded at its present value, $133,100 × 0.751315 = $100,000. Year 1 interest of $10,000 raises the carrying amount to $110,000, and Year 2 interest is 10% of that.\n\n**$11,000.** This is the answer. The market rate of 10% applies to the carrying amount at the start of Year 2.\n\n**$11,033.** This spreads the $33,100 discount evenly over three years. That is straight-line, not the effective interest method.\n\n**$12,100.** This is 10% of $121,000, the carrying amount at the end of Year 2. It is Year 3's interest.\n\n**$13,310.** This applies 10% to the $133,100 face amount. The face amount already contains the future interest.",
       "followups": [
         "How much sales revenue did Panda record on January 1?",
         "What is the note's carrying amount at December 31, Year 2?",
         "What if the merchandise had an established cash price?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00191.mcq-concept.v1",
+      "id": "MCQ-FAR-00191.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a non-interest-bearing note received in a sale is recorded and how its discount becomes interest income.\n\nThe idea in plain English: a note that states no interest still carries interest. A customer who pays $133,100 three years from now is paying for the merchandise and for three years of credit. The seller has to separate the two.\n\nThe rule: a non-interest-bearing note, or one with an unreasonably low stated rate, is recorded at the **present value** of its future cash receipts, discounted at the market rate. The difference between face value and present value is a **discount**, amortized to interest income over the note's life under the **effective interest method**: each year, the market rate times the carrying amount at the start of the year.\n\nFor Panda, the present value is $133,100 × 0.751315 = $100,000, so sales revenue is $100,000 and the discount is $33,100:\n\n| Year | Carrying amount, start | Interest at 10% | Carrying amount, end |\n|---|---:|---:|---:|\n| 1 | $100,000 | $10,000 | $110,000 |\n| 2 | 110,000 | 11,000 | 121,000 |\n| 3 | 121,000 | 12,100 | 133,100 |\n\nInterest grows each year because it is earned on a growing balance, and the three years' interest, $33,100, equals the discount. Year 2 interest income is $11,000. See [Notes Receivable](/far/assets/cash-and-receivables#notes-receivable).",
+      "text": "A note that states no interest still carries it: the buyer is paying for the goods and for credit.\n\nSo the note is recorded at the **present value** of its cash receipts at the market rate. The difference from face value is a **discount**, earned as interest income under the **effective interest method**: the market rate times the carrying amount at the start of each year.\n\nPanda's carrying amount grows from $100,000 to $110,000 to $121,000 to $133,100, so interest grows each year. See [Notes Receivable](/far/assets/cash-and-receivables#notes-receivable).",
       "followups": [
         "Why not record the full $133,100 as sales revenue?",
         "When can a seller skip discounting a note?",
         "How does the discount appear on the balance sheet?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00191.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-00191.mcq-explain-choices": 1,
-    "MCQ-FAR-00191.mcq-concept": 1,
+    "MCQ-FAR-00191.mcq-explain-choices": 2,
+    "MCQ-FAR-00191.mcq-concept": 2,
     "MCQ-FAR-00191.mcq-steps": 1
   }
 }

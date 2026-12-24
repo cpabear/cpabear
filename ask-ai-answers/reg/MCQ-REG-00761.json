@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00761.mcq-concept.v1",
+      "id": "MCQ-REG-00761.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the foreign tax credit limit.\n\nA corporation that pays income tax to another country on income the United States also taxes may claim a credit for the foreign tax. The credit is meant to prevent double taxation of the foreign income, not to reduce U.S. tax on U.S. income. So the credit is limited to the U.S. tax on the foreign income:\n\n$$\\text{FTC limit} = \\text{U.S. tax} \\times \\frac{\\text{Foreign-source taxable income}}{\\text{Worldwide taxable income}}$$\n\nThe limit is figured separately for each category of income, such as passive income and general business income. Foreign tax above the limit carries back 1 year and forward 10.\n\n| Step | Bear |\n|---|---:|\n| Foreign-source share: $200,000 ÷ $1,000,000 | 20% |\n| Limit: 20% × $210,000 | $42,000 |\n| Foreign tax paid | 50,000 |\n| Credit: the lesser | 42,000 |\n| Excess carried back 1 year and forward 10 | $8,000 |\n\nBecause the U.S. corporate rate is a flat 21%, the limit is simply 21% of foreign-source taxable income: 21% × $200,000 = $42,000. Foreign income taxed abroad at more than 21%, as Bear's is at 25%, always leaves an excess credit. See [The foreign tax credit limit](/reg/taxation-of-entities/c-corporation#the-foreign-tax-credit-limit).",
+      "text": "A corporation may claim a credit for foreign income tax, to avoid double taxation of foreign income. The credit must not reduce U.S. tax on U.S. income, so it is limited:\n\n$$\\text{FTC limit} = \\text{U.S. tax} \\times \\frac{\\text{Foreign-source taxable income}}{\\text{Worldwide taxable income}}$$\n\nThe limit is figured separately for each income category. Excess foreign tax carries back 1 year and forward 10.\n\n| Step | Bear |\n|---|---:|\n| Foreign-source share: $200,000 ÷ $1,000,000 | 20% |\n| Limit: 20% × $210,000 | $42,000 |\n| Foreign tax paid | 50,000 |\n| Credit: the lesser | 42,000 |\n| Excess carried back 1 year and forward 10 | $8,000 |\n\nSee [The foreign tax credit limit](/reg/taxation-of-entities/c-corporation#the-foreign-tax-credit-limit).",
       "followups": [
         "How does the general business credit limit compare?",
         "Does the $8,000 excess ever expire?",
         "What if Bear's foreign income were taxed at 15%?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00761.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00761.mcq-explain-choices": 1,
-    "MCQ-REG-00761.mcq-concept": 1,
+    "MCQ-REG-00761.mcq-concept": 2,
     "MCQ-REG-00761.mcq-steps": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "ddab6d9ea22c",
   "answers": [
     {
-      "id": "MCQ-AUD-00870.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00870.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to evaluate whether the pattern of bias makes the statements misleading. Each estimate is reasonable on its own, but four estimates that all lean toward higher income are an indicator of possible bias that the auditor must evaluate.\n\n**Conclude that no further evaluation is needed.** Each estimate falls within the auditor's range, so none is a misstatement on its own. But in forming the opinion, the auditor also evaluates the qualitative aspects of the accounting practices, including indicators of possible bias in management's judgments. A consistent lean toward higher income is such an indicator.\n\n**Treat each estimate's distance from the midpoint as a factual misstatement.** An estimate within the auditor's range is not a misstatement, and a difference that turns on judgment about an estimate would never be a factual misstatement anyway. The concern is the pattern, not any single estimate.\n\n**Express a qualified opinion because the estimates show bias.** Indicators of bias call for evaluation, not an automatic modification. The opinion is modified only if the auditor concludes that the statements are materially misstated.\n\n**Evaluate whether the pattern of bias makes the statements misleading.** This is the answer. A series of estimates that all lean in management's favor can make the statements misleading even if each one is individually reasonable. The auditor evaluates the effect of the possible bias, together with any uncorrected misstatements, on the statements as a whole, and reconsiders whether its risk assessment and procedures for the estimates were adequate.\n\nThe bonus target, exceeded by a small margin, is not a distraction. It gives management a reason to lean, which makes the pattern more telling.",
+      "text": "The answer is to evaluate whether the pattern of bias makes the statements misleading. Four estimates all leaning toward higher income indicate possible bias.\n\n**Conclude that no further evaluation is needed.** None is a misstatement alone, but the auditor must also evaluate indicators of bias when forming the opinion.\n\n**Treat each estimate's distance from the midpoint as a factual misstatement.** An estimate within the auditor's range is not a misstatement. A judgmental difference is never a factual misstatement.\n\n**Express a qualified opinion because the estimates show bias.** Bias calls for evaluation first. The opinion is modified only if the statements are materially misstated.\n\n**Evaluate whether the pattern of bias makes the statements misleading.** This is the answer. The auditor weighs the possible bias with any uncorrected misstatements, and reconsiders its risk assessment and procedures. The bonus target gives management a motive.",
       "followups": [
         "What if only one estimate leaned toward higher income?",
         "How do uncorrected misstatements combine with possible bias?",
         "What would lead the auditor to modify the opinion here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00870.mcq-concept.v1",
+      "id": "MCQ-AUD-00870.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the qualitative side of forming the opinion: indicators of possible management bias.\n\nNear the end of the audit, the auditor asks whether the work done supports a conclusion. Besides the sufficiency of the evidence and the uncorrected misstatements, it evaluates the qualitative aspects of the entity's accounting practices, including indicators of possible bias in management's judgments. The chapter's key sentence: a series of estimates that all lean in management's favor can make the statements misleading even if each estimate is individually reasonable.\n\nEstimates are ranges, not points. When the auditor develops a range of reasonable amounts, any estimate inside it is acceptable on its own. But if management picks the favorable end of every range, the small leans add up, and the statements as a whole can tilt.\n\n| Level | Panda's estimates |\n|---|---|\n| Each estimate alone | Within the auditor's range, so not a misstatement |\n| All four together | Each at the income-increasing end: possible bias |\n\nPanda's managers earn bonuses only if net income beats a target, and Panda beat it by a small margin, so a modest tilt could decide the bonuses. That makes the pattern worth taking seriously. The auditor neither ignores it nor jumps to a qualified opinion. It evaluates whether the combined effect of the possible bias and any uncorrected misstatements makes the statements as a whole materially misleading, and reconsiders its risk assessment and procedures for the estimates. See [Factors the Auditor Considers in Forming the Opinion](/aud/completing-the-audit-and-reporting/forming-an-opinion-and-reporting#factors-the-auditor-considers-in-forming-the-opinion).",
+      "text": "Before forming the opinion, the auditor considers the qualitative side of the entity's accounting, including indicators of management bias. A series of estimates that all lean in management's favor can make the statements misleading even if each one is reasonable.\n\nAny point inside the auditor's range is acceptable alone. Picking the favorable end every time adds up.\n\nPanda barely beat its bonus target, so the tilt matters. The auditor neither ignores it nor jumps to a qualified opinion. It evaluates the combined effect with any uncorrected misstatements. See [Factors the Auditor Considers in Forming the Opinion](/aud/completing-the-audit-and-reporting/forming-an-opinion-and-reporting#factors-the-auditor-considers-in-forming-the-opinion).",
       "followups": [
         "What other qualitative aspects does the auditor evaluate?",
         "Why might the auditor revisit its risk assessment here?",
         "What makes statements fairly presented as a whole?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00870.mcq-explain-choices": 1,
-    "MCQ-AUD-00870.mcq-concept": 1,
+    "MCQ-AUD-00870.mcq-explain-choices": 2,
+    "MCQ-AUD-00870.mcq-concept": 2,
     "MCQ-AUD-00870.mcq-remember": 1
   }
 }

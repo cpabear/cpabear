@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00958.mcq-concept.v1",
+      "id": "MCQ-BAR-00958.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the long-term liabilities note treats **direct borrowings and direct placements**.\n\nThe idea: publicly sold bonds come with terms that many investors share. A loan straight from a bank, or bonds placed directly with one investor, can carry terms the public market never sees, such as the lender's right to demand the whole balance at once after a missed payment. Those terms can change how soon the government must pay, so readers need to see them, and to see which debt carries them.\n\nThe rule: the long-term liabilities note discloses the terms of the government's debt: interest rates, maturities, and what secures it. For direct borrowings and direct placements, that information, including terms such as **events of default** and **acceleration clauses**, is shown **separately** from other debt.\n\n| Debt | What the note discloses |\n|---|---|\n| $40,000,000 of bonds sold to the public | Terms such as interest rates, maturities, and security |\n| $6,000,000 loan made directly by a bank | The same kinds of terms, plus events of default and acceleration clauses, shown separately from the bonds |\n\nApplied here: Grizzly includes the bank loan in its long-term liabilities note apart from the publicly sold bonds and discloses that a missed payment lets the bank demand immediate repayment of the whole loan. See [Long-Term Liabilities](/bar/governmental-financial-statements/notes-to-financial-statements#long-term-liabilities).",
+      "text": "A loan from a bank, or a placement with one investor, can carry terms the public market never sees, such as demanding the full balance after a missed payment.\n\nThe long-term liabilities note discloses debt terms: rates, maturities, and security. For **direct borrowings and direct placements**, these are shown **separately** from other debt, including **events of default** and **acceleration clauses**.\n\nSo Grizzly shows the bank loan apart from the public bonds.\n\nSee [Long-Term Liabilities](/bar/governmental-financial-statements/notes-to-financial-statements#long-term-liabilities).",
       "followups": [
         "What terms does the note give for revenue bonds?",
         "What's included in the debt service requirements schedule?",
         "Is the legal debt margin disclosed in this note?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00958.mcq-explain-choices": 1,
-    "MCQ-BAR-00958.mcq-concept": 1,
+    "MCQ-BAR-00958.mcq-concept": 2,
     "MCQ-BAR-00958.mcq-remember": 1
   }
 }

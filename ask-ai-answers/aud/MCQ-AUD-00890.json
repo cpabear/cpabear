@@ -3,33 +3,33 @@
   "hash": "926618ab25ac",
   "answers": [
     {
-      "id": "MCQ-AUD-00890.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00890.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a large accelerated filer, with a qualified opinion. Two things decide whether CAMs are required: the kind of company, since some audits are exempt, and the kind of opinion, since the CAM requirements do not apply to an adverse opinion or a disclaimer. Only this audit clears both.\n\n**An emerging growth company, with an unqualified opinion.** Audits of emerging growth companies are exempt from the CAM requirements. The auditor may include CAMs voluntarily, but it does not have to, so the report need not communicate CAMs or state that there are none.\n\n**A registered broker-dealer, with an unqualified opinion.** Audits of brokers and dealers are exempt too. The clean opinion does not bring the requirement back.\n\n**A large accelerated filer, with a qualified opinion.** This is the answer. A large accelerated filer is not exempt (it cannot be an emerging growth company), and a qualified report still includes the CAM section. The matter that causes the qualification is explained in the basis for the qualified opinion; a CAM never substitutes for the modification.\n\n**A large accelerated filer, with an adverse opinion.** The company is covered, but the opinion takes the report out. Under AS 3105, the CAM requirements do not apply when the auditor expresses an adverse opinion or disclaims an opinion.\n\nThe full exempt list is audits of emerging growth companies, brokers and dealers, investment companies other than business development companies, and employee stock purchase, savings, and similar benefit plans.",
+      "text": "The answer is a large accelerated filer, with a qualified opinion. CAMs depend on the kind of company and the kind of opinion.\n\n**An emerging growth company, with an unqualified opinion.** These audits are exempt, though the auditor may include CAMs voluntarily.\n\n**A registered broker-dealer, with an unqualified opinion.** Audits of brokers and dealers are also exempt, so a clean opinion does not create a requirement.\n\n**A large accelerated filer, with a qualified opinion.** This is the answer. It is not exempt, and a qualified report still has CAMs. A CAM never replaces the explanation for the qualification.\n\n**A large accelerated filer, with an adverse opinion.** Under AS 3105, CAM requirements do not apply to adverse opinions or disclaimers.",
       "followups": [
         "Can an emerging growth company's auditor include CAMs anyway?",
         "Where does the reason for the qualification go?",
         "Does a PCAOB disclaimer of opinion include CAMs?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00890.mcq-concept.v1",
+      "id": "MCQ-AUD-00890.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests when an issuer's report must communicate critical audit matters. CAMs tell investors about the matters in an issuer audit that involved the most challenging, subjective, or complex judgment. Some kinds of audits are left out by rule, and the requirement also drops away when the auditor expresses an adverse opinion or disclaims one.\n\nThe rule has two parts:\n\n| Test | CAMs required | CAMs not required |\n|---|---|---|\n| Kind of audit | Issuers generally, such as a large accelerated filer | Emerging growth companies; brokers and dealers; investment companies other than business development companies; employee stock purchase, savings, and similar benefit plans |\n| Kind of opinion | Unqualified or qualified | Adverse, or a disclaimer (AS 3105) |\n\nWhere CAMs are required, the report must communicate them or state that there are none. Exempt audits may include CAMs voluntarily. And a CAM never replaces a modified opinion: a matter that requires a qualified or adverse opinion is explained in the basis for the modified opinion.\n\nApplying the two tests, the emerging growth company and the broker-dealer fail the first, and the large accelerated filer with an adverse opinion fails the second. Only the large accelerated filer with a qualified opinion passes both, so its report must include the CAM section. See [Critical Audit Matters (Issuers)](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#critical-audit-matters-issuers).",
+      "text": "CAMs report the matters that took the hardest judgment in an issuer audit. Two tests decide whether they are required:\n\n- **Kind of audit.** Exempt: emerging growth companies; brokers and dealers; investment companies other than business development companies; employee stock purchase, savings, and similar benefit plans.\n- **Kind of opinion.** Not required with an adverse opinion or disclaimer (AS 3105).\n\nWhere required, the report communicates CAMs or states there are none. A large accelerated filer with a qualified opinion passes both. See [Critical Audit Matters (Issuers)](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#critical-audit-matters-issuers).",
       "followups": [
         "What does the report say if no CAMs are found?",
         "Are all investment companies exempt from CAMs?",
         "Can a CAM substitute for an adverse opinion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00890.mcq-explain-choices": 1,
-    "MCQ-AUD-00890.mcq-concept": 1,
+    "MCQ-AUD-00890.mcq-explain-choices": 2,
+    "MCQ-AUD-00890.mcq-concept": 2,
     "MCQ-AUD-00890.mcq-remember": 1
   }
 }

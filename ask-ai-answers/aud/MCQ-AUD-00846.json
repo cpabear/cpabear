@@ -3,33 +3,33 @@
   "hash": "2d61c1c66459",
   "answers": [
     {
-      "id": "MCQ-AUD-00846.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00846.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to evaluate the significant assumptions on which the forecast is based. When management's plans depend on a forecast, the auditor evaluates the significant assumptions behind it before relying on it to conclude that the plans alleviate the doubt.\n\n**Accept it, because forecasts are management's responsibility.** Preparing the forecast is management's job, but that does not make it evidence the auditor can take on faith. The auditor must decide whether it is probable the plans will mitigate the conditions, and the forecast is the basis for that judgment, so it has to be evaluated.\n\n**Rely on management's written representation that the forecast is achievable.** The auditor does obtain written representations from management about its plans and their feasibility. But representations support other evidence; they do not replace it. A statement from the people who made the forecast cannot substitute for testing its assumptions.\n\n**Express an opinion in the report on whether it is achievable.** The auditor's report is on the financial statements. It gives no opinion on whether a forecast will be achieved. The forecast is evidence the auditor evaluates, not a subject it reports on.\n\n**Evaluate the significant assumptions on which the forecast is based.** This is the answer. The key assumption is a 25% rise in ticket sales next year, in an industry that has grown about 3% a year. That gap needs support: are the two new theaters on track to open in time, and is the growth they are expected to bring reasonable? If the assumptions are not supportable, the plans do not alleviate the doubt.\n\nCub's 140 employees are there to distract; they say nothing about the forecast.",
+      "text": "The answer is to evaluate the significant assumptions on which the forecast is based. Plans that rest on a forecast need those assumptions tested.\n\n**Accept it, because forecasts are management's responsibility.** Preparing it is management's job, but the auditor must still judge whether the plans will work.\n\n**Rely on management's written representation that the forecast is achievable.** The people who made the forecast cannot vouch for it in place of testing. Representations support other evidence.\n\n**Express an opinion in the report on whether it is achievable.** The report gives an opinion on the financial statements only. The forecast is evidence, not a subject of the report.\n\n**Evaluate the significant assumptions on which the forecast is based.** This is the answer. A 25% ticket sales rise in an industry growing about 3% needs support, such as whether the new theaters will open in time.",
       "followups": [
         "What if the two theaters won't open until late next year?",
         "What written representations does the auditor obtain about plans?",
         "What happens if the forecast's assumptions aren't supportable?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00846.mcq-concept.v1",
+      "id": "MCQ-AUD-00846.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the auditor handles a plan that depends on a forecast.\n\nWhen conditions raise substantial doubt, the auditor evaluates management's plans to mitigate them. The plans alleviate the doubt only if it is probable they will be effectively implemented and probable that, once implemented, they will mitigate the conditions within the look-ahead period. A forecast is often how management shows the second point: it projects that cash will be there to meet obligations. So the forecast becomes a central piece of evidence, and AU-C 570 has the auditor evaluate it:\n\n- **When the plans depend on forecasts, the auditor evaluates the significant assumptions behind them.** The question is whether those assumptions are supportable, not just whether the arithmetic adds up.\n- **The auditor obtains written representations** from management about its plans and their feasibility. These supplement the evaluation; they do not replace it.\n- **The auditor communicates its going concern findings** to those charged with governance.\n\nThe report on the financial statements does not express an opinion on the forecast.\n\nCub's plan hinges on ticket sales rising 25% next year after two new theaters open, while the industry grows about 3% a year. That assumption is the significant one, so the auditor tests whether it is supportable, including whether the theaters will open in time to matter. See [Evaluating Management's Plans](/aud/completing-the-audit-and-reporting/going-concern#evaluating-managements-plans).",
+      "text": "Plans alleviate substantial doubt only if they are probable to be implemented and to mitigate the conditions within the look-ahead period. A forecast often shows the second point, so it becomes key evidence.\n\nUnder AU-C 570, the auditor:\n\n- evaluates the significant assumptions behind it, not just the arithmetic;\n- obtains written representations about the plans and their feasibility, which supplement the evaluation; and\n- communicates going concern findings to those charged with governance.\n\nThe report gives no opinion on the forecast.\n\nCub's 25% growth assumption, against about 3% for its industry, is the one to test.\n\nSee [Evaluating Management's Plans](/aud/completing-the-audit-and-reporting/going-concern#evaluating-managements-plans).",
       "followups": [
         "How does the auditor judge whether an assumption is supportable?",
         "Does the forecast have to cover the whole look-ahead period?",
         "What other plans could Cub offer instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00846.mcq-explain-choices": 1,
-    "MCQ-AUD-00846.mcq-concept": 1,
+    "MCQ-AUD-00846.mcq-explain-choices": 2,
+    "MCQ-AUD-00846.mcq-concept": 2,
     "MCQ-AUD-00846.mcq-remember": 1
   }
 }

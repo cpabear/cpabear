@@ -3,33 +3,33 @@
   "hash": "0115d9ec37d3",
   "answers": [
     {
-      "id": "MCQ-AUD-00095.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00095.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to document it as a significant finding or issue. A failure to achieve an objective in a relevant AU-C section is a significant finding or issue whatever its effect on the opinion, so Grizzly's auditor documents it even though the opinion is unmodified.\n\n**Leave it out of the documentation, since the opinion is unmodified.** The documentation requirement does not depend on the opinion. The auditor's evaluation decided the report; it did not erase the failure, which still goes into the file.\n\n**Document it as a significant finding or issue.** This is the answer. AU-C 200 treats every failure to achieve an objective as a significant finding or issue, whether it ends in a modified opinion, a withdrawal, or, as here, an unmodified opinion.\n\n**Document it as a departure from a presumptively mandatory requirement.** A departure is a decision not to follow a \"should\" requirement in rare circumstances, with alternative procedures that achieve its intent. Failing to achieve a section's objective is a different matter: the auditor tried and fell short, rather than choosing another route to the same place.\n\n**Describe it in an other-matter paragraph in the auditor's report.** The auditor's report does not describe unmet objectives. Once the auditor has concluded that the overall objectives are achieved and an unmodified opinion fits, the matter stays in the audit documentation.",
+      "text": "The answer is to document it as a significant finding or issue. Any failure to achieve an objective in a relevant AU-C section is one, even if the opinion is unmodified.\n\n**Leave it out of the documentation, since the opinion is unmodified.** The documentation requirement applies whatever opinion the auditor reaches.\n\n**Document it as a significant finding or issue.** This is the answer. It applies whether the result is a modified opinion, withdrawal, or an unmodified opinion.\n\n**Document it as a departure from a presumptively mandatory requirement.** A departure means choosing not to follow a \"should\" requirement and achieving its intent another way. Here the auditor fell short.\n\n**Describe it in an other-matter paragraph in the auditor's report.** The report does not describe unmet objectives. The matter stays in the audit documentation.",
       "followups": [
         "What would have happened if the overall objectives were not achieved?",
         "What is a significant finding or issue?",
         "How does a departure differ from a missed objective?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00095.mcq-concept.v1",
+      "id": "MCQ-AUD-00095.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the last step of the rule for an objective that cannot be achieved. The chapter's rule has two separate consequences, and the exam likes to test whether you keep them apart.\n\n**The report depends on the evaluation.** When an objective in a relevant AU-C section cannot be achieved, the auditor evaluates whether this prevents it from achieving its overall objectives: reasonable assurance about the financial statements as a whole and a report as GAAS require. If it does, the auditor modifies the opinion or withdraws, where possible. If it does not, the opinion can be unmodified.\n\n**The documentation does not.** Either way, a failure to achieve an objective is a significant finding or issue that the auditor documents.\n\n| Outcome of the evaluation | Opinion | Documented as a significant finding or issue? |\n|---|---|---|\n| Overall objectives not achieved | Modified, or withdrawal | Yes |\n| Overall objectives still achieved | Can be unmodified | Yes |\n\nIt is also not a departure. A departure applies to a presumptively mandatory requirement, which the auditor chooses not to follow in rare circumstances while achieving its intent another way.\n\nGrizzly's auditor evaluated the shortfall, concluded the overall objectives were still achieved, and is issuing an unmodified opinion. That settles the report, and the failure still goes into the file as a significant finding or issue. See [When an Objective Cannot Be Achieved](/aud/ethics-professional-responsibilities-and-general-principles/nature-and-scope-of-engagements#when-an-objective-cannot-be-achieved).",
+      "text": "When an objective cannot be achieved, two things happen.\n\n**The report depends on the evaluation.** If the shortfall prevents the overall objectives, modify the opinion or withdraw, where possible. If not, the opinion can be unmodified.\n\n**Documentation does not.** Either way, the failure is a significant finding or issue to document.\n\nIt is also not a departure, which applies to a \"should\" requirement the auditor chooses not to follow while achieving its intent another way.\n\nSee [When an Objective Cannot Be Achieved](/aud/ethics-professional-responsibilities-and-general-principles/nature-and-scope-of-engagements#when-an-objective-cannot-be-achieved).",
       "followups": [
         "How do the AU-C objectives work as a check?",
         "When would the missed objective require a disclaimer?",
         "Can a missed objective ever lead to withdrawal?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00095.mcq-explain-choices": 1,
-    "MCQ-AUD-00095.mcq-concept": 1,
+    "MCQ-AUD-00095.mcq-explain-choices": 2,
+    "MCQ-AUD-00095.mcq-concept": 2,
     "MCQ-AUD-00095.mcq-remember": 1
   }
 }

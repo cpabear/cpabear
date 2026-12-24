@@ -3,28 +3,28 @@
   "hash": "3f0b47a7c036",
   "answers": [
     {
-      "id": "MCQ-FAR-00198.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-00198.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $76,000: the adjusted checking balance of $50,500, the $500 of petty cash, and the $25,000 Treasury bill. The question combines two rules: cash is the reconciled balance, and cash equivalents are tested by original maturity.\n\n**$76,000.** This is the answer. The adjusted checking balance is $54,000 + $6,000 - $9,500 = $50,500. The Treasury bill was bought December 1 with less than three months to its February 28 maturity, so it is a cash equivalent. $50,500 + $500 + $25,000 = $76,000.\n\n**$79,500.** This uses the $54,000 balance per bank: $54,000 + $500 + $25,000 = $79,500. The bank has not yet recorded the deposits in transit or paid the outstanding checks, so its balance is not Panda's true cash. The balance sheet reports the adjusted balance, $50,500.\n\n**$85,500.** This adds the deposits in transit but does not subtract the outstanding checks: $54,000 + $6,000 + $500 + $25,000 = $85,500. Panda recorded those checks when it wrote them, so its true balance is already lower, even though the bank has not paid them yet.\n\n**$106,000.** This includes the $30,000 certificate of deposit: $76,000 + $30,000 = $106,000. Panda bought it November 1 with six months to its April 30 maturity, so it is a short-term investment. That only four months remain at year-end does not matter; the test uses the maturity when Panda bought it.",
+      "text": "The answer is $76,000. Cash and cash equivalents are the reconciled checking balance, petty cash, and investments bought within three months of maturity.\n\n**$76,000.** This is the answer. Checking is $54,000 + $6,000 - $9,500 = $50,500. Add $500 of petty cash and the $25,000 Treasury bill.\n\n**$79,500.** This uses the $54,000 balance per bank. The bank has not yet recorded the deposits in transit or paid the outstanding checks.\n\n**$85,500.** This adds the deposits in transit but does not subtract the outstanding checks. Panda already recorded those checks, so that cash is gone.\n\n**$106,000.** This adds the $30,000 certificate of deposit. It had six months to maturity when bought, so it is a short-term investment, even with four months left.",
       "followups": [
         "Why is the reconciled balance the one reported?",
         "What if the Treasury bill were bought November 1?",
         "Where does Panda report the certificate of deposit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00198.mcq-concept.v1",
+      "id": "MCQ-FAR-00198.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question combines two rules from the chapter: the bank reconciliation, which gives the cash balance reported, and the original maturity test for cash equivalents.\n\n**Cash is the true, adjusted balance.** The bank statement and the ledger rarely agree, because each side knows about items the other has not recorded. The reconciliation brings them to the same adjusted balance, which is what the balance sheet reports. On the bank side, deposits in transit are added and outstanding checks subtracted, because Panda recorded both and the bank has not caught up.\n\n**Cash equivalents are tested at purchase.** A short-term, highly liquid investment is a cash equivalent if its **original maturity**, measured from the date Panda bought it, is three months or less. Panda's policy includes every investment that qualifies.\n\n| Item | Rule | Amount included |\n|---|---|---:|\n| Checking: $54,000 + $6,000 - $9,500 | Adjusted bank balance | $50,500 |\n| Petty cash, replenished December 31 | Currency on hand | 500 |\n| Treasury bill, bought December 1, due February 28 | Under three months at purchase | 25,000 |\n| Certificate of deposit, bought November 1, due April 30 | Six months at purchase | 0 |\n| **Cash and cash equivalents** | | **$76,000** |\n\nThe certificate is a short-term investment even though only four months remain at year-end. See [Cash and Cash Equivalents](/far/assets/cash-and-receivables#cash-and-cash-equivalents).",
+      "text": "Two rules combine here.\n\n**Cash is the reconciled balance.** Add deposits in transit to the bank balance and subtract outstanding checks. The company has recorded both, but the bank has not.\n\n**Cash equivalents are tested at purchase.** The investment must have an original maturity of **three months or less** from the day the company bought it.\n\nThe Treasury bill qualifies. The certificate, with six months at purchase, is a short-term investment, even though only four months remain. See [Cash and Cash Equivalents](/far/assets/cash-and-receivables#cash-and-cash-equivalents).",
       "followups": [
         "Why was the petty cash replenished at year-end?",
         "What reconciling items would need journal entries?",
         "Could Panda's policy exclude the Treasury bill?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00198.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-00198.mcq-explain-choices": 1,
-    "MCQ-FAR-00198.mcq-concept": 1,
+    "MCQ-FAR-00198.mcq-explain-choices": 2,
+    "MCQ-FAR-00198.mcq-concept": 2,
     "MCQ-FAR-00198.mcq-steps": 1
   }
 }

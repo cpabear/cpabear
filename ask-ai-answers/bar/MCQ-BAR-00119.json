@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00119.mcq-concept.v1",
+      "id": "MCQ-BAR-00119.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests which costs belong in inventory under U.S. GAAP. The principle is that inventory carries the costs normally incurred to bring goods to their present condition and location: the materials, the usual freight to receive them, labor, and a share of production overhead based on normal capacity.\n\nCosts that arise from something going wrong are different. Under ASC 330, abnormal amounts of freight, handling costs, spoilage, and idle facility expense are charged to expense in the period they occur. Loading them into inventory would let a mistake or a shutdown sit on the balance sheet and reach the income statement later, as if it were part of the cost of making good products.\n\n| Cost | Normal or abnormal? | Treatment |\n|---|---|---|\n| Freight from the usual supplier | Normal | Inventory |\n| Rush air freight after a purchasing error | Abnormal freight | Expense now |\n| Materials ruined in an unusual breakdown | Abnormal spoilage | Expense now |\n| Depreciation on a plant idled by a strike | Idle facility expense | Expense now, as unallocated overhead |\n\nThe strike case connects to the normal-capacity rule: fixed overhead per unit is not raised when production is abnormally low, so the depreciation that reduced production does not absorb is expensed rather than spread over fewer units. See [Normal Capacity and Abnormal Costs](/bar/business-analysis-historical/activity-based-and-variable-costing#normal-capacity-and-abnormal-costs).",
+      "text": "Inventory carries the costs normally incurred to bring goods to their present condition and location: materials, usual freight, labor, and production overhead based on normal capacity.\n\nUnder U.S. GAAP (ASC 330), costs from something going wrong are expensed when they occur. These include **abnormal** freight, handling costs, and spoilage, and idle facility expense. Otherwise a mistake or shutdown would sit on the balance sheet as if it were part of the cost of making good products. Only the usual freight here is a normal cost.\n\nSee [Normal Capacity and Abnormal Costs](/bar/business-analysis-historical/activity-based-and-variable-costing#normal-capacity-and-abnormal-costs).",
       "followups": [
         "How is fixed overhead allocated in a normal year?",
         "Would a strike of a few days change the rate?",
         "Do abnormal handling costs follow the same rule?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00119.mcq-explain-choices": 1,
-    "MCQ-BAR-00119.mcq-concept": 1,
+    "MCQ-BAR-00119.mcq-concept": 2,
     "MCQ-BAR-00119.mcq-remember": 1
   }
 }

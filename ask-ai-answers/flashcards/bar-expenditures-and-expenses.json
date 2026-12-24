@@ -18,9 +18,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-expenditures-and-expenses.equipment-expenditure-vs-expense.card-steps.v1",
+          "id": "bar-expenditures-and-expenses.equipment-expenditure-vs-expense.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **General Fund.** Buying the equipment uses up current financial resources all at once, so the full cost is an expenditure in the year of purchase: **$240,000**. The fund records no asset and never records depreciation.\n2. **Government-wide.** The purchase swaps cash for an asset, which costs nothing by itself. The expense is the year's use: ($240,000 - $0) ÷ 8 = **$30,000**. The purchase came at the start of the year, so it is a full year of depreciation.\n3. **The gap this year:** $240,000 - $30,000 = $210,000 more expenditure than expense. In each of the next seven years the fund shows nothing, and the government-wide statements show another $30,000.\n\nWatch for one mistake: depreciating the asset in the General Fund as well.",
+          "text": "1. **General Fund.** The purchase uses current financial resources, so record the full **$240,000** as an expenditure. No asset or depreciation appears.\n2. **Government-wide.** Buying the asset swaps cash for equipment. The expense is one year's depreciation: ($240,000 - $0) ÷ 8 = **$30,000**.\n3. **Gap this year:** $240,000 - $30,000 = $210,000. Later years show $30,000 of expense only in the government-wide statements.",
           "followups": [
             "What are the two journal entries at purchase?",
             "What if it had been bought halfway through the year?",
@@ -44,7 +44,7 @@
       ],
       "versions": {
         "bar-expenditures-and-expenses.equipment-expenditure-vs-expense.card-plain": 1,
-        "bar-expenditures-and-expenses.equipment-expenditure-vs-expense.card-steps": 1,
+        "bar-expenditures-and-expenses.equipment-expenditure-vs-expense.card-steps": 2,
         "bar-expenditures-and-expenses.equipment-expenditure-vs-expense.card-matters": 1
       }
     },
@@ -253,9 +253,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-expenditures-and-expenses.early-next-year-exception.card-example.v1",
+          "id": "bar-expenditures-and-expenses.early-next-year-exception.card-example.v2",
           "preset": "card-example",
-          "text": "Three cities end their year on December 31, and each owes $300,000 of principal and interest early next year.\n\n- **Polar City** moved $300,000 into its debt service fund in December, and payment is due January 20. Both conditions are met, so it **may** accrue the $300,000.\n- **Panda City** moved the money too, but payment is due February 15. That is more than one month after year-end, so it may not.\n- **Koala City** owes on January 20 but will send the money in January. No resources were provided this year, so it may not.\n\nIf Polar City decides against accruing, it reports the $300,000 as an expenditure next year, and that is acceptable too.",
+          "text": "Three cities with December 31 year-ends each owe $300,000 of debt service early next year.\n\n- **Polar City** funded its debt service fund in December, and payment is due January 20. It **may** accrue the $300,000.\n- **Panda City** funded it too, but payment is due February 15, more than one month out. It may not.\n- **Koala City** will not send the money until January, so it may not.",
           "followups": [
             "What would Polar City's accrual entry be?",
             "How does accruing affect fund balance?",
@@ -279,7 +279,7 @@
       ],
       "versions": {
         "bar-expenditures-and-expenses.early-next-year-exception.card-plain": 1,
-        "bar-expenditures-and-expenses.early-next-year-exception.card-example": 1,
+        "bar-expenditures-and-expenses.early-next-year-exception.card-example": 2,
         "bar-expenditures-and-expenses.early-next-year-exception.card-matters": 1
       }
     },

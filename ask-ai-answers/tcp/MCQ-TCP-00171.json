@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00171.mcq-concept.v1",
+      "id": "MCQ-TCP-00171.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how lifetime gifts and the estate tax fit together in the **unified transfer tax system**. Gift tax and estate tax share one rate schedule and one unified credit, the tax on the basic exclusion amount, so a person can make taxable gifts and bequests, combined, up to the exclusion before owing any tax.\n\nAt death:\n\n1. Start with the taxable estate.\n2. Add **adjusted taxable gifts**, the taxable gifts made after 1976, at their value on the date of the gift.\n3. Compute the tentative tax on the total.\n4. Subtract gift tax already paid on those gifts.\n5. Subtract the unified credit for the year of death.\n\n| Step | Amount |\n|---|---:|\n| Taxable estate | $8,000,000 |\n| Adjusted taxable gifts | 9,000,000 |\n| Estate tax base | $17,000,000 |\n| Tentative tax ($345,800 + 40% × $16,000,000) | $6,745,800 |\n| Gift tax paid | (0) |\n| 2027 unified credit | (6,137,800) |\n| Estate tax | $608,000 |\n\nAdding the gifts back makes the gifts and the estate share one exclusion: the $9,000,000 the gifts used is not available again at death, which leaves $6,480,000 for an $8,000,000 estate. See [One Rate Schedule, One Credit](/tcp/gift-taxation/#one-rate-schedule-one-credit).",
+      "text": "Gift tax and estate tax form one **unified system** with one rate schedule and one credit. Gifts and bequests together share one exclusion.\n\nAt death:\n\n1. Start with the taxable estate.\n2. Add **adjusted taxable gifts** (post-1976 taxable gifts, at their gift-date values).\n3. Figure tentative tax on the total.\n4. Subtract gift tax paid on those gifts.\n5. Subtract the unified credit for the year of death.\n\nSo the exclusion that Riley's gifts used is not available again at death.\n\nSee [One Rate Schedule, One Credit](/tcp/gift-taxation/#one-rate-schedule-one-credit).",
       "followups": [
         "What if the gifted property had grown to $12,000,000?",
         "What is the quick way to get $608,000 here?",
         "Could Riley's unused exclusion have passed to a spouse?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00171.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00171.mcq-explain-choices": 1,
-    "MCQ-TCP-00171.mcq-concept": 1,
+    "MCQ-TCP-00171.mcq-concept": 2,
     "MCQ-TCP-00171.mcq-steps": 1
   }
 }

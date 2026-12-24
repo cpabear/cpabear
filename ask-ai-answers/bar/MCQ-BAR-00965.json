@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00965.mcq-concept.v1",
+      "id": "MCQ-BAR-00965.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests whether MD&A applies to special-purpose governments, and where it goes in their reports.\n\nThe idea: MD&A exists to explain a government's statements to readers who are not accountants. A water authority or a transit district has readers like that too, so it presents MD&A just as a city or county does. What changes is the set of statements that follow it, not MD&A's status or position.\n\nThe rule: MD&A is required of special-purpose governments as well as general-purpose governments. A special-purpose government engaged only in business-type activities presents only the statements required for enterprise funds, with notes, preceded by MD&A and followed by any other RSI.\n\n| Order | Panda Regional Water Authority's report | Kind of information |\n|---|---|---|\n| 1 | MD&A | RSI |\n| 2 | Statement of net position | Basic financial statement |\n| 3 | Statement of revenues, expenses, and changes in fund net position | Basic financial statement |\n| 4 | Statement of cash flows | Basic financial statement |\n| 5 | Notes | Part of the basic financial statements |\n| 6 | Any other RSI | RSI |\n\nThe authority issues its own statements, so it presents its own MD&A, as RSI, ahead of them. That is why the answer is MD&A as RSI, presented before its enterprise fund statements. See [Component Units and Special-Purpose Governments](/bar/governmental-financial-statements/managements-discussion-and-analysis#component-units-and-special-purpose-governments).",
+      "text": "MD&A is required of special-purpose governments as well as general-purpose ones. Readers of a water authority need it too.\n\nA special-purpose government with only business-type activities presents, in order:\n\n1. MD&A (RSI)\n2. statement of net position\n3. statement of revenues, expenses, and changes in fund net position\n4. statement of cash flows\n5. notes\n6. any other RSI\n\nItems 2 through 5 are the basic statements.\n\nSee [Component Units and Special-Purpose Governments](/bar/governmental-financial-statements/managements-discussion-and-analysis#component-units-and-special-purpose-governments).",
       "followups": [
         "Does the authority present government-wide statements too?",
         "What does the auditor do with the authority's MD&A?",
         "Would a transit district follow the same rule?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00965.mcq-explain-choices": 1,
-    "MCQ-BAR-00965.mcq-concept": 1,
+    "MCQ-BAR-00965.mcq-concept": 2,
     "MCQ-BAR-00965.mcq-remember": 1
   }
 }

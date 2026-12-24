@@ -3,33 +3,33 @@
   "hash": "cc1a86a72f62",
   "answers": [
     {
-      "id": "MCQ-AUD-01023.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01023.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a disagreement over revenue recognition, resolved in the auditor's favor. Under AU-C 260, disagreements with management about accounting, the scope of the audit, or the wording of the report are significant findings whether or not they were resolved.\n\n**The specific warehouses chosen for unannounced inventory counts.** The auditor does tell the committee about planned scope and timing, but in terms general enough not to undermine the audit. Naming the sites for surprise counts would make them predictable, which defeats the purpose of making them unannounced.\n\n**Uncorrected misstatements judged clearly trivial.** The auditor accumulates misstatements other than those that are clearly trivial and communicates the uncorrected ones to those charged with governance. Clearly trivial amounts fall below that cutoff, so they are not accumulated or communicated.\n\n**A disagreement over revenue recognition, resolved in the auditor's favor.** This is the answer. A disagreement that ended with management adopting the auditor's view still tells the committee something about how management approaches its financial reporting: management wanted a different answer on revenue. That is exactly what an audit committee overseeing reporting needs to know.\n\n**A written affirmation of independence like the one PCAOB rules require.** The written affirmation comes from PCAOB Rule 3526, which applies only to auditors of issuers. Kodiak is a nonissuer, and AU-C 260 has no comparable requirement, although the auditor may discuss independence matters with the committee.",
+      "text": "The answer is a disagreement over revenue recognition, resolved in the auditor's favor. Under AU-C 260, disagreements with management about accounting, audit scope, or report wording are significant findings whether or not they were resolved.\n\n**The specific warehouses chosen for unannounced inventory counts.** The auditor describes planned scope and timing only in general terms. Naming the sites would make surprise counts predictable.\n\n**Uncorrected misstatements judged clearly trivial.** The auditor does not accumulate clearly trivial misstatements, so they are not communicated.\n\n**A disagreement over revenue recognition, resolved in the auditor's favor.** This is the answer. Even though management gave in, it first wanted a different answer on revenue. A committee that oversees financial reporting needs to know that.\n\n**A written affirmation of independence like the one PCAOB rules require.** PCAOB Rule 3526 requires it only from issuers' auditors. AU-C 260 has no comparable rule for Kodiak, a nonissuer.",
       "followups": [
         "What other significant findings must go to the audit committee?",
         "Why keep the planned scope overview general?",
         "Are immaterial uncorrected misstatements communicated too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-01023.mcq-concept.v1",
+      "id": "MCQ-AUD-01023.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what belongs in the auditor's significant findings, the heart of the communication with those charged with governance.\n\nThe idea is that the audit committee oversees management's financial reporting, and the auditor is its best window into how that reporting was really done. So the auditor shares not only problems that remain, but also what the audit revealed about management's approach.\n\nUnder AU-C 260, the significant findings include:\n\n- the qualitative aspects of the entity's accounting practices, such as policies, estimates, and disclosures;\n- significant difficulties encountered during the audit;\n- disagreements with management about accounting, the scope of the audit, or the wording of the report, **whether or not they were resolved**;\n- uncorrected misstatements, other than clearly trivial ones; and\n- other significant matters.\n\nA resolved disagreement still matters because it shows where management pushed. If Kodiak's management argued for a revenue treatment and gave in only after the auditor objected, the committee learns how management would have reported on its own.\n\nThe other choices fall outside the required communications. The scope overview stays general so procedures like surprise counts stay unpredictable, clearly trivial misstatements are below the cutoff, and the written independence affirmation is an issuer requirement under PCAOB Rule 3526. See [Significant Findings from the Audit](/aud/completing-the-audit-and-reporting/communications-with-audit-committees#significant-findings-from-the-audit).",
+      "text": "The audit committee oversees management's financial reporting. So the auditor tells it not only about problems that remain, but also what the audit showed about how management approached the reporting.\n\nUnder AU-C 260, significant findings include:\n\n- the qualitative aspects of accounting practices, such as policies, estimates, and disclosures;\n- significant difficulties encountered during the audit;\n- disagreements with management about accounting, audit scope, or report wording, **whether or not they were resolved**;\n- uncorrected misstatements, other than clearly trivial ones; and\n- other significant matters.\n\nA resolved disagreement still shows where management pushed before it gave in. See [Significant Findings from the Audit](/aud/completing-the-audit-and-reporting/communications-with-audit-committees#significant-findings-from-the-audit).",
       "followups": [
         "What counts as a significant difficulty encountered during the audit?",
         "Must the disagreement be communicated in writing?",
         "How is fraud communicated to those charged with governance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-01023.mcq-explain-choices": 1,
-    "MCQ-AUD-01023.mcq-concept": 1,
+    "MCQ-AUD-01023.mcq-explain-choices": 2,
+    "MCQ-AUD-01023.mcq-concept": 2,
     "MCQ-AUD-01023.mcq-remember": 1
   }
 }

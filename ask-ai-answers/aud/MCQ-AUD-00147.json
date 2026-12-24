@@ -3,33 +3,33 @@
   "hash": "42cd0918da8f",
   "answers": [
     {
-      "id": "MCQ-AUD-00147.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00147.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a draft of the auditor's report and a discussion of critical audit matters. AS 1301 requires the auditor of an issuer to provide and discuss with the audit committee a draft of the auditor's report, including its critical audit matters. A nonissuer's auditor that is not engaged to report key audit matters has no such requirement.\n\n**The significant deficiencies and material weaknesses identified in the audit.** Both standard setters require written communication of these, under AS 1305 for Bear and AU-C 265 for Polar. Only the deadline differs: before the report is issued for Bear, and no later than 60 days after the report release date for Polar.\n\n**An overview of the planned scope and timing of the audit.** AU-C 260 and AS 1301 both require the auditor to communicate an overview of the planned scope and timing. AS 1301 adds a few items for issuers, such as the names, locations, and responsibilities of other firms, but the overview itself is required in both audits.\n\n**A draft of the auditor's report and a discussion of critical audit matters.** This is the answer. Critical audit matters are a PCAOB requirement for most issuers, with emerging growth companies among the exceptions. The stem rules out the emerging growth company exception, so Bear's report includes critical audit matters, and the committee sees and discusses the draft. For Polar, key audit matters would arise only if the firm were engaged to report them, and the stem rules that out.\n\n**The uncorrected misstatements and their effect on the opinion.** Uncorrected misstatements are communicated to those charged with governance in audits of issuers and nonissuers alike.\n\nThe two qualifiers in the stem, \"not an emerging growth company\" and \"not engaged to communicate key audit matters,\" are there to close off the exceptions on each side.",
+      "text": "The answer is a draft of the auditor's report and a discussion of critical audit matters. AS 1301 requires this for an issuer. A nonissuer's auditor not engaged to report key audit matters has no such duty.\n\n**The significant deficiencies and material weaknesses identified in the audit.** Both audits require these in writing. Only the deadline differs.\n\n**An overview of the planned scope and timing of the audit.** This is not special to issuers. AU-C 260 and AS 1301 both require it, so Polar gets it too.\n\n**A draft of the auditor's report and a discussion of critical audit matters.** This is the answer. Bear is not an emerging growth company, so critical audit matters apply. Polar's firm was not engaged to report key audit matters.\n\n**The uncorrected misstatements and their effect on the opinion.** These are communicated to those charged with governance for issuers and nonissuers alike.",
       "followups": [
         "What other communications does AS 1301 add for issuers?",
         "Who receives the communications in a nonissuer audit?",
         "How do engagement terms differ for an issuer's audit committee?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00147.mcq-concept.v1",
+      "id": "MCQ-AUD-00147.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests where the PCAOB's audit committee communications go beyond the AICPA's. In plain English, the two sets of standards ask for mostly the same conversations, but an issuer's auditor also walks the committee through the public report it is about to sign, including the critical audit matters.\n\nThe overlap is large. Both require:\n\n- an overview of the planned scope and timing;\n- significant findings from the audit;\n- uncorrected misstatements; and\n- significant deficiencies and material weaknesses in writing (only the deadline differs).\n\nThe chapter's comparison lists what the PCAOB adds:\n\n| Requirement | AICPA (AU-C 260 and 265) | PCAOB (AS 1301 and 1305) |\n|---|---|---|\n| Recipient | Those charged with governance | The audit committee |\n| Critical audit matters | Not applicable unless engaged to report key audit matters | Draft report provided and critical audit matters discussed |\n| Accounting matters | Qualitative aspects of significant accounting practices | Also critical accounting policies and estimates, significant unusual transactions |\n| Deficiency letter | Within 60 days after release | Before the report is issued |\n\nBear is an issuer that is not an emerging growth company, so critical audit matters apply, and AS 1301 has the firm provide and discuss a draft of its report, including them, with the audit committee. Polar is a nonissuer whose auditor was not engaged to communicate key audit matters, so nothing comparable applies. That makes the draft report and critical audit matters the one item required for Bear but not Polar. See [AICPA and PCAOB Differences](/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#aicpa-and-pcaob-differences).",
+      "text": "AICPA and PCAOB require mostly the same communications: planned scope and timing, significant audit findings, uncorrected misstatements, and written significant deficiencies and material weaknesses.\n\nThe PCAOB adds more for issuers. The main item here: the auditor gives the **audit committee a draft of the report** and discusses its **critical audit matters**. For a nonissuer, nothing comparable applies unless the auditor is engaged to report key audit matters.\n\nBear is an issuer that is not an emerging growth company, so this applies to Bear and not Polar. See [AICPA and PCAOB Differences](/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#aicpa-and-pcaob-differences).",
       "followups": [
         "What if Bear were an emerging growth company?",
         "When are key audit matters required for a nonissuer?",
         "Who receives these communications at an issuer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00147.mcq-explain-choices": 1,
-    "MCQ-AUD-00147.mcq-concept": 1,
+    "MCQ-AUD-00147.mcq-explain-choices": 2,
+    "MCQ-AUD-00147.mcq-concept": 2,
     "MCQ-AUD-00147.mcq-remember": 1
   }
 }

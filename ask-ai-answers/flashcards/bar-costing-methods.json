@@ -6,9 +6,9 @@
       "hash": "44dcc258aaf1",
       "answers": [
         {
-          "id": "bar-costing-methods.product-vs-period-costs.card-plain.v1",
+          "id": "bar-costing-methods.product-vs-period-costs.card-plain.v2",
           "preset": "card-plain",
-          "text": "Money spent building a chair has not been used up yet. It has turned into something on a shelf: wood, the carpenter's hours, and a slice of the factory's rent are now a chair. So those costs wait on the balance sheet as inventory and become an expense only when the chair is sold.\n\nMoney spent on the sales office or the accounting team builds nothing you could put on a shelf, so it is an expense right away.\n\nWhat matters is where the cost arises, not what it is called. Depreciation on a factory saw is a product cost; depreciation on the office computers is a period cost.",
+          "text": "Money spent making a chair turns into the chair: wood, labor, and a share of factory rent. So it stays on the balance sheet as inventory until the chair is sold. Sales and office costs build nothing on a shelf, so they are expensed right away. Factory saw depreciation is a product cost; office computer depreciation is not.",
           "followups": [
             "Is the factory supervisor's salary a product cost?",
             "What happens to product costs if nothing is sold?",
@@ -43,7 +43,7 @@
         }
       ],
       "versions": {
-        "bar-costing-methods.product-vs-period-costs.card-plain": 1,
+        "bar-costing-methods.product-vs-period-costs.card-plain": 2,
         "bar-costing-methods.product-vs-period-costs.card-example": 1,
         "bar-costing-methods.product-vs-period-costs.card-matters": 1
       }
@@ -194,9 +194,9 @@
       "hash": "a25674b8ba42",
       "answers": [
         {
-          "id": "bar-costing-methods.overtime-premium.card-plain.v1",
+          "id": "bar-costing-methods.overtime-premium.card-plain.v2",
           "preset": "card-plain",
-          "text": "A worker who stays late earns extra for each overtime hour. Which job should pay that extra? Usually it is only luck that one job was on the bench at 6 p.m. and another at 10 a.m. Overtime was needed because the shop as a whole had more work than regular hours could hold, so every job shares the cost through overhead.\n\nA rush order is different. If one customer wants delivery early and that is the reason people stayed late, that customer's job caused the cost and should carry it.\n\nOnly the premium, the extra pay, is treated this way. The regular rate for those hours is still direct labor.",
+          "text": "Overtime usually happens because the shop as a whole has too much work, not because of whichever job was on the bench at 6 p.m. So every job shares the extra pay through overhead. A customer's rush order is different: that job caused it and carries it. The regular rate for those hours is still direct labor.",
           "followups": [
             "How is idle time treated?",
             "What if I charge a customer for the rush?",
@@ -218,9 +218,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-costing-methods.overtime-premium.card-matters.v1",
+          "id": "bar-costing-methods.overtime-premium.card-matters.v2",
           "preset": "card-matters",
-          "text": "Charge the premium to whatever was on the bench after hours, and two identical jobs show different costs because of the time of day. A manager reading the cost sheets might raise the price of a perfectly good product or turn down the next order for it.\n\nThe opposite mistake lets a demanding customer off the hook. If a true rush order's premium goes into overhead, every other customer's job absorbs it, the rush job looks more profitable than it was, and the shop agrees to the next rush at the same price. Under a contract that pays cost plus a fee, the wrong customer would be billed.",
+          "text": "Charge the premium to whatever job ran late, and identical jobs show different costs, which can distort prices. Put a true rush order's premium in overhead, and other customers' jobs absorb it. The rush job looks more profitable than it was, and the shop may accept the next one at too low a price.",
           "followups": [
             "How do I tell whether one order caused the overtime?",
             "Does charging premiums to overhead raise the rate for everyone?",
@@ -231,9 +231,9 @@
         }
       ],
       "versions": {
-        "bar-costing-methods.overtime-premium.card-plain": 1,
+        "bar-costing-methods.overtime-premium.card-plain": 2,
         "bar-costing-methods.overtime-premium.card-example": 1,
-        "bar-costing-methods.overtime-premium.card-matters": 1
+        "bar-costing-methods.overtime-premium.card-matters": 2
       }
     },
     {
@@ -241,9 +241,9 @@
       "hash": "e329becc60bc",
       "answers": [
         {
-          "id": "bar-costing-methods.normal-costing.card-plain.v1",
+          "id": "bar-costing-methods.normal-costing.card-plain.v2",
           "preset": "card-plain",
-          "text": "Some costs of a job can be seen as they happen. You can count the boards used and the hours worked, so those go on the job at what they really cost. You cannot see how much of the factory's electricity or rent one job used, and the bills for the year are not all in yet.\n\nSo normal costing mixes the two: real numbers where they exist, and a steady rate set in advance where they do not. The price of that shortcut is that the overhead charged to jobs will not quite match the bills, and the difference has to be cleaned up at year-end.",
+          "text": "You can see the boards and labor hours a job uses, so those go on at actual cost. You cannot see how much rent or power it used, and the year's bills are not in yet. So overhead is added at a rate set in advance. Any gap from actual overhead is cleared at year-end.",
           "followups": [
             "Why not wait for actual overhead?",
             "How is the predetermined rate computed?",
@@ -265,9 +265,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-costing-methods.normal-costing.card-matters.v1",
+          "id": "bar-costing-methods.normal-costing.card-matters.v2",
           "preset": "card-matters",
-          "text": "A shop has to bid, bill, and value its inventory long before the year's overhead is known. If it waited for actual overhead, it would learn in January what its June jobs cost.\n\nUsing each month's actual overhead would be worse. The same table would cost more in a month with a big heating bill, or in a slow month when the same rent is spread over fewer hours. A manager who trusted those swings would quote high exactly when the shop is short of work and needs the order. One rate for the year keeps identical jobs at comparable costs, for a small correction at the end.",
+          "text": "A shop must price and value jobs long before the year's actual overhead is known. Using monthly actuals would make the same table cost more in a slow month or a big heating month. One rate set in advance keeps identical jobs at similar costs, so managers do not overprice when work is scarce.",
           "followups": [
             "What makes a good allocation base?",
             "How large does the year-end correction usually get?",
@@ -278,9 +278,9 @@
         }
       ],
       "versions": {
-        "bar-costing-methods.normal-costing.card-plain": 1,
+        "bar-costing-methods.normal-costing.card-plain": 2,
         "bar-costing-methods.normal-costing.card-example": 1,
-        "bar-costing-methods.normal-costing.card-matters": 1
+        "bar-costing-methods.normal-costing.card-matters": 2
       }
     },
     {
@@ -312,9 +312,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-costing-methods.overhead-rate-estimated-vs-actual.card-matters.v1",
+          "id": "bar-costing-methods.overhead-rate-estimated-vs-actual.card-matters.v2",
           "preset": "card-matters",
-          "text": "Suppose a job that was planned at 40 hours takes 60, and overhead is charged on the planned 40. The cost sheet then hides a third of the overhead that the job really drew on. The manager sees a healthy margin, never asks why the job ran long, and bids the next one just as low.\n\nMixing up the first step hurts in another way. A rate built from actual amounts cannot exist until the year is over, so jobs finished in March would have no overhead cost, and no reliable profit, for months. Estimates in the rate make costs available on time; actual hours keep them honest.",
+          "text": "If a job planned at 40 hours takes 60 but is charged overhead on only 40, its cost is understated. The manager sees a healthy margin and bids the next one too low. And a rate built from actual amounts would not exist until year-end. So estimate the rate, but apply it to actual hours.",
           "followups": [
             "Which allocation base should a company pick?",
             "How does a bad estimate affect all jobs at once?",
@@ -327,7 +327,7 @@
       "versions": {
         "bar-costing-methods.overhead-rate-estimated-vs-actual.card-plain": 1,
         "bar-costing-methods.overhead-rate-estimated-vs-actual.card-example": 1,
-        "bar-costing-methods.overhead-rate-estimated-vs-actual.card-matters": 1
+        "bar-costing-methods.overhead-rate-estimated-vs-actual.card-matters": 2
       }
     },
     {
@@ -582,9 +582,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-costing-methods.prorating-overapplied-overhead.card-steps.v1",
+          "id": "bar-costing-methods.prorating-overapplied-overhead.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Decide the direction.** Overapplied means a credit balance in the overhead account, so clear it with a debit of $30,000 and credit the accounts that were overcharged.\n2. **Split the $30,000 by where the applied overhead sits.**\n   - Work in Process: 10% × $30,000 = $3,000\n   - Finished Goods: 20% × $30,000 = $6,000\n   - Cost of Goods Sold: 70% × $30,000 = $21,000\n3. **Check the total.** $3,000 + $6,000 + $21,000 = $30,000.\n\n```journal\nDr. Manufacturing Overhead[clr] 30,000\nCr. Work in Process[a] 3,000\nCr. Finished Goods[a] 6,000\nCr. Cost of Goods Sold[x] 21,000\n```\n\nThe usual slip is to reverse the entry. Debits to the three accounts belong to **underapplied** overhead, when jobs were charged too little.",
+          "text": "1. **Decide the direction.** Overapplied means jobs were overcharged, so debit overhead for $30,000 and take cost out of the three accounts.\n2. **Split by applied overhead:**\n   - Work in Process: 10% × $30,000 = $3,000\n   - Finished Goods: 20% × $30,000 = $6,000\n   - Cost of Goods Sold: 70% × $30,000 = $21,000\n\n```journal\nDr. Manufacturing Overhead[clr] 30,000\nCr. Work in Process[a] 3,000\nCr. Finished Goods[a] 6,000\nCr. Cost of Goods Sold[x] 21,000\n```\n\nThe usual slip is reversing it: debits to those three accounts are for **underapplied** overhead.",
           "followups": [
             "What if the $30,000 were immaterial?",
             "How much does income rise from this entry?",
@@ -608,7 +608,7 @@
       ],
       "versions": {
         "bar-costing-methods.prorating-overapplied-overhead.card-plain": 1,
-        "bar-costing-methods.prorating-overapplied-overhead.card-steps": 1,
+        "bar-costing-methods.prorating-overapplied-overhead.card-steps": 2,
         "bar-costing-methods.prorating-overapplied-overhead.card-matters": 1
       }
     },
@@ -782,9 +782,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-costing-methods.units-started-and-completed.card-matters.v1",
+          "id": "bar-costing-methods.units-started-and-completed.card-matters.v2",
           "preset": "card-matters",
-          "text": "Everything after this rests on the count of units. FIFO gives the 14,000 a full unit of work each and the 3,000 only the work it took to finish them. Treat all 17,000 as started and completed, and the department seems to have done work that was really done last month. Cost per unit comes out too low, and the units still in process are valued too low with it.\n\nThe count is a control as well. Units on hand plus units started must equal units finished plus units left. When they do not, a manager has units that were spoiled, stolen, or miscounted, and wants to know before pricing them.",
+          "text": "FIFO gives the 14,000 units started and completed a full unit of work each, but the 3,000 beginning units only the work needed to finish them. Treating all 17,000 the same overstates this period's work and understates cost per unit. The unit count also flags spoiled, stolen, or miscounted units.",
           "followups": [
             "How do spoiled units fit into the count?",
             "What are the other steps of the production report?",
@@ -797,7 +797,7 @@
       "versions": {
         "bar-costing-methods.units-started-and-completed.card-plain": 1,
         "bar-costing-methods.units-started-and-completed.card-steps": 1,
-        "bar-costing-methods.units-started-and-completed.card-matters": 1
+        "bar-costing-methods.units-started-and-completed.card-matters": 2
       }
     },
     {
@@ -1252,9 +1252,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-costing-methods.joint-cost-nrv-allocation.card-matters.v1",
+          "id": "bar-costing-methods.joint-cost-nrv-allocation.card-matters.v2",
           "preset": "card-matters",
-          "text": "The method can make a product look like a loser when it is not. Share the cost by weight, and a heavy, cheap product may be handed more cost than it sells for. A manager who then tries to drop it finds that the joint process still costs $90,000 and still produces it; only the revenue is gone.\n\nSharing by value avoids false losses of that kind. It also sets the inventory cost of each product, and so the profit reported as each one sells. What it cannot do is show what a product truly costs alone, so it should not drive decisions about keeping or processing one.",
+          "text": "Splitting joint cost by weight can give a heavy, cheap product more cost than it sells for and make it look like a loser. Dropping it saves none of the $90,000 joint cost and loses its revenue. Splitting by value avoids that, but it still cannot show what one product truly costs alone.",
           "followups": [
             "Which costs do matter for processing further?",
             "How do physical units compare with value-based methods?",
@@ -1267,7 +1267,7 @@
       "versions": {
         "bar-costing-methods.joint-cost-nrv-allocation.card-plain": 1,
         "bar-costing-methods.joint-cost-nrv-allocation.card-steps": 1,
-        "bar-costing-methods.joint-cost-nrv-allocation.card-matters": 1
+        "bar-costing-methods.joint-cost-nrv-allocation.card-matters": 2
       }
     },
     {
@@ -1346,9 +1346,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "bar-costing-methods.by-product-methods.card-matters.v1",
+          "id": "bar-costing-methods.by-product-methods.card-matters.v2",
           "preset": "card-matters",
-          "text": "The difference is timing, and it shows at year-end. Under the production method, the lumber costs less from the day it is cut, and the by-product is on the balance sheet. Under the sales method, a pile of sawdust can sit in the yard with no value in the books, and its income appears whenever someone decides to sell it.\n\nThat leaves managers room to hold the pile for a weak month and sell it then. The amounts are small by definition, so the main products' costs barely move. If the proceeds become large, the \"by-product\" has turned into a joint product and should carry some of the cost.",
+          "text": "The methods differ in timing. The production method records the by-product as inventory and lowers main product cost when it is made. The sales method records nothing until it is sold, so a manager can hold it and sell in a weak month. If proceeds become large, it is really a joint product and should carry joint cost.",
           "followups": [
             "Which method matches cost and revenue better?",
             "What if a by-product's value grows over time?",
@@ -1361,7 +1361,7 @@
       "versions": {
         "bar-costing-methods.by-product-methods.card-plain": 1,
         "bar-costing-methods.by-product-methods.card-example": 1,
-        "bar-costing-methods.by-product-methods.card-matters": 1
+        "bar-costing-methods.by-product-methods.card-matters": 2
       }
     },
     {

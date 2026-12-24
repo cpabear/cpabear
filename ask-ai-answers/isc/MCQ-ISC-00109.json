@@ -3,33 +3,33 @@
   "hash": "e07e0021e63b",
   "answers": [
     {
-      "id": "MCQ-ISC-00109.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00109.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the new system may fail with no old system to fall back on. Kodiak turns the old payroll system off on Friday and runs the new one on Monday, which is a direct cutover. Once the old system is gone, an error in the new one reaches employees' paychecks with nothing to fall back on and nothing to compare against.\n\n**The new system may fail with no old system to fall back on.** This is the answer. A direct cutover is the cheapest approach and the riskiest. A parallel conversion keeps the old system running on the same work, so if the new system fails or produces wrong results, the old one is still there and its results show what is wrong. Kodiak gives that up.\n\n**Payroll staff must enter every transaction in both systems at once.** Duplicate entry is a cost of a parallel conversion, in which both systems run on the same work. Under Kodiak's approach only one system runs at a time, so this is a risk the cutover avoids, not one it increases.\n\n**Some problems may surface only once the system reaches every location.** That is the limitation of a pilot conversion, which goes live at one group or location first and may miss problems that appear only at full rollout. Kodiak switches everything at once.\n\n**Differences between the two systems' results must be reconciled.** Comparing and reconciling results is how a parallel conversion catches errors; it is part of that approach's cost. Under a direct cutover there is no second set of results to compare, which is part of why the cutover is riskier.\n\nThe wrong choices each describe a burden of another approach. The question asks which risk is greater under Kodiak's.",
+      "text": "The answer is that the new system may fail with no old system to fall back on. Kodiak is doing a direct cutover, the riskiest approach.\n\n**The new system may fail with no old system to fall back on.** This is the answer. A parallel conversion keeps the old system running on the same work, as a backup and a check on the new results. Kodiak gives that up.\n\n**Payroll staff must enter every transaction in both systems at once.** This is a cost of parallel conversion. Under a cutover only one system runs, so Kodiak avoids it.\n\n**Some problems may surface only once the system reaches every location.** This limits a pilot, which starts with one group. Kodiak switches everything at once.\n\n**Differences between the two systems' results must be reconciled.** This belongs to a parallel run. A cutover has no second set of results to reconcile.",
       "followups": [
         "Why does the chapter favor parallel conversion for payroll?",
         "What makes a direct cutover cheaper than the alternatives?",
         "How would a phased payroll conversion work?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00109.mcq-concept.v1",
+      "id": "MCQ-ISC-00109.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the trade-off between risk and cost in system conversion approaches.\n\nThe idea in plain English: switching to a new system is the moment when everything that was not caught in testing shows up. The approaches differ in how much protection the organization keeps while that happens.\n\n| Approach | How it works | Risk | Cost |\n|---|---|---|---|\n| Direct (cutover) | Old system off, new one live at once | Highest: nothing to fall back on | Lowest |\n| Parallel | Both run side by side; results compared | Lowest: the old system remains as a fallback | Highest: two systems and duplicate work |\n| Pilot | New system live for one group or location first | Moderate | Moderate |\n| Phased | New system introduced in stages, such as one module at a time | Moderate | Moderate |\n\nApplied to Kodiak, the old payroll system is turned off on Friday and the new one processes the first payroll on Monday: a direct cutover. Compared with a parallel conversion, the risk that grows is losing the fallback. If the new system miscalculates pay, there is no old system to rerun the payroll and no second set of results to show the error. Duplicate entry and reconciling two sets of results are costs of the parallel approach, which the cutover avoids, and problems at full rollout belong to a pilot. That is why a parallel conversion suits systems such as payroll, where an error affects every employee. See [System Conversion Approaches](/isc/information-systems/change-management#system-conversion-approaches).",
+      "text": "Conversion approaches trade cost against protection. The question is how much you can fall back on if the new system fails.\n\n| Approach | How it works | Risk | Cost |\n|---|---|---|---|\n| Direct (cutover) | Old system off, new one live at once | Highest: nothing to fall back on | Lowest |\n| Parallel | Both run side by side; results compared | Lowest: old system remains as a fallback | Highest: two systems and duplicate work |\n| Pilot | New system live for one group or location first | Moderate | Moderate |\n| Phased | New system introduced in stages, such as one module at a time | Moderate | Moderate |\n\nKodiak's weekend switch is a direct cutover. If it miscalculates pay, there is no old system to rerun the payroll or to show the error. That is why parallel conversion suits payroll. See [System Conversion Approaches](/isc/information-systems/change-management#system-conversion-approaches).",
       "followups": [
         "What data conversion controls should Kodiak still apply?",
         "Which approach introduces one module at a time?",
         "How does a pilot conversion contain problems?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00109.mcq-explain-choices": 1,
-    "MCQ-ISC-00109.mcq-concept": 1,
+    "MCQ-ISC-00109.mcq-explain-choices": 2,
+    "MCQ-ISC-00109.mcq-concept": 2,
     "MCQ-ISC-00109.mcq-remember": 1
   }
 }

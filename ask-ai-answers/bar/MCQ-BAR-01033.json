@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01033.mcq-concept.v1",
+      "id": "MCQ-BAR-01033.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how balances with component units appear in the government-wide statement of net position, which depends on how each unit is presented.\n\nThe idea: the governmental activities column shows the primary government's governmental side as one economic unit, so what one part owes another nets to nothing. A blended component unit is inside that unit; a discretely presented one is outside it.\n\n| | Blended (Building Authority) | Discretely presented (Airport Authority) |\n|---|---|---|\n| Treated as | Part of the primary government | As if an outside party |\n| Balance in governmental activities | Eliminated as internal activity | Reported on its own line as a receivable from component units |\n\nThe rule: a blended component unit's transactions with the primary government are reported like transactions between the primary government's own funds, as interfund activity in the fund statements and as internal activity in the government-wide statements. Amounts receivable from and payable to discretely presented component units are reported on separate lines, apart from other receivables and payables, and are not eliminated.\n\nApplied here: the $250,000 is a balance between the general fund and the Building Authority's governmental funds, so it disappears within the governmental activities column. The $400,000 from the Airport Authority stays, on its own line, with the matching payable in the authority's column. See [Transactions Between the Primary Government and Its Component Units](/bar/governmental-financial-statements/financial-reporting-entity#transactions-between-the-primary-government-and-its-component-units).",
+      "text": "The governmental activities column treats the governmental side as one unit, so what one part owes another cancels out.\n\n| | Blended (Building Authority) | Discretely presented (Airport Authority) |\n|---|---|---|\n| Treated as | Part of the primary government | As if an outside party |\n| Balance in governmental activities | Eliminated as internal activity | Separate line: receivable from component units |\n\nBalances with discretely presented units are never eliminated. The authority's column shows the matching payable.\n\nSee [Transactions Between the Primary Government and Its Component Units](/bar/governmental-financial-statements/financial-reporting-entity#transactions-between-the-primary-government-and-its-component-units).",
       "followups": [
         "What's the difference between internal balances and eliminated balances?",
         "How would a subsidy to the Airport Authority be reported?",
         "Does the Building Authority appear in the fund statements?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-01033.mcq-explain-choices": 1,
-    "MCQ-BAR-01033.mcq-concept": 1,
+    "MCQ-BAR-01033.mcq-concept": 2,
     "MCQ-BAR-01033.mcq-remember": 1
   }
 }

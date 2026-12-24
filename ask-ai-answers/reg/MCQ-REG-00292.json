@@ -3,33 +3,33 @@
   "hash": "6370c2fcb79c",
   "answers": [
     {
-      "id": "MCQ-REG-00292.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00292.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the gifted shares worth more than the donor's basis, held 10 months by the donor and 4 months by Jamie. Long-term requires more than one year, and for a gift, the donor's time counts only when Jamie uses the donor's basis.\n\n**Shares bought March 1, 2026, sold March 1, 2027.** The holding period begins the day after purchase, March 2, 2026, and includes the day of sale. On March 1, 2027, Jamie has held the shares exactly one year, and long-term requires more than one year. A sale one day later would have been long-term.\n\n**Gifted shares worth less than the donor's basis, donor 3 years, Jamie 8 months, sold below the gift-date value.** When gifted property is worth less than the donor's basis at the gift, a sale below that value produces a loss computed from the gift-date value, not from the donor's basis. Because Jamie is not using the donor's basis, the donor's 3 years do not tack on, and her holding period starts at the gift. Eight months is short-term.\n\n**Gifted shares worth less than the donor's basis, donor 5 months, Jamie 4 months, sold above the donor's basis.** This sale produces a gain, computed with the donor's basis, so the donor's holding period does tack on. But 5 + 4 = 9 months is still one year or less, so the gain is short-term.\n\n**Gifted shares worth more than the donor's basis, donor 10 months, Jamie 4 months.** This is the answer. When the value at the gift is at least the donor's basis, Jamie simply takes the donor's basis, so the donor's 10 months tack on to her 4. That is 14 months, more than one year.",
+      "text": "The answer is the gifted shares worth more than the donor's basis, held 10 months by the donor and 4 months by Jamie. Long-term needs more than one year. The donor's time counts only if Jamie uses the donor's basis.\n\n**Shares bought March 1, 2026, sold March 1, 2027.** Held from March 2, 2026, to March 1, 2027: exactly one year, so short-term.\n\n**Gifted shares worth less than the donor's basis, donor 3 years, Jamie 8 months, sold below the gift-date value.** This loss uses the gift-date value, so only Jamie's 8 months count.\n\n**Gifted shares worth less than the donor's basis, donor 5 months, Jamie 4 months, sold above the donor's basis.** The donor's time counts, but 5 + 4 = 9 months is short-term.\n\n**Gifted shares worth more than the donor's basis, donor 10 months, Jamie 4 months.** This is the answer. Jamie takes the donor's basis, so 10 + 4 = 14 months, which is long-term.",
       "followups": [
         "What if Jamie had inherited the shares instead?",
         "What basis does Jamie use for a loss on gifted shares?",
         "Why does the gift-date value restart the holding period?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00292.mcq-concept.v1",
+      "id": "MCQ-REG-00292.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests two rules that work together: how a holding period is counted, and when a gift carries the donor's holding period with it.\n\n**Counting.** A gain or loss is long-term only if the property was held more than one year. The holding period begins the day after the property is acquired and includes the day it is sold. So a sale on the anniversary of the purchase is exactly one year, and still short-term.\n\n**Gifts.** The donor's holding period tacks on when the donee uses the donor's basis. Which basis the donee uses depends on the value at the gift and on the sale:\n\n| Value at the gift | Sale | Basis used | Donor's time tacks on? |\n|---|---|---|---|\n| At least the donor's basis | Any sale | Donor's basis | Yes |\n| Below the donor's basis | Gain, above the donor's basis | Donor's basis | Yes |\n| Below the donor's basis | Loss, below the gift-date value | Gift-date value | No, starts at the gift |\n\nApplied to Jamie's four sales:\n\n- Bought March 1, 2026, and sold March 1, 2027: exactly one year, short-term.\n- Loss computed from the gift-date value: only her own 8 months, short-term.\n- Gain computed with the donor's basis: 5 + 4 = 9 months, short-term.\n- Gift worth more than the donor's basis: 10 + 4 = 14 months, long-term.\n\nThe logic behind tacking is that when Jamie steps into the donor's basis, she steps into the donor's time as well. Only the appreciated gift with 10 months of donor holding gets past one year. See [Holding Period](/reg/property-transactions/gains-and-losses#holding-period).",
+      "text": "A gain or loss is **long-term** only if the property was held more than one year. Count from the day after acquisition through the day of sale.\n\nFor a gift, the donor's holding period is added when Jamie uses the donor's basis:\n\n| Value at the gift | Sale | Basis used | Donor's time tacks on? |\n|---|---|---|---|\n| At least the donor's basis | Any sale | Donor's basis | Yes |\n| Below the donor's basis | Gain, above the donor's basis | Donor's basis | Yes |\n| Below the donor's basis | Loss, below the gift-date value | Gift-date value | No, starts at the gift |\n\nSo of Jamie's gifted shares, only the appreciated ones with 10 months of donor holding pass one year. The purchased shares were held exactly one year, which is not enough.\n\nSee [Holding Period](/reg/property-transactions/gains-and-losses#holding-period).",
       "followups": [
         "What day would make the first sale long-term?",
         "How are short-term gains taxed compared with long-term?",
         "How does a worthless stock's holding period end?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00292.mcq-explain-choices": 1,
-    "MCQ-REG-00292.mcq-concept": 1,
+    "MCQ-REG-00292.mcq-explain-choices": 2,
+    "MCQ-REG-00292.mcq-concept": 2,
     "MCQ-REG-00292.mcq-remember": 1
   }
 }

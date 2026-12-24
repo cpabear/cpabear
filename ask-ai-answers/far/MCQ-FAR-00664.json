@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00664.mcq-concept.v1",
+      "id": "MCQ-FAR-00664.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a partial collection splits the gain or loss. The sale is recorded once, at £200,000 × $1.25 = $250,000, and from then on only the receivable moves with the rate. But the receivable now has two parts with different end points:\n\n- **The part collected before year-end** stops moving on the day it is collected. Its gain or loss runs from the transaction rate to the settlement rate.\n- **The part still owed at year-end** is remeasured to the spot rate on the balance sheet date. Its gain or loss runs from the transaction rate to the year-end rate, and anything after that belongs to Year 2.\n\n| Portion | From | To | Gain |\n|---|---:|---:|---:|\n| £80,000 collected December 1 | $1.25 | $1.28 | $2,400 |\n| £120,000 owed at December 31 | $1.25 | $1.31 | $7,200 |\n| Total for Year 1 | | | $9,600 |\n\nThe December 1 collection:\n\n```journal\nDec 1, Year 1\nDr. Cash[a] 102,400\nCr. Accounts receivable[a] 100,000\nCr. Foreign currency gain[g] 2,400\n```\n\nAt year-end the remaining receivable rises from £120,000 × $1.25 = $150,000 to £120,000 × $1.31 = $157,200. The pound strengthened throughout, so the receivable gains. See [Settlement Date](/far/special-topics-and-transactions/foreign-currency-issues#settlement-date).",
+      "text": "A partial collection splits the receivable into two parts.\n\n- **The part collected** stops moving on the collection date. Its gain or loss runs from the transaction rate to the settlement rate.\n- **The part still owed** is remeasured at the year-end spot rate. Anything after that belongs to Year 2.\n\nSo measure each part only up to the earlier of its settlement date and the balance sheet date. The pound strengthened, so both parts gain.\n\nSee [Settlement Date](/far/special-topics-and-transactions/foreign-currency-issues#settlement-date).",
       "followups": [
         "What if the pound had weakened by year-end?",
         "How does this work for a partially paid payable?",
         "Is the $250,000 of revenue ever adjusted?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00664.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00664.mcq-explain-choices": 1,
-    "MCQ-FAR-00664.mcq-concept": 1,
+    "MCQ-FAR-00664.mcq-concept": 2,
     "MCQ-FAR-00664.mcq-steps": 1
   }
 }

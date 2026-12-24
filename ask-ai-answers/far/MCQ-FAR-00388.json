@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00388.mcq-steps.v1",
+      "id": "MCQ-FAR-00388.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Confirm the accrual.** Grizzly owns the site and was named a PRP, so the loss is presumed probable. Its best estimate is $600,000.\n2. **Decide whether to discount.** The payment schedule is not fixed, so no. Liability: $600,000.\n3. **Decide whether to recognize the indemnity.** Polar, which is creditworthy, confirmed in writing that it will pay, so the recovery is probable.\n4. **Compute the receivable.** 40% × $600,000 = $240,000. It does not exceed the $600,000 loss recognized.\n5. **Report gross.** Liability $600,000 and receivable $240,000, not a net $360,000.\n6. **Answer in the order asked.** $600,000; $240,000.\n\nThe net expense is $600,000 - $240,000 = $360,000. On the exam, a present value factor in a remediation or litigation question is a trap unless the question says the payments are fixed in amount and timing.",
+      "text": "1. **Accrue the cleanup.** Record Grizzly's full best estimate, $600,000.\n2. **Check discounting.** The payment schedule is not fixed, so do not discount.\n3. **Record the recovery.** Polar's confirmation makes it probable: 40% × $600,000 = $240,000.\n4. **Report both separately.** The liability is **$600,000** and the receivable is **$240,000**.",
       "followups": [
         "What if the payment schedule were fixed by agreement?",
         "What if Polar's confirmation came after year-end?",
         "How much expense does Grizzly report net?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-FAR-00388.mcq-explain-choices": 1,
     "MCQ-FAR-00388.mcq-concept": 1,
-    "MCQ-FAR-00388.mcq-steps": 1
+    "MCQ-FAR-00388.mcq-steps": 2
   }
 }

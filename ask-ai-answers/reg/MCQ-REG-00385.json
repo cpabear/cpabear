@@ -3,33 +3,33 @@
   "hash": "38bb3692a068",
   "answers": [
     {
-      "id": "MCQ-REG-00385.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00385.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a customer list amortized from the letter of intent. Validation checks test whether the return agrees with itself, and diagnostics flag inputs that look wrong, but neither can read a purchase agreement. A Section 197 intangible is amortized from the month it is acquired, which for a purchase is the closing, and a start date taken from a letter of intent or a deposit looks perfectly normal to the software.\n\n**A building depreciated under the half-year convention.** Diagnostics flag this one: a 39-year asset with a half-year convention means someone overrode the mid-month convention that buildings require.\n\n**A Section 179 deduction above the dollar limit on line 5.** A validation check catches this. It compares the Section 179 deduction on line 12 with the dollar limit on line 5 and the business income limit on line 11.\n\n**Form 4562 depreciation that differs from the return.** A validation check ties Form 4562, line 22, to the depreciation deducted on the return.\n\n**A customer list amortized from the letter of intent.** This is the answer. Only the purchase agreement shows when the list was acquired, so this error survives a clean run. It is exactly the error on Kodiak's schedule, where the draft started amortization in January, the month of the letter of intent, instead of August, when the purchase closed.",
+      "text": "The answer is a customer list amortized from the letter of intent. Software checks whether a return agrees with itself and flags odd inputs, but it cannot read a purchase agreement. Amortization starts the month of acquisition, here the closing.\n\n**A building depreciated under the half-year convention.** A diagnostic catches this, since a building must use the mid-month convention.\n\n**A Section 179 deduction above the dollar limit on line 5.** A validation check compares line 12 with lines 5 and 11.\n\n**Form 4562 depreciation that differs from the return.** A validation check ties line 22 to the return.\n\n**A customer list amortized from the letter of intent.** This is the answer. A start date looks normal to the software.",
       "followups": [
         "What other errors raise no software message?",
         "How much did Kodiak's start-date error overstate amortization?",
         "How does a validation check differ from a diagnostic?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00385.mcq-concept.v1",
+      "id": "MCQ-REG-00385.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what tax software can and cannot catch on a depreciation schedule.\n\n| Kind of message | What it does | Examples |\n|---|---|---|\n| Validation checks | Test whether the return agrees with itself | Schedule total equals Form 4562, line 22; line 22 equals the return; Section 179 within the limits on lines 5 and 11 |\n| Diagnostics | Flag inputs that look wrong | A building on the half-year convention; land given a recovery period; a vehicle with no business-use data |\n\nNeither can read a source document. An error that is consistent with the rest of the return and looks like a normal input passes both. A customer list amortized from the month of a letter of intent is that kind of error: to the software, a start date is just a start date, and only the purchase agreement shows that the list was acquired at the closing.\n\nThat is why the review goes back to the source documents rather than stopping once the messages are cleared. In the Kodiak exercise, the customer list raised no message but was wrong: the draft started in January and claimed $12,000, while the August 3 closing supports only $1,000 a month for August through December, or $5,000. See [Solution](/reg/property-transactions/reviewing-a-depreciation-schedule#solution).",
+      "text": "| Kind of message | What it does | Examples |\n|---|---|---|\n| Validation checks | Test whether the return agrees with itself | Schedule total equals Form 4562, line 22; line 22 equals the return; Section 179 within the limits on lines 5 and 11 |\n| Diagnostics | Flag inputs that look wrong | A building on the half-year convention; land given a recovery period; a vehicle with no business-use data |\n\nNeither can read a source document. An error that looks like normal input passes both, such as a customer list amortized from a letter of intent. That is why a review goes back to source documents after clearing messages.\n\nSee [Solution](/reg/property-transactions/reviewing-a-depreciation-schedule#solution).",
       "followups": [
         "Would software catch a disposal left on the schedule?",
         "Which source document proves a placed-in-service date?",
         "What else did Kodiak's review find without a message?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00385.mcq-explain-choices": 1,
-    "MCQ-REG-00385.mcq-concept": 1,
+    "MCQ-REG-00385.mcq-explain-choices": 2,
+    "MCQ-REG-00385.mcq-concept": 2,
     "MCQ-REG-00385.mcq-remember": 1
   }
 }

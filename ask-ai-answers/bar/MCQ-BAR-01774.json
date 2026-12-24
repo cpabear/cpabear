@@ -3,32 +3,32 @@
   "hash": "b6a5373d494c",
   "answers": [
     {
-      "id": "MCQ-BAR-01774.mcq-explain-choices.v2",
+      "id": "MCQ-BAR-01774.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the city's own policy, which it discloses in the notes. GASB does not set an order between restricted and unrestricted resources; the government chooses.\n\n**The city's own policy.** This is the answer. When both restricted and unrestricted resources are available for the same expense, which is used first is a policy choice. Bear City decides whether to draw on the road repair grant or its general resources first, and it discloses the policy in the notes so readers know how the remaining restricted and unrestricted balances came about.\n\n**A requirement to use restricted resources first.** Many governments adopt a restricted-first policy, which is why this choice is tempting. But it is a policy the government chooses, not a GASB requirement.\n\n**A requirement to use unrestricted resources first.** GASB sets no such requirement either. A government may choose an unrestricted-first policy, but that too is its own choice.\n\n**The default order GASB 54 sets for fund balance.** GASB 54 does set a default order, but only among committed, assigned, and unassigned amounts, the unrestricted parts of fund balance. It does not decide between restricted and unrestricted resources, for fund balance or for net position.\n\nThe policy matters because it decides how much of the grant is still restricted at year-end. If Bear City uses the grant first, the $300,000 reduces restricted net position; if it uses general resources first, it reduces unrestricted net position instead. Total net position falls by $300,000 either way.",
+      "text": "The answer is the city's own policy, which it discloses in the notes. GASB sets no order between restricted and unrestricted resources.\n\n**The city's own policy.** This is the answer. The city chooses whether to use the grant or general resources first.\n\n**A requirement to use restricted resources first.** Many governments choose a restricted-first policy, but GASB does not require it.\n\n**A requirement to use unrestricted resources first.** GASB sets no such rule. A government may choose this order as its own policy.\n\n**The default spending order the GASB sets for fund balance.** GASB 54's default covers only committed, assigned, and unassigned amounts, not restricted versus unrestricted.",
       "followups": [
         "What order does GASB 54 set within unrestricted fund balance?",
         "Why are council commitments not restricted net position?",
         "Which external parties can restrict net position?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-01774.mcq-concept.v2",
+      "id": "MCQ-BAR-01774.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests who decides the spending order when a government has both restricted and unrestricted resources for the same purpose.\n\nThe idea: a restriction says what money may be spent on, not when it must be spent. If Bear City has a grant restricted to road repairs and also has general resources it could use for road repairs, either source can pay a road repair bill. Something has to decide which one is drawn down first, and GASB leaves that to the government.\n\nThe rule: when both restricted and unrestricted resources are available for the same expense, the order of use is a policy choice, and the government discloses its policy in the notes. The same is true for fund balance: GASB 54 sets a default order only among committed, assigned, and unassigned amounts, not between restricted and unrestricted ones.\n\nApplied here, Bear City's $300,000 of road repair costs can be paid from the state grant or from general resources. Its own policy decides, and the choice shows up in the year-end components: using the grant first leaves less restricted net position, and using general resources first leaves less unrestricted net position. Total net position is the same either way.\n\nSee [Restricted Net Position](/bar/governmental-transactions-and-items/net-position-and-components#restricted-net-position) for what makes resources restricted in the first place.",
+      "text": "A restriction says what money may be spent on, not when. When both restricted and unrestricted resources can pay the same expense, the government's **own policy** decides the order. It discloses that policy in the notes.\n\nThe choice affects the year-end components. Using the grant first leaves less restricted net position. Using general resources first leaves less unrestricted net position. Total net position is the same either way. See [Restricted Net Position](/bar/governmental-transactions-and-items/net-position-and-components#restricted-net-position).",
       "followups": [
         "How is a permanent endowment shown in restricted net position?",
         "Are board designations ever restricted net position?",
         "Does a state law restriction count as external?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-01774.mcq-explain-choices": 2,
-    "MCQ-BAR-01774.mcq-concept": 2
+    "MCQ-BAR-01774.mcq-explain-choices": 3,
+    "MCQ-BAR-01774.mcq-concept": 3
   }
 }

@@ -3,33 +3,33 @@
   "hash": "d3c744ce2457",
   "answers": [
     {
-      "id": "MCQ-AUD-00825.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00825.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is May 20, Year 2. A registration statement under the Securities Act of 1933 speaks as of its effective date, so the auditor extends its subsequent events procedures from the report date to the effective date, or as close to it as is reasonable and practicable.\n\n**March 5, Year 2.** This is the report date, which ends the search in an ordinary audit. A registration statement is the exception: the auditor can be liable for misleading statements as of the effective date unless it made a reasonable investigation, so the search must go further.\n\n**April 10, Year 2.** This is the filing date. The registration statement does not speak as of the day it is filed, and events between filing and effectiveness can still make it misleading. Stopping here would leave more than five weeks uncovered.\n\n**May 20, Year 2.** This is the answer. The registration statement became effective on May 20. At or near that date, the auditor performs the usual subsequent events procedures, reads the entire prospectus and other pertinent portions of the registration statement, and obtains written representations from officers responsible for financial and accounting matters.\n\n**June 3, Year 2.** This is the date the offering closed, which comes after the effective date. The auditor's duty under the Securities Act is tied to the effective date, not to the end of the offering.",
+      "text": "The answer is May 20, Year 2. A registration statement speaks as of its effective date, so the auditor extends its procedures to that date, or as close as is reasonable and practicable.\n\n**March 5, Year 2.** This ends the search in an ordinary audit. Here the auditor can be liable for statements misleading as of the effective date unless it made a reasonable investigation.\n\n**April 10, Year 2.** This is the filing date. Events before effectiveness can still make the filing misleading.\n\n**May 20, Year 2.** This is the answer. The auditor also reads the prospectus and pertinent parts of the registration statement and obtains officers' written representations.\n\n**June 3, Year 2.** This is when the offering closed. The duty is tied to the effective date.",
       "followups": [
         "What procedures does the auditor perform near May 20?",
         "What if an event requiring adjustment turns up in May?",
         "What does a predecessor auditor do in a filing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00825.mcq-concept.v1",
+      "id": "MCQ-AUD-00825.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the one important exception to the rule that the auditor's search for subsequent events ends on the report date.\n\nIn an ordinary audit, the report date marks the end of the auditor's responsibility to search. After it, the auditor performs no further procedures and responds only to facts that come to its attention. A registration statement filed under the Securities Act of 1933, such as a Form S-1 for an initial public offering, changes that. The registration statement speaks as of its **effective date**, and the auditor can be liable for misleading statements as of that date unless it made a \"reasonable investigation.\" So the auditor extends its subsequent events procedures to the effective date, or as close to it as is reasonable and practicable. This work is sometimes called an S-1 review.\n\nAt or near the effective date, the auditor performs the usual procedures and also:\n\n- reads the entire prospectus and other pertinent portions of the registration statement; and\n- inquires of, and obtains written representations from, officers responsible for financial and accounting matters about events that have a material effect on the audited statements or should be disclosed.\n\nPolar's timeline has four dates:\n\n| Date | Event | Ends the search? |\n|---|---|---|\n| March 5 | Report date | Only in an ordinary audit |\n| April 10 | Filing | No |\n| May 20 | Effective date | Yes, for the registration statement |\n| June 3 | Offering closes | No |\n\nSo the auditor extends its procedures through May 20, Year 2.",
+      "text": "In an ordinary audit, the report date ends the duty to search. A registration statement under the Securities Act of 1933, such as a Form S-1, changes that. It speaks as of its **effective date**, and the auditor can be liable for statements misleading as of then unless it made a \"reasonable investigation.\"\n\nSo the auditor extends its subsequent events procedures to the effective date, or as close as is reasonable and practicable. It also reads the prospectus and pertinent parts of the filing and obtains written representations from officers responsible for financial and accounting matters.\n\nPolar's effective date is May 20, so the April 10 filing and June 3 closing do not set the end.",
       "followups": [
         "Why can the auditor be liable as of the effective date?",
         "What if the effective date were delayed to July?",
         "Which standards govern this work for issuers and nonissuers?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00825.mcq-explain-choices": 1,
-    "MCQ-AUD-00825.mcq-concept": 1,
+    "MCQ-AUD-00825.mcq-explain-choices": 2,
+    "MCQ-AUD-00825.mcq-concept": 2,
     "MCQ-AUD-00825.mcq-remember": 1
   }
 }

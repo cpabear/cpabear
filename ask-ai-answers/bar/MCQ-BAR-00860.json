@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00860.mcq-concept.v1",
+      "id": "MCQ-BAR-00860.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how modified accrual recognizes expenditures for long-term obligations.\n\nOrdinary costs are expenditures when the fund liability is incurred. Long-term obligations are different: a governmental fund reports them only as they come due for payment from current resources, because only then do they draw on this year's spendable resources. Everything not yet due stays in the government-wide statements.\n\n| Item | Governmental fund expenditure | Government-wide |\n|---|---|---|\n| Pensions | Amount paid or due to the plan: $800,000 | Pension expense: $1,100,000 |\n| Claims and judgments | Matured amount: $150,000 | Expense and liability for the full $500,000 |\n| Interest on general long-term debt | When due: $0 for Year 2 | Accrued interest: $125,000 |\n\nTwo details decide this question. First, \"due\" means due, not paid: the $100,000 pension contribution due December 31 is a Year 2 expenditure and a fund liability even though the cash went out January 10, and so is the $150,000 of the judgment that was due December 15 and still unpaid. Second, interest has only a narrow exception: a government may recognize debt service due no more than a month after year-end if resources for it were already provided to the debt service fund. Interest due February 1 with nothing set aside fails both conditions.\n\nTotal Year 2 expenditures: $800,000 + $150,000 = $950,000. See [Expenditure Recognition](/bar/governmental-financial-statements/governmental-funds-financial-statements#expenditure-recognition).",
+      "text": "Ordinary costs are expenditures when the fund liability is incurred. Long-term obligations are expenditures only as they **come due**, paid or not. The rest stays in the government-wide statements.\n\n| Item | Governmental fund expenditure | Government-wide |\n|---|---|---|\n| Pensions | Amount paid or due to the plan: $800,000 | Pension expense: $1,100,000 |\n| Claims and judgments | Matured amount: $150,000 | Expense and liability for the full $500,000 |\n| Interest on general long-term debt | When due: $0 for Year 2 | Accrued interest: $125,000 |\n\nInterest has a narrow exception: if resources are already in the debt service fund for a payment due within a month after year-end, it may be recognized early. That is not so here. See [Expenditure Recognition](/bar/governmental-financial-statements/governmental-funds-financial-statements#expenditure-recognition).",
       "followups": [
         "What are matured compensated absences?",
         "Why is the pension expenditure lower than pension expense?",
         "When does the rest of the judgment become an expenditure?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00860.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00860.mcq-explain-choices": 1,
-    "MCQ-BAR-00860.mcq-concept": 1,
+    "MCQ-BAR-00860.mcq-concept": 2,
     "MCQ-BAR-00860.mcq-steps": 1
   }
 }

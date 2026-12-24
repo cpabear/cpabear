@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00407.mcq-steps.v1",
+      "id": "MCQ-FAR-00407.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Use the latest estimate.** Claims data at December 31, Year 1, shows 30% will claim: 20,000 × 30% = 6,000 rebates.\n2. **Subtract rebates paid.** 6,000 - 4,000 = 2,000 still to be paid.\n3. **Price them.** 2,000 × $15 = $30,000 refund liability.\n4. **Check through the accounts.** Original liability: 20,000 × 40% × $15 = $120,000. Less payments: 4,000 × $15 = $60,000. Less the decrease in estimate: $120,000 - $90,000 = $30,000. Ending: $120,000 - $60,000 - $30,000 = $30,000.\n\nThe answer is $30,000. The $30,000 decrease in the estimate increases Year 1 revenue, which ends at $1,000,000 - $90,000 = $910,000.\n\nOn the exam, when an estimate changes during the year, measure the liability with the newest estimate and use the old one only to find the adjustment.",
+      "text": "1. **Use the latest estimate.** 20,000 × 30% = 6,000 rebates.\n2. **Subtract those paid.** 6,000 - 4,000 = 2,000.\n3. **Price them.** 2,000 × $15 = **$30,000**.\n\nThe original 40% matters only for the revenue adjustment: the estimate fell from $120,000 to $90,000, which adds $30,000 to revenue.",
       "followups": [
         "What is Grizzly's net sales revenue for Year 1?",
         "What if claims data showed 45% will claim?",
         "How would the estimate change be recorded?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-FAR-00407.mcq-explain-choices": 1,
     "MCQ-FAR-00407.mcq-concept": 1,
-    "MCQ-FAR-00407.mcq-steps": 1
+    "MCQ-FAR-00407.mcq-steps": 2
   }
 }

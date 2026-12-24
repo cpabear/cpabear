@@ -3,33 +3,33 @@
   "hash": "d33094413bd7",
   "answers": [
     {
-      "id": "MCQ-REG-00037.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00037.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that the board may discipline Derek, because discipline by another authority is a ground. The board licensed Derek under state law, and its grounds for discipline include both discipline by another authority, such as the IRS, and dishonesty or fraud in performing professional services.\n\n**The board may discipline him, because discipline by another authority is a ground.** This is the answer. OPR's disbarment is discipline by another authority, and the misappropriation behind it is dishonesty in performing professional services, so the board has two grounds. After notice and a hearing, it may impose its own sanction, up to revocation of his license.\n\n**The board may not act, because the IRS has already sanctioned Derek for the same conduct.** This treats one regulator's sanction as the end of the matter. Each regulator acts on its own authority over what it controls: the IRS decided whether Derek may practice before the IRS, and the board decides whether he keeps his State X license. Far from barring the board, the IRS sanction is itself a ground for board discipline.\n\n**The board may not act, because federal tax practice is regulated only by the IRS.** The IRS decides who may practice before it, but the board licenses Derek and may discipline him for misconduct in any professional work, tax practice included.\n\n**The board may act only after the AICPA expels Derek from membership.** AICPA membership has nothing to do with the board's authority. The board reaches every licensee, member or not, and needs no action by the AICPA before it moves.",
+      "text": "The answer is that the board may discipline Derek, because discipline by another authority is a ground. The board licensed him, and its grounds include sanctions by other authorities, such as the IRS.\n\n**The board may discipline him, because discipline by another authority is a ground.** This is the answer. Misappropriating a client's money is a second ground: dishonesty in performing professional services.\n\n**The board may not act, because the IRS has already sanctioned Derek for the same conduct.** Each regulator acts on its own authority. The IRS controls practice before the IRS, and the board controls the license.\n\n**The board may not act, because federal tax practice is regulated only by the IRS.** The board may discipline a licensee for misconduct in any professional work, including tax practice.\n\n**The board may act only after the AICPA expels Derek from membership.** The board's authority does not depend on AICPA membership.",
       "followups": [
         "What sanctions could the State X board impose on Derek?",
         "What other conduct can lead to board discipline?",
         "Does a felony conviction also give the board grounds?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00037.mcq-concept.v1",
+      "id": "MCQ-REG-00037.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the grounds on which a state board may discipline a licensee, and how board discipline fits with discipline by other regulators.\n\nIn plain English, a CPA answers to several regulators at once, and each acts on its own authority. A sanction from one does not shield the CPA from another; it gives the others a reason to act.\n\nA board may discipline a CPA for conduct that includes:\n\n- Fraud or deceit in obtaining a license\n- Dishonesty, fraud, or gross negligence in performing professional services\n- Violating the state accountancy law or the board's rules\n- Failing to follow professional standards, such as auditing or accounting standards\n- Conviction of a felony, or of a crime involving dishonesty or fraud\n- Discipline by another authority, such as another state board, the SEC, the PCAOB, or the IRS\n\nApplied to Derek, two grounds fit. OPR's disbarment is discipline by another authority, and misappropriating a client's tax payment is dishonesty in performing professional services. The board is not limited to misconduct under State X law: it licenses Derek and may discipline him for misconduct in any professional work, including federal tax practice. It needs no action by the AICPA, since its authority does not depend on membership.\n\nSo the board may discipline him, because discipline by another authority is a ground, and after notice and a hearing it may impose its own sanction, up to revocation. See [Grounds for Discipline](/reg/ethics-and-federal-tax-procedures/licensing-and-disciplinary-systems#grounds-for-discipline).",
+      "text": "A CPA answers to several regulators, and each acts on its own authority. A sanction from one does not protect the CPA from another.\n\nA state board may discipline a CPA for conduct that includes:\n\n- Fraud or deceit in obtaining a license\n- Dishonesty, fraud, or gross negligence in performing professional services\n- Violating the state accountancy law or the board's rules\n- Failing to follow professional standards, such as auditing or accounting standards\n- Conviction of a felony, or of a crime involving dishonesty or fraud\n- Discipline by another authority, such as another state board, the SEC, the PCAOB, or the IRS\n\nTwo of these fit Derek: discipline by the IRS and dishonesty in professional services. After notice and a hearing, the board may impose its own sanction. See [Grounds for Discipline](/reg/ethics-and-federal-tax-procedures/licensing-and-disciplinary-systems#grounds-for-discipline).",
       "followups": [
         "How does the board's disciplinary process work?",
         "Can a board discipline a CPA for conduct outside work?",
         "Who can file a complaint with a state board?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-REG-00037.mcq-explain-choices": 1,
-    "MCQ-REG-00037.mcq-concept": 1,
+    "MCQ-REG-00037.mcq-explain-choices": 2,
+    "MCQ-REG-00037.mcq-concept": 2,
     "MCQ-REG-00037.mcq-remember": 1
   }
 }

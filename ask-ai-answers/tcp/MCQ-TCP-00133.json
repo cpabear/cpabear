@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00133.mcq-concept.v1",
+      "id": "MCQ-TCP-00133.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what happens to suspended losses when a passive activity becomes nonpassive, a \"former passive activity.\"\n\nIn plain English, starting to work in a business changes how its future income and losses are treated. It does not wash the old suspended losses clean. They stay passive losses, with one break: they can offset the activity's own income, even though that income is now nonpassive.\n\nThe rule in §469(f): a suspended loss from a former passive activity can offset that activity's income for the current year. Any loss left keeps its passive character: it offsets passive income from other activities, and the rest stays suspended until the activity produces more income or is sold in a fully taxable disposition. It cannot offset wages, portfolio income, or other nonpassive income.\n\n| Ellis, 2026 | Suspended loss used | Left |\n|---|---:|---:|\n| Start of year | | $36,000 |\n| Against Sun Bear Sporting's own income | $20,000 | 16,000 |\n| Against other passive income | 8,000 | 8,000 |\n| Against wages | 0 | 8,000 |\n\nEllis deducts $28,000. The 700 hours make the business nonpassive for 2026, which is why its $20,000 of income is nonpassive, but the old losses reach Ellis's wages only through more income from Sun Bear Sporting or a sale. See [When an Activity Stops Being Passive](/tcp/passive-activity-and-at-risk-loss-limitations/#when-an-activity-stops-being-passive).",
+      "text": "Starting to work in a business does not wash away its old suspended losses. They stay passive, with one break.\n\nUnder §469(f), a suspended loss from a former passive activity first offsets that activity's income for the year, even though that income is now nonpassive. Any loss left offsets passive income from other activities. The rest stays suspended until there is more passive income or income from this business, or a fully taxable disposition. It cannot offset wages or portfolio income.\n\nSo Ellis uses $20,000 against the business's own income and $8,000 against the partnership. The last $8,000 cannot reach wages. See [When an Activity Stops Being Passive](/tcp/passive-activity-and-at-risk-loss-limitations/#when-an-activity-stops-being-passive).",
       "followups": [
         "Which test makes Sun Bear Sporting nonpassive in 2026?",
         "Would selling the interest release the last $8,000?",
         "What if Ellis had no other passive income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00133.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00133.mcq-explain-choices": 1,
-    "MCQ-TCP-00133.mcq-concept": 1,
+    "MCQ-TCP-00133.mcq-concept": 2,
     "MCQ-TCP-00133.mcq-steps": 1
   }
 }

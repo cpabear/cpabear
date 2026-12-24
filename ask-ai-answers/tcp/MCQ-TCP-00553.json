@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00553.mcq-concept.v1",
+      "id": "MCQ-TCP-00553.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the annualized income installment method, which lets a corporation whose income comes late in the year pay less early on.\n\nIn plain English, regular installments assume income arrives evenly. A corporation that earns most of its income later can instead pay based on what it has actually earned so far, projected to a full year. Each installment brings the total paid up to a set share of the tax on that projection.\n\nThe rules, with the standard periods:\n\n| Installment | Income period | Annualize by | Cumulative share of annualized tax |\n|---|---|---|---|\n| 1st | First 3 months | × 12/3 | 25% |\n| 2nd | First 3 months | × 12/3 | 50% |\n| 3rd | First 6 months | × 12/6 | 75% |\n| 4th | First 9 months | × 12/9 | 100% |\n\nEach installment is the lesser of the annualized amount or the regular 25% installment.\n\nFor Panda's third installment: $250,000 × 12/6 = $500,000 of annualized income; tax of 21% × $500,000 = $105,000; 75% × $105,000 = $78,750 due by September 15; less the $42,000 already paid, $36,750. The regular installment is 25% × $240,000 = $60,000, since Panda is not large and last year's tax is the lower one. $36,750 is smaller, so it is the answer. See [Annualized Income Installment Method](/tcp/entity-tax-planning/tax-planning-for-c-corporations#annualized-income-installment-method).",
+      "text": "The annualized income installment method lets a corporation whose income comes late pay based on income earned so far. With the standard periods:\n\n| Installment | Income period | Annualize by | Cumulative share of annualized tax |\n|---|---|---|---|\n| 1st | First 3 months | × 12/3 | 25% |\n| 2nd | First 3 months | × 12/3 | 50% |\n| 3rd | First 6 months | × 12/6 | 75% |\n| 4th | First 9 months | × 12/9 | 100% |\n\nEach installment brings the total paid up to that share of the annualized tax, and is the lesser of this or the regular 25% installment.\n\nFor Panda's third, annualize 6 months' income, take 75% of the tax, and subtract the $42,000 paid. The result is below the regular $60,000. See [Annualized Income Installment Method](/tcp/entity-tax-planning/tax-planning-for-c-corporations#annualized-income-installment-method).",
       "followups": [
         "Can a corporation choose periods other than the standard ones?",
         "What happens once annualized amounts exceed the regular installment?",
         "How were Panda's first two installments computed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00553.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00553.mcq-explain-choices": 1,
-    "MCQ-TCP-00553.mcq-concept": 1,
+    "MCQ-TCP-00553.mcq-concept": 2,
     "MCQ-TCP-00553.mcq-steps": 1
   }
 }

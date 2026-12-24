@@ -3,16 +3,16 @@
   "hash": "861d48ebbce5",
   "answers": [
     {
-      "id": "MCQ-FAR-01294.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-01294.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $16,200. The tax owed for a year is current tax expense, the tax on taxable income, and estimated payments above it are a receivable. Deferred taxes do not change what is owed.\n\n**$0.** This compares the $75,000 of payments with total income tax expense of $79,800: current tax of $58,800 plus $21,000 of deferred tax on the depreciation difference. On that basis Panda would seem to owe $4,800 more. But the deferred part is not payable this year; only the $58,800 of current tax is.\n\n**$12,000.** This taxes the municipal bond interest, computing taxable income as $400,000 - $100,000 = $300,000 and tax of $63,000. The interest is never taxable, so it comes out of taxable income too.\n\n**$16,200.** This is the answer. Taxable income is $400,000 - $20,000 - $100,000 = $280,000, current tax is $280,000 × 21% = $58,800, and the payments exceed it by $75,000 - $58,800 = $16,200.\n\n**$58,800.** This is current tax expense for the year, not the receivable. The receivable is the excess of the estimated payments over it.\n\n| Amount | Computation |\n|---|---|\n| Current tax expense | $280,000 × 21% = $58,800 |\n| Deferred tax expense | $100,000 × 21% = $21,000 |\n| Total income tax expense | $58,800 + $21,000 = $79,800 |\n| Income tax receivable | $75,000 - $58,800 = $16,200 |",
+      "text": "The answer is $16,200. Only current tax is owed for the year, so estimated payments above it are a receivable.\n\n**$0.** This compares payments with total tax expense, including deferred tax, $79,800. The deferred part is not payable this year.\n\n**$12,000.** This taxes the municipal interest too, using taxable income of $400,000 - $100,000 = $300,000. That interest is never taxable.\n\n**$16,200.** This is the answer. Taxable income is $400,000 - $20,000 - $100,000 = $280,000, so current tax is $280,000 × 21% = $58,800. Then $75,000 - $58,800 = $16,200.\n\n**$58,800.** This is current tax expense for the year, not the overpayment.",
       "followups": [
         "What journal entry records Panda's Year 1 income taxes?",
         "What if Panda had paid only $50,000?",
         "How would a warranty accrual change taxable income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-01294.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01294.mcq-explain-choices": 1,
+    "MCQ-FAR-01294.mcq-explain-choices": 2,
     "MCQ-FAR-01294.mcq-concept": 1,
     "MCQ-FAR-01294.mcq-steps": 1
   }

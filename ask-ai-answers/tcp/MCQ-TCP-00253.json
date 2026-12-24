@@ -3,28 +3,28 @@
   "hash": "a9c215d42821",
   "answers": [
     {
-      "id": "MCQ-TCP-00253.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00253.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $0. The 80% purchase is an ownership change, so Polar's pre-change NOL would normally be limited to $3,000,000 × 3.5% = $105,000 a year. But the new owners shut down the old business and stopped using its assets within 2 years of the change, and when that happens the §382 limitation drops to zero.\n\n**$0.** This is the answer. Section 382 lets pre-change NOLs survive an ownership change only if the business that produced them carries on. Closing the historic business in March 2027, and no longer using its assets, fails the 2-year test, so none of the $1,200,000 NOL can be deducted.\n\n**$105,000.** This is the annual §382 limitation, the stock's value just before the change times the long-term tax-exempt rate: $3,000,000 × 3.5%. It would be the answer if Polar continued its old business, or used a significant part of its assets, for 2 years after the change.\n\n**$320,000.** This applies only the 80% limit: 80% × $400,000. The 80% limit applies to every post-2017 NOL, but after an ownership change §382 also caps the use of pre-change NOLs, and here that cap is zero.\n\n**$400,000.** This applies no limit at all, letting the NOL wipe out all of 2027's income. Even without an ownership change, a post-2017 NOL cannot offset more than 80% of taxable income, and §382 limits it further here.\n\nPolar pays tax on all $400,000 of its 2027 income: 21% × $400,000 = $84,000.",
+      "text": "The answer is $0. The purchase is an ownership change, and Polar's old business ended within 2 years of it. That makes the §382 limit on the old NOL zero.\n\n**$0.** This is the answer. Pre-change NOLs can be used after an ownership change only if the business continues, or a significant part of its assets is still used, for 2 years. Polar fails that in March 2027.\n\n**$105,000.** This is the normal yearly §382 limit: the stock's value of $3,000,000 × the 3.5% tax-exempt rate. It would apply if Polar had kept the business going.\n\n**$320,000.** This applies only the 80% limit: 80% × $400,000. After an ownership change, §382 also limits old NOLs, and here that limit is zero.\n\n**$400,000.** This applies no limit at all. A post-2017 NOL can never offset more than 80% of taxable income, and §382 cuts it further.",
       "followups": [
         "What if Polar had kept the old business running?",
         "What counts as an ownership change under §382?",
         "Does unused §382 limitation carry forward?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00253.mcq-concept.v1",
+      "id": "MCQ-TCP-00253.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question combines the 80% NOL limit with §382, the rule that stops a buyer from purchasing a loss corporation just to use its losses.\n\nEvery post-2017 NOL deduction is capped at 80% of taxable income before the NOL. Section 382 adds a second cap after an **ownership change**, an increase of more than 50 percentage points in the stock owned by 5% shareholders over a 3-year testing period. After the change, pre-change NOLs can be used each year only up to:\n\n$$\\S 382 \\text{ limitation} = \\text{Value of the loss corporation's stock just before the change} \\times \\text{Long-term tax-exempt rate}$$\n\nThe limitation assumes the loss business continues, so the NOL is used at roughly the rate the old business could have earned. If the new owners do not continue the old business, or use a significant part of its assets, for 2 years after the change, the limitation drops to zero.\n\n| Limit | Amount for 2027 |\n|---|---:|\n| 80% of taxable income | $320,000 |\n| §382 limitation if the business continues | $105,000 |\n| §382 limitation with the business discontinued | $0 |\n\nThe deduction is the smallest that applies, so Polar deducts nothing. See [Section 382: NOLs After an Ownership Change](/tcp/entity-tax-compliance/c-corporations#section-382-nols-after-an-ownership-change).",
+      "text": "A post-2017 NOL deduction is capped at 80% of taxable income before the NOL. Section 382 adds a second cap, so that buyers cannot purchase a company just for its losses. It applies after an **ownership change**: 5% shareholders' ownership rises more than 50 percentage points within a 3-year testing period.\n\n$$\\S 382 \\text{ limitation} = \\text{Value of the loss corporation's stock just before the change} \\times \\text{Long-term tax-exempt rate}$$\n\nIf the new owners do not continue the old business, or use a significant part of its assets, for 2 years, this limit is zero. Polar dropped both, so it deducts nothing. See [Section 382: NOLs After an Ownership Change](/tcp/entity-tax-compliance/c-corporations#section-382-nols-after-an-ownership-change).",
       "followups": [
         "Does a 50% purchase cause an ownership change?",
         "How long is the §382 testing period?",
         "How does §382 interact with the 80% limit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00253.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00253.mcq-explain-choices": 1,
-    "MCQ-TCP-00253.mcq-concept": 1,
+    "MCQ-TCP-00253.mcq-explain-choices": 2,
+    "MCQ-TCP-00253.mcq-concept": 2,
     "MCQ-TCP-00253.mcq-steps": 1
   }
 }

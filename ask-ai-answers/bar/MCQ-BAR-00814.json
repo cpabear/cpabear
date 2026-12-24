@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00814.mcq-concept.v1",
+      "id": "MCQ-BAR-00814.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the statement of changes in net assets available for benefits, and keeping a defined benefit plan's two balances apart.\n\nThe idea: a defined benefit plan tracks two balances, and each has its own reconciliation.\n\n| Balance | What changes it |\n|---|---|\n| Net assets available for benefits | Additions (investment income, including net appreciation, and contributions) and deductions (benefits paid and administrative expenses) |\n| Accumulated plan benefits | Benefits accumulated, interest, plan amendments, changes in actuarial assumptions, and benefits paid |\n\nThe rule for the first balance: ending net assets = beginning net assets + additions - deductions. Additions are on the accrual basis, and net appreciation includes realized and unrealized gains. Benefits accumulated during the year change only the second balance. The two balances meet only when they are compared to show the funded status.\n\n| Kodiak Corp. Pension Plan, Year 2 | Amount |\n|---|---:|\n| Net assets available for benefits, January 1 | $30,000,000 |\n| Additions ($1,200,000 + $2,000,000 + $2,500,000) | 5,700,000 |\n| Deductions ($3,800,000 + $300,000) | (4,100,000) |\n| Net assets available for benefits, December 31 | $31,600,000 |\n\nThe full $2,000,000 of net appreciation counts, including the $1,400,000 unrealized, and the full $2,500,000 of employer contributions counts, including the $400,000 receivable. The $1,700,000 of benefits accumulated goes to the statement of changes in accumulated plan benefits. See [Statement of Changes in Net Assets Available for Benefits](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#statement-of-changes-in-net-assets-available-for-benefits).",
+      "text": "A defined benefit plan tracks two balances, each with its own reconciliation:\n\n- **Net assets:** beginning balance plus additions (investment income, including realized and unrealized appreciation, and contributions on the accrual basis) less deductions (benefits paid and expenses).\n- **Accumulated plan benefits:** changed by benefits accumulated, interest, amendments, assumption changes, and benefits paid.\n\nBenefits accumulated affects only the obligation. So Kodiak's full appreciation and contributions count, and the $1,700,000 does not.\n\nSee [Statement of Changes in Net Assets Available for Benefits](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#statement-of-changes-in-net-assets-available-for-benefits).",
       "followups": [
         "What items appear in the changes in accumulated plan benefits?",
         "How is the funded status found from these statements?",
         "Are participant contributions additions too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00814.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00814.mcq-explain-choices": 1,
-    "MCQ-BAR-00814.mcq-concept": 1,
+    "MCQ-BAR-00814.mcq-concept": 2,
     "MCQ-BAR-00814.mcq-steps": 1
   }
 }

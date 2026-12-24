@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00528.mcq-concept.v1",
+      "id": "MCQ-BAR-00528.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests nonrefundable upfront fees and how a renewal option stretches their recognition period.\n\nThe idea: a setup fee feels like income the moment it is paid, since the customer cannot get it back. But revenue follows what the customer receives, and setting up an account gives the customer nothing on its own. The fee is really an advance payment for the service that follows.\n\nThe rule: if the activity the fee covers transfers no good or service to the customer, the fee is an advance payment for the future goods or services in the contract and is recognized as those are provided. If the customer can renew without paying the fee again and that option is a material right, the fee also pays in part for the renewals, so it is recognized over the period the customer is expected to keep buying. If the activity did transfer a distinct good or service, it would be a separate performance obligation instead.\n\n| Facts about the fee | Recognition period |\n|---|---|\n| Setup transfers nothing; no material right to renew | The contract term |\n| Setup transfers nothing; renewal option is a material right | The period the customer is expected to keep buying |\n| Setup transfers a distinct good or service | A separate performance obligation |\n\nGrizzly's fee falls in the middle row: 36 months, $1,000 a month. Year 1 covers six months of service, July through December: 6 × $4,000 + 6 × $1,000 = $30,000. See [Nonrefundable Upfront Fees](/bar/technical-accounting-assets-and-revenue/revenue-recognition#nonrefundable-upfront-fees).",
+      "text": "A nonrefundable setup fee for activity that transfers nothing to the customer is an advance payment for the future services. It is recognized as they are provided.\n\nIf the customer can renew without paying again and that option is a material right, the fee also covers the renewals. It is then spread over the period the customer is expected to keep buying. If setup transferred a distinct good or service, it would be a separate performance obligation.\n\nSo Grizzly spreads $36,000 over 36 months, $1,000 a month.\n\nSee [Nonrefundable Upfront Fees](/bar/technical-accounting-assets-and-revenue/revenue-recognition#nonrefundable-upfront-fees).",
       "followups": [
         "Why doesn't nonrefundable mean recognized at once?",
         "What if Kodiak were expected to renew only once?",
         "How is the fee shown on the balance sheet?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00528.mcq-steps.v1",
+      "id": "MCQ-BAR-00528.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Classify the setup fee.** Setting up the account transfers no service, so the $36,000 is an advance payment for the payroll service, not revenue at signing.\n2. **Find the recognition period.** Renewal without a new setup fee is a material right, and Kodiak is expected to renew twice: 3 years, or 36 months.\n3. **Monthly share of the fee.** $36,000 ÷ 36 = $1,000.\n4. **Count the Year 1 months.** July 1 to December 31: 6 months.\n5. **Monthly fees earned.** 6 × $4,000 = $24,000.\n6. **Setup fee earned.** 6 × $1,000 = $6,000.\n7. **Add.** $24,000 + $6,000 = $30,000.\n\nThe answer is $30,000.\n\nOn the exam, \"renew without paying the fee again\" plus \"material right\" means the fee runs over the expected customer period, not the initial term. Without the material right, it would run over the one-year contract.",
+      "text": "1. **Classify the fee.** An advance payment, not revenue at signing.\n2. **Period.** Material right and two expected renewals: 36 months.\n3. **Monthly share.** $36,000 ÷ 36 = $1,000.\n4. **Year 1 months.** July to December: 6.\n5. **Add.** 6 × $4,000 + 6 × $1,000 = **$30,000**.",
       "followups": [
         "What would Year 1 revenue be with no renewal option?",
         "What entry records the $36,000 at signing?",
         "What if Kodiak were expected to renew five times?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00528.mcq-explain-choices": 1,
-    "MCQ-BAR-00528.mcq-concept": 1,
-    "MCQ-BAR-00528.mcq-steps": 1
+    "MCQ-BAR-00528.mcq-concept": 2,
+    "MCQ-BAR-00528.mcq-steps": 2
   }
 }

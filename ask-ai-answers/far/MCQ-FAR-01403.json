@@ -3,33 +3,33 @@
   "hash": "3832bc0ab039",
   "answers": [
     {
-      "id": "MCQ-FAR-01403.mcq-explain-choices.v1",
+      "id": "MCQ-FAR-01403.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is debt service fund; reported as a liability. When a government is obligated in some manner for special assessment debt, it services the debt through a debt service fund and reports the bonds as general long-term debt.\n\n**Capital projects fund; reported as a liability.** The liability half is right, but the fund is wrong. The capital projects fund reports the construction phase, installing the streetlights. Collecting the assessments and paying the bondholders is the debt service phase, which goes in a different fund.\n\n**Custodial fund; disclosed only in the notes.** This is the treatment when the government is not obligated in any manner for the debt, for example because the law bars it from paying the bonds. Then it only collects the assessments and passes them on as an agent. Bear City must pay any shortfall from its General Fund, so it is obligated.\n\n**Debt service fund; disclosed only in the notes.** The fund is right, but the notes-only treatment goes with the custodial fund case. A government obligated in some manner reports the bonds as a liability in the government-wide statements.\n\n**Debt service fund; reported as a liability.** This is the answer. The duty to cover delinquent assessments is an obligation in some manner, a test read broadly, so the debt service runs through a debt service fund and governmental activities report the bonds as a liability.\n\n| Government's obligation | Debt service reported in | Bonds government-wide |\n|---|---|---|\n| Obligated in some manner | Debt service fund | Liability |\n| Not obligated in any manner | Custodial fund | Notes only |",
+      "text": "The answer is debt service fund; reported as a liability. A government obligated in some manner for special assessment debt services it through a debt service fund and reports the bonds as general long-term debt.\n\n**Capital projects fund; reported as a liability.** That fund reports installing the lights, not paying the bondholders.\n\n**Custodial fund; disclosed only in the notes.** This applies only if the city has no obligation at all. It must cover shortfalls.\n\n**Debt service fund; disclosed only in the notes.** Notes-only reporting goes with a custodial fund, not with an obligation.\n\n**Debt service fund; reported as a liability.** This is the answer. Covering unpaid assessments is an obligation in some manner.",
       "followups": [
         "Which fund reports the streetlight construction?",
         "What counts as being obligated in some manner?",
         "Why does the custodial fund case leave the debt off?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-01403.mcq-concept.v1",
+      "id": "MCQ-FAR-01403.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests how special assessment debt is reported.\n\nIn plain English, a special assessment project charges the cost of a neighborhood improvement, such as streetlights, to the property owners who benefit. The government usually borrows to build it and uses the owners' assessments to repay the bonds. Whether the debt is the government's own depends on whether it has promised the bondholders anything.\n\nThe rule: the construction is reported like any other capital improvement, usually in a capital projects fund. For the debt service, if the government is obligated in some manner for the debt, the debt service is reported in a debt service fund and the bonds are a liability in the government-wide statements. If it is not obligated in any manner, a custodial fund reports the debt service and the bonds are only disclosed in the notes. \"Obligated in some manner\" is read broadly: almost any promise to step in if the assessments fall short counts.\n\nApplied to Bear City: the city must pay bondholders any shortfall from its General Fund when an owner fails to pay. That is an obligation in some manner. So Bear City reports the debt service in a debt service fund and the bonds as a liability of governmental activities.\n\nThe chapter's table is in [Special Assessment Projects](/far/specialized-reporting/governmental-accounting#special-assessment-projects).",
+      "text": "A special assessment charges a neighborhood improvement to the owners who benefit. Construction is usually reported in a capital projects fund. Debt service depends on the government's obligation for the bonds:\n\n- **Obligated in some manner:** a debt service fund, and the bonds are a liability government-wide.\n- **Not obligated in any manner:** a custodial fund, and the bonds are only disclosed in the notes.\n\n\"Obligated in some manner\" is read broadly. Any promise to cover shortfalls counts, as Bear City's does. See [Special Assessment Projects](/far/specialized-reporting/governmental-accounting#special-assessment-projects).",
       "followups": [
         "What if state law barred the city from paying the bonds?",
         "Where is the $600,000 construction cost reported?",
         "Is most special assessment debt reported as a liability?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-FAR-01403.mcq-explain-choices": 1,
-    "MCQ-FAR-01403.mcq-concept": 1,
+    "MCQ-FAR-01403.mcq-explain-choices": 2,
+    "MCQ-FAR-01403.mcq-concept": 2,
     "MCQ-FAR-01403.mcq-remember": 1
   }
 }

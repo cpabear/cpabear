@@ -15,33 +15,33 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00683.mcq-concept.v2",
+      "id": "MCQ-TCP-00683.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests the §1231 lookback rule.\n\nIn plain English, §1231 gives the taxpayer ordinary losses and capital gains, and without a limit a taxpayer could time sales to get both: loss assets sold one year for ordinary deductions, gain assets the next for capital gains. The lookback rule takes back the benefit. A current net §1231 gain is treated as ordinary income until it has \"paid back\" the ordinary §1231 losses of recent years.\n\nThe rule: a net §1231 gain is **ordinary income** to the extent of **nonrecaptured net §1231 losses** from the **prior 5 years**, meaning losses deducted as ordinary in those years that have not already been recaptured by a later gain.\n\nPolar's history, tracked as a running balance:\n\n| Year | Net §1231 result | Nonrecaptured losses after the year |\n|---|---:|---:|\n| 2022 | ($30,000) | $30,000 |\n| 2023 | 0 | 30,000 |\n| 2024 | 12,000 (all ordinary under the lookback) | 18,000 |\n| 2025 | (7,000) | 25,000 |\n| 2026 | 0 | 25,000 |\n\nIn 2027, the first $25,000 of the $45,000 net gain is ordinary income, and the other $20,000 is long-term capital gain. That is why the answer is $25,000. See [The §1231 Lookback Rule](/tcp/property-transactions/gains-and-losses-on-asset-disposition#the-1231-lookback-rule).",
+      "text": "Without a limit, you could sell loss assets one year for ordinary deductions and gain assets the next for capital gains. The lookback rule takes back that benefit.\n\nA net §1231 gain is ordinary income to the extent of nonrecaptured net §1231 losses from the prior 5 years. Those are losses deducted as ordinary that a later gain has not already recaptured.\n\nFor 2027, the window is 2022 through 2026. Part of the 2022 loss was already used up by the 2024 gain, so only the rest, plus the 2025 loss, counts. See [The §1231 Lookback Rule](/tcp/property-transactions/gains-and-losses-on-asset-disposition#the-1231-lookback-rule).",
       "followups": [
         "Why did Congress add the lookback rule?",
         "Does a C corporation apply the lookback the same way?",
         "Which part of a building gain does lookback hit first?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-00683.mcq-steps.v2",
+      "id": "MCQ-TCP-00683.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Set the lookback window.** For 2027, the prior five years are 2022 through 2026.\n2. **Add up the net §1231 losses in the window.** 2022: $30,000. 2025: $7,000. Total: $30,000 + $7,000 = $37,000.\n3. **Subtract losses already recaptured.** The 2024 net gain of $12,000 was ordinary income under the lookback, which used up $12,000 of the 2022 loss. $37,000 - $12,000 = $25,000 nonrecaptured.\n4. **Apply the balance to the current gain.** $25,000 of the $45,000 net §1231 gain is ordinary income.\n5. **Treat the rest as capital.** $45,000 - $25,000 = $20,000 is long-term capital gain.\n\nAnswer: $25,000.\n\nA running balance is the safest way to work a lookback table: add each loss, subtract each gain that it recaptured, and read the balance just before the current year.",
+      "text": "1. **Set the window.** 2022 through 2026.\n2. **Add the net §1231 losses.** $30,000 + $7,000 = $37,000.\n3. **Subtract what was recaptured.** The 2024 gain of $12,000 was taxed as ordinary, so $37,000 - $12,000 = $25,000 remains.\n4. **Apply it to 2027.** $25,000 of the $45,000 gain is ordinary income.\n5. **Treat the rest as capital.** $45,000 - $25,000 = $20,000 is long-term capital gain.\n\nAnswer: **$25,000**.",
       "followups": [
         "What if 2027's net gain were only $20,000?",
         "What if 2024 had a $40,000 net gain?",
         "Do zero years affect the five-year window?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-TCP-00683.mcq-explain-choices": 2,
-    "MCQ-TCP-00683.mcq-concept": 2,
-    "MCQ-TCP-00683.mcq-steps": 2
+    "MCQ-TCP-00683.mcq-concept": 3,
+    "MCQ-TCP-00683.mcq-steps": 3
   }
 }

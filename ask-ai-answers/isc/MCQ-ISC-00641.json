@@ -3,33 +3,33 @@
   "hash": "33319409dd3b",
   "answers": [
     {
-      "id": "MCQ-ISC-00641.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00641.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is March 3, Year 2, the date of the service auditor's report. Written representations must reach right up to the end of the service auditor's work, so they are dated as of the report date.\n\n**December 31, Year 1, the end of the period.** The representations are about the period, but they have to speak as of the day the service auditor's work ends. Management also represents that it has disclosed events after the period, up to the report date, that could significantly affect its assertion. A letter dated December 31 could not cover January through early March.\n\n**February 10, Year 2, when management delivered its assertion.** Management reaffirms its assertion in the representations, which makes this date look natural. But a letter dated February 10 would leave the three weeks before the report date uncovered.\n\n**February 20, Year 2, when testing was completed.** The service auditor's inquiries about subsequent events continue until the report date, not only until testing ends. Representations dated February 20 would leave nearly two weeks, February 21 through March 3, uncovered.\n\n**March 3, Year 2, the date of the service auditor's report.** This is the answer. Dated as of the report date, the representations cover what management knows up to the day the service auditor's work ends, including deviations, system incidents, and events after the period.\n\nThe three earlier dates are real milestones in the engagement, but only the report date closes the window the representations have to cover.",
+      "text": "The answer is March 3, Year 2, the date of the service auditor's report. Representations are dated as of the report date so they cover everything up to the end of the work.\n\n**December 31, Year 1, the end of the period.** Management must also report significant events after the period, up to the report date. A letter dated December 31 could not.\n\n**February 10, Year 2, when management delivered its assertion.** This would leave the weeks before the report date uncovered.\n\n**February 20, Year 2, when testing was completed.** Inquiries about subsequent events continue to the report date, not just until testing ends.\n\n**March 3, Year 2, the date of the service auditor's report.** This is the answer. It covers everything management knows up to the day the work ends.",
       "followups": [
         "What if management refuses to sign the letter?",
         "Who else gives representations under the inclusive method?",
         "What counts as a subsequent event in a SOC examination?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00641.mcq-concept.v1",
+      "id": "MCQ-ISC-00641.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests why written representations are dated as of the service auditor's report date.\n\nThe idea: the representation letter is management's last word before the report goes out. It confirms that management has told the service auditor everything relevant, including what it has learned since the period ended. For that confirmation to be complete, it has to be given as of the day the service auditor's work ends.\n\nThe rule: the service auditor must obtain written representations from service organization management in every SOC 1® and SOC 2® engagement, usually in a representation letter, dated as of the date of the service auditor's report. Typical representations confirm that management:\n\n- reaffirms its assertion about the description and the controls;\n- accepts responsibility for the description, the assertion, and selecting the criteria;\n- has provided all relevant information and the access agreed to;\n- has disclosed known deviations, design deficiencies, instances of fraud or noncompliance, and, in SOC 2®, system incidents; and\n- has disclosed events after the period, up to the report date, that could significantly affect its assertion.\n\nApplied to Polar:\n\n| Date | Milestone | Reaches the report date? |\n|---|---|---|\n| December 31, Year 1 | Period ends | No |\n| February 10, Year 2 | Assertion delivered | No |\n| February 20, Year 2 | Testing finished | No |\n| March 3, Year 2 | Report dated | Yes |\n\nOnly March 3, Year 2, lets the last representation, about events after the period, run right up to the report. See [Management's Written Representations](/isc/soc-engagements/planning-and-performing-soc-engagements#managements-written-representations).",
+      "text": "The representation letter is management's last word before the report goes out. It must be dated as of the service auditor's report date.\n\nManagement typically confirms that it:\n\n- reaffirms its assertion about the description and the controls;\n- accepts responsibility for the description, the assertion, and selecting the criteria;\n- has provided all relevant information and the access agreed to;\n- has disclosed known deviations, design deficiencies, instances of fraud or noncompliance, and, in SOC 2®, system incidents; and\n- has disclosed events after the period, up to the report date, that could significantly affect its assertion.\n\nThe last item covers events up to the report date, so only the report date, here March 3, lets it reach that far. See [Management's Written Representations](/isc/soc-engagements/planning-and-performing-soc-engagements#managements-written-representations).",
       "followups": [
         "Is an oral representation ever acceptable?",
         "Which representations apply only in SOC 2® engagements?",
         "Does a Type 1 letter follow the same dating rule?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00641.mcq-explain-choices": 1,
-    "MCQ-ISC-00641.mcq-concept": 1,
+    "MCQ-ISC-00641.mcq-explain-choices": 2,
+    "MCQ-ISC-00641.mcq-concept": 2,
     "MCQ-ISC-00641.mcq-remember": 1
   }
 }

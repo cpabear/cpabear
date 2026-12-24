@@ -3,33 +3,33 @@
   "hash": "a78f5e7910a8",
   "answers": [
     {
-      "id": "MCQ-AUD-00242.mcq-explain-choices.v2",
+      "id": "MCQ-AUD-00242.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is at the maximum, so the RMM equals inherent risk. Control risk can be assessed below the maximum only if the auditor plans to test the operating effectiveness of the related controls, and Sloth Security's auditor has chosen not to.\n\n**At the maximum, so the RMM equals inherent risk.** This is the answer. The risk of material misstatement is inherent risk combined with control risk. With control risk at the maximum, the controls take nothing off, so the RMM for the payroll assertions is the moderate inherent risk, and the auditor designs its substantive procedures to respond to that level of risk.\n\n**Low, because the walkthrough showed sound design.** A walkthrough supports the auditor's evaluation of design and implementation: the controls are suitable and actually in place. It does not show that they operated effectively throughout the period. Good design is where reliance starts, but without tests of operating effectiveness the auditor has no basis for an assessment below the maximum.\n\n**At zero, since effective controls prevent all errors.** No assessment reaches zero. Even controls that are tested and found effective leave some control risk, because all controls have inherent limitations. And these controls have not been tested at all.\n\n**Jointly with inherent risk, in one combined assessment.** SAS 145 requires the auditor to assess control risk separately from inherent risk. Inherent risk is assessed before considering any related controls; control risk is its own assessment.\n\nThe efficiency reason in the stem is legitimate. An auditor may take a substantive approach when it is more efficient than testing controls, but the price of that choice is control risk at the maximum.",
+      "text": "The answer is at the maximum, so the RMM equals inherent risk. Control risk can be below the maximum only if the auditor plans to test whether the controls operate effectively.\n\n**At the maximum, so the RMM equals inherent risk.** This is the answer. No testing is planned, so the controls take nothing off the moderate inherent risk.\n\n**Low, because the walkthrough showed sound design.** A walkthrough shows that controls are well designed and in place. It does not show that they worked throughout the period.\n\n**At zero, since effective controls prevent all errors.** Control risk is never zero, because all controls have limitations. These were not even tested.\n\n**Jointly with inherent risk, in one combined assessment.** SAS 145 requires control risk to be assessed separately from inherent risk.",
       "followups": [
         "When must the auditor test controls even if inefficient?",
         "How does maximum control risk change detection risk?",
         "What exactly does a walkthrough provide evidence of?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00242.mcq-concept.v2",
+      "id": "MCQ-AUD-00242.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests what it takes to give a client credit for its controls.\n\nControl risk is the risk that a material misstatement will not be prevented, or detected and corrected, on a timely basis by the entity's internal control. SAS 145 requires the auditor to assess it separately from inherent risk. The key rule: control risk can be assessed below the maximum only if the auditor plans to test the operating effectiveness of the related controls. If it does not, control risk is at the maximum, and the risk of material misstatement (RMM) equals inherent risk.\n\nThe reason is the difference between a control that exists and a control that works:\n\n| What the auditor has evidence of | Control risk |\n|---|---|\n| Design and implementation only, as from a walkthrough | At the maximum |\n| Operating effectiveness, tested and found effective | Below the maximum, but never zero |\n\nA walkthrough shows that a control is suitably designed and in place. It does not show that the control operated consistently throughout the period, which is what reliance needs.\n\nThe audit risk model then follows: RMM = inherent risk × control risk, and the auditor sets detection risk by choosing the nature, timing, and extent of substantive procedures.\n\nFor Sloth Security, the auditor evaluated the payroll controls' design and implementation but chose a substantive approach because it is more efficient. No tests of operating effectiveness are planned, so control risk is at the maximum, and the RMM for the payroll assertions equals the moderate inherent risk. See [Control Risk](/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#control-risk).",
+      "text": "Control risk is the risk that internal control will not prevent, or detect and correct, a material misstatement on a timely basis. SAS 145 requires it to be assessed separately from inherent risk.\n\nIt can be below the maximum only if the auditor plans to test operating effectiveness. Otherwise it is at the maximum, and the risk of material misstatement (RMM) equals inherent risk.\n\nA walkthrough shows that a control is designed and in place, not that it worked all period. So Sloth's payroll control risk is at the maximum, even though its design is sound.\n\nSee [Control Risk](/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#control-risk).",
       "followups": [
         "Why can't tested controls bring control risk to zero?",
         "Is the RMM assessed at the assertion level here?",
         "What inherent risk factors might make payroll riskier?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00242.mcq-explain-choices": 2,
-    "MCQ-AUD-00242.mcq-concept": 2,
+    "MCQ-AUD-00242.mcq-explain-choices": 3,
+    "MCQ-AUD-00242.mcq-concept": 3,
     "MCQ-AUD-00242.mcq-remember": 2
   }
 }

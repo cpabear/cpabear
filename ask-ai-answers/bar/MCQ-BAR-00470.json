@@ -3,33 +3,33 @@
   "hash": "8013d6df5a93",
   "answers": [
     {
-      "id": "MCQ-BAR-00470.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00470.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to test the license for impairment now and reassess its life. A rise in the cost of renewal is an impairment indicator, and it also undercuts the reason the license was indefinite-lived.\n\n**Test the license for impairment now and reassess its life.** This is the answer. Indefinite-lived intangibles are tested at least annually and also between annual dates when events suggest they may be impaired; a rise in the cost of renewal is one of the asset-specific indicators. Separately, the useful life is reassessed every period, and renewals count toward an indefinite life only if they can be made at little cost without material changes. A substantial fee and new service conditions put both questions on the table.\n\n**Wait for the December test date, as the license is indefinite-lived.** Being indefinite-lived is what requires the annual test; it does not excuse an interim one. When events suggest impairment, Polar tests between annual dates.\n\n**Start amortizing the license now, with no impairment test first.** If the license's life is no longer indefinite, Polar must first test it for impairment as an indefinite-lived asset, fair value against carrying amount, and then amortize the new carrying amount prospectively over the remaining life.\n\n**Write the license off, since renewal no longer costs little.** A costlier renewal may shorten the license's life, but it does not make the license worthless. Any impairment loss is the excess of its carrying amount over its fair value.",
+      "text": "The answer is to test the license for impairment now and reassess its life. A higher renewal cost is an impairment indicator, and it undercuts the indefinite life.\n\n**Test the license for impairment now and reassess its life.** This is the answer. Impairment indicators require a test between annual dates. Renewals count toward an indefinite life only if they cost little and have no material changes.\n\n**Wait for the December test date, as the license is indefinite-lived.** The annual test does not excuse an interim one when events suggest impairment.\n\n**Start amortizing the license now, with no impairment test first.** If the life is now finite, test first, then amortize prospectively.\n\n**Write the license off, since renewal no longer costs little.** A costlier renewal does not make it worthless. Only carrying amount above fair value is lost.",
       "followups": [
         "What other events would require a test before December?",
         "What if the new fee were small and conditions unchanged?",
         "How is the license amortized if its life becomes finite?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00470.mcq-concept.v1",
+      "id": "MCQ-BAR-00470.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests two ongoing duties for an indefinite-lived intangible: watching for impairment indicators, and reassessing its useful life.\n\n**Impairment indicators.** An indefinite-lived intangible is tested at least annually, and also between annual dates when events or changes in circumstances suggest it may be impaired. For an intangible other than goodwill, the asset-specific indicators include an adverse legal or regulatory change, competitor actions that diminish its value, obsolescence, a rise in the cost of renewal, and a decision to stop using it. The regulator's new fee is a rise in the cost of renewal, so Polar cannot wait for December 31.\n\n**Useful life.** The license was indefinite-lived only because the regulator renewed it at little cost without material changes; renewals like that count toward the useful life. A substantial fee and new service conditions mean future renewals may no longer qualify, so Polar must reassess whether the life is still indefinite.\n\nIf the life is now finite, the order is fixed:\n\n1. Test the license for impairment as an indefinite-lived asset: carrying amount against fair value.\n2. Amortize the new carrying amount prospectively over the remaining useful life.\n\nSo Polar tests the license now and reassesses its life. An indicator does not prove impairment; it means Polar has to look harder. See [Impairment Indicators](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#impairment-indicators).",
+      "text": "An indefinite-lived intangible is tested at least annually, and between annual dates when events suggest impairment. Indicators include adverse legal or regulatory changes and higher renewal costs. An indicator does not prove impairment.\n\nIts life is also reassessed. Renewals count toward the life only if they cost little and bring no material changes. If the life is now finite, test for impairment first, then amortize the new carrying amount prospectively.\n\nHere the new fee triggers both, so Polar cannot wait until December 31. See [Impairment Indicators](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#impairment-indicators).",
       "followups": [
         "Can Polar use a qualitative assessment for this interim test?",
         "What if the test shows fair value above carrying amount?",
         "Does the new fee itself prove the license is impaired?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00470.mcq-explain-choices": 1,
-    "MCQ-BAR-00470.mcq-concept": 1,
+    "MCQ-BAR-00470.mcq-explain-choices": 2,
+    "MCQ-BAR-00470.mcq-concept": 2,
     "MCQ-BAR-00470.mcq-remember": 1
   }
 }

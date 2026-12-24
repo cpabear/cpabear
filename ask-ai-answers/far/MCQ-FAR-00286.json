@@ -15,33 +15,33 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00286.mcq-concept.v1",
+      "id": "MCQ-FAR-00286.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the fair value option applied to an investment that would otherwise use the equity method.\n\nAn investor with significant influence normally uses the equity method: it recognizes its share of the investee's income, and dividends reduce the investment. But an investor that qualifies for the equity method may instead elect the fair value option (ASC 825). The election is made instrument by instrument, generally when the investment is first recognized, and it cannot be reversed. Once it is made:\n\n- The investment is measured at fair value, and every change in fair value goes to net income.\n- The equity method is not applied, so the investor records no share of the investee's income.\n- Dividends are income, as for any investment measured at fair value.\n\n| Year 2 net income from Polar | Equity method | Fair value option |\n|---|---:|---:|\n| Share of Polar's income (30% × $200,000) | $60,000 | $0 |\n| Change in fair value ($640,000 - $600,000) | 0 | 40,000 |\n| Dividends (30% × $50,000) | 0 | 15,000 |\n| Total | $60,000 | $55,000 |\n\nUnder the equity method, the $15,000 of dividends would reduce the investment instead. Bear elected the fair value option when it bought the shares, so the right-hand column applies. See [Equity Method Investments](/far/assets/investments#equity-method-investments).",
+      "text": "An investor with significant influence may elect the **fair value option** instead of the equity method. The election is instrument by instrument, generally at initial recognition, and irrevocable. Then:\n\n- the investment is at fair value, with all changes in net income,\n- the investor records no share of the investee's income, and\n- dividends are income.\n\nSo Bear has $40,000 plus $15,000. See [Equity Method Investments](/far/assets/investments#equity-method-investments).",
       "followups": [
         "When must the fair value option be elected?",
         "What would the carrying amount be under the equity method?",
         "Can Bear elect fair value for only this investee?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-FAR-00286.mcq-steps.v1",
+      "id": "MCQ-FAR-00286.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Identify the method.** Bear has significant influence but elected the fair value option, so it uses fair value through net income, not the equity method.\n2. **Measure the change in fair value.** $640,000 - $600,000 = $40,000, a gain in net income.\n3. **Add dividends as income.** 30% × $50,000 = $15,000.\n4. **Leave out Polar's net income.** Under the fair value option, Bear records no share of it.\n5. **Add them.** $40,000 + $15,000 = $55,000.\n6. **Report the investment at fair value.** It is $640,000 on the December 31, Year 2, balance sheet; the dividends do not reduce it.\n\nBear reports $55,000 in Year 2 net income from Polar.\n\nOn the exam, check for a fair value option election before applying the equity method. Significant influence alone does not settle the method.",
+      "text": "1. **Note the election.** Bear uses fair value through net income, not the equity method.\n2. **Value change.** $640,000 - $600,000 = $40,000.\n3. **Dividend income.** 30% × $50,000 = $15,000.\n4. **Add.** $40,000 + $15,000 = **$55,000**.\n\nIgnore Polar's net income. The investment stays at $640,000.",
       "followups": [
         "What if fair value had fallen to $570,000?",
         "What entry records the $40,000 gain?",
         "How are dividends recorded under the fair value option?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-FAR-00286.mcq-explain-choices": 1,
-    "MCQ-FAR-00286.mcq-concept": 1,
-    "MCQ-FAR-00286.mcq-steps": 1
+    "MCQ-FAR-00286.mcq-concept": 2,
+    "MCQ-FAR-00286.mcq-steps": 2
   }
 }

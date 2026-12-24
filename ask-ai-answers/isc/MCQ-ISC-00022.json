@@ -3,33 +3,33 @@
   "hash": "7d869777af6f",
   "answers": [
     {
-      "id": "MCQ-ISC-00022.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00022.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is resource pooling. A provider that runs thousands of customers' virtual servers on the same physical machines, and moves capacity among them as demand changes, is serving many customers from a shared pool.\n\n**On-demand self-service.** This describes a different fact in the stem: Kodiak's staff setting up new servers through the provider's portal whenever they need them, without the provider's help. The question asks about the sharing of physical machines, not how servers are set up.\n\n**Measured service.** Measured service means use is metered so it can be monitored, controlled, reported, and billed. The stem says nothing about metering or billing, and sharing machines among customers is a different characteristic.\n\n**Resource pooling.** This is the answer. The provider serves many customers from a shared pool of resources and assigns and reassigns them as demand changes. Kodiak not knowing, or being able to choose, which physical machine runs its servers on a given day is part of the same picture: the machines belong to the pool, not to any one customer.\n\n**Rapid elasticity.** Rapid elasticity is capacity scaling out and back in quickly to match a customer's demand. The stem's capacity moving among customers can sound like elasticity, but it describes one pool shared among many customers, not Kodiak's own capacity growing and shrinking.\n\nThe portal fact is the distractor: it shows a real NIST characteristic, just not the one the question asks about.",
+      "text": "The answer is resource pooling. The provider serves many customers from a shared pool of machines and moves capacity among them as demand changes.\n\n**On-demand self-service.** This describes staff setting up servers through the portal without the provider's help, not the sharing of machines.\n\n**Measured service.** Measured service means use is metered and billed. Nothing here is about metering.\n\n**Resource pooling.** This is the answer. Capacity is assigned and reassigned across customers, so Kodiak cannot choose which physical machine runs its servers.\n\n**Rapid elasticity.** Elasticity is one customer's capacity scaling out and back with its own demand. This is one pool shared by many customers.",
       "followups": [
         "How is resource pooling different from rapid elasticity?",
         "What would measured service look like for Kodiak?",
         "Which deployment model is shared by unrelated customers?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00022.mcq-concept.v1",
+      "id": "MCQ-ISC-00022.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests resource pooling, one of NIST's five essential characteristics of cloud computing.\n\nThe idea in plain English: a cloud provider does not set aside a machine for each customer. It builds one large pool of servers, storage, and networking and draws on it for everyone, handing capacity to whichever customers need it at the moment and taking it back when they don't. That sharing is why a customer like Kodiak cannot point to the machine its servers run on.\n\n| Characteristic | What it means | In Kodiak's facts |\n|---|---|---|\n| On-demand self-service | The customer sets up resources itself, without asking anyone at the provider | Staff set up servers through the portal |\n| Broad network access | The service is reached over the network from many kinds of devices | Not described |\n| Resource pooling | The provider serves many customers from a shared pool, assigning and reassigning resources as demand changes | Thousands of customers on the same machines |\n| Rapid elasticity | Capacity scales out and back in quickly to match demand | Not described |\n| Measured service | Use is metered, so it can be monitored, controlled, reported, and billed | Not described |\n\nThe pair most often confused is resource pooling and rapid elasticity, since both involve capacity moving with demand. Pooling is the provider's view: one pool, many customers. Elasticity is one customer's view: its own capacity growing and shrinking.\n\nThe question asks about the sharing of physical machines among customers, which is resource pooling. See [Cloud Computing](/isc/information-systems/it-infrastructure#cloud-computing).",
+      "text": "A cloud provider does not set aside a machine for each customer. It builds one large pool of servers, storage, and networking, and hands capacity to whoever needs it, then takes it back. That is **resource pooling**, one of NIST's five essential characteristics of cloud computing.\n\nThe one it is most often confused with is rapid elasticity. Pooling is the provider's view: one pool, many customers. Elasticity is one customer's view: its own capacity growing and shrinking.\n\nSo sharing physical machines among customers is pooling. See [Cloud Computing](/isc/information-systems/it-infrastructure#cloud-computing).",
       "followups": [
         "Who secures the shared physical machines?",
         "What does broad network access mean?",
         "Is Kodiak using IaaS, PaaS, or SaaS here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00022.mcq-explain-choices": 1,
-    "MCQ-ISC-00022.mcq-concept": 1,
+    "MCQ-ISC-00022.mcq-explain-choices": 2,
+    "MCQ-ISC-00022.mcq-concept": 2,
     "MCQ-ISC-00022.mcq-remember": 1
   }
 }

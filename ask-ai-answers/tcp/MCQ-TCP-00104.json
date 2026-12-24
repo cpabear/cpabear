@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-TCP-00104.mcq-concept.v1",
+      "id": "MCQ-TCP-00104.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the hidden rate a Roth conversion can carry when qualified dividends sit near the top of the 0% band.\n\nThe idea: ordinary income fills the brackets first, and qualified dividends and long-term gains stack on top of it. Adding ordinary income does not just add its own tax; it lifts the whole stack. Any dividends lifted above the end of the 0% band go from 0% to 15%. So the conversion's real cost is its bracket rate plus the tax on the dividends it pushes out.\n\n| Layer of taxable income | Before | After converting $15,000 |\n|---|---|---|\n| Ordinary income | $0 to $84,000 | $0 to $99,000 |\n| Dividends at 0% (up to $102,100) | $84,000 to $92,000 | $99,000 to $102,100 |\n| Dividends at 15% | None | $102,100 to $107,000 |\n\nThe conversion adds 12% × $15,000 = $1,800 of its own tax, all inside the 12% bracket, which ends at $104,050. It also pushes $4,900 of dividends into 15%: $735. The total is $2,535, an effective rate of 16.9% rather than the 12% bracket rate. A conversion of $102,100 - $92,000 = $10,100 or less would have left every dividend at 0%. This is why the chapter says to size a conversion from a careful projection, filling a low bracket without crossing into the hidden rates above. See [Refining the Plan](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#refining-the-plan).",
+      "text": "Ordinary income fills the brackets first. Qualified dividends and long-term gains stack on top of it.\n\nSo adding ordinary income costs its own tax and also lifts the dividends. Any lifted above the end of the 0% band are taxed at 15% instead of 0%.\n\n| Layer of taxable income | Before | After converting $15,000 |\n|---|---|---|\n| Ordinary income | $0 to $84,000 | $0 to $99,000 |\n| Dividends at 0% (up to $102,100) | $84,000 to $92,000 | $99,000 to $102,100 |\n| Dividends at 15% | None | $102,100 to $107,000 |\n\nHere the real cost is $2,535 on $15,000 converted, or 16.9%, not 12%. Check the 0% band before sizing a conversion. See [Refining the Plan](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#refining-the-plan).",
       "followups": [
         "How did the Bruins decide when to convert?",
         "Could a gain harvest compete for the same room?",
         "Can a Roth conversion be undone if it overshoots?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00104.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00104.mcq-explain-choices": 1,
-    "MCQ-TCP-00104.mcq-concept": 1,
+    "MCQ-TCP-00104.mcq-concept": 2,
     "MCQ-TCP-00104.mcq-steps": 1
   }
 }

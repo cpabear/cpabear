@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00046.mcq-concept.v1",
+      "id": "MCQ-BAR-00046.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the four balanced scorecard perspectives link together, and where a given measure sits in the chain.\n\nThe scorecard is most useful when its measures form a cause-and-effect chain: learning and growth drives internal processes, which drive customer results, which drive financial results. Each perspective answers its own question:\n\n| Perspective | Key question | Polar's measure |\n|---|---|---|\n| Learning and growth | Can we keep improving? | Training hours per warehouse employee |\n| Internal process | What must we excel at? | Order fulfillment cycle time |\n| Customer | How do customers see us? | Percentage of orders delivered on time |\n| Financial | How do we look to shareholders? | Revenue from grocery chain customers |\n\nPolar's chain reads: training should shorten order fulfillment, which should improve on-time delivery and win grocery chains, which should raise revenue.\n\nThe subtle pair is cycle time and on-time delivery, because one drives the other. Cycle time measures the process from the inside: how long Polar takes to fill an order. On-time delivery measures the outcome from the customer's side: whether the order arrived when promised. The balanced scorecard puts the customer's view in the customer perspective, which is why order fulfillment cycle time is the internal process measure. See [Linking the Perspectives](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#linking-the-perspectives).",
+      "text": "Each balanced scorecard perspective answers its own question:\n\n| Perspective | Question | Polar's measure |\n|---|---|---|\n| Learning and growth | Can we keep improving? | Training hours |\n| Internal process | What must we excel at? | Cycle time |\n| Customer | How do customers see us? | On-time delivery |\n| Financial | How do we look to shareholders? | Revenue |\n\nEach row drives the next. Cycle time is the process seen from inside. On-time delivery is its result seen by the customer.\n\nSee [Linking the Perspectives](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#linking-the-perspectives).",
       "followups": [
         "Is the defect rate also an internal process measure?",
         "Which perspective does net promoter score belong to?",
         "Why start the chain with learning and growth?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00046.mcq-explain-choices": 1,
-    "MCQ-BAR-00046.mcq-concept": 1,
+    "MCQ-BAR-00046.mcq-concept": 2,
     "MCQ-BAR-00046.mcq-remember": 1
   }
 }

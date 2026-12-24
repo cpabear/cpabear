@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00648.mcq-concept.v1",
+      "id": "MCQ-FAR-00648.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "Earnings per share tells a parent's common stockholders how much of the period's income belongs to each of their shares. Consolidated net income includes income that belongs to someone else, the subsidiary's noncontrolling shareholders, so it is the wrong starting point.\n\nThe rule for a parent's basic EPS:\n\n- **Numerator:** net income attributable to the parent, less the parent's preferred dividends. For cumulative preferred stock, the current year's dividend is subtracted whether or not it is declared.\n- **Denominator:** the parent's own weighted-average common shares outstanding. The subsidiary's shares are not the parent's stock, so they are left out.\n\n| Item | Amount |\n|---|---:|\n| Consolidated net income | $900,000 |\n| Less: net income attributable to the noncontrolling interest | (60,000) |\n| Net income attributable to Bear | $840,000 |\n| Less: preferred dividends | (40,000) |\n| Income available to Bear's common stockholders | $800,000 |\n| Bear's weighted-average common shares | 200,000 |\n| Basic EPS | $4.00 |\n\nThe $150,000 of common dividends is not subtracted, because it is a distribution of income to the same common stockholders EPS is measuring. Diluted EPS starts from the same $840,000 attributable to Bear. See [Earnings per Share](/far/special-topics-and-transactions/consolidated-financial-statements#earnings-per-share).",
+      "text": "EPS shows the income behind each of the parent's common shares. So income belonging to the noncontrolling shareholders is left out.\n\n- **Numerator:** net income attributable to the parent, less its preferred dividends. For cumulative preferred stock, subtract the year's dividend even if not declared.\n- **Denominator:** the parent's weighted-average common shares. The subsidiary's shares are not counted.\n\nCommon dividends are not subtracted.\n\nSee [Earnings per Share](/far/special-topics-and-transactions/consolidated-financial-statements#earnings-per-share).",
       "followups": [
         "How do discontinued operations affect a parent's EPS?",
         "What if Bear issued shares halfway through Year 2?",
         "Does upstream intercompany profit change Bear's EPS?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00648.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00648.mcq-explain-choices": 1,
-    "MCQ-FAR-00648.mcq-concept": 1,
+    "MCQ-FAR-00648.mcq-concept": 2,
     "MCQ-FAR-00648.mcq-steps": 1
   }
 }

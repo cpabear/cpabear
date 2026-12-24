@@ -3,16 +3,16 @@
   "hash": "4c787525c0a5",
   "answers": [
     {
-      "id": "MCQ-AUD-01355.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-01355.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is payroll employment. Economic indicators are grouped by when they move relative to the economy, and payroll employment is a coincident indicator: it moves at the same time as the economy, which is what the auditor needs to test a claim about the economy right now.\n\n**New orders for manufactured goods.** This is a leading indicator. New orders change before the economy does, so they show where it is heading. They would help evaluate a forecast of recovery, not confirm a slowdown that is under way now.\n\n**The prime rate.** This is a lagging indicator. It changes after the economy has turned, so it may not yet reflect a slowdown that has just begun.\n\n**The unemployment rate.** This is the trap. It concerns jobs, like payroll employment, but the chapter classifies it as lagging: it changes after the economy has turned, so it confirms a slowdown after the fact rather than showing it as it happens.\n\n**Payroll employment.** This is the answer. It is a coincident indicator, along with gross domestic product, industrial production, and personal income. If payroll employment fell across the economy during Year 2, that supports management's explanation for Kodiak's 8% drop.\n\n| Timing | Examples |\n|---|---|\n| Leading | Stock prices, building permits, new orders, the gap between long-term bond yields and short-term rates |\n| Coincident | GDP, industrial production, personal income, payroll employment |\n| Lagging | Unemployment rate, consumer price inflation, prime rate |",
+      "text": "The answer is payroll employment. It is a coincident indicator, so it moves at the same time as the economy.\n\n**New orders for manufactured goods.** This is a leading indicator. It changes before the economy does, so it shows where things are heading, not where they are now.\n\n**The prime rate.** This is a lagging indicator. It changes after the economy has turned, so it may not yet show a new slowdown.\n\n**The unemployment rate.** It is about jobs too, but it is lagging. It confirms a slowdown only after the fact.\n\n**Payroll employment.** This is the answer. It moves with the economy, so a drop during Year 2 would support management's explanation.",
       "followups": [
         "Which indicator would test a forecast of recovery?",
         "Why does the auditor care about the federal funds rate?",
         "How do recessions raise audit risk?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-AUD-01355.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-AUD-01355.mcq-explain-choices": 1,
+    "MCQ-AUD-01355.mcq-explain-choices": 2,
     "MCQ-AUD-01355.mcq-concept": 1
   }
 }

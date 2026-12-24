@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00918.mcq-concept.v1",
+      "id": "MCQ-BAR-00918.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how to pick among the four fiduciary fund types.\n\nThe idea: once an activity is fiduciary, the fund type depends on two things: whether the assets are held in a qualifying trust, and what kind of arrangement it is. The three trust funds each take one kind of trust arrangement; the custodial fund takes everything that is not in a trust fund.\n\n| Fund type | What it reports |\n|---|---|\n| Pension (and other employee benefit) trust funds | Pension and OPEB plans held in trust |\n| Investment trust funds | The external portion of an investment pool the government operates, held in trust |\n| Private-purpose trust funds | Other trust arrangements benefiting individuals, private organizations, or other governments |\n| Custodial funds | Fiduciary activities not reported in a trust fund |\n\nGrizzly County's treasurer runs one pool for the county and several independent school districts. The county's share is its own and stays in its own funds. The districts' share is held for them, so it is fiduciary. The trust agreement dedicates each share to its participant and protects it from the county's creditors, so the external portion of the pool is held in trust and goes in an **investment trust fund**. Without the trust, it would go in a custodial fund. See [Types of Fiduciary Funds](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#types-of-fiduciary-funds).",
+      "text": "Once an activity is fiduciary, its fund type depends on whether there is a qualifying trust and what kind of arrangement it is.\n\n| Fund type | What it reports |\n|---|---|\n| Pension (and other employee benefit) trust | Pension and OPEB plans held in trust |\n| Investment trust | External portion of the government's investment pool, held in trust |\n| Private-purpose trust | Other trusts benefiting individuals, private organizations, or other governments |\n| Custodial | Fiduciary activities not in a trust fund |\n\nThe districts' share is held for them and protected by the trust agreement, so it goes in an **investment trust fund**.\n\nSee [Types of Fiduciary Funds](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#types-of-fiduciary-funds).",
       "followups": [
         "What kinds of assets go in private-purpose trust funds?",
         "What replaced agency funds under GASB 84?",
         "Why is a scholarship fund usually not a private-purpose trust?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00918.mcq-explain-choices": 1,
-    "MCQ-BAR-00918.mcq-concept": 1,
+    "MCQ-BAR-00918.mcq-concept": 2,
     "MCQ-BAR-00918.mcq-remember": 1
   }
 }

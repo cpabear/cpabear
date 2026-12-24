@@ -3,33 +3,33 @@
   "hash": "54c5d05f8058",
   "answers": [
     {
-      "id": "MCQ-BAR-00333.mcq-explain-choices.v1",
+      "id": "MCQ-BAR-00333.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is persistence. The question is built so the two risks match on everything except how long their effect lasts: a year for the fire, a few weeks for the strike.\n\n**Velocity.** Velocity is the speed at which a risk affects the entity. Both events would halt production at once, so they arrive equally fast. Velocity does not separate them.\n\n**Persistence.** This is the answer. Persistence is how long a risk affects the entity. The fire keeps the main plant closed for a year while it is rebuilt, and the strike ends within a few weeks. That is the only real difference between them, so it explains the ranking.\n\n**Recovery.** Recovery is the entity's capacity to return to tolerance at all. Grizzly could return to normal output after either event, so recovery does not separate them. It is tempting because the fire takes longer to recover from, but COSO counts the time recovery takes as part of persistence, not recovery.\n\n**Adaptability.** Adaptability is the entity's capacity to adapt and respond to a risk. Grizzly's response would be the same either way: shift what work it can to its second plant.\n\nThe other facts, equal likelihood and about the same first-month cost, show that severity does not decide this ranking. When two risks look alike on the heat map, the prioritization criteria break the tie.",
+      "text": "The answer is persistence, how long a risk affects the entity. The two risks differ only in duration: a year for the fire, weeks for the strike.\n\n**Velocity.** This is how fast a risk hits. Both halt production at once.\n\n**Persistence.** This is the answer. The fire's effect lasts far longer.\n\n**Recovery.** This is the capacity to get back within tolerance. Grizzly can recover from either. The longer recovery time counts as persistence.\n\n**Adaptability.** This is the capacity to adapt and respond. The response is the same for both.",
       "followups": [
         "What does the complexity criterion consider?",
         "How did Panda use velocity to rank its risks?",
         "When would recovery separate two risks?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-00333.mcq-concept.v1",
+      "id": "MCQ-BAR-00333.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how COSO prioritizes risks once their severity is known. Severity shows how big a risk is, but two risks in the same cell of the heat map can still deserve different attention. Principle 12, in the Performance component, asks the entity to rank risks using criteria it agrees on in advance. The framework suggests five:\n\n| Criterion | What it considers | Grizzly's fire and strike |\n|---|---|---|\n| Adaptability | Capacity to adapt and respond to the risk | Same: shift work to the second plant |\n| Complexity | Scope and nature of the risk to the entity's success | Not described as different |\n| Velocity | Speed at which the risk affects the entity | Same: both halt production at once |\n| Persistence | How long the risk affects the entity | A year against a few weeks |\n| Recovery | Capacity to return to tolerance | Same: Grizzly recovers from either |\n\nVelocity and persistence are both about time, but they measure different ends of it: velocity is how fast the effect arrives, persistence how long it lasts. Recovery asks whether the entity can get back within tolerance at all, and COSO counts how long that takes as part of persistence.\n\nGrizzly's two risks are equally likely, cost about the same in the first month, strike at the same speed, call for the same response, and allow a full recovery. Only their duration differs, so the team's ranking of the fire first rests on persistence. See [Prioritizing Risks](/bar/business-analysis-prospective/risk-management#prioritizing-risks).",
+      "text": "When two risks look equally severe, COSO's prioritization criteria can separate them.\n\n| Criterion | What it considers | Grizzly's fire and strike |\n|---|---|---|\n| Adaptability | Capacity to adapt and respond to the risk | Same: shift work to the second plant |\n| Complexity | Scope and nature of the risk to the entity's success | Not described as different |\n| Velocity | Speed at which the risk affects the entity | Same: both halt production at once |\n| Persistence | How long the risk affects the entity | A year against a few weeks |\n| Recovery | Capacity to return to tolerance | Same: Grizzly recovers from either |\n\n**Velocity** is how fast the effect arrives, and **persistence** is how long it lasts. **Recovery** is whether the entity can get back within tolerance, while the time that takes counts as persistence. See [Prioritizing Risks](/bar/business-analysis-prospective/risk-management#prioritizing-risks).",
       "followups": [
         "Which component does principle 12 belong to?",
         "How is prioritizing different from assessing severity?",
         "What happens after the risks are ranked?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-BAR-00333.mcq-explain-choices": 1,
-    "MCQ-BAR-00333.mcq-concept": 1,
+    "MCQ-BAR-00333.mcq-explain-choices": 2,
+    "MCQ-BAR-00333.mcq-concept": 2,
     "MCQ-BAR-00333.mcq-remember": 1
   }
 }

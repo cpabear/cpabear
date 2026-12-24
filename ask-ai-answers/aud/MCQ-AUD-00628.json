@@ -3,33 +3,33 @@
   "hash": "8c334d4d64ba",
   "answers": [
     {
-      "id": "MCQ-AUD-00628.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00628.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to investigate the deviation as possible fraud. The numbers alone would support reliance, but the auditor also considers the nature of each deviation, and a forged approval on a payment to the manager's own home address is an indicator of fraud.\n\n**Rely, since 4.7% is below 6%.** The rates do pass: the sample rate is 1 ÷ 100 = 1%, and the upper deviation rate of 4.7% is below the 6% tolerable rate. But that comparison is only part of the evaluation. Even when the upper rate is acceptable, the auditor asks whether deviations were intentional and whether they suggest management override or fraud.\n\n**Investigate the deviation as possible fraud.** This is the answer. The purchasing manager signed the approver's name, and the payment went to a vendor whose address is the manager's home. A single deviation that points to fraud calls for investigation far beyond what the deviation rate would suggest, including its effect on the auditor's risk assessment and other procedures.\n\n**Replace the payment and retest.** Replacement is for items that were never subject to the control, such as properly voided documents. This payment was made without a valid approval, so it is a deviation, and a serious one.\n\n**Ignore it as an isolated error.** One in 100 is a low frequency, but here the deviation's nature, not its frequency, drives the response. A forged signature on a payment to the forger's own address looks intentional, not like an error.",
+      "text": "The answer is to investigate the deviation as possible fraud. A forged approval on a payment to a vendor at the manager's home address is a fraud indicator, even though the rates pass.\n\n**Rely, since 4.7% is below 6%.** The rates do pass, but the auditor also considers whether deviations were intentional or suggest override or fraud.\n\n**Investigate the deviation as possible fraud.** This is the answer. One such deviation calls for investigation and may change the risk assessment and other procedures.\n\n**Replace the payment and retest.** Replacement is only for items never subject to the control, such as properly voided documents. This payment lacked valid approval.\n\n**Ignore it as an isolated error.** The nature of this deviation matters, not how often it happened.",
       "followups": [
         "How does a fraud indicator change the risk assessment?",
         "What if the deviations clustered with one employee?",
         "Is this deviation also a control deficiency?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00628.mcq-concept.v1",
+      "id": "MCQ-AUD-00628.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the fourth step in evaluating an attribute sample: considering the nature of the deviations. The first three steps are mechanical: compute the sample deviation rate, find the upper deviation rate, and compare it with the tolerable rate. But numbers are not the whole story.\n\nThe rule: even when the upper deviation rate is acceptable, the auditor asks\n\n- whether the deviations were intentional,\n- whether they cluster in one period or with one employee, and\n- whether they suggest management override or fraud.\n\nA single deviation that points to fraud calls for investigation far beyond what the deviation rate would suggest.\n\nAt Panda, the numbers pass: 1 deviation in 100 payments is a 1% sample rate, and the upper deviation rate of 4.7% is below the 6% tolerable rate. But the one deviation is the purchasing manager signing the approver's name on a payment to a vendor whose address is the manager's home. It looks intentional, it involves a manager getting around the control, and it points to fraud. So the auditor investigates it and considers its effect on the assessed risks and the rest of the audit, whatever the deviation rate says. See [Step 4: Consider the Nature of the Deviations](/aud/audit-sampling/sampling-for-tests-of-controls#step-4-consider-the-nature-of-the-deviations).",
+      "text": "After computing the rates and comparing them, the auditor considers the **nature of the deviations**. Even with an acceptable upper deviation rate, the auditor asks:\n\n- Were they intentional?\n- Do they cluster in one period or with one employee?\n- Do they suggest management override or fraud?\n\nOne deviation pointing to fraud calls for far more investigation than the rate suggests. At Panda, a manager forged an approval on a payment to a vendor at the manager's home address. See [Step 4: Consider the Nature of the Deviations](/aud/audit-sampling/sampling-for-tests-of-controls#step-4-consider-the-nature-of-the-deviations).",
       "followups": [
         "Why compare the upper rate rather than the sample rate?",
         "What happens when the upper rate exceeds the tolerable rate?",
         "Does one suspicious deviation mean the control fails?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00628.mcq-explain-choices": 1,
-    "MCQ-AUD-00628.mcq-concept": 1,
+    "MCQ-AUD-00628.mcq-explain-choices": 2,
+    "MCQ-AUD-00628.mcq-concept": 2,
     "MCQ-AUD-00628.mcq-remember": 1
   }
 }

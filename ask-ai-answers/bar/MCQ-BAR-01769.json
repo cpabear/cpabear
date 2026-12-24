@@ -15,16 +15,16 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-BAR-01769.mcq-concept.v2",
+      "id": "MCQ-BAR-01769.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests why a governmental fund's pension cost differs from the pension expense in the statement of activities. The two use different measures.\n\nA governmental fund's pension expenditure is the employer's contribution for the year, plus any change in contributions due and unpaid. The statement of activities reports pension expense measured under GASB 68, which follows the net pension liability and its deferrals and does not depend on how much the government paid. The reconciling item is the difference: contributions reported as expenditures minus pension expense. When pension expense is larger, the item reduces the change in net position; when the contributions are larger, it increases it.\n\nContributions made after the measurement date do not change this. Government-wide they become a deferred outflow of resources rather than a reduction of the net pension liability, but they are still not pension expense, so the fund expenditure for them is still added back.\n\nApplied to Polar County, the contributions reported as expenditures are the full $1,100,000, including the $300,000 paid after the December 31, Year 1, measurement date. The reconciling item is $1,100,000 - $1,450,000 = -$350,000, so the change in net position is $3,000,000 - $350,000 = $2,650,000. See [Pension Contributions and Pension Expense](/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#pension-contributions-and-pension-expense).",
+      "text": "A governmental fund's pension expenditure is the contributions for the year, plus any change in contributions due and unpaid. The statement of activities uses GASB 68 pension expense, which does not depend on cash paid.\n\nThe reconciling item is contributions minus expense. A larger expense reduces the change in net position.\n\nContributions after the measurement date count too. Government-wide they become a deferred outflow, not expense, so the fund expenditure is still added back.\n\nThe $5,000,000 net pension liability is not used.\n\nSee [Pension Contributions and Pension Expense](/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#pension-contributions-and-pension-expense).",
       "followups": [
         "Why can pension expense be lower than the contributions?",
         "What worksheet entry records the pension adjustment?",
         "How do the pension deferrals affect the balance sheet reconciliation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01769.mcq-steps.v2",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01769.mcq-explain-choices": 2,
-    "MCQ-BAR-01769.mcq-concept": 2,
+    "MCQ-BAR-01769.mcq-concept": 3,
     "MCQ-BAR-01769.mcq-steps": 2
   }
 }

@@ -15,21 +15,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00954.mcq-concept.v1",
+      "id": "MCQ-FAR-00954.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests completeness: how to find a liability that no record shows.\n\nA reconciliation compares two records and finds where they differ. It cannot find something both records missed. An unrecorded liability, such as a bill for services that has not arrived or been entered, is in neither the payables subledger nor the ledger, so they agree, and the reconciliation looks clean. The chapter puts it plainly: agreement does not prove completeness.\n\nThe search for unrecorded liabilities looks outside the books, at where a year-end liability shows up next:\n\n| Procedure | What it finds |\n|---|---|\n| Payments made after year-end | Liabilities settled in January that belonged to December |\n| Unpaid invoices received after year-end | Liabilities not yet paid that belonged to December |\n\nBoth are needed, and neither should use a threshold that skips small items. For each invoice, the question is whether Grizzly received the goods or services by December 31, whatever the invoice date. Ursa Legal's invoice is dated January 14 but covers December services, so it is a Year 2 expense and liability.\n\nGrizzly's staff reviewed only January payments over $5,000, which could never find an invoice that was still unpaid. Reviewing unpaid invoices on hand after year-end is the procedure that finds it. See [Review Findings](/far/accounting-basics/reconciling-inventory-ppe-and-payables#review-findings-4).",
+      "text": "A reconciliation cannot find something both records missed. Agreement does not prove completeness.\n\nSo search outside the books, in two places: payments made after year-end, and unpaid invoices received after year-end. Use no threshold that skips items.\n\nFor each, ask whether the goods or services were received by December 31, whatever the invoice date. Ursa Legal's January 14 invoice covers December services, so it is a Year 2 liability.\n\nGrizzly only reviewed large payments, which could not find an unpaid invoice. See [Review Findings](/far/accounting-basics/reconciling-inventory-ppe-and-payables#review-findings-4).",
       "followups": [
         "What other sources show goods received but not invoiced?",
         "How is an invoice for January services handled?",
         "Why shouldn't the search use a dollar threshold?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-FAR-00954.mcq-explain-choices": 1,
-    "MCQ-FAR-00954.mcq-concept": 1,
+    "MCQ-FAR-00954.mcq-concept": 2,
     "MCQ-FAR-00954.mcq-remember": 1
   }
 }

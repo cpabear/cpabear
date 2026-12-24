@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00185.mcq-concept.v1",
+      "id": "MCQ-BAR-00185.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how the parts of the master budget link in sequence. Sales drive production, and production drives the materials, labor, and overhead budgets. So the labor budget cannot start from units sold; it starts from units produced.\n\nThe production budget allows for the inventory the company wants on hand at the end of the period:\n\nRequired production = Budgeted sales + Desired ending inventory - Beginning inventory\n\nThe direct labor budget then prices the hours needed:\n\nBudgeted labor cost = Units to produce × Labor hours per unit × Wage rate per hour\n\nFor Cub:\n\n| Budget | Computation | Result |\n|---|---|--:|\n| Production | 20,000 + 4,500 - 3,000 | 21,500 units |\n| Labor hours | 21,500 × 0.5 | 10,750 hours |\n| Direct labor cost | 10,750 × $24 | $258,000 |\n| Variable overhead (its own budget) | 10,750 × $6 | $64,500 |\n\nThe $6 rate is applied to the same 10,750 hours, which is why it appears in the stem, but it belongs to the manufacturing overhead budget, which separates fixed and variable costs so a flexible budget can be prepared later. Direct labor cost is $258,000. See [The Master Budget](/bar/business-analysis-prospective/budgeting-forecasting-and-projection#the-master-budget).",
+      "text": "The master budget links in order: sales drive production, and production drives materials, labor, and overhead. So labor starts from units produced, not sold.\n\nRequired production = budgeted sales + desired ending inventory - beginning inventory\n\nDirect labor cost = units produced × hours per unit × wage rate\n\nThe $6 variable overhead rate uses the same hours, but it goes in the manufacturing overhead budget.\n\nSee [The Master Budget](/bar/business-analysis-prospective/budgeting-forecasting-and-projection#the-master-budget).",
       "followups": [
         "How does the materials budget use the production figure?",
         "Why separate fixed and variable overhead costs?",
         "Where does the labor budget feed into the cash budget?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-00185.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00185.mcq-explain-choices": 1,
-    "MCQ-BAR-00185.mcq-concept": 1,
+    "MCQ-BAR-00185.mcq-concept": 2,
     "MCQ-BAR-00185.mcq-steps": 1
   }
 }

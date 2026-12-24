@@ -18,9 +18,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-long-term-liabilities-and-bonds.noninterest-bearing-note.card-steps.v1",
+          "id": "far-long-term-liabilities-and-bonds.noninterest-bearing-note.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Find what was really borrowed.** Discount the single payment for two years at 10%: $121,000 ÷ 1.21 = $100,000. That is the cash received.\n2. **Find the total interest.** It is the gap between face and cash: $121,000 - $100,000 = $21,000, recorded as the discount.\n3. **Charge Year 1.** Interest runs on the amount borrowed so far, not on the face: $100,000 × 10% = **$10,000**.\n\nCrediting that $10,000 to the discount raises the note's carrying amount to $110,000, so Year 2 interest is $110,000 × 10% = $11,000. The two years add up to $21,000, which proves the schedule.\n\nThe usual slip is to compute interest on the face: $121,000 × 10% = $12,100.",
+          "text": "1. **Cash borrowed:** $121,000 ÷ 1.21 = $100,000.\n2. **Total interest, recorded as discount:** $121,000 - $100,000 = $21,000.\n3. **Year 1 interest:** $100,000 × 10% = **$10,000**, credited to the discount.\n\nThe carrying amount becomes $110,000, so Year 2 interest is $11,000. Use the carrying amount, not the $121,000 face.",
           "followups": [
             "Why is no cash paid for interest each year?",
             "What entry is made when the note matures?",
@@ -44,7 +44,7 @@
       ],
       "versions": {
         "far-long-term-liabilities-and-bonds.noninterest-bearing-note.card-plain": 1,
-        "far-long-term-liabilities-and-bonds.noninterest-bearing-note.card-steps": 1,
+        "far-long-term-liabilities-and-bonds.noninterest-bearing-note.card-steps": 2,
         "far-long-term-liabilities-and-bonds.noninterest-bearing-note.card-matters": 1
       }
     },
@@ -147,9 +147,9 @@
       "hash": "6848a16cf168",
       "answers": [
         {
-          "id": "far-long-term-liabilities-and-bonds.premium-or-discount.card-plain.v1",
+          "id": "far-long-term-liabilities-and-bonds.premium-or-discount.card-plain.v2",
           "preset": "card-plain",
-          "text": "A bond promises fixed interest checks, but the going rate for loans changes. The bond cannot change its checks, so its price moves instead.\n\nIf the bond pays more than other loans of the same risk, buyers compete for it and pay more than face value. If it pays less, no one will give full price, so it sells for less. Either way, the price adjusts until the buyer earns the same return as on any similar loan. A premium is not a sign of a better company, and a discount is not a bargain. Each one is a correction for interest checks that are too big or too small.",
+          "text": "A bond's interest payments are fixed, so its price adjusts to the market. If it pays more than similar loans, buyers pay extra: a premium. If it pays less, they pay less than face: a discount. Either way, buyers end up earning the market rate. Neither says the company is better or worse.",
           "followups": [
             "What happens to the price if both rates match?",
             "Does the discount change the cash interest?",
@@ -171,9 +171,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-long-term-liabilities-and-bonds.premium-or-discount.card-matters.v1",
+          "id": "far-long-term-liabilities-and-bonds.premium-or-discount.card-matters.v2",
           "preset": "card-matters",
-          "text": "Mixing the two up puts the difference on the wrong side of the debt. A discount recorded as a premium adds to the liability when it should reduce it, so the carrying amount is off by twice the difference, and interest expense then comes out below the cash paid instead of above it.\n\nIt also guards against a common misreading. An investor who sees bonds sold at 92 may suspect trouble, but the stated rate may simply have been set before market rates rose. What the company really pays to borrow is the market rate at issuance, and the premium or discount is what brings reported interest to that rate.",
+          "text": "Recording a discount as a premium adds to the debt when it should reduce it, so the carrying amount is off by twice the difference. Interest expense also ends up below the cash paid instead of above it.",
           "followups": [
             "How does a discount raise interest expense?",
             "What is the carrying amount at maturity?",
@@ -184,9 +184,9 @@
         }
       ],
       "versions": {
-        "far-long-term-liabilities-and-bonds.premium-or-discount.card-plain": 1,
+        "far-long-term-liabilities-and-bonds.premium-or-discount.card-plain": 2,
         "far-long-term-liabilities-and-bonds.premium-or-discount.card-example": 1,
-        "far-long-term-liabilities-and-bonds.premium-or-discount.card-matters": 1
+        "far-long-term-liabilities-and-bonds.premium-or-discount.card-matters": 2
       }
     },
     {
@@ -335,9 +335,9 @@
       "hash": "2f6f4cb52770",
       "answers": [
         {
-          "id": "far-long-term-liabilities-and-bonds.debt-issue-costs.card-plain.v1",
+          "id": "far-long-term-liabilities-and-bonds.debt-issue-costs.card-plain.v2",
           "preset": "card-plain",
-          "text": "Selling bonds costs money: lawyers, accountants, and the bank that finds the buyers all take a cut. When the dust settles, this company has $950,000 to use, although it will have to repay $1,000,000.\n\nThe fees did not buy anything the company can use or sell, so there is no asset. They just made the borrowing cost more. The books show exactly that: the debt starts at the $950,000 the company really netted, and the missing $50,000 (a $30,000 discount and $20,000 of fees) becomes interest over the years. It is like a mortgage with closing costs, where the true rate is higher than the advertised one.",
+          "text": "The company will repay $1,000,000 but nets only $950,000. The fees buy no asset; they just raise the cost of borrowing. So the debt starts at $950,000, and the difference becomes interest over time.",
           "followups": [
             "What entry records the issue costs?",
             "How does the effective rate change?",
@@ -372,7 +372,7 @@
         }
       ],
       "versions": {
-        "far-long-term-liabilities-and-bonds.debt-issue-costs.card-plain": 1,
+        "far-long-term-liabilities-and-bonds.debt-issue-costs.card-plain": 2,
         "far-long-term-liabilities-and-bonds.debt-issue-costs.card-steps": 1,
         "far-long-term-liabilities-and-bonds.debt-issue-costs.card-matters": 1
       }
@@ -711,9 +711,9 @@
       "hash": "7ee8f0dc9b70",
       "answers": [
         {
-          "id": "far-long-term-liabilities-and-bonds.detachable-warrants.card-plain.v1",
+          "id": "far-long-term-liabilities-and-bonds.detachable-warrants.card-plain.v2",
           "preset": "card-plain",
-          "text": "Investors paid one price for a bundle: a bond plus a ticket that lets them buy stock at a set price. Because they can tear the ticket off and sell it by itself, the company has really sold two different things.\n\nOne is a loan it must repay. The other is a chance to become an owner, which it never repays. So the $1,020,000 has to be shared out, the way you would split the price of a meal deal by what each item costs alone. The ticket makes up 5% of the bundle's value, so it gets 5% of the money, and that goes to equity rather than debt.",
+          "text": "Investors paid one price for two things: a loan the company must repay, and warrants to buy its stock, which can be sold separately. So the $1,020,000 is split by what each is worth alone. The warrants are 5% of that value, so 5% of the cash goes to equity instead of debt.",
           "followups": [
             "What if the warrants could not be detached?",
             "What happens to the discount over time?",
@@ -748,7 +748,7 @@
         }
       ],
       "versions": {
-        "far-long-term-liabilities-and-bonds.detachable-warrants.card-plain": 1,
+        "far-long-term-liabilities-and-bonds.detachable-warrants.card-plain": 2,
         "far-long-term-liabilities-and-bonds.detachable-warrants.card-steps": 1,
         "far-long-term-liabilities-and-bonds.detachable-warrants.card-matters": 1
       }
@@ -899,9 +899,9 @@
       "hash": "60a5ec21ea68",
       "answers": [
         {
-          "id": "far-long-term-liabilities-and-bonds.callable-debt-classification.card-plain.v1",
+          "id": "far-long-term-liabilities-and-bonds.callable-debt-classification.card-plain.v2",
           "preset": "card-plain",
-          "text": "Break a promise in a loan agreement and the lender may be able to say, \"Pay me back now.\" Once it can say that, the loan is no longer safely years away, so the whole balance is reported as due soon.\n\nThere are two ways out, and both come down to whether the threat is real. In the first, the lender gives up its right to demand the money for more than a year, so the violation can no longer bring the loan due soon. In the second, the agreement itself gives the borrower time to fix the problem, and it probably will. In either case, the lender is not expected to call the loan in the coming year.",
+          "text": "Breaking a loan promise may let the lender demand repayment now, so the debt becomes current. It stays noncurrent only if the lender gives up that right for over a year, or the agreement has a grace period and you will probably fix the violation within it.",
           "followups": [
             "What if the waiver lasts only six months?",
             "Does the violation have to be about payments?",
@@ -911,9 +911,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-long-term-liabilities-and-bonds.callable-debt-classification.card-example.v1",
+          "id": "far-long-term-liabilities-and-bonds.callable-debt-classification.card-example.v2",
           "preset": "card-example",
-          "text": "Koala Co. has a $2,000,000 loan due in Year 6. At December 31, Year 1, it breaks a current ratio covenant, and the loan becomes callable. Its statements will be issued on March 15, Year 2.\n\n- On February 20, the bank waives its right to call the loan until January 31, Year 3. That is more than one year from the balance sheet date, so the loan stays **noncurrent**.\n- If the bank had waived it only until June 30, Year 2, the bank could still demand payment within the year. The full $2,000,000 would be **current**.\n\nA waiver dated March 20 would come too late, because the statements would already be out.",
+          "text": "Koala Co. has a $2,000,000 loan due in Year 6. At December 31, Year 1, it breaks a covenant. Statements issue March 15, Year 2.\n\n- A February 20 waiver until January 31, Year 3 is over a year: **noncurrent**.\n- A waiver only until June 30, Year 2 leaves it **current**.\n\nA March 20 waiver comes too late.",
           "followups": [
             "What if the agreement had a 60-day grace period?",
             "How does reclassification change the current ratio?",
@@ -923,9 +923,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-long-term-liabilities-and-bonds.callable-debt-classification.card-matters.v1",
+          "id": "far-long-term-liabilities-and-bonds.callable-debt-classification.card-matters.v2",
           "preset": "card-matters",
-          "text": "Moving a loan to current can turn a healthy-looking balance sheet into an alarming one overnight, and sometimes that alarm is the point. If a $2,000,000 loan is callable and stays in long-term debt, current liabilities are understated by $2,000,000, and suppliers and investors do not learn that the lender could demand the money at any time.\n\nThe exceptions matter as much in the other direction. A company with a proper waiver that moved the loan to current anyway would look unable to pay its bills, and could scare off lenders for no reason. The deadline, the day the statements are issued, gives management a real date to negotiate against.",
+          "text": "Leaving a callable $2,000,000 loan as long-term understates current liabilities, and lenders and investors miss the risk. Ignoring a valid waiver makes the company look unable to pay.",
           "followups": [
             "What is a technical default?",
             "What must be probable for the grace period exception?",
@@ -936,9 +936,9 @@
         }
       ],
       "versions": {
-        "far-long-term-liabilities-and-bonds.callable-debt-classification.card-plain": 1,
-        "far-long-term-liabilities-and-bonds.callable-debt-classification.card-example": 1,
-        "far-long-term-liabilities-and-bonds.callable-debt-classification.card-matters": 1
+        "far-long-term-liabilities-and-bonds.callable-debt-classification.card-plain": 2,
+        "far-long-term-liabilities-and-bonds.callable-debt-classification.card-example": 2,
+        "far-long-term-liabilities-and-bonds.callable-debt-classification.card-matters": 2
       }
     },
     {
@@ -993,9 +993,9 @@
       "hash": "c1edf57d0c4c",
       "answers": [
         {
-          "id": "far-long-term-liabilities-and-bonds.changed-debt-terms-order.card-plain.v1",
+          "id": "far-long-term-liabilities-and-bonds.changed-debt-terms-order.card-plain.v2",
           "preset": "card-plain",
-          "text": "When a borrower and a lender rewrite a loan, first ask why. Is the lender giving ground because the borrower is in trouble and this is the best it can hope for? If so, it is a rescue, and special rules apply.\n\nIf not, it is ordinary business between two parties with other choices, and the question becomes how much has changed. A small change means the old loan goes on with new terms. A big one means that the old loan has in effect been paid off with a new loan. Only then is there something finished to measure a gain or loss on. The order counts because a rescue never reaches the second question.",
+          "text": "First ask whether the borrower is in trouble and the lender is making a concession. If so, troubled debt restructuring rules apply. If not, ask how big the change is: under 10% continues the old loan; 10% or more ends it with a gain or loss.",
           "followups": [
             "What counts as a concession?",
             "Which rate is used for the 10% test?",
@@ -1005,9 +1005,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-long-term-liabilities-and-bonds.changed-debt-terms-order.card-example.v1",
+          "id": "far-long-term-liabilities-and-bonds.changed-debt-terms-order.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc. is profitable, and market rates have fallen, so its bank agrees to new terms on its note.\n\n**Question 1:** Is Grizzly in financial difficulty? No. The lower rate is therefore not a troubled debt restructuring, even though Grizzly pays less.\n\n**Question 2:** At the original rate, the old cash flows are worth $800,000 today and the new ones $704,000. The difference is $96,000 ÷ $800,000 = 12%, at least 10%, so this is an **extinguishment**. The old note comes off the books, the new one goes on at fair value, and Grizzly has a gain or loss now.\n\nHad the new cash flows been worth $760,000, the 5% difference would make it a modification, with no gain or loss.",
+          "text": "Grizzly Inc. is profitable, and its bank agrees to new terms on its note. It is not in difficulty, so this is no troubled debt restructuring.\n\nAt the original rate, old cash flows are worth $800,000 and new ones $704,000. The difference is 12%, so it is an **extinguishment** with a gain or loss. At $760,000, a 5% difference, it would be a modification.",
           "followups": [
             "What if Grizzly were close to bankruptcy?",
             "How is the gain measured in an extinguishment?",
@@ -1030,8 +1030,8 @@
         }
       ],
       "versions": {
-        "far-long-term-liabilities-and-bonds.changed-debt-terms-order.card-plain": 1,
-        "far-long-term-liabilities-and-bonds.changed-debt-terms-order.card-example": 1,
+        "far-long-term-liabilities-and-bonds.changed-debt-terms-order.card-plain": 2,
+        "far-long-term-liabilities-and-bonds.changed-debt-terms-order.card-example": 2,
         "far-long-term-liabilities-and-bonds.changed-debt-terms-order.card-matters": 1
       }
     },
@@ -1064,9 +1064,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-long-term-liabilities-and-bonds.tdr-two-elements.card-matters.v1",
+          "id": "far-long-term-liabilities-and-bonds.tdr-two-elements.card-matters.v2",
           "preset": "card-matters",
-          "text": "The label decides which test the borrower runs, and the tests can give opposite answers on the same new terms. A company in distress that treats its deal as an ordinary refinancing might report a large gain by discounting the new payments, although it still has to pay nearly everything it owed.\n\nA healthy company that wrongly calls its deal a rescue skips the 10% test and may miss a gain or loss it should report. The label is also news in itself. It tells suppliers and shareholders that the company was in enough trouble for its lender to give something up, which a routine refinancing would never suggest.",
+          "text": "The label decides which test applies, and the two can give opposite answers. A distressed company using the ordinary refinancing rules might report a large gain while still owing nearly everything. A healthy one wrongly labeled as troubled skips the 10% test.",
           "followups": [
             "Do lenders still account for these separately?",
             "What order do the two debt questions come in?",
@@ -1079,7 +1079,7 @@
       "versions": {
         "far-long-term-liabilities-and-bonds.tdr-two-elements.card-plain": 1,
         "far-long-term-liabilities-and-bonds.tdr-two-elements.card-example": 1,
-        "far-long-term-liabilities-and-bonds.tdr-two-elements.card-matters": 1
+        "far-long-term-liabilities-and-bonds.tdr-two-elements.card-matters": 2
       }
     },
     {
@@ -1158,9 +1158,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-long-term-liabilities-and-bonds.tdr-modification-test.card-matters.v1",
+          "id": "far-long-term-liabilities-and-bonds.tdr-modification-test.card-matters.v2",
           "preset": "card-matters",
-          "text": "A company in deep trouble has every reason to show some good news. If it could count forgiven principal alone, it might book a large gain while its future payments still add up to more than its debt. Comparing all the dollars still to be paid stops that.\n\nThe flip side surprises people. After a gain, later statements show **no** interest expense on the note, because all future payments are already in the liability. A reader who does not know why might think the company is borrowing for free. Leaving accrued interest out of the comparison is the other danger, since it makes a real gain too small or hides it.",
+          "text": "Comparing all future payments stops a company from booking a gain just because principal fell. It also explains why no interest expense appears after a gain: the payments are already in the liability, so the borrowing only looks free.",
           "followups": [
             "How does this differ from the 10% test?",
             "Does the creditor use this test too?",
@@ -1173,7 +1173,7 @@
       "versions": {
         "far-long-term-liabilities-and-bonds.tdr-modification-test.card-plain": 1,
         "far-long-term-liabilities-and-bonds.tdr-modification-test.card-example": 1,
-        "far-long-term-liabilities-and-bonds.tdr-modification-test.card-matters": 1
+        "far-long-term-liabilities-and-bonds.tdr-modification-test.card-matters": 2
       }
     },
     {
@@ -1228,9 +1228,9 @@
       "hash": "003723181df6",
       "answers": [
         {
-          "id": "far-long-term-liabilities-and-bonds.ten-percent-test.card-plain.v1",
+          "id": "far-long-term-liabilities-and-bonds.ten-percent-test.card-plain.v2",
           "preset": "card-plain",
-          "text": "When a healthy borrower and its lender change a loan, someone has to decide whether it is still the same loan. The rule answers with a measurement: work out what the old payments are worth today, work out what the new ones are worth today, and see how far apart they are.\n\nIf the gap is under 10%, the loan has been adjusted, and life goes on. At 10% or more, it is a different loan wearing the old one's name, so the old one is treated as paid off. Using the old loan's own interest rate for both keeps the comparison fair: only the terms changed, not the measuring stick.",
+          "text": "To decide whether a changed loan is still the same loan, compare what the old payments and the new ones are worth today. A gap of 10% or more treats the old loan as paid off. Less than that is a modification. Both use the old loan's rate, so only the terms affect the result.",
           "followups": [
             "Does the difference count if the new value is higher?",
             "What happens to the old debt in an extinguishment?",
@@ -1265,7 +1265,7 @@
         }
       ],
       "versions": {
-        "far-long-term-liabilities-and-bonds.ten-percent-test.card-plain": 1,
+        "far-long-term-liabilities-and-bonds.ten-percent-test.card-plain": 2,
         "far-long-term-liabilities-and-bonds.ten-percent-test.card-example": 1,
         "far-long-term-liabilities-and-bonds.ten-percent-test.card-matters": 1
       }
@@ -1275,9 +1275,9 @@
       "hash": "5a413d564dce",
       "answers": [
         {
-          "id": "far-long-term-liabilities-and-bonds.lender-fees-and-third-party-costs.card-plain.v1",
+          "id": "far-long-term-liabilities-and-bonds.lender-fees-and-third-party-costs.card-plain.v2",
           "preset": "card-plain",
-          "text": "Ask what each payment was for. If the old loan is over, money paid to the lender is part of the price of ending it, so it goes into the gain or loss. The lawyers, on the other hand, were helping to set up a new loan, so their bill belongs to the new loan.\n\nIf the old loan simply goes on, the picture flips. What the lender collects is really more interest on that same loan, so it is spread over the time left. The lawyers brought in no new borrowing, so there is nothing to attach their bill to, and it is a cost right away.",
+          "text": "If the old loan has ended, the lender's fee is part of the cost of ending it, and legal costs belong to the new loan. If the old loan continues, the lender's fee acts like extra interest and is spread over the time left. Legal costs create no new loan, so they are expensed.",
           "followups": [
             "How do I know which column applies?",
             "How are issue costs of the new debt amortized?",
@@ -1312,7 +1312,7 @@
         }
       ],
       "versions": {
-        "far-long-term-liabilities-and-bonds.lender-fees-and-third-party-costs.card-plain": 1,
+        "far-long-term-liabilities-and-bonds.lender-fees-and-third-party-costs.card-plain": 2,
         "far-long-term-liabilities-and-bonds.lender-fees-and-third-party-costs.card-example": 1,
         "far-long-term-liabilities-and-bonds.lender-fees-and-third-party-costs.card-matters": 1
       }
@@ -1334,9 +1334,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-long-term-liabilities-and-bonds.ten-percent-computation.card-steps.v1",
+          "id": "far-long-term-liabilities-and-bonds.ten-percent-computation.card-steps.v2",
           "preset": "card-steps",
-          "text": "1. **Confirm the route.** This is not a troubled debt restructuring, so the 10% test applies.\n2. **Find the difference.** $1,000,000 - $930,000 = $70,000.\n3. **Divide by the old amount.** $70,000 ÷ $1,000,000 = 7%.\n4. **Compare with 10%.** 7% is lower, so it is a **modification**: no gain, same carrying amount, new effective rate from here on.\n\nThe new cash flows would have to be worth $900,000 or less (or $1,100,000 or more) to make this an extinguishment.\n\nThe tempting slip is to book the $70,000 as a gain. It only measures how different the terms are, and it never goes into an entry. Dividing by the new $930,000 is another: the base is the old cash flows.",
+          "text": "1. **Apply the 10% test**, since this is not a troubled debt restructuring.\n2. **Difference:** $1,000,000 - $930,000 = $70,000.\n3. **Divide by the old amount:** $70,000 ÷ $1,000,000 = 7%.\n4. **Under 10%:** a **modification**. No gain, same carrying amount, new effective rate going forward.\n\nNever book the $70,000 as a gain. Divide by the old $1,000,000, not the new $930,000.",
           "followups": [
             "Would exactly 10% be an extinguishment?",
             "Is any entry made on the modification date?",
@@ -1360,7 +1360,7 @@
       ],
       "versions": {
         "far-long-term-liabilities-and-bonds.ten-percent-computation.card-plain": 1,
-        "far-long-term-liabilities-and-bonds.ten-percent-computation.card-steps": 1,
+        "far-long-term-liabilities-and-bonds.ten-percent-computation.card-steps": 2,
         "far-long-term-liabilities-and-bonds.ten-percent-computation.card-matters": 1
       }
     },
@@ -1698,9 +1698,9 @@
       "hash": "30b51291c5ff",
       "answers": [
         {
-          "id": "far-long-term-liabilities-and-bonds.induced-conversion-expense.card-plain.v1",
+          "id": "far-long-term-liabilities-and-bonds.induced-conversion-expense.card-plain.v2",
           "preset": "card-plain",
-          "text": "The company wanted its lenders to become shareholders sooner, so it sweetened the deal: 33 shares for each bond instead of the 30 already promised, for a limited time.\n\nThe first 30 shares are just the old promise being kept, so they cost nothing new. The 3 extra are a bonus paid to get people to act, and a bonus is an expense, even when it is paid in stock instead of cash. With 500 bonds, that is 1,500 bonus shares worth $40 each. The value is taken on the day holders say yes, because until then they can walk away and nothing has been given.",
+          "text": "To get bondholders to convert now, the company offered 33 shares a bond instead of the 30 already promised. Only the 3 extra shares are a new cost, so only they are expensed. Value them on the day holders accept, at $40 each.",
           "followups": [
             "What entry records the whole conversion?",
             "What if the bonus were cash instead of shares?",
@@ -1735,7 +1735,7 @@
         }
       ],
       "versions": {
-        "far-long-term-liabilities-and-bonds.induced-conversion-expense.card-plain": 1,
+        "far-long-term-liabilities-and-bonds.induced-conversion-expense.card-plain": 2,
         "far-long-term-liabilities-and-bonds.induced-conversion-expense.card-steps": 1,
         "far-long-term-liabilities-and-bonds.induced-conversion-expense.card-matters": 1
       }

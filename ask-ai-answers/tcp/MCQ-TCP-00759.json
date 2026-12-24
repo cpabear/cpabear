@@ -15,16 +15,16 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-TCP-00759.mcq-concept.v2",
+      "id": "MCQ-TCP-00759.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question combines two rules from the chapter: the amount realized includes an assumed mortgage, and a C corporation's building carries a §291 amount.\n\n**Amount realized.** Cash, plus any liability the buyer assumes, less selling expenses. The $300,000 of cash Polar received is only part of the price. With the $400,000 mortgage the buyer assumed, the gross sales price is $700,000, and the $20,000 of costs is added to basis as an expense of sale.\n\n**Section 291.** For a building depreciated straight-line, §1250 recapture is usually zero. An individual would then have unrecaptured §1250 gain taxed at up to 25%. A C corporation has no 25% layer; instead, §291 makes 20% of the lesser of the gain or the depreciation ordinary income.\n\n| Polar's warehouse | Amount |\n|---|---:|\n| Cash received | $300,000 |\n| Mortgage assumed by the buyer | 400,000 |\n| Gross sales price | $700,000 |\n| Adjusted basis: $800,000 - $250,000 | (550,000) |\n| Selling costs | (20,000) |\n| Gain | $130,000 |\n| §291 amount: 20% × lesser of $130,000 or $250,000 | $26,000 |\n| §1231 gain | $104,000 |\n\nThe §291 amount is computed in Form 4797, Part III, inside the recapture total, and software flags a corporation's building with no §291 amount. The answer is $26,000. See [Character: Apply the Rules in Order](/tcp/property-transactions/how-to-review-asset-disposition-schedules#character-apply-the-rules-in-order).",
+      "text": "Two rules combine. The **amount realized** includes any debt the buyer assumes, so the price is $300,000 cash + $400,000 mortgage = $700,000.\n\n**Section 291** applies to a C corporation's building. With straight-line depreciation there is no §1250 recapture, and a corporation has no 25% layer. Instead, 20% of the lesser of the gain or the depreciation is ordinary.\n\nThe gain is $700,000 - ($800,000 - $250,000) - $20,000 of costs = $130,000. So the ordinary amount is 20% × $130,000 = $26,000. See [Character: Apply the Rules in Order](/tcp/property-transactions/how-to-review-asset-disposition-schedules#character-apply-the-rules-in-order).",
       "followups": [
         "Why does a mortgage the buyer assumes count as proceeds?",
         "Would an individual seller have unrecaptured §1250 gain here?",
         "Can the $104,000 §1231 gain be hit by the lookback?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00759.mcq-steps.v2",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00759.mcq-explain-choices": 2,
-    "MCQ-TCP-00759.mcq-concept": 2,
+    "MCQ-TCP-00759.mcq-concept": 3,
     "MCQ-TCP-00759.mcq-steps": 2
   }
 }

@@ -3,33 +3,33 @@
   "hash": "3b609f11b2c5",
   "answers": [
     {
-      "id": "MCQ-AUD-00815.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00815.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is that year-end inventory included goods already sold and shipped. A subsequently discovered fact must have existed at the report date and be one that, had the auditor known of it then, might have caused it to revise the report. Only the inventory error meets both parts.\n\n**A fire on April 2 destroyed Grizzly's main warehouse.** The fire happened weeks after the March 5 report date. It did not exist when the report was dated, so it could not have changed the report. After the report date, the auditor has no duty to search for or act on new events like this.\n\n**Grizzly lost its largest customer to a competitor in April.** This is also a new event after the report date. It may matter a great deal to Grizzly's future, but it says nothing about whether the Year 1 statements were right when the auditor reported on them.\n\n**A new tariff in April raised the cost of Grizzly's main materials.** Like the fire and the lost customer, the tariff is a condition that arose after the report date. It is not a fact about the audited statements.\n\n**Year-end inventory included goods already sold and shipped.** This is the answer. The error was in the December 31 balances, so it existed at the report date. Had the auditor known of a material inventory overstatement on March 5, it might have revised its report. So the auditor must respond: discuss it with management and determine whether the statements need revision. Because the report was released on March 12, the steps for a report already released apply.",
+      "text": "The answer is that year-end inventory included goods already sold and shipped. A subsequently discovered fact must have existed at the report date and might have caused the auditor to revise the report.\n\n**A fire on April 2 destroyed Grizzly's main warehouse.** The fire came after the March 5 report date, so it could not have changed the report.\n\n**Grizzly lost its largest customer to a competitor in April.** This is a new event. It says nothing about whether the Year 1 statements were right.\n\n**A new tariff in April raised the cost of Grizzly's main materials.** This is also a new condition, not a fact about the audited statements.\n\n**Year-end inventory included goods already sold and shipped.** This is the answer. The error existed in the December 31 balances. The auditor discusses it with management and determines whether to revise, using the steps for a report already released.",
       "followups": [
         "What steps follow once the auditor learns of the error?",
         "What if management refuses to revise the statements?",
         "Must the auditor search for facts like this after release?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00815.mcq-concept.v1",
+      "id": "MCQ-AUD-00815.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what counts as a subsequently discovered fact.\n\nThe report date ends the auditor's responsibility to search for subsequent events. After it, the auditor has no obligation to perform audit procedures on the financial statements. But it cannot ignore what comes to its attention. A **subsequently discovered fact** is a fact that:\n\n1. becomes known to the auditor after the report date; and\n2. had it been known at that date, might have caused the auditor to revise the report.\n\nThe second part means the fact must have existed at the report date. A new event after the report date, however important, cannot have changed a report already dated.\n\n| Matter learned in April | Existed on March 5? | Subsequently discovered fact? |\n|---|---|---|\n| Fire on April 2 | No | No |\n| Largest customer lost in April | No | No |\n| Tariff in April | No | No |\n| Year-end inventory overstated by goods already shipped | Yes | Yes |\n\nThe inventory error was in the December 31 balances, so the auditor responds. Grizzly's report was released on March 12, so the auditor discusses the error with management and those charged with governance, determines whether the statements need revision, and, if they do, asks how management intends to address it. The fire, the lost customer, and the tariff call for no action by the auditor.",
+      "text": "The report date ends the duty to search for subsequent events. But the auditor cannot ignore what comes to light.\n\nA **subsequently discovered fact**:\n\n1. becomes known to the auditor after the report date; and\n2. had it been known then, might have caused the auditor to revise the report.\n\nSo it must have existed at the report date. A later event, however important, cannot change a report already dated. The fire, lost customer, and tariff are later events. The inventory error was in the December 31 balances, so the auditor responds. Because the report was released March 12, the auditor follows the released-report steps.",
       "followups": [
         "How does release on March 12 change the auditor's response?",
         "Would an error found on March 8 be handled differently?",
         "Would the April fire matter in a registration statement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00815.mcq-explain-choices": 1,
-    "MCQ-AUD-00815.mcq-concept": 1,
+    "MCQ-AUD-00815.mcq-explain-choices": 2,
+    "MCQ-AUD-00815.mcq-concept": 2,
     "MCQ-AUD-00815.mcq-remember": 1
   }
 }

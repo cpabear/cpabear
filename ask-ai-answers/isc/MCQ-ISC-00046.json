@@ -3,33 +3,33 @@
   "hash": "c37977e823cf",
   "answers": [
     {
-      "id": "MCQ-ISC-00046.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00046.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is out-of-date documentation. The receiving control still operates, in electronic form, and does what the signed report did. Only the narrative has fallen behind.\n\n**Out-of-date documentation.** This is the answer. Bear's process has changed: the clerk scans each packing slip into the ERP system instead of signing a paper report. The system records the quantity received, the clerk's user ID, and the time, and it will not release payment until the receipt is recorded. That achieves the same control, so nothing is wrong with the process. The narrative should be updated to describe it.\n\n**An inefficient step.** An inefficient step adds work without adding control. The electronic receipt is not an extra step on top of the process; it replaced the manual one and still controls payment.\n\n**A control missing from the design.** Nothing is missing. The electronic receipt records who received the goods and blocks payment until it is entered, so the design still has a receiving control.\n\n**A deviation from a documented control.** A deviation is a documented control that was not performed. This choice is the main trap, because the clerk really does not sign the paper report the narrative calls for. But the control itself, recording the receipt before payment, was performed, just in a different form than the narrative describes.\n\nThe auditor would also note a limit of the procedure: a walkthrough shows that the electronic control is implemented, not that it operated throughout the year.",
+      "text": "The answer is out-of-date documentation. The receiving control still operates, now electronically, so only the narrative has fallen behind.\n\n**Out-of-date documentation.** This is the answer. The scan records quantity, user, and time and blocks payment until receipt, which achieves the same control. Update the narrative.\n\n**An inefficient step.** That is work that adds no control. The scan replaced the manual step and controls payment.\n\n**A control missing from the design.** Nothing is missing: receipt is still recorded before payment.\n\n**A deviation from a documented control.** A deviation is a documented control not performed. The clerk did not sign the paper report, but the control itself was performed in another form.",
       "followups": [
         "What would make this difference a deviation instead?",
         "What does a walkthrough compare at each step?",
         "Why doesn't a walkthrough prove the control operated all year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00046.mcq-concept.v1",
+      "id": "MCQ-ISC-00046.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how an auditor classifies the differences found in a walkthrough.\n\nA walkthrough traces a transaction from initiation through processing, recording, and reporting, and compares each observed step, document, person, and tool with the organization's documentation: flowcharts, business process diagrams, and narratives. Each difference is then sorted by what it means:\n\n| Classification | What the auditor sees |\n|---|---|\n| Out-of-date documentation | The process changed but still achieves the control; the documentation did not keep up |\n| Inefficient step | Work that adds no control |\n| Control missing from the design | Neither the documentation nor the process addresses a risk |\n| Deviation | A documented control that was not performed |\n\nThe deciding question is whether the control's purpose is still met. At Bear, the narrative calls for a signed paper receiving report. In practice, the clerk scans the packing slip, and the ERP system records the quantity, the clerk's user ID, and the time, and blocks payment until the receipt is recorded. The paper is gone, but the control is not: receipt is still recorded by an identified person before payment. So the process is fine and the narrative is stale.\n\nThat is why the difference is out-of-date documentation, and the fix is to revise the narrative. The chapter adds one caution: a walkthrough shows only that the electronic control is implemented, not that it operated throughout the period. See [Reconciling Actual Processes to Documented Procedures](/isc/information-systems/enterprise-and-accounting-information-systems#reconciling-actual-processes-to-documented-procedures).",
+      "text": "A walkthrough traces a transaction and compares what actually happens with the flowcharts and narratives. A difference may be:\n\n- **out-of-date documentation:** the process changed but still achieves the control,\n- **inefficient step:** work that adds no control,\n- **missing control:** nothing addresses a risk,\n- **deviation:** a documented control was not performed.\n\nAsk whether the control's purpose is still met. Bear still records receipt before payment, so the narrative is just stale. A walkthrough shows the control is in place, not that it worked all year. See [Reconciling Actual Processes to Documented Procedures](/isc/information-systems/enterprise-and-accounting-information-systems#reconciling-actual-processes-to-documented-procedures).",
       "followups": [
         "What forms of process documentation are common?",
         "What is a business process diagram?",
         "Does the electronic receipt strengthen the audit trail?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00046.mcq-explain-choices": 1,
-    "MCQ-ISC-00046.mcq-concept": 1,
+    "MCQ-ISC-00046.mcq-explain-choices": 2,
+    "MCQ-ISC-00046.mcq-concept": 2,
     "MCQ-ISC-00046.mcq-remember": 1
   }
 }

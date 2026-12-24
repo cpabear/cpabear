@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-00569.mcq-concept.v1",
+      "id": "MCQ-AUD-00569.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests who should receive a confirmation request, which matters as much as what the request asks.\n\nThe idea is simple: a confirmation is evidence only if the person answering actually knows the answer. Responses are more relevant and reliable when the request goes to someone at the confirming party who is knowledgeable about the information being confirmed. Different people at the same customer know different things:\n\n| Person at the customer | Can confirm |\n|---|---|\n| Accounts payable clerk | Amounts billed, paid, and owed |\n| Receiving staff | Goods that actually arrived |\n| The manager who negotiated the deal | The terms: delivery, returns, payment, holding arrangements |\n\nA second requirement is hidden in the choices: the respondent must be a third party. Someone at the entity being audited, however well informed, cannot provide an external confirmation.\n\nApplied to Bear: the auditor wants to confirm the terms of a bill-and-hold arrangement, under which the customer asked Bear to store $800,000 of finished goods until its new warehouse opens. The goods have not been delivered, so receiving staff have seen nothing, and the payables clerk sees invoices, not terms. The operations director who negotiated the arrangement is the knowledgeable person, so the request goes there. See [Confirming Terms and Side Agreements](/aud/audit-evidence-and-procedures/external-confirmations#confirming-terms-and-side-agreements).",
+      "text": "A confirmation is evidence only if the person answering actually knows the answer. Different people at one customer know different things.\n\n| Person at the customer | Can confirm |\n|---|---|\n| Accounts payable clerk | Amounts billed, paid, and owed |\n| Receiving staff | Goods that actually arrived |\n| The manager who negotiated the deal | The terms: delivery, returns, payment, holding arrangements |\n\nThe respondent must also be a third party. Someone at the company being audited cannot give an external confirmation.\n\nBear's auditor is confirming the terms of a bill-and-hold arrangement, so the request goes to the person who negotiated it. See [Confirming Terms and Side Agreements](/aud/audit-evidence-and-procedures/external-confirmations#confirming-terms-and-side-agreements).",
       "followups": [
         "Can the auditor rely on Bear for the director's contact details?",
         "What other terms are commonly confirmed with customers?",
         "How does a side agreement differ from a bill-and-hold arrangement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-AUD-00569.mcq-explain-choices": 1,
-    "MCQ-AUD-00569.mcq-concept": 1,
+    "MCQ-AUD-00569.mcq-concept": 2,
     "MCQ-AUD-00569.mcq-remember": 1
   }
 }

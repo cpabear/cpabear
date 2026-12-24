@@ -3,33 +3,33 @@
   "hash": "a89ce39c3326",
   "answers": [
     {
-      "id": "MCQ-AUD-00835.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00835.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to request that management extend its evaluation through March 15, Year 3. For a nonissuer under U.S. GAAP, the evaluation must cover one year after the date the statements are available to be issued, and when management's evaluation falls short, AU-C 570 has the auditor ask management to extend it.\n\n**Request that management extend its evaluation through March 15, Year 3.** This is the answer. Kodiak's statements will be available to be issued on March 15, Year 2, so the required period runs through March 15, Year 3. Management stopped at December 31, Year 2, about two and a half months short. The auditor's evaluation covers the same period as management's, so it asks management to extend the evaluation to the full period.\n\n**Accept it, because it covers one year beyond the balance sheet date.** One year beyond the balance sheet date is the AS 2415 limit for an issuer's auditor. Kodiak is a nonissuer, and ASC 205-40 requires one year after the date the statements are issued or available to be issued. Looking ahead twelve months from year-end is a common habit, which is why this choice is tempting.\n\n**Express a qualified opinion, because the evaluation period is too short.** This skips a step. A short period calls first for a request to extend it. The auditor considers the effect on its report only if management is unwilling to extend the evaluation and the auditor cannot then obtain sufficient appropriate evidence.\n\n**Extend the evaluation through March 15, Year 3, using the auditor's own forecast.** The evaluation stays management's. The auditor evaluates it but does not prepare it, so it asks management to do the work.\n\nThe controller's twelve years of service are there to distract; they have nothing to do with the evaluation period.",
+      "text": "The answer is to request that management extend its evaluation through March 15, Year 3. A nonissuer's evaluation must cover one year after the statements are available to be issued.\n\n**Request that management extend its evaluation through March 15, Year 3.** This is the answer. Management stopped at December 31, Year 2, about two and a half months short.\n\n**Accept it, because it covers one year beyond the balance sheet date.** That is the AS 2415 limit for issuers. Kodiak is a nonissuer under U.S. GAAP.\n\n**Express a qualified opinion, because the evaluation period is too short.** This skips a step. First request an extension. The report is affected only if management refuses and the evidence cannot otherwise be obtained.\n\n**Extend the evaluation through March 15, Year 3, using the auditor's own forecast.** The evaluation stays management's. The auditor does not prepare it.",
       "followups": [
         "What if management refuses to extend the evaluation?",
         "What if management had made no evaluation at all?",
         "Would an issuer's auditor accept the December 31 period?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00835.mcq-concept.v1",
+      "id": "MCQ-AUD-00835.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what the auditor does when management's going concern evaluation does not reach far enough.\n\nFor a nonissuer, AU-C 570 has the auditor's evaluation cover the same period as management's, which is the period the framework requires. Under ASC 205-40, that is one year after the date the financial statements are issued or available to be issued. Management sometimes stops short, often because it looked ahead twelve months from the balance sheet date out of habit. AU-C 570 sets out the response:\n\n1. If management's evaluation covers less than the required period, the auditor **requests that management extend it** to the full period.\n2. If conditions have been identified and management has made no evaluation, the auditor **requests that management make one**.\n3. If management is unwilling, the auditor considers the implications for the report. Without management's evaluation, the auditor may be unable to obtain sufficient appropriate evidence, a scope limitation: a qualified opinion if the possible effects are material but not pervasive, or a disclaimer if they are pervasive.\n\nThroughout, the evaluation stays management's. The auditor evaluates it but does not prepare it.\n\nKodiak's statements will be available to be issued on March 15, Year 2, so the period runs through March 15, Year 3. Management's evaluation, prompted by two years of negative operating cash flows, stops at December 31, Year 2. So the auditor requests that management extend it through March 15, Year 3. See [When Management's Evaluation Falls Short](/aud/completing-the-audit-and-reporting/going-concern#when-managements-evaluation-falls-short).",
+      "text": "For a nonissuer, the auditor's evaluation covers the same period as management's: under ASC 205-40, one year after the statements are issued or available to be issued. Under AU-C 570:\n\n1. If management's evaluation is shorter, the auditor **requests an extension**.\n2. If conditions are identified and there is no evaluation, the auditor **requests one**.\n3. If management is unwilling, the auditor considers the report effect. Lacking sufficient evidence is a scope limitation: qualified if material but not pervasive, a disclaimer if pervasive.\n\nKodiak's statements are available March 15, Year 2, so the period runs to March 15, Year 3.\n\nSee [When Management's Evaluation Falls Short](/aud/completing-the-audit-and-reporting/going-concern#when-managements-evaluation-falls-short).",
       "followups": [
         "Why must the evaluation stay management's?",
         "How would the period differ if Kodiak were an issuer?",
         "Are negative operating cash flows enough for substantial doubt?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00835.mcq-explain-choices": 1,
-    "MCQ-AUD-00835.mcq-concept": 1,
+    "MCQ-AUD-00835.mcq-explain-choices": 2,
+    "MCQ-AUD-00835.mcq-concept": 2,
     "MCQ-AUD-00835.mcq-remember": 1
   }
 }

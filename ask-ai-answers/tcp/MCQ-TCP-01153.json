@@ -3,32 +3,32 @@
   "hash": "6b4947da9777",
   "answers": [
     {
-      "id": "MCQ-TCP-01153.mcq-explain-choices.v2",
+      "id": "MCQ-TCP-01153.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the sale to the county after written notice that the county will condemn the lot. A sale under threat of condemnation is treated as a condemnation, but only when the threat is real: the owner has been notified, or has reasonable grounds to believe, that condemnation is imminent.\n\n**Sale to a developer after hearing rumors.** A rumor that the county may someday need the land is not a threat of condemnation. Nobody with the power to condemn has told Honey anything, and nothing suggests a taking is imminent. The sale is voluntary, and the gain is taxed.\n\n**Sale to the county, which has said it will not condemn.** Selling to a government does not by itself make a sale involuntary. Here the county has ruled out condemnation, so Honey could simply have refused to sell. It chose to sell, which makes this an ordinary taxable sale.\n\n**Sale to the county after written notice.** This is the answer. The county has told Honey in writing that it will take the lot, so Honey is selling only because the property is about to be taken anyway. The sale is treated as a condemnation, and Honey can elect §1033. Because the lot is real property used in its business, Honey has 3 years after the close of the year the gain is realized to buy replacement property, and any like-kind real property qualifies.\n\n**Sale because a new highway cut traffic.** The highway hurt the lot's value, but the county did not take or threaten to take Honey's lot. A drop in value from a government project nearby is not a condemnation, so the sale is voluntary and taxable.",
+      "text": "The answer is the sale to the county after written notice that the county will condemn the lot. A sale under threat of condemnation is treated as a condemnation if the threat is real: the owner has been notified, or reasonably believes, that condemnation is imminent.\n\n**Sale to a developer after hearing rumors.** A rumor that the county may someday need the land is not a threat. The sale is voluntary.\n\n**Sale to the county, which has said it will not condemn.** Selling to a government is not enough. Honey could have refused.\n\n**Sale to the county after written notice.** This is the answer. Honey can elect §1033, with 3 years after the close of the year of gain to buy like-kind real property.\n\n**Sale because a new highway cut traffic.** Lost value from a government project is not a taking or a threat of one.",
       "followups": [
         "What replacement property would qualify for Honey's lot?",
         "How long does Honey have to buy the replacement?",
         "What if Honey sells but never buys a replacement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-TCP-01153.mcq-concept.v2",
+      "id": "MCQ-TCP-01153.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests when a sale counts as a sale under threat of condemnation, which §1033 treats as an involuntary conversion.\n\nThe idea: an owner who sells to the government because the government is about to take the property anyway has not really chosen to sell. Forcing it to wait for a formal condemnation just to get deferral would make no sense, so the law treats the sale as the condemnation. But an owner who sells for any other reason, even to a government or because of a government project, has made an ordinary sale.\n\nThe rule: a sale under threat of condemnation is treated as a condemnation, so the owner may elect §1033 and defer gain by reinvesting the proceeds. The threat must be real: the owner must have been notified, or have reasonable grounds to believe, that condemnation is imminent. A rumor is not enough. For real property held for business or investment, the replacement period is 3 years and the like-kind standard applies.\n\nApplied to Honey: only the sale after the county's written notice of condemnation meets the test. The rumor sale, the sale to a county that has ruled out condemnation, and the sale prompted by lost traffic are all voluntary, so their gains are taxed. Had Honey sold after the notice for $200,000 with a basis of $120,000 and reinvested $185,000, it would recognize $15,000, as in the chapter's example.\n\nThe chapter covers this in [Example 9: Sale Under Threat of Condemnation](/tcp/property-transactions/nontaxable-disposition-of-assets#example-9-sale-under-threat-of-condemnation).",
+      "text": "An owner who sells because the government is about to take the property anyway has not really chosen to sell. So a sale under threat of condemnation is treated as a condemnation, and the owner may elect §1033.\n\nThe threat must be real: the owner must have been notified, or have reasonable grounds to believe, that condemnation is imminent. A rumor is not enough. For business or investment real property, the replacement period is then 3 years and the like-kind standard applies.\n\nOnly Honey's sale after written notice meets this. See [Example 9: Sale Under Threat of Condemnation](/tcp/property-transactions/nontaxable-disposition-of-assets#example-9-sale-under-threat-of-condemnation).",
       "followups": [
         "What if the county's threat came only by phone?",
         "Does the replacement have to be another parking lot?",
         "What if Honey reinvested only part of the proceeds?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-TCP-01153.mcq-explain-choices": 2,
-    "MCQ-TCP-01153.mcq-concept": 2
+    "MCQ-TCP-01153.mcq-explain-choices": 3,
+    "MCQ-TCP-01153.mcq-concept": 3
   }
 }

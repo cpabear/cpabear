@@ -3,33 +3,33 @@
   "hash": "e1dfed86c462",
   "answers": [
     {
-      "id": "MCQ-AUD-00655.mcq-explain-choices.v1",
+      "id": "MCQ-AUD-00655.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is raising tolerable misstatement to $180,000. With no misstatements expected, the PPS sampling interval is tolerable misstatement divided by the reliability factor, so a higher tolerable misstatement widens it: $150,000 ÷ 2.31, about $64,935, becomes $180,000 ÷ 2.31, about $77,922.\n\n**Raising tolerable misstatement to $180,000.** This is the answer. The wider interval means fewer selections: the sample falls from $5,000,000 × 2.31 ÷ $150,000 = 77 to $5,000,000 × 2.31 ÷ $180,000 = 64.2, rounded up to 65. That fits the rule that a higher tolerable misstatement means a smaller sample.\n\n**Raising the confidence level to 95%.** Higher confidence raises the reliability factor from 2.31 to 3.00, which narrows the interval to $150,000 ÷ 3.00 = $50,000 and enlarges the sample to $5,000,000 ÷ $50,000 = 100.\n\n**Raising expected misstatement to $20,000.** Expected misstatement, times the expansion factor, is subtracted from tolerable misstatement before dividing by the reliability factor. At 90% confidence the chapter's expansion factor is 1.5, so the interval narrows to ($150,000 - $20,000 × 1.5) ÷ 2.31, about $51,948, and the sample grows.\n\n**Raising the recorded balance to $6,000,000.** The interval is tolerable misstatement divided by the reliability factor, so the recorded balance does not appear in it. A larger balance divided by the same interval means a larger sample: $6,000,000 × 2.31 ÷ $150,000 = 92.4, rounded up to 93.",
+      "text": "The answer is raising tolerable misstatement to $180,000. With no misstatements expected, the interval is tolerable misstatement ÷ reliability factor.\n\n**Raising tolerable misstatement to $180,000.** This is the answer. The interval widens from $150,000 ÷ 2.31, about $64,935, to $180,000 ÷ 2.31, about $77,922.\n\n**Raising the confidence level to 95%.** The factor rises from 2.31 to 3.00, which narrows the interval to $150,000 ÷ 3.00 = $50,000.\n\n**Raising expected misstatement to $20,000.** This amount, times the 1.5 expansion factor at 90%, comes off tolerable misstatement: ($150,000 - $20,000 × 1.5) ÷ 2.31, about $51,948. The interval narrows.\n\n**Raising the recorded balance to $6,000,000.** The balance is not in the interval formula. A larger balance just needs more items.",
       "followups": [
         "Why doesn't the recorded balance affect the interval?",
         "What does a wider interval mean for basic precision?",
         "How is the random start chosen within the interval?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-AUD-00655.mcq-concept.v1",
+      "id": "MCQ-AUD-00655.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what drives the PPS sampling interval. The interval is the spacing between selected dollars: the auditor picks a random start and then selects every interval-th dollar after it. With no misstatements expected, the two formulas are:\n\nSample size = Recorded balance × Reliability factor ÷ Tolerable misstatement\n\nSampling interval = Recorded balance ÷ Sample size = Tolerable misstatement ÷ Reliability factor\n\nThe second form shows what the interval depends on, and what it does not:\n\n| Change | Effect on interval | Effect on sample size |\n|---|---|---|\n| Higher tolerable misstatement | Wider | Smaller |\n| Higher confidence (larger reliability factor) | Narrower | Larger |\n| More expected misstatement | Narrower | Larger |\n| Larger recorded balance | None | Larger |\n\nThe recorded balance cancels out of the interval: more dollars simply mean more steps of the same size.\n\nFor Panda Industries, only the higher tolerable misstatement widens the interval, from $150,000 ÷ 2.31, about $64,935, to $180,000 ÷ 2.31, about $77,922. Raising confidence to 95% raises the factor to 3.00, and expected misstatement eats into tolerable misstatement; both narrow the interval. The larger balance leaves the interval alone and adds items. See [Sample Size and Sampling Interval](/aud/audit-sampling/sampling-for-substantive-tests#sample-size-and-sampling-interval).",
+      "text": "The interval is the spacing between selected dollars. With no misstatements expected:\n\nSampling interval = Tolerable misstatement ÷ Reliability factor\n\n| Change | Interval | Sample size |\n|---|---|---|\n| Higher tolerable misstatement | Wider | Smaller |\n| Higher confidence | Narrower | Larger |\n| More expected misstatement | Narrower | Larger |\n| Larger recorded balance | No change | Larger |\n\nThe recorded balance cancels out: more dollars mean more steps of the same size.\n\nSo only raising Panda's tolerable misstatement widens the interval. See [Sample Size and Sampling Interval](/aud/audit-sampling/sampling-for-substantive-tests#sample-size-and-sampling-interval).",
       "followups": [
         "Why does a narrower interval enlarge the sample?",
         "Which items are certain to be selected at this interval?",
         "How does the expansion factor enter the interval?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-AUD-00655.mcq-explain-choices": 1,
-    "MCQ-AUD-00655.mcq-concept": 1,
+    "MCQ-AUD-00655.mcq-explain-choices": 2,
+    "MCQ-AUD-00655.mcq-concept": 2,
     "MCQ-AUD-00655.mcq-remember": 1
   }
 }

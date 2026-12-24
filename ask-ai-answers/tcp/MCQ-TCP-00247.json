@@ -3,16 +3,16 @@
   "hash": "788d20012b07",
   "answers": [
     {
-      "id": "MCQ-TCP-00247.mcq-explain-choices.v1",
+      "id": "MCQ-TCP-00247.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $408,000. Bear Co. owns 60% of a CFC, so it includes 60% of the CFC's Subpart F income in full, $120,000, and 60% of its tested income as NCTI, $480,000, less the 40% §250 deduction of $192,000: $120,000 + $288,000 = $408,000. Nothing has to be distributed for the inclusion to happen.\n\n**$360,000.** This applies the 40% deduction to both kinds of income: 60% × ($200,000 + $800,000) × 60% = $360,000. The §250 deduction is for the NCTI inclusion only. Subpart F income, such as this passive interest, is included in full.\n\n**$408,000.** This is the answer: $120,000 of Subpart F income plus $480,000 of NCTI less $192,000, or $288,000. The U.S. tax on it is 21% × $408,000 = $85,680.\n\n**$600,000.** This is $120,000 + $480,000 with no §250 deduction. A domestic C corporation deducts 40% of its NCTI inclusion, so only 60% of the $480,000 is taxed.\n\n**$680,000.** This counts all of Bear GmbH's income rather than Bear Co.'s 60% share: the full $200,000 of Subpart F income plus $800,000 of tested income less the 40% deduction, $480,000. A U.S. shareholder includes only its pro rata share of each, so the 40% that foreign persons own is left out.\n\nThe order of the steps is: take the share first, then apply the deduction to the NCTI piece only.",
+      "text": "The answer is $408,000. Bear Co. includes its 60% share of both kinds of CFC income, but only the net CFC tested income (NCTI) gets the 40% deduction.\n\n**$360,000.** This takes the 40% deduction on both kinds of income: 60% × ($200,000 + $800,000) × 60% = $360,000. The §250 deduction is for NCTI only. Subpart F income, such as this passive interest, is included in full.\n\n**$408,000.** This is the answer. Subpart F income is 60% × $200,000 = $120,000. NCTI is 60% × $800,000 = $480,000, less 40% ($192,000), or $288,000. Together: $408,000. No distribution is needed.\n\n**$600,000.** This adds $120,000 and $480,000 but skips the §250 deduction. A domestic C corporation deducts 40% of its NCTI inclusion.\n\n**$680,000.** This counts all of Bear GmbH's income: $200,000, plus $800,000 less 40%. Bear Co. includes only its 60% share. Foreign persons own the other 40%.",
       "followups": [
         "What if Bear GmbH had paid foreign income tax?",
         "What if all of Bear GmbH's income were tested income?",
         "Who counts as a U.S. shareholder of a CFC?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-TCP-00247.mcq-concept.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00247.mcq-explain-choices": 1,
+    "MCQ-TCP-00247.mcq-explain-choices": 2,
     "MCQ-TCP-00247.mcq-concept": 1,
     "MCQ-TCP-00247.mcq-steps": 1
   }

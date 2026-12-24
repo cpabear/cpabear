@@ -6,9 +6,9 @@
       "hash": "dfdce0b79f39",
       "answers": [
         {
-          "id": "tcp-passive-activity-and-at-risk-loss-limitations.order-of-loss-limits.card-plain.v1",
+          "id": "tcp-passive-activity-and-at-risk-loss-limitations.order-of-loss-limits.card-plain.v2",
           "preset": "card-plain",
-          "text": "A loss from a business you own has to pass through four gates before it can cut your tax, and each gate asks its own question. Did you invest enough to have this loss? Could you truly lose that money? Did you work in the business, or only put money in? And is the year's total loss too big to use at once?\n\nThe gates always come in the same order, and whatever is turned away waits at the gate that stopped it. Only the part that gets through is looked at by the next one, so no dollar is ever held up in two places.",
+          "text": "A loss passes four gates in order: did you invest enough, could you really lose that money, did you work in the business, and is the year's total too large? A loss stopped at one gate waits there. Only what gets through goes on.",
           "followups": [
             "Do C corporation shareholders face these limits?",
             "Why does basis come before at-risk?",
@@ -30,9 +30,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-passive-activity-and-at-risk-loss-limitations.order-of-loss-limits.card-matters.v1",
+          "id": "tcp-passive-activity-and-at-risk-loss-limitations.order-of-loss-limits.card-matters.v2",
           "preset": "card-matters",
-          "text": "The limit that stops a loss decides what will free it. Suppose a preparer sees $30,000 blocked and labels it a passive loss when it was really short of basis. The next year, $30,000 of passive income arrives and the preparer deducts the loss against it. The client had no right to that deduction, and the IRS will want the tax back with interest and perhaps a penalty.\n\nThe opposite error hurts too. A client told to put more cash into the business to free a passive loss gives up the cash and gets no deduction. Working the limits in order is what keeps each dollar under the right label.",
+          "text": "The stopping limit decides what frees a loss. Calling a $30,000 basis loss passive could lead to deducting it against passive income next year, with no right to. Then tax, interest, and maybe a penalty follow. Or a client may add cash to free a passive loss, which frees nothing.",
           "followups": [
             "How are the suspended amounts tracked year to year?",
             "Can one loss be split among several limits?",
@@ -43,9 +43,9 @@
         }
       ],
       "versions": {
-        "tcp-passive-activity-and-at-risk-loss-limitations.order-of-loss-limits.card-plain": 1,
+        "tcp-passive-activity-and-at-risk-loss-limitations.order-of-loss-limits.card-plain": 2,
         "tcp-passive-activity-and-at-risk-loss-limitations.order-of-loss-limits.card-example": 1,
-        "tcp-passive-activity-and-at-risk-loss-limitations.order-of-loss-limits.card-matters": 1
+        "tcp-passive-activity-and-at-risk-loss-limitations.order-of-loss-limits.card-matters": 2
       }
     },
     {
@@ -100,9 +100,9 @@
       "hash": "a3e0907093e6",
       "answers": [
         {
-          "id": "tcp-passive-activity-and-at-risk-loss-limitations.what-releases-a-suspended-loss.card-plain.v1",
+          "id": "tcp-passive-activity-and-at-risk-loss-limitations.what-releases-a-suspended-loss.card-plain.v2",
           "preset": "card-plain",
-          "text": "Each limit holds back a loss for a reason, and the loss comes free when that reason goes away.\n\nIf you had not invested enough, invest more or let the business's profits build up your investment. If too little of your own money was on the line, put more on the line. If you were only a bystander, you need income of the same passive kind to set it against, or you need to sell out completely, which shows once and for all what you made or lost.\n\nAn excess business loss skips the waiting room. It turns into a net operating loss and moves to next year.",
+          "text": "A loss comes free when the reason it was held back goes away. Short on basis? Invest more or add income. Short at risk? Put more money on the line. Passive? Earn passive income or sell the whole interest in a taxable sale. An excess business loss becomes a net operating loss.",
           "followups": [
             "Does a loss freed at one limit face the next?",
             "What does \"fully taxable sale\" rule out?",
@@ -137,7 +137,7 @@
         }
       ],
       "versions": {
-        "tcp-passive-activity-and-at-risk-loss-limitations.what-releases-a-suspended-loss.card-plain": 1,
+        "tcp-passive-activity-and-at-risk-loss-limitations.what-releases-a-suspended-loss.card-plain": 2,
         "tcp-passive-activity-and-at-risk-loss-limitations.what-releases-a-suspended-loss.card-example": 1,
         "tcp-passive-activity-and-at-risk-loss-limitations.what-releases-a-suspended-loss.card-matters": 1
       }
@@ -194,9 +194,9 @@
       "hash": "e2ba96f89a44",
       "answers": [
         {
-          "id": "tcp-passive-activity-and-at-risk-loss-limitations.what-lowers-the-amount-at-risk.card-plain.v1",
+          "id": "tcp-passive-activity-and-at-risk-loss-limitations.what-lowers-the-amount-at-risk.card-plain.v2",
           "preset": "card-plain",
-          "text": "The amount at risk is a running balance of what you still stand to lose, and it shrinks whenever your exposure does.\n\nTake money out, and that money is safe in your pocket. Deduct a loss, and you have already had the tax benefit of that part of your investment, so it cannot support another. Pay off a loan you were personally liable for, and nobody can come after you for it. Get someone's promise to cover your losses, and the danger is theirs. In all four cases there is less of your own money left on the line, so there is less room for losses.",
+          "text": "Your amount at risk is what you still stand to lose. Taking money out, deducting losses, repaying a loan you were personally liable for, or getting protection against loss all shrink it. Each leaves less of your own money exposed, so there is less room for losses.",
           "followups": [
             "When during the year is the balance measured?",
             "Can the balance go below zero?",
@@ -231,7 +231,7 @@
         }
       ],
       "versions": {
-        "tcp-passive-activity-and-at-risk-loss-limitations.what-lowers-the-amount-at-risk.card-plain": 1,
+        "tcp-passive-activity-and-at-risk-loss-limitations.what-lowers-the-amount-at-risk.card-plain": 2,
         "tcp-passive-activity-and-at-risk-loss-limitations.what-lowers-the-amount-at-risk.card-example": 1,
         "tcp-passive-activity-and-at-risk-loss-limitations.what-lowers-the-amount-at-risk.card-matters": 1
       }
@@ -241,9 +241,9 @@
       "hash": "b3fdb3212617",
       "answers": [
         {
-          "id": "tcp-passive-activity-and-at-risk-loss-limitations.qualified-nonrecourse-financing.card-plain.v1",
+          "id": "tcp-passive-activity-and-at-risk-loss-limitations.qualified-nonrecourse-financing.card-plain.v2",
           "preset": "card-plain",
-          "text": "Most real estate is bought with loans where the lender can take the building but cannot come after the owner. Under the general rule, none of that money would be at risk, and few property investors could deduct a loss.\n\nSo Congress made an exception for ordinary mortgages. If an independent bank lent the money against the property, the loan is treated as at risk. The bank's own caution is the safeguard: it will not lend more than the property is worth. A seller has no such caution. A seller can agree to any price if the buyer never has to pay, so a loan from the seller is left out.",
+          "text": "With a nonrecourse loan, you cannot lose more than the building, so normally it is not at risk. Congress made an exception for real estate loans from unrelated commercial lenders or government, since a lender will not overlend. A seller might inflate the price, so seller loans never qualify.",
           "followups": [
             "Does a loan from my parents qualify?",
             "Does a government-guaranteed loan qualify?",
@@ -278,7 +278,7 @@
         }
       ],
       "versions": {
-        "tcp-passive-activity-and-at-risk-loss-limitations.qualified-nonrecourse-financing.card-plain": 1,
+        "tcp-passive-activity-and-at-risk-loss-limitations.qualified-nonrecourse-financing.card-plain": 2,
         "tcp-passive-activity-and-at-risk-loss-limitations.qualified-nonrecourse-financing.card-example": 1,
         "tcp-passive-activity-and-at-risk-loss-limitations.qualified-nonrecourse-financing.card-matters": 1
       }
@@ -429,9 +429,9 @@
       "hash": "9920dc554bb9",
       "answers": [
         {
-          "id": "tcp-passive-activity-and-at-risk-loss-limitations.passive-activity-definition.card-plain.v1",
+          "id": "tcp-passive-activity-and-at-risk-loss-limitations.passive-activity-definition.card-plain.v2",
           "preset": "card-plain",
-          "text": "\"Passive\" here means that your money is doing the work and you are not. If you own a piece of a business but do not take a regular, substantial part in running it, it is passive for you, even while it is a full-time job for someone else.\n\nRentals are passive by decree. You might paint every wall and take every call from the tenants, and the law still starts from the view that rent is a return on property, not on effort. Owners of rental real estate have two ways out of that rule, one based on modest involvement and one for people who work mainly in real estate.",
+          "text": "Passive means your money works and you do not. A business you do not materially participate in is passive for you, even if others work there full time. Rentals are passive by rule, however hard you work, unless one of the rental real estate exceptions applies.",
           "followups": [
             "How many hours make me a material participant?",
             "What are the two rental real estate exceptions?",
@@ -466,7 +466,7 @@
         }
       ],
       "versions": {
-        "tcp-passive-activity-and-at-risk-loss-limitations.passive-activity-definition.card-plain": 1,
+        "tcp-passive-activity-and-at-risk-loss-limitations.passive-activity-definition.card-plain": 2,
         "tcp-passive-activity-and-at-risk-loss-limitations.passive-activity-definition.card-example": 1,
         "tcp-passive-activity-and-at-risk-loss-limitations.passive-activity-definition.card-matters": 1
       }
@@ -629,9 +629,9 @@
           "written": "2026-12-24"
         },
         {
-          "id": "tcp-passive-activity-and-at-risk-loss-limitations.material-participation-tests.card-example.v1",
+          "id": "tcp-passive-activity-and-at-risk-loss-limitations.material-participation-tests.card-example.v2",
           "preset": "card-example",
-          "text": "Ava runs a fireworks stand that is open three weeks a year. Ava works 90 hours, and nobody else works there. Ben owns a car wash and works 450 hours, while its manager works 1,900.\n\n- **Ava materially participates.** Ava does substantially all of the work, so 90 hours is enough.\n- **Ben does not**, on these four tests. Ben is under 500 hours, did not do most of the work, did less than the manager, and has no second business to combine with this one.\n\nBen worked five times as many hours as Ava. What matters is how the hours measure up under one of the tests, and Ben could still pass with 51 more.",
+          "text": "Ava's fireworks stand is open three weeks a year. Ava works 90 hours, and nobody else works there. Ben works 450 hours at a car wash, and the manager works 1,900.\n\n- **Ava passes:** Ava does substantially all the work.\n- **Ben fails:** under 500 hours, less than the manager, and no other activity to combine.\n\nBen could pass with 51 more hours.",
           "followups": [
             "Could Ben pass because of earlier years?",
             "What if Ben also owned a laundromat?",
@@ -655,7 +655,7 @@
       ],
       "versions": {
         "tcp-passive-activity-and-at-risk-loss-limitations.material-participation-tests.card-plain": 1,
-        "tcp-passive-activity-and-at-risk-loss-limitations.material-participation-tests.card-example": 1,
+        "tcp-passive-activity-and-at-risk-loss-limitations.material-participation-tests.card-example": 2,
         "tcp-passive-activity-and-at-risk-loss-limitations.material-participation-tests.card-matters": 1
       }
     },
@@ -758,9 +758,9 @@
       "hash": "ad19f26f9c8e",
       "answers": [
         {
-          "id": "tcp-passive-activity-and-at-risk-loss-limitations.limited-partner-participation.card-plain.v1",
+          "id": "tcp-passive-activity-and-at-risk-loss-limitations.limited-partner-participation.card-plain.v2",
           "preset": "card-plain",
-          "text": "A limited partner is, by design, an investor: they put in money, and the general partner runs things. So the law starts by assuming that a limited partner is passive, and accepts only strong evidence that this one is different.\n\nThree kinds of evidence count. The partner works there a lot now, more than 500 hours. The partner has a long record of real involvement, in 5 of the last 10 years. Or the business is built on personal service, such as law or accounting, and the partner was involved in any 3 earlier years. The softer tests, such as \"over 100 hours and more than anyone else,\" are not open to them.",
+          "text": "A limited partner is presumed to be a passive investor, so only strong proof counts. Work more than 500 hours this year, or have materially participated in 5 of the last 10 years. For personal service businesses, any 3 earlier years will do. The easier hour tests are not available.",
           "followups": [
             "Why are limited partners treated differently?",
             "Can a limited partner use the $25,000 allowance?",
@@ -795,7 +795,7 @@
         }
       ],
       "versions": {
-        "tcp-passive-activity-and-at-risk-loss-limitations.limited-partner-participation.card-plain": 1,
+        "tcp-passive-activity-and-at-risk-loss-limitations.limited-partner-participation.card-plain": 2,
         "tcp-passive-activity-and-at-risk-loss-limitations.limited-partner-participation.card-example": 1,
         "tcp-passive-activity-and-at-risk-loss-limitations.limited-partner-participation.card-matters": 1
       }
@@ -852,9 +852,9 @@
       "hash": "0ebffee914f3",
       "answers": [
         {
-          "id": "tcp-passive-activity-and-at-risk-loss-limitations.grouping-activities.card-plain.v1",
+          "id": "tcp-passive-activity-and-at-risk-loss-limitations.grouping-activities.card-plain.v2",
           "preset": "card-plain",
-          "text": "The participation tests are run separately for each business, which can be unfair to someone whose businesses are really one operation in two buildings. Grouping lets the owner treat them as one, so the hours are added together.\n\nIt works only when the businesses belong together: same kind of work, same owners, close by, sharing customers, staff, or suppliers. A bakery and the coffee shop that sells its bread fit. A bakery and a boat dealership three states away do not. And an owner normally cannot fold a rental building into a business, because that would be an easy way around the rule that rentals are passive.",
+          "text": "Participation tests run business by business. Grouping lets one owner add the hours together when the businesses really form one economic unit, sharing owners, location, customers, or staff. A bakery and the coffee shop selling its bread fit. A rental building usually cannot be folded into a business.",
           "followups": [
             "Can I change a grouping later?",
             "Must a grouping be disclosed on the return?",
@@ -889,7 +889,7 @@
         }
       ],
       "versions": {
-        "tcp-passive-activity-and-at-risk-loss-limitations.grouping-activities.card-plain": 1,
+        "tcp-passive-activity-and-at-risk-loss-limitations.grouping-activities.card-plain": 2,
         "tcp-passive-activity-and-at-risk-loss-limitations.grouping-activities.card-example": 1,
         "tcp-passive-activity-and-at-risk-loss-limitations.grouping-activities.card-matters": 1
       }
@@ -946,9 +946,9 @@
       "hash": "2b19c3b4f879",
       "answers": [
         {
-          "id": "tcp-passive-activity-and-at-risk-loss-limitations.self-rental-rule.card-plain.v1",
+          "id": "tcp-passive-activity-and-at-risk-loss-limitations.self-rental-rule.card-plain.v2",
           "preset": "card-plain",
-          "text": "Picture an owner with trapped passive losses and a business of their own. They could buy the building, charge their own business a high rent, and create as much \"passive\" income as they needed to use up the losses. The business would deduct the rent, so the family's total income would not change, but the losses would come free.\n\nThe self-rental rule stops that. Rent from a business you work in is treated like the business's own income, so it cannot absorb passive losses. If the building runs at a loss instead, the ordinary rule for rentals applies, and the loss is passive. The owner gets the worse answer both ways.",
+          "text": "Without this rule, an owner could charge their own business high rent and create passive income to absorb trapped losses. So rent from a business you work in counts as nonpassive income. A loss from that rental is still passive. You get the worse answer either way.",
           "followups": [
             "Does it apply if I don't work in the business?",
             "What if I rent to my spouse's business?",
@@ -983,7 +983,7 @@
         }
       ],
       "versions": {
-        "tcp-passive-activity-and-at-risk-loss-limitations.self-rental-rule.card-plain": 1,
+        "tcp-passive-activity-and-at-risk-loss-limitations.self-rental-rule.card-plain": 2,
         "tcp-passive-activity-and-at-risk-loss-limitations.self-rental-rule.card-example": 1,
         "tcp-passive-activity-and-at-risk-loss-limitations.self-rental-rule.card-matters": 1
       }
@@ -1228,9 +1228,9 @@
       "hash": "dae09b52e714",
       "answers": [
         {
-          "id": "tcp-passive-activity-and-at-risk-loss-limitations.real-estate-professional-tests.card-plain.v1",
+          "id": "tcp-passive-activity-and-at-risk-loss-limitations.real-estate-professional-tests.card-plain.v2",
           "preset": "card-plain",
-          "text": "The rule that rentals are always passive makes little sense for someone whose whole career is real estate. So the law lets such people out of it, after checking that real estate is truly their main work.\n\nIt checks two things. Is it a serious amount of time, more than 750 hours? And is it more than half of all the work they do for the year? Someone with another full-time job will nearly always fail the second. Each spouse is judged alone, so two part-timers cannot add up to one professional. And an employee's hours count only when they own a real piece of the employer.",
+          "text": "People whose main work is real estate can escape the rule that rentals are passive. They need over 750 hours in real property businesses where they materially participate, and more than half their work there. One spouse must meet both alone. Hours as an employee count only if you own more than 5% of the employer.",
           "followups": [
             "Which businesses count as real property businesses?",
             "Does passing make my rental losses deductible?",
@@ -1265,7 +1265,7 @@
         }
       ],
       "versions": {
-        "tcp-passive-activity-and-at-risk-loss-limitations.real-estate-professional-tests.card-plain": 1,
+        "tcp-passive-activity-and-at-risk-loss-limitations.real-estate-professional-tests.card-plain": 2,
         "tcp-passive-activity-and-at-risk-loss-limitations.real-estate-professional-tests.card-example": 1,
         "tcp-passive-activity-and-at-risk-loss-limitations.real-estate-professional-tests.card-matters": 1
       }
@@ -1604,9 +1604,9 @@
       "hash": "188bdc98fadb",
       "answers": [
         {
-          "id": "tcp-passive-activity-and-at-risk-loss-limitations.fully-taxable-disposition.card-plain.v1",
+          "id": "tcp-passive-activity-and-at-risk-loss-limitations.fully-taxable-disposition.card-plain.v2",
           "preset": "card-plain",
-          "text": "While you own a passive investment, its losses may be only on paper. The building it depreciates might be rising in value. So the law holds the losses back until it can see how things really turned out.\n\nA complete sale to a stranger settles that. The price is real, the owner is out for good, and the total profit or loss is known. So every suspended loss is let go at once. It covers the gain from the sale, and what is left can offset anything, even a salary. A sale to a family member, or of only a part, does not settle the matter, so it does not open the gate.",
+          "text": "A passive loss may be only on paper while you still own the property. So the law holds it until the final result is known. A fully taxable sale of your whole interest to an unrelated buyer settles it. All suspended losses come free: first against the gain, then even against salary.",
           "followups": [
             "Who counts as a related party?",
             "Is the gain on the sale passive income?",
@@ -1641,7 +1641,7 @@
         }
       ],
       "versions": {
-        "tcp-passive-activity-and-at-risk-loss-limitations.fully-taxable-disposition.card-plain": 1,
+        "tcp-passive-activity-and-at-risk-loss-limitations.fully-taxable-disposition.card-plain": 2,
         "tcp-passive-activity-and-at-risk-loss-limitations.fully-taxable-disposition.card-steps": 1,
         "tcp-passive-activity-and-at-risk-loss-limitations.fully-taxable-disposition.card-matters": 1
       }

@@ -15,16 +15,16 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01130.mcq-concept.v1",
+      "id": "MCQ-BAR-01130.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the effective interest method, the amortization method GASB requires.\n\nThe idea: the bonds cost Polar the market rate, 4%, on whatever it really owes, which is the carrying amount. The bonds pay cash at the stated rate, 5% of face. Because the cash is more than the true cost, the difference reduces the premium each year, the carrying amount falls toward face, and next year's 4% applies to a smaller number.\n\nThe rule: interest expense for a period is the carrying amount at the start of the period times the market rate at issuance. Cash paid is face times the stated rate. Amortization is the difference. With a premium, expense is less than the cash paid, and the amortization grows a little each period.\n\n| Year | Carrying amount, Jan 1 | Interest expense (4%) | Cash interest (5% of face) | Premium amortization | Carrying amount, Dec 31 |\n|---|--:|--:|--:|--:|--:|\n| 1 | $2,162,218 | $86,489 | $100,000 | $13,511 | $2,148,707 |\n| 2 | 2,148,707 | 85,948 | 100,000 | 14,052 | 2,134,655 |\n\nYear 2's government-wide entry:\n\n```journal\nDec 31, Year 2\nDr. Interest Expense[x] 85,948\nDr. Premium on Bonds Payable[l] 14,052\nCr. Cash[a] 100,000\n```\n\nSo the answer is $85,948. See [The Effective Interest Method](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#the-effective-interest-method).",
+      "text": "Under the effective interest method, interest expense is the carrying amount at the start of the period times the market rate at issuance. Cash paid is face times the stated rate. The difference is amortization.\n\nWith a premium, expense is less than the cash paid. The carrying amount falls toward face, so each year's expense is smaller and the amortization grows. GASB requires this method.\n\nSo Year 2 applies 4% to a carrying amount already reduced by Year 1's amortization.\n\nSee [The Effective Interest Method](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#the-effective-interest-method).",
       "followups": [
         "When may Polar use straight-line amortization instead?",
         "How would a discount change the pattern of amortization?",
         "What does the debt service fund record each December 31?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-BAR-01130.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01130.mcq-explain-choices": 1,
-    "MCQ-BAR-01130.mcq-concept": 1,
+    "MCQ-BAR-01130.mcq-concept": 2,
     "MCQ-BAR-01130.mcq-steps": 1
   }
 }

@@ -3,33 +3,33 @@
   "hash": "8922e29688af",
   "answers": [
     {
-      "id": "MCQ-ISC-00716.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00716.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is a qualified opinion for the possible effects of the limitation. The service auditor has not found a misstatement; it cannot get the evidence to know whether one exists, and the possible effects are material but confined.\n\n**A qualified opinion stating that incidents were omitted.** The strength is right, but the basis is wrong. No omitted incident has been found. Stating that incidents were omitted would describe a known misstatement, when the problem is evidence the service auditor could not obtain. The opinion has to be worded to match an unknown.\n\n**An adverse opinion, since management refused the request.** An adverse opinion answers a known misstatement that is material and pervasive. A scope limitation leads to a qualified opinion or a disclaimer, never an adverse opinion, and who imposed it does not change that.\n\n**A qualified opinion for the possible effects of the limitation.** This is the answer. Without the help desk tickets, and with no other records to fill the gap, the service auditor cannot tell whether the incident disclosures are complete. When the possible effects of a scope limitation could be material but are confined to a specific part of the description, the opinion reads: except for the possible effects of the matter, the description is presented in accordance with the criteria.\n\n**A disclaimer of opinion, since management imposed the limitation.** A disclaimer is for possible effects that could be both material and pervasive. A limitation imposed by management does call for considering withdrawal, because a refusal says something about management's cooperation. But the service auditor considered it and decided to stay, and the effects are confined, so a qualified opinion fits.\n\nPanda's 900 customers are there to distract; the count does not affect the answer.",
+      "text": "The answer is a qualified opinion for the possible effects of the limitation. No misstatement has been found. The service auditor simply cannot tell whether one exists.\n\n**A qualified opinion stating that incidents were omitted.** The strength is right, but no omitted incident has been found. The opinion cannot report an unknown as a known misstatement.\n\n**An adverse opinion, since management refused the request.** Adverse answers a known material and pervasive misstatement. A scope limitation leads to a qualified opinion or a disclaimer.\n\n**A qualified opinion for the possible effects of the limitation.** This is the answer. The possible effects are material but confined to the incident disclosures. So the opinion is \"except for\" the possible effects of the matter.\n\n**A disclaimer of opinion, since management imposed the limitation.** A disclaimer is for possible effects that could be material and pervasive. A management-imposed limit calls for considering withdrawal, but the service auditor decided to stay.",
       "followups": [
         "What other records might have filled the gap?",
         "When would the possible effects be pervasive?",
         "How is a scope limitation different from a misstatement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-ISC-00716.mcq-concept.v1",
+      "id": "MCQ-ISC-00716.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how a scope limitation affects the opinion on the description, and how that differs from a misstatement.\n\nThe idea: a misstatement is something the service auditor knows is wrong. A scope limitation is something it cannot check. If management will not show the help desk tickets, the service auditor does not know whether the incident disclosures are complete. They might be fine; they might leave out a serious outage. The opinion has to say exactly that much and no more.\n\nThe rule: when the service auditor cannot obtain sufficient appropriate evidence about part of the description, and other procedures do not fill the gap, it considers how far the possible effects reach.\n\n| | Known misstatement | Scope limitation |\n|---|---|---|\n| Material, confined | Qualified | Qualified for the possible effects |\n| Material and pervasive | Adverse | Disclaimer |\n\nWhen management imposes the limitation, the service auditor also considers whether to withdraw from the engagement, if law or regulation permits.\n\nApplied to Panda: management refuses access to the help desk tickets, and no other records show whether the incident disclosures are complete. The service auditor considered withdrawing and decided to stay, and it judges the possible effects material but confined to the incident disclosures. That is the first row of the right-hand column: a qualified opinion, except for the possible effects of the matter. See [Scope Limitations on the Description](/isc/soc-engagements/evaluating-the-system-description#scope-limitations-on-the-description).",
+      "text": "A misstatement is something the service auditor knows is wrong. A scope limitation is something it cannot check. The opinion must say no more than that.\n\nWhen sufficient appropriate evidence is unavailable and other procedures cannot fill the gap, the reach of the possible effects decides:\n\n| | Known misstatement | Scope limitation |\n|---|---|---|\n| Material, confined | Qualified | Qualified for the possible effects |\n| Material and pervasive | Adverse | Disclaimer |\n\nIf management imposes the limitation, the service auditor also considers withdrawing, where law or regulation permits.\n\nPanda's effects are material but confined to incident disclosures, and the auditor stays, so the opinion is qualified.\n\nSee [Scope Limitations on the Description](/isc/soc-engagements/evaluating-the-system-description#scope-limitations-on-the-description).",
       "followups": [
         "What did Bear Co. do when its old tickets were lost?",
         "Does a limitation imposed by management change the opinion type?",
         "Must the service auditor try other procedures first?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
-    "MCQ-ISC-00716.mcq-explain-choices": 1,
-    "MCQ-ISC-00716.mcq-concept": 1,
+    "MCQ-ISC-00716.mcq-explain-choices": 2,
+    "MCQ-ISC-00716.mcq-concept": 2,
     "MCQ-ISC-00716.mcq-remember": 1
   }
 }

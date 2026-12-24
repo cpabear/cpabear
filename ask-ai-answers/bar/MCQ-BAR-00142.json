@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00142.mcq-concept.v1",
+      "id": "MCQ-BAR-00142.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests what the variable overhead efficiency variance actually measures, which its name hides.\n\nThe idea: no one meters overhead hour by hour. A standard costing system assumes overhead moves with a base, here labor hours, at a standard rate. So when crews work extra hours, the system assumes those hours brought overhead with them, priced at the standard rate.\n\nThe rules:\n\n- **Efficiency variance** = (actual hours - standard hours allowed) × standard variable overhead rate. It is the labor hours variance, priced at the overhead rate.\n- **Spending variance** = actual variable overhead - (actual hours × standard rate). It catches everything else: higher prices for supplies and power, and more of them used per hour.\n\n| What happened | Variance |\n|---|---|\n| 200 extra labor hours × $8 | Variable overhead efficiency, $1,600 U |\n| Paid more for electricity | Variable overhead spending |\n| Used more supplies per hour | Variable overhead spending |\n| Fixed overhead not absorbed | Production volume (fixed overhead) |\n\nSo the $1,600 is the overhead assumed to be driven by the extra labor hours. If Polar's crews had worked exactly the standard hours, the efficiency variance would be zero however much overhead was wasted. See [Variable Overhead Variances](/bar/business-analysis-historical/variance-analysis#variable-overhead-variances).",
+      "text": "Despite its name, this variance does not measure how well overhead was used. Standard costing assumes overhead moves with a base, here labor hours.\n\n**Efficiency variance** = (actual hours - standard hours allowed) × standard variable overhead rate.\n\n**Spending variance** = actual variable overhead - (actual hours × standard rate). It catches higher prices and more supplies or power used per hour.\n\nSo if crews had worked exactly the standard hours, the efficiency variance would be zero, however much overhead was wasted.\n\nSee [Variable Overhead Variances](/bar/business-analysis-historical/variance-analysis#variable-overhead-variances).",
       "followups": [
         "How is the variable overhead spending variance computed?",
         "Why does this variance move with labor efficiency?",
         "What if overhead were applied on machine hours?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00142.mcq-explain-choices": 1,
-    "MCQ-BAR-00142.mcq-concept": 1,
+    "MCQ-BAR-00142.mcq-concept": 2,
     "MCQ-BAR-00142.mcq-remember": 1
   }
 }

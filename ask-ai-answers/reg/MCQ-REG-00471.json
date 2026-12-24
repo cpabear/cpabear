@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00471.mcq-concept.v1",
+      "id": "MCQ-REG-00471.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests how real property tax is split when a home is sold during the year.\n\nThe idea is that each owner bears the tax for the part of the year that owner held the home, regardless of who actually pays the bill. The rule:\n\n- The seller is treated as paying the tax for the part of the year before the date of sale.\n- The buyer is treated as paying the tax for the rest of the year, starting on the date of sale.\n- When the buyer pays the seller's share and is not repaid at closing, the seller still deducts that share and adds it to the amount realized on the sale. The buyer adds it to the home's basis instead of deducting it.\n\n| | Sarah (seller) | Derek (buyer) |\n|---|---|---|\n| Days of the year | 90 (January 1 to March 31) | 275 (April 1 to December 31) |\n| Deduction at $20 a day | $1,800 | $5,500 |\n| Effect of Derek paying Sarah's share | Adds $1,800 to amount realized | Adds $1,800 to basis |\n\nDerek's payment of the full $7,300 does not change who deducts what. It only moves $1,800 into the sale: Sarah effectively received it as part of the price, and Derek paid it as part of his cost of the home. See [When Taxes Are Deductible](/reg/taxation-of-individuals/adjustments-and-deductions#when-taxes-are-deductible).",
+      "text": "When a home is sold, each owner is treated as paying the tax for the part of the year they owned it, whoever actually pays. The buyer's part starts on the sale date.\n\nIf the buyer pays the seller's share and is not repaid, the seller still deducts it and adds it to the amount realized. The buyer adds it to basis instead.\n\nSo Sarah deducts 90 days × $20 = $1,800, and Derek 275 days × $20 = $5,500. See [When Taxes Are Deductible](/reg/taxation-of-individuals/adjustments-and-deductions#when-taxes-are-deductible).",
       "followups": [
         "Does the SALT cap apply to these property taxes?",
         "Is the split figured by days or by months?",
         "What if the sale had closed on July 1?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00471.mcq-steps.v1",
+      "id": "MCQ-REG-00471.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the daily tax.** $7,300 ÷ 365 = $20 a day.\n2. **Count Sarah's days.** The days before the date of sale, January 1 through March 31: 90.\n3. **Count Derek's days.** The rest of the year, starting on April 1, the date of sale: 365 - 90 = 275.\n4. **Compute Sarah's share.** 90 × $20 = $1,800. She deducts it even though Derek paid it, because she did not repay him, and she adds it to her amount realized.\n5. **Compute Derek's share.** 275 × $20 = $5,500. He deducts that, and adds the $1,800 he paid for Sarah to his basis.\n6. **Answer in the order asked.** Sarah first, then Derek: $1,800; $5,500.\n\nOn the exam, give the date of sale to the buyer, then check that the two shares add back to the full bill: $1,800 + $5,500 = $7,300.",
+      "text": "1. **Find the daily tax:** $7,300 ÷ 365 = $20.\n2. **Count Sarah's days,** January 1 to March 31: 90.\n3. **Count Derek's days,** from April 1: 365 - 90 = 275.\n4. **Sarah's share:** 90 × $20 = $1,800. She deducts it though Derek paid, and adds it to her amount realized.\n5. **Derek's share:** 275 × $20 = $5,500. He adds the $1,800 to basis.\n6. **Answer:** $1,800; $5,500.",
       "followups": [
         "What if the sale had closed on October 1?",
         "Can Sarah deduct her share if she takes the standard deduction?",
         "What if the year's tax were $3,650?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-REG-00471.mcq-explain-choices": 1,
-    "MCQ-REG-00471.mcq-concept": 1,
-    "MCQ-REG-00471.mcq-steps": 1
+    "MCQ-REG-00471.mcq-concept": 2,
+    "MCQ-REG-00471.mcq-steps": 2
   }
 }

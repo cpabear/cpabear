@@ -15,16 +15,16 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00124.mcq-concept.v1",
+      "id": "MCQ-FAR-00124.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the computation of income taxes paid, which an entity must disclose under the indirect method and shows as a line of its own under the direct method. It works the way interest paid does: start with income tax expense, remove the part that used no cash, and adjust for the change in what is owed.\n\n| Change | Effect on taxes paid | Why |\n|---|---|---|\n| Deferred tax liability increases | Subtract | Deferred expense used no cash |\n| Deferred tax asset increases | Add | It reduced expense without bringing in cash |\n| Income taxes payable increases | Subtract | Expense not yet paid |\n| Income taxes payable decreases | Add | Paid off taxes owed from earlier |\n| Prepaid income taxes increase | Add | More cash went out than the expense shows |\n\nFor Polar, the deferred tax liability grew by $25,000, which is exactly the deferred tax expense, so the cash side starts from the $125,000 of current expense. Income taxes payable fell from $30,000 to $18,000, so Polar paid $12,000 more than its current expense:\n\n$150,000 - $25,000 + $12,000 = $137,000\n\nThe same answer comes from current expense alone: $125,000 + $12,000 = $137,000. See [Computing Income Taxes Paid](/far/financial-statement-presentation/statement-of-cash-flows#computing-income-taxes-paid).",
+      "text": "Income taxes paid must be disclosed under the indirect method. Start with tax expense, remove the noncash part, and adjust for what is owed or prepaid:\n\n| Change | Effect on taxes paid |\n|---|---|\n| Deferred tax liability increases | Subtract |\n| Deferred tax asset increases | Add |\n| Income taxes payable increases | Subtract |\n| Income taxes payable decreases | Add |\n| Prepaid income taxes increase | Add |\n\nFor Polar, the deferred tax liability grew by the $25,000 deferred expense, and taxes payable fell.\n\nSee [Computing Income Taxes Paid](/far/financial-statement-presentation/statement-of-cash-flows#computing-income-taxes-paid).",
       "followups": [
         "Why is income taxes paid an operating cash flow?",
         "What if income taxes payable had increased by $12,000?",
         "How does a deferred tax liability affect the indirect method?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-FAR-00124.mcq-steps.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00124.mcq-explain-choices": 1,
-    "MCQ-FAR-00124.mcq-concept": 1,
+    "MCQ-FAR-00124.mcq-concept": 2,
     "MCQ-FAR-00124.mcq-steps": 1
   }
 }

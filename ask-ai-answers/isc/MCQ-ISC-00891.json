@@ -3,16 +3,16 @@
   "hash": "33e0901e8e63",
   "answers": [
     {
-      "id": "MCQ-ISC-00891.mcq-explain-choices.v1",
+      "id": "MCQ-ISC-00891.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is VendorID. The test for a field made of digits is whether anyone will add, average, or compare its values as quantities. Codes fail that test and belong in a text type; system-assigned keys are the exception, because the database generates them as plain whole numbers.\n\n**VendorID.** This is the answer. The database assigns each vendor a whole number with no leading zeros and no formatting characters, so an `INTEGER` stores every value exactly as assigned.\n\n**PostalCode.** Nobody adds two postal codes, so a postal code is a code. In a numeric type, 02134 and 2134 are the same number, so the leading zero disappears and the code comes back with four digits.\n\n**ExpenseAccount.** An account code of 0450 would come back as 450, which no longer matches the chart of accounts. A numeric account code also invites arithmetic that means nothing, such as a total of the codes on a report.\n\n**TaxID.** A numeric type cannot store the hyphen in 36-1234567, so the TIN would have to lose it, and any TIN that starts with a zero would lose that digit too. A TIN is an identifier, not a quantity.\n\nThe three codes belong in text types, such as `CHAR(5)` for the postal code, each with a `CHECK` on its length or format where the data dictionary defines one.",
+      "text": "The answer is VendorID. A field of digits is a number only if you would add, average, or compare it as a quantity. System-assigned keys are plain whole numbers, so they also fit.\n\n**VendorID.** This is the answer. It has no leading zeros or punctuation, so `INTEGER` stores it exactly.\n\n**PostalCode.** A numeric type would turn 02134 into 2134, losing the leading zero.\n\n**ExpenseAccount.** Code 0450 would come back as 450 and no longer match the chart of accounts.\n\n**TaxID.** A numeric type cannot store the hyphen, and it would drop any leading zero.",
       "followups": [
         "What happens to a routing number with a leading zero?",
         "Should a telephone number field be numeric or text?",
         "What CHECK suits a nine-digit bank routing number?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-ISC-00891.mcq-concept.v1",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-ISC-00891.mcq-explain-choices": 1,
+    "MCQ-ISC-00891.mcq-explain-choices": 2,
     "MCQ-ISC-00891.mcq-concept": 1
   }
 }

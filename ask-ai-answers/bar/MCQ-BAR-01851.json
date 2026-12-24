@@ -15,33 +15,33 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01851.mcq-concept.v1",
+      "id": "MCQ-BAR-01851.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests the budget entry and the account that balances it.\n\n**The idea.** When a government adopts its budget, it writes the plan into the ledger. Expected inflows go on one side, authorized outflows on the other, and whatever is left over, the planned surplus or deficit, goes to Budgetary Fund Balance. Because that account is the balancing figure, knowing it lets you solve for any other piece of the entry.\n\n**The rule.** Expected inflows, Estimated Revenues and Estimated Other Financing Sources (such as transfers in), are debits. Authorized outflows, Appropriations and Estimated Other Financing Uses (such as transfers out), are credits. Then:\n\nBudgetary Fund Balance = (Estimated Revenues + Estimated OFS) - (Appropriations + Estimated OFU)\n\nA positive result is a planned surplus and is credited. A negative result is a planned deficit and is debited.\n\n**Applied here.** Polar credited Budgetary Fund Balance $120,000, so it planned a surplus. Putting the known amounts into the formula: Estimated Revenues + $250,000 - ($4,300,000 + $180,000) = $120,000. So Estimated Revenues = $120,000 + $4,480,000 - $250,000 = $4,350,000. The $4,410,000 of actual revenues is a real result, not part of the plan, so it is not used.\n\nThe chapter's table of budgetary accounts and their normal balances is in [Budgetary Accounts and the Budget Entry](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#budgetary-accounts-and-the-budget-entry).",
+      "text": "In the budget entry, expected inflows (Estimated Revenues and Estimated Other Financing Sources) are debits. Authorized outflows (Appropriations and Estimated Other Financing Uses) are credits.\n\n**Budgetary Fund Balance** balances the entry: credit a planned surplus, debit a planned deficit. So if you know it, you can solve for a missing amount.\n\nActual revenues are never part of this entry. See [Budgetary Accounts and the Budget Entry](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#budgetary-accounts-and-the-budget-entry).",
       "followups": [
         "What if the budget had planned a deficit instead?",
         "Which budgetary accounts normally have debit balances?",
         "Does the planned surplus ever reach reported fund balance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-BAR-01851.mcq-steps.v1",
+      "id": "MCQ-BAR-01851.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Add up the authorized outflows.** Appropriations plus the estimated transfer out: $4,300,000 + $180,000 = $4,480,000.\n2. **Read the Budgetary Fund Balance entry.** A credit means a planned surplus, so planned inflows exceed planned outflows by $120,000.\n3. **Find total planned inflows.** $4,480,000 + $120,000 = $4,600,000.\n4. **Take out the other inflow.** The estimated transfer in is an estimated other financing source: $4,600,000 - $250,000 = $4,350,000.\n5. **Ignore actual revenues.** The $4,410,000 is an actual result, recorded separately, not part of the budget entry.\n6. **Check that the entry balances.** Debits: $4,350,000 + $250,000 = $4,600,000. Credits: $4,300,000 + $180,000 + $120,000 = $4,600,000.\n\nEstimated revenues are $4,350,000. On the exam, write out the budget entry with the unknown left blank, then solve for the amount that makes debits equal credits.",
+      "text": "1. **Add planned outflows** (appropriations and transfer out): $4,300,000 + $180,000 = $4,480,000.\n2. **Add the surplus:** $4,480,000 + $120,000 = $4,600,000 of planned inflows.\n3. **Remove the transfer in:** $4,600,000 - $250,000 = **$4,350,000**.\n\nThe $4,410,000 of actual revenues is not used.",
       "followups": [
         "How would an amendment raising appropriations be recorded?",
         "What entry closes this budget at year-end?",
         "What if the transfer in were left out of the budget?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-01851.mcq-explain-choices": 1,
-    "MCQ-BAR-01851.mcq-concept": 1,
-    "MCQ-BAR-01851.mcq-steps": 1
+    "MCQ-BAR-01851.mcq-concept": 2,
+    "MCQ-BAR-01851.mcq-steps": 2
   }
 }

@@ -3,28 +3,28 @@
   "hash": "2b8c560ab479",
   "answers": [
     {
-      "id": "MCQ-REG-00345.mcq-explain-choices.v1",
+      "id": "MCQ-REG-00345.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $32,525. Basis is reduced by the depreciation allowed or allowable, so the $24,490 Kodiak could have claimed for 2025 lowers basis even though it was never claimed. Adjusted basis is $100,000 - $14,290 - $24,490 - $8,745 = $52,475, and the gain is $85,000 - $52,475 = $32,525.\n\n**$8,035.** This reduces basis only by the depreciation Kodiak actually claimed: $100,000 - $14,290 - $8,745 = $76,965, and $85,000 - $76,965 = $8,035. Leaving the machine off the 2025 schedule did not stop it from losing basis.\n\n**$23,780.** This leaves out the 2026 depreciation: $100,000 - $14,290 - $24,490 = $61,220, and $85,000 - $61,220 = $23,780. An asset sold during the year still gets that year's depreciation under its convention, here half a year, and that depreciation reduces basis too.\n\n**$32,525.** This is the answer. All three years reduce basis: $14,290 claimed for 2024, $24,490 allowable for 2025, and $8,745 for 2026, which is half of the full year's $17,490 under the half-year convention.\n\n**$41,270.** This takes a full year of 2026 depreciation, $100,000 × 17.49% = $17,490, which would leave basis at $43,730 and a gain of $41,270. Under the half-year convention, an asset sold during the year gets only half of that year's amount.\n\nKodiak can still recover the missed $24,490. The error is on only one return, 2025, so it can amend that return.",
+      "text": "The answer is $32,525. Basis falls by depreciation allowed or allowable, so 2025's unclaimed $24,490 still counts. Adjusted basis is $100,000 - $14,290 - $24,490 - $8,745 = $52,475, and the gain is $85,000 - $52,475 = $32,525.\n\n**$8,035.** This subtracts only what Kodiak actually claimed: $100,000 - $14,290 - $8,745 = $76,965, a gain of $8,035. Skipping 2025 did not stop the basis from falling.\n\n**$23,780.** This leaves out 2026 depreciation: $100,000 - $14,290 - $24,490 = $61,220, a gain of $23,780. The year of sale still gets half a year's depreciation.\n\n**$32,525.** This is the answer. All three years reduce basis.\n\n**$41,270.** This takes a full 2026 year of $17,490, leaving basis of $43,730. The half-year convention allows only half in the year of sale.",
       "followups": [
         "Why can Kodiak amend instead of filing Form 3115?",
         "What if the machine had been missing from 2024 too?",
         "What if the machine used the mid-quarter convention?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
-      "id": "MCQ-REG-00345.mcq-concept.v1",
+      "id": "MCQ-REG-00345.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the \"allowed or allowable\" rule for basis, together with depreciation in the year of sale.\n\nIn plain English, a taxpayer cannot protect basis by skipping depreciation. Basis falls each year by the depreciation the taxpayer was entitled to claim, whether or not it was claimed. So if an asset is left off the schedule and later sold, the gain is computed as if the depreciation had been taken, even though it was never deducted.\n\nThe rule: basis is reduced by the depreciation allowed or allowable, meaning the amount claimed but never less than the amount allowable. In the year of a sale, the asset also gets depreciation under its convention, which for the half-year convention is half of that year's full amount.\n\n| Year | Depreciation that reduces basis |\n|---|---:|\n| 2024, claimed | $14,290 |\n| 2025, allowable though not claimed | 24,490 |\n| 2026, $17,490 × ½ | 8,745 |\n| Total | $47,525 |\n\nAdjusted basis is $100,000 - $47,525 = $52,475, and the gain on the $85,000 sale is $85,000 - $52,475 = $32,525.\n\nThe missed 2025 deduction is not lost for good. It ran on only one return, so Kodiak can amend its 2025 return to claim it; an error on two or more consecutive returns would call for Form 3115 instead. See [Errors From Earlier Years](/reg/property-transactions/how-to-review-a-depreciation-schedule#errors-from-earlier-years).",
+      "text": "A taxpayer cannot protect basis by skipping depreciation. Basis is reduced by the depreciation allowed or allowable: the amount claimed, but never less than the amount allowable. So a later sale's gain is figured as if the depreciation had been taken.\n\nIn the year of sale, the asset still gets depreciation under its convention. Under the half-year convention, that is half of the full year's amount. Kodiak therefore counts 2024's claimed amount, 2025's missed amount, and half a year for 2026.\n\nThe missed 2025 deduction can still be claimed. The error is on only one return, so Kodiak can amend it. An error on two or more consecutive returns would need Form 3115.\n\nSee [Errors From Earlier Years](/reg/property-transactions/how-to-review-a-depreciation-schedule#errors-from-earlier-years).",
       "followups": [
         "What if Kodiak never amends its 2025 return?",
         "How would Form 3115 fix a two-year omission?",
         "Why does the year of sale get only half a year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     },
     {
       "id": "MCQ-REG-00345.mcq-steps.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "MCQ-REG-00345.mcq-explain-choices": 1,
-    "MCQ-REG-00345.mcq-concept": 1,
+    "MCQ-REG-00345.mcq-explain-choices": 2,
+    "MCQ-REG-00345.mcq-concept": 2,
     "MCQ-REG-00345.mcq-steps": 1
   }
 }

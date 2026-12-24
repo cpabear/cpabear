@@ -15,21 +15,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00981.mcq-concept.v1",
+      "id": "MCQ-BAR-00981.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "This question tests the specific elements GASB 103 lists for the financial summary, MD&A's second section.\n\nThe idea: the financial summary is a condensed version of the government-wide statements, with this year beside last year. Condensed means few lines, but GASB 103 still asks for one split on each side of the statement of net position, so readers can see how much of the government is long-lived: capital assets among the assets, and long-term debt among the liabilities.\n\nThe rule: from the statement of net position, the financial summary presents, where applicable, total assets (separating capital assets from other assets), deferred outflows of resources, total liabilities (separating long-term liabilities from other liabilities), deferred inflows of resources, and net position by component. The columns are governmental and business-type activities, for the current and prior years.\n\n| Panda City, governmental activities | Current year | Prior year |\n|---|---:|---:|\n| Long-term liabilities | $42,500,000 | $40,000,000 |\n| Other liabilities | 3,500,000 | 3,200,000 |\n| Total liabilities | $46,000,000 | $43,200,000 |\n\nThe split comes from the government-wide statements, not from funds, and it stops at two lines; the detail of bonds, leases, and subscriptions belongs elsewhere. That is why the answer is separating long-term liabilities from other liabilities. See [Section 2: Financial Summary](/bar/governmental-financial-statements/managements-discussion-and-analysis#section-2-financial-summary).",
+      "text": "The financial summary condenses the government-wide statements, with this year beside last year, for governmental and business-type activities.\n\nFrom the statement of net position, it presents, where applicable:\n\n- Total assets, separating capital assets from other assets\n- Deferred outflows of resources\n- Total liabilities, separating long-term liabilities from other liabilities\n- Deferred inflows of resources\n- Net position by component\n\nSo liabilities get one split, long-term and other. Details of bonds, leases, and subscriptions go elsewhere. See [Section 2: Financial Summary](/bar/governmental-financial-statements/managements-discussion-and-analysis#section-2-financial-summary).",
       "followups": [
         "How is net position presented in the summary?",
         "Are deferred inflows shown separately from liabilities?",
         "What do the summary's columns represent?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-24"
     }
   ],
   "versions": {
     "MCQ-BAR-00981.mcq-explain-choices": 1,
-    "MCQ-BAR-00981.mcq-concept": 1,
+    "MCQ-BAR-00981.mcq-concept": 2,
     "MCQ-BAR-00981.mcq-remember": 1
   }
 }
