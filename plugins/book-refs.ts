@@ -16,11 +16,11 @@ import {
 } from "./question-ids";
 import {
   cleanLines,
+  logSavedAnswers,
   practiceAnswers,
   questionText,
   writeAskAiContext,
   writeSavedAnswers,
-  type SavedAnswersReport,
   type AskAiContext,
 } from "./ask-ai-context";
 import type {
@@ -644,36 +644,6 @@ function questionIndex(refs: Refs): Map<string, Record<string, string>> {
   return shards;
 }
 
-/** Says how many saved answers the build serves, and which wait to be
- *  written again; a malformed file fails a production build. */
-function logSavedAnswers(report: SavedAnswersReport): void {
-  const some = (ids: string[]) =>
-    `${ids.slice(0, 5).join(", ")}${ids.length > 5 ? `, and ${ids.length - 5} more` : ""}`;
-  if (report.errors.length) {
-    const message = [
-      `Saved answer check found ${report.errors.length} problem(s). See "Ask AI" in AGENTS.md.`,
-      ...report.errors.map((error) => `- ${error}`),
-    ].join("\n");
-    if (process.env.NODE_ENV === "production") throw new Error(message);
-    console.warn(`[book-refs] ${message}`);
-  }
-  if (report.questions || report.stale.length || report.gone.length) {
-    console.log(
-      `[book-refs] Ask AI serves ${report.answers} saved answer(s) for ${report.questions} question(s).`,
-    );
-  }
-  if (report.stale.length) {
-    console.warn(
-      `[book-refs] ${report.stale.length} question(s) changed since their saved answers were written, so they get live answers until \`npm run write-ask-ai-answers\` writes new ones: ${some(report.stale)}.`,
-    );
-  }
-  if (report.gone.length) {
-    console.warn(
-      `[book-refs] ${report.gone.length} file(s) in ask-ai-answers/ are for questions no longer in the book: ${some(report.gone)}.`,
-    );
-  }
-}
-
 export default function bookRefs(context: LoadContext): Plugin {
   let refs: Refs | null = null;
   let askAi: AskAiContext | null = null;
@@ -714,7 +684,7 @@ export default function bookRefs(context: LoadContext): Plugin {
       }
       if (askAi) {
         writeAskAiContext(outDir, askAi);
-        logSavedAnswers(writeSavedAnswers(context.siteDir, outDir, askAi));
+        logSavedAnswers(writeSavedAnswers(context.siteDir, outDir, askAi), "book-refs", "question");
       }
     },
   };

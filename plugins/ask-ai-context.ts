@@ -8,16 +8,20 @@ import type {
   AskAiMeta,
 } from "../src/components/AskAI/protocol";
 import { questionShard } from "../src/components/AskAI/protocol";
-import { PRESETS } from "../src/components/AskAI/presets";
+import { FLASHCARD_PRESETS, PRESETS } from "../src/components/AskAI/presets";
 import { outlineOf } from "../src/components/AskAI/reading";
+import { cardChapter } from "../src/components/Flashcards/address";
 import {
   parseSavedId,
+  SAVED_CARDS_DIR,
   SAVED_SOURCE_DIR,
   savedId,
   savedKey,
   type SavedAnswer,
   type SavedAnswers,
   type SavedAnswersSource,
+  type SavedCardAnswers,
+  type SavedCardAnswersSource,
   choiceMarks,
   EXPLAIN_CHOICES_PRESET,
 } from "../src/components/AskAI/saved";
@@ -46,6 +50,9 @@ import {
 //   the suggested questions (src/components/AskAI/saved.ts), from
 //   ask-ai-answers/ in the repository, if they were written for the
 //   question as it is now (writeSavedAnswers). The panel fetches them.
+// - ask-ai-context/cards/<uid>.json and card-answers/<uid>.json: a chapter's
+//   flashcards, and the saved answers to their suggested questions
+//   (plugins/flashcards.ts writes both, the second with writeCardAnswers).
 //
 // The text stays in the book's Markdown, which the model reads well, with the
 // heading ID comments and imports taken out, each MDX partial written in
@@ -311,23 +318,69 @@ export function writeAskAiContext(outDir: string, context: AskAiContext): void {
 
 /* Saved answers */
 
-/** What writeSavedAnswers found, for the build's log. */
+/** What writeSavedAnswers or writeCardAnswers found, for the build's log. */
 export type SavedAnswersReport = {
   questions: number;
   answers: number;
   /** Questions whose text changed since their answers were written. */
   stale: string[];
-  /** Files for questions no longer in the book. */
+  /** Answers for questions no longer in the book. */
   gone: string[];
   /** Files that break the format, which fail a production build. */
   errors: string[];
 };
 
+const emptyReport = (): SavedAnswersReport => ({
+  questions: 0,
+  answers: 0,
+  stale: [],
+  gone: [],
+  errors: [],
+});
+
+/** Says how many saved answers the build serves, and which wait to be
+ *  written again; a malformed file fails a production build. */
+export function logSavedAnswers(
+  report: SavedAnswersReport,
+  plugin: string,
+  what: "question" | "flashcard",
+): void {
+  const some = (ids: string[]) =>
+    `${ids.slice(0, 5).join(", ")}${ids.length > 5 ? `, and ${ids.length - 5} more` : ""}`;
+  if (report.errors.length) {
+    const message = [
+      `Saved answer check found ${report.errors.length} problem(s). See "Ask AI" in AGENTS.md.`,
+      ...report.errors.map((error) => `- ${error}`),
+    ].join("\n");
+    if (process.env.NODE_ENV === "production") throw new Error(message);
+    console.warn(`[${plugin}] ${message}`);
+  }
+  if (report.questions || report.stale.length || report.gone.length) {
+    console.log(
+      `[${plugin}] Ask AI serves ${report.answers} saved answer(s) for ${report.questions} ${what}(s).`,
+    );
+  }
+  if (report.stale.length) {
+    console.warn(
+      `[${plugin}] ${report.stale.length} ${what}(s) changed since their saved answers were written, so they get live answers until \`npm run write-ask-ai-answers\` writes new ones: ${some(report.stale)}.`,
+    );
+  }
+  if (report.gone.length) {
+    console.warn(
+      `[${plugin}] ask-ai-answers/ has answers for ${report.gone.length} ${what}(s) no longer in the book: ${some(report.gone)}.`,
+    );
+  }
+}
+
 /** Checks one saved answer to a question; returns a problem, or null. */
-function savedAnswerProblem(answer: SavedAnswer, questionId: string): string | null {
+function savedAnswerProblem(
+  answer: SavedAnswer,
+  questionId: string,
+  presets: { id: string }[],
+): string | null {
   const parsed = parseSavedId(answer.id);
   if (!parsed) return `${answer.id}: not a saved answer ID`;
-  const preset = PRESETS.find((each) => each.id === answer.preset);
+  const preset = presets.find((each) => each.id === answer.preset);
   if (!preset) return `${answer.id}: no preset "${answer.preset}" in presets.ts`;
   const expected = savedId(savedKey(questionId, preset.id), parsed.version);
   if (answer.id !== expected) return `${answer.id}: should be ${expected}`;
@@ -343,6 +396,21 @@ function savedAnswerProblem(answer: SavedAnswer, questionId: string): string | n
   return null;
 }
 
+/** Checks a question's or a flashcard's saved answers. */
+function savedAnswersProblems(
+  { question, answers }: SavedAnswersSource,
+  presets: { id: string }[],
+): string[] {
+  if (!Array.isArray(answers)) return [`${question}: no answers`];
+  const problems = answers
+    .map((answer) => savedAnswerProblem(answer, question, presets))
+    .filter((problem): problem is string => problem !== null);
+  if (new Set(answers.map((answer) => answer.id)).size !== answers.length) {
+    problems.push(`${question}: an answer ID is used twice`);
+  }
+  return problems;
+}
+
 /**
  * Serves the saved answers in the repository's ask-ai-answers/ folder
  * (src/components/AskAI/saved.ts) that were written for their question as
@@ -356,20 +424,14 @@ export function writeSavedAnswers(
   outDir: string,
   context: AskAiContext,
 ): SavedAnswersReport {
-  const report: SavedAnswersReport = {
-    questions: 0,
-    answers: 0,
-    stale: [],
-    gone: [],
-    errors: [],
-  };
+  const report = emptyReport();
   const source = path.join(siteDir, SAVED_SOURCE_DIR);
   if (!existsSync(source)) return report;
   const dir = path.join(outDir, ASK_AI_DIR, "answers");
   mkdirSync(dir, { recursive: true });
 
   for (const exam of readdirSync(source, { withFileTypes: true })) {
-    if (!exam.isDirectory()) continue;
+    if (!exam.isDirectory() || exam.name === SAVED_CARDS_DIR) continue;
     for (const name of readdirSync(path.join(source, exam.name))) {
       if (!name.endsWith(".json")) continue;
       const relative = `${SAVED_SOURCE_DIR}/${exam.name}/${name}`;
@@ -387,20 +449,12 @@ export function writeSavedAnswers(
         );
         continue;
       }
-      if (!Array.isArray(file.answers)) {
-        report.errors.push(`${relative}: no answers`);
-        continue;
-      }
       const question = context.questions[id];
       if (!question || question.kind !== "multiple-choice") {
         report.gone.push(id);
         continue;
       }
-      const problems = file.answers
-        .map((answer) => savedAnswerProblem(answer, id))
-        .filter((problem): problem is string => problem !== null);
-      const ids = file.answers.map((answer) => answer.id);
-      if (new Set(ids).size !== ids.length) problems.push("an answer ID is used twice");
+      const problems = savedAnswersProblems(file, PRESETS);
       if (problems.length) {
         report.errors.push(...problems.map((problem) => `${relative}: ${problem}`));
         continue;
@@ -431,6 +485,74 @@ export function writeSavedAnswers(
       report.questions++;
       report.answers += served.answers.length;
     }
+  }
+  return report;
+}
+
+/**
+ * Serves the flashcards' saved answers (ask-ai-answers/flashcards/, a file
+ * per chapter) that were written for their card as it is now, under
+ * ask-ai-context/card-answers/. Every chapter with cards gets a file, empty
+ * when none of its cards has answers, so that the panel can tell that they
+ * have none. `chapters` holds each chapter's cards by their keys.
+ */
+export function writeCardAnswers(
+  siteDir: string,
+  outDir: string,
+  chapters: ReadonlyMap<string, Record<string, AskAiQuestion>>,
+): SavedAnswersReport {
+  const report = emptyReport();
+  const source = path.join(siteDir, SAVED_SOURCE_DIR, SAVED_CARDS_DIR);
+  const dir = path.join(outDir, ASK_AI_DIR, "card-answers");
+  mkdirSync(dir, { recursive: true });
+  const served = new Map<string, SavedCardAnswers>([...chapters.keys()].map((uid) => [uid, {}]));
+
+  for (const name of existsSync(source) ? readdirSync(source) : []) {
+    if (!name.endsWith(".json")) continue;
+    const relative = `${SAVED_SOURCE_DIR}/${SAVED_CARDS_DIR}/${name}`;
+    const uid = name.slice(0, -".json".length);
+    let file: SavedCardAnswersSource;
+    try {
+      file = JSON.parse(readFileSync(path.join(source, name), "utf8"));
+    } catch (error) {
+      report.errors.push(`${relative}: ${(error as Error).message}`);
+      continue;
+    }
+    if (file.chapter !== uid || !Array.isArray(file.cards)) {
+      report.errors.push(`${relative}: should hold the answers for the cards of ${uid}`);
+      continue;
+    }
+    if (new Set(file.cards.map((card) => card.question)).size !== file.cards.length) {
+      report.errors.push(`${relative}: a card is listed twice`);
+    }
+    for (const card of file.cards) {
+      const current = chapters.get(uid)?.[card.question];
+      const problems =
+        cardChapter(card.question) === uid
+          ? savedAnswersProblems(card, FLASHCARD_PRESETS)
+          : [`${card.question}: not a card of ${uid}`];
+      report.errors.push(...problems.map((problem) => `${relative}: ${problem}`));
+      if (problems.length) continue;
+      if (!current) report.gone.push(card.question);
+      else if (card.hash !== current.hash) report.stale.push(card.question);
+      else {
+        served.get(uid)![card.question] = {
+          question: card.question,
+          answers: card.answers.map(({ id, preset, text, followups, model }) => ({
+            id,
+            preset,
+            text,
+            followups,
+            model,
+          })),
+        };
+        report.questions++;
+        report.answers += card.answers.length;
+      }
+    }
+  }
+  for (const [uid, cards] of served) {
+    writeFileSync(path.join(dir, `${uid}.json`), JSON.stringify(cards));
   }
   return report;
 }

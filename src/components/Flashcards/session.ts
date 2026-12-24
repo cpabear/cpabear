@@ -19,6 +19,9 @@ export type StudyCard = {
   title: string;
   /** The chapter's heading it is listed under. */
   group: string;
+  /** Whether it is worked with numbers, which decides Ask AI's suggested
+   *  questions for it. */
+  calculation: boolean;
   chapter: FlashcardChapter;
 };
 
@@ -34,11 +37,12 @@ export function cardsOf(
     chapters.flatMap((chapter) => {
       const outline = outlines.get(exam)?.[chapter.uid];
       if (!outline) return [];
-      return outline.cards.map(([id, title, group]) => ({
+      return outline.cards.map(([id, title, group, calculation]) => ({
         key: cardKey(chapter.uid, id),
         id,
         title,
         group: outline.groups[group],
+        calculation: calculation === 1,
         chapter,
       }));
     }),

@@ -1,0 +1,2355 @@
+{
+  "chapter": "far-revenue-recognition",
+  "cards": [
+    {
+      "question": "far-revenue-recognition.core-principle",
+      "hash": "2f373d3416e5",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.core-principle.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You have earned a sale once you have done your part, and you have earned as much as you expect to be paid for it.\n\nPicture a bakery. A customer orders a wedding cake in March, pays in April, and picks it up in June. Signing the order only exchanged promises, and the April payment is money for a cake the bakery still owes. The sale happens in June, when the cake is the customer's to eat or give away.\n\n\"Control\" is the word for that last idea: the customer can now direct how the thing is used and enjoys its benefits.",
+          "followups": [
+            "What are the signs that control has transferred?",
+            "Can control pass gradually instead of all at once?",
+            "What if part of the price is still uncertain?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.core-principle.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. signs a contract on November 10, Year 1, to supply a $24,000 machine. The customer pays in full on November 30, and Bear delivers the machine on January 15, Year 2.\n\n- **Year 1:** no revenue. Bear holds $24,000 of cash and reports a $24,000 contract liability, because it still owes a machine.\n- **Year 2:** revenue on January 15, when the customer gets control.\n\nThe amount follows expectations too. If the price came with a $1,000 rebate that Bear expects to pay, its revenue would be $23,000, not $24,000.",
+          "followups": [
+            "What entry does Bear make when the cash arrives?",
+            "What if Bear delivered first and billed later?",
+            "How would Bear estimate the rebate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.core-principle.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If cash were the trigger, a company could lift this year's revenue just by asking customers for bigger deposits. If signing were, it could count orders it might never fill. Either way, income is overstated and the obligation to deliver is missing from the liabilities, so a lender would see a company with more profit and less debt than it has.\n\nThere is a second reason. Each industry once had its own rules, so a software company and a builder could treat similar deals differently. One principle for all of them lets an investor compare the two.",
+          "followups": [
+            "Which revenue falls outside ASC 606?",
+            "How do the five steps apply this principle?",
+            "Where does a customer's deposit go on the balance sheet?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.core-principle.card-plain": 1,
+        "far-revenue-recognition.core-principle.card-example": 1,
+        "far-revenue-recognition.core-principle.card-matters": 1
+      }
+    },
+    {
+      "question": "far-revenue-recognition.five-steps",
+      "hash": "f9be97310294",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.five-steps.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The steps are five ordinary questions about a deal:\n\n1. Do we really have one?\n2. What exactly did we promise?\n3. How much will we end up getting?\n4. How much of that is for each promise?\n5. Which promises have we kept?\n\nThe order is not arbitrary, because each question needs the answer before it. You cannot split a price among promises you have not listed, or record a promise's share before you know what the share is. A simple cash sale runs through all five in a second. Bundles, bonuses, and long projects are where each step takes thought.",
+          "followups": [
+            "Which step handles bonuses and rebates?",
+            "What happens if step 1 fails?",
+            "When are two promises really one obligation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.five-steps.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. sells a copier with a year of maintenance for $9,000. Sold separately, they cost $8,000 and $2,000.\n\n1. **Contract:** signed, with clear terms, and the customer can pay.\n2. **Obligations:** two, since the copier works without the maintenance.\n3. **Price:** $9,000.\n4. **Allocation:** copier $9,000 × 80% = $7,200; maintenance $9,000 × 20% = $1,800.\n5. **Recognition:** $7,200 when the copier is delivered, then $1,800 ÷ 12 = $150 a month.\n\nIf Polar delivers on October 1, its revenue for that year is $7,200 + (3 × $150) = **$7,650**.",
+          "followups": [
+            "What would the contract liability be at December 31?",
+            "What if the maintenance had no separate price?",
+            "Does the discount always go to both items?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.five-steps.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Many revenue errors come from skipping a step. Leave out step 2, for instance, and a machine sold with three years of service looks like one sale. The whole price lands in the year of delivery, so that year's revenue is too high and the contract liability is missing. The next years then carry the cost of the service with no revenue to cover it.\n\nAn investor would see a strong year followed by a slump, though the business never changed. Working through the steps in order forces the questions that catch this: what is still owed, and how much of the price belongs to it?",
+          "followups": [
+            "How does step 4 split a discount?",
+            "Which step decides over time or point in time?",
+            "What makes two promises distinct?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.five-steps.card-plain": 1,
+        "far-revenue-recognition.five-steps.card-example": 1,
+        "far-revenue-recognition.five-steps.card-matters": 1
+      }
+    },
+    {
+      "question": "far-revenue-recognition.contract-criteria",
+      "hash": "09b8456323bf",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.contract-criteria.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Before you count money from a deal, make sure there is a deal. Did both sides agree and mean it? Does each know what it gets, and what will be paid, and when? Is there a real business purpose, so that the seller's cash flows actually change because of it? And is the customer likely to pay?\n\nIf any answer is no, what the seller has is still only a hope, however official the paperwork looks. What counts is an agreement whose rights and duties can be enforced, and that the money behind it is likely to arrive.",
+          "followups": [
+            "What happens to cash received when a criterion fails?",
+            "Is collectibility tested against the full stated price?",
+            "What does commercial substance mean?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.contract-criteria.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. signs an order to sell equipment for $80,000. Both parties approved it, the terms are clear, and the deal is a genuine business one, so four criteria are met.\n\nBut the customer is close to bankruptcy. Grizzly expects to collect about $20,000, and it never meant to offer a lower price. Collecting substantially all of the $80,000 is not probable, so the fifth criterion fails.\n\nGrizzly records **no revenue**, even if it delivers. If the customer sends $10,000, that cash is a liability for now.",
+          "followups": [
+            "When could Grizzly finally recognize the $10,000?",
+            "What if Grizzly had planned to accept $20,000?",
+            "What if the customer's finances later improve?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.contract-criteria.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company desperate for sales can always find buyers who will never pay. Without a test at the door, shipping to them would show rising revenue and rising receivables, followed by a large credit loss a year later. A bank that lent against those receivables would find little behind them.\n\nThe commercial substance test stops another trick. Two companies could sell each other the same kind of goods for the same price and both report growth, though neither ends up better off. Asking whether anything real changes hands keeps those round trips out of revenue.",
+          "followups": [
+            "When is a doubtful amount a credit loss instead?",
+            "When are several contracts treated as one?",
+            "What if the contract changes after it is signed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.contract-criteria.card-plain": 1,
+        "far-revenue-recognition.contract-criteria.card-example": 1,
+        "far-revenue-recognition.contract-criteria.card-matters": 1
+      }
+    },
+    {
+      "question": "far-revenue-recognition.failed-contract-cash",
+      "hash": "8d30b67632e0",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.failed-contract-cash.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The money is in the bank, but there is no firm deal behind it yet. The seller may still have to hand over the goods or give the money back, so it is holding cash with a string attached. That is what a liability is.\n\nThe string is cut in one of two ways. The deal may become firm, and then the normal rules take over. Or everything may be finished: the cash cannot be refunded, and the seller has nothing left to do. Only then is it safe to say that the seller earned it.",
+          "followups": [
+            "Which five criteria does the contract have to meet?",
+            "What if the cash is refundable?",
+            "How does this differ from an ordinary customer prepayment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.failed-contract-cash.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. takes a $15,000 nonrefundable payment toward a custom order. The customer's finances are so weak that collecting the rest is not probable, so there is no contract yet under ASC 606.\n\n```journal\nDr. Cash[a] 15,000\nCr. Customer deposits[l] 15,000\n```\n\nIn March, the contract is terminated. Kodiak owes the customer nothing more and keeps the money, so the $15,000 becomes revenue in March.\n\nHad the arrangement still been open, the deposit would have stayed a liability, nonrefundable or not, because Kodiak might still have had to deliver.",
+          "followups": [
+            "What if the customer's credit improves instead?",
+            "What if Kodiak had already delivered everything promised?",
+            "Why does being nonrefundable not settle it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.failed-contract-cash.card-matters.v1",
+          "preset": "card-matters",
+          "text": "\"Nonrefundable\" makes it tempting to book the cash as income the day it arrives. Doing so overstates revenue and understates liabilities, and a lender would not see that the company may still have to deliver goods, at its own cost, for money it has already spent.\n\nThe rule also stops a shaky deal from looking better than a good one. A customer with sound credit who pays in advance creates a liability until delivery. It would be odd if a customer who probably cannot pay the rest produced revenue sooner.",
+          "followups": [
+            "When does a deposit under a valid contract become revenue?",
+            "How is a nonrefundable setup fee treated?",
+            "Can a failed contract meet the criteria later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.failed-contract-cash.card-plain": 1,
+        "far-revenue-recognition.failed-contract-cash.card-example": 1,
+        "far-revenue-recognition.failed-contract-cash.card-matters": 1
+      }
+    },
+    {
+      "question": "far-revenue-recognition.contract-combination",
+      "hash": "4478d8ca1abb",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.contract-combination.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Splitting a deal over two sheets of paper does not make it two deals. A store may sell you a phone for almost nothing on the day you sign a two-year service plan. The phone's price makes no sense until you read the plan beside it.\n\nSo when contracts are signed at about the same time with the same customer, ask whether one explains the other. If they were bargained for together, if one's price depends on the other, or if they deliver one single thing, put them side by side and account for them as one contract.",
+          "followups": [
+            "What if the contracts were signed months apart?",
+            "How is the price split once they are combined?",
+            "Does combining them make one performance obligation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.contract-combination.card-example.v1",
+          "preset": "card-example",
+          "text": "On the same day, Bear Co. signs two contracts with one customer:\n\n- Equipment for $10,000, though it normally sells for $30,000\n- Three years of service for $80,000, though it normally sells for $60,000\n\nThe low equipment price exists only because of the high service price, so the contracts are combined. The total price is $90,000, which equals the total of the standalone prices. Bear allocates **$30,000 to the equipment**, recognized on delivery, and **$60,000 to the service**, recognized at $20,000 a year.\n\nRead separately, the contracts would have shown only $10,000 of revenue on delivery.",
+          "followups": [
+            "What if the total price included a discount?",
+            "Which of the three conditions applies here?",
+            "What if the customers were two unrelated companies?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.contract-combination.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Otherwise a seller could choose the year its revenue shows up. Load the price onto the contract that is delivered first, discount the one that runs for years, and this year's revenue rises, though the customer pays the same total. Revenue would be overstated now and the liability for future service understated.\n\nIt works in reverse too. Giving the equipment away and charging for it through the service contract hides a sale that has already happened. Combining the contracts puts each item back at its fair share of the whole price, so an investor sees what was actually delivered this year.",
+          "followups": [
+            "How does step 4 allocate the combined price?",
+            "What counts as a single commercial objective?",
+            "What if the second contract changes the first one?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.contract-combination.card-plain": 1,
+        "far-revenue-recognition.contract-combination.card-example": 1,
+        "far-revenue-recognition.contract-combination.card-matters": 1
+      }
+    },
+    {
+      "question": "far-revenue-recognition.modification-treatment",
+      "hash": "873fdb8c536b",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.modification-treatment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A customer changes the order partway through. What kind of change is it?\n\n- **Really a new order.** They want extra items at the normal price. Leave the old deal alone and treat the extras as their own sale.\n- **A fresh start for the rest.** What is left can stand apart from what was delivered, but the price was renegotiated. Close the book on the past and spread the money still to come over the goods still to come.\n- **A change to one job in progress.** Adding a room to a half-built house changes the whole house. You cannot cut the job in two, so you remeasure all of it and correct the total today.",
+          "followups": [
+            "What makes the added goods distinct?",
+            "How does the prospective method work in numbers?",
+            "What if the extras were sold at a discount?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.modification-treatment.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. is building a warehouse for $1,000,000, a single obligation. It has spent $400,000 of an expected $800,000, so it is 50% complete and has recognized $500,000.\n\nThe customer then changes the design, adding $300,000 to the price and $200,000 to the expected cost. The change is part of the same building, so it is not distinct:\n\n- Progress: $400,000 ÷ $1,000,000 = 40%\n- Cumulative revenue: $1,300,000 × 40% = $520,000\n- **Catch-up now: $520,000 - $500,000 = $20,000**\n\nHad the customer also ordered ten forklifts at their usual price, those would be a separate contract.",
+          "followups": [
+            "Could the catch-up adjustment reduce revenue?",
+            "What if the forklifts were sold at a discount?",
+            "Why does progress fall from 50% to 40%?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.modification-treatment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The three treatments put the same total revenue in different periods, so the wrong one misstates more than one year. Suppose a seller treats discounted extra units as a separate contract. The units still due from the first order go out at the old, higher price, and the cheap ones come later. Revenue is overstated now and understated later.\n\nOn a construction job, the error is ignoring the past. If a design change makes the whole project more or less profitable, part of that belongs to work already done. A bank that releases loan money as the project advances needs to see the updated position, not last month's.",
+          "followups": [
+            "When is a modification a separate contract?",
+            "Is a catch-up adjustment a restatement of earlier years?",
+            "What does the word prospectively mean here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.modification-treatment.card-plain": 1,
+        "far-revenue-recognition.modification-treatment.card-example": 1,
+        "far-revenue-recognition.modification-treatment.card-matters": 1
+      }
+    },
+    {
+      "question": "far-revenue-recognition.modification-prospective",
+      "hash": "01295ac3f25b",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.modification-prospective.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Halfway through the order, the customer asks for more and gets a lower price on the extra units. In substance the two sides have struck a new bargain for everything not yet delivered: 60 old units and 30 new ones.\n\nSo put all the money still to come into one pot and share it evenly over all the units still to come. Each one earns $90, less than the old price and more than the new one. The 60 units already handed over belong to the old bargain, which was carried out on its own terms, so their $100 stands.",
+          "followups": [
+            "What if the new units had sold at standalone price?",
+            "What if the units were not distinct?",
+            "Why is the first $6,000 of revenue left alone?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.modification-prospective.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find what is left of the original order.** 120 - 60 = 60 units, at $100 each: 60 × $100 = $6,000.\n2. **Find what the change adds.** 30 × $70 = $2,100.\n3. **Pool the money.** $6,000 + $2,100 = $8,100.\n4. **Count the units it covers.** 60 + 30 = 90.\n5. **Divide.** $8,100 ÷ 90 = **$90 per unit**.\n\nThere are two common slips. One keeps $100 for the old units and $70 for the new, as if there were two contracts. The other averages the whole order, $14,100 ÷ 150 = $94, which reopens the 60 units already delivered.",
+          "followups": [
+            "How much total revenue does the whole order bring?",
+            "What if only 20 units had been delivered first?",
+            "When would I use a cumulative catch-up instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.modification-prospective.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The total never changes, so this is about which period gets it. Suppose 60 more units ship before year-end and 30 after. Keeping the old price would report 60 × $100 = $6,000 this year instead of 60 × $90 = $5,400. Revenue is $600 too high now, and the shortfall appears next year, when the cheap units go out.\n\nThe $94 average fails the other way: it would take back $6 on each of 60 units that were sold and delivered at $100. Anyone comparing the two years would see a change in pricing at the wrong time.",
+          "followups": [
+            "When does a modification become its own contract?",
+            "How much revenue is left for next year?",
+            "How are partly finished single projects handled?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.modification-prospective.card-plain": 1,
+        "far-revenue-recognition.modification-prospective.card-steps": 1,
+        "far-revenue-recognition.modification-prospective.card-matters": 1
+      }
+    },
+    {
+      "question": "far-revenue-recognition.distinct-test",
+      "hash": "0027bf2e8342",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.distinct-test.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The first condition asks about the item itself: is it any use without the rest? The second asks about this particular deal: did the customer buy the item, or something larger that it goes into?\n\nBricks show the difference. They are useful by themselves, and any supply yard sells them. But if you hire a builder for a house, you are not buying bricks, lumber, and labor. You are buying a house, and the bricks are ingredients. They pass the first test and fail the second, so the house is one promise.",
+          "followups": [
+            "What happens when promises are not distinct?",
+            "Is installation usually distinct from the equipment?",
+            "Can a series of services be one obligation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.distinct-test.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. has two contracts.\n\n- **A machine plus operator training.** The machine runs as delivered, and other firms offer the same training. Neither changes the other. Both conditions are met, so there are **two** performance obligations.\n- **Steel, labor, and engineering for a customer's footbridge.** The steel could be bought alone, so it is capable of being distinct. But Grizzly's job is to turn it all into a bridge. The steel is an input, so there is **one** obligation.\n\nUnloading steel at the site is therefore not a sale of steel. What Grizzly sells is the bridge.",
+          "followups": [
+            "When is the footbridge revenue recognized?",
+            "How is the price split between machine and training?",
+            "What if the machine could not run without the training?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.distinct-test.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Counting promises decides how fast revenue appears. Count too few, and a machine sold with years of training looks finished on delivery: revenue is overstated that year, and nothing shows the training still owed.\n\nCount too many, and a contractor could book a profit on lumber the day a truck unloads it, long before the customer has anything it asked for. An early delivery would look like early progress. A bank financing the project would be reading revenue from trucks arriving at the site rather than from work on the building.",
+          "followups": [
+            "Does a warranty count as a separate promise?",
+            "Are loyalty points a separate obligation?",
+            "How is revenue split once obligations are identified?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.distinct-test.card-plain": 1,
+        "far-revenue-recognition.distinct-test.card-example": 1,
+        "far-revenue-recognition.distinct-test.card-matters": 1
+      }
+    },
+    {
+      "question": "far-revenue-recognition.shipping-and-handling",
+      "hash": "702c338b6708",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.shipping-and-handling.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Who owns the box while it is on the truck?\n\nIf it is still the seller's, the seller is only moving its own goods to where the sale will happen. That is a cost of getting the job done, like packing the box. If the customer already owns it, the seller is hauling someone else's property. That is a service, and part of the price pays for it.\n\nSplitting off a small shipping charge on every order is a nuisance, so sellers may choose to treat all of it as a cost of the sale.",
+          "followups": [
+            "How do FOB terms decide when control passes?",
+            "How is the shipping service's share of the price found?",
+            "Which other activities are not performance obligations?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.shipping-and-handling.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. sells furniture for $10,000, delivery included: $9,500 for the furniture and $500 for shipping at standalone prices. It ships on December 30, and the goods arrive on January 3.\n\n- **FOB shipping point, no election:** $9,500 is revenue on December 30. The $500 is a service, earned as the goods travel, mostly in January.\n- **FOB shipping point, with the election:** all $10,000 is revenue on December 30, and Bear accrues the cost of the shipping with it.\n- **FOB destination:** the goods are Bear's until January 3, so there is no revenue at all in December.",
+          "followups": [
+            "What entry records the December 30 sale?",
+            "What if the customer had paid in advance?",
+            "Why does the election apply only after control passes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.shipping-and-handling.card-matters.v1",
+          "preset": "card-matters",
+          "text": "For a company that ships large volumes in the last days of the year, this decides what falls on each side of December 31. Booking the shipping part early, with no election in place, overstates December's revenue for a service still being performed.\n\nThe election has a trap of its own. It moves the revenue up, so the shipping cost has to come with it. A seller that recognizes the full price in December and records the freight bill in January overstates December's profit. Two similar retailers can also differ here by choice, which an analyst comparing them needs to know.",
+          "followups": [
+            "What are the signs that control has passed?",
+            "What if the goods are shipped FOB destination?",
+            "Is installation treated the same way as shipping?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.shipping-and-handling.card-plain": 1,
+        "far-revenue-recognition.shipping-and-handling.card-example": 1,
+        "far-revenue-recognition.shipping-and-handling.card-matters": 1
+      }
+    },
+    {
+      "question": "far-revenue-recognition.software-and-support",
+      "hash": "3f4db54e6bc2",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.software-and-support.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The customer gets two things on two schedules. The program works from the day it is installed, and it would go on working if the support line closed tomorrow. The support is a promise to be there with fixes and answers for the next two years.\n\nSince each is useful in its own right, the price pays for both. The program's share is earned at once, because the seller has handed over all there is to hand over. The support's share is earned a little each day the seller stands ready to help.",
+          "followups": [
+            "What if the software could not work without updates?",
+            "Why is the license earned at a point in time?",
+            "What balance appears for the unearned support?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.software-and-support.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. sells a software license with four years of support for $12,000. Alone, the license sells for $10,000 and the support for $5,000.\n\n- License: $12,000 × ($10,000 ÷ $15,000) = **$8,000**, recognized when the customer can first use the software\n- Support: $12,000 × ($5,000 ÷ $15,000) = **$4,000**, recognized at $1,000 a year\n\nIf the customer pays everything on day one, Cub records $8,000 of revenue and a $4,000 contract liability. The $3,000 discount is spread over both items, so neither keeps its full list price.",
+          "followups": [
+            "What if the support were never sold separately?",
+            "What is the contract liability after two years?",
+            "What if the customer pays a year after delivery?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.software-and-support.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Booking the whole price on day one overstates revenue in the year of the sale and leaves out the obligation to provide support. The company looks best while it is signing new customers. When sales slow, revenue drops at once, but the support staff still has to be paid.\n\nSpreading everything over the support period has the opposite flaw: it hides a license that has already been delivered. Investors in software companies watch the contract liability closely, because it shows revenue already sold but not yet earned. That number only means something if the split is right.",
+          "followups": [
+            "How is a standalone price estimated for support?",
+            "How are functional and symbolic licenses different?",
+            "When does a contract liability become revenue?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.software-and-support.card-plain": 1,
+        "far-revenue-recognition.software-and-support.card-example": 1,
+        "far-revenue-recognition.software-and-support.card-matters": 1
+      }
+    },
+    {
+      "question": "far-revenue-recognition.transaction-price-items",
+      "hash": "76a8ff0e6f33",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.transaction-price-items.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The number printed on a contract is often not what the seller really earns from the sale. It can miss for four reasons:\n\n- The amount may still change, as with a bonus or a rebate.\n- Part of it may be interest, because the payment comes long before or after the goods.\n- It may be paid in something other than cash, such as shares, which has to be valued.\n- Some of the money may go straight back to the customer.\n\nSales tax is different again. It was never the seller's: the seller collects it for the state and passes it on.",
+          "followups": [
+            "How do I estimate the variable part?",
+            "When can the financing part be ignored?",
+            "What date's fair value applies to noncash payment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.transaction-price-items.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries sells equipment for a stated $100,000 plus $6,000 of sales tax. It expects the customer to earn a $4,000 rebate, and it pays the customer $3,000 to help with promotion, getting nothing distinct in return.\n\n- Stated price: $100,000\n- Less the expected rebate: $4,000\n- Less the payment to the customer: $3,000\n- **Transaction price: $93,000**\n\nThe $6,000 of tax is a liability to the state, not revenue. The customer hands over $106,000, but only $93,000 of it counts as the price of the equipment.",
+          "followups": [
+            "What if the promotion were a distinct service?",
+            "What if the customer had two years to pay?",
+            "When is the $93,000 recognized?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.transaction-price-items.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Taking the stated price at face value usually overstates revenue, and each missed item leaves its own hole. Ignore a rebate, and the refund liability is missing. Ignore financing, and interest is reported as sales, so the product looks more profitable than it is. Ignore a payment to the customer, and a discount passes for a marketing cost.\n\nCounting sales tax may be the most misleading. A retailer in a state with an 8% tax would report 8% more revenue than an identical store in a state with none, and an investor would take the difference for better sales.",
+          "followups": [
+            "Is the transaction price ever updated later?",
+            "What is the constraint on variable amounts?",
+            "When does paying a customer not reduce the price?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.transaction-price-items.card-plain": 1,
+        "far-revenue-recognition.transaction-price-items.card-example": 1,
+        "far-revenue-recognition.transaction-price-items.card-matters": 1
+      }
+    },
+    {
+      "question": "far-revenue-recognition.variable-consideration-methods",
+      "hash": "806c27aaa3ec",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.variable-consideration-methods.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Part of the price is unknown, so the seller has to make its best guess. Which kind of guess works depends on how many chances there are for things to even out.\n\nWith thousands of similar sales, use an average. Some customers will claim the rebate and some will not, and over the whole group the average comes out close.\n\nWith one contract and a bonus that is won or lost, an average is a number that cannot happen. The average family may have 1.9 children, but no family does. So pick the outcome that is more likely.",
+          "followups": [
+            "What limit applies after I make the estimate?",
+            "Which terms make a price variable?",
+            "Is the estimate updated later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.variable-consideration-methods.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. has both situations.\n\n**Many similar sales.** Polar sells thousands of $100 units with a rebate. Based on past sales, 50% of them bring no rebate, 30% a $10 rebate, and 20% a $20 rebate. The expected rebate is (30% × $10) + (20% × $20) = $7, so the price is **$93 a unit**.\n\n**One contract, two outcomes.** Polar earns a $10,000 bonus if it finishes a project by June 30, and it is 70% likely to. The most likely amount is the full **$10,000**, not $7,000, provided that a significant reversal is not expected.",
+          "followups": [
+            "What if the bonus were only 40% likely?",
+            "Where does the $7 expected rebate appear?",
+            "How does the constraint change these answers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.variable-consideration-methods.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each method goes wrong in the other's territory. Average a single win-or-lose bonus, and the revenue is certain to be corrected later, up or down, because the average can never be the final amount.\n\nUse the most likely amount on thousands of sales with a 10% return rate, and the error is worse. For any one sale, the likeliest outcome is no return, so the company would estimate no refunds at all. Revenue would include the tenth of sales that is coming back, with no refund liability, and the returns would arrive as a surprise in the next quarter.",
+          "followups": [
+            "How does a right of return use these estimates?",
+            "What is the constraint on variable consideration?",
+            "Is the estimate reassessed at each reporting date?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.variable-consideration-methods.card-plain": 1,
+        "far-revenue-recognition.variable-consideration-methods.card-example": 1,
+        "far-revenue-recognition.variable-consideration-methods.card-matters": 1
+      }
+    },
+    {
+      "question": "far-revenue-recognition.constraint",
+      "hash": "18386c9de42c",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.constraint.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Do not count money that you may well have to take back. After estimating the uncertain part of the price, the seller asks a second question: if I include this and I am wrong, will I have to cancel a large piece of revenue? It includes only as much as it is fairly confident will stick.\n\nThe caution runs one way on purpose. Reporting a little too little and adding more later does less harm than announcing revenue and then erasing it. As the uncertainty clears, the seller looks again and lets more in.",
+          "followups": [
+            "Which kinds of payments are variable?",
+            "Is an uncertain amount left out entirely, or partly?",
+            "What happens in the period the estimate changes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.constraint.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. provides a year of consulting for $300,000, plus $60,000 if the client's market share reaches a target. Kodiak thinks the bonus is more likely than not. But the outcome depends on competitors, and Kodiak has no experience with such bonuses, so it cannot say that a significant reversal is improbable. The transaction price is **$300,000**.\n\nNine months in, nearly all the results are known, and a reversal is no longer likely. The price becomes $360,000. The work is 75% done, so Kodiak recognizes 75% × $60,000 = **$45,000** at once and the other $15,000 over the last three months.",
+          "followups": [
+            "Which method estimated the bonus before the constraint?",
+            "What if the client then misses the target?",
+            "Why is $45,000 recognized at once, not spread?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.constraint.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Investors act on revenue when it is announced. If a company books a large performance bonus and cancels it two quarters later, the people who bought shares in between paid for revenue that never existed. The first period's revenue and assets were overstated, and the later one takes a reduction that has nothing to do with its own sales.\n\nUncertain amounts are also where optimism does its work, because managers who want a good quarter can always find reasons to expect the bonus. The constraint puts the burden on them to show that the amount will hold.",
+          "followups": [
+            "Do sales-based royalties follow the constraint?",
+            "How is variable consideration estimated first?",
+            "Is the constraint checked only at inception?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.constraint.card-plain": 1,
+        "far-revenue-recognition.constraint.card-example": 1,
+        "far-revenue-recognition.constraint.card-matters": 1
+      }
+    },
+    {
+      "question": "far-revenue-recognition.bonus-most-likely-amount",
+      "hash": "433df8e71be6",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.bonus-most-likely-amount.card-plain.v1",
+          "preset": "card-plain",
+          "text": "In the end the seller will receive either $200,000 or $250,000. There is no third possibility. An average of the two may describe a hundred such contracts, but the seller has only this one.\n\nSo the useful question is which of the two is more likely, and at 80%, that is the one with the bonus. Then comes a safety check: could a large part of this have to be taken back? The facts say that is not expected, so the full bonus counts from the start.",
+          "followups": [
+            "What if the bonus were only 45% likely?",
+            "What if a significant reversal were possible?",
+            "When would expected value be the better method?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.bonus-most-likely-amount.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **List the possible outcomes.** With the bonus: $200,000 + $50,000 = $250,000. Without it: $200,000.\n2. **Choose the method.** There are only two, so use the most likely amount. At 80% against 20%, the bonus is earned: $50,000.\n3. **Apply the constraint.** A significant reversal is not expected, so all of the $50,000 may be included.\n4. **Add it up.** $200,000 + $50,000 = **$250,000**.\n\nThe usual slip is to weight the bonus: 80% × $50,000 = $40,000, for a price of $240,000. That is the expected value method, which suits many similar contracts, not one that pays all or nothing.",
+          "followups": [
+            "How is the $250,000 recognized as work progresses?",
+            "What if the bonus is lost later on?",
+            "What if the bonus had five possible sizes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.bonus-most-likely-amount.card-matters.v1",
+          "preset": "card-matters",
+          "text": "With a price of $240,000, a correction is guaranteed: up $10,000 if the bonus comes, or down $40,000 if it does not. Neither would tell a reader anything about the work, only that the first number was impossible.\n\nLeaving the bonus out until it is paid would be wrong too. Revenue would run $50,000 too low while the work is done, then jump when the bonus arrives, perhaps in a year with little activity. An owner judging the project by its margin would see a weak job turn strong for no reason.",
+          "followups": [
+            "What does the constraint require?",
+            "How often is the estimate reassessed?",
+            "How is a bonus split between two obligations?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.bonus-most-likely-amount.card-plain": 1,
+        "far-revenue-recognition.bonus-most-likely-amount.card-steps": 1,
+        "far-revenue-recognition.bonus-most-likely-amount.card-matters": 1
+      }
+    },
+    {
+      "question": "far-revenue-recognition.volume-discount",
+      "hash": "1833689c728b",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.volume-discount.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The invoice in March says $100, but the customer is on course to earn the $90 price on everything it buys this year, March's units included. So the seller already expects to keep only $90 on each one.\n\nThe extra $10 is billed now and will probably go back later. It works like a deposit in the seller's drawer: real money, but not the seller's to keep. Revenue should show the price the seller expects to end up with, not the one printed on the March invoice.",
+          "followups": [
+            "What if the discount applied only to units over 1,000?",
+            "What if purchases then fall short of 1,000?",
+            "Which method estimates a volume discount?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.volume-discount.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Settle the expected price.** The customer should pass 1,000 units, and the discount reaches back to all of them, so the price is $90 from the first sale.\n2. **Compute revenue.** 300 × $90 = **$27,000**.\n3. **Compute what was billed.** 300 × $100 = $30,000.\n4. **Record the difference as owed back.** $30,000 - $27,000 = $3,000.\n\n```journal\nDr. Accounts receivable[a] 30,000\nCr. Sales revenue[r] 27,000\nCr. Refund liability[l] 3,000\n```\n\nThe usual slip is to book $30,000 now and wait for the customer to pass 1,000 units before recording any discount.",
+          "followups": [
+            "What entry is made when the discount is paid?",
+            "What if the customer never reaches 1,000 units?",
+            "How would the constraint affect this estimate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.volume-discount.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose the seller ignored the discount until it was earned. Every early sale would be booked at $100, about 11% too high. Then, on the day the customer passed 1,000 units, the seller would have to take back 1,000 × $10 = $10,000 in one stroke, in a month that may have been its best.\n\nQuarterly results would mislead in both directions: too strong in spring, too weak in the fall. The balance sheet would be wrong as well, because a lender would see no sign of the $10 a unit already owed to customers.",
+          "followups": [
+            "Is a refund liability the same as a contract liability?",
+            "How is the estimate updated each quarter?",
+            "Which other price terms are variable consideration?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.volume-discount.card-plain": 1,
+        "far-revenue-recognition.volume-discount.card-steps": 1,
+        "far-revenue-recognition.volume-discount.card-matters": 1
+      }
+    },
+    {
+      "question": "far-revenue-recognition.significant-financing",
+      "hash": "c7fd609f2487",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.significant-financing.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When delivery and payment are far apart, a loan is hiding inside the sale.\n\nIf the customer pays two years after getting the goods, the seller has lent it the price. Part of what comes in later is interest, not a better price for the goods. If the customer pays two years ahead, the customer is the lender, and the seller has had the use of its money. That costs something too, even when nobody mentions interest.\n\nSo the accounting pulls the two apart: a sale and a loan with interest. For gaps of a year or less, the interest is usually too small to bother with.",
+          "followups": [
+            "What if the gap were exactly one year?",
+            "Why does prepayment make revenue larger than the cash?",
+            "Is interest income part of revenue from customers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.significant-financing.card-example.v1",
+          "preset": "card-example",
+          "text": "Assume 10% interest, and that the machine sells for $100,000 in cash today.\n\n**Customer pays late.** Grizzly Inc. delivers now and will receive $121,000 in two years. Revenue is $100,000 now. Interest income is $10,000 in the first year and $110,000 × 10% = $11,000 in the second.\n\n**Customer pays early.** Grizzly receives $100,000 now and will deliver in two years. It accrues interest expense of $10,000 and then $11,000, which builds the contract liability to $121,000. On delivery, revenue is **$121,000**, more than the cash it received.",
+          "followups": [
+            "What entry records the first year's interest expense?",
+            "What if payment were due in ten months?",
+            "Why does the interest grow in the second year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.significant-financing.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A furniture chain that offers three years to pay would report every dollar as sales on the day of delivery if financing were ignored. Its revenue and gross margin would look better than those of a rival that sells for cash at the lower price, though much of the difference is interest it has not yet earned.\n\nIn the prepaid case, the danger is a hidden loan. A company living on customers' advances would show no interest expense, and its later revenue would be understated. A creditor would miss how much of the business its customers are funding.",
+          "followups": [
+            "When can the one-year expedient be used?",
+            "What does a contract liability represent?",
+            "Does the financing adjustment change total profit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.significant-financing.card-plain": 1,
+        "far-revenue-recognition.significant-financing.card-example": 1,
+        "far-revenue-recognition.significant-financing.card-matters": 1
+      }
+    },
+    {
+      "question": "far-revenue-recognition.noncash-consideration",
+      "hash": "184f92ea47a4",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.noncash-consideration.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The two sides agreed on a payment of 2,000 shares when those shares were worth $30,000. That is the price of the service, as surely as if the contract had said $30,000 in cash.\n\nIf the shares climb while the work goes on, the seller has not done more or better work. It has been lucky with an investment. Luck of that kind belongs with investment results, not with what the company earned from its customer. A fall in the price would not make the service worth less, either.",
+          "followups": [
+            "What if the shares have no reliable fair value?",
+            "When are the shares recorded as an investment?",
+            "When is the $30,000 recognized as revenue?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.noncash-consideration.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Pick the date.** Noncash payment is measured at contract inception, so use $15, not $18.\n2. **Multiply.** 2,000 shares × $15 = **$30,000**. That is the transaction price, recognized as the service is performed.\n3. **Leave the rise out.** 2,000 × ($18 - $15) = $6,000 comes only from the share price, so it does not touch revenue. Once the seller's right to the shares is unconditional, it accounts for them as an investment.\n\nThe usual slip is to value the shares when the work is done or the shares arrive: 2,000 × $18 = $36,000.",
+          "followups": [
+            "What if the share price had fallen to $11?",
+            "What if the payment were equipment instead of shares?",
+            "When does the investment guidance take over?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.noncash-consideration.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If the price moved with the shares, the same service would earn $36,000 in a rising market and perhaps $24,000 in a falling one. Someone judging the consulting business would be looking at the stock market instead. Here, using the completion date would overstate revenue by $6,000, or 20%.\n\nIt also keeps the timing honest. A company paid in shares cannot raise its reported sales by dragging out a project while the customer's stock climbs. What it gains or loses by holding the shares is a separate matter, and an investor should not mistake it for something the company earned from customers.",
+          "followups": [
+            "Which other items change the transaction price?",
+            "What if fair value cannot be estimated at all?",
+            "Do these rules apply to share options too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.noncash-consideration.card-plain": 1,
+        "far-revenue-recognition.noncash-consideration.card-steps": 1,
+        "far-revenue-recognition.noncash-consideration.card-matters": 1
+      }
+    },
+    {
+      "question": "far-revenue-recognition.payable-to-customer",
+      "hash": "30338afbd2b3",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.payable-to-customer.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When a seller pays its own customer, be suspicious: it usually amounts to a discount. Sell for $100 and hand back $10, and the price was $90.\n\nThe exception is when the customer truly sells something in return, as here with advertising. Then the seller is buying a service, like any other purchase. But nobody knowingly pays $30,000 for advertising worth $22,000. The extra $8,000 has to be for something else, and the likeliest something is keeping the customer's business. So $22,000 is the cost of advertising, and $8,000 is a price cut.",
+          "followups": [
+            "What makes the advertising a distinct service?",
+            "What if Polar had paid only $20,000?",
+            "How are slotting fees treated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.payable-to-customer.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Ask what Polar received.** Advertising is a distinct service, so the payment is not automatically a price cut.\n2. **Compare the payment with its fair value.** $30,000 - $22,000 = **$8,000** above what the service is worth. That part reduces revenue.\n3. **Record the rest as a purchase.** The $22,000 is advertising expense.\n\n```journal\nDr. Advertising expense[x] 22,000\nDr. Revenue (contra)[cr] 8,000\nCr. Cash[a] 30,000\n```\n\nThe usual slip is to expense all $30,000. Net income comes out the same, but revenue is $8,000 too high.",
+          "followups": [
+            "What if the fair value could not be estimated?",
+            "What if the customer were paid in warrants?",
+            "What if Polar had received nothing distinct?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.payable-to-customer.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Net income is the same either way, so the error is easy to shrug off. Revenue is not the same, and many readers look there first. A company could raise its prices, pay the difference back as \"advertising support\", and report growing sales with nothing really sold at the higher price.\n\nInvestors who value a business by its sales would pay too much, and an analyst would see an inflated gross margin beside a large marketing budget. Taking the excess out of revenue shows the price that customers are actually willing to pay.",
+          "followups": [
+            "Which other payments to customers reduce revenue?",
+            "How does this differ from a rebate?",
+            "Is a cooperative advertising allowance always a price cut?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.payable-to-customer.card-plain": 1,
+        "far-revenue-recognition.payable-to-customer.card-steps": 1,
+        "far-revenue-recognition.payable-to-customer.card-matters": 1
+      }
+    },
+    {
+      "question": "far-revenue-recognition.price-concession-vs-credit-loss",
+      "hash": "7bedca97e140",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.price-concession-vs-credit-loss.card-plain.v1",
+          "preset": "card-plain",
+          "text": "There are two very different reasons to end up with less than the sticker price. Either you decided to charge less, or the customer could not pay.\n\nPanda went in ready to take $260,000. That was its real price, whatever the contract said, so that is what it sold for. The next $60,000 is another story: Panda wanted it, was owed it, and will not get it because the customer is in trouble. That is a bad debt. It says something about the customer's health, not about what the goods were sold for.",
+          "followups": [
+            "How do I tell a price concession from credit risk?",
+            "Does the collectibility test use $300,000 or $260,000?",
+            "What if Panda's customers simply expect to pay less?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.price-concession-vs-credit-loss.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the price Panda really set.** It would accept $260,000 from the start, so the implicit price concession is $300,000 - $260,000 = $40,000.\n2. **Recognize revenue.** $300,000 - $40,000 = **$260,000** when control transfers.\n3. **Measure the later shortfall from that price.** $260,000 - $200,000 = **$60,000** of credit loss expense, because the customer cannot pay.\n4. **Check.** $40,000 + $60,000 + $200,000 = $300,000.\n\nThe usual slips are to measure the credit loss from the stated price, which gives $100,000, or to cut revenue to $200,000.",
+          "followups": [
+            "What entry records the $60,000?",
+            "What if Panda expected only $200,000 at the start?",
+            "What if the customer ends up paying $230,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.price-concession-vs-credit-loss.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Report $300,000 of revenue and a $100,000 credit loss, and the bottom line is the same, but both stories are wrong. Sales look 15% higher than any price Panda meant to charge, and its credit department appears to have approved a disastrous customer.\n\nCutting revenue to $200,000 errs the other way: the $60,000 bad debt disappears into a lower sales figure. A lender deciding how much of Panda's receivables to finance needs to see that loss as a credit problem, because the next customer may have it too.",
+          "followups": [
+            "Is the first allowance on a receivable also an expense?",
+            "What makes a price concession implicit?",
+            "Why would a seller plan to accept less?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.price-concession-vs-credit-loss.card-plain": 1,
+        "far-revenue-recognition.price-concession-vs-credit-loss.card-steps": 1,
+        "far-revenue-recognition.price-concession-vs-credit-loss.card-matters": 1
+      }
+    },
+    {
+      "question": "far-revenue-recognition.ssp-estimates",
+      "hash": "0556b2e2ee78",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.ssp-estimates.card-plain.v1",
+          "preset": "card-plain",
+          "text": "To split a package price fairly, you need to know what each item would cost if it were sold alone. If the company does sell it alone, look at the price tag and stop there.\n\nIf it does not, there are three ways to work it out. Ask what customers in this market would pay. Or add a normal profit to what it costs to provide. Or take the package price and subtract the items whose prices you know. The last is the weakest, since it lets one item absorb everything left over. It is allowed only when the item really has no settled price.",
+          "followups": [
+            "What counts as an observable price?",
+            "When is a price highly variable or uncertain?",
+            "How are these prices used to allocate revenue?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.ssp-estimates.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries sells software, installation, and a brand-new analytics module together for $50,000. It regularly sells the software for $30,000 and the installation for $8,000. It has never sold the module alone or set a price for it, so that price is uncertain, and the residual approach is allowed:\n\n$50,000 - $30,000 - $8,000 = **$12,000**\n\nSuppose Panda had already sold the module to other customers for about $15,000. Then the residual approach would be off the table. The standalone total would be $53,000, and the $3,000 discount would normally be shared by all three items.",
+          "followups": [
+            "How much would the software get in the second case?",
+            "How would cost plus a margin work here?",
+            "What if the residual came out near zero?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.ssp-estimates.card-matters.v1",
+          "preset": "card-matters",
+          "text": "These estimates decide how much revenue lands today and how much waits. Set too high a price on the item delivered first, and revenue comes early, while the contract liability for the rest is understated. Since the figure is an estimate, someone hoping for a good quarter has room to lean on it.\n\nThat explains the ranking. A price real customers have paid is hard to argue with. The residual approach is hemmed in because it can give one item the package's whole discount, so an item delivered late could end up with too little revenue to cover its cost.",
+          "followups": [
+            "Can one item ever carry the whole discount?",
+            "Are standalone prices updated if they change later?",
+            "What is the best evidence of a standalone price?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.ssp-estimates.card-plain": 1,
+        "far-revenue-recognition.ssp-estimates.card-example": 1,
+        "far-revenue-recognition.ssp-estimates.card-matters": 1
+      }
+    },
+    {
+      "question": "far-revenue-recognition.allocate-by-ssp",
+      "hash": "310582b5f3bb",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.allocate-by-ssp.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A combo meal costs less than its parts, and nobody says the burger was full price and the fries were the bargain. Everything in it got a little cheaper.\n\nThe same thinking applies here. Bought separately, the machine and the plan would cost $80,000. The customer paid $72,000, which is 90% of that. So each is treated as sold at 90% of its own price: the machine for $54,000 and the service plan for $18,000. The machine gives up more dollars only because it costs more to begin with.",
+          "followups": [
+            "When does a discount belong to only one item?",
+            "What if one item has no standalone price?",
+            "When is each part recognized as revenue?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.allocate-by-ssp.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Add the standalone prices.** $60,000 + $20,000 = $80,000.\n2. **Find each share.** Machine: $60,000 ÷ $80,000 = 75%. Service plan: $20,000 ÷ $80,000 = 25%.\n3. **Apply the shares to the price charged.** $72,000 × 75% = **$54,000**, and $72,000 × 25% = **$18,000**.\n4. **Check.** $54,000 + $18,000 = $72,000.\n\nThe usual slip is to give the machine its full $60,000 and leave the plan $12,000. That puts the whole $8,000 discount on the service, which needs observable evidence that the discount belongs there.",
+          "followups": [
+            "How much discount does each item take?",
+            "What if the plan were never sold separately?",
+            "What if the price also included a bonus?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.allocate-by-ssp.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The machine is delivered now and the service comes later, so the split sets this year's revenue. Giving the machine its full $60,000 would overstate revenue on delivery by $6,000 and understate the contract liability by the same amount.\n\nThe damage continues inside the company. With only $12,000 assigned to a plan that sells for $20,000, the service department could look like it loses money, and a manager might cut it or raise its price. A proportional split keeps each part's margin tied to what customers pay for it.",
+          "followups": [
+            "What evidence ties a discount to one item?",
+            "How is variable consideration allocated?",
+            "What happens if the price changes later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.allocate-by-ssp.card-plain": 1,
+        "far-revenue-recognition.allocate-by-ssp.card-steps": 1,
+        "far-revenue-recognition.allocate-by-ssp.card-matters": 1
+      }
+    },
+    {
+      "question": "far-revenue-recognition.transaction-price-change",
+      "hash": "492c9f8032b6",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.transaction-price-change.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The bonus rewards both parts of the deal, so both parts share it, in the same 75 to 25 split used for the original price.\n\nWhat differs is where each part stands. The machine has been handed over, so its share is for a finished job, and the money is earned the moment the bonus is certain. The training has not begun, so its share still has to be worked for.\n\nThe old split is kept even if list prices have since moved, because the customer made its bargain at the old ones.",
+          "followups": [
+            "What if the bonus related only to the training?",
+            "Why was the bonus not in the original price?",
+            "What if the price went down instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.transaction-price-change.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Split the bonus on the original basis.** Machine: $8,000 × 75% = $6,000. Training: $8,000 × 25% = $2,000.\n2. **Match each share to its obligation.** The machine has been delivered, so **$6,000 is revenue now**, in the period the price changed, not back in the period of delivery.\n3. **Hold the rest.** The training has not begun, so **$2,000 is recognized as it is delivered**.\n\nThere are two common slips. One books all $8,000 at once because the bonus has been earned. The other spreads all of it over the training because that is the work still to be done.",
+          "followups": [
+            "What if the training were already half finished?",
+            "What if standalone prices had changed since signing?",
+            "Is the year of delivery ever restated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.transaction-price-change.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Booking all $8,000 now overstates revenue by $2,000 for lessons nobody has taught. Deferring it all understates revenue by $6,000 on a machine the customer already owns. Both misplace income between periods.\n\nThe rule against using new prices closes a loophole. If a company could redo the split whenever its price list changed, it could raise the listed price of whatever it had already delivered and pull revenue forward. Freezing the original percentages means the timing depends on what was delivered, not on what the price list says this month.",
+          "followups": [
+            "When does variable consideration go to one obligation?",
+            "How did the constraint keep the bonus out earlier?",
+            "Are contract modifications handled the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.transaction-price-change.card-plain": 1,
+        "far-revenue-recognition.transaction-price-change.card-steps": 1,
+        "far-revenue-recognition.transaction-price-change.card-matters": 1
+      }
+    },
+    {
+      "question": "far-revenue-recognition.over-time-criteria",
+      "hash": "23133f1824f5",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.over-time-criteria.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Does the customer receive this bit by bit, or all at once at the end? The three criteria are three ways of getting it bit by bit.\n\n- They use the service up as it happens, like an office being cleaned.\n- The thing is growing in their hands, like an extension on a building they own.\n- The thing is so particular to them that the seller could not readily sell it to anyone else, and they must pay for what is done so far even if they walk away.\n\nIf none fits, the seller is making its own inventory until the day of the handover.",
+          "followups": [
+            "What does alternative use mean?",
+            "How is progress measured once a criterion is met?",
+            "What if none of the three is met?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.over-time-criteria.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. builds a machine to one customer's unusual specifications, in Koala's own plant. The customer does not control it during construction, so the first two criteria fail. No one else could use it without a costly rebuild, so it has no alternative use. That leaves the right to payment.\n\n- **If the customer cancels, it must pay for all work done, with a reasonable profit.** Criterion 3 is met, so revenue is recognized **over time**.\n- **If the customer cancels, it loses only a 5% deposit.** Koala has no right to payment for its work, so revenue waits until **control passes**, such as at delivery.\n\nThe machine is the same. The contract terms decide.",
+          "followups": [
+            "What if the machine were a standard model?",
+            "Which method would measure Koala's progress?",
+            "What if it were built on the customer's site?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.over-time-criteria.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A builder with one three-year project would show nothing for two years and then a huge third year if it had to wait for completion. A bank would see a failing company while the project was going well. When the customer really is receiving the work as it goes, revenue should show it.\n\nThe criteria also hold back companies that want to use the method when they should not. A manufacturer of standard goods could otherwise report revenue on half-finished products that it still owns and could sell to anyone. Revenue would be overstated and inventory understated.",
+          "followups": [
+            "What are the indicators for point-in-time transfer?",
+            "What if progress cannot be measured yet?",
+            "Where does unbilled revenue go on the balance sheet?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.over-time-criteria.card-plain": 1,
+        "far-revenue-recognition.over-time-criteria.card-example": 1,
+        "far-revenue-recognition.over-time-criteria.card-matters": 1
+      }
+    },
+    {
+      "question": "far-revenue-recognition.input-vs-output-methods",
+      "hash": "5818bd906343",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.input-vs-output-methods.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Halfway through a long job, how do you know it is halfway? You can look at what you have put in: money spent, hours worked. Or you can look at what the customer has to show for it: miles of road paved, floors finished.\n\nBoth are fair questions, and they often give different answers. The first miles may have needed the most digging, so most of the money is gone while much of the road is still to come. The seller chooses the measure that best shows how much has passed to the customer.",
+          "followups": [
+            "Which method is used most on construction contracts?",
+            "What costs go into the cost-to-cost percentage?",
+            "What if neither can be measured reliably?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.input-vs-output-methods.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. will pave 10 miles of road for $1,000,000 and expects to spend $800,000. At the end of Year 1, it has spent $320,000 and paved 3 miles.\n\n- **Input (cost-to-cost):** $320,000 ÷ $800,000 = 40%, so revenue is $400,000 and gross profit is $80,000.\n- **Output (miles paved):** 3 ÷ 10 = 30%, so revenue is $300,000.\n\nThe gap comes from the terrain: the first miles cost more than average. If each mile is worth the same to the customer, miles paved may show the transfer better.",
+          "followups": [
+            "What if Kodiak has spent $600,000 by Year 2?",
+            "What if total estimated costs change?",
+            "Are milestones an input or an output measure?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.input-vs-output-methods.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The choice alone can move a year's revenue by a large amount, with the same crew doing the same work, so it has to fit the job.\n\nEach measure has a blind spot. Costs reward spending: if a contractor wastes materials and leaves that waste in the calculation, the project seems further along than it is, and revenue is overstated. Units delivered ignore anything unfinished: a shipbuilder with ten hulls half built would show no progress at all, understating revenue. A lender who releases money as work advances needs to know which measure is behind the percentage.",
+          "followups": [
+            "How does cost-to-cost work after the first year?",
+            "Which criteria allow revenue over time at all?",
+            "What happens if the job turns unprofitable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.input-vs-output-methods.card-plain": 1,
+        "far-revenue-recognition.input-vs-output-methods.card-example": 1,
+        "far-revenue-recognition.input-vs-output-methods.card-matters": 1
+      }
+    },
+    {
+      "question": "far-revenue-recognition.cost-to-cost-later-year",
+      "hash": "a6c9345004f8",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.cost-to-cost-later-year.card-plain.v1",
+          "preset": "card-plain",
+          "text": "It works like an odometer. You do not measure this year's miles directly. You read the total now and subtract last year's reading.\n\nAt the end of Year 2, the latest figures say the job is 60% done, so $600,000 of the price has been earned since the start. Year 1 already reported $250,000 of that, so Year 2 gets the other $350,000.\n\nThe cost estimate went up, but last year's figure was a fair estimate at the time, not a mistake. So the new information is absorbed this year, and the past is left alone.",
+          "followups": [
+            "What would Year 2 revenue be without the cost increase?",
+            "What happens to revenue when estimated costs fall?",
+            "Why is a new estimate not an error correction?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.cost-to-cost-later-year.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Work out Year 1 with the old estimate.** $200,000 ÷ $800,000 = 25%, and $1,000,000 × 25% = $250,000.\n2. **Work out the total to date with the new one.** $540,000 ÷ $900,000 = 60%, and $1,000,000 × 60% = $600,000.\n3. **Subtract.** $600,000 - $250,000 = **$350,000**.\n\nYear 2's costs were $540,000 - $200,000 = $340,000, so its gross profit is $10,000.\n\nThe usual slip is to use Year 2's costs alone: $340,000 ÷ $900,000 = 37.8%, or about $377,800 of revenue. The numerator is always the total cost since the contract began.",
+          "followups": [
+            "Why is Year 2's gross profit so small?",
+            "What is the cumulative gross profit to date?",
+            "What if total costs were now over $1,000,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.cost-to-cost-later-year.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Measuring each year on its own costs does not add up. Here it would give Year 2 about $377,800, and if the last $360,000 is spent in Year 3, that year would get 40%, or $400,000. With Year 1's $250,000, the contract would have reported about $1,027,800 of revenue on a $1,000,000 price.\n\nWorking from cumulative totals corrects itself, so the final year always brings the total to the contract price. It also puts the cost overrun in the year it was discovered, where a lender following the project can see the margin shrink and ask why.",
+          "followups": [
+            "Would an output method avoid this problem?",
+            "Where does unbilled revenue appear?",
+            "What happens if the whole contract becomes a loss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.cost-to-cost-later-year.card-plain": 1,
+        "far-revenue-recognition.cost-to-cost-later-year.card-steps": 1,
+        "far-revenue-recognition.cost-to-cost-later-year.card-matters": 1
+      }
+    },
+    {
+      "question": "far-revenue-recognition.loss-contract",
+      "hash": "0ab895696490",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.loss-contract.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two pieces of bad news arrive in Year 2. The first is that the finished job will lose $30,000, and accounting does not let you spread out bad news: once you expect the loss, you take all of it.\n\nThe second is that last year's $40,000 profit was based on an estimate that no longer holds. A job that ends in a loss has no profit to have earned, so that $40,000 has to come back out.\n\nTogether, they make a $70,000 loss for Year 2. The contract itself will not lose that much, but Year 2 has to undo last year's optimism as well.",
+          "followups": [
+            "What if Year 1 had shown no profit?",
+            "What if costs rise again in Year 3?",
+            "Does this apply to point-in-time contracts too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.loss-contract.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the result of the whole contract.** $500,000 - $530,000 = a $30,000 loss.\n2. **Set the running total.** By the end of Year 2, the books must show that full $30,000 loss, however much work is left.\n3. **Compare it with what is already recorded.** Year 1 recognized a $40,000 profit.\n4. **Find the change.** Going from a $40,000 profit to a $30,000 loss takes $40,000 + $30,000 = **a $70,000 loss in Year 2**.\n\nThe usual slip is to report only the $30,000 loss. That would leave a cumulative profit of $40,000 - $30,000 = $10,000 on a contract expected to lose money.",
+          "followups": [
+            "What if the revised costs were $490,000 instead?",
+            "What gross profit does the final year then show?",
+            "Why does the percentage complete not matter here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.loss-contract.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A contractor's bank and its bonding company decide whether to back the next project by looking at this one. If the loss were spread over the remaining work, Year 2 would look much healthier than it is, and the worst news would arrive after they had committed more money. Income would be overstated, and the obligation to finish at a loss would be missing.\n\nWaiting would not make the loss any smaller. The estimates already show it, so spreading it out only delays the bad news.",
+          "followups": [
+            "Which kinds of contracts follow this loss rule?",
+            "What if a contract's margin only shrinks?",
+            "Is Year 1 restated for the lost profit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.loss-contract.card-plain": 1,
+        "far-revenue-recognition.loss-contract.card-steps": 1,
+        "far-revenue-recognition.loss-contract.card-matters": 1
+      }
+    },
+    {
+      "question": "far-revenue-recognition.cost-to-cost-first-year",
+      "hash": "ad8c08404322",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.cost-to-cost-first-year.card-plain.v1",
+          "preset": "card-plain",
+          "text": "How much of the job is done? Compare what has been spent with what the whole job will cost. The whole job is the money already spent plus the money still to spend: $1,500,000. With $600,000 gone, the work is 40% done.\n\nBeing 40% done means having earned 40% of the price, $800,000. The $600,000 it took to get there comes off, and $200,000 is left as profit.\n\nThe $900,000 tells you only what lies ahead. It is one piece of the total, not the total itself.",
+          "followups": [
+            "How do I handle a revised estimate next year?",
+            "What entry records the unbilled revenue?",
+            "Which criteria let this contract use over-time revenue?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.cost-to-cost-first-year.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the total estimated cost.** $600,000 spent + $900,000 to come = $1,500,000.\n2. **Find the progress.** $600,000 ÷ $1,500,000 = 40%.\n3. **Find the revenue.** $2,000,000 × 40% = **$800,000**.\n4. **Find the gross profit.** $800,000 - $600,000 = **$200,000**.\n5. **Check it another way.** The whole contract should earn $2,000,000 - $1,500,000 = $500,000, and 40% of that is $200,000.\n\nThe usual slip is to divide by the costs to complete: $600,000 ÷ $900,000 = 66.7%. Read the wording closely, since \"to complete\" and \"total\" are easy to confuse.",
+          "followups": [
+            "What if billings so far were $650,000?",
+            "What if costs to complete rose to $1,500,000?",
+            "What would Year 2 revenue be if finished then?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.cost-to-cost-first-year.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Using $900,000 as the denominator would report 66.7% progress, about $1,333,300 of revenue, and about $733,300 of gross profit. The whole contract is expected to earn only $500,000, so Year 1 would claim more profit than the job can ever produce.\n\nLater years would then have to show losses on a healthy contract to bring the total back. In the meantime assets would be overstated by more than $500,000, and a bank lending on the contractor's progress would be advancing money against work that has not been done.",
+          "followups": [
+            "How does an output method measure the same job?",
+            "When is an expected loss recognized in full?",
+            "What is a contract asset?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.cost-to-cost-first-year.card-plain": 1,
+        "far-revenue-recognition.cost-to-cost-first-year.card-steps": 1,
+        "far-revenue-recognition.cost-to-cost-first-year.card-matters": 1
+      }
+    },
+    {
+      "question": "far-revenue-recognition.progress-not-measurable",
+      "hash": "80062f5354bf",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.progress-not-measurable.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company is working, the customer is getting something, and the company is confident of at least getting its money back. What it cannot say yet is how far along it is. The design is new, and the total cost is anyone's guess.\n\nSo it reports what it does know: revenue equal to what it has spent. That shows the activity without claiming a profit. Once it can estimate the total, the fog lifts, and the profit on all the earlier work shows up in one go.",
+          "followups": [
+            "What if the costs may not be recovered?",
+            "Why not wait and report no revenue?",
+            "Which contracts usually face this problem?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.progress-not-measurable.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. takes on an unusual design project for $1,000,000. In Year 1, it spends $150,000 and cannot estimate total costs, but it expects to recover what it spends. It reports revenue of $150,000 and **no gross profit**.\n\nBy the end of Year 2, it has spent $400,000 in all and can estimate total costs of $800,000:\n\n- Progress: $400,000 ÷ $800,000 = 50%, so cumulative revenue is $500,000\n- Year 2 revenue: $500,000 - $150,000 = $350,000\n- Year 2 gross profit: $350,000 - $250,000 = **$100,000**\n\nThat is the profit on both years' work.",
+          "followups": [
+            "Is Year 1 restated once progress can be measured?",
+            "What if the estimate had shown an overall loss?",
+            "What would Year 3 report if finished then?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.progress-not-measurable.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The other choices are both worse. Guess at a margin, and the company may report profit it later has to take back. Report no revenue, and Year 1 shows only costs, so a sound contract looks like a loss.\n\nThere is still something for a reader to notice. A contract at zero margin is not necessarily a break-even job, and the first year of real measurement will look unusually good because it includes profit from earlier work. An investor who takes that year as the new normal will be disappointed by the next one.",
+          "followups": [
+            "How does cost-to-cost measure progress later?",
+            "What information makes progress measurable?",
+            "How is an expected loss on a contract recorded?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.progress-not-measurable.card-plain": 1,
+        "far-revenue-recognition.progress-not-measurable.card-example": 1,
+        "far-revenue-recognition.progress-not-measurable.card-matters": 1
+      }
+    },
+    {
+      "question": "far-revenue-recognition.point-in-time-indicators",
+      "hash": "dc88a3be3355",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.point-in-time-indicators.card-plain.v1",
+          "preset": "card-plain",
+          "text": "All five are ways of asking one thing: whose is it now?\n\nIf the goods are the customer's, you would expect to see signs of it. The seller can ask for its money. The papers name the customer. The goods are in the customer's hands. If they burn tonight, it is the customer's loss. The customer has said they are fine.\n\nThey are clues, not a checklist. You weigh them together, and a sale can be complete with one missing, just as goods can sit in someone's store without belonging to them.",
+          "followups": [
+            "Do all five have to be present?",
+            "How do FOB terms affect title and risk?",
+            "When does acceptance hold revenue back?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.point-in-time-indicators.card-example.v1",
+          "preset": "card-example",
+          "text": "On December 31, Polar Inc. looks at two shipments.\n\n- **$40,000 of goods shipped on December 29, FOB shipping point.** The customer does not have them yet. But title and the risk of loss passed at the dock, and Polar can bill. Control has transferred, so this is **December revenue**.\n- **$25,000 of goods at a dealer on consignment.** The dealer has possession, but Polar holds title, bears the risk, and has no right to payment until a sale. **No revenue.**\n\nPossession points the wrong way in both cases, which is why no single indicator decides.",
+          "followups": [
+            "What if the first shipment were FOB destination?",
+            "What entries record the December 29 sale?",
+            "When does the consigned shipment become revenue?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.point-in-time-indicators.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The last week of the year is where this bites. If a company books sales before control passes, revenue and receivables are overstated and inventory is understated, and January starts with a hole. Pressure to meet a target makes it tempting to push goods out the door and call them sold.\n\nRelying on one sign would make that easy. If possession alone settled it, a truckload sent to a friendly dealer on December 30 would count. Asking who can be billed, who bears the loss, and who holds title shows whether anything was really sold.",
+          "followups": [
+            "How does a bill-and-hold sale pass this test?",
+            "Which contracts recognize revenue over time instead?",
+            "What if the seller can buy the goods back?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.point-in-time-indicators.card-plain": 1,
+        "far-revenue-recognition.point-in-time-indicators.card-example": 1,
+        "far-revenue-recognition.point-in-time-indicators.card-matters": 1
+      }
+    },
+    {
+      "question": "far-revenue-recognition.acceptance-clause",
+      "hash": "668fd6048688",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.acceptance-clause.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Is there still a real question about whether the customer will keep this?\n\nIf the contract asks for bolts 10 millimeters wide and the seller measured every one, the customer's sign-off will not reveal anything. The sale is as good as done when the goods are handed over.\n\nBut if the machine has to work on the customer's own line, or the customer is only trying it out, nobody knows the answer yet. Until the customer says yes, or the trial runs out, the goods might be coming back, so nothing has been sold.",
+          "followups": [
+            "What if the seller also has to install the product?",
+            "What if the trial period ends in silence?",
+            "Is acceptance one of the control indicators?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.acceptance-clause.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. ships two orders FOB shipping point on December 20.\n\n- **$30,000 of steel plate** that must meet a stated thickness. Kodiak tested every sheet before loading. The inspection clause is a formality, so revenue is recognized **on December 20**.\n- **A $200,000 packaging line** that must reach a target speed with the customer's own products, at the customer's plant. Kodiak cannot reproduce those conditions. Revenue waits until the customer accepts the line, on **January 25**.\n\nSo Year 1 revenue is $30,000, not $230,000, though both orders left on the same truck.",
+          "followups": [
+            "What if Kodiak could test the line before shipping?",
+            "What if the packaging line were on free trial?",
+            "What if the customer had paid in advance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.acceptance-clause.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Counting trial units as sales overstates revenue and receivables, understates inventory, and leads to a reversal when some come back. A company launching a product could place hundreds of free trials in December and report a hit that no customer has yet agreed to buy.\n\nBeing too strict distorts things as well. If revenue always waited for a signature, a customer's slow paperwork could push a finished December sale into January. The question of who can verify the specifications puts the sale in the year it really happened.",
+          "followups": [
+            "What other signs show that control has passed?",
+            "How is a right of return different from a trial?",
+            "Can installation be a separate obligation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.acceptance-clause.card-plain": 1,
+        "far-revenue-recognition.acceptance-clause.card-example": 1,
+        "far-revenue-recognition.acceptance-clause.card-matters": 1
+      }
+    },
+    {
+      "question": "far-revenue-recognition.contract-asset-vs-receivable",
+      "hash": "785a2ca2cbcb",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.contract-asset-vs-receivable.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask who has gone first, and what still has to happen.\n\n- **You went first, but cannot send the bill yet**, because the contract says you must do something more. That is a contract asset: earned, with a string attached.\n- **You went first, and the bill is good.** Nothing is left but waiting for the due date. That is a receivable.\n- **The customer went first and paid.** Now you owe the work. That is a contract liability.\n\nThe same deal can move through more than one of them as each side does its part.",
+          "followups": [
+            "When does a contract asset turn into a receivable?",
+            "Can one contract show both an asset and a liability?",
+            "What entry clears a contract liability?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.contract-asset-vs-receivable.card-example.v1",
+          "preset": "card-example",
+          "text": "At December 31, Grizzly Inc. has open business with three customers.\n\n- **Customer 1** paid $5,000 for service that starts in January. Grizzly owes the work: a **contract liability** of $5,000.\n- **Customer 2** has received $8,000 of design work, but Grizzly may bill only after it installs the system in March. Payment depends on more than time: a **contract asset** of $8,000.\n- **Customer 3** got its goods and a $12,000 invoice due in 30 days. Only time has to pass: a **receivable** of $12,000.\n\nGrizzly shows all three. It does not net them.",
+          "followups": [
+            "What entry is made when the system is installed?",
+            "Why is Customer 2's balance not a receivable?",
+            "When does Customer 1's payment become revenue?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.contract-asset-vs-receivable.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The two assets carry different risks. With a receivable, the only worry is whether the customer can pay. With a contract asset, the seller also has to finish the job, and if it fails, the money may never be due. A bank that lends against receivables would be lending against unfinished work if the two were lumped together.\n\nA contract liability called revenue is worse still: income is overstated, and the work owed to customers vanishes. Kept separate, the three balances tell an investor how much is earned, how much is billable, and how much is still to be delivered.",
+          "followups": [
+            "How are these balances shown on long-term contracts?",
+            "Is a refund liability a contract liability?",
+            "Which balance does an upfront subscription payment create?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.contract-asset-vs-receivable.card-plain": 1,
+        "far-revenue-recognition.contract-asset-vs-receivable.card-example": 1,
+        "far-revenue-recognition.contract-asset-vs-receivable.card-matters": 1
+      }
+    },
+    {
+      "question": "far-revenue-recognition.contract-asset-entry",
+      "hash": "5755218376b1",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.contract-asset-entry.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The customer has product A and is using it, so the seller has earned its $30,000. Revenue does not wait for the bill.\n\nBut try to collect today, and the customer can fairly say, \"Not until B arrives. That was the deal.\" The seller's claim is real, yet it hangs on its own next move. A receivable is a claim with nothing left to do but wait. This one is not there yet, so it gets another name until B is delivered.",
+          "followups": [
+            "Why is revenue recognized before the right to bill?",
+            "What if B is never delivered?",
+            "How was the $30,000 allocated to A?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.contract-asset-entry.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. sells a desk and a set of chairs for $5,000, allocated $4,000 and $1,000. The contract says that nothing is due until both are delivered. The desk arrives on December 10:\n\n```journal\nDr. Contract asset[a] 4,000\nCr. Sales revenue[r] 4,000\n```\n\nThe chairs arrive on January 15. Now nothing but time stands between Bear and its money:\n\n```journal\nDr. Accounts receivable[a] 5,000\nCr. Contract asset[a] 4,000\nCr. Sales revenue[r] 1,000\n```\n\nAt December 31, the balance sheet shows a $4,000 contract asset and no receivable.",
+          "followups": [
+            "What if the desk could be billed on its own?",
+            "What if the customer had paid a deposit?",
+            "When does Bear record the cost of the desk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.contract-asset-entry.card-matters.v1",
+          "preset": "card-matters",
+          "text": "There are two ways to get this wrong. Wait for the bill, and the period in which A was delivered shows no sale at all: revenue is understated, though the customer already has the goods.\n\nRecord a receivable instead, and revenue is right but the balance sheet overpromises. It says the customer owes $30,000 no matter what, when a delay with product B would leave the seller unable to collect a cent. A lender who counts receivables as collateral, or a manager chasing overdue accounts, would be relying on a claim that cannot be enforced yet.",
+          "followups": [
+            "What makes a right to payment unconditional?",
+            "How do contract assets arise on construction contracts?",
+            "Are contract assets and liabilities ever netted?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.contract-asset-entry.card-plain": 1,
+        "far-revenue-recognition.contract-asset-entry.card-example": 1,
+        "far-revenue-recognition.contract-asset-entry.card-matters": 1
+      }
+    },
+    {
+      "question": "far-revenue-recognition.long-term-contract-balances",
+      "hash": "766d89643336",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.long-term-contract-balances.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Three running totals tell the story of a long job: how much has been earned, how much has been billed, and how much has been paid.\n\nThe gap between earned and billed is work the customer has received without an invoice: $150,000. The gap between billed and paid is invoices sitting on the customer's desk: $70,000.\n\nThey are kept apart because they are waiting for different things. The first still needs a billing milestone in the contract. The second needs only the customer's payment.",
+          "followups": [
+            "What if billings were higher than revenue?",
+            "What turns the contract asset into a receivable?",
+            "What if the company has several contracts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.long-term-contract-balances.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Compare revenue with billings.** $700,000 - $550,000 = **$150,000**. More has been earned than billed, so this is a contract asset.\n2. **Compare billings with collections.** $550,000 - $480,000 = **$70,000**. The customer has been billed and has not paid, so this is a receivable.\n3. **Check.** $150,000 + $70,000 = $220,000, which equals revenue less cash received: $700,000 - $480,000.\n\nThe usual slip is to stop at that $220,000 and call it all a receivable, though the customer has been asked for only $70,000 of it.",
+          "followups": [
+            "What would change if billings were $760,000?",
+            "What entry records the next billing?",
+            "How is cumulative revenue found in the first place?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.long-term-contract-balances.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A growing contract asset can be an early warning. It may mean that the work is running ahead of the billing schedule, that the customer is disputing a milestone, or that progress was estimated too generously. If all $220,000 were shown as receivables, a lender would see none of that.\n\nNetting one contract against another hides just as much. A contractor that has overbilled one customer by $150,000 owes real work. Setting that against unbilled revenue from someone else would make both the claim and the obligation disappear, and the company would look simpler and safer than it is.",
+          "followups": [
+            "When does a contract show a liability instead?",
+            "Does overbilling mean the contract is unprofitable?",
+            "How do collections affect the contract asset?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.long-term-contract-balances.card-plain": 1,
+        "far-revenue-recognition.long-term-contract-balances.card-steps": 1,
+        "far-revenue-recognition.long-term-contract-balances.card-matters": 1
+      }
+    },
+    {
+      "question": "far-revenue-recognition.costs-to-obtain",
+      "hash": "b84c7f16d878",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.costs-to-obtain.card-plain.v1",
+          "preset": "card-plain",
+          "text": "One question sorts these out: would we have paid it if we had lost the deal?\n\nA commission is paid only when the contract is signed. It bought a customer, and that customer will bring in revenue for years, so the cost is carried as an asset and used up along the way.\n\nThe lawyer who drafted the bid had to be paid either way. That money bought a chance, and the chance is over, so it is an expense now. When the benefit would be used up within a year anyway, the seller may skip the asset and expense the commission too.",
+          "followups": [
+            "How long is the commission amortized?",
+            "Is a salesperson's regular salary an incremental cost?",
+            "What if the commission may not be recovered?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.costs-to-obtain.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. wins a four-year service contract. Along the way, it paid:\n\n- $20,000 commission, owed only because the contract was signed\n- $6,000 to lawyers for preparing the proposal\n- $2,000 of travel to present it\n\nOnly the commission is incremental. Koala capitalizes $20,000 and expenses the other $8,000 at once. With no renewal expected, it amortizes the commission over the contract: $20,000 ÷ 4 = $5,000 a year.\n\nHad the contract run for only one year, with no renewal expected, Koala could have expensed the commission as well.",
+          "followups": [
+            "What if a renewal were expected without a commission?",
+            "What entry records the capitalized commission?",
+            "What if the customer cuts back its orders later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.costs-to-obtain.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company selling five-year subscriptions pays most of its commissions up front. If they were all expensed on signing, the years with the most new customers would look like the worst ones. Expenses would be overstated, assets understated, and an investor might walk away from a business because it is growing.\n\nThe narrow definition guards the other side. If salaries, travel, and failed bids could be parked on the balance sheet as \"customer costs\", profit would be overstated by spending that brought in nothing. Asking whether the cost depended on winning keeps it to costs with a contract behind them.",
+          "followups": [
+            "When is a capitalized contract cost impaired?",
+            "How do costs to fulfill differ from these?",
+            "Does the one-year expedient count renewals?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.costs-to-obtain.card-plain": 1,
+        "far-revenue-recognition.costs-to-obtain.card-example": 1,
+        "far-revenue-recognition.costs-to-obtain.card-matters": 1
+      }
+    },
+    {
+      "question": "far-revenue-recognition.commission-amortization",
+      "hash": "c34be7ef56b2",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.commission-amortization.card-plain.v1",
+          "preset": "card-plain",
+          "text": "What did the $15,000 buy? Not just three years of business. The company expects this customer to stay for five, and it will not pay a second commission to keep them. So the one payment covers the whole expected relationship, and its cost is shared by every year that benefits.\n\nIf the salesperson were paid as much again at renewal, the first commission would have done its job after three years, and the second would cover the two after that. Each payment is matched to the years it buys.",
+          "followups": [
+            "What if no renewal were expected?",
+            "Why is the commission not expensed when paid?",
+            "What if the service were not provided evenly?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.commission-amortization.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find how long the benefit lasts.** The contract runs 3 years, a 2-year renewal is expected, and it carries no commission of its own: 3 + 2 = 5 years.\n2. **Divide.** With the service provided evenly, $15,000 ÷ 5 = **$3,000 a year**.\n\n```journal\nDr. Commission expense[x] 3,000\nCr. Contract acquisition costs[a] 3,000\n```\n\nAfter Year 1, the asset stands at $15,000 - $3,000 = $12,000.\n\nThe usual slip is to stop at the signed contract: $15,000 ÷ 3 = $5,000. That leaves the two renewal years with revenue and none of the cost of winning the customer.",
+          "followups": [
+            "What is the asset's balance after Year 3?",
+            "What if the renewal had its own $10,000 commission?",
+            "Could the company expense the commission immediately?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.commission-amortization.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Stopping at three years would charge $5,000 a year, which is $2,000 too much, and then nothing in the two renewal years. Profit would be understated early and overstated late. Someone reading the trend would conclude that renewed customers are far more profitable than new ones, when the difference is only where the cost was put.\n\nThat could steer real decisions, such as cutting spending on new customers. The opposite mistake is just as bad: if the renewal is not really expected, stretching the cost over five years leaves an asset with no customer behind it.",
+          "followups": [
+            "Which renewals count as anticipated?",
+            "When would this asset be impaired?",
+            "What is the one-year practical expedient?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.commission-amortization.card-plain": 1,
+        "far-revenue-recognition.commission-amortization.card-steps": 1,
+        "far-revenue-recognition.commission-amortization.card-matters": 1
+      }
+    },
+    {
+      "question": "far-revenue-recognition.costs-to-fulfill",
+      "hash": "a00f17a03370",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.costs-to-fulfill.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Before some jobs can start, a company has to spend money getting ready. If that spending belongs to a particular contract and will help deliver it later, it is like buying a tool for the job: keep it as an asset and use it up as the work is done. And it only counts as an asset if the contract will bring in enough to pay for it.\n\nThe word that matters most is **future**. Money spent on work the customer has already received has nothing left to give, so it is an expense, even when it cost more than planned.",
+          "followups": [
+            "Which costs are covered by other standards instead?",
+            "How does this differ from costs to obtain?",
+            "Can costs of an anticipated contract be capitalized?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.costs-to-fulfill.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. wins a three-year contract to process a customer's payroll. It spends:\n\n- **$45,000 setting up and testing the customer's data** before the service begins. The cost belongs to this contract, will be used in every future payroll run, and is expected to be recovered. Polar capitalizes it and amortizes $15,000 a year.\n- **$9,000 running the first month's payroll.** This relates to work already performed, so it fails the second condition and is expensed.\n\nBoth costs were needed to serve the same customer. What separates them is whether the money still helps with work to come.",
+          "followups": [
+            "Can the setup work earn revenue of its own?",
+            "What if the contract will probably be renewed?",
+            "What if the setup costs cannot be recovered?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.costs-to-fulfill.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A large outsourcing contract can take months of preparation. Expense all of it, and the first year shows a loss on a contract that will earn well for the next five. Investors might judge a good deal as a bad one.\n\nThe three conditions guard against the opposite temptation. When a project runs over budget, it would be convenient to call the overrun an asset and deal with it later. Those costs paid for work already done, so carrying them would overstate assets and profit and hide the overrun from the owners until the contract was nearly finished.",
+          "followups": [
+            "How is the capitalized asset amortized?",
+            "When is an impairment loss recognized?",
+            "Can an impairment of this asset be reversed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.costs-to-fulfill.card-plain": 1,
+        "far-revenue-recognition.costs-to-fulfill.card-example": 1,
+        "far-revenue-recognition.costs-to-fulfill.card-matters": 1
+      }
+    },
+    {
+      "question": "far-revenue-recognition.contract-cost-impairment",
+      "hash": "a150eca12f77",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.contract-cost-impairment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The asset stands for money spent in the belief that the contract would pay it back. So check the belief. Take what the customer is still expected to pay, and subtract what it will still cost to do the work. The remainder is all that is available to recover the asset.\n\nIf the books show more than that, the difference is gone, and it is written off now. The door closes behind it: even if the contract later improves, the amount written off does not come back.",
+          "followups": [
+            "Does this apply to capitalized commissions too?",
+            "Is the asset still amortized after a write-down?",
+            "What could reduce the consideration expected?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.contract-cost-impairment.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries carries $50,000 of capitalized costs for a contract. The customer then cuts back its order. Panda now expects $120,000 more from it and $85,000 more of costs to provide the service.\n\n- Available to recover the asset: $120,000 - $85,000 = $35,000\n- Carrying amount: $50,000\n- **Impairment loss: $15,000**\n\nThe asset is now $35,000, which Panda amortizes over the remaining service. Next year, the customer orders more and the outlook brightens. Panda does not add any of the $15,000 back.",
+          "followups": [
+            "What if the remaining costs were only $60,000?",
+            "What entry records the $15,000 loss?",
+            "How was the $50,000 capitalized in the first place?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.contract-cost-impairment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An asset tells readers that a benefit is still to come. When a customer shrinks its order or a project turns costly, that benefit may be gone, and leaving the cost on the books overstates assets and income. The loss would surface later anyway, through amortization with too little revenue to cover it.\n\nThe ban on reversals takes away a tool for smoothing profit. Otherwise managers could write off too much in a bad year, when one more loss goes unnoticed, and release it in a later year that needs help. Investors would mistake the release for better business.",
+          "followups": [
+            "Which contract costs are capitalized to begin with?",
+            "How is the amortization period chosen?",
+            "What if the whole contract becomes unprofitable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.contract-cost-impairment.card-plain": 1,
+        "far-revenue-recognition.contract-cost-impairment.card-example": 1,
+        "far-revenue-recognition.contract-cost-impairment.card-matters": 1
+      }
+    },
+    {
+      "question": "far-revenue-recognition.principal-vs-agent",
+      "hash": "075e567f2639",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.principal-vs-agent.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Are you the shop, or the person who introduced the buyer to the shop?\n\nA shop owns what is on its shelves before you walk in. It chose the price, it answers for a faulty item, and it is stuck with whatever does not sell. When it sells a $50 lamp, its sales are $50. Someone who only brings the two sides together never had a lamp. What they sold was the introduction, so their revenue is the fee.\n\n\"Control\" means having the goods or service at your command before the customer does.",
+          "followups": [
+            "What if only one of the three indicators applies?",
+            "How does inventory risk show control?",
+            "Do the two methods give the same profit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.principal-vs-agent.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. runs a travel site, and a guest pays $120 for a hotel night.\n\n- **Rooms Koala bought.** It paid the hotel $80 a night in advance, whether or not the rooms are filled, and sets its own price. It controls the room nights, so it is a **principal**: revenue $120, cost $80.\n- **Rooms it only lists.** Another hotel sets the price, provides the room, and bears the loss on empty nights. Koala keeps 10%. It is an **agent**: revenue $12.\n\nA company can be both at once. The test is applied to each kind of good or service, not to the company.",
+          "followups": [
+            "What happens to the other $108 in the second case?",
+            "What if Koala set the price for listed rooms?",
+            "What does Koala report if its own rooms go unsold?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.principal-vs-agent.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Profit is the same under both, so the difference shows only in the top line, and it can be enormous. A marketplace that keeps $10 of each $100 sale would report ten times its real revenue by claiming to be the principal. Investors who value young companies by sales growth would be paying for goods the company never owned.\n\nMargins mislead as well. An agent's true margin is high on a small base, while the same business reported gross looks like a thin-margin retailer. An analyst comparing two sites would be comparing labels, not businesses.",
+          "followups": [
+            "What are the three indicators of control?",
+            "How does a consignment compare with an agency?",
+            "Where does cash collected for the seller go?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.principal-vs-agent.card-plain": 1,
+        "far-revenue-recognition.principal-vs-agent.card-example": 1,
+        "far-revenue-recognition.principal-vs-agent.card-matters": 1
+      }
+    },
+    {
+      "question": "far-revenue-recognition.agent-revenue",
+      "hash": "fd83bd0c8a0a",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.agent-revenue.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The ticket belonged to its owner until the moment the buyer got it. The site never held it, never risked being stuck with it, and never had it to sell. What it did was bring two people together and take their payment.\n\nSo the site's own product is the matchmaking, and the price of that is $30. The other $170 passes through on its way to the ticket's owner. Handling money is not earning it, in the same way that a bank does not count your deposit as income.",
+          "followups": [
+            "What if the site bought tickets and resold them?",
+            "Which facts show the site is not in control?",
+            "Is the $170 ever on the site's balance sheet?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.agent-revenue.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Decide the role.** The site never controls the ticket, so it is an agent and reports only its fee.\n2. **Compute the fee.** $200 × 15% = **$30**.\n3. **Account for the rest.** $200 - $30 = $170 is owed to the ticket's owner. If the site collects the full price:\n\n```journal\nDr. Cash[a] 200\nCr. Due to ticket owner[l] 170\nCr. Commission revenue[r] 30\n```\n\nThe usual slip is to report $200 of revenue and $170 of cost. Profit is still $30, but revenue comes out more than six times too high.",
+          "followups": [
+            "What entry is made when the owner is paid?",
+            "What if the site set the ticket's price?",
+            "When is the $30 recognized?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.agent-revenue.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Scale it up. A site that handles 10,000 such tickets has $300,000 of revenue as an agent. Reported gross, it would show $2,000,000, and next to a rival that reports correctly, it would seem almost seven times larger. A buyer valuing the company by its sales would overpay badly.\n\nThe balance sheet has a stake in it too. Until the owners are paid, up to $1,700,000 of the cash belongs to them. If the site books it as its own sales and loses track of the liability, it may spend money that it owes to other people.",
+          "followups": [
+            "How does a principal report the same sale?",
+            "What are the indicators of controlling a ticket?",
+            "Is a consignee also an agent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.agent-revenue.card-plain": 1,
+        "far-revenue-recognition.agent-revenue.card-steps": 1,
+        "far-revenue-recognition.agent-revenue.card-matters": 1
+      }
+    },
+    {
+      "question": "far-revenue-recognition.repurchase-agreement",
+      "hash": "990aa23c126c",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.repurchase-agreement.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If you sell me something but must take it back, or can whenever you like, I never truly have it. I cannot use it up or sell it on. So what was the money for?\n\nThe price tells you. If I get back **less** than I paid, the difference is what I paid to use the thing for a while, which is rent. If I get back the **same or more**, I handed you cash and got it back, usually with something extra, while your goods stood behind the promise. That is a loan, and any extra is interest.",
+          "followups": [
+            "What if the customer has the right to sell back?",
+            "Is a right of return a repurchase agreement?",
+            "Whose balance sheet shows the goods in a financing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.repurchase-agreement.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. \"sells\" a machine for $100,000 and must buy it back in one year.\n\n**Buyback at $106,000.** The price is higher, so this is a loan:\n\n```journal\nDr. Cash[a] 100,000\nCr. Financial liability[l] 100,000\n```\n\nThe machine stays on Grizzly's books, and it records $6,000 of interest expense over the year.\n\n**Buyback at $70,000.** The price is lower, so it is a lease: in effect, the customer pays $30,000 to use the machine for a year.\n\nNeither case has any sales revenue.",
+          "followups": [
+            "What if Grizzly only had the option to repurchase?",
+            "What if the buyback price were exactly $100,000?",
+            "What entry settles the loan after a year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.repurchase-agreement.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company short of its sales target could \"sell\" goods on December 30 with a quiet promise to buy them back in January. Without this rule, it would report revenue and profit that do not exist, take the goods out of inventory, and leave a loan off its balance sheet.\n\nA bank reviewing those statements would see higher income and less debt than the company really has, right before being asked for credit. That is why auditors look for side agreements around year-end: the buyback clause, not the invoice, says what happened.",
+          "followups": [
+            "How does a put option change the accounting?",
+            "Why is the customer said never to get control?",
+            "How does a consignment compare with this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.repurchase-agreement.card-plain": 1,
+        "far-revenue-recognition.repurchase-agreement.card-example": 1,
+        "far-revenue-recognition.repurchase-agreement.card-matters": 1
+      }
+    },
+    {
+      "question": "far-revenue-recognition.bill-and-hold",
+      "hash": "7f8ce78fbedf",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.bill-and-hold.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Usually, goods still in the seller's warehouse have not been sold. The exception is when they really belong to the customer already and are only being stored.\n\nThe four conditions are what that would look like. The customer has its own reason for leaving them there. They are set aside with its name on them. They could go out on a truck today. And the seller could not grab them for somebody else. If the seller can still swap or sell them, they are just inventory with an invoice attached.",
+          "followups": [
+            "Can the seller's own convenience be the reason?",
+            "Does sending the bill count for anything?",
+            "Which control indicators are met without delivery?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.bill-and-hold.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries bills a retailer $60,000 for shelving on December 15. The retailer asked Panda to hold it because its new store is not finished. The shelving is boxed, labeled for the retailer, and ready to ship.\n\nPanda, though, routinely sends labeled stock to other customers in a rush and replaces it later. It can still direct the goods elsewhere, so the fourth condition fails. **No revenue in December**, and the shelving stays in Panda's inventory.\n\nHad Panda set those units aside for the retailer alone, all four would be met, and it would recognize the $60,000 on December 15.",
+          "followups": [
+            "What if Panda had proposed the delay itself?",
+            "What if the shelving still needed painting?",
+            "When would Panda recognize the $60,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.bill-and-hold.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Billing for goods that have not left the building is an old way to borrow next year's sales. A manager short of a target calls a few customers, sends invoices, and leaves everything in the warehouse. Revenue and receivables are overstated, inventory is understated, and the next year starts with sales already used up.\n\nInvestors see growth, then an unexplained drop. The conditions make the claim hard to fake, since a real customer request and goods that are set aside and ready can be checked by reading the letters and walking through the warehouse.",
+          "followups": [
+            "Which control indicator is missing in bill-and-hold?",
+            "Whose inventory includes the goods at year-end?",
+            "How does a consignment differ from bill-and-hold?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.bill-and-hold.card-plain": 1,
+        "far-revenue-recognition.bill-and-hold.card-example": 1,
+        "far-revenue-recognition.bill-and-hold.card-matters": 1
+      }
+    },
+    {
+      "question": "far-revenue-recognition.consignment-revenue",
+      "hash": "ea9736c03c40",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.consignment-revenue.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The dealer's shelf is just another place where the owner keeps its goods. The dealer has not bought anything. It owes nothing until a shopper takes the item home, and it can send back whatever does not sell.\n\nSo moving goods to the dealer is like moving them between two of your own warehouses. The sale happens when somebody finally buys. That holds for the owner's inventory too: what is unsold on the dealer's shelf is still the owner's, even across the country.",
+          "followups": [
+            "What does the dealer record when it sells?",
+            "What are the signs of a consignment?",
+            "Who bears the risk of unsold goods?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.consignment-revenue.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. ships 100 units costing $30 each to a dealer on consignment. The dealer sells them for $50 and keeps a 10% commission. By December 31, it has sold 60.\n\n- Sales revenue: 60 × $50 = **$3,000**\n- Commission expense: $3,000 × 10% = $300\n- Cost of goods sold: 60 × $30 = $1,800\n- Still in Cub's inventory: 40 × $30 = **$1,200**, though the units are at the dealer\n\nCub recorded no revenue when the 100 units shipped. The dealer reports only its $300 commission.",
+          "followups": [
+            "What if the dealer had to pay for all 100?",
+            "What if a holding period had expired in December?",
+            "What if the dealer has not paid Cub yet?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.consignment-revenue.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If shipping counted as selling, a company could raise its sales simply by filling its dealers' shelves. Revenue and receivables would be overstated, and the goods would vanish from inventory while nobody had bought them. The truth would come out months later, when unsold stock came back.\n\nYear-end counts go wrong for the same reason. The owner has to add goods it cannot see, and the dealer has to leave out goods in plain sight. When either forgets, inventory is misstated, and so is that year's cost of goods sold and profit.",
+          "followups": [
+            "How is a consignee an agent?",
+            "When does a holding period end a consignment?",
+            "How does a right of return differ from this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.consignment-revenue.card-plain": 1,
+        "far-revenue-recognition.consignment-revenue.card-example": 1,
+        "far-revenue-recognition.consignment-revenue.card-matters": 1
+      }
+    },
+    {
+      "question": "far-revenue-recognition.service-type-warranty-signs",
+      "hash": "5f3b5af3c51f",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.service-type-warranty-signs.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Some warranties say, \"This works as we told you, and if not, we will fix it.\" That is part of selling a decent product. Others say, \"We will look after this for you for years.\" That is a service, and the customer is paying for it.\n\nThe signs help when the wording is unclear. If the law makes every seller offer the coverage, it is hardly an extra. If it runs far beyond the time a defect would show, or includes jobs such as yearly tune-ups, the customer is getting something more. And if it has its own price tag, there is no doubt.",
+          "followups": [
+            "How is an assurance-type warranty recorded?",
+            "When is the service-type revenue recognized?",
+            "Can one product carry both kinds of warranty?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.service-type-warranty-signs.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. sells a treadmill for $1,000. Two promises come with it:\n\n- **Repair of defects for 90 days, as state law requires.** This only assures that the treadmill works. Koala accrues the expected repair cost when it sells the treadmill, and defers no revenue.\n- **Five years of yearly tune-ups and belt changes.** It is long, goes beyond fixing defects, and is not required by law, so it is a service-type warranty.\n\nWith standalone prices of $900 and $100, Koala recognizes $900 at the sale and $100 over five years, **$20 a year**.",
+          "followups": [
+            "What if the five-year plan had no separate price?",
+            "Where is the deferred $100 reported?",
+            "What entry records the expected repair costs?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.service-type-warranty-signs.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The two kinds are recorded in different ways, so a wrong label moves income between years. Call a five-year maintenance plan an ordinary guarantee, and the whole price becomes revenue at the sale. This year's revenue is overstated, and nothing shows the service the customer has already paid for.\n\nThe liabilities differ too. An ordinary guarantee is recorded at what the repairs should **cost** the seller, a service plan at the **price** the customer paid for it. A lender comparing two appliance makers needs to know which obligation it is looking at.",
+          "followups": [
+            "Why is an assurance-type warranty not a separate obligation?",
+            "How is part of the price allocated to a warranty?",
+            "Why does it matter that a law requires it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.service-type-warranty-signs.card-plain": 1,
+        "far-revenue-recognition.service-type-warranty-signs.card-example": 1,
+        "far-revenue-recognition.service-type-warranty-signs.card-matters": 1
+      }
+    },
+    {
+      "question": "far-revenue-recognition.right-of-return",
+      "hash": "2d3522e9443e",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.right-of-return.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company shipped ten boxes' worth of goods but expects one to come back. So it counts nine as sold.\n\nFor the tenth, two things are true. The customer will want its money back, or will not pay, so that share of the price is owed rather than earned: a refund liability. And the goods themselves will come home, so the company still has a claim to something: a right of return asset. It is valued at cost, because what is coming back is the seller's own stock, not a sale.",
+          "followups": [
+            "What if actual returns turn out higher?",
+            "What entry is made when goods come back?",
+            "How does the constraint apply to expected returns?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.right-of-return.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Estimate the returns at selling price.** $200,000 × 10% = $20,000, the refund liability.\n2. **Find revenue.** $200,000 - $20,000 = **$180,000**.\n3. **Find the cost of everything shipped.** $200,000 × 70% = $140,000, which leaves inventory.\n4. **Find the cost of the goods coming back.** $20,000 × 70% = **$14,000**, the right of return asset.\n5. **Find cost of goods sold.** $140,000 - $14,000 = **$126,000**.\n\nCheck: gross profit is $180,000 - $126,000 = $54,000, or 30% of $180,000.\n\nThe usual slip is to record the return asset at the selling price, $20,000.",
+          "followups": [
+            "What if the return rate were 5% instead?",
+            "Why is the refund liability at selling price?",
+            "What if the customers pay cash up front?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.right-of-return.card-matters.v1",
+          "preset": "card-matters",
+          "text": "December is a big month for sales, and January for returns. A retailer that ignored the returns to come would overstate this year's revenue by $20,000 and its gross profit by $20,000 - $14,000 = $6,000. The bill would then land in January, making a good year look better and the next one worse.\n\nThe balance sheet would be wrong too. It would show $200,000 of receivables with no sign that customers are expected to cancel $20,000 of them. A bank lending against receivables would be counting on money that everyone at the store knows is not coming.",
+          "followups": [
+            "How is the return rate estimated?",
+            "How do returns differ from credit losses?",
+            "How is a free trial different from this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.right-of-return.card-plain": 1,
+        "far-revenue-recognition.right-of-return.card-steps": 1,
+        "far-revenue-recognition.right-of-return.card-matters": 1
+      }
+    },
+    {
+      "question": "far-revenue-recognition.material-right",
+      "hash": "fd512b1d8a30",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.material-right.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Loyalty points feel like a gift, but customers paid for them. Part of the $20,000 bought today's goods, and part bought a claim on future ones that people who did not shop here will not get.\n\nSo the price is shared between the two in proportion to what each is worth. The goods' share is earned at the sale. The points' share waits, because the company still has something to hand over, and it becomes revenue when the points are used or run out.",
+          "followups": [
+            "What if every customer got the same discount?",
+            "How is the points' standalone price estimated?",
+            "What if some points are never used?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.material-right.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Add the standalone prices.** $20,000 of goods + $5,000 of points = $25,000.\n2. **Find the goods' share.** $20,000 ÷ $25,000 = 80%, and $20,000 × 80% = **$16,000** of revenue now.\n3. **Find the points' share.** $5,000 ÷ $25,000 = 20%, and $20,000 × 20% = $4,000, a contract liability.\n4. **Check.** $16,000 + $4,000 = $20,000, the price the customers paid.\n\nThe usual slip is to set aside the points' full $5,000 and report $15,000. The customers paid $20,000 for a package worth $25,000, so the goods and the points share the discount.",
+          "followups": [
+            "What happens when half the points are redeemed?",
+            "What entry records the original sale?",
+            "What if the points expire unused?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.material-right.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Book all $20,000 at the sale, and revenue is $4,000 too high, with no sign of what customers are still owed. The bill arrives when they redeem their points: goods leave the store and their cost is recorded, with no revenue beside it. Those months look terrible for reasons no one can see in the sales figures.\n\nFor an airline or a large retailer, unredeemed points can be one of the biggest obligations it has. The contract liability shows investors how much future travel or merchandise has already been paid for.",
+          "followups": [
+            "What makes an option a material right?",
+            "How do gift cards compare with loyalty points?",
+            "Is a coupon mailed to everyone a material right?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.material-right.card-plain": 1,
+        "far-revenue-recognition.material-right.card-steps": 1,
+        "far-revenue-recognition.material-right.card-matters": 1
+      }
+    },
+    {
+      "question": "far-revenue-recognition.gift-card-breakage",
+      "hash": "dabb08efb2df",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.gift-card-breakage.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Some gift cards end up in a drawer for good. Cub expects that to happen to $5,000 of them, and it expects to be allowed to keep the money.\n\nWhen should it count that $5,000? On day one is too early, since Cub has served no one yet. Waiting until the last card is surely lost could take years. So Cub earns it alongside the cards that do get used. It expects $45,000 of redemptions and has seen $18,000, so 40% of the way through, it takes 40% of the forgotten money too.",
+          "followups": [
+            "What if state law requires turning unused balances over?",
+            "When would breakage wait until redemption is remote?",
+            "Is revenue recorded when the cards are sold?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.gift-card-breakage.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Estimate the breakage.** $50,000 × 10% = $5,000.\n2. **Find the expected redemptions.** $50,000 - $5,000 = $45,000.\n3. **Find the share redeemed so far.** $18,000 ÷ $45,000 = 40%.\n4. **Take the same share of the breakage.** $5,000 × 40% = $2,000.\n5. **Add.** $18,000 + $2,000 = **$20,000**.\n\n```journal\nDr. Contract liability[l] 20,000\nCr. Revenue[r] 20,000\n```\n\nThat leaves a contract liability of $30,000.\n\nThe usual slip is to divide by all the cards sold: $18,000 ÷ $50,000 = 36%, which gives $1,800 of breakage.",
+          "followups": [
+            "What would Year 2 show if $27,000 is redeemed?",
+            "What if Cub did not expect to keep breakage?",
+            "What entry records the sale of the cards?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.gift-card-breakage.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Counting the full $5,000 when the cards are sold would report revenue for doing nothing, and a holiday season of strong card sales would inflate profit before anyone came in to shop. Never counting it is wrong as well: the contract liability would keep growing with balances no one will ever claim, and the company would look more indebted than it is.\n\nThere is also a legal side. Some states require unused balances to be turned over to them. A company that booked that money as revenue would be reporting income that belongs to the state.",
+          "followups": [
+            "What does it mean to be entitled to breakage?",
+            "How do loyalty points handle unused balances?",
+            "Why is card revenue tied to actual redemptions?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.gift-card-breakage.card-plain": 1,
+        "far-revenue-recognition.gift-card-breakage.card-steps": 1,
+        "far-revenue-recognition.gift-card-breakage.card-matters": 1
+      }
+    },
+    {
+      "question": "far-revenue-recognition.license-timing",
+      "hash": "a7d31c0ea2a1",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.license-timing.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Is the customer getting a finished thing, or borrowing a living reputation?\n\nA film plays the same tomorrow even if the studio closes tonight. Once the customer can use it, the owner has nothing left to do, so the revenue is earned right then. That is functional property.\n\nA team's logo is different. It sells shirts only because the team keeps playing and keeps its name in good standing. The customer relies on that every day of the license, so the owner earns its fee day by day. That is symbolic property.",
+          "followups": [
+            "Is a drug formula functional or symbolic?",
+            "How is a franchise fee recognized?",
+            "What if the fee is a share of sales?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.license-timing.card-example.v1",
+          "preset": "card-example",
+          "text": "On July 1, Year 1, Polar Inc. signs two four-year licenses, each for $80,000 paid up front.\n\n- **A patented process (functional).** The customer can use it from July 1, and it works without further help from Polar. All **$80,000** is revenue on July 1.\n- **Polar's brand name (symbolic).** Its value depends on Polar keeping up the brand. Revenue is $80,000 ÷ 4 = $20,000 a year, so Year 1, with six months, gets **$10,000**. The other $70,000 is a contract liability at December 31.\n\nThe price, the term, and the payment are the same. Only the kind of property differs.",
+          "followups": [
+            "What if the patent license started next January?",
+            "What if the brand license included a royalty?",
+            "What entry records the brand license fee when received?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.license-timing.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Take a franchisor that signs a ten-year brand license for $500,000. Book it all at signing, and that year looks spectacular, followed by nine years of keeping up the brand with nothing to show for it. Revenue is overstated at the start, the obligation is missing, and an investor would mistake a burst of signings for a steady business.\n\nSpreading a functional license is wrong in the other direction. The company would show a contract liability for a patent or film it has already handed over, understating its income and suggesting that it still owes something.",
+          "followups": [
+            "What makes a license distinct from other goods?",
+            "How are sales-based royalties treated?",
+            "Why does keeping up a brand count as performance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.license-timing.card-plain": 1,
+        "far-revenue-recognition.license-timing.card-example": 1,
+        "far-revenue-recognition.license-timing.card-matters": 1
+      }
+    },
+    {
+      "question": "far-revenue-recognition.sales-based-royalty",
+      "hash": "d60fead6a8cb",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.sales-based-royalty.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A royalty depends on how many shirts, downloads, or tickets somebody else will sell. The owner of the logo or the song cannot control that and can barely guess at it. So this rule spares it the guess: do not forecast, just wait for the sales and count the royalty as they happen.\n\n\"The later of\" adds one condition. The owner must have done its own part by providing the license. If the customer somehow sells first, the royalty still waits until that has happened.",
+          "followups": [
+            "Why is this treated differently from other variable consideration?",
+            "Does it matter whether the property is functional?",
+            "How is a fixed license fee recognized?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.sales-based-royalty.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. licenses a character design to a toy maker for three years for a 4% royalty. Bear's forecast says the toys will sell $3,000,000 in all, which would mean $120,000 of royalties.\n\nIn Year 1, the toy maker sells $500,000. Bear recognizes $500,000 × 4% = **$20,000** in Year 1, even if the cash arrives in January of Year 2. It ignores the forecast.\n\nThe other half of the test matters if sales come first. Had the toy maker made $50,000 of sales in December, before the license began on January 1, that $2,000 would wait until January 1.",
+          "followups": [
+            "What if there were also an upfront fee?",
+            "What entry records the Year 1 royalty?",
+            "What if the toy maker sells nothing in Year 2?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.sales-based-royalty.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Imagine a studio booking years of expected royalties on the day it licenses a film. A hopeful forecast would become revenue at once, and a flop would mean taking most of it back. Income and assets would be overstated just when no one knows how the film will do, and investors would be betting on the studio's opinion of itself.\n\nWaiting costs little, because each sale settles its own royalty. But the relief is narrow: it covers royalties on licenses of intellectual property. A company that applied it to volume discounts or bonuses would miss estimates that it has to make.",
+          "followups": [
+            "How is other variable consideration estimated?",
+            "What does the constraint require instead?",
+            "When is a logo's fixed fee recognized?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.sales-based-royalty.card-plain": 1,
+        "far-revenue-recognition.sales-based-royalty.card-example": 1,
+        "far-revenue-recognition.sales-based-royalty.card-matters": 1
+      }
+    },
+    {
+      "question": "far-revenue-recognition.logo-license",
+      "hash": "4df17584a29e",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.logo-license.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two streams of money come in, and each follows its own clock.\n\nThe $100,000 pays for five years of using a logo. The logo is worth something only while its owner keeps the name respected, so that fee is earned a fifth at a time, however early the cash arrives. The royalty depends on what the licensee sells, so it is earned as the goods go out the door: 5% of this year's sales.\n\nThis year brings $20,000 from each, or $40,000 together.",
+          "followups": [
+            "Where does the unearned part of the fee go?",
+            "What makes a logo symbolic property?",
+            "What if sales double in Year 2?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.logo-license.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Classify the property.** A logo is symbolic, so the fixed fee is earned over the license period.\n2. **Find Year 1's share of the fee.** $100,000 ÷ 5 = $20,000.\n3. **Compute the royalty on sales that happened.** 5% × $400,000 = $20,000.\n4. **Add.** $20,000 + $20,000 = **$40,000**.\n\nAt the end of Year 1, $100,000 - $20,000 = $80,000 of the fee is still a contract liability.\n\nThe usual slip is to recognize the whole fee because the cash is in hand: $100,000 + $20,000 = $120,000. Another is to estimate five years of royalties at the start.",
+          "followups": [
+            "What if the license started on July 1?",
+            "What entry is made when the fee is received?",
+            "What would Year 1 be for a software license?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.logo-license.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Taking the whole fee in Year 1 would report $120,000, three times the right amount. The next four years would show only royalties, so revenue would seem to collapse to about $20,000 a year though the licensee was selling as well as ever. An investor would have seen a boom and a bust in a perfectly steady contract.\n\nThe $80,000 of unearned fee matters as well. It tells a creditor that part of the company's cash came with a duty: to keep the brand worth paying for until the license ends.",
+          "followups": [
+            "When would the whole fee be recognized at once?",
+            "Why are royalties not estimated in advance?",
+            "How is a franchise right treated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.logo-license.card-plain": 1,
+        "far-revenue-recognition.logo-license.card-steps": 1,
+        "far-revenue-recognition.logo-license.card-matters": 1
+      }
+    },
+    {
+      "question": "far-revenue-recognition.upfront-fee",
+      "hash": "92bcfdea1dd9",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.upfront-fee.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Joining a gym costs $100 before you lift a single weight. What did the $100 get you? A record in the gym's computer. That helps the gym, not you. What you wanted was a year of using the place, and the fee is really the first piece of its price.\n\nSo the seller earns the fee over the time it serves you. If it charges the fee again each year, each fee covers one year. If paying once lets you stay on cheaply for years, the fee covers the years you are expected to stay.",
+          "followups": [
+            "What if the setup work gave the customer something useful?",
+            "How are the seller's setup costs treated?",
+            "When is a renewal option a material right?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.upfront-fee.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. runs a fitness club. A new member pays a nonrefundable $360 joining fee and $50 a month for a one-year membership.\n\n**The fee is due again at each renewal.** It covers one year: $360 ÷ 12 = $30 a month, so monthly revenue is $50 + $30 = **$80**.\n\n**Renewals carry no fee, and members usually stay three years.** If renewing without the fee is a material right, the $360 is spread over 36 months: $10 a month, for monthly revenue of **$60**.\n\nIn neither case is any of the $360 revenue on the day the member signs up.",
+          "followups": [
+            "What entry is made when the $360 is received?",
+            "What is the contract liability after six months?",
+            "Does it matter that the fee is nonrefundable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-revenue-recognition.upfront-fee.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Booking the fee at sign-up rewards a company for recruiting rather than serving. A club that signs 1,000 members in January at $360 each would report $360,000 of revenue before most of them had come through the door. When recruiting slowed, revenue would fall, even with every member still attending.\n\nThe missing contract liability misleads creditors as well: the club has taken money for a year of service and shows no sign of owing it. The temptation is strong because the fee is nonrefundable and the paperwork is done, but keeping the cash is not the same as having earned it.",
+          "followups": [
+            "What counts as transferring something to the customer?",
+            "How are cash deposits without a contract treated?",
+            "When are setup costs capitalized?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.upfront-fee.card-plain": 1,
+        "far-revenue-recognition.upfront-fee.card-example": 1,
+        "far-revenue-recognition.upfront-fee.card-matters": 1
+      }
+    }
+  ]
+}

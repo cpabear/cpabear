@@ -29,6 +29,7 @@ Examples are a subsidiary in legal reorganization or bankruptcy, or one under fo
 ## full-consolidation
 title: Consolidating a partly owned subsidiary
 section: when-consolidation-is-required
+calculation: no
 
 80%-owned subsidiary: share of its assets, liabilities, revenues, and expenses consolidated?
 
@@ -39,6 +40,7 @@ section: when-consolidation-is-required
 ## intercompany-elimination-percentage
 title: Eliminating an intercompany balance
 section: the-consolidation-worksheet
+calculation: no
 
 Bear Co. owns 70% of Polar Co., which owes Bear \$40,000 on account.
 

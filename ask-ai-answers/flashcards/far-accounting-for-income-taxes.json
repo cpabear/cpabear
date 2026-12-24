@@ -1,0 +1,2120 @@
+{
+  "chapter": "far-accounting-for-income-taxes",
+  "cards": [
+    {
+      "question": "far-accounting-for-income-taxes.book-to-tax-signs",
+      "hash": "84b2fca750b1",
+      "answers": [
+        {
+          "id": "far-accounting-for-income-taxes.book-to-tax-signs.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You start with the profit in the company's books and correct it until it matches what the tax law counts. For each item, ask what the books have already done with it.\n\nMunicipal bond interest is sitting in book profit, but the tax law ignores it, so take it out. A fine has already lowered book profit, but the tax law won't allow it, so put it back. The same logic covers timing: the return takes more depreciation than the books did, so subtract the extra, and it doesn't yet accept a warranty cost nobody has paid, so add that back.",
+          "followups": [
+            "Which of these four create deferred taxes?",
+            "What happens to the warranty add-back once claims are paid?",
+            "What sign does rent collected in advance get?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.book-to-tax-signs.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. reports pretax book income of $200,000. During the year it:\n\n- earned $5,000 of municipal bond interest\n- paid a $2,000 fine\n- took $30,000 of depreciation for tax and $18,000 for books\n- accrued $9,000 of warranty expense and paid $3,000 of claims\n\nOnly the $12,000 of *extra* depreciation and the $6,000 of *unpaid* warranty cost are differences:\n\n$200,000 - $5,000 + $2,000 - $12,000 + $6,000 = **$191,000** of taxable income\n\nBear's books and its return agree on everything else, so nothing else needs adjusting.",
+          "followups": [
+            "What is Bear's current tax at 25%?",
+            "What deferred taxes would Bear record here?",
+            "What is Bear's total income tax expense here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.book-to-tax-signs.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A wrong sign does double damage. Subtract a $10,000 fine that should have been added, and taxable income is off by $20,000, not $10,000. At a 25% rate, current tax expense and the amount owed are both $5,000 too low, and net income is $5,000 too high.\n\nThe company then finds out from the tax authority, with interest and penalties on top. Management loses too: it planned its cash around a tax bill that was never right.",
+          "followups": [
+            "How do estimated payments change what is owed at year-end?",
+            "Which differences change the effective tax rate?",
+            "Is life insurance premium expense added or subtracted?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-for-income-taxes.book-to-tax-signs.card-plain": 1,
+        "far-accounting-for-income-taxes.book-to-tax-signs.card-example": 1,
+        "far-accounting-for-income-taxes.book-to-tax-signs.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-for-income-taxes.permanent-vs-temporary",
+      "hash": "15151e305152",
+      "answers": [
+        {
+          "id": "far-accounting-for-income-taxes.permanent-vs-temporary.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two sets of rules can disagree about an item in two ways: whether it counts at all, or only when it counts.\n\nA permanent difference is about whether. The tax law will never tax municipal bond interest, so there is no future tax effect to record, and the company simply pays less tax on its total profit. A temporary difference is about when. Both sets of rules count the item, just in different years, so tax saved today comes due later, or tax paid today comes back later. That future effect is real, and it goes on the balance sheet.",
+          "followups": [
+            "How do I tell which kind a difference is?",
+            "Can one company have both kinds in a year?",
+            "Why do temporary differences leave total tax expense unchanged?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.permanent-vs-temporary.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. and Cub Co. each have pretax book income of $100,000 and a 25% rate, and each has taxable income of $90,000. Polar's $10,000 difference is municipal bond interest. Cub's is extra tax depreciation.\n\n| | Polar | Cub |\n|---|--:|--:|\n| Current tax ($90,000 × 25%) | $22,500 | $22,500 |\n| Deferred tax | 0 | 2,500 |\n| Total tax expense | **$22,500** | **$25,000** |\n\nBoth pay the same tax this year. Polar's saving is final. Cub's $2,500 is only postponed, so it is an expense now and a deferred tax liability.",
+          "followups": [
+            "What is each company's effective tax rate?",
+            "What happens when Cub's depreciation difference reverses?",
+            "What would change if the difference were an unpaid warranty?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.permanent-vs-temporary.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Sort an item into the wrong pile and the balance sheet goes wrong in a way that never fixes itself. Treat municipal bond interest as temporary, and the company carries a deferred tax liability for tax nobody will ever collect.\n\nThe opposite mistake is more dangerous. Treat extra tax depreciation as permanent, and a real future tax bill goes unrecorded: liabilities are too low, tax expense is too low, and net income is too high. An investor sees a low tax rate and assumes that it will last, when the tax has only been put off.",
+          "followups": [
+            "What are the most common permanent differences?",
+            "How does a rate reconciliation show permanent differences?",
+            "Which temporary differences create a deferred tax asset?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-for-income-taxes.permanent-vs-temporary.card-plain": 1,
+        "far-accounting-for-income-taxes.permanent-vs-temporary.card-example": 1,
+        "far-accounting-for-income-taxes.permanent-vs-temporary.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-for-income-taxes.permanent-examples",
+      "hash": "e28c89a66a11",
+      "answers": [
+        {
+          "id": "far-accounting-for-income-taxes.permanent-examples.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Here the tax law has made up its mind for good, so these items never catch up with the books.\n\nEach choice has a reason. Municipal bond interest is left untaxed so that cities and states can borrow cheaply. Fines are not deductible, because a deduction would have other taxpayers share the cost of the penalty. The two life insurance items go together: when the company itself will collect the proceeds, the payout is tax-free, so the premiums that buy it earn no deduction. In each case the item sits in book profit and never appears on the return.",
+          "followups": [
+            "Do any of these create a deferred tax liability?",
+            "How do these items change the effective tax rate?",
+            "Which of these are added back to book income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.permanent-examples.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. insures its president's life with a term policy and names itself the beneficiary. This year it paid a $4,000 premium, the president died, and it collected $500,000. Pretax book income, including both, is $800,000. The tax rate is 25%.\n\nTaxable income: $800,000 - $500,000 + $4,000 = $304,000\n\nTax: $304,000 × 25% = **$76,000**\n\nNeither item will ever reach the return, so Kodiak records no deferred taxes. Its effective rate is only $76,000 ÷ $800,000 = 9.5%, and next year it should climb back toward 25%.",
+          "followups": [
+            "Why is the premium added back to book income?",
+            "How would Kodiak explain the 9.5% in its notes?",
+            "What if Kodiak also held municipal bonds?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.permanent-examples.card-matters.v1",
+          "preset": "card-matters",
+          "text": "These items are the usual reason a company's tax rate looks odd. A one-time insurance payout can pull the rate down for a single year, and a large fine pushes it up. An investor who misses the cause may carry that rate into a forecast and misjudge next year's profit.\n\nThey also cost money when misread. A company that deducts a $50,000 fine at a 25% rate understates its tax by $12,500 and overstates net income by the same amount, until the tax authority finds it.",
+          "followups": [
+            "Where do companies disclose these items?",
+            "How is a temporary difference different?",
+            "What does a fine do to total tax expense?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-for-income-taxes.permanent-examples.card-plain": 1,
+        "far-accounting-for-income-taxes.permanent-examples.card-example": 1,
+        "far-accounting-for-income-taxes.permanent-examples.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-for-income-taxes.effective-rate",
+      "hash": "e07996cacb01",
+      "answers": [
+        {
+          "id": "far-accounting-for-income-taxes.effective-rate.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine a grocery bill where some items carry sales tax and some don't. The posted rate is the same, but the tax as a share of the whole bill comes out lower, because part of the bill was never taxed.\n\nThe same thing happens here. The law's rate is 25%, but $40,000 of this company's profit came from municipal bonds, which are tax-free. Spread the tax over *all* of the profit and it averages 23%. The company did nothing clever with its other income: it was taxed at the full 25%.",
+          "followups": [
+            "Would a temporary difference change the effective rate?",
+            "What would a nondeductible fine do to the rate?",
+            "Would deferred taxes be recorded here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.effective-rate.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Take out the tax-free income.** Municipal bond interest is in book income but is never taxed: $500,000 - $40,000 = $460,000.\n2. **Apply the rate to what is left.** $460,000 × 25% = **$115,000**. There are no temporary differences, so there is no deferred tax, and this is the total tax expense.\n3. **Divide by all of the pretax income.** The effective rate compares tax with the profit shown on the income statement: $115,000 ÷ $500,000 = **23%**.\n\nThe usual slip is dividing by $460,000 in the last step. That only gives back the 25% you started with.",
+          "followups": [
+            "What if the company also paid a $20,000 fine?",
+            "What is net income in this example?",
+            "How would a rate reconciliation show the 2% gap?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.effective-rate.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Apply 25% to the full $500,000 and tax expense comes out at $125,000. That overstates the expense and the amount owed by $10,000, and understates net income by $10,000.\n\nThe rate itself is something investors use. They multiply next year's expected profit by it. The 23% holds only while the company keeps a similar share of its income in municipal bonds. If it sells the bonds to build a factory, the rate moves back toward 25%, and a forecast built on 23% will be too rosy.",
+          "followups": [
+            "Which other items lower the effective rate for good?",
+            "Who has to present a tabular rate reconciliation?",
+            "How do tax credits affect the effective rate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-for-income-taxes.effective-rate.card-plain": 1,
+        "far-accounting-for-income-taxes.effective-rate.card-steps": 1,
+        "far-accounting-for-income-taxes.effective-rate.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-for-income-taxes.dtl-or-dta-test",
+      "hash": "df2bb63f84e1",
+      "answers": [
+        {
+          "id": "far-accounting-for-income-taxes.dtl-or-dta-test.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A timing difference is an IOU between the company and the tax authority, and the question is who holds it.\n\nIf the company got its tax break early, it owes the rest later: when the difference unwinds, future taxable income goes up, so there is a liability. If the company paid tax early, or hasn't yet had a deduction it is entitled to, the benefit is still coming: future taxable income goes down, so there is an asset. Look ahead to the year it unwinds, not back at this year's return.",
+          "followups": [
+            "Can I use book and tax bases instead?",
+            "What does \"reverse\" mean for depreciation?",
+            "Which common differences create a DTA?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.dtl-or-dta-test.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. has two temporary differences at the end of Year 1, and the tax rate is 25%.\n\n- **$8,000 of profit on an installment sale**, already in book income but taxed only when customers pay. Collecting will raise future taxable income, so it is a DTL of $8,000 × 25% = **$2,000**.\n- **$4,000 of credit losses**, already expensed in the books but deductible only when accounts are written off. The write-offs will lower future taxable income, so it is a DTA of $4,000 × 25% = **$1,000**.",
+          "followups": [
+            "Would these two be netted on the balance sheet?",
+            "What is Grizzly's deferred tax expense for Year 1?",
+            "What happens when the customers finally pay?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.dtl-or-dta-test.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Choosing the wrong side turns a debt into an asset. Suppose a company owes $10,000 of tax later because of accelerated depreciation but records a deferred tax asset instead. Assets are $10,000 too high, liabilities are $10,000 too low, and income tax expense is $20,000 too low, because it was credited when it should have been charged.\n\nA lender who reads that balance sheet thinks the company has tax savings on the way. In fact it has a tax bill on the way, and less cash to repay the loan.",
+          "followups": [
+            "How does each one affect income tax expense?",
+            "When does a DTA need a valuation allowance?",
+            "What about differences that never reverse?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-for-income-taxes.dtl-or-dta-test.card-plain": 1,
+        "far-accounting-for-income-taxes.dtl-or-dta-test.card-example": 1,
+        "far-accounting-for-income-taxes.dtl-or-dta-test.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-for-income-taxes.basis-rule",
+      "hash": "69f407474737",
+      "answers": [
+        {
+          "id": "far-accounting-for-income-taxes.basis-rule.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Basis is the amount each set of rules still carries for an item. Compare the two amounts and you can see which side is ahead.\n\nIf a machine is carried at more in the books than on the tax return, the return has already used up more of its cost. Fewer deductions are left, so future tax will be higher: a liability. A debt works the other way. If the books show a warranty obligation and the return shows nothing, the deduction is still to come, so future tax will be lower: an asset.",
+          "followups": [
+            "What is the tax basis of unearned rent?",
+            "What if book and tax basis are equal?",
+            "Why does written-down inventory create a DTA?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.basis-rule.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries compares bases at year-end. The rate is 25%.\n\n| Item | Book basis | Tax basis | Result |\n|---|--:|--:|---|\n| Truck (asset) | $30,000 | $18,000 | DTL |\n| Unearned rent (liability) | $12,000 | $0 | DTA |\n\nThe truck has $12,000 less cost left to deduct for tax, so the DTL is $12,000 × 25% = **$3,000**. The rent was taxed when the cash came in, so nothing is left to tax when it is earned, and the DTA is also **$3,000**. The gap is the same size and the book basis is higher both times. Only the kind of account differs.",
+          "followups": [
+            "How would Panda present these two on its balance sheet?",
+            "What if the truck's tax basis were higher?",
+            "What happens to the DTA when the rent is earned?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.basis-rule.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Working from the balance sheet gives a company a way to prove its deferred taxes. Line up every asset and liability at book and at tax, multiply each gap by the rate, and the total is what the deferred tax accounts should hold. A difference left over from five years ago can't be forgotten, because the item is still on the list.\n\nForget that the rule flips for liabilities, though, and a $40,000 warranty accrual becomes a tax debt of $10,000 at a 25% rate instead of a $10,000 benefit. The company looks as if it owes money that it is about to save.",
+          "followups": [
+            "How do the balances turn into deferred tax expense?",
+            "Which differences don't show up in the bases?",
+            "Which rate multiplies each basis difference?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-for-income-taxes.basis-rule.card-plain": 1,
+        "far-accounting-for-income-taxes.basis-rule.card-example": 1,
+        "far-accounting-for-income-taxes.basis-rule.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-for-income-taxes.dtl-sources",
+      "hash": "39a3787f512a",
+      "answers": [
+        {
+          "id": "far-accounting-for-income-taxes.dtl-sources.card-plain.v1",
+          "preset": "card-plain",
+          "text": "In both cases the company shows a profit in its books before the tax return catches up. That is a tax holiday that ends.\n\nWith accelerated depreciation, the return takes big deductions in the early years. The machine's cost can be deducted only once, so later deductions shrink and tax rises. With an installment sale, the books count the whole profit on the day of the sale, while the return waits for the customer's payments. As the cash arrives, so does the tax. The liability records what has been put off.",
+          "followups": [
+            "When does the depreciation difference start to reverse?",
+            "Which items go the other way and create a DTA?",
+            "Is this liability current or noncurrent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.dtl-sources.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. buys a truck for $60,000. Its books use straight-line depreciation over five years, $12,000 a year. Its tax return deducts $30,000 in Year 1. The tax rate is 25%.\n\nAt the end of Year 1, the truck's book basis is $48,000 and its tax basis is $30,000. The $18,000 gap gives a deferred tax liability of $18,000 × 25% = **$4,500**.\n\nBooks and return will each deduct $60,000 in total. For tax, only $30,000 is left, against $48,000 in the books, so Cub's later returns will show more income than its books do.",
+          "followups": [
+            "What entry does Cub make in Year 1?",
+            "What happens to the DTL by the end of Year 5?",
+            "What if the tax rate changes in Year 3?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.dtl-sources.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A low tax payment this year is not the same as a low tax. If a company skipped the DTL, its early profits would look better by the full amount of the postponed tax, and its later profits worse, with no change in the business.\n\nThe liability also tells a lender about cash to come. A trucking company that stops buying new trucks loses the fresh deductions, the old differences reverse, and its tax payments jump. The DTL shows that possibility years ahead.",
+          "followups": [
+            "How does the DTL affect tax expense each year?",
+            "Why isn't the liability discounted for time?",
+            "How do I compute the DTL from the two bases?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-for-income-taxes.dtl-sources.card-plain": 1,
+        "far-accounting-for-income-taxes.dtl-sources.card-example": 1,
+        "far-accounting-for-income-taxes.dtl-sources.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-for-income-taxes.dta-sources",
+      "hash": "8d5200a95f85",
+      "answers": [
+        {
+          "id": "far-accounting-for-income-taxes.dta-sources.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Here the company pays its tax ahead of time. It is like overpaying a bill and holding a credit for next time.\n\nThe books are cautious: they record warranty costs and bad debts as soon as they are expected. The tax law wants proof, such as a repair actually paid for or an account actually written off. So the company pays tax now as if those costs didn't exist, and gets the deductions later. Advance rent works the same way from the income side: it is taxed when the cash arrives, before the books call it income.",
+          "followups": [
+            "Is this asset always worth its full amount?",
+            "When does each of these differences reverse?",
+            "Which inventory differences also create a DTA?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.dta-sources.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. sells on credit. In its first year it records $14,000 of credit loss expense and writes off $4,000 of accounts. The tax rate is 25%.\n\nThe return deducts only the $4,000 written off. The $10,000 left in the allowance will be deducted later, as accounts go bad, so Koala has a deferred tax asset of $10,000 × 25% = **$2,500**.\n\nIf it writes off the other $10,000 in Year 2 and records no new expense, the return takes that deduction, taxable income falls below book income, and the asset goes to zero.",
+          "followups": [
+            "What entry records the $2,500?",
+            "What if Koala doubts it will have future income?",
+            "How would Koala's unpaid warranty costs be treated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.dta-sources.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Leave the asset out and the company looks as if it pays a punishing tax rate. Take $100,000 of pretax income after a $40,000 warranty accrual that nobody has paid yet. At 25%, the tax bill is ($100,000 + $40,000) × 25% = $35,000, or 35% of book income.\n\nPart of that, $10,000, is tax paid early. Without a deferred tax asset, this year's net income is $10,000 too low and next year's too high. A buyer pricing the company on one year's earnings would offer too little.",
+          "followups": [
+            "When would part of this asset need an allowance?",
+            "What does the DTA do to deferred tax expense?",
+            "Where does the asset go on the balance sheet?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-for-income-taxes.dta-sources.card-plain": 1,
+        "far-accounting-for-income-taxes.dta-sources.card-example": 1,
+        "far-accounting-for-income-taxes.dta-sources.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-for-income-taxes.total-expense-components",
+      "hash": "8d0a8a500614",
+      "answers": [
+        {
+          "id": "far-accounting-for-income-taxes.total-expense-components.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Part of this year's tax is due now, and part has only been postponed or prepaid. Income tax expense counts both, so that each year's profit carries the tax that belongs to it.\n\nThe current part comes from the tax return. The deferred part is the movement in the deferred tax accounts: when the company builds up more tax to pay later, expense goes up, and when it builds up more tax savings for later, expense goes down. Multiplying pretax income by the rate can hide a mistake, because it ignores items that are never taxed or never deductible.",
+          "followups": [
+            "Why does an increase in a DTA lower expense?",
+            "Can deferred tax expense be negative?",
+            "How do permanent differences affect total expense?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.total-expense-components.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. has taxable income of $300,000 and a 25% tax rate. During the year its deferred tax liability rose by $6,000 and its deferred tax asset rose by $1,000.\n\n- Current: $300,000 × 25% = $75,000\n- Deferred: $6,000 - $1,000 = $5,000\n- Total income tax expense: **$80,000**\n\nPolar's return says $75,000, and that is what it pays for the year. The extra $5,000 is tax on this year's profit that a later return will collect.",
+          "followups": [
+            "What journal entry records Polar's $80,000?",
+            "What if the DTA had fallen by $1,000?",
+            "How much does Polar owe after estimated payments?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.total-expense-components.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Reporting only the tax on the return would let the timing of deductions decide net income. A company that buys a lot of equipment in one year would show a tiny tax expense and a jump in profit, then the opposite in later years.\n\nSplitting the two parts helps readers as well. If most of the expense is deferred, the company kept that cash this year, and an analyst should ask when it will be paid. If the current part is larger than the total, it is paying ahead, or paying tax that it put off earlier.",
+          "followups": [
+            "Where do companies disclose tax actually paid?",
+            "What does income taxes payable show?",
+            "When does the pretax income shortcut work?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-for-income-taxes.total-expense-components.card-plain": 1,
+        "far-accounting-for-income-taxes.total-expense-components.card-example": 1,
+        "far-accounting-for-income-taxes.total-expense-components.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-for-income-taxes.taxes-payable",
+      "hash": "f8ac54ec48db",
+      "answers": [
+        {
+          "id": "far-accounting-for-income-taxes.taxes-payable.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A company doesn't wait until its return is filed to pay its tax. It sends in estimates during the year, much as an employee has tax withheld from each paycheck.\n\nAt year-end the only question is how much is still owed. The tax for the year is $70,000, and $55,000 has already gone out, so $15,000 is left. That is the liability. The payments don't change the expense: the year's tax cost $70,000 however it was paid.",
+          "followups": [
+            "What if the estimated payments were $80,000?",
+            "Does deferred tax affect the payable?",
+            "Is income taxes payable current or noncurrent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.taxes-payable.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start with the year's tax.** Current tax expense, the tax on this year's return, is $70,000.\n2. **Take off what has been paid.** $70,000 - $55,000 = **$15,000**.\n3. **Classify it.** More tax was owed than paid, so it is income taxes payable, a current liability. A negative answer would have been an income tax receivable, a current asset.\n\nTwo slips are common. One is reporting the full $70,000 as the liability. The other is cutting the *expense* to $15,000: the income statement still shows $70,000 of current tax.",
+          "followups": [
+            "What if current tax had been only $50,000?",
+            "How would a $5,000 deferred tax expense change this?",
+            "What if the company had paid $75,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.taxes-payable.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Forget the estimated payments and the balance sheet shows $70,000 due, when only $15,000 is. Current liabilities are $55,000 too high, so working capital and the current ratio look worse than they are, perhaps bad enough to seem to break a loan covenant.\n\nIf the payments were parked in a prepaid account, current assets are too high by the same $55,000. The treasurer also needs the right figure: setting aside $70,000 for the return ties up cash the company could have used.",
+          "followups": [
+            "Where does an income tax receivable go?",
+            "How does income taxes payable differ from a DTL?",
+            "What do companies disclose about income taxes paid?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-for-income-taxes.taxes-payable.card-plain": 1,
+        "far-accounting-for-income-taxes.taxes-payable.card-steps": 1,
+        "far-accounting-for-income-taxes.taxes-payable.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-for-income-taxes.deferred-tax-expense",
+      "hash": "8df86a7a8aac",
+      "answers": [
+        {
+          "id": "far-accounting-for-income-taxes.deferred-tax-expense.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Treat the deferred tax accounts like a tank you measure once a year. First find out how much should be in the tank now. Then compare it with last year's reading. The difference is this year's expense.\n\nA deferred tax liability that has grown means more tax waiting to be paid, which is a cost. A deferred tax asset that has grown means more tax savings waiting to be used, which offsets the cost. The expense falls out at the end. You never compute it first.",
+          "followups": [
+            "Which rate do I use to measure the balances?",
+            "What if the DTL goes down during the year?",
+            "What is a deferred tax benefit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.deferred-tax-expense.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co.'s deferred taxes moved this way in Year 2:\n\n| | Beginning | Ending | Change |\n|---|--:|--:|--:|\n| DTL | $10,000 | $16,000 | $6,000 |\n| DTA | $4,000 | $5,500 | $1,500 |\n\nDeferred tax expense: $6,000 - $1,500 = **$4,500**\n\n```journal\nDr. Income tax expense[x] 4,500\nDr. Deferred tax asset[a] 1,500\nCr. Deferred tax liability[l] 6,000\n```\n\nThe ending balances of $16,000 and $5,500 stay on the balance sheet. Only their movement reaches the income statement.",
+          "followups": [
+            "What if the DTA had dropped instead?",
+            "How do I find total income tax expense from here?",
+            "How does a tax rate change affect the ending balances?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.deferred-tax-expense.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The costly mistake is charging the ending balance instead of the change. A company with a DTL of $90,000 last year and $100,000 this year has $10,000 of deferred tax expense. Charge $100,000 and the $90,000 from earlier years is expensed a second time, so net income is $90,000 too low.\n\nMeasuring the balances first also keeps the balance sheet honest. When a new tax rate is enacted, the balances are remeasured at once, and the expense picks up the difference.",
+          "followups": [
+            "Where does the effect of a new rate go?",
+            "How does a valuation allowance enter this formula?",
+            "Does deferred tax on OCI items go through expense?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-for-income-taxes.deferred-tax-expense.card-plain": 1,
+        "far-accounting-for-income-taxes.deferred-tax-expense.card-example": 1,
+        "far-accounting-for-income-taxes.deferred-tax-expense.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-for-income-taxes.which-rate",
+      "hash": "51441e92591f",
+      "answers": [
+        {
+          "id": "far-accounting-for-income-taxes.which-rate.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A deferred tax balance is an estimate of a future tax bill, so it uses the rate that will be on that bill. If the law already says the rate drops in the year the difference unwinds, use the lower rate. This year's rate has nothing to do with it.\n\nA proposal is not a law. Bills change and die, so a company waits until the rate is actually enacted. And although the tax may be years away, it is recorded at its full amount, with nothing taken off for the wait.",
+          "followups": [
+            "What if different years have different enacted rates?",
+            "What happens when a new rate is enacted?",
+            "Where is the current year's rate used?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.which-rate.card-example.v1",
+          "preset": "card-example",
+          "text": "At the end of Year 1, Bear Co. has an $80,000 taxable temporary difference that will reverse in Year 3. The Year 1 rate is 25%. A law already passed sets the rate at 22% from Year 2 on. Another bill, still being debated, would lower it to 18%.\n\nBear's deferred tax liability is $80,000 × 22% = **$17,600**.\n\nIt isn't $20,000 (this year's rate) or $14,400 (the proposed rate). Bear uses 25% only to compute its current tax for Year 1. Nor does it discount the $17,600 for the two-year wait.",
+          "followups": [
+            "What happens if the 18% bill passes in Year 2?",
+            "What if half reversed in Year 2 under another rate?",
+            "Does the same rule apply to a DTA?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.which-rate.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Letting companies use the rate they expect would let them forecast politics into their profit. A company with a large DTL could adopt a rumored rate cut, shrink the liability, and report a gain. If the bill then failed, the gain would have to be taken back.\n\nEnacted law is a fact that everyone can check, so two companies with the same differences report the same balances. The cost is that a liability due in 20 years appears at the same amount as one due next year, so readers should ask when the tax will really be paid.",
+          "followups": [
+            "When exactly is a rate change recorded?",
+            "How do I schedule reversals by year?",
+            "Where does the remeasurement go in the income statement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-for-income-taxes.which-rate.card-plain": 1,
+        "far-accounting-for-income-taxes.which-rate.card-example": 1,
+        "far-accounting-for-income-taxes.which-rate.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-for-income-taxes.intraperiod-items",
+      "hash": "48ed27f25e5e",
+      "answers": [
+        {
+          "id": "far-accounting-for-income-taxes.intraperiod-items.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A company pays one tax bill for the year, but its profit is reported in several places. Each place should carry the tax it caused, the way roommates split a phone bill by who made the calls.\n\nSo the everyday business gets its tax on the income tax expense line. A division being sold shows its result after its own tax. Gains that skip net income and go to other comprehensive income take their tax with them, and so does a correction made straight to retained earnings. The total stays the same. Only its location changes.",
+          "followups": [
+            "Which of these is computed first?",
+            "How is this different from deferred tax allocation?",
+            "What tax goes with an unrealized AFS gain?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.intraperiod-items.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. has a 25% tax rate and four taxed items this year:\n\n| Item | Pretax | Tax |\n|---|--:|--:|\n| Income from continuing operations | $400,000 | $100,000 |\n| Gain from discontinued operations | 40,000 | 10,000 |\n| Unrealized gain on AFS debt securities (OCI) | 20,000 | 5,000 |\n| Correction of last year's error, a gain | 8,000 | 2,000 |\n\nOnly the **$100,000** appears as income tax expense. The discontinued gain is reported at $30,000, the OCI item at $15,000, and the correction adds $6,000 to beginning retained earnings, each after its own tax.",
+          "followups": [
+            "What if the discontinued operation had a loss?",
+            "What entry records the tax on the AFS gain?",
+            "Can OCI items be shown before tax instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.intraperiod-items.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Investors use income from continuing operations to judge what the business will earn next year. If the tax on selling a division landed on the income tax expense line, the ongoing business would seem heavily taxed and less profitable than it is, in the very year a buyer or lender studies it most closely.\n\nIt works in reverse too: a tax saving from a discontinued loss would flatter the ongoing business. Matching each item with its own tax keeps a one-time event from distorting the number people project forward.",
+          "followups": [
+            "What does net of tax mean on the income statement?",
+            "How is the discontinued operations line computed?",
+            "Does intraperiod allocation change net income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-for-income-taxes.intraperiod-items.card-plain": 1,
+        "far-accounting-for-income-taxes.intraperiod-items.card-example": 1,
+        "far-accounting-for-income-taxes.intraperiod-items.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-for-income-taxes.intraperiod-allocation",
+      "hash": "1c126fc8aa36",
+      "answers": [
+        {
+          "id": "far-accounting-for-income-taxes.intraperiod-allocation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company has a healthy business that earned $500,000 and a business it is getting rid of that lost $80,000. On the tax return the loss shelters some of the profit, so the total bill is lower.\n\nThe income statement gives credit where it is due. The healthy business would owe $125,000 on its own, so it shows $125,000. The $20,000 saved came from the losing business, so the saving goes there and softens its loss from $80,000 to $60,000.",
+          "followups": [
+            "What is net income here?",
+            "What if discontinued operations had a gain?",
+            "How much tax does the company actually owe?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.intraperiod-allocation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Tax the continuing business alone.** $500,000 × 25% = **$125,000**, shown as income tax expense. Income from continuing operations is $500,000 - $125,000 = $375,000.\n2. **Find the tax saved by the loss.** $80,000 × 25% = $20,000.\n3. **Report the loss after its saving.** $80,000 - $20,000 = **$60,000**.\n4. **Check the total.** Tax on all of it is ($500,000 - $80,000) × 25% = $105,000, and $125,000 - $20,000 = $105,000. Net income is $375,000 - $60,000 = $315,000.\n\nThe $105,000 is the year's whole tax, but it never appears as the expense line. Putting it there gives the continuing business a benefit it didn't earn.",
+          "followups": [
+            "What if there were also municipal bond interest?",
+            "Where would the tax on an OCI gain go?",
+            "What does the discontinued operations caption look like?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.intraperiod-allocation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Net the $20,000 into income tax expense and net income is still $315,000, so the mistake is easy to miss. What changes is the story: income from continuing operations becomes $395,000 instead of $375,000, and the loss on the discontinued business becomes $80,000 instead of $60,000.\n\nAn investor values the company on the part that will continue. That part looks 5% more profitable than it is, with an effective rate of 21% instead of 25%, and the extra vanishes next year when the losing business is gone.",
+          "followups": [
+            "Which items besides discontinued operations get their own tax?",
+            "Is the tax on continuing operations always computed first?",
+            "How would a prior period adjustment be treated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-for-income-taxes.intraperiod-allocation.card-plain": 1,
+        "far-accounting-for-income-taxes.intraperiod-allocation.card-steps": 1,
+        "far-accounting-for-income-taxes.intraperiod-allocation.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-for-income-taxes.oci-deferred-tax",
+      "hash": "2cfb806772b7",
+      "answers": [
+        {
+          "id": "far-accounting-for-income-taxes.oci-deferred-tax.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The bonds are worth $60,000 more than they cost, but the company hasn't sold them. The tax law taxes the gain only at a sale, so nothing is due today. Still, a sale at this price would mean $15,000 of tax, and the company records that as a deferred tax liability.\n\nThe gain itself skips net income and goes to other comprehensive income. Its tax travels with it, so OCI shows what the owners would keep: $45,000. Net income doesn't move at all.",
+          "followups": [
+            "What happens to the DTL when the bonds are sold?",
+            "What if the bonds had fallen in value?",
+            "Which tax rate measures this DTL?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.oci-deferred-tax.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Write the securities up.** The full rise in value is an increase in the asset: debit the fair value adjustment $60,000.\n2. **Measure the tax that will follow.** For tax, the bonds are still at cost, so the $60,000 will be taxed on sale: $60,000 × 25% = $15,000. Credit a deferred tax liability.\n3. **Send the rest to OCI.** $60,000 - $15,000 = **$45,000**.\n\nThe entry balances: $15,000 + $45,000 = $60,000. The usual slip is to debit income tax expense for the $15,000 and credit OCI for the full $60,000. That charges net income for the tax on a gain that never entered net income.",
+          "followups": [
+            "What would the entry be for a $60,000 loss?",
+            "Can OCI show the $60,000 and the tax separately?",
+            "What does this do to total equity?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.oci-deferred-tax.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Put the $15,000 in income tax expense and net income is $15,000 too low, while OCI is $15,000 too high. Total equity comes out right, so nothing looks broken, but earnings per share falls because of bonds the company hasn't even sold.\n\nLeave the tax out altogether and equity is overstated by $15,000. A lender would count the full $60,000 as value belonging to the owners, when a quarter of it would go to the tax authority the day the bonds are sold.",
+          "followups": [
+            "Why is the gain taxed only on sale?",
+            "Is the DTL here netted with other deferred taxes?",
+            "What does intraperiod tax allocation mean?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-for-income-taxes.oci-deferred-tax.card-plain": 1,
+        "far-accounting-for-income-taxes.oci-deferred-tax.card-steps": 1,
+        "far-accounting-for-income-taxes.oci-deferred-tax.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-for-income-taxes.dtl-from-basis",
+      "hash": "62d327e142e9",
+      "answers": [
+        {
+          "id": "far-accounting-for-income-taxes.dtl-from-basis.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The machine is carried at $80,000 in the books but only $60,000 on the return, so the return has already used $20,000 more of its cost. Those deductions are gone, and future returns will show $20,000 more income than the books. At 25%, that is $5,000 of tax still to come.\n\nOf that $5,000, last year's books already recorded $3,000. This year's income pays only for what was added, $2,000. It is like a credit card statement: you owe the whole balance, but only the new charges are this month's spending.",
+          "followups": [
+            "What if the DTL had been $6,000 a year ago?",
+            "What happens when the bases come back together?",
+            "What if the equipment were sold next year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.dtl-from-basis.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the gap between the two bases.** $80,000 - $60,000 = $20,000. Book basis is higher on an asset, so this will be taxed later.\n2. **Turn it into tax.** $20,000 × 25% = **$5,000**, the liability that should be on the balance sheet at year-end.\n3. **Compare it with last year.** $5,000 - $3,000 = **$2,000**, the increase during the year and so the deferred tax expense.\n\n```journal\nDr. Income tax expense[x] 2,000\nCr. Deferred tax liability[l] 2,000\n```\n\nStopping at step 2 and expensing $5,000 is the common slip. It charges the $3,000 from earlier years twice.",
+          "followups": [
+            "What if the enacted rate changed to 20%?",
+            "How would an increase in a DTA change the expense?",
+            "Would the answer differ if tax basis were higher?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.dtl-from-basis.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The two answers belong on different statements, and swapping them hurts both. Expense $5,000 and net income is $3,000 too low. Report a $2,000 liability and the balance sheet hides $3,000 of tax the company will have to pay.\n\nThe basis comparison is also a check on the past. If the accounts say $3,000 at the start of the year but last year's bases don't support it, the error shows up here, before it is carried forward for another year.",
+          "followups": [
+            "Which rate should I use for the ending balance?",
+            "Is the DTL current if it reverses next year?",
+            "How do I get tax basis from accelerated depreciation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-for-income-taxes.dtl-from-basis.card-plain": 1,
+        "far-accounting-for-income-taxes.dtl-from-basis.card-steps": 1,
+        "far-accounting-for-income-taxes.dtl-from-basis.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-for-income-taxes.installment-sale-dtl",
+      "hash": "19c7d22b0e78",
+      "answers": [
+        {
+          "id": "far-accounting-for-income-taxes.installment-sale-dtl.card-plain.v1",
+          "preset": "card-plain",
+          "text": "On the day of the sale, the books show all $60,000 of profit at once. The tax authority is more patient: it taxes the profit a slice at a time, as the customer pays.\n\nOne third has been collected, so one third of the profit has been taxed. The other $40,000 has already been counted as income, but its tax bill hasn't arrived. That coming bill, $10,000, is a debt the company knows about today, so it goes on the balance sheet.",
+          "followups": [
+            "What happens to the DTL as payments come in?",
+            "What is current tax on this sale?",
+            "Is any of the $10,000 a current liability?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.installment-sale-dtl.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the profit taxed this year.** One third of the price was collected, so one third of the profit is taxed: $60,000 × 1/3 = $20,000.\n2. **Find the profit still to be taxed.** $60,000 - $20,000 = $40,000. This is the temporary difference.\n3. **Apply the rate.** $40,000 × 25% = **$10,000**, a DTL, because collecting it will raise future taxable income.\n\nAs a check, current tax is $20,000 × 25% = $5,000, and $5,000 + $10,000 = $15,000, which is 25% of the whole $60,000. The usual slip is to apply the rate to the $20,000 collected, which gives the current tax instead.",
+          "followups": [
+            "What if half were collected next year?",
+            "What entry records both the current and deferred tax?",
+            "What if next year's enacted rate were 20%?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.installment-sale-dtl.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A seller that offers easy payment terms can report a big profit while holding mostly promises. Without the DTL, this one would show net income $10,000 too high, with no sign that tax will come due as the customer pays.\n\nThat matters to a bank looking at the company's cash. Each payment the customer sends isn't all spendable, because part goes to the tax authority. A lender who sees no liability would count on more cash than the company will keep.",
+          "followups": [
+            "How is accelerated depreciation similar to this?",
+            "What reverses the difference if the customer pays early?",
+            "How does this DTL net against a warranty DTA?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-for-income-taxes.installment-sale-dtl.card-plain": 1,
+        "far-accounting-for-income-taxes.installment-sale-dtl.card-steps": 1,
+        "far-accounting-for-income-taxes.installment-sale-dtl.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-for-income-taxes.credit-loss-dta-entry",
+      "hash": "19c6f23b8a4c",
+      "answers": [
+        {
+          "id": "far-accounting-for-income-taxes.credit-loss-dta-entry.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company expects some customers not to pay, and its books take the hit right away: $40,000. The tax law says to wait until a particular account is given up as lost. So this year's return gets no deduction, and the company pays tax as if everyone will pay.\n\nIt isn't losing the deduction, just waiting for it. When the bad accounts are written off, $40,000 of deductions will save $10,000 of tax. That coming saving is an asset, and recording it lowers this year's tax expense.",
+          "followups": [
+            "What happens to the DTA when accounts are written off?",
+            "Why is income tax expense credited?",
+            "What if $10,000 had been written off this year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.credit-loss-dta-entry.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Compare the two treatments.** The books expensed $40,000. The return deducted nothing, because no account was written off. The difference is $40,000.\n2. **Decide its direction.** Write-offs will bring deductions later, so it lowers future taxable income: an asset.\n3. **Measure it.** $40,000 × 25% = **$10,000**.\n4. **Record the change.** This is the first year, so the beginning balance was zero and the whole $10,000 is new. Debit the asset and credit income tax expense.\n\nCandidates often flip the entry and debit the expense, because it feels like a cost. Here the tax was already paid through current tax, and the credit takes the prepaid part back out.",
+          "followups": [
+            "What would next year's entry look like?",
+            "How is this different from an unpaid warranty?",
+            "Would a valuation allowance ever apply here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.credit-loss-dta-entry.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Say this company earned $100,000 before tax, after the $40,000 expense. Its return shows $140,000 of taxable income and a $35,000 tax bill. Skip the deferred tax entry and all $35,000 is charged to this year, so net income is $65,000 instead of $75,000.\n\nNext year, when the accounts are written off, the same mistake makes the tax look too low. Anyone comparing the two years would see profits improve when nothing about lending or collecting had changed.",
+          "followups": [
+            "Where is the DTA shown on the balance sheet?",
+            "What does this do to the effective tax rate?",
+            "When is the deduction finally allowed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-for-income-taxes.credit-loss-dta-entry.card-plain": 1,
+        "far-accounting-for-income-taxes.credit-loss-dta-entry.card-steps": 1,
+        "far-accounting-for-income-taxes.credit-loss-dta-entry.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-for-income-taxes.warranty-dta",
+      "hash": "47b52ba1c42a",
+      "answers": [
+        {
+          "id": "far-accounting-for-income-taxes.warranty-dta.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Having promised to fix what it sold, the company expects repairs to cost $30,000. The books charge all of it to the year of the sale. The return deducts only what was really spent on repairs, $10,000.\n\nSo $20,000 of deductions are still waiting. They will come as customers bring products in, and each dollar will save 25 cents of tax. The tax on those dollars has already been paid this year, so the $5,000 still to be saved is an asset.",
+          "followups": [
+            "What happens next year when claims are paid?",
+            "Why isn't the full $30,000 used?",
+            "What is the warranty liability's tax basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.warranty-dta.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the liability that is left.** Expense adds to it and claims reduce it: $30,000 - $10,000 = $20,000.\n2. **Compare it with the tax basis.** The return has no warranty liability at all, so its tax basis is zero and the whole $20,000 is a difference.\n3. **Apply the rate.** $20,000 × 25% = **$5,000**, a DTA, because paying the remaining claims will bring deductions.\n\nThe tempting wrong answer is $30,000 × 25% = $7,500. The $10,000 of claims already paid was deducted this year, so nothing about it is left for the future.",
+          "followups": [
+            "What if claims of $18,000 are paid next year?",
+            "What is the deferred tax expense or benefit here?",
+            "How does this affect this year's current tax?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.warranty-dta.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A manufacturer with generous warranties pays tax on income its books say it never earned. If its accountant ignored that, this company's tax expense would be $5,000 too high in the year of the sale and $5,000 too low once the claims are paid.\n\nThe balance also carries a message. It holds value only if the company will have taxable income to deduct the repairs against. A business losing money might never use it, so an investor should ask whether the $5,000 will really be collected.",
+          "followups": [
+            "When would this asset need a valuation allowance?",
+            "Does this DTA net against a depreciation DTL?",
+            "Which other accruals create a DTA?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-for-income-taxes.warranty-dta.card-plain": 1,
+        "far-accounting-for-income-taxes.warranty-dta.card-steps": 1,
+        "far-accounting-for-income-taxes.warranty-dta.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-for-income-taxes.advance-rent-dta",
+      "hash": "6e4aac5f405a",
+      "answers": [
+        {
+          "id": "far-accounting-for-income-taxes.advance-rent-dta.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The landlord got paid early, and the tax authority wants its share early too. The books disagree: the rent is for next year, and the tenant hasn't had the use of the space yet, so nothing has been earned.\n\nSo the landlord pays $15,000 of tax now on rent its books will show next year. Next year the books will report $60,000 of rent, and the return will ignore it, because it was already taxed. The $15,000 is tax paid ahead, an asset that is used up as the rent is earned.",
+          "followups": [
+            "What entry records this DTA?",
+            "What happens to the DTA next year?",
+            "What if the rent covered two future years?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.advance-rent-dta.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **See what each side counts this year.** Taxable income includes the full $60,000 of cash. Book income includes none of it, because the rent is for next year. The books show a $60,000 unearned rent liability instead.\n2. **Find the direction.** Next year book income will include $60,000 that the return leaves out, so future taxable income is lower than book income: a deductible difference.\n3. **Apply the rate.** $60,000 × 25% = **$15,000**, a DTA.\n\nThe slip is calling this a DTL because the account behind it, unearned rent, is a liability. For a liability, a book basis above the tax basis gives an *asset*.",
+          "followups": [
+            "What if half the rent was earned this year?",
+            "How much current tax does the rent cause this year?",
+            "Is unearned rent itself a current liability?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.advance-rent-dta.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Collecting rent early makes the landlord's tax bill jump by $15,000 in a year when its books show no extra income. Without the DTA, that tax would be charged against this year's profit, and next year's rent would look tax-free.\n\nA bank reading the statements would see one poor year and one excellent one from a building that earns the same rent every month. The DTA moves the tax to the year the tenant actually uses the space.",
+          "followups": [
+            "Why does tax law tax the rent on receipt?",
+            "Which other items are taxed before they are earned?",
+            "How does this DTA affect total tax expense?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-for-income-taxes.advance-rent-dta.card-plain": 1,
+        "far-accounting-for-income-taxes.advance-rent-dta.card-steps": 1,
+        "far-accounting-for-income-taxes.advance-rent-dta.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-for-income-taxes.inventory-basis",
+      "hash": "5d6decd9ef00",
+      "answers": [
+        {
+          "id": "far-accounting-for-income-taxes.inventory-basis.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The return thinks this inventory cost more than the books do, for two reasons. The books have already written off $20,000 for goods that may not sell, but the tax law won't accept that until they are sold or scrapped. And the tax law makes the company add $10,000 of extra costs, such as warehousing, to the inventory instead of deducting them now.\n\nBoth leave cost waiting on the tax side. When the goods go out the door, the return will deduct $30,000 more than the books, saving $7,500.",
+          "followups": [
+            "What are the uniform capitalization rules?",
+            "When does this difference reverse?",
+            "What if the obsolete goods are scrapped next year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.inventory-basis.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Book basis.** $300,000 - $20,000 reserve = $280,000.\n2. **Tax basis.** The reserve isn't deductible yet, so start from the full $300,000 and add the extra capitalized cost: $300,000 + $10,000 = $310,000.\n3. **Compare them.** $310,000 - $280,000 = $30,000. The tax basis of an asset is higher, so more will be deducted later: a DTA.\n4. **Apply the rate.** $30,000 × 25% = **$7,500**.\n\nWatch the two adjustments. They change different bases in opposite directions, so the gap is their *sum*. Netting them to $10,000 gives $2,500, which is wrong.",
+          "followups": [
+            "What if last year's DTA on inventory was $6,000?",
+            "What costs does the tax law add to inventory?",
+            "What if the book basis were higher instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.inventory-basis.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Inventory differences are easy to overlook because no single entry announces them. The extra $10,000 of cost exists only in the tax records, so someone has to go and look for it. Miss both differences, and the company understates its assets by $7,500 and overstates its tax expense by whatever part of that arose this year.\n\nA growing distributor feels it most. As its stock grows, so does the cost held back from the return, and its cash tax keeps running ahead of what its profit suggests.",
+          "followups": [
+            "Do small companies have to capitalize these costs too?",
+            "How does the change in this DTA affect expense?",
+            "What other assets can have a higher tax basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-for-income-taxes.inventory-basis.card-plain": 1,
+        "far-accounting-for-income-taxes.inventory-basis.card-steps": 1,
+        "far-accounting-for-income-taxes.inventory-basis.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-for-income-taxes.taxable-income",
+      "hash": "4481e6a0b349",
+      "answers": [
+        {
+          "id": "far-accounting-for-income-taxes.taxable-income.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The books say the company made $400,000. The tax return will reach a different number, and this is the trip from one to the other.\n\nMunicipal bond interest isn't taxed, so it leaves. The warranty cost was charged in the books, but nobody has been paid, so the return puts it back. The return also gets $50,000 more depreciation than the books took, so that comes off. What is left, $340,000, is what this year's tax is charged on. The deferred tax accounts pick up the timing items.",
+          "followups": [
+            "What deferred taxes go with this example?",
+            "What is total income tax expense here?",
+            "Which of these three items is permanent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.taxable-income.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Remove the untaxed income.** $400,000 - $30,000 = $370,000. The interest is in book income but never on the return.\n2. **Add back the cost not yet deductible.** $370,000 + $20,000 = $390,000. The warranty reduced book income, but the return waits for payment.\n3. **Subtract the extra tax deduction.** $390,000 - $50,000 = $340,000. Only the depreciation *over* the book amount matters.\n4. **Apply the rate.** $340,000 × 25% = **$85,000**.\n\nThe slip here is to stop at $370,000 and answer $92,500. That is *total* tax expense. Current tax needs the timing items as well.",
+          "followups": [
+            "How do $85,000 and $92,500 fit together?",
+            "What journal entry records the year's tax?",
+            "What if estimated payments were $80,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.taxable-income.card-matters.v1",
+          "preset": "card-matters",
+          "text": "This is the figure that turns into a check. If the company adds the $50,000 of depreciation instead of subtracting it, taxable income is $100,000 too high, and it sets aside $25,000 more than it owes. If it leaves out the warranty add-back, it underpays by $5,000 and faces interest and penalties.\n\nThe same figure drives the balance sheet. Current tax, less the estimated payments, is the liability for taxes payable, which lenders count when they judge whether the company can cover its short-term debts.",
+          "followups": [
+            "Where do the timing differences show up?",
+            "How would a $10,000 fine change taxable income?",
+            "Can taxable income be higher than book income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-for-income-taxes.taxable-income.card-plain": 1,
+        "far-accounting-for-income-taxes.taxable-income.card-steps": 1,
+        "far-accounting-for-income-taxes.taxable-income.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-for-income-taxes.provision-entry",
+      "hash": "4001dc0b799a",
+      "answers": [
+        {
+          "id": "far-accounting-for-income-taxes.provision-entry.card-plain.v1",
+          "preset": "card-plain",
+          "text": "One entry gathers three facts: what the company owes the tax authority this year, how much more it will owe later, and how much more it will save later.\n\nIt owes $60,000 now. It has also put off $9,000 of tax to future years, which is a further cost, and built up $4,000 of future savings, which offsets part of the cost. Add the first two, take off the third, and this year's profit bears $65,000. The expense is simply the amount that makes the entry balance.",
+          "followups": [
+            "What if the DTA had gone down by $4,000?",
+            "How would estimated payments change the entry?",
+            "Why is the payable separate from the DTL?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.provision-entry.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Record what is owed now.** Current tax of $60,000 with no estimated payments: credit income tax payable $60,000.\n2. **Record the deferred changes.** The DTL grew, so credit it $9,000. The DTA grew, so debit it $4,000.\n3. **Find the expense.** Current plus deferred: $60,000 + ($9,000 - $4,000) = **$65,000**, a debit.\n4. **Check that it balances.** Debits: $65,000 + $4,000 = $69,000. Credits: $60,000 + $9,000 = $69,000.\n\nThe usual slip is adding the DTA increase instead of subtracting it, which gives $73,000. A bigger tax asset lowers the expense.",
+          "followups": [
+            "Do I use changes or ending balances here?",
+            "What if $45,000 had been paid in estimates?",
+            "What would a new valuation allowance add?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.provision-entry.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Four accounts move at once, and each tells a different reader something. The payable tells a lender what cash leaves soon. The deferred balances show tax pushed into later years and savings on the way. The expense tells investors what this year's profit really cost in tax.\n\nBook only the $60,000 and net income is $5,000 too high, while a $9,000 liability and a $4,000 asset are missing from the balance sheet. The error then feeds next year's entry, which starts from those balances.",
+          "followups": [
+            "How are the DTA and DTL shown on the balance sheet?",
+            "What if a tax rate change is enacted this year?",
+            "How is the entry different in a loss year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-for-income-taxes.provision-entry.card-plain": 1,
+        "far-accounting-for-income-taxes.provision-entry.card-steps": 1,
+        "far-accounting-for-income-taxes.provision-entry.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-for-income-taxes.total-expense-shortcut",
+      "hash": "efff6766efe7",
+      "answers": [
+        {
+          "id": "far-accounting-for-income-taxes.total-expense-shortcut.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Timing differences are like moving money between two pockets. Extra tax depreciation takes $12,500 out of this year's tax bill and puts it in the deferred pocket. The total in both pockets hasn't changed.\n\nA fine is different. The tax law refuses to count it as a cost at all, so the company pays tax on $10,000 more than its books show, and that is final. So to find the total, adjust book profit for items that never count, and ignore the ones that only wait.",
+          "followups": [
+            "Why does the shortcut fail when rates change?",
+            "What is the effective tax rate here?",
+            "Would municipal bond interest be added or subtracted?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.total-expense-shortcut.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Adjust for the permanent item only.** The fine lowered book income but is never deductible, so add it back: $300,000 + $10,000 = $310,000.\n2. **Apply the rate.** $310,000 × 25% = **$77,500**.\n3. **Prove it the long way.** Taxable income is $310,000 - $50,000 = $260,000, so current tax is $65,000. The DTL grows by $50,000 × 25% = $12,500. Together: $65,000 + $12,500 = $77,500.\n\nTwo slips to avoid: answering $65,000, which is only the current part, and using $300,000 × 25% = $75,000, which forgets the fine.",
+          "followups": [
+            "What if the rate fell to 20% for later years?",
+            "What entry records the $77,500?",
+            "How would an unpaid warranty affect the total?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.total-expense-shortcut.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The shortcut is a fast test of a long calculation. A tax provision may involve dozens of timing differences, and an error in any one of them throws off the total. If the full computation gives $90,000 and the shortcut says $77,500, something is wrong, and it can be fixed before the statements go out.\n\nIt also stops a company from taking credit it hasn't earned. Buying equipment for the deductions lowers this year's payment, but not this year's tax expense, so net income gets no lift from it.",
+          "followups": [
+            "Which items change total tax expense?",
+            "Does a valuation allowance break the shortcut?",
+            "Why buy equipment for the deduction, then?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-for-income-taxes.total-expense-shortcut.card-plain": 1,
+        "far-accounting-for-income-taxes.total-expense-shortcut.card-steps": 1,
+        "far-accounting-for-income-taxes.total-expense-shortcut.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-for-income-taxes.valuation-allowance-threshold",
+      "hash": "3404dba01372",
+      "answers": [
+        {
+          "id": "far-accounting-for-income-taxes.valuation-allowance-threshold.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A deferred tax asset is like a coupon that works only if you buy something. If the company has no taxable income later, there is nothing to deduct against, and the coupon is worthless.\n\nSo each period the company asks: will we probably get to use all of this? For any part where the honest answer is \"probably not\", it sets up an allowance that takes that part off the asset. \"More likely than not\" is a low bar, just over an even chance. The aim is the best estimate, not extreme caution.",
+          "followups": [
+            "What evidence goes into this judgment?",
+            "Does a deferred tax liability ever get an allowance?",
+            "What if the outlook improves later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.valuation-allowance-threshold.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. has a $40,000 deferred tax asset. It would need $160,000 of future taxable income to use all of it at 25%.\n\nAfter weighing the evidence, Cub concludes that $120,000 of that income is more likely than not, but the last $40,000 isn't. So $120,000 × 25% = $30,000 will probably be used, and the other $10,000 needs an allowance.\n\nCub reports the asset at $40,000 - $10,000 = **$30,000**. It doesn't write off the whole asset just because part of it is in doubt.",
+          "followups": [
+            "What entry records Cub's allowance?",
+            "What if Cub had recent cumulative losses?",
+            "Can reversing DTLs help support the asset?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.valuation-allowance-threshold.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A struggling company tends to pile up deferred tax assets, because losses create them. Without this test, its balance sheet would look better the worse it did: every loss would add an asset that it may never use.\n\nLenders would be misled most. If $500,000 of deferred tax assets will probably never be used and has no allowance, assets, equity, and net income are all $500,000 too high. Unlike inventory or equipment, that asset can't be sold to repay a loan. It is worth something only if profits come.",
+          "followups": [
+            "Which accounts does the allowance affect?",
+            "Why are cumulative losses such strong evidence?",
+            "What are the sources of future taxable income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-for-income-taxes.valuation-allowance-threshold.card-plain": 1,
+        "far-accounting-for-income-taxes.valuation-allowance-threshold.card-example": 1,
+        "far-accounting-for-income-taxes.valuation-allowance-threshold.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-for-income-taxes.valuation-allowance-evidence",
+      "hash": "2476df7a786b",
+      "answers": [
+        {
+          "id": "far-accounting-for-income-taxes.valuation-allowance-evidence.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Before counting on tax savings that need future profits, look for reasons to doubt the profits. These four are the warning signs.\n\nThe strongest is a record of recent losses, because it already happened. Anyone can check it, while a forecast of better times is only a hope. The others point the same way: more losses are expected, earlier tax benefits ran out before the company could use them, or something ahead, such as a lawsuit, could sink a good year. A business that lost money three years running has to prove that the fourth will differ.",
+          "followups": [
+            "What could outweigh recent losses?",
+            "Does negative evidence always mean a full allowance?",
+            "How often is the evidence reviewed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.valuation-allowance-evidence.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. has a $50,000 deferred tax asset. It has lost money in total over the last three years, but its managers forecast a strong recovery.\n\nThe losses are a matter of record, and the forecast isn't, so the forecast alone doesn't carry the day. Koala does have one solid source: existing deferred tax liabilities whose reversal will create enough taxable income to use $12,000 of the asset.\n\nKoala records an allowance for the rest, $50,000 - $12,000 = **$38,000**. If it later returns to steady profit, it can reduce the allowance.",
+          "followups": [
+            "What entry does Koala record for the $38,000?",
+            "Which other sources of income could Koala point to?",
+            "What if the losses came from one closed business?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.valuation-allowance-evidence.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Managers are the people judging whether their own company will recover, and they usually believe that it will. Giving more weight to facts than to forecasts stops that optimism from reaching the balance sheet.\n\nConsider a bank renewing a loan to a company with three years of losses. If the company skips the allowance on a $200,000 tax asset, equity is $200,000 too high, and the bank is really lending against a forecast. A new allowance also sends a signal of its own: management no longer expects to use all of the asset.",
+          "followups": [
+            "How does an allowance affect net income?",
+            "What counts as positive evidence?",
+            "Do NOLs that never expire still need this test?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-for-income-taxes.valuation-allowance-evidence.card-plain": 1,
+        "far-accounting-for-income-taxes.valuation-allowance-evidence.card-example": 1,
+        "far-accounting-for-income-taxes.valuation-allowance-evidence.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-for-income-taxes.valuation-allowance-entry",
+      "hash": "0d4641bbaa54",
+      "answers": [
+        {
+          "id": "far-accounting-for-income-taxes.valuation-allowance-entry.card-plain.v1",
+          "preset": "card-plain",
+          "text": "On paper, $80,000 of future tax savings are waiting. The company thinks it will probably collect only $50,000. The other $30,000 depends on profits it doesn't expect to make.\n\nSo it admits the loss now. The $80,000 stays in its own account, since the deductions still exist, and a separate allowance brings the total down to $50,000. This works like the allowance for customers who may not pay. The cost goes through income tax expense, because the company is giving up a tax benefit it had already counted.",
+          "followups": [
+            "Why not write the DTA down directly?",
+            "How is the DTA shown on the balance sheet?",
+            "What if the allowance was already $10,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.valuation-allowance-entry.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the part not expected to be used.** $80,000 - $50,000 = $30,000. That is the allowance the company needs at year-end.\n2. **Compare it with what is already there.** There is no allowance yet, so the entry is for the full **$30,000**.\n3. **Record it.** Debit income tax expense and credit the valuation allowance, a contra-asset.\n4. **Report the net amount.** $80,000 - $30,000 = $50,000.\n\nTwo slips are common: recording $50,000, which is the part that *will* be used, and forgetting step 2 in later years, when only the change in the allowance is recorded.",
+          "followups": [
+            "What if next year needs an allowance of $45,000?",
+            "Does this change current tax expense?",
+            "How does the allowance affect the effective tax rate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.valuation-allowance-entry.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The entry costs no cash, but it takes $30,000 straight out of net income. That is what makes managers slow to record it, and what readers need to know. Without it, the balance sheet promises tax savings that the company itself doubts.\n\nIt also explains a strange-looking result. A company can have a small loss before tax and a much larger one after, because it stopped believing in its own tax assets. An investor who sees that should ask what changed in the outlook for profits.",
+          "followups": [
+            "Where do public companies explain this change?",
+            "What happens if the forecast turns out wrong?",
+            "Does an NOL carryforward need the same entry?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-for-income-taxes.valuation-allowance-entry.card-plain": 1,
+        "far-accounting-for-income-taxes.valuation-allowance-entry.card-steps": 1,
+        "far-accounting-for-income-taxes.valuation-allowance-entry.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-for-income-taxes.valuation-allowance-reduction",
+      "hash": "3a8bd8dcfec7",
+      "answers": [
+        {
+          "id": "far-accounting-for-income-taxes.valuation-allowance-reduction.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Last year there was doubt about $30,000 of the company's tax savings. Business has picked up, and now it doubts only $10,000. The other $20,000 is back in play, so the asset is worth more, and this year's tax expense gets the good news.\n\nLast year's statements stay as they were. They weren't wrong: they used what was known then. A changed estimate belongs to the year in which the mind was changed.",
+          "followups": [
+            "What evidence could support a smaller allowance?",
+            "Can the allowance go all the way to zero?",
+            "Is this the same as correcting an error?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.valuation-allowance-reduction.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the allowance needed now.** The evidence supports $10,000.\n2. **Compare it with the balance.** $30,000 - $10,000 = **$20,000** has to come off.\n3. **Record the reduction.** The allowance has a credit balance, so debit it $20,000. Credit income tax expense $20,000, which raises net income.\n\nAfter the entry, the allowance is $10,000 and the net deferred tax asset is $20,000 higher.\n\nThe slip to watch for is an entry for $10,000. That is the *ending balance*, not the change. The other is crediting retained earnings, as if a prior year had been wrong.",
+          "followups": [
+            "What if the allowance needed to rise to $45,000?",
+            "What does this do to the effective tax rate?",
+            "How does the balance sheet show the DTA afterward?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.valuation-allowance-reduction.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Reducing an allowance can make a mediocre year look brilliant. The $20,000 goes into net income without a single extra sale or a dollar of cash, and it won't happen again next year. An analyst should take it out before judging how the business did.\n\nIt is also a tempting tool. A company could set the allowance too high in a bad year, when nobody cares about a bit more loss, and release it later to hit a target. That is why the decision has to rest on evidence, reviewed every period.",
+          "followups": [
+            "How is a change in the allowance disclosed?",
+            "Why aren't earlier years restated?",
+            "What are the four sources of taxable income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-for-income-taxes.valuation-allowance-reduction.card-plain": 1,
+        "far-accounting-for-income-taxes.valuation-allowance-reduction.card-steps": 1,
+        "far-accounting-for-income-taxes.valuation-allowance-reduction.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-for-income-taxes.taxable-income-sources",
+      "hash": "0b7e7dad819b",
+      "answers": [
+        {
+          "id": "far-accounting-for-income-taxes.taxable-income-sources.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A tax deduction is useful only against taxable income, so the company has to say where that income will come from. There are four places to look.\n\nSome of it is already built in: old timing differences will turn into taxable income as they unwind. Some must be earned from future business. Some may lie in the past, if the law lets the company carry a loss back and reclaim tax it paid. And some can be arranged, for example by selling an asset at a gain before a benefit expires. The more solid the source, the easier it is to defend the asset.",
+          "followups": [
+            "Which source is the most reliable?",
+            "Is carryback allowed under current federal law?",
+            "What is a tax-planning strategy?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.taxable-income-sources.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. has $120,000 of future deductions, a deferred tax asset of $30,000 at 25%. It looks for $120,000 of taxable income in the years the deductions arrive:\n\n- Depreciation differences behind its existing DTL will reverse: $70,000\n- Expected income from operations, not counting those reversals: $20,000\n- Carryback and tax planning: none\n\nThat is $90,000, enough to support $90,000 × 25% = $22,500 of the asset. Grizzly records an allowance for the remaining **$7,500**. Another $30,000 of likely operating income would have removed the need for it.",
+          "followups": [
+            "What entry records the $7,500 allowance?",
+            "Why are reversals left out of operating income?",
+            "How would recent losses affect the $20,000 estimate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.taxable-income-sources.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Listing the sources turns \"we expect to be fine\" into something an auditor can test. Reversals of existing DTLs can be scheduled from the records. Forecast profit can't, so a company that relies on it alone, after recent losses, stands on weak ground.\n\nThe list also guards against counting income twice. If the forecast of operating income already includes the reversing differences, the same dollars support the asset two times. The allowance comes out too small, and net income and assets come out too high.",
+          "followups": [
+            "What negative evidence works against these sources?",
+            "What happens if no source is available?",
+            "Does the timing of the reversals matter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-for-income-taxes.taxable-income-sources.card-plain": 1,
+        "far-accounting-for-income-taxes.taxable-income-sources.card-example": 1,
+        "far-accounting-for-income-taxes.taxable-income-sources.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-for-income-taxes.rate-change",
+      "hash": "1ae51bf663ac",
+      "answers": [
+        {
+          "id": "far-accounting-for-income-taxes.rate-change.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Until now, the books assumed that $150,000 of future income would be taxed at 25%. Now the law says that the rate will be 20%. The future bill has shrunk from $37,500 to $30,000, so $7,500 of the liability is no longer needed.\n\nThat relief is recorded the moment the law passes, all at once, as lower tax expense. The company doesn't wait until the tax is paid, because its estimate of the bill changed today.",
+          "followups": [
+            "What if the company had a DTA instead?",
+            "Does the new rate affect this year's current tax?",
+            "What if only some future years get the new rate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.rate-change.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the liability at the old rate.** $150,000 × 25% = $37,500, already on the books.\n2. **Measure it at the new rate.** $150,000 × 20% = $30,000.\n3. **Record the difference.** $37,500 - $30,000 = **$7,500**. The DTL falls, so debit it, and credit income tax expense. The shortcut is $150,000 × 5%.\n\nThe usual slips are about timing and place: waiting for the year the new rate starts, spreading the gain over the years of reversal, or restating earlier years. All of it goes to income tax expense from continuing operations in the period the law is enacted.",
+          "followups": [
+            "What if the rate rose to 30% instead?",
+            "What if half the difference reverses before the cut?",
+            "How is the effect shown in the rate reconciliation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.rate-change.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A tax cut can hurt. A company with large deferred tax assets, from losses or pension costs, say, sees them shrink at the new rate and reports a charge, while a company with large DTLs reports a gain. Two healthy businesses can move in opposite directions on the same day.\n\nNeither amount is cash, and neither will repeat. Recording it all at once in the period of enactment puts it where readers can see it and set it aside. Spread over years, it would quietly lift or lower profit long after the law changed.",
+          "followups": [
+            "Which income statement line takes the effect?",
+            "Can a company act on a proposed rate early?",
+            "How does this affect the DTA's valuation allowance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-for-income-taxes.rate-change.card-plain": 1,
+        "far-accounting-for-income-taxes.rate-change.card-steps": 1,
+        "far-accounting-for-income-taxes.rate-change.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-for-income-taxes.scheduled-reversals",
+      "hash": "a30dc06f72fd",
+      "answers": [
+        {
+          "id": "far-accounting-for-income-taxes.scheduled-reversals.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Tax on this $60,000 will come due in two installments, and the law has already set a different price for each. Year 2's slice will be taxed at 20% and Year 3's at 25%.\n\nSo price each slice at its own year's rate and add the two. It is like booking two nights at a hotel where Friday and Saturday have different rates: you don't multiply two nights by one price. Year 1's own rate plays no part, because none of this $60,000 will be taxed in Year 1.",
+          "followups": [
+            "When can I use a single rate for everything?",
+            "What if Congress changes the Year 3 rate later?",
+            "What is the DTL at the end of Year 2?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.scheduled-reversals.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Split the difference by year.** $20,000 reverses in Year 2 and $40,000 in Year 3, for a total of $60,000.\n2. **Tax the Year 2 slice.** $20,000 × 20% = $4,000.\n3. **Tax the Year 3 slice.** $40,000 × 25% = $10,000.\n4. **Add them.** $4,000 + $10,000 = **$14,000**, the DTL at the end of Year 1.\n\nTwo slips give wrong totals: using 25% for everything ($15,000) or 20% for everything ($12,000). A simple average of the two rates is wrong too, at $13,500, because twice as much reverses in Year 3.",
+          "followups": [
+            "What if all $60,000 reversed in Year 3?",
+            "What is Year 1's deferred tax expense?",
+            "Does the same method work for a DTA?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.scheduled-reversals.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Using one rate for the whole balance builds a surprise into later years. Record $12,000 here and the liability is $2,000 short. When the Year 3 slice is taxed at 25%, the missing $2,000 hits that year's expense, although nothing new happened: the law was known all along.\n\nIt matters most when Congress phases in a rate over several years. A company with equipment reversing over ten years could be wrong by a large sum, and an investor would see a DTL that doesn't match the tax the company already knows it will pay.",
+          "followups": [
+            "Which rate applies to Year 1's current tax?",
+            "Where do later rate changes get recorded?",
+            "Are the future tax payments discounted?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-for-income-taxes.scheduled-reversals.card-plain": 1,
+        "far-accounting-for-income-taxes.scheduled-reversals.card-steps": 1,
+        "far-accounting-for-income-taxes.scheduled-reversals.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-for-income-taxes.nol-rules",
+      "hash": "0d3a7c57ee3d",
+      "answers": [
+        {
+          "id": "far-accounting-for-income-taxes.nol-rules.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When a company's tax deductions exceed its income, the leftover loss isn't wasted. It can be saved and used to shrink taxable income in better years.\n\nThe rules set how. The company can't reach back to earlier profitable years and ask for a refund, except in a few cases such as farming. It can carry the loss forward for as long as it needs. But in any one year the loss can shelter only 80% of taxable income, so at least 20% is still taxed, however large the old losses are.",
+          "followups": [
+            "How is the deferred tax asset for an NOL measured?",
+            "Did older losses follow different rules?",
+            "Can an NOL carryforward need a valuation allowance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.nol-rules.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. has a $200,000 NOL in Year 1, after several profitable years. It gets no refund for those years.\n\n- **Year 2:** taxable income before the deduction is $150,000. The limit is $150,000 × 80% = $120,000, so Bear is taxed on $30,000 and carries $80,000 forward.\n- **Year 3:** taxable income before the deduction is $60,000. The limit is $48,000, so Bear is taxed on $12,000 and carries $32,000 forward.\n\nIn both years Bear had more loss available than it could use. The last **$32,000** never expires.",
+          "followups": [
+            "What tax does Bear pay in Year 2 at 25%?",
+            "What DTA is left after Year 3?",
+            "What if Year 2 income had been $300,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.nol-rules.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company coming out of a bad year may assume that its losses will keep it tax-free for a while. They won't. With $1,000,000 of taxable income it can deduct at most $800,000, so it owes tax on $200,000, and a cash budget that shows zero will come up short.\n\nThe ban on carrybacks bites earlier. In the loss year itself, when cash is tightest, no refund arrives. The benefit is only a deferred tax asset, worth something if profits return, so a lender shouldn't treat it like money in the bank.",
+          "followups": [
+            "What entry is made in the loss year?",
+            "Is the 80% taken of income or of the loss?",
+            "How does a tax credit carryforward differ?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-for-income-taxes.nol-rules.card-plain": 1,
+        "far-accounting-for-income-taxes.nol-rules.card-example": 1,
+        "far-accounting-for-income-taxes.nol-rules.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-for-income-taxes.nol-loss-year-entry",
+      "hash": "0a4d89b370ea",
+      "answers": [
+        {
+          "id": "far-accounting-for-income-taxes.nol-loss-year-entry.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A loss this year means lower taxes in some future year. That tax saving, 25 cents for each dollar of loss, is worth $25,000, and the company expects to use all of it.\n\nAccounting counts the saving in the year that produced it. So the bad year is charged with the $100,000 loss and credited with the $25,000 it will save, and the owners are really $75,000 worse off. When the loss is used later, the asset is simply used up. Nothing new is earned then.",
+          "followups": [
+            "What if the company doubts it will use the loss?",
+            "What entry is made when the NOL is used?",
+            "Is there any current tax this year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.nol-loss-year-entry.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Current tax.** Taxable income is negative, so nothing is owed, and the loss can't be carried back for a refund. Current tax is $0.\n2. **Deferred tax asset.** The $100,000 will reduce future taxable income: $100,000 × 25% = **$25,000**.\n3. **Valuation allowance.** The company expects to use the whole loss, so none is needed.\n4. **Net loss.** $100,000 - $25,000 = **$75,000**.\n\nThe usual slip is to report the full $100,000 as the net loss and wait to record the benefit until a profitable year. The other is to set the asset at $100,000: the loss is a deduction, so it is worth only the tax it saves.",
+          "followups": [
+            "What if only $60,000 of the loss will be used?",
+            "How does the 80% limit affect this asset?",
+            "What if the enacted rate changes next year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.nol-loss-year-entry.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Leave out the benefit and the loss year looks $25,000 worse than it was. Then, when the company recovers and pays less tax, that later year looks $25,000 better. An investor would see a sharper recovery than really took place.\n\nThe entry also makes a claim that readers should test: management is saying that profits will return. If they are unlikely, the $25,000 should be offset by an allowance and the net loss reported at the full $100,000. So the size of the benefit tells you how confident management is.",
+          "followups": [
+            "What evidence would argue against recording the benefit?",
+            "Where does the DTA appear on the balance sheet?",
+            "What future income could use up the loss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-for-income-taxes.nol-loss-year-entry.card-plain": 1,
+        "far-accounting-for-income-taxes.nol-loss-year-entry.card-steps": 1,
+        "far-accounting-for-income-taxes.nol-loss-year-entry.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-for-income-taxes.nol-computation",
+      "hash": "e4b73660f372",
+      "answers": [
+        {
+          "id": "far-accounting-for-income-taxes.nol-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company has $90,000 of old losses and $100,000 of new income. It would like to use all $90,000 and be taxed on $10,000, but the law says old losses may cover only 80% of a year's income.\n\nSo $80,000 is used and $20,000 is taxed. The unused $10,000 of loss isn't gone. It waits for another year, and because it will save 25 cents of tax per dollar, it stays on the balance sheet as a $2,500 asset.",
+          "followups": [
+            "What if the NOL had been only $60,000?",
+            "What is the company's current tax this year?",
+            "Does the remaining $10,000 ever expire?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.nol-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the limit.** $100,000 × 80% = $80,000.\n2. **Take the smaller amount.** The NOL is $90,000, but only $80,000 may be deducted.\n3. **Taxable income.** $100,000 - $80,000 = **$20,000**.\n4. **What carries forward.** $90,000 - $80,000 = $10,000.\n5. **Remaining DTA.** $10,000 × 25% = **$2,500**.\n\nThe slip to avoid is taking 80% of the *loss* ($72,000). The limit is 80% of *taxable income before the deduction*. As a check, current tax of $5,000 plus the $20,000 of DTA used is $25,000, or 25% of $100,000.",
+          "followups": [
+            "What entry records the DTA that was used?",
+            "What if taxable income were $200,000 instead?",
+            "What if the rate drops before the $10,000 is used?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.nol-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Ignore the limit and the company thinks it owes $2,500 of tax ($10,000 × 25%), when it owes $5,000. The return underpays, and interest and penalties may follow.\n\nThe books go wrong with it. Taxes payable is $2,500 too low, and the last $2,500 of the deferred tax asset is removed although the company can still use it. Total tax expense is $25,000 either way, so net income gives no warning. Only the balance sheet, and later the tax authority, would reveal the mistake.",
+          "followups": [
+            "Why is total tax expense the same either way?",
+            "How was the DTA set up in the loss year?",
+            "Did losses before 2018 follow other rules?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-for-income-taxes.nol-computation.card-plain": 1,
+        "far-accounting-for-income-taxes.nol-computation.card-steps": 1,
+        "far-accounting-for-income-taxes.nol-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-for-income-taxes.credit-vs-nol-carryforward",
+      "hash": "b0c743a3f960",
+      "answers": [
+        {
+          "id": "far-accounting-for-income-taxes.credit-vs-nol-carryforward.card-plain.v1",
+          "preset": "card-plain",
+          "text": "One is a discount on the amount being taxed. The other is money off the tax bill itself.\n\nA $16,000 loss carryforward means that $16,000 of future income escapes tax. At 25%, that saves $4,000. A $16,000 credit works like a gift card at the register: after the tax has been computed, $16,000 comes straight off. Both sit on the balance sheet as future savings, so each is recorded at what it will really save.",
+          "followups": [
+            "Why might a company be unable to use a credit?",
+            "What entry records a credit carryforward?",
+            "What if the tax rate changes later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.credit-vs-nol-carryforward.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **NOL carryforward.** It lowers taxable income, so its value is the tax on that income: $16,000 × 25% = **$4,000**.\n2. **Credit carryforward.** It lowers the tax itself, so its value is its own amount: **$16,000**.\n3. **Test both on a real year.** With $100,000 of taxable income, tax is $25,000. Using the NOL, tax is $84,000 × 25% = $21,000, a saving of $4,000. Using the credit, tax is $25,000 - $16,000 = $9,000, a saving of $16,000.\n\nThe slip is multiplying the credit by the rate out of habit. That would record $4,000 for an asset worth four times as much.",
+          "followups": [
+            "What if part of the credit won't be used?",
+            "Is a credit used this year also deferred?",
+            "Would the 80% limit matter in step 3?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.credit-vs-nol-carryforward.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Companies that do a lot of research can build up large credit carryforwards. If one applied a 25% tax rate to a $2,000,000 credit, it would report an asset of $500,000, leaving out $1,500,000 and overstating tax expense by the same amount.\n\nThe difference also shows up when rates change. A rate cut shrinks the asset for a loss carryforward but leaves the credit's value alone. A buyer valuing the company's tax benefits needs to know which kind it is getting.",
+          "followups": [
+            "How is a valuation allowance applied to a credit?",
+            "Where does the effect of a rate cut go?",
+            "Can a loss be carried back instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-for-income-taxes.credit-vs-nol-carryforward.card-plain": 1,
+        "far-accounting-for-income-taxes.credit-vs-nol-carryforward.card-steps": 1,
+        "far-accounting-for-income-taxes.credit-vs-nol-carryforward.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-for-income-taxes.uncertain-position-steps",
+      "hash": "cfa3cda34ce4",
+      "answers": [
+        {
+          "id": "far-accounting-for-income-taxes.uncertain-position-steps.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A company took a tax break that the tax authority might challenge. How much of it can the company count as its own?\n\nFirst comes a yes-or-no question: judged on the law alone, would we probably win? If not, it counts nothing. If so, it asks a second question: when the argument is settled, how much will we probably get to keep? Companies often settle for less than they claimed, so the answer may be smaller than the amount on the return. Whatever isn't counted is treated as money that may have to be paid back.",
+          "followups": [
+            "What happens if the first step fails?",
+            "How does the cumulative probability work?",
+            "Can the company assume that it won't be examined?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.uncertain-position-steps.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. claims a deduction that saves $40,000 of tax. Its advisers think that the position is 70% likely to be sustained on its merits, so it passes the first step.\n\nFor the second step, Polar estimates how a settlement might come out:\n\n| Benefit kept | Probability | Cumulative |\n|--:|--:|--:|\n| $40,000 | 40% | 40% |\n| $28,000 | 35% | 75% |\n| $10,000 | 25% | 100% |\n\nThe largest amount past 50% is **$28,000**, so Polar recognizes that. The other $12,000 becomes a liability. The 70% from the first step plays no part in the second.",
+          "followups": [
+            "What journal entry does Polar make?",
+            "What if step one had been only 45% likely?",
+            "What happens when Polar settles the matter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.uncertain-position-steps.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An aggressive tax return produces an immediate cash saving. Without these steps it would produce an immediate profit as well, and the more a company stretched the law, the better its net income would look, until the examination.\n\nWith them, the doubtful part shows up as a liability from the start. An investor can see that a low tax payment rests partly on a claim that may fail. When a settlement comes, much of its cost has already been charged to the year the claim was made.",
+          "followups": [
+            "Where are interest and penalties recorded?",
+            "When can the unrecognized part be recognized later?",
+            "What if new information arrives after year-end?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-for-income-taxes.uncertain-position-steps.card-plain": 1,
+        "far-accounting-for-income-taxes.uncertain-position-steps.card-example": 1,
+        "far-accounting-for-income-taxes.uncertain-position-steps.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-for-income-taxes.position-that-fails-recognition",
+      "hash": "a8a2e858b981",
+      "answers": [
+        {
+          "id": "far-accounting-for-income-taxes.position-that-fails-recognition.card-plain.v1",
+          "preset": "card-plain",
+          "text": "That $21,000 is already in the company's bank account: it paid that much less tax. But on the law alone, it thinks it would probably lose if anyone looked. So the money isn't really its own yet, and the books treat it as something that may have to be paid back.\n\nThe company can't count on slipping through unnoticed. The rule tells it to picture an examiner who will look at this very deduction and knows everything the company knows. A small chance of being caught doesn't make a weak claim stronger.",
+          "followups": [
+            "Can the benefit be recognized in a later year?",
+            "What entry sets up the liability?",
+            "What if the position passes the first step?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.position-that-fails-recognition.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. deducts a cost that saves $8,000 of tax. Its advisers put the chance of the deduction standing up at 40%, which isn't more likely than not. So Koala recognizes none of the benefit:\n\n```journal\nDr. Income tax expense[x] 8,000\nCr. Liability for unrecognized tax benefits[l] 8,000\n```\n\nA 40% chance does **not** mean recognizing 40% of the benefit, or $3,200. The first step is pass or fail, and Koala never reaches the step that weighs amounts. It doesn't matter, either, that returns like Koala's are seldom examined.",
+          "followups": [
+            "What would change if the chance were 60%?",
+            "What happens when the statute of limitations expires?",
+            "Does Koala also accrue interest?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.position-that-fails-recognition.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If a company recorded this benefit anyway, net income would be $21,000 higher because of a claim that it doesn't believe in itself. The liability would be missing too, so a buyer of the company could inherit a tax bill that nobody mentioned.\n\nAssuming a full examination closes off the easiest excuse. Otherwise two companies with the same weak deduction could report different profits simply because one felt luckier about being audited, and readers would have no way of knowing.",
+          "followups": [
+            "How is the liability removed later?",
+            "What does \"technical merits\" mean here?",
+            "What happens if a court rules on a similar case?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-for-income-taxes.position-that-fails-recognition.card-plain": 1,
+        "far-accounting-for-income-taxes.position-that-fails-recognition.card-example": 1,
+        "far-accounting-for-income-taxes.position-that-fails-recognition.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-for-income-taxes.uncertain-position-measurement",
+      "hash": "43b0e5fafa4a",
+      "answers": [
+        {
+          "id": "far-accounting-for-income-taxes.uncertain-position-measurement.card-plain.v1",
+          "preset": "card-plain",
+          "text": "In a dispute like this, a company may win something but not everything. So it asks: what is the most we can say we will *probably* keep?\n\nStart at the top. There is only a 25% chance of keeping the full $50,000. The chance of keeping at least $40,000 is 45%, still less than even. The chance of keeping at least $30,000 is 80%. So $30,000 is the biggest amount the company can count on with better-than-even odds, and it treats the last $20,000 as money that may go back.",
+          "followups": [
+            "Why add probabilities from the largest benefit down?",
+            "What if the full $50,000 had a 55% probability?",
+            "What entry records the $20,000 liability?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.uncertain-position-measurement.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start with the largest benefit.** $50,000 has a 25% chance, which isn't more than 50%.\n2. **Add the next one.** 25% + 20% = 45% chance of at least $40,000. Still short.\n3. **Add the next.** 45% + 35% = 80% chance of at least $30,000. This is the first to pass 50%, so recognize **$30,000**.\n4. **Record the rest.** $50,000 - $30,000 = **$20,000** is a liability.\n\nDon't use a weighted average. It gives $12,500 + $8,000 + $10,500 + $2,000 = $33,000, an amount that isn't even one of the possible outcomes. And don't add from the bottom up, which measures the chance of keeping *at most* that amount.",
+          "followups": [
+            "What if the cumulative total were exactly 50%?",
+            "Why is there a recognition step before this one?",
+            "When is this measurement updated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.uncertain-position-measurement.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Pick $50,000 because \"we passed the first step\" and tax expense is $20,000 too low and a $20,000 liability is missing. If the company then settles at $30,000, as it half expected, the whole shortfall hits the year of the settlement and surprises investors.\n\nThe method also takes some of the choice away from management. It can't take the best case or a comfortable middle figure: the probabilities pick the number, and an auditor can ask where each came from.",
+          "followups": [
+            "What makes the company change its estimate later?",
+            "What if new information arrives after year-end?",
+            "Does the company accrue interest on the $20,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-for-income-taxes.uncertain-position-measurement.card-plain": 1,
+        "far-accounting-for-income-taxes.uncertain-position-measurement.card-steps": 1,
+        "far-accounting-for-income-taxes.uncertain-position-measurement.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-for-income-taxes.uncertain-position-entry",
+      "hash": "b7d74a92df6b",
+      "answers": [
+        {
+          "id": "far-accounting-for-income-taxes.uncertain-position-entry.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The tax return says the company saved $21,000. The books are more cautious: only $15,000 of that is likely to survive a challenge. The $6,000 gap is money the company has in hand but may have to give back.\n\nSo the books say \"we may owe this\" until the question is settled. Tax expense goes up by $6,000 and a liability goes up with it. If the full claim holds in the end, the liability is removed and that later year gets the benefit.",
+          "followups": [
+            "How was the $15,000 worked out?",
+            "Why isn't the $15,000 in the entry?",
+            "What if the position had failed recognition?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.uncertain-position-entry.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **What the return claimed.** The full $21,000 has already lowered current tax, so income taxes payable and tax expense both reflect it.\n2. **What the books may keep.** The largest amount over 50% likely is $15,000.\n3. **The gap.** $21,000 - $15,000 = **$6,000**, the part not recognized.\n4. **The entry.** Debit income tax expense $6,000 to take back that part of the saving, and credit the liability for unrecognized tax benefits.\n\nThe slip is recording $15,000. No entry is needed for the part that is kept, because it is already in the books through the lower current tax.",
+          "followups": [
+            "Would the entry differ if recognition had failed?",
+            "What entry removes the liability if the statute expires?",
+            "Does this entry change the tax return?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.uncertain-position-entry.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without the entry, net income includes $6,000 that the company itself expects to lose if the tax authority looks. The balance sheet would show no trace of the dispute, and a lender would find out only when the assessment arrived.\n\nWith it, the statements and the return can honestly differ. The company may claim what it believes it is entitled to, and still tell investors that part of the claim is shaky. The expense lands in the year the position was taken, not the year someone objected.",
+          "followups": [
+            "When is this liability reassessed?",
+            "Where do interest and penalties on it go?",
+            "What if a court ruling strengthens the position?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-for-income-taxes.uncertain-position-entry.card-plain": 1,
+        "far-accounting-for-income-taxes.uncertain-position-entry.card-steps": 1,
+        "far-accounting-for-income-taxes.uncertain-position-entry.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-for-income-taxes.uncertain-position-interest",
+      "hash": "2a97a5c4fb9f",
+      "answers": [
+        {
+          "id": "far-accounting-for-income-taxes.uncertain-position-interest.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If the company may have underpaid its tax, it may also owe interest for the delay and perhaps a penalty. Those costs build up while the question is open, so the company records them as they build, not when a bill arrives.\n\nWhere they go is up to the company. Some see them as part of the cost of taxes. Others see interest as interest, whoever it is owed to. GAAP accepts either view, but the company has to choose one and stay with it.",
+          "followups": [
+            "What happens to the interest if the position is upheld?",
+            "How is the unrecognized benefit itself measured?",
+            "Can the company switch its policy later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.uncertain-position-interest.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries has a $30,000 liability for unrecognized tax benefits, and interest on it at 8% for the year is $2,400. Its policy is to report such interest in income tax expense:\n\n```journal\nDr. Income tax expense[x] 2,400\nCr. Accrued interest payable[l] 2,400\n```\n\nIf its policy were interest expense, the debit would go there instead. Pretax income would be $2,400 lower and income tax expense $2,400 lower, so net income would be the same. What isn't allowed is using one line this year and the other next year because it looks better.",
+          "followups": [
+            "How would the policy change Panda's effective tax rate?",
+            "Where would penalties go under this policy?",
+            "What if Panda wins and owes no interest?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.uncertain-position-interest.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The choice changes ratios without changing profit. Put the cost in interest expense, and pretax income is lower and interest coverage looks weaker. Put it in income tax expense, and the effective tax rate looks higher. Two identical companies can seem to differ on both measures.\n\nThat is why the policy must stay the same from year to year, and why a reader comparing companies should look it up. Leaving the cost out altogether is worse: several years of interest would then arrive in one year, along with the assessment.",
+          "followups": [
+            "What is a liability for unrecognized tax benefits?",
+            "When is the accrued interest reversed?",
+            "Do these costs change the measurement step?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-for-income-taxes.uncertain-position-interest.card-plain": 1,
+        "far-accounting-for-income-taxes.uncertain-position-interest.card-example": 1,
+        "far-accounting-for-income-taxes.uncertain-position-interest.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-for-income-taxes.uncertain-position-later",
+      "hash": "9abac27f1909",
+      "answers": [
+        {
+          "id": "far-accounting-for-income-taxes.uncertain-position-later.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A benefit left out of the books isn't lost for good. It is on hold until something settles the doubt.\n\nThree things can do that. The company's case gets stronger, for example when a court sides with another taxpayer. The company and the tax authority reach an end to the argument. Or time runs out, and the authority may no longer challenge the return. When one happens, the company takes the benefit in that period. The earlier years stand, because on what was known then, the doubt was real.",
+          "followups": [
+            "Can a recognized benefit also be taken back?",
+            "What entry records the later benefit?",
+            "What happens to interest that was accrued?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.uncertain-position-later.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. claimed a $9,000 benefit on its Year 1 return, couldn't meet the recognition threshold, and recorded a $9,000 liability. In Year 3 a court rules for another company in a similar case, and Grizzly concludes that its full benefit now qualifies:\n\n```journal\nDr. Liability for unrecognized tax benefits[l] 9,000\nCr. Income tax expense[x] 9,000\n```\n\nThe credit goes in Year 3, and Year 1 isn't restated. If the ruling had come in February of Year 4, before the Year 3 statements were issued, the benefit would have waited for Year 4.",
+          "followups": [
+            "What if only part of the benefit now qualifies?",
+            "What if the statute of limitations expired instead?",
+            "Why doesn't a February ruling change the Year 3 statements?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.uncertain-position-later.card-matters.v1",
+          "preset": "card-matters",
+          "text": "These releases can lift net income in a year when nothing happened in the business. A statute of limitations simply runs out, and tax expense drops. An investor who sees an unusually low tax rate should ask whether an old uncertain position has just expired.\n\nTiming is where companies go wrong. Recognize the benefit a year early and that year's profit rests on a hope. Restate an old year instead, and readers are told that its statements contained an error, when the company had made a fair estimate with what it knew.",
+          "followups": [
+            "What if a position weakens instead?",
+            "What does \"effectively settled\" mean?",
+            "How is this shown in the rate reconciliation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-for-income-taxes.uncertain-position-later.card-plain": 1,
+        "far-accounting-for-income-taxes.uncertain-position-later.card-example": 1,
+        "far-accounting-for-income-taxes.uncertain-position-later.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-for-income-taxes.deferred-tax-classification",
+      "hash": "6d4936ca83fe",
+      "answers": [
+        {
+          "id": "far-accounting-for-income-taxes.deferred-tax-classification.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Deferred taxes always sit in the long-term part of the balance sheet, even if some will unwind next month. It is a flat rule that saves companies from sorting each difference by year.\n\nNetting follows who can really collect from whom. A tax saving in one country reduces the tax owed in that same country, so the two are combined into one number. It can't pay another country's tax bill, or the bill of a related company that files its own return, so those stay apart. The balance sheet may show both an asset and a liability.",
+          "followups": [
+            "What is a tax-paying component?",
+            "Is the valuation allowance taken off before netting?",
+            "Where do income taxes payable go?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.deferred-tax-classification.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. files one return in the United States and another in Canada. At year-end it has:\n\n- U.S.: a $30,000 DTL and a $12,000 DTA\n- Canada: an $8,000 DTA\n\nThe two U.S. amounts are netted: $30,000 - $12,000 = **$18,000 noncurrent DTL**. The Canadian amount stands alone: **$8,000 noncurrent DTA**.\n\nKodiak doesn't net all three into one $10,000 liability, because Canadian tax savings can't be used against U.S. tax. All of this is noncurrent, even if some of the U.S. differences reverse next year.",
+          "followups": [
+            "What if the Canadian asset needed a $3,000 allowance?",
+            "What if Kodiak also owed current U.S. tax?",
+            "Does netting change total equity?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.deferred-tax-classification.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Netting across borders would suggest that savings in one country can cover a bill in another. A company with a $500,000 U.S. liability and a $400,000 asset abroad would show a harmless $100,000, when it will owe the full $500,000 in the United States and may wait years to use the rest.\n\nPutting deferred taxes in current items does a different kind of harm. A deferred tax asset can't pay suppliers, so counting it as current would make working capital and the current ratio look stronger to a lender than they are.",
+          "followups": [
+            "Which tax balances are current?",
+            "Can a parent and its subsidiary net their balances?",
+            "What does a DTA say about future income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-for-income-taxes.deferred-tax-classification.card-plain": 1,
+        "far-accounting-for-income-taxes.deferred-tax-classification.card-example": 1,
+        "far-accounting-for-income-taxes.deferred-tax-classification.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-for-income-taxes.netting-deferred-taxes",
+      "hash": "9a68ff1fbcc0",
+      "answers": [
+        {
+          "id": "far-accounting-for-income-taxes.netting-deferred-taxes.card-plain.v1",
+          "preset": "card-plain",
+          "text": "In this one place the company will owe $50,000 of extra tax and will save some tax too. Savings in the same place come off the same bill, so the balance sheet shows one figure.\n\nBut how much will it save? On paper, $30,000. The company doubts $10,000 of that, so only $20,000 really counts. Take that from the $50,000 and what is left is a $30,000 liability. It goes with the long-term items, because deferred taxes always do.",
+          "followups": [
+            "What if the allowance were $25,000?",
+            "What if the DTA were in a different country?",
+            "How was the $10,000 allowance recorded?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.netting-deferred-taxes.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Take the allowance off the asset.** Part of the DTA probably won't be used: $30,000 - $10,000 = $20,000.\n2. **Net the asset against the liability.** They belong to one jurisdiction, so they become one amount: $50,000 - $20,000 = **$30,000**.\n3. **Name and place it.** The liability is larger, so it is a deferred tax liability, and it is noncurrent.\n\nThere are two ways to slip. Netting the whole DTA gives $20,000, which counts savings the company doesn't expect. Subtracting the allowance from the liability as well gives $10,000, which treats a doubt about savings as if it lowered the tax owed.",
+          "followups": [
+            "What if the DTA were larger than the DTL?",
+            "What if the allowance is later reduced?",
+            "How is income taxes payable reported beside this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.netting-deferred-taxes.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Skip the allowance and the company reports a $20,000 liability instead of $30,000. Net income in the year the doubt arose is $10,000 too high, and lenders see a smaller debt than the company really expects to pay.\n\nNetting has a purpose of its own. Showing a $50,000 liability and a $20,000 asset separately would inflate both sides of the balance sheet with amounts that belong to one tax return, and ratios such as debt-to-assets would look worse for no real reason.",
+          "followups": [
+            "Which balances may not be netted together?",
+            "Why are deferred taxes never current?",
+            "What decides the size of the allowance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-for-income-taxes.netting-deferred-taxes.card-plain": 1,
+        "far-accounting-for-income-taxes.netting-deferred-taxes.card-steps": 1,
+        "far-accounting-for-income-taxes.netting-deferred-taxes.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-for-income-taxes.undistributed-earnings",
+      "hash": "47c09ee51cca",
+      "answers": [
+        {
+          "id": "far-accounting-for-income-taxes.undistributed-earnings.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Polar owns 30% of another company, so its books claim 30% of that company's profit as soon as it is earned. The tax return sees only the cash that arrives as dividends.\n\nThe investee kept $60,000 of its profit. Polar's 30% of that, $18,000, is already in Polar's book income, but no tax has been charged on it. Some day Polar should receive it, as a dividend or in the price when it sells the shares, and tax will follow. The $4,500 is that waiting tax.",
+          "followups": [
+            "What if a dividends-received deduction applied?",
+            "What happens when the earnings are paid out later?",
+            "Can Polar claim it will never receive the earnings?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.undistributed-earnings.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Book income from the investee.** $100,000 × 30% = $30,000.\n2. **Taxable income from the investee.** Only dividends count: $40,000 × 30% = $12,000.\n3. **The difference.** $30,000 - $12,000 = $18,000, which will be taxed later.\n4. **Apply the rate.** $18,000 × 25% = **$4,500**, a DTL.\n\nThe usual slips are forgetting the 30%, which taxes the whole $60,000 and gives $15,000, and ignoring the dividends, which gives $30,000 × 25% = $7,500. The dividends were already taxed this year, so they leave nothing to defer.",
+          "followups": [
+            "How much current tax do the dividends cause?",
+            "What if Polar owned 40% instead?",
+            "What if only 35% of dividends were taxable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.undistributed-earnings.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Equity method income can look better than cash. Polar reports $30,000 of income and receives $12,000. Without the DTL it would also report the undistributed $18,000 as if it were tax-free, with net income $4,500 too high.\n\nCompanies sometimes argue that the earnings will stay invested forever, so no tax will ever come due. That exception covers only certain foreign subsidiaries and foreign corporate joint ventures. An ordinary 30% investor doesn't control the dividend decision, so it can't promise that the money will never come.",
+          "followups": [
+            "How does the indefinite reversal exception work?",
+            "What reverses this temporary difference?",
+            "Is this DTL netted with Polar's other deferred taxes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-for-income-taxes.undistributed-earnings.card-plain": 1,
+        "far-accounting-for-income-taxes.undistributed-earnings.card-steps": 1,
+        "far-accounting-for-income-taxes.undistributed-earnings.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-for-income-taxes.rate-reconciliation",
+      "hash": "4aa607e362ee",
+      "answers": [
+        {
+          "id": "far-accounting-for-income-taxes.rate-reconciliation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The law says 21%, but a company's income statement may show 16% or 27%. This table explains the distance between the two, one cause at a time: state taxes push the rate up, tax credits pull it down, and so on.\n\nCompanies whose securities trade publicly, and others classed as public business entities, must show the table in dollars and percentages. Anything large enough gets its own line, so it can't hide inside \"other\". Private companies can explain the big causes in a sentence or two.",
+          "followups": [
+            "What are the eight required categories?",
+            "What must every entity disclose about income taxes?",
+            "Do temporary differences appear in the reconciliation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.rate-reconciliation.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries, a public business entity, has pretax income of $2,000,000. Tax at the 21% statutory rate is $420,000, so the threshold is 5% × $420,000 = **$21,000**.\n\n- A research credit saved $30,000. That is over $21,000, so it gets its own line: a $30,000 reduction, or 1.5% of pretax income.\n- Another item, outside all of the required categories, cost $9,000. That is under the threshold, so it goes into other adjustments.\n\nIf Panda weren't a public business entity, it could skip the table and say in words that research credits lowered its rate.",
+          "followups": [
+            "Why is the threshold based on statutory tax?",
+            "What is Panda's effective tax rate here?",
+            "Where would municipal bond interest appear?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-for-income-taxes.rate-reconciliation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A low tax rate can come from something that lasts, such as earnings in a low-tax country, or something that happens once, such as releasing a valuation allowance. The income statement shows only the total, so an investor who sees 14% can't tell which.\n\nThe table lets them. If 6 points of the gap come from a one-time release, next year's rate should be nearer 20%, and a profit forecast built on 14% would be too high. The 5% line stops a company from burying that item in a vague \"other\" row.",
+          "followups": [
+            "Which items reduce the rate year after year?",
+            "Did the new rules remove any older disclosures?",
+            "How are income taxes paid broken down?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-for-income-taxes.rate-reconciliation.card-plain": 1,
+        "far-accounting-for-income-taxes.rate-reconciliation.card-example": 1,
+        "far-accounting-for-income-taxes.rate-reconciliation.card-matters": 1
+      }
+    }
+  ]
+}

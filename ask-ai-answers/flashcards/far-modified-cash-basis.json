@@ -1,0 +1,757 @@
+{
+  "chapter": "far-modified-cash-basis",
+  "cards": [
+    {
+      "question": "far-modified-cash-basis.special-purpose-titles",
+      "hash": "91eac4ed0328",
+      "answers": [
+        {
+          "id": "far-modified-cash-basis.special-purpose-titles.card-plain.v1",
+          "preset": "card-plain",
+          "text": "\"Balance sheet\" works almost like a brand name. When people see it, they assume that the statement was made by the GAAP recipe: what customers owe is there, what the company owes is there, and so on.\n\nModified cash basis statements leave some of those ingredients out on purpose. There is nothing wrong with that, as long as the label says so. A longer title with the basis in it warns readers before they get to the first number that they should check the notes to see what is included.",
+          "followups": [
+            "What does an income statement equivalent get called?",
+            "What do the notes have to explain?",
+            "Which other frameworks follow this rule?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-modified-cash-basis.special-purpose-titles.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co., a landscaping business, keeps its books on the modified cash basis. At year-end customers owe it $60,000, but its framework does not record receivables, so the $60,000 is nowhere on the statement.\n\n- **Titled \"Balance Sheet\":** a banker would expect receivables under GAAP, see none, and conclude that no one owes Cub anything.\n- **Titled \"Statement of Assets, Liabilities, and Equity (Modified Cash Basis)\":** the banker knows that something may be missing, reads the note on the basis of accounting, and asks about customer balances.\n\nThe numbers are the same. Only the title changes what the banker believes.",
+          "followups": [
+            "What would the income tax basis title be?",
+            "Must the notes give the $60,000 amount?",
+            "What if Cub chose to record receivables?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-modified-cash-basis.special-purpose-titles.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A lender comparing two borrowers puts their statements side by side. If one uses the modified cash basis under a plain \"balance sheet\" heading, its unpaid bills may be missing without a hint. Say it owes suppliers $45,000. The lender would read that as no debt to suppliers and could pick the weaker borrower.\n\nThe owner can be fooled too, by comparing the business with a competitor that reports under GAAP. The label costs nothing, and it is the first protection a reader has against reading the statement by the wrong rules.",
+          "followups": [
+            "Why would a business avoid full GAAP?",
+            "What titles does the pure cash basis use?",
+            "How should differences from GAAP be described?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-modified-cash-basis.special-purpose-titles.card-plain": 1,
+        "far-modified-cash-basis.special-purpose-titles.card-example": 1,
+        "far-modified-cash-basis.special-purpose-titles.card-matters": 1
+      }
+    },
+    {
+      "question": "far-modified-cash-basis.cash-basis-titles",
+      "hash": "a29c8bd58bf9",
+      "answers": [
+        {
+          "id": "far-modified-cash-basis.cash-basis-titles.card-plain.v1",
+          "preset": "card-plain",
+          "text": "These titles say exactly what the reader is getting, and no more. The second lists the cash that came in and the cash that went out. It avoids the word \"income,\" because it does not try to measure whether the business did well.\n\nThe first is just as careful. The assets and liabilities it shows are only those that came from cash changing hands. If a customer owes money or a bill is waiting on the desk, no cash has moved yet, so it is not there. The long title says so.",
+          "followups": [
+            "What assets appear under the pure cash basis?",
+            "How do modified cash basis titles differ?",
+            "Is a statement of cash flows needed as well?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-modified-cash-basis.cash-basis-titles.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co., a small tutoring business, uses the pure cash basis. It starts the year with $5,000 of cash, collects $70,000 from families, and pays out $52,000.\n\n- **Statement of Cash Receipts and Disbursements:** receipts of $70,000, disbursements of $52,000, and an excess of $18,000.\n- **Statement of Assets and Liabilities Arising from Cash Transactions:** cash of $5,000 + $18,000 = $23,000.\n\nFamilies still owe Koala $4,000 for lessons in December. That appears in neither statement, because no cash has moved. The titles make that clear, where \"income statement\" and \"balance sheet\" would not.",
+          "followups": [
+            "What would accrual revenue be for this year?",
+            "What if $10,000 of the payments bought a van?",
+            "What if Koala had borrowed money during the year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-modified-cash-basis.cash-basis-titles.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Call a list of receipts and payments an \"income statement,\" and people will read its last line as profit. That line might be high only because customers paid for next year in advance, or low only because the business bought a van. An owner who takes it for profit could draw out money that is needed to serve customers who have already paid.\n\nA lender runs the same risk. The honest title says, in effect, \"this is what happened to the cash,\" and leaves the question of profit open for the lender to ask.",
+          "followups": [
+            "How does the cash basis distort performance?",
+            "Which basis fixes the worst distortions?",
+            "How is cash basis income converted to accrual?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-modified-cash-basis.cash-basis-titles.card-plain": 1,
+        "far-modified-cash-basis.cash-basis-titles.card-example": 1,
+        "far-modified-cash-basis.cash-basis-titles.card-matters": 1
+      }
+    },
+    {
+      "question": "far-modified-cash-basis.statement-not-required",
+      "hash": "45a0a5d32c79",
+      "answers": [
+        {
+          "id": "far-modified-cash-basis.statement-not-required.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Under GAAP, income includes sales no one has paid for and bills not yet paid, so readers need another statement to show what happened to the cash. When the books follow cash to begin with, most of that story has already been told, and a special purpose framework lets a company skip the extra statement.\n\nWhat it cannot skip is the owners' side. Owners put money in and take it out, and neither shows up in revenues and expenses. Without an explanation, no one could see why equity changed. A short note is enough.",
+          "followups": [
+            "Which two statements are required?",
+            "What if the company wants to show cash flows anyway?",
+            "Does this apply to income tax basis statements too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-modified-cash-basis.statement-not-required.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. prepares income tax basis statements. It presents a statement of assets, liabilities, and equity and a statement of revenues and expenses, and no cash flow statement.\n\nIts equity went from $80,000 to $100,000, and a note explains why:\n\n- Beginning equity: $80,000\n- Excess of revenues over expenses: $45,000\n- Withdrawals by the owner: ($25,000)\n- Ending equity: $100,000\n\nThat is a complete set. If the note were missing and no separate equity statement took its place, the set would be incomplete, because a reader would see income of $45,000 and equity up only $20,000, with nothing to explain the difference.",
+          "followups": [
+            "What titles would Cub's two statements have?",
+            "What other disclosures would Cub need?",
+            "Would a separate equity statement also work?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-modified-cash-basis.statement-not-required.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Small businesses choose these frameworks to keep costs down. Requiring a full cash flow statement would take back much of the saving and tell a banker little that cash-based statements do not already show.\n\nThe equity explanation is where readers would get hurt. If the business earned $45,000 but equity rose only $20,000, someone took out $25,000. A banker needs to know that, because withdrawals compete with loan payments for the same cash. A set that left it out would hide the owner's draws from the one reader who cares most.",
+          "followups": [
+            "Why do closely held businesses use these frameworks?",
+            "How would GAAP statements handle equity changes?",
+            "How is equity converted to the accrual basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-modified-cash-basis.statement-not-required.card-plain": 1,
+        "far-modified-cash-basis.statement-not-required.card-example": 1,
+        "far-modified-cash-basis.statement-not-required.card-matters": 1
+      }
+    },
+    {
+      "question": "far-modified-cash-basis.common-modifications",
+      "hash": "070820be1d50",
+      "answers": [
+        {
+          "id": "far-modified-cash-basis.common-modifications.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Pure cash accounting gives odd results. Buy a truck, and you look as if you had a terrible year. Borrow money, and you look as if you had a wonderful one. Neither says much about how the business did.\n\nEach modification repairs one of those distortions by borrowing a treatment from GAAP. The truck becomes an asset that wears out over time. The loan becomes a debt. The goods on the shelf stay an asset until they are sold. A business picks the repairs that matter most to it, uses them every year, and tells readers which ones it picked.",
+          "followups": [
+            "What does \"substantial support\" mean?",
+            "Do all businesses choose the same modifications?",
+            "How is equipment treated on the pure cash basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-modified-cash-basis.common-modifications.card-example.v1",
+          "preset": "card-example",
+          "text": "In January, Bear Co. borrows $50,000 and buys a $40,000 truck that will last five years, with no salvage value.\n\n**Pure cash basis.** The loan comes in as a receipt and the truck goes out as a payment. The two add $50,000 - $40,000 = $10,000 to the year's result.\n\n**Modified cash basis.** The loan is a liability and the truck is an asset. The only effect on the year's result is depreciation of $40,000 ÷ 5 = $8,000, a reduction.\n\nSo the same two events move the year's result up by $10,000 or down by $8,000. Only the second says anything sensible about the cost of using the truck.",
+          "followups": [
+            "How would loan repayments be reported in each?",
+            "Would interest on the loan be accrued?",
+            "What would the statement of assets show?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-modified-cash-basis.common-modifications.card-matters.v1",
+          "preset": "card-matters",
+          "text": "On the pure cash basis, a $50,000 loan can turn a losing year into what looks like a winning one. An owner might take out money on the strength of it. The years of repayment then look poor, although the business is no worse, and the debt itself appears nowhere for a new lender to see.\n\nModifying too freely causes a different problem. A business that records only the items that make it look good would have statements no one could trust. That is why each change needs support, must be used consistently, and has to be described in the notes.",
+          "followups": [
+            "What do the notes have to say about the modifications?",
+            "Which modification affects a retailer the most?",
+            "How far can modifications go before it becomes GAAP?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-modified-cash-basis.common-modifications.card-plain": 1,
+        "far-modified-cash-basis.common-modifications.card-example": 1,
+        "far-modified-cash-basis.common-modifications.card-matters": 1
+      }
+    },
+    {
+      "question": "far-modified-cash-basis.modified-cash-income",
+      "hash": "207a2d2f9305",
+      "answers": [
+        {
+          "id": "far-modified-cash-basis.modified-cash-income.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Sort the cash into two groups. Some of it was earned or used up in running the business: the fees that came in and the expenses that were paid. The rest was only a trade of one thing for another.\n\nThe $25,000 loan has to be paid back, so it did not make the business richer. The $40,000 of equipment is still there, so it did not make the business poorer, except for the part that wore out this year, $8,000. That leaves fees, expenses, and depreciation.",
+          "followups": [
+            "What would pure cash basis income be?",
+            "Where do the loan and equipment appear?",
+            "Which items are often left unaccrued?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-modified-cash-basis.modified-cash-income.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start with the fees collected:** $180,000.\n2. **Subtract the expenses paid:** $180,000 - $110,000 = $70,000.\n3. **Subtract depreciation**, the part of the equipment used up this year: $70,000 - $8,000 = **$62,000**.\n4. **Leave out the rest.** The $25,000 loan is a liability. The $40,000 of equipment is an asset, reported at $40,000 - $8,000 = $32,000.\n\nThe slip is to treat every dollar of cash as income or expense: $180,000 + $25,000 - $110,000 - $40,000 = $55,000. That is the change in cash, not modified cash basis income.",
+          "followups": [
+            "What is the effect on equity?",
+            "How would a loan repayment change income?",
+            "What if the business also accrued interest?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-modified-cash-basis.modified-cash-income.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Counting the loan as income overstates the year by $25,000. An owner who sees that may take it out as profit, and then the business has to repay the bank from money that is gone.\n\nExpensing the equipment errs the other way. This year would be $32,000 too low ($40,000 instead of $8,000), and each later year would look better than it should, because it uses equipment that seems to cost nothing. A lender watching the trend would see a big jump in profit next year that came only from not buying equipment twice.",
+          "followups": [
+            "Which modifications are at work here?",
+            "What title does this statement carry?",
+            "How would accrual income differ from $62,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-modified-cash-basis.modified-cash-income.card-plain": 1,
+        "far-modified-cash-basis.modified-cash-income.card-steps": 1,
+        "far-modified-cash-basis.modified-cash-income.card-matters": 1
+      }
+    },
+    {
+      "question": "far-modified-cash-basis.accrual-revenue",
+      "hash": "54fa3e9f3177",
+      "answers": [
+        {
+          "id": "far-modified-cash-basis.accrual-revenue.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The question is how much work was done this year, and cash collected is only a first guess.\n\nCustomers owe $15,000 more than they did a year ago, so that much work was done and not yet paid for. Add it. And $8,000 of the money customers had paid in advance was used up this year. The cash came in earlier, but the work was done now. Add that too. Cash tells you when customers paid. These two adjustments move the revenue to when it was earned.",
+          "followups": [
+            "What if unearned revenue had gone up instead?",
+            "What if some receivables were written off?",
+            "How do expenses convert to the accrual basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-modified-cash-basis.accrual-revenue.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start with the cash collected:** $500,000.\n2. **Adjust for receivables.** They rose by $55,000 - $40,000 = $15,000. That was earned but not collected, so add it: $515,000.\n3. **Adjust for unearned revenue.** It fell by $20,000 - $12,000 = $8,000. That was collected earlier and earned this year, so add it: **$523,000**.\n\nThe slip is to subtract the $8,000, as if \"went down\" always meant \"take away.\" That gives $507,000. Ask what each change says about work done this year. When customers' prepayments shrink, it is because the work was delivered.",
+          "followups": [
+            "What would the T-account for receivables show?",
+            "What if receivables had fallen by $15,000?",
+            "Would you use the same steps for net income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-modified-cash-basis.accrual-revenue.card-matters.v1",
+          "preset": "card-matters",
+          "text": "At $500,000, revenue is $23,000 too low. The business did that work, but because customers were slow to pay or had paid in advance, the year gets no credit for it. An owner might conclude that sales are weak and cut prices, when the real question is why customers are taking longer to pay.\n\nIt can mislead the other way just as easily. A December rush of advance payments would make cash revenue jump, and a lender could take it for growth when none of that work had been done yet.",
+          "followups": [
+            "What does a rise in receivables suggest?",
+            "Why would a lender ask for accrual figures?",
+            "Can cash revenue exceed accrual revenue?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-modified-cash-basis.accrual-revenue.card-plain": 1,
+        "far-modified-cash-basis.accrual-revenue.card-steps": 1,
+        "far-modified-cash-basis.accrual-revenue.card-matters": 1
+      }
+    },
+    {
+      "question": "far-modified-cash-basis.accrual-expense",
+      "hash": "2342d9f6b111",
+      "answers": [
+        {
+          "id": "far-modified-cash-basis.accrual-expense.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The $90,000 of payments covered three different years. Part of it, $3,000 net, went to catch up on salaries owed from last year. Another $4,000 net went to build up insurance for next year. Only the rest paid for this year.\n\nSo take out the piece that belongs to the past and the piece that belongs to the future, and what is left is this year's cost: $83,000. The checks show when money left. The balances at the start and end of the year show which year it was for.",
+          "followups": [
+            "What if salaries payable had risen?",
+            "What if prepaid insurance had fallen?",
+            "How does this affect accrual net income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-modified-cash-basis.accrual-expense.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start with the cash paid:** $90,000.\n2. **Adjust for salaries payable.** It fell by $7,000 - $4,000 = $3,000, so $3,000 of the cash paid down last year's salaries. Subtract it: $87,000.\n3. **Adjust for prepaid insurance.** It rose by $9,000 - $5,000 = $4,000, so $4,000 of the cash bought future coverage. Subtract it: **$83,000**.\n4. **Check with the formula.** $90,000 + $4,000 - $7,000 + $5,000 - $9,000 = $83,000.\n\nThe slip is getting a sign wrong. Adding both changes gives $97,000. For each one, ask whether the cash paid for this year or for another.",
+          "followups": [
+            "What if both balances had risen?",
+            "How do the signs compare with the revenue conversion?",
+            "Would equipment purchases go through these steps?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-modified-cash-basis.accrual-expense.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Using the $90,000 overstates this year's costs by $7,000 and understates income by the same amount. The error can also be arranged. An owner who pays next year's insurance in December makes this year look worse and next year look better, with no change in how the business runs.\n\nA buyer studying several years of cash figures would see costs jump around for no clear reason. Once each cost sits in the year that used it, the buyer can see whether the business is becoming more expensive to run.",
+          "followups": [
+            "Why do cash statements jump from year to year?",
+            "Which modification handles large prepaids?",
+            "What does a drop in payables say about cash?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-modified-cash-basis.accrual-expense.card-plain": 1,
+        "far-modified-cash-basis.accrual-expense.card-steps": 1,
+        "far-modified-cash-basis.accrual-expense.card-matters": 1
+      }
+    },
+    {
+      "question": "far-modified-cash-basis.cogs-from-payments",
+      "hash": "5adb2334df06",
+      "answers": [
+        {
+          "id": "far-modified-cash-basis.cogs-from-payments.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The checks to suppliers do not say what the goods that were sold cost. Two things get in the way.\n\nFirst, some of the $300,000 paid for goods bought last year. The company's debt to suppliers fell by $10,000, so only $290,000 of it was for this year's purchases. Second, some of what it bought is still on the shelf. Inventory grew by $15,000, so those goods have not been sold. Take both out, and the goods that went out the door cost $275,000.",
+          "followups": [
+            "What if payables had risen instead?",
+            "What if inventory had fallen?",
+            "What are goods available for sale?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-modified-cash-basis.cogs-from-payments.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Turn payments into purchases.** Payables fell from $40,000 to $30,000, so $10,000 of the cash paid for last year's purchases: $300,000 + $30,000 - $40,000 = $290,000.\n2. **Find what was available to sell.** $50,000 + $290,000 = $340,000.\n3. **Take out what is left.** $340,000 - $65,000 = **$275,000**.\n\nThe usual slip is the sign on payables. Adding the $10,000 decrease gives purchases of $310,000 and cost of goods sold of $295,000. If the company paid off old bills, its payments were larger than its purchases, so purchases have to come out lower than $300,000.",
+          "followups": [
+            "How do I check purchases with a T-account?",
+            "What is gross profit if sales were $400,000?",
+            "What if payables had not changed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-modified-cash-basis.cogs-from-payments.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Treating the $300,000 of payments as the cost of goods sold makes that cost $25,000 too high and gross profit $25,000 too low. A store that stocks up before a busy season would seem to lose money, just when it is preparing to earn it.\n\nThe owner might raise prices or drop a product that is really doing well. The reverse is riskier. A store that is selling off its inventory and not paying its suppliers would look very profitable on a cash basis, right up to the day the suppliers stop shipping.",
+          "followups": [
+            "Which modification would fix the inventory part?",
+            "Why convert in two steps instead of one?",
+            "How do these changes affect accrual net income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-modified-cash-basis.cogs-from-payments.card-plain": 1,
+        "far-modified-cash-basis.cogs-from-payments.card-steps": 1,
+        "far-modified-cash-basis.cogs-from-payments.card-matters": 1
+      }
+    },
+    {
+      "question": "far-modified-cash-basis.write-offs-in-revenue",
+      "hash": "ce688335c9f7",
+      "answers": [
+        {
+          "id": "far-modified-cash-basis.write-offs-in-revenue.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A customer's debt can leave the books in two ways. The customer pays, or the company gives up on it. The usual formula knows only about the first.\n\nThe $3,000 was a real sale, so it was revenue. But it never became cash, and it is no longer in the year-end receivables, because the company crossed it off. If you look only at cash and at the change in receivables, that sale has vanished. Adding the $3,000 back returns it to the year's revenue.",
+          "followups": [
+            "Is the $3,000 also an expense?",
+            "What does \"gross receivables\" mean?",
+            "What if there were unearned revenue too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-modified-cash-basis.write-offs-in-revenue.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Take the cash collected:** $200,000.\n2. **Add the rise in gross receivables.** $35,000 - $30,000 = $5,000, giving $205,000.\n3. **Add the write-offs.** $3,000 of sales left receivables without being collected: $205,000 + $3,000 = **$208,000**.\n4. **Check with the receivables account.** $30,000 + $208,000 - $200,000 - $3,000 = $35,000, the ending balance.\n\nThe slip is to stop at $205,000, or to subtract the $3,000 because a write-off feels like a loss. The loss is a separate matter. This computation asks only how much was sold.",
+          "followups": [
+            "How is credit loss expense found?",
+            "What if a written-off account is later collected?",
+            "What if receivables had fallen after the write-offs?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-modified-cash-basis.write-offs-in-revenue.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Leaving out the write-offs makes revenue $3,000 too low, and it hides something the owner should see. The business sold $208,000 and failed to collect $3,000 of it. Reported as $205,000, it looks like a business with slightly lower sales and no collection problem at all.\n\nA lender would miss it too, and unpaid accounts are among the first signs that a company is selling to customers who cannot pay. Showing the full sales, with credit losses on a line of their own, keeps that sign visible.",
+          "followups": [
+            "Why aren't write-offs the same as credit loss expense?",
+            "How does the allowance enter the conversion?",
+            "Which receivables balance should I start from?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-modified-cash-basis.write-offs-in-revenue.card-plain": 1,
+        "far-modified-cash-basis.write-offs-in-revenue.card-steps": 1,
+        "far-modified-cash-basis.write-offs-in-revenue.card-matters": 1
+      }
+    },
+    {
+      "question": "far-modified-cash-basis.convert-net-income",
+      "hash": "bd460ee25835",
+      "answers": [
+        {
+          "id": "far-modified-cash-basis.convert-net-income.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Each change corrects one thing that the cash-based figure missed.\n\nCustomers owe $12,000 more than before, so work was done that never showed up in income. Add it. Customers paid $5,000 more in advance, so some of the cash counted as income has not been earned. Take it out. Accrued wages fell by $2,000, which means this year's payments included wages from last year. This year was charged too much, so add it back.\n\nYou do not have to rebuild the whole income statement. You only fix what the starting figure got wrong.",
+          "followups": [
+            "When do inventory and supplier payables count?",
+            "What about depreciation on equipment?",
+            "How is equity converted instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-modified-cash-basis.convert-net-income.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start with modified cash income:** $70,000.\n2. **Receivables rose $12,000.** Earned but not collected, so add: $82,000.\n3. **Unearned revenue rose $5,000.** Collected but not earned, so subtract: $77,000.\n4. **Accrued wages fell $2,000.** The cash paid included last year's wages, so add: **$79,000**.\n\nThe slip is in step 4. Subtracting the $2,000 gives $75,000. A liability that goes down moves income the opposite way from one that goes up: when the company owes less than it did, part of its payments belonged to an earlier year.",
+          "followups": [
+            "What if prepaid rent had risen $3,000?",
+            "What if the starting figure were pure cash income?",
+            "How could I check this line by line?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-modified-cash-basis.convert-net-income.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A bank may lend on GAAP figures while the business keeps modified cash books. Here the cash-based $70,000 understates accrual income by $9,000, which might be enough to be turned down or to pay a higher rate.\n\nSigns deserve care, because a wrong one costs double. Subtracting the $2,000 drop in accrued wages instead of adding it misses by $4,000, not $2,000. An owner who sells the business at a price based on several times its yearly income would see that small slip multiplied in the sale price.",
+          "followups": [
+            "Why might a lender want accrual figures?",
+            "Which changes always reduce accrual income?",
+            "What does falling accrued wages say about cash paid?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-modified-cash-basis.convert-net-income.card-plain": 1,
+        "far-modified-cash-basis.convert-net-income.card-steps": 1,
+        "far-modified-cash-basis.convert-net-income.card-matters": 1
+      }
+    },
+    {
+      "question": "far-modified-cash-basis.convert-equity",
+      "hash": "9bedce0edf2a",
+      "answers": [
+        {
+          "id": "far-modified-cash-basis.convert-equity.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Equity is a picture of what the owners have today, so the only question is what is missing from the picture.\n\nCustomers owe the business $30,000, and it has paid $4,000 ahead on its costs. Both are things it owns, so they add. It owes $9,000 to workers and $5,000 of service to customers who have already paid. Both are debts, so they come off.\n\nHow much each amount changed this year does not matter. What is owed today is owed today, whichever year it came from.",
+          "followups": [
+            "Why does net income use changes instead?",
+            "What if the business had unrecorded interest payable?",
+            "How do beginning equity and income tie to this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-modified-cash-basis.convert-equity.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start with modified cash equity:** $150,000.\n2. **Add the unrecorded assets.** $150,000 + $30,000 + $4,000 = $184,000.\n3. **Subtract the unrecorded liabilities.** $184,000 - $9,000 - $5,000 = **$170,000**.\n\nThe slip is to use the year's changes, as you would for net income. Suppose receivables were $22,000 at the start of the year. Adding only the $8,000 increase would leave out $22,000 that earlier years had earned, and equity would come out too low. Income covers one year, so it uses changes. Equity covers every year so far, so it uses the full ending balances.",
+          "followups": [
+            "How can I check the answer with net income?",
+            "What if inventory were also unrecorded?",
+            "What would beginning accrual equity include?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-modified-cash-basis.convert-equity.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Someone selling a business from modified cash statements that show $150,000 of equity could give away $20,000. The buyer would collect $30,000 from customers that the price never counted.\n\nA one-sided fix fools the buyer instead. Add the receivables and prepaids but forget what is owed, and equity reads $184,000, which is $14,000 too high. The new owner then finds unpaid workers and customers waiting for service they have already bought. Both sides of the list have to be converted, or one party pays for the half that was missed.",
+          "followups": [
+            "How would a buyer find unrecorded liabilities?",
+            "Which items does the modified cash basis already record?",
+            "What is the owners' capital under full accrual?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-modified-cash-basis.convert-equity.card-plain": 1,
+        "far-modified-cash-basis.convert-equity.card-steps": 1,
+        "far-modified-cash-basis.convert-equity.card-matters": 1
+      }
+    },
+    {
+      "question": "far-modified-cash-basis.tax-basis-deferred-taxes",
+      "hash": "1a46efba45dd",
+      "answers": [
+        {
+          "id": "far-modified-cash-basis.tax-basis-deferred-taxes.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Deferred taxes exist because a company usually keeps two sets of rules, one for its statements and one for its tax return. When the two count the same item in different years, deferred taxes keep track of the gap until it closes.\n\nIncome tax basis statements use the return's own rules. With only one set of rules there is no gap, so there is nothing to keep track of. The tax bill on the return is the tax that belongs to the income shown in the statements.",
+          "followups": [
+            "How do nontaxable items fit in?",
+            "What depreciation do these statements use?",
+            "Do modified cash basis statements show deferred taxes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-modified-cash-basis.tax-basis-deferred-taxes.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. buys a machine for $100,000. In Year 1, GAAP depreciation would be $20,000, while its tax return deducts $60,000. Its tax rate is 25%.\n\n**Under GAAP,** the machine is on the books at $80,000 and has a tax basis of $40,000. The $40,000 difference creates a deferred tax liability of 25% × $40,000 = $10,000.\n\n**On the income tax basis,** the statements also use $60,000 of depreciation, so the machine is on the books at $40,000, the same as on the return. The difference is zero, and there is no deferred tax. Tax expense is based on the return alone.",
+          "followups": [
+            "How much lower is tax basis income in Year 1?",
+            "What happens to the difference in later years?",
+            "Should the notes mention the missing $10,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-modified-cash-basis.tax-basis-deferred-taxes.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Adding a deferred tax liability to these statements would record a future tax for a difference that does not exist in them. Liabilities would be overstated and equity understated, and the statements would no longer tie to the return, which is the main reason the owner chose this basis.\n\nReaders do need to know what they are looking at. A lender used to GAAP might see no deferred taxes and think the company had never put off a tax payment, when large early deductions mean higher tax bills later. The note on the basis of accounting is the place to say so.",
+          "followups": [
+            "What other GAAP items disappear on the tax basis?",
+            "Who usually asks for tax basis statements?",
+            "What does the basis of accounting note include?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-modified-cash-basis.tax-basis-deferred-taxes.card-plain": 1,
+        "far-modified-cash-basis.tax-basis-deferred-taxes.card-example": 1,
+        "far-modified-cash-basis.tax-basis-deferred-taxes.card-matters": 1
+      }
+    },
+    {
+      "question": "far-modified-cash-basis.tax-basis-credit-losses-warranties",
+      "hash": "2b4157a21818",
+      "answers": [
+        {
+          "id": "far-modified-cash-basis.tax-basis-credit-losses-warranties.card-plain.v1",
+          "preset": "card-plain",
+          "text": "GAAP looks ahead. It says, \"Some of these customers will not pay, and some of these products will come back for repair, so let's count the cost now, while we count the sales.\"\n\nTax law waits for proof. It wants to see the particular account that was given up on, or the repair that was paid for. Because income tax basis statements follow the return, they wait too. The total cost is the same in the end. It just shows up later, when each loss turns from a likely guess into a fact.",
+          "followups": [
+            "Why does tax law not accept estimates?",
+            "How are receivables shown without an allowance?",
+            "What other costs wait until they are paid?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-modified-cash-basis.tax-basis-credit-losses-warranties.card-example.v1",
+          "preset": "card-example",
+          "text": "In its first year, Panda Industries expects $10,000 of its sales on credit never to be collected and $15,000 of warranty repairs on what it sold. During the year, it writes off $4,000 of accounts and pays $6,000 for repairs.\n\n| | GAAP | Income tax basis |\n|---|---:|---:|\n| Credit losses | $10,000 | $4,000 |\n| Warranty costs | 15,000 | 6,000 |\n| Total expense | $25,000 | $10,000 |\n\nIncome before taxes is $15,000 higher on the income tax basis. The other $15,000 of cost has not gone away. It will be deducted in later years, as accounts are written off and repairs are paid.",
+          "followups": [
+            "What happens if the estimates turn out too high?",
+            "How would you convert GAAP income to tax basis?",
+            "Would the warranty liability appear on the tax basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-modified-cash-basis.tax-basis-credit-losses-warranties.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A growing company looks better on this basis than it is. This year's sales are counted now, while the bad accounts and repairs that come with them arrive in later years. If growth stops, those old costs land on a year with fewer new sales to cover them.\n\nA lender who does not know the rule may also read the receivables as fully collectible, since no allowance is shown. And a preparer who adds an allowance out of habit makes income too low for this basis, and the statements no longer agree with the tax return.",
+          "followups": [
+            "How do the notes warn readers about this?",
+            "When would tax basis expense exceed GAAP expense?",
+            "How are lawsuit losses treated on this basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-modified-cash-basis.tax-basis-credit-losses-warranties.card-plain": 1,
+        "far-modified-cash-basis.tax-basis-credit-losses-warranties.card-example": 1,
+        "far-modified-cash-basis.tax-basis-credit-losses-warranties.card-matters": 1
+      }
+    },
+    {
+      "question": "far-modified-cash-basis.tax-basis-nontaxable-items",
+      "hash": "bcfde8e8e1a5",
+      "answers": [
+        {
+          "id": "far-modified-cash-basis.tax-basis-nontaxable-items.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The tax rules decide **when** and **how much** to count for most items. They do not give the company permission to hide things that really happened.\n\nInterest on a city's bonds is real money in the bank, even though the government does not tax it. A fine is real money gone, even though it cannot be deducted. Leave them out, and the statements would describe the tax bill rather than the business. So both appear, usually on their own line or in a note, so that readers can still match the rest to the return.",
+          "followups": [
+            "Do these items affect the tax expense shown?",
+            "Do they create deferred taxes on this basis?",
+            "How are they reported under GAAP?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-modified-cash-basis.tax-basis-nontaxable-items.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co.'s tax return shows taxable income of $90,000. It also received $4,000 of municipal bond interest, which is not taxed, and paid a $1,500 fine, which it cannot deduct.\n\nIts income tax basis statement reports all of it:\n\n- Income from items on the return: $90,000\n- Municipal bond interest: $4,000\n- Fine: ($1,500)\n- Excess of revenues over expenses before income taxes: **$92,500**\n\nShowing the two items separately lets a reader trace the $90,000 to the return and still see everything that happened.",
+          "followups": [
+            "What tax would be based on the $90,000?",
+            "What other expenses are nondeductible?",
+            "Could Koala disclose these in the notes instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-modified-cash-basis.tax-basis-nontaxable-items.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Leave them out, and the statements stop adding up. A company that received $4,000 of bond interest and paid a $1,500 fine has $2,500 more cash than its reported income can explain. A careful lender would wonder what else is missing.\n\nThe fine is the one a business might be glad to forget. It may be small, but it tells a lender or a new partner that a regulator found a problem. If \"not deductible\" meant \"not reported,\" the tax code would be deciding what owners and lenders get to know about the business.",
+          "followups": [
+            "What title does this statement use?",
+            "What else must the notes disclose?",
+            "Which GAAP and tax differences are about timing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-modified-cash-basis.tax-basis-nontaxable-items.card-plain": 1,
+        "far-modified-cash-basis.tax-basis-nontaxable-items.card-example": 1,
+        "far-modified-cash-basis.tax-basis-nontaxable-items.card-matters": 1
+      }
+    },
+    {
+      "question": "far-modified-cash-basis.gaap-to-tax-basis",
+      "hash": "9076133062da",
+      "answers": [
+        {
+          "id": "far-modified-cash-basis.gaap-to-tax-basis.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two of the company's costs are counted on a different schedule by the tax rules.\n\nTax lets it write off its equipment faster, so $20,000 more depreciation counts this year. More expense means less income. Tax does not let it deduct losses it only expects on customers' accounts, so $5,000 of the credit loss expense does not count yet. Less expense means more income. Down $20,000 and up $5,000 leaves income $15,000 lower. The business is the same. Only the calendar for its costs has changed.",
+          "followups": [
+            "What happens to these differences in later years?",
+            "How would warranty costs change the answer?",
+            "Would the company show deferred taxes here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-modified-cash-basis.gaap-to-tax-basis.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start with GAAP pretax income:** $200,000.\n2. **Depreciation.** Tax depreciation is higher by $50,000 - $30,000 = $20,000. More expense lowers income: $180,000.\n3. **Credit losses.** Tax counts only the $3,000 written off, so expense is lower by $8,000 - $3,000 = $5,000. Less expense raises income: $180,000 + $5,000 = **$185,000**.\n\nThe slip is turning the signs around: $200,000 + $20,000 - $5,000 = $215,000. Each time, ask whether the tax basis has more expense than GAAP or less, and move income the opposite way.",
+          "followups": [
+            "What if tax depreciation were lower than GAAP's?",
+            "How would municipal bond interest affect this?",
+            "What if the company had collected rent in advance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-modified-cash-basis.gaap-to-tax-basis.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A lender who receives GAAP statements from one borrower and income tax basis statements from another could think the second is weaker by $15,000, when the two businesses are identical. Knowing which way each difference pushes lets the lender compare them fairly.\n\nThe gap also moves over time. Fast tax depreciation now means less of it later, so tax basis income will be higher than GAAP income in some later year with no improvement in the business. A preparer who gets the signs backward reports $215,000, which is $30,000 too high, and the statements no longer agree with the return.",
+          "followups": [
+            "Which costs differ between GAAP and the tax basis?",
+            "Why do owners like statements that tie to the return?",
+            "When do the depreciation differences reverse?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-modified-cash-basis.gaap-to-tax-basis.card-plain": 1,
+        "far-modified-cash-basis.gaap-to-tax-basis.card-steps": 1,
+        "far-modified-cash-basis.gaap-to-tax-basis.card-matters": 1
+      }
+    },
+    {
+      "question": "far-modified-cash-basis.advance-rent-tax-basis",
+      "hash": "afdfee8402cc",
+      "answers": [
+        {
+          "id": "far-modified-cash-basis.advance-rent-tax-basis.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Tax law and GAAP look at the same check and ask different questions. Tax law asks whether the landlord has the money. It does, and it can pay the tax now, so the rent is income now. GAAP asks whether the landlord has done anything to earn it. Not yet, because the tenant will use the space next year, so GAAP calls it a debt to the tenant.\n\nIncome tax basis statements follow the tax answer. The full $24,000 is revenue in Year 1, and nothing on the statement says that a year of occupancy is still owed.",
+          "followups": [
+            "What will Year 2 show on each basis?",
+            "Does the landlord's tax accounting method matter?",
+            "Which items run in the opposite direction?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-modified-cash-basis.advance-rent-tax-basis.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. files its return on the accrual method. On November 1, Year 1, a tenant pays it $30,000 for six months of rent, November through April, at $5,000 a month.\n\n| | GAAP | Income tax basis |\n|---|---:|---:|\n| Year 1 rent revenue | $10,000 | $30,000 |\n| Unearned rent, December 31, Year 1 | 20,000 | 0 |\n| Year 2 rent revenue | 20,000 | 0 |\n\nOver the two years, both report $30,000. The tax basis takes all of it in the year the cash arrives, even though Grizzly uses the accrual method for the rest of its return.",
+          "followups": [
+            "How do you convert Year 1 GAAP income to tax basis?",
+            "What if the tenant paid at the end instead?",
+            "Would a refundable security deposit be treated the same?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-modified-cash-basis.advance-rent-tax-basis.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Year 1 looks $24,000 stronger than the landlord's activity justifies, and Year 2 will look that much weaker, though the tenant and the rent never changed. A lender who sees only Year 1 could expect rent at a level that will not repeat.\n\nThe missing liability deserves a question as well. The landlord has to provide space for all of Year 2 and has already been paid for it, so no more cash is coming from that tenant. GAAP would show that as unearned rent. Here only the notes on the basis of accounting tell the reader to ask.",
+          "followups": [
+            "How are lawsuit losses timed on the tax basis?",
+            "What does GAAP call rent collected in advance?",
+            "What do the notes say about differences from GAAP?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-modified-cash-basis.advance-rent-tax-basis.card-plain": 1,
+        "far-modified-cash-basis.advance-rent-tax-basis.card-example": 1,
+        "far-modified-cash-basis.advance-rent-tax-basis.card-matters": 1
+      }
+    }
+  ]
+}

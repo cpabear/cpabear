@@ -1,0 +1,1321 @@
+{
+  "chapter": "far-stockholders-equity",
+  "cards": [
+    {
+      "question": "far-stockholders-equity.equity-components",
+      "hash": "c05e18ca5a6d",
+      "answers": [
+        {
+          "id": "far-stockholders-equity.equity-components.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Owners build up a stake in a company in two main ways. They put money in, which is what capital stock and APIC record. And the company earns money and keeps it, which is retained earnings.\n\nThe other two items are adjustments to that picture. AOCI holds certain gains and losses that have not gone through net income yet, such as a rise in the value of some bonds the company owns. Treasury stock is money the company paid to buy out some of its owners. That money is gone, so it brings the total down.",
+          "followups": [
+            "Which items go into AOCI?",
+            "Why is capital stock split from APIC?",
+            "What reduces retained earnings besides dividends?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-stockholders-equity.equity-components.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. began by selling 10,000 shares of $1 par stock at $30. Since then it has earned $500,000 and declared $120,000 of dividends. Its available-for-sale bonds are up $15,000, net of tax, and it bought back 1,000 shares at $45.\n\n| Component | Amount |\n|---|---:|\n| Common stock | $10,000 |\n| APIC | $290,000 |\n| Retained earnings | $380,000 |\n| AOCI | $15,000 |\n| Treasury stock | ($45,000) |\n| **Total equity** | **$650,000** |\n\nOwners put in $300,000, and the company earned and kept $380,000, so more of the equity comes from profits than from investment.",
+          "followups": [
+            "What if Bear resold the treasury shares at $50?",
+            "How would a stock dividend change this table?",
+            "How many of Bear's shares are outstanding?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-stockholders-equity.equity-components.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two companies can each report $5 million of equity and be nothing alike. One earned nearly all of it. The other has lost money for years and lives on what investors keep putting in. Only the split between contributed and earned capital shows which is which, and a lender deciding who can repay a loan wants the first.\n\nTreasury stock is the item most often put in the wrong place. Show it as an asset instead of a deduction, and both assets and equity are too high by money that has already gone to former shareholders.",
+          "followups": [
+            "How can retained earnings be negative?",
+            "Is noncontrolling interest part of equity?",
+            "Can appropriated retained earnings be paid as dividends?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-stockholders-equity.equity-components.card-plain": 1,
+        "far-stockholders-equity.equity-components.card-example": 1,
+        "far-stockholders-equity.equity-components.card-matters": 1
+      }
+    },
+    {
+      "question": "far-stockholders-equity.common-stock-issuance",
+      "hash": "403c0b6ad973",
+      "answers": [
+        {
+          "id": "far-stockholders-equity.common-stock-issuance.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company sold $100,000 of shares, but lawyers and underwriters took $4,000 before it could spend any of it. The owners' investment brought in $96,000, so that is what equity goes up by.\n\nThe $4,000 is not an expense, because it was the price of raising money from owners, not a cost of running the business. And the $1 of par is only a legal label on each share. Common Stock records the label, 5,000 shares at $1, and APIC takes everything else.",
+          "followups": [
+            "What is par value for?",
+            "How would no-par stock change this entry?",
+            "What if the stock were issued for land?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-stockholders-equity.common-stock-issuance.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the gross price.** 5,000 × $20 = $100,000.\n2. **Subtract the issue costs to get the cash.** $100,000 - $4,000 = $96,000.\n3. **Credit Common Stock at par.** 5,000 × $1 = $5,000.\n4. **Credit the rest to APIC.** $96,000 - $5,000 = **$91,000**.\n\nYou can check APIC another way. The price above par is 5,000 × $19 = $95,000, and taking off the $4,000 of costs leaves $91,000.\n\nThe usual slip is to debit an expense for the $4,000 and leave APIC at $95,000. Total equity would be the same, but net income would be $4,000 too low.",
+          "followups": [
+            "What if these shares had no par value?",
+            "How would two classes sold together be split?",
+            "Does issuing stock ever create a gain?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-stockholders-equity.common-stock-issuance.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose a growing company pays $3 million in fees to sell its shares. If that ran through expenses, the year it raised the most money would look like a poor year for the business, though nothing went wrong in operations. An investor watching net income would draw the wrong conclusion about how the company runs.\n\nCharging the fees to APIC keeps dealings with owners out of income, in both directions: the company cannot report a profit from selling its own shares at a high price either. What readers see is the net amount that owners really contributed.",
+          "followups": [
+            "Which costs count as issue costs?",
+            "Are treasury stock gains kept out of income too?",
+            "Where is the $4,000 visible to readers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-stockholders-equity.common-stock-issuance.card-plain": 1,
+        "far-stockholders-equity.common-stock-issuance.card-steps": 1,
+        "far-stockholders-equity.common-stock-issuance.card-matters": 1
+      }
+    },
+    {
+      "question": "far-stockholders-equity.no-par-stock",
+      "hash": "35f488bd0552",
+      "answers": [
+        {
+          "id": "far-stockholders-equity.no-par-stock.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Par value is a small amount, such as $1, that a company's charter attaches to each share. It has nothing to do with what the share is worth. It only decides how the money from selling a share is split between two accounts.\n\nNo-par stock leaves that amount out. Sometimes the company sets a \"stated value\" instead, which is par under another name, so the split works as usual. If it sets nothing, there is no line to split along, and all the money goes into Common Stock.",
+          "followups": [
+            "Does the split change total equity?",
+            "Where do issue costs go for no-par stock?",
+            "Do all states allow no-par stock?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-stockholders-equity.no-par-stock.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. sells 3,000 shares of no-par stock at $12, for $36,000.\n\nIf the stock has a stated value of $2:\n\n```journal\nDr. Cash[a] 36,000\nCr. Common Stock[e] 6,000\nCr. Additional Paid-in Capital[e] 30,000\n```\n\nIf it has none:\n\n```journal\nDr. Cash[a] 36,000\nCr. Common Stock[e] 36,000\n```\n\nKodiak has $36,000 more cash and $36,000 more equity either way. Only the label on the owners' money is different.",
+          "followups": [
+            "What if Kodiak paid $1,000 of issue costs?",
+            "What if the shares were issued for services?",
+            "How would $1 par stock be recorded?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-stockholders-equity.no-par-stock.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Nothing here changes total equity, so the harm is in how the lines are read. Someone comparing two companies might see $36,000 of Common Stock at one and $6,000 at the other and think the first raised six times as much. Both may have sold the same number of shares at the same price.\n\nThe amount in Common Stock can also carry legal weight. Some states do not let a company pay that amount out to shareholders. Splitting off APIC when there is no stated value would make part of the owners' capital look freer to distribute than it is, which matters most to creditors.",
+          "followups": [
+            "What is contributed capital?",
+            "Can dividends ever be charged to APIC?",
+            "What does APIC include besides issue proceeds?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-stockholders-equity.no-par-stock.card-plain": 1,
+        "far-stockholders-equity.no-par-stock.card-example": 1,
+        "far-stockholders-equity.no-par-stock.card-matters": 1
+      }
+    },
+    {
+      "question": "far-stockholders-equity.lump-sum-stock-issuance",
+      "hash": "1420b6499798",
+      "answers": [
+        {
+          "id": "far-stockholders-equity.lump-sum-stock-issuance.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Investors paid one price for a package. Bought separately, the preferred would have cost $40,000 and the common $120,000, or $160,000. They got both for $150,000, a $10,000 saving, and nothing says which class the saving belongs to.\n\nSo spread it evenly over the value. The preferred is a quarter of what the package is worth, so it gets a quarter of what was paid. If nobody knew what the common was worth, that would not work. Then you give the preferred its known $40,000 and let the common take what is left.",
+          "followups": [
+            "How is the preferred's $37,500 split with par value?",
+            "When is the incremental method used?",
+            "Does this work like a lump-sum purchase of assets?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-stockholders-equity.lump-sum-stock-issuance.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Add the fair values.** $40,000 + $120,000 = $160,000.\n2. **Find the preferred's share.** $40,000 ÷ $160,000 = 25%.\n3. **Apply it to the cash received.** 25% × $150,000 = **$37,500**.\n4. **Give the common the rest.** 75% × $150,000 = $112,500.\n5. **Check.** $37,500 + $112,500 = $150,000.\n\nThe slip is to credit the preferred with its full $40,000 fair value. That is the incremental method, and it is right only when the common stock has no known fair value. Here both are known, so both share the $10,000 difference.",
+          "followups": [
+            "What is the full journal entry?",
+            "What if only the common's value were known?",
+            "What if the package sold for more than $160,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-stockholders-equity.lump-sum-stock-issuance.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Total equity is $150,000 more however you split it. What changes is the story told to each class of owner. Credit the preferred with $40,000, and its line is $2,500 too high and the common's $2,500 too low, as if common stockholders alone had been given the discount.\n\nThe amount also follows the shares for as long as they exist. If the preferred is later converted, its carrying amount is what moves over to common stock. A wrong split on the first day turns up again in that entry, years later, when nobody remembers the package deal.",
+          "followups": [
+            "How does a preferred conversion use this amount?",
+            "Is any gain recorded on the package sale?",
+            "Where do fair values come from here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-stockholders-equity.lump-sum-stock-issuance.card-plain": 1,
+        "far-stockholders-equity.lump-sum-stock-issuance.card-steps": 1,
+        "far-stockholders-equity.lump-sum-stock-issuance.card-matters": 1
+      }
+    },
+    {
+      "question": "far-stockholders-equity.stock-for-property",
+      "hash": "8e90c5efa526",
+      "answers": [
+        {
+          "id": "far-stockholders-equity.stock-for-property.card-plain.v1",
+          "preset": "card-plain",
+          "text": "No cash changed hands, so nobody handed the company a price. It has to work one out from the evidence, and there are two pieces. One is a single appraiser's opinion of the land. The other is what many buyers and sellers were paying for the company's stock that day.\n\nThe market's price is stronger evidence. The company gave up stock worth $100,000, so it paid $100,000 for the land, just as if it had sold the shares for cash and spent the money.",
+          "followups": [
+            "What if the stock is not publicly traded?",
+            "What if stock is given for legal services?",
+            "Does the seller's cost for the land matter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-stockholders-equity.stock-for-property.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Choose the better evidence.** The stock has a quoted price, and the land has only an appraisal. Use the quote.\n2. **Value the stock.** 2,000 × $50 = **$100,000**. Debit Land for this.\n3. **Credit Common Stock at par.** 2,000 × $5 = $10,000.\n4. **Credit APIC with the rest.** $100,000 - $10,000 = $90,000.\n\nThe $95,000 appraisal does not appear in the entry at all, and there is no $5,000 gain or loss to explain. The slips are to record the land at $95,000, to average the two values, or to use the stock's $10,000 par, which says nothing about worth.",
+          "followups": [
+            "What does the full journal entry look like?",
+            "When would the $95,000 appraisal be used?",
+            "What if the par value were $1?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-stockholders-equity.stock-for-property.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without a rule about evidence, stock deals are an easy way to inflate a balance sheet. Founders could hand over a tired building, call it worth $2 million, and issue themselves $2 million of shares. Assets and equity both swell, and a lender sees a solid company that does not exist.\n\nEven honest valuations differ. Here the appraisal would put land and equity $5,000 lower than the market says. Leaning on whichever number is easier to verify leaves the least room for opinion, and it means another accountant would reach the same $100,000.",
+          "followups": [
+            "Is a quoted price always the better choice?",
+            "How is stock issued to nonemployees measured?",
+            "What does the $5 par tell us here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-stockholders-equity.stock-for-property.card-plain": 1,
+        "far-stockholders-equity.stock-for-property.card-steps": 1,
+        "far-stockholders-equity.stock-for-property.card-matters": 1
+      }
+    },
+    {
+      "question": "far-stockholders-equity.stock-rights",
+      "hash": "fb4f57d48d44",
+      "answers": [
+        {
+          "id": "far-stockholders-equity.stock-rights.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A stock right works like a coupon. It lets a current shareholder buy a new share at a set price before a deadline. When the company mails out coupons, no money has come in and no shares have gone out, so there is nothing to record except a note that the coupons exist.\n\nIf someone uses one, the company sells a share at the coupon price and records it like any other sale of stock. If the deadline passes, the coupon is worthless and the books, which never recorded it, need no change.",
+          "followups": [
+            "Why would a company issue rights?",
+            "What are preemptive rights?",
+            "How do rights differ from subscriptions?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-stockholders-equity.stock-rights.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. gives its shareholders 50,000 rights. Each one buys a new share of $1 par common stock for $18. Polar makes a memo entry only.\n\nBy the deadline, holders have used 40,000 of them:\n\n```journal\nDr. Cash[a] 720,000\nCr. Common Stock[e] 40,000\nCr. Additional Paid-in Capital[e] 680,000\n```\n\nThat is 40,000 × $18 = $720,000, with $1 a share going to Common Stock. The market price that day does not matter, because Polar received $18. The other 10,000 rights expire, and Polar records nothing.",
+          "followups": [
+            "What if Polar's stock fell below $18?",
+            "How many shares are issued after the exercise?",
+            "What if a holder pays in installments?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-stockholders-equity.stock-rights.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Recording value when the rights go out would build up equity from nothing: paid-in capital would rise though no one had paid. A company short of cash could look better funded just by mailing certificates.\n\nThe memo matters all the same. Rights that are used bring in new shares, often below the market price, so a shareholder who ignores them ends up owning a smaller piece of the company. An investor who looks only at the equity accounts would not see that coming. The number of rights and their price are what tells them how many more shares there may be.",
+          "followups": [
+            "How do new shares affect ownership percentages?",
+            "What is recorded when the rights are exercised?",
+            "What entry is made when rights expire?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-stockholders-equity.stock-rights.card-plain": 1,
+        "far-stockholders-equity.stock-rights.card-example": 1,
+        "far-stockholders-equity.stock-rights.card-matters": 1
+      }
+    },
+    {
+      "question": "far-stockholders-equity.subscriptions-receivable",
+      "hash": "5ecf65a47d22",
+      "answers": [
+        {
+          "id": "far-stockholders-equity.subscriptions-receivable.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Someone has promised to buy shares but has not paid yet. That sounds like any other amount owed to the company, but the promise is a softer one. A customer who owes money has already taken the goods. A subscriber has not received the shares, and if they back out, a company often lets them go.\n\nSo the books show the promised shares in equity and then subtract the part that has not been paid. What is left is the money that has actually arrived, which is all the owners have really put in so far.",
+          "followups": [
+            "When are the subscribed shares issued?",
+            "What evidence would allow asset treatment?",
+            "What is Common Stock Subscribed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-stockholders-equity.subscriptions-receivable.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. receives subscriptions for 1,000 shares of $2 par stock at $30 and collects 40% down.\n\n- Common Stock Subscribed: 1,000 × $2 = $2,000\n- APIC: 1,000 × $28 = $28,000\n- Less Stock Subscriptions Receivable: $30,000 - $12,000 = ($18,000)\n\nEquity rises by $2,000 + $28,000 - $18,000 = **$12,000**, exactly the cash Grizzly received. When the subscribers pay the last $18,000, the deduction disappears, the shares are issued, and Common Stock Subscribed becomes Common Stock.",
+          "followups": [
+            "What entry records the final payment?",
+            "What if a subscriber never pays the balance?",
+            "What if the balance arrives within a few weeks?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-stockholders-equity.subscriptions-receivable.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Imagine a start-up whose founders' friends sign subscriptions for $1 million and pay nothing. If the receivable were an asset, the balance sheet would show $1 million of assets and $1 million of equity: a well-funded company, on paper. A bank might lend to it, and a supplier might ship on credit.\n\nWith the unpaid promises deducted, equity shows zero from those subscriptions until cash comes in. An outside investor has no way to judge whether the subscribers are good for the money, and this presentation does not ask them to.",
+          "followups": [
+            "How do ordinary receivables differ from these?",
+            "Which other accounts are deducted from equity?",
+            "How is a subscription first recorded?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-stockholders-equity.subscriptions-receivable.card-plain": 1,
+        "far-stockholders-equity.subscriptions-receivable.card-example": 1,
+        "far-stockholders-equity.subscriptions-receivable.card-matters": 1
+      }
+    },
+    {
+      "question": "far-stockholders-equity.issued-vs-outstanding",
+      "hash": "49d2c91bd8da",
+      "answers": [
+        {
+          "id": "far-stockholders-equity.issued-vs-outstanding.card-plain.v1",
+          "preset": "card-plain",
+          "text": "\"Issued\" counts every share the company has ever sold and not cancelled. \"Outstanding\" counts the ones that people outside the company hold today. The 5,000 shares in treasury were sold and then bought back, so they are in the first count but not the second.\n\nA stock dividend goes to shareholders, and the company does not pay dividends to itself. So the 10% applies only to the 75,000 shares in other people's hands. The 7,500 new shares are both issued and outstanding, so both counts go up by the same number.",
+          "followups": [
+            "What are authorized shares?",
+            "What happens if the treasury shares are retired?",
+            "How would a 2-for-1 split change both counts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-stockholders-equity.issued-vs-outstanding.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the shares outstanding.** 80,000 - 5,000 = 75,000.\n2. **Compute the stock dividend on them.** 75,000 × 10% = 7,500 new shares.\n3. **Update the issued count.** 80,000 + 7,500 = **87,500**.\n4. **Update the outstanding count.** 75,000 + 7,500 = **82,500**.\n5. **Check.** 87,500 - 82,500 = 5,000, still the number in treasury.\n\nThe usual slip is to take 10% of the 80,000 issued. That adds 8,000 shares and gives 88,000 and 83,000, as if the company had paid a dividend on its own treasury shares.",
+          "followups": [
+            "What if the treasury shares are then reissued?",
+            "What entry records this 10% dividend?",
+            "Which count sets the Common Stock balance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-stockholders-equity.issued-vs-outstanding.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The two counts feed different numbers. Common Stock carries the par of every share **issued**. Dividends, votes, and per-share figures use the shares **outstanding**.\n\nSuppose the company had 82,500 shares outstanding all year and earned $330,000. Earnings per share are $4.00. Divide by the 87,500 issued instead and they drop to about $3.77, which makes the company look less profitable to anyone valuing its stock. Mix the counts the other way, and Common Stock no longer agrees with the number of shares the company has issued.",
+          "followups": [
+            "Do treasury shares have voting rights?",
+            "Which count does book value per share use?",
+            "Does buying treasury stock change shares issued?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-stockholders-equity.issued-vs-outstanding.card-plain": 1,
+        "far-stockholders-equity.issued-vs-outstanding.card-steps": 1,
+        "far-stockholders-equity.issued-vs-outstanding.card-matters": 1
+      }
+    },
+    {
+      "question": "far-stockholders-equity.mandatorily-redeemable-preferred",
+      "hash": "888cb99b523a",
+      "answers": [
+        {
+          "id": "far-stockholders-equity.mandatorily-redeemable-preferred.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The word \"stock\" is on the certificate, but look at what the company has agreed to. On a set date it must hand the money back, and until then it pays a fixed amount each year. That is a loan, whatever it is called. So it goes with the debts, and the yearly payment is interest.\n\nCallable preferred is different because the company **may** buy it back and is free not to. With convertible preferred, the holder may swap it for common shares. In neither case does the company have to pay the money back, so both stay with the owners.",
+          "followups": [
+            "What if the holder can demand redemption?",
+            "What is temporary equity?",
+            "How are dividends on callable preferred reported?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-stockholders-equity.mandatorily-redeemable-preferred.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. issues two kinds of preferred stock:\n\n- $500,000 paying 6%, which Cub **must** redeem in ten years\n- $300,000 paying 5%, which Cub **may** call at any time\n\nThe first is a $500,000 liability. Its $500,000 × 6% = $30,000 a year is interest expense and lowers net income. The second is equity. Its $300,000 × 5% = $15,000 a year is a dividend, charged to retained earnings, and net income never sees it.\n\nBoth hand cash to people called preferred stockholders. Only the first comes with a promise Cub cannot get out of.",
+          "followups": [
+            "What if Cub called the second issue?",
+            "What if holders could require redemption of the second?",
+            "Why is the first issue's payment called interest?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-stockholders-equity.mandatorily-redeemable-preferred.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Call it equity and a heavily indebted company can look solid. Suppose a company has $1,000,000 of other debt and $1,000,000 of other equity, and issues $500,000 of stock it must redeem. Shown as equity, it owes 67 cents for each dollar of equity. Shown for what it is, it owes $1.50.\n\nNet income is flattered as well, because the yearly payments would skip the income statement. A lender who trusted those figures would not learn that $500,000 of cash has to go out on a fixed date, ahead of any chance to reduce dividends.",
+          "followups": [
+            "Which preferred stock features keep it in equity?",
+            "What makes an obligation unconditional?",
+            "How do SEC registrants report puttable preferred?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-stockholders-equity.mandatorily-redeemable-preferred.card-plain": 1,
+        "far-stockholders-equity.mandatorily-redeemable-preferred.card-example": 1,
+        "far-stockholders-equity.mandatorily-redeemable-preferred.card-matters": 1
+      }
+    },
+    {
+      "question": "far-stockholders-equity.preferred-conversion",
+      "hash": "0ea6ba6e5c7a",
+      "answers": [
+        {
+          "id": "far-stockholders-equity.preferred-conversion.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Some owners are trading one kind of share for another. No cash comes in, none goes out, and nobody stops being an owner. So nothing has been gained or lost.\n\nThe company received $104,000 when it first sold the preferred stock. That is what those owners put in, and it is still what they have put in after the swap. The entry just moves the $104,000 from the preferred lines to the common lines. What the common shares trade for today does not come into it.",
+          "followups": [
+            "Does total equity change on conversion?",
+            "What if dividends were in arrears?",
+            "How is convertible preferred classified before conversion?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-stockholders-equity.preferred-conversion.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Take out the preferred.** Remove its par, $100,000, and its APIC, $104,000 - $100,000 = $4,000. Together that is the $104,000 carrying amount.\n2. **Put in the new shares at par.** 10,000 × $2 = $20,000 to Common Stock.\n3. **Credit the rest to APIC (Common).** $104,000 - $20,000 = **$84,000**.\n4. **Check.** Debits and credits are both $104,000, and total equity has not moved.\n\nThe common slip is to forget the $4,000 of APIC on the preferred. That leaves APIC on shares that no longer exist and only $80,000 for the common stock.",
+          "followups": [
+            "What if the common par were $5?",
+            "What if only half the preferred converted?",
+            "Does the common stock's market price ever matter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-stockholders-equity.preferred-conversion.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If companies recorded the new shares at market value, a conversion could throw off a large \"loss\". Say the common trades at $15. The 10,000 shares would go in at $150,000, and $46,000 would have to be charged somewhere, although the company gave up nothing but paper.\n\nKeeping the old amount avoids that, but it leaves readers with something to notice. After the swap there are 10,000 more common shares to divide the profits among, and no more preferred dividend to pay first. A common stockholder should look at the share count, because the total on the equity section will not have changed.",
+          "followups": [
+            "How does conversion change book value per share?",
+            "Is a gain ever recorded with owners?",
+            "What happens to retained earnings here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-stockholders-equity.preferred-conversion.card-plain": 1,
+        "far-stockholders-equity.preferred-conversion.card-steps": 1,
+        "far-stockholders-equity.preferred-conversion.card-matters": 1
+      }
+    },
+    {
+      "question": "far-stockholders-equity.dividends-in-arrears",
+      "hash": "28d07b3bafe3",
+      "answers": [
+        {
+          "id": "far-stockholders-equity.dividends-in-arrears.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Nobody can claim a dividend until the board votes to pay one. When a company skips the dividend on cumulative preferred stock, the holders do not become creditors. They keep their place at the front of the line: before common stockholders get a cent, the missed payments must be made up.\n\nThe company could go for years without paying anyone, and it would not be in default. So there is no debt to record. But common stockholders need to know how long the line in front of them is, and the notes tell them.",
+          "followups": [
+            "What if the preferred were noncumulative?",
+            "When does a dividend become a liability?",
+            "Do arrears affect book value per share?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-stockholders-equity.dividends-in-arrears.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries has $1,000,000 of 5% cumulative preferred stock and skips its $50,000 dividend in Years 1 and 2. At the end of Year 2, its balance sheet shows no liability for them. The notes disclose **$100,000 of dividends in arrears**.\n\nIn Year 3 the board declares $180,000. Now there is a liability, for the full $180,000, and it is shared out in order:\n\n- Preferred, arrears: $100,000\n- Preferred, Year 3: $50,000\n- Common: $180,000 - $150,000 = $30,000",
+          "followups": [
+            "What if the board had declared only $120,000?",
+            "What entry is made on the declaration date?",
+            "What would noncumulative preferred receive?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-stockholders-equity.dividends-in-arrears.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A common stockholder looking at a healthy bank balance might expect a dividend soon. If $100,000 of arrears stands in front and the notes do not say so, that hope rests on money that belongs to someone else first. A buyer of the common stock could overpay for the same reason.\n\nRecording the arrears as a liability misleads in the other direction. The company would show a debt that nobody can collect, retained earnings would be too low, and it might seem to break a loan agreement that limits its debts. The notes give the warning without inventing an obligation.",
+          "followups": [
+            "How are arrears used in dividend allocation?",
+            "Can a company skip common dividends too?",
+            "Which preferred stock features affect dividends?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-stockholders-equity.dividends-in-arrears.card-plain": 1,
+        "far-stockholders-equity.dividends-in-arrears.card-example": 1,
+        "far-stockholders-equity.dividends-in-arrears.card-matters": 1
+      }
+    },
+    {
+      "question": "far-stockholders-equity.cumulative-dividend-allocation",
+      "hash": "1770b34c1de3",
+      "answers": [
+        {
+          "id": "far-stockholders-equity.cumulative-dividend-allocation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Preferred stockholders are first in line, and \"cumulative\" means that the company keeps a tab for them. Their dividend is $20,000 a year. Last year it was skipped, so $20,000 is on the tab.\n\nNow the board hands out $70,000. The tab is cleared first, then this year's $20,000 is paid. That is $40,000 before anyone else gets a turn. Common stockholders receive the $30,000 left over. If the preferred were noncumulative, there would be no tab, and last year's dividend would simply be lost.",
+          "followups": [
+            "What if only $30,000 had been declared?",
+            "Were the arrears a liability before this?",
+            "What if the preferred were participating too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-stockholders-equity.cumulative-dividend-allocation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the yearly preferred dividend.** 5,000 × $100 = $500,000 of par, and $500,000 × 4% = $20,000.\n2. **Pay the arrears first.** One missed year: $20,000.\n3. **Pay the current year.** Another $20,000, so preferred gets $20,000 + $20,000 = **$40,000**.\n4. **Give common the rest.** $70,000 - $40,000 = **$30,000**.\n\nTwo slips are common. One is to pay only the arrears or only the current year, which leaves common with $50,000. The other is to count the year of the declaration as part of the arrears. \"One year in arrears\" means one earlier year.",
+          "followups": [
+            "What if there were two years in arrears?",
+            "What is common's dividend per share?",
+            "What journal entry records the $70,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-stockholders-equity.cumulative-dividend-allocation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Forget the arrears, and the company would send $50,000 to common stockholders instead of $30,000. It would have paid out $20,000 that the preferred holders were entitled to first. Asking common stockholders for it back is hard, so the company may have to find another $20,000.\n\nThe split also tells a buyer of the common stock what to expect. It received only $30,000 this year because a tab had to be cleared. In a year with no arrears, the same $70,000 would leave it $50,000. A buyer who does not know which kind of year this was could badly misjudge the shares.",
+          "followups": [
+            "Where are arrears disclosed before declaration?",
+            "How do arrears affect book value per share?",
+            "What makes preferred stock preferred?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-stockholders-equity.cumulative-dividend-allocation.card-plain": 1,
+        "far-stockholders-equity.cumulative-dividend-allocation.card-steps": 1,
+        "far-stockholders-equity.cumulative-dividend-allocation.card-matters": 1
+      }
+    },
+    {
+      "question": "far-stockholders-equity.fully-participating-preferred",
+      "hash": "9c1d27e7dadc",
+      "answers": [
+        {
+          "id": "far-stockholders-equity.fully-participating-preferred.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ordinary preferred stock gets its fixed dividend and leaves the table. Fully participating preferred stays for a second helping.\n\nIt works in rounds. Preferred gets its 5% first. Common then gets 5% on its own par, so the two are even. After that nobody is ahead, and what remains is shared by size: preferred has $200,000 of the $1,000,000 of par, so it takes a fifth of the last $40,000. When there is enough to go around, everyone ends at the same rate, which is 9% here.",
+          "followups": [
+            "What if dividends were only $30,000?",
+            "What does partially participating mean?",
+            "What if the preferred were also cumulative?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-stockholders-equity.fully-participating-preferred.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Preferred's stated dividend.** 5% × $200,000 = $10,000.\n2. **Match the rate for common.** 5% × $800,000 = $40,000.\n3. **Find what is left.** $90,000 - $10,000 - $40,000 = $40,000.\n4. **Share it by par.** Preferred has $200,000 ÷ $1,000,000 = 20%, so 20% × $40,000 = $8,000.\n5. **Add preferred's two parts.** $10,000 + $8,000 = **$18,000**.\n\nAs a check, $18,000 ÷ $200,000 = 9%, and common's $72,000 ÷ $800,000 = 9%. The slip is to skip Step 2 and share $80,000 straight away, which gives preferred $10,000 + $16,000 = $26,000.",
+          "followups": [
+            "What would nonparticipating preferred receive?",
+            "How would one year of arrears change this?",
+            "What if participation were capped at 7%?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-stockholders-equity.fully-participating-preferred.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Whether the preferred participates decides who gets the benefit of a good year. Here it takes $18,000 instead of $10,000, and common stockholders receive $72,000 instead of $80,000. In a much better year the gap grows, because preferred keeps a fifth of every extra dollar.\n\nSomeone about to buy the common stock who assumes that the preferred is stuck at 5% will expect too much. Someone buying the preferred who misses the word \"participating\" will treat it like a bond with a fixed payment and offer too little. The term sits in the notes, not in the dollar amounts.",
+          "followups": [
+            "What happens to common in a poor year?",
+            "Do the two classes always reach equal rates?",
+            "Does participation change preferred's classification?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-stockholders-equity.fully-participating-preferred.card-plain": 1,
+        "far-stockholders-equity.fully-participating-preferred.card-steps": 1,
+        "far-stockholders-equity.fully-participating-preferred.card-matters": 1
+      }
+    },
+    {
+      "question": "far-stockholders-equity.treasury-stock-nature",
+      "hash": "54fe7b0d65c4",
+      "answers": [
+        {
+          "id": "far-stockholders-equity.treasury-stock-nature.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Owning your own shares is like holding an IOU you wrote to yourself. It is worth nothing to you. When a company buys back stock, cash goes to the owners who are leaving, and what is left for the owners as a whole gets smaller. That is why the cost is subtracted from equity instead of listed with the assets.\n\nSelling the shares again for more is not a profit either. New owners simply put in more than the old ones took out. The difference belongs with the money owners contributed, not with what the business earned.",
+          "followups": [
+            "Do treasury shares receive dividends or votes?",
+            "Why do companies buy back their stock?",
+            "What is the par value method?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-stockholders-equity.treasury-stock-nature.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. has assets of $900,000, liabilities of $200,000, and equity of $700,000. It buys back some of its shares for $50,000.\n\nAssets fall to $850,000 and equity to $650,000, with treasury stock shown as a $50,000 deduction. Nothing called an asset takes the cash's place.\n\nA year later Koala sells the same shares for $58,000. Assets and equity both rise by $58,000. The extra **$8,000 goes to APIC (Treasury Stock)**. Koala's net income is not affected by either transaction.",
+          "followups": [
+            "What if Koala had sold them for $45,000?",
+            "What if Koala retired the shares instead?",
+            "What are the entries for both transactions?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-stockholders-equity.treasury-stock-nature.card-matters.v1",
+          "preset": "card-matters",
+          "text": "No one knows a company's prospects better than its own managers. If profits on its shares counted as income, they could buy just before good news, sell just after, and report the difference as earnings, taken from the very shareholders who sold too early.\n\nThe balance sheet is at risk as well. Show $50,000 of treasury stock as an asset, and total assets and equity stay where they were, though the cash is gone. A lender reading that would think there is $50,000 more behind the loan than there is.",
+          "followups": [
+            "When does treasury stock reduce retained earnings?",
+            "How does a buyback affect shares outstanding?",
+            "Is treasury stock the same as retired stock?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-stockholders-equity.treasury-stock-nature.card-plain": 1,
+        "far-stockholders-equity.treasury-stock-nature.card-example": 1,
+        "far-stockholders-equity.treasury-stock-nature.card-matters": 1
+      }
+    },
+    {
+      "question": "far-stockholders-equity.treasury-stock-purchase",
+      "hash": "cb2e13ae2048",
+      "answers": [
+        {
+          "id": "far-stockholders-equity.treasury-stock-purchase.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company spent $35,000 to take 1,000 of its shares off the market. The cost method records just that and leaves everything else alone. It treats the shares as parked: they might be sold again, or they might be cancelled, and the books will deal with that when it happens.\n\nThat is why the $5 par and the $20 original price do not appear. They belong to the day the shares were first sold. The shares still count as issued, so Common Stock and APIC stay as they are, and one deduction shows what the buyback cost.",
+          "followups": [
+            "How many shares are outstanding afterward?",
+            "What would the par value method record?",
+            "What happens when these shares are reissued?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-stockholders-equity.treasury-stock-purchase.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the cost.** 1,000 × $35 = $35,000.\n2. **Record it.** Debit Treasury Stock and credit Cash for **$35,000**.\n3. **Leave the other equity accounts alone.** Common Stock still holds the $5,000 of par, and APIC still holds the $15,000 above par from the original sale at $20.\n4. **See the effect.** Total equity falls by $35,000, shares outstanding fall by 1,000, and shares issued stay the same.\n\nThe slip is to bring in the $5 par or the $20 price, for example by debiting Treasury Stock for $5,000. Those amounts belong in the par value method.",
+          "followups": [
+            "What if 400 shares are resold at $40?",
+            "What if all 1,000 shares are retired?",
+            "What would the par value entry look like?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-stockholders-equity.treasury-stock-purchase.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A buyback moves a company closer to its debts. Cash falls by $35,000 and equity falls by $35,000, while every loan stays the same size. If equity was $100,000 against $100,000 of debt, the company now owes $1.54 for each dollar of equity instead of $1.00. A lender who set a limit on that ratio wants to see the change at once.\n\nRecording the purchase as an investment would hide it, with assets and equity both $35,000 too high. Keeping the full cost in one account also gives the company the figure it needs later, to tell whether a resale brought in more or less.",
+          "followups": [
+            "Why does no gain or loss appear?",
+            "Where is treasury stock shown on the balance sheet?",
+            "What if the shares were donated instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-stockholders-equity.treasury-stock-purchase.card-plain": 1,
+        "far-stockholders-equity.treasury-stock-purchase.card-steps": 1,
+        "far-stockholders-equity.treasury-stock-purchase.card-matters": 1
+      }
+    },
+    {
+      "question": "far-stockholders-equity.treasury-reissue-above-cost",
+      "hash": "71788049313d",
+      "answers": [
+        {
+          "id": "far-stockholders-equity.treasury-reissue-above-cost.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company paid $20 for each of these shares and has now sold them for $26. If they were shares of some other company, the $6 would be a profit. But these are its own shares, and the buyers are becoming its owners. Money that owners pay in is an investment in the company, not something the company earned.\n\nSo the $10,000 comes off Treasury Stock, because the shares are no longer parked there, and the extra $3,000 joins paid-in capital. Total equity goes up by all of the $13,000 received.",
+          "followups": [
+            "What if the shares were reissued at $18?",
+            "Why does par value play no part?",
+            "How would the par value method record this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-stockholders-equity.treasury-reissue-above-cost.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the cash received.** 500 × $26 = $13,000.\n2. **Remove the shares at what they cost.** 500 × $20 = $10,000, credited to Treasury Stock.\n3. **Credit the difference to paid-in capital.** $13,000 - $10,000 = **$3,000** to APIC (Treasury Stock).\n\nTotal equity rises by $13,000: $10,000 because the deduction gets smaller, and $3,000 from the new APIC.\n\nOne slip is to credit a $3,000 gain. The other is to split the $13,000 between par and APIC, as in a new issue of stock. Under the cost method, the comparison is always with cost.",
+          "followups": [
+            "What if only 300 shares were reissued?",
+            "What happens if the next batch sells below cost?",
+            "How does this change shares outstanding?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-stockholders-equity.treasury-reissue-above-cost.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Put the $3,000 in income, and the company reports a profit from trading with its own shareholders. On a large buyback program it could be millions. An investor would credit the business with earnings that customers never paid for and that depend only on the share price.\n\nThe separate account has a purpose later on. If the company resells other treasury shares for less than they cost, the shortfall is taken from APIC (Treasury Stock) before it touches retained earnings. Record a gain instead, and that cushion is missing when it is needed.",
+          "followups": [
+            "Can APIC (Treasury Stock) go below zero?",
+            "Does the reissue affect Common Stock?",
+            "Why is this different from selling an investment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-stockholders-equity.treasury-reissue-above-cost.card-plain": 1,
+        "far-stockholders-equity.treasury-reissue-above-cost.card-steps": 1,
+        "far-stockholders-equity.treasury-reissue-above-cost.card-matters": 1
+      }
+    },
+    {
+      "question": "far-stockholders-equity.treasury-reissue-below-cost",
+      "hash": "93a00c6786fc",
+      "answers": [
+        {
+          "id": "far-stockholders-equity.treasury-reissue-below-cost.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company bought these shares at $30 and could get only $25 for them. The missing $5,000 has to come from somewhere, but it cannot be a loss in income, because this is business with owners, not with customers.\n\nIt comes first from extra money earned on earlier treasury share sales, which is what APIC (Treasury Stock) has saved up. There is $3,000 there. Once that is empty, the last $2,000 comes out of retained earnings, the profits that belong to the owners who stayed.",
+          "followups": [
+            "What if APIC (Treasury Stock) had been zero?",
+            "What if it had held $8,000?",
+            "Why not charge ordinary common stock APIC?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-stockholders-equity.treasury-reissue-below-cost.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the cash.** 1,000 × $25 = $25,000.\n2. **Remove the shares at cost.** 1,000 × $30 = $30,000, credited to Treasury Stock.\n3. **Find the shortfall.** $30,000 - $25,000 = $5,000.\n4. **Use APIC (Treasury Stock) first.** All of its $3,000.\n5. **Take the rest from retained earnings.** $5,000 - $3,000 = **$2,000**.\n6. **Check.** $25,000 + $3,000 + $2,000 = $30,000.\n\nThe slip is to charge the whole $5,000 to APIC (Treasury Stock) and leave it $2,000 below zero. Another is to report a $5,000 loss on the income statement.",
+          "followups": [
+            "What if the shares were reissued at $28?",
+            "How much does total equity change?",
+            "What if the shares sold above cost next time?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-stockholders-equity.treasury-reissue-below-cost.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Buying at $30 and selling at $25 cost the remaining shareholders $5,000, and the income statement will never mention it. The only trace is in equity: a treasury account that is empty and retained earnings that are $2,000 lower. An investor who reads just the earnings could miss a buyback program that keeps losing money.\n\nIt touches dividends as well, since the company now has $2,000 less of retained earnings to pay them from. If the shortfall were left as a negative APIC balance, retained earnings would look $2,000 higher than they should.",
+          "followups": [
+            "Where can readers see changes in retained earnings?",
+            "What else can reduce retained earnings?",
+            "How does the par value method treat a reissue?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-stockholders-equity.treasury-reissue-below-cost.card-plain": 1,
+        "far-stockholders-equity.treasury-reissue-below-cost.card-steps": 1,
+        "far-stockholders-equity.treasury-reissue-below-cost.card-matters": 1
+      }
+    },
+    {
+      "question": "far-stockholders-equity.retirement-above-issue-price",
+      "hash": "86127093ffa6",
+      "answers": [
+        {
+          "id": "far-stockholders-equity.retirement-above-issue-price.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Retiring shares wipes them out as if they had never been sold. Years ago, owners paid $15 for each of these shares, $1 as par and $14 as APIC. Both amounts come off the books, because the shares they describe are gone.\n\nBut the company paid $22 to get each share back. The extra $7 was not part of what those owners put in. It is a share of the company's success, handed to people on their way out, so it comes from retained earnings, much as a dividend would.",
+          "followups": [
+            "What if the shares cost less than $15?",
+            "What other ways does GAAP allow for the excess?",
+            "Does retirement change shares outstanding?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-stockholders-equity.retirement-above-issue-price.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Remove the treasury stock at cost.** 1,000 × $22 = $22,000, a credit.\n2. **Remove the par.** 1,000 × $1 = $1,000.\n3. **Remove the original APIC.** 1,000 × ($15 - $1) = $14,000.\n4. **Charge the excess to retained earnings.** $22,000 - $1,000 - $14,000 = **$7,000**, or 1,000 × ($22 - $15).\n5. **Check.** $1,000 + $14,000 + $7,000 = $22,000.\n\nTotal equity does not change today. It already fell by $22,000 when the shares were bought. The slip is to take out $15 of APIC for each share, forgetting that $1 of the issue price was par.",
+          "followups": [
+            "What if the shares had cost $12?",
+            "What if they were retired without entering treasury?",
+            "What if the whole excess went to retained earnings?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-stockholders-equity.retirement-above-issue-price.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Total equity is the same before and after, so a mistake here shows up only in the pieces. Leave out the $7,000 charge, and retained earnings look $7,000 larger than what is left for future dividends. Report it as a loss, and a deal with departing owners drags down the year's income.\n\nThe share count needs the entry too. Until the shares are retired, Common Stock includes the par of 1,000 shares that will never come back. And since GAAP allows more than one way to charge the excess, an investor comparing two companies' APIC should check which one each uses.",
+          "followups": [
+            "Why did equity fall earlier, not now?",
+            "What is APIC (Retirement of Stock)?",
+            "Which shares does the Common Stock account count?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-stockholders-equity.retirement-above-issue-price.card-plain": 1,
+        "far-stockholders-equity.retirement-above-issue-price.card-steps": 1,
+        "far-stockholders-equity.retirement-above-issue-price.card-matters": 1
+      }
+    },
+    {
+      "question": "far-stockholders-equity.par-value-method-purchase",
+      "hash": "3485e53a6c46",
+      "answers": [
+        {
+          "id": "far-stockholders-equity.par-value-method-purchase.card-plain.v1",
+          "preset": "card-plain",
+          "text": "This method acts as if the shares were gone for good. When they were first sold, owners paid $20 a share: $5 of par and $15 above it. Buying them back undoes that sale. The $15 leaves APIC right away, and the $5 of par sits in Treasury Stock as a deduction until the shares are resold or formally cancelled.\n\nThe company paid $24, which is $4 more than those owners put in. That extra comes out of retained earnings, because it is a payout of past profits to shareholders who are leaving.",
+          "followups": [
+            "How are the shares recorded if reissued later?",
+            "What if they were bought back at $17?",
+            "Which method do most companies use?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-stockholders-equity.par-value-method-purchase.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the cash paid.** 1,000 × $24 = $24,000, a credit.\n2. **Record Treasury Stock at par.** 1,000 × $5 = $5,000.\n3. **Remove the original APIC.** 1,000 × ($20 - $5) = $15,000.\n4. **Charge the rest to retained earnings.** $24,000 - $5,000 - $15,000 = **$4,000**, or 1,000 × ($24 - $20).\n\nCompare the cost method, which would debit Treasury Stock for the whole $24,000 and touch nothing else. That is the slip to watch for: mixing the two and putting $24,000 in Treasury Stock while also taking $15,000 out of APIC.",
+          "followups": [
+            "What if the shares are reissued at $30?",
+            "How would retirement be recorded under this method?",
+            "What if the original price had been $26?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-stockholders-equity.par-value-method-purchase.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Both methods lower total equity by $24,000, but they leave very different lines behind. Here Treasury Stock shows only $5,000. An investor who reads that line to see how much the company has spent on buybacks would miss $19,000 of it, now spread through APIC and retained earnings.\n\nRetained earnings also take the $4,000 at once, instead of only when the shares are resold at a loss or retired. So a company using this method can show a little less profit available for dividends than one that made the same purchase under the cost method. Know the method before you compare.",
+          "followups": [
+            "Is total equity ever different between the methods?",
+            "Where is Treasury Stock deducted under each method?",
+            "Does either method change the Common Stock account?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-stockholders-equity.par-value-method-purchase.card-plain": 1,
+        "far-stockholders-equity.par-value-method-purchase.card-steps": 1,
+        "far-stockholders-equity.par-value-method-purchase.card-matters": 1
+      }
+    },
+    {
+      "question": "far-stockholders-equity.cash-dividend-dates",
+      "hash": "d80a331076d0",
+      "answers": [
+        {
+          "id": "far-stockholders-equity.cash-dividend-dates.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A dividend moves in three stages: a promise, a guest list, and a payment.\n\nWhen the board declares the dividend, the company owes the money, so the debt goes on the books that day. The record date only settles whose names are on the list. The company owes the same total whoever holds the shares, so there is nothing to record. On the payment date the money goes out and the debt disappears.\n\nNotice that the owners' equity shrinks at the promise, not at the payment.",
+          "followups": [
+            "Which shares does the dividend cover?",
+            "What is the Dividends Declared account?",
+            "Can a board skip declaring dividends?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-stockholders-equity.cash-dividend-dates.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. has 40,000 shares outstanding. On December 10, Year 1, it declares a dividend of $0.50 a share, for holders of record on December 28, payable January 15.\n\n```journal\nDec 10\nDr. Retained Earnings[e] 20,000\nCr. Dividends Payable[l] 20,000\n```\n\nOn December 28 it records nothing. Its December 31 balance sheet shows the **$20,000 liability**, although no cash has moved.\n\n```journal\nJan 15\nDr. Dividends Payable[l] 20,000\nCr. Cash[a] 20,000\n```\n\nThe dividend reduces Year 1's retained earnings and Year 2's cash.",
+          "followups": [
+            "What if Kodiak also held treasury shares?",
+            "When does the dividend reduce total equity?",
+            "What if someone sells shares on December 30?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-stockholders-equity.cash-dividend-dates.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The gap between declaring and paying often runs over year-end. A company that waits for the payment to record a $20,000 dividend shows $20,000 too little in liabilities and $20,000 too much in equity on December 31. A bank working out whether it can meet its short-term debts would be missing a bill that is due in two weeks.\n\nThe record date matters to a different person: the buyer or seller of the shares. It decides which of them gets the money. Recording an entry then would count the dividend twice.",
+          "followups": [
+            "Do stock dividends create a liability?",
+            "When does a property dividend become a liability?",
+            "Are undeclared preferred dividends a liability?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-stockholders-equity.cash-dividend-dates.card-plain": 1,
+        "far-stockholders-equity.cash-dividend-dates.card-example": 1,
+        "far-stockholders-equity.cash-dividend-dates.card-matters": 1
+      }
+    },
+    {
+      "question": "far-stockholders-equity.dividend-on-outstanding-shares",
+      "hash": "78c657ae23ed",
+      "answers": [
+        {
+          "id": "far-stockholders-equity.dividend-on-outstanding-shares.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A dividend goes to the people who own the company. The 8,000 shares in treasury belong to the company itself, and paying itself a dividend would only move money from one pocket to the other.\n\nSo count the shares that other people hold, 92,000, and pay $2 on each. That is $184,000. The company owes it from the day the board declares it, which is why the entry credits a liability and not cash.",
+          "followups": [
+            "When is the cash entry made?",
+            "Do stock dividends skip treasury shares too?",
+            "What if the treasury shares were reissued first?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-stockholders-equity.dividend-on-outstanding-shares.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the shares outstanding.** 100,000 - 8,000 = 92,000.\n2. **Multiply by the dividend.** 92,000 × $2 = **$184,000**.\n3. **Record the declaration.** Debit Retained Earnings, which gets smaller, and credit Dividends Payable, since the cash has not gone out yet.\n\nOn the payment date, the company will debit Dividends Payable and credit Cash for the same $184,000.\n\nThe slip is to use the 100,000 shares issued, which gives $200,000. The extra $16,000 is $2 on each of the 8,000 treasury shares, owed to nobody.",
+          "followups": [
+            "What happens on the record date?",
+            "What if retained earnings were only $150,000?",
+            "What if there were also preferred stock?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-stockholders-equity.dividend-on-outstanding-shares.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Record $200,000, and the balance sheet carries a $16,000 debt that no one will ever collect. Liabilities are too high and retained earnings too low, and the mistake stays there after the payment, when $184,000 goes out and $16,000 is left behind in Dividends Payable.\n\nSomeone then has to explain it. It may look like uncashed checks or a missed payment to a shareholder. In the meantime, a lender sees more short-term debt than exists, and the board thinks that it has $16,000 less in retained earnings for the next dividend.",
+          "followups": [
+            "What rights do treasury shares lack?",
+            "Which other figures use shares outstanding?",
+            "What is the difference between issued and outstanding?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-stockholders-equity.dividend-on-outstanding-shares.card-plain": 1,
+        "far-stockholders-equity.dividend-on-outstanding-shares.card-steps": 1,
+        "far-stockholders-equity.dividend-on-outstanding-shares.card-matters": 1
+      }
+    },
+    {
+      "question": "far-stockholders-equity.liquidating-dividend",
+      "hash": "bda35a62afed",
+      "answers": [
+        {
+          "id": "far-stockholders-equity.liquidating-dividend.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A dividend is normally a share of the profits. This company has only $250,000 of past profits left to give out, but it is paying $330,000. The other $80,000 is not profit at all. It is part of the money that stockholders put into the company, going back to them.\n\nIt is like a bank that pays you $33 of \"interest\" when your account earned $25. The other $8 came out of your own deposit. That part is charged to APIC, where the owners' investment is kept.",
+          "followups": [
+            "Why is it called a liquidating dividend?",
+            "Can a dividend be liquidating with enough retained earnings?",
+            "How do mining companies end up paying these?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-stockholders-equity.liquidating-dividend.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Compare the dividend with retained earnings.** $330,000 is more than $250,000, so part of it is liquidating.\n2. **Charge retained earnings as far as they go.** **$250,000**, which brings the account to zero.\n3. **Charge the rest to APIC.** $330,000 - $250,000 = **$80,000**. APIC falls from $600,000 to $520,000.\n4. **Record what is owed.** Credit Dividends Payable for the full $330,000.\n\nThe slip is to charge all $330,000 to retained earnings and leave it $80,000 below zero. A dividend does not create a deficit. Once the profits are gone, it comes out of the owners' own investment.",
+          "followups": [
+            "What does the journal entry look like?",
+            "How much does total equity fall?",
+            "What if the board calls it all a capital return?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-stockholders-equity.liquidating-dividend.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A stockholder who receives $330 sees a generous payout and thinks that the investment is doing well. Nearly a quarter of it, $80, is the holder's own money coming back. If nobody says so, they may buy more shares for a \"yield\" that the company did not earn and cannot keep up.\n\nCreditors have a stake as well. The money that owners put in stands behind the company's debts, and here $80,000 of it is leaving. That is why the company must tell stockholders how much of a dividend is liquidating, and why the charge goes to APIC in plain sight.",
+          "followups": [
+            "When does the liability for this dividend arise?",
+            "How do stockholders learn the liquidating amount?",
+            "Does an ordinary dividend ever touch APIC?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-stockholders-equity.liquidating-dividend.card-plain": 1,
+        "far-stockholders-equity.liquidating-dividend.card-steps": 1,
+        "far-stockholders-equity.liquidating-dividend.card-matters": 1
+      }
+    },
+    {
+      "question": "far-stockholders-equity.property-dividend",
+      "hash": "860af6ceea48",
+      "answers": [
+        {
+          "id": "far-stockholders-equity.property-dividend.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Picture the company selling the investments for $55,000 and then paying the $55,000 to its shareholders in cash. It would report a $15,000 gain on the sale and a $55,000 dividend.\n\nHanding over the investments directly ends in the same place. The shareholders receive something worth $55,000, and the company gives up something that has gained $15,000 while it owned it. So the books show the same two events: first bring the asset up to today's value, then pay it out at that value.",
+          "followups": [
+            "What if fair value were below the carrying amount?",
+            "What entry is made on the payment date?",
+            "Which date's fair value is used?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-stockholders-equity.property-dividend.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Remeasure the investments.** $55,000 - $40,000 = $15,000. Debit Investments and credit a gain, reported in income.\n2. **Record the dividend at fair value.** Debit Retained Earnings and credit Property Dividends Payable for **$55,000**.\n3. **Later, hand over the asset.** Debit the payable and credit Investments for $55,000, so both reach zero.\n\nLeaving taxes aside, equity falls by $55,000 - $15,000 = $40,000, the amount the asset stood at before.\n\nThe slip is to record the dividend at the $40,000 carrying amount and skip the gain. The equity total comes out the same, but income is $15,000 too low.",
+          "followups": [
+            "Is the gain part of net income?",
+            "What if fair value changes before payment?",
+            "How does a cash dividend differ?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-stockholders-equity.property-dividend.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without the remeasurement, a company could give away its bad investments and never admit the loss. Say it holds shares that cost $90,000 and are now worth $30,000. It could pass them to its stockholders as a \"$90,000 dividend\". The loss would never reach the income statement, and the owners would believe that they had been given three times what they got.\n\nIn the case here, using $40,000 would understate both the year's income and the dividend by $15,000. Stockholders deserve to know what the thing they received is worth, and how the company did with it.",
+          "followups": [
+            "When does the property dividend reduce equity?",
+            "Which other dividends use fair value?",
+            "Does the asset's carrying amount ever matter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-stockholders-equity.property-dividend.card-plain": 1,
+        "far-stockholders-equity.property-dividend.card-steps": 1,
+        "far-stockholders-equity.property-dividend.card-matters": 1
+      }
+    },
+    {
+      "question": "far-stockholders-equity.small-stock-dividend",
+      "hash": "888e4626bab9",
+      "answers": [
+        {
+          "id": "far-stockholders-equity.small-stock-dividend.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A stock dividend hands shareholders more slices of the same pie. No money leaves, and everyone owns the same fraction as before.\n\nBecause 5% is so little, the market price is likely to stay close to $20, and shareholders tend to feel that they have received something worth $20 a share. So the company treats it as if it had paid out $200,000 and the owners had put it straight back in. That amount leaves retained earnings and becomes contributed capital. Total equity stays where it was.",
+          "followups": [
+            "What happens on the distribution date?",
+            "What if the dividend were 40%?",
+            "Does the shareholder's percentage change?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-stockholders-equity.small-stock-dividend.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Check the size.** 5% is below 20% to 25%, so it is small and uses fair value.\n2. **Count the new shares.** 5% × 200,000 = 10,000.\n3. **Value them.** 10,000 × $20 = **$200,000**, debited to Retained Earnings.\n4. **Credit the par.** 10,000 × $1 = $10,000 to Common Stock Dividend Distributable.\n5. **Credit the rest to APIC.** $200,000 - $10,000 = $190,000.\n\nThe slips are to use only the $10,000 of par, which is the rule for a large dividend, and to treat the distributable account as a liability. It will be settled with shares, not with cash.",
+          "followups": [
+            "What entry is made when the shares go out?",
+            "What if there were treasury shares?",
+            "How would a 2-for-1 split be recorded?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-stockholders-equity.small-stock-dividend.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Retained earnings are where readers look to judge how much a company could pay in cash dividends. This entry takes $200,000 out of them for good. Record the dividend at par instead, and retained earnings stay $190,000 too high, so shareholders may expect cash that the company has already turned into permanent capital.\n\nCalling the distributable account a liability does a different kind of harm. It adds a debt that will never be paid, and a lender would think the company owes more than it does. The name sounds like money owed, but only shares will go out.",
+          "followups": [
+            "Why is fair value used for small dividends?",
+            "Does total equity change?",
+            "Do stock dividends affect earnings per share?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-stockholders-equity.small-stock-dividend.card-plain": 1,
+        "far-stockholders-equity.small-stock-dividend.card-steps": 1,
+        "far-stockholders-equity.small-stock-dividend.card-matters": 1
+      }
+    },
+    {
+      "question": "far-stockholders-equity.large-stock-dividend-entry",
+      "hash": "adf94bfc3abe",
+      "answers": [
+        {
+          "id": "far-stockholders-equity.large-stock-dividend-entry.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Cut a pizza into more slices and each slice gets smaller. With 40% more shares and the same company behind them, each share is worth less: something near $30 ÷ 1.4, or about $21. So pricing the new shares at $30 would claim a value they will not have.\n\nA dividend this big is closer to a split than to a gift. The company records only what the law needs, the $1 of par on each new share, and moves $40,000 out of retained earnings.",
+          "followups": [
+            "What if the dividend were 10% instead?",
+            "What if it falls between 20% and 25%?",
+            "How is a stock split different?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-stockholders-equity.large-stock-dividend-entry.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Check the size.** 40% is well above 25%, so this is a large stock dividend and par value applies.\n2. **Count the new shares.** 40% × 100,000 = 40,000.\n3. **Multiply by par.** 40,000 × $1 = **$40,000**. Debit Retained Earnings and credit Common Stock Dividend Distributable.\n4. **Skip APIC.** The entry uses par alone, so there is no excess to credit.\n\nWhen the shares are handed out, Common Stock Dividend Distributable is debited and Common Stock is credited for $40,000.\n\nThe slip is to use the market price: 40,000 × $30 = $1,200,000. That is how a small stock dividend is measured.",
+          "followups": [
+            "Does total equity change at either date?",
+            "How many shares are outstanding afterward?",
+            "What if par value were $5?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-stockholders-equity.large-stock-dividend-entry.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Using $30 a share would strip $1,200,000 out of retained earnings for handing out new certificates. No money has left and the company is no poorer, but it might suddenly look unable to pay a cash dividend, or appear to have used up years of profit.\n\nPar keeps the entry in proportion to what happened. An investor still has to watch the per-share figures. With 40% more shares, earnings per share fall to about 71% of what they were. Without knowing about the dividend, someone could mistake that for a collapse in profits.",
+          "followups": [
+            "How are earlier earnings per share restated?",
+            "Why does a small dividend use fair value?",
+            "Is the distributable account a liability?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-stockholders-equity.large-stock-dividend-entry.card-plain": 1,
+        "far-stockholders-equity.large-stock-dividend-entry.card-steps": 1,
+        "far-stockholders-equity.large-stock-dividend-entry.card-matters": 1
+      }
+    },
+    {
+      "question": "far-stockholders-equity.stock-split",
+      "hash": "aa698c0f7762",
+      "answers": [
+        {
+          "id": "far-stockholders-equity.stock-split.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Swap a $20 bill for two $10 bills, and you have more pieces of paper and the same amount of money. A 2-for-1 split does that to shares. Each owner has twice as many, each one carries half the par, and it should trade at about half the price.\n\nNothing was earned, paid, or moved, so there is nothing to record beyond a note of the new share count. Companies do it mainly to bring the price of a single share down to something more people will buy.",
+          "followups": [
+            "How does a split differ from a stock dividend?",
+            "What happens to treasury shares in a split?",
+            "Do earlier per-share figures change?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-stockholders-equity.stock-split.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. has 50,000 shares of $4 par stock, trading at $80, and declares a 4-for-1 split.\n\n| | Before | After |\n|---|---:|---:|\n| Shares | 50,000 | 200,000 |\n| Par per share | $4 | $1 |\n| Total par | $200,000 | $200,000 |\n\nCub makes a **memo entry only**. Someone who held 100 shares worth $8,000 now has 400 at about $20, still worth $8,000.\n\nIf Cub had left par at $4, the 150,000 new shares would need 150,000 × $4 = $600,000 moved into Common Stock, as in a large stock dividend.",
+          "followups": [
+            "What happens to Cub's retained earnings?",
+            "What if Cub had 5,000 treasury shares?",
+            "How would a 100% stock dividend compare?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-stockholders-equity.stock-split.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Every per-share number is cut by a split, and nothing in the accounts explains why. A company that earned $6.00 a share last year and the same profit this year reports $3.00 after a 2-for-1 split. An investor who lines up the two figures would think earnings had been halved. That is why the earlier years' share counts are adjusted as if the split had always been in place.\n\nRecording an entry would be a mistake of its own. Moving retained earnings into capital would suggest that the company had distributed something, when it only changed the size of the pieces.",
+          "followups": [
+            "Which is recorded at fair value, dividend or split?",
+            "What does effected in the form of a dividend mean?",
+            "Does a split change a shareholder's ownership percentage?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-stockholders-equity.stock-split.card-plain": 1,
+        "far-stockholders-equity.stock-split.card-example": 1,
+        "far-stockholders-equity.stock-split.card-matters": 1
+      }
+    },
+    {
+      "question": "far-stockholders-equity.distributions-and-total-equity",
+      "hash": "bdd13b9f1b5e",
+      "answers": [
+        {
+          "id": "far-stockholders-equity.distributions-and-total-equity.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask one question: is anything leaving the company?\n\nWith a cash or property dividend, yes. Money or some other asset is on its way to the shareholders, so the owners' stake inside the company gets smaller. It shrinks on the day the board declares the dividend, because from then on the company owes it.\n\nWith a stock dividend or a split, all the shareholders get is more shares. The company has everything it had before. A stock dividend changes the label on some of the equity, and a split does not even do that.",
+          "followups": [
+            "Which of these reduce retained earnings?",
+            "Why does the drop come at declaration?",
+            "Does buying treasury stock reduce total equity?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-stockholders-equity.distributions-and-total-equity.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. has $2,000,000 of equity and is weighing four choices (taxes aside):\n\n| Choice | Equity afterward |\n|---|---:|\n| $100,000 cash dividend | $1,900,000 |\n| Property worth $100,000, carried at $80,000 | $1,920,000 |\n| 10% stock dividend | $2,000,000 |\n| 2-for-1 split | $2,000,000 |\n\nThe property dividend first adds a $20,000 gain and then takes out $100,000, so equity falls by the $80,000 the asset stood at. The stock dividend moves an amount from retained earnings to paid-in capital, and the two changes cancel. The split leaves every balance alone.",
+          "followups": [
+            "What entry records the property dividend?",
+            "How much would the stock dividend move?",
+            "What if the property had fallen in value?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-stockholders-equity.distributions-and-total-equity.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Lenders often require a company to keep its equity above a set amount. A $100,000 cash dividend uses up part of that room. A stock dividend uses none. A finance manager who confuses the two could hold back a harmless stock dividend, or approve a cash one that breaks the loan agreement.\n\nTiming causes trouble as well. The reduction comes when the dividend is declared, not when it is paid. If a December declaration is recorded in January, the year-end balance sheet overstates equity and leaves out a debt that the board has already taken on.",
+          "followups": [
+            "Which account is credited for a stock dividend?",
+            "Does a liquidating dividend reduce total equity more?",
+            "What happens to equity when treasury shares are resold?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-stockholders-equity.distributions-and-total-equity.card-plain": 1,
+        "far-stockholders-equity.distributions-and-total-equity.card-example": 1,
+        "far-stockholders-equity.distributions-and-total-equity.card-matters": 1
+      }
+    },
+    {
+      "question": "far-stockholders-equity.book-value-per-share",
+      "hash": "96d022f6025b",
+      "answers": [
+        {
+          "id": "far-stockholders-equity.book-value-per-share.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Suppose the company closed today and every asset and debt turned into cash at exactly its book amount. How much would each common share get?\n\nOwners would share $920,000, but the preferred stockholders go first. They are owed $110 a share, because that is what the company would have to pay to redeem their stock, plus the $10,000 of dividends they missed. That takes $120,000. The $800,000 left is split over 40,000 common shares, or $20 each.",
+          "followups": [
+            "How does this differ from market price?",
+            "What if the preferred were noncumulative?",
+            "Which share count is used if treasury shares exist?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-stockholders-equity.book-value-per-share.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Price the preferred shares.** Use the call price, not par: 1,000 × $110 = $110,000.\n2. **Add the arrears.** $110,000 + $10,000 = $120,000. This is preferred stock equity.\n3. **Find what is left for common.** $920,000 - $120,000 = $800,000.\n4. **Divide by the common shares.** $800,000 ÷ 40,000 = **$20.00**.\n\nThe slips are in the first two steps. Using the $100 par and forgetting the arrears leaves $820,000 for common, or $20.50 a share. Using the call price but forgetting the arrears gives $20.25.",
+          "followups": [
+            "What if there were no call or liquidation value?",
+            "What if the company held treasury shares?",
+            "How would a 2-for-1 split change the $20?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-stockholders-equity.book-value-per-share.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Buyers compare a share's price with its book value to see how much they are paying beyond what the books show. Forget the preferred stock altogether, and book value comes out at $920,000 ÷ 40,000 = $23. At a price of $22, the stock looks like a bargain, selling for less than the net assets behind it. At the right $20, the buyer is paying a premium.\n\nThe arrears are the easiest part to miss, because they are not on the balance sheet. A common stockholder who has not read the notes is counting $10,000 that preferred holders will collect first.",
+          "followups": [
+            "Where are the arrears disclosed?",
+            "Does a stock dividend change book value per share?",
+            "Why use the call price instead of par?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-stockholders-equity.book-value-per-share.card-plain": 1,
+        "far-stockholders-equity.book-value-per-share.card-steps": 1,
+        "far-stockholders-equity.book-value-per-share.card-matters": 1
+      }
+    }
+  ]
+}

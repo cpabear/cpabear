@@ -17,7 +17,10 @@ import {
 import {
   parseSavedId,
   type SavedAnswer,
+  savedAnswersFile,
+  savedAnswersIn,
   type SavedAnswers,
+  type SavedCardAnswers,
 } from "../src/components/AskAI/saved";
 import { responsesText, simulationText } from "../src/components/Exam/simulation/text";
 import { cardChapter } from "../src/components/Flashcards/address";
@@ -117,11 +120,12 @@ export async function loadSavedAnswer(
 ): Promise<SavedAnswer | null> {
   const parsed = parseSavedId(id);
   if (!parsed) return null;
-  const file = await readAsset<SavedAnswers>(
+  const file = await readAsset<SavedAnswers | SavedCardAnswers>(
     env,
-    `answers/${parsed.question.toLowerCase()}.json`,
+    savedAnswersFile(parsed.question),
   );
-  return file?.answers.find((answer) => answer.id === id) ?? null;
+  const answers = savedAnswersIn(file, parsed.question)?.answers;
+  return answers?.find((answer) => answer.id === id) ?? null;
 }
 
 /* Sections */

@@ -1,0 +1,287 @@
+{
+  "chapter": "far-sample-financial-statements",
+  "cards": [
+    {
+      "question": "far-sample-financial-statements.current-portion-two-loans",
+      "hash": "54c86656c21b",
+      "answers": [
+        {
+          "id": "far-sample-financial-statements.current-portion-two-loans.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company owes $750,000 in all, but not all at once. A reader wants to know how much of it has to be found in the next twelve months.\n\nGo through each loan and look for the payments that fall due before next December 31. The first loan asks for $60,000 on that very day, and the note asks for $15,000 in July. Together they are $75,000. Everything after that can wait, so it goes further down the page. Nothing about the debt has changed. It has only been sorted by when the money is due.",
+          "followups": [
+            "Is next year's interest part of the current portion?",
+            "What will the split be one year from now?",
+            "Where does the note to the statements list later payments?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-sample-financial-statements.current-portion-two-loans.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Loan.** One payment falls within the next year, on the next December 31: $60,000.\n2. **Note.** One payment falls within the next year, on July 1: $15,000.\n3. **Current portion.** $60,000 + $15,000 = **$75,000**.\n4. **Total debt.** $600,000 + $150,000 = $750,000.\n5. **Long-term part.** $750,000 - $75,000 = **$675,000**.\n\nOne slip is to leave out the loan's payment because it is a full twelve months away. It is due within one year of the balance sheet date, so it counts. Another is to count only half of the July payment because it comes midyear. The whole $15,000 is due by then.",
+          "followups": [
+            "What entry moves the current portion each year?",
+            "What if the note's payments included interest?",
+            "What if a covenant violation made the loan callable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-sample-financial-statements.current-portion-two-loans.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If the company left all $750,000 in long-term debt, its current liabilities would be $75,000 too low, and its working capital would look $75,000 better than it is. A supplier deciding whether to ship on credit would not see that this cash is already promised to lenders.\n\nWith several loans, it is easy to catch the big one and forget the small one. Even the $15,000 matters when a loan agreement sets a minimum current ratio and the company is close to it. The split tells creditors how much cash the debt will take in the coming year, which the total cannot.",
+          "followups": [
+            "How does this split affect the current ratio?",
+            "What does the long-term debt note show?",
+            "Does the split appear in the statement of cash flows?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-sample-financial-statements.current-portion-two-loans.card-plain": 1,
+        "far-sample-financial-statements.current-portion-two-loans.card-steps": 1,
+        "far-sample-financial-statements.current-portion-two-loans.card-matters": 1
+      }
+    },
+    {
+      "question": "far-sample-financial-statements.credit-loss-expense-add-back",
+      "hash": "4b144cb8cfd3",
+      "answers": [
+        {
+          "id": "far-sample-financial-statements.credit-loss-expense-add-back.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company expects some customers not to pay, so it takes a charge now, before anything happens. No cash leaves. To get from profit to cash, that charge has to be undone once.\n\n\"Net\" receivables already have the expected losses taken off. So when the charge was made, the net balance went down by the same amount. Measuring how the net balance changed therefore picks up the charge automatically. If you also add it back on its own line, you have undone the same thing twice, and the cash figure comes out too high.",
+          "followups": [
+            "What if the change in gross receivables were used?",
+            "How do write-offs affect net receivables?",
+            "Is depreciation handled the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-sample-financial-statements.credit-loss-expense-add-back.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries starts the year with $95,000 of net receivables. It sells $600,000 on credit, collects $570,000, and records $8,000 of credit loss expense. With no write-offs, net receivables end at $95,000 + $600,000 - $570,000 - $8,000 = $117,000, up $22,000.\n\nIgnore all other costs. Income is $600,000 - $8,000 = $592,000.\n\n- **Net change only:** $592,000 - $22,000 = **$570,000**, exactly the cash collected.\n- **With an add-back as well:** $592,000 + $8,000 - $22,000 = $578,000, which is $8,000 more than customers paid.\n\nThe $22,000 increase would have been $30,000 without the expense, so the $8,000 is already in it.",
+          "followups": [
+            "How would the direct method show the $570,000?",
+            "What if Panda had written off $5,000?",
+            "What does gross receivables do in this example?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-sample-financial-statements.credit-loss-expense-add-back.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Cash from operations is the number many lenders and investors trust most, because it is hard to dress up. Adding the expense back twice inflates it by the full charge. A company with weak customers and large expected losses would show the biggest overstatement, just when readers most need the truth.\n\nThe error usually gives itself away: the statement ends with more cash than the balance sheet has. The risk is that someone forces it to agree by changing another line, such as purchases of equipment. Then two numbers are wrong, and the total no longer warns anyone.",
+          "followups": [
+            "What do I check when cash does not tie?",
+            "Which noncash items do get their own line?",
+            "Why is an increase in receivables subtracted?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-sample-financial-statements.credit-loss-expense-add-back.card-plain": 1,
+        "far-sample-financial-statements.credit-loss-expense-add-back.card-example": 1,
+        "far-sample-financial-statements.credit-loss-expense-add-back.card-matters": 1
+      }
+    },
+    {
+      "question": "far-sample-financial-statements.deferred-tax-expense-vs-oci",
+      "hash": "e6fc66a3064b",
+      "answers": [
+        {
+          "id": "far-sample-financial-statements.deferred-tax-expense-vs-oci.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Tax follows the item that caused it. The company will owe $12,000 more tax in later years than it expected a year ago, and that has two causes.\n\nMost of it, $10,000, comes from ordinary business that is already in profit, so the tax goes with profit, as an expense. The other $2,000 comes from bonds that rose in value but have not been sold. That gain was kept out of profit and reported separately, so its tax goes there too. Charging profit with tax on a gain that profit never showed would not make sense.",
+          "followups": [
+            "What usually causes the other $10,000?",
+            "What happens to the $2,000 when the bonds are sold?",
+            "How is OCI presented net of tax?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-sample-financial-statements.deferred-tax-expense-vs-oci.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start with the change in the liability.** It grew by $12,000 in all.\n2. **Take out the part that belongs to OCI.** The tax on unrealized available-for-sale gains is $2,000.\n3. **The rest is expense.** $12,000 - $2,000 = **$10,000** of deferred tax expense.\n\nRoll it forward to check: $10,000 of deferred tax expense + $2,000 of tax charged to OCI = $12,000, the full increase.\n\nThe slip is to take the whole change in the balance sheet account as the expense. That shortcut works only when nothing in the account went to other comprehensive income. The $10,000 is also the figure to add back in the statement of cash flows, since none of it was paid.",
+          "followups": [
+            "What if the securities had lost value?",
+            "How is total income tax expense found?",
+            "What if some of the change came from a rate change?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-sample-financial-statements.deferred-tax-expense-vs-oci.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Charge the full $12,000 to expense, and net income is $2,000 too low while OCI is $2,000 too high, because the gain would be reported there without its tax. Comprehensive income in total comes out the same, so a check of the total will not catch it.\n\nInvestors look at the parts, though. Net income drives earnings per share, and the tax rate implied by the income statement would look higher than what the company really bears on its operations. The statement of cash flows would also start from the wrong net income and add back the wrong deferred tax.",
+          "followups": [
+            "Which statement shows the gain itself?",
+            "How does the tax note explain the difference?",
+            "What is the effective tax rate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-sample-financial-statements.deferred-tax-expense-vs-oci.card-plain": 1,
+        "far-sample-financial-statements.deferred-tax-expense-vs-oci.card-steps": 1,
+        "far-sample-financial-statements.deferred-tax-expense-vs-oci.card-matters": 1
+      }
+    },
+    {
+      "question": "far-sample-financial-statements.equipment-purchases-rollforward",
+      "hash": "61fc6d6e7d9a",
+      "answers": [
+        {
+          "id": "far-sample-financial-statements.equipment-purchases-rollforward.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Think of the equipment account as a parking lot. It held $800,000 worth of machines at the start and $900,000 at the end. During the year, $100,000 worth drove out when some were sold. So $200,000 worth must have driven in for the numbers to work.\n\nOf that, $50,000 came in on a promise to pay later. The remaining $150,000 was paid for in cash. The lot looks only $100,000 fuller, but that hides much of the traffic. Counting what left, as well as what arrived, is the only way to see how much was really bought.",
+          "followups": [
+            "What if no equipment had been sold?",
+            "Where does the cash from the sale go?",
+            "How is the $50,000 disclosed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-sample-financial-statements.equipment-purchases-rollforward.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find everything added.** The account rose by $100,000 even though $100,000 of cost was removed, so additions were $900,000 - $800,000 + $100,000 = $200,000.\n2. **Take out what was not bought with cash.** $200,000 - $50,000 = **$150,000**.\n3. **Prove it.** $800,000 + $150,000 + $50,000 - $100,000 = $900,000.\n\nTwo slips lead to wrong answers. Forgetting the sale gives $100,000 - $50,000 = $50,000. Reporting all additions as cash gives $200,000.\n\nUse the **cost** of the equipment sold, not its book value or its selling price. This account holds cost, so cost is what comes out of it.",
+          "followups": [
+            "What if you were given the sale's book value?",
+            "How do I find depreciation expense the same way?",
+            "What gain or loss did the sale produce?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-sample-financial-statements.equipment-purchases-rollforward.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Someone who just compared the two balances would report $100,000 of purchases, or $50,000 after the note, when the company really spent $150,000. Investors use this figure to judge whether a company is renewing its equipment or letting it run down, and to work out how much cash is left after doing so.\n\nCounting the note as a cash purchase is wrong the other way. Investing outflows would be $50,000 too high, and the statement would not end at the balance sheet's cash. The purchase still has to be disclosed, because the company now has $50,000 more debt to repay.",
+          "followups": [
+            "Why is the note purchase not a financing inflow?",
+            "What other accounts can be rolled forward?",
+            "How is repaying the note classified later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-sample-financial-statements.equipment-purchases-rollforward.card-plain": 1,
+        "far-sample-financial-statements.equipment-purchases-rollforward.card-steps": 1,
+        "far-sample-financial-statements.equipment-purchases-rollforward.card-matters": 1
+      }
+    },
+    {
+      "question": "far-sample-financial-statements.depreciation-rollforward",
+      "hash": "716585b2c226",
+      "answers": [
+        {
+          "id": "far-sample-financial-statements.depreciation-rollforward.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Accumulated depreciation is a running tally of how much the company's equipment has been used up. It rose by $40,000, but that does not mean only $40,000 of wear took place this year.\n\nWhen a machine is sold, its share of the tally leaves with it. Here $60,000 was wiped off for the machines that were sold. For the tally to end $40,000 higher even after losing $60,000, this year's wear must have added $100,000. It is like finding more money in a jar than yesterday, although someone took some out: more went in than the difference shows.",
+          "followups": [
+            "Where does the $100,000 appear in the statements?",
+            "What if nothing had been sold?",
+            "What happens to the machine's cost on the sale?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-sample-financial-statements.depreciation-rollforward.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Set up the account.** Beginning + depreciation expense - amount removed on sales = ending.\n2. **Fill in what is known.** $300,000 + depreciation - $60,000 = $340,000.\n3. **Solve.** $340,000 - $300,000 + $60,000 = **$100,000**.\n4. **Prove it.** $300,000 + $100,000 - $60,000 = $340,000.\n\nThe slip is to stop at the change in the balance, $40,000. A sign error on the sale gives $340,000 - $300,000 - $60,000, a negative number, which should be a warning, since expense cannot be less than zero here.\n\nThe $100,000 is the amount to add back to net income under the indirect method.",
+          "followups": [
+            "What was the book value of the equipment sold?",
+            "How would a fully depreciated asset affect this?",
+            "How do I roll forward the equipment account?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-sample-financial-statements.depreciation-rollforward.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Use $40,000 instead of $100,000, and the statement of cash flows adds back $60,000 too little. Cash from operations is understated by $60,000, and the statement no longer ends at the cash on the balance sheet.\n\nThe number also tells readers how fast the company is using up its equipment. An investor comparing $100,000 of wear with the amount spent on new machines can judge whether the company is keeping up. At $40,000, the equipment would seem to be lasting far longer than it is, and a coming round of replacements would arrive as a surprise.",
+          "followups": [
+            "Why is depreciation added back to net income?",
+            "Does patent amortization work the same way?",
+            "Which note discloses depreciation expense?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-sample-financial-statements.depreciation-rollforward.card-plain": 1,
+        "far-sample-financial-statements.depreciation-rollforward.card-steps": 1,
+        "far-sample-financial-statements.depreciation-rollforward.card-matters": 1
+      }
+    },
+    {
+      "question": "far-sample-financial-statements.cash-does-not-tie",
+      "hash": "4835b762a9c4",
+      "answers": [
+        {
+          "id": "far-sample-financial-statements.cash-does-not-tie.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The statement of cash flows has one job: explain how cash went from last year's balance to this year's. If it ends somewhere else, part of the story is missing or made up.\n\nMissing means that something on the balance sheet moved and no one wrote down why. If a bill was prepaid, the cash went somewhere, and the statement has to say so. Made up means that the statement claims cash moved when it did not, as with a machine bought entirely on credit. Go down the balance sheet line by line and ask, \"Where is this explained?\" The gap will show itself.",
+          "followups": [
+            "Which accounts should I check first?",
+            "What are common noncash investing and financing items?",
+            "Does a statement that ties have to be right?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-sample-financial-statements.cash-does-not-tie.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co.'s balance sheet shows cash up $50,000, but its statement of cash flows shows an increase of $70,000.\n\nKodiak goes down the balance sheet. Receivables, inventory, and payables each have a line. Prepaid insurance rose from $10,000 to $30,000, and **no line explains it**. That $20,000 was paid but never subtracted: $70,000 - $20,000 = $50,000, and the statement ties.\n\nHad the statement come out too **low**, Kodiak might have looked for the other cause. For example, listing a truck bought with a $30,000 note as an investing outflow would make cash appear $30,000 lower than it is, because no cash was paid.",
+          "followups": [
+            "What if both errors happened at once?",
+            "Where should the truck purchase be reported?",
+            "Why is an increase in prepaid insurance subtracted?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-sample-financial-statements.cash-does-not-tie.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The total tells you that something is wrong, not what. A preparer in a hurry may plug the difference into \"other,\" and the statement will tie while a real event stays hidden. A lender reading it could miss that cash was tied up in prepaid bills, or think that the company paid cash for equipment it bought on credit.\n\nCash is the one balance that can be checked against the bank, so it anchors the whole set. If the statement cannot explain how it changed, a reader has reason to doubt the income and debt figures that feed into it as well.",
+          "followups": [
+            "How do roll-forwards help find the gap?",
+            "What are the other ties between the statements?",
+            "What if the balance sheet itself does not balance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-sample-financial-statements.cash-does-not-tie.card-plain": 1,
+        "far-sample-financial-statements.cash-does-not-tie.card-example": 1,
+        "far-sample-financial-statements.cash-does-not-tie.card-matters": 1
+      }
+    }
+  ]
+}

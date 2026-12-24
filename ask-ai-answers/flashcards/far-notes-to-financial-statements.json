@@ -1,0 +1,663 @@
+{
+  "chapter": "far-notes-to-financial-statements",
+  "cards": [
+    {
+      "question": "far-notes-to-financial-statements.policies-note-purpose",
+      "hash": "9a2ac933650f",
+      "answers": [
+        {
+          "id": "far-notes-to-financial-statements.policies-note-purpose.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two honest cooks can follow different recipes for the same dish. Accounting is like that: the rules often allow more than one method, and each gives a different number.\n\nSo before showing you the numbers, the company tells you its recipe. Which cost goes out first when goods are sold? How is a machine's cost spread over its life? This note answers \"how did you measure it?\" The question \"what is it made of?\" belongs to the later notes, so repeating those details here would only bury the choices readers need to see.",
+          "followups": [
+            "Does this note have to come first?",
+            "What topics does it usually cover?",
+            "Can it describe policies where there's no choice?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-notes-to-financial-statements.policies-note-purpose.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. is sorting sentences into its notes.\n\n- \"Inventory is stated at the lower of cost and net realizable value. Cost is determined using the FIFO method.\" This is a method chosen from several, so it goes in the **policies note**.\n- \"Raw materials were $40,000 and finished goods were $60,000.\" These are amounts, so they go in the **inventory note**.\n- \"Equipment is depreciated on a straight-line basis over 5 to 10 years.\" This is a method again: **policies note**.\n- \"Accumulated depreciation on equipment was $75,000.\" This is an amount: **property, plant, and equipment note**.",
+          "followups": [
+            "Where would revenue recognition methods go?",
+            "Where does the definition of cash equivalents go?",
+            "What if the company changes one of these methods?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-notes-to-financial-statements.policies-note-purpose.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without this note, two companies can look different when they aren't. One uses LIFO and one uses FIFO. In a year of rising prices, the first reports lower profit and less inventory on the very same sales. An investor who didn't know that would credit the second with better management.\n\nThe note is also a promise that can be checked. If it says FIFO and the inventory was costed some other way, either the note or the number is wrong, and somebody relying on the statements has been told something false.",
+          "followups": [
+            "How do I check the policies against the numbers?",
+            "What does the inventory note itself show?",
+            "Are the notes covered by the auditor's opinion?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-notes-to-financial-statements.policies-note-purpose.card-plain": 1,
+        "far-notes-to-financial-statements.policies-note-purpose.card-example": 1,
+        "far-notes-to-financial-statements.policies-note-purpose.card-matters": 1
+      }
+    },
+    {
+      "question": "far-notes-to-financial-statements.debt-maturities-note",
+      "hash": "286c05649415",
+      "answers": [
+        {
+          "id": "far-notes-to-financial-statements.debt-maturities-note.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The balance sheet tells you how much the company owes. It doesn't tell you when the pain arrives.\n\nOwing $1,000,000 spread evenly over ten years is very different from owing it all in Year 3. So the note lays out a calendar: how much principal comes due in each of the next five years, with every long-term loan added together. The first line of that calendar and the balance sheet's current portion of long-term debt describe the same dollars, so they have to match.",
+          "followups": [
+            "What about debt due after five years?",
+            "Do leases get a similar schedule?",
+            "What else does the debt note describe?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-notes-to-financial-statements.debt-maturities-note.card-example.v1",
+          "preset": "card-example",
+          "text": "At December 31, Year 1, Kodiak Co. owes $300,000 on a note payable in five equal annual installments and $400,000 on bonds due in Year 4. Its note combines them:\n\n| Year | Principal due |\n|---|--:|\n| 2 | $60,000 |\n| 3 | 60,000 |\n| 4 | 460,000 |\n| 5 | 60,000 |\n| 6 | 60,000 |\n\nThe total is $700,000, and the balance sheet should show **$60,000** as the current portion. The schedule makes Year 4 impossible to miss: Kodiak will need $460,000 that year, by saving up or by borrowing again.",
+          "followups": [
+            "How much is noncurrent on the balance sheet?",
+            "What if another loan were due in Year 9?",
+            "How might Kodiak prepare for Year 4?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-notes-to-financial-statements.debt-maturities-note.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company can look safe today and still face a wall of debt three years out. The balance sheet puts everything beyond one year in a single long-term figure, so a bondholder reading only that would never see that most of it falls due at once. The schedule shows it early enough to ask how the company will pay.\n\nThe tie to the balance sheet catches mistakes as well. If the note says $100,000 is due next year and the current portion is $60,000, one of them is wrong, and working capital may be overstated by $40,000.",
+          "followups": [
+            "What other numbers should tie to the notes?",
+            "Is future interest included in the schedule?",
+            "How is a lease maturity analysis different?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-notes-to-financial-statements.debt-maturities-note.card-plain": 1,
+        "far-notes-to-financial-statements.debt-maturities-note.card-example": 1,
+        "far-notes-to-financial-statements.debt-maturities-note.card-matters": 1
+      }
+    },
+    {
+      "question": "far-notes-to-financial-statements.fair-value-of-amortized-cost-items",
+      "hash": "dcb5d86d3c57",
+      "answers": [
+        {
+          "id": "far-notes-to-financial-statements.fair-value-of-amortized-cost-items.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company borrowed money and will repay what it promised, so the balance sheet keeps the debt at $2,000,000. Meanwhile, investors trade those bonds, and today they would pay only $1,900,000, perhaps because interest rates have gone up.\n\nThat market price is worth knowing, so it goes in the notes. It isn't a profit, though. The company hasn't bought back the bonds, and it still owes every payment. A price tag on your debt changes nothing until you do something with it.",
+          "followups": [
+            "Which other items get this disclosure?",
+            "What does the level in the hierarchy tell readers?",
+            "Why would the bonds' fair value fall?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-notes-to-financial-statements.fair-value-of-amortized-cost-items.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries, a public business entity, holds bonds it plans to keep to maturity. Their amortized cost is $150,000, and their fair value, based on quoted prices for similar bonds, is $162,000.\n\n- **Balance sheet:** $150,000, with no gain\n- **Notes:** fair value of **$162,000**, Level 2\n\nCub Co., a private company, holds the same bonds at the same cost. Its balance sheet shows $150,000 too, but its notes may leave out the $162,000. Both report the same income: the $12,000 difference reaches neither one's income statement.",
+          "followups": [
+            "Why is this Level 2 and not Level 1?",
+            "What if Panda classified the bonds as trading?",
+            "Does this fair value go in the hierarchy table?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-notes-to-financial-statements.fair-value-of-amortized-cost-items.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Book the $100,000 difference as a gain and net income rises because the company's debt became *less* valuable to investors, sometimes because they trust the company less. Profit would go up as its credit got worse, which would badly mislead anyone reading only the income statement.\n\nLeaving the fair value out does harm too. A buyer of the company, or a bank holding many fixed-rate loans, needs to know what those items would fetch today. When rates move sharply, the gap between the two numbers can be larger than the company's equity.",
+          "followups": [
+            "When would the company recognize a gain on its bonds?",
+            "Who is exempt from this disclosure?",
+            "How is the fair value measured?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-notes-to-financial-statements.fair-value-of-amortized-cost-items.card-plain": 1,
+        "far-notes-to-financial-statements.fair-value-of-amortized-cost-items.card-example": 1,
+        "far-notes-to-financial-statements.fair-value-of-amortized-cost-items.card-matters": 1
+      }
+    },
+    {
+      "question": "far-notes-to-financial-statements.income-tax-note-all-entities",
+      "hash": "75233f70b3f9",
+      "answers": [
+        {
+          "id": "far-notes-to-financial-statements.income-tax-note-all-entities.card-plain.v1",
+          "preset": "card-plain",
+          "text": "\"We paid $5,000,000 in taxes\" leaves out most of the story. Paid to whom? On profit earned where?\n\nThese three breakdowns answer that. One shows where the cash went: the federal government, the states, or other countries, with a name for any place that got a real share of it. One shows where the profit was earned, at home or abroad. One shows where the tax expense belongs. Set side by side, they let a reader see whether a company earns its profit in one place and pays its tax in another.",
+          "followups": [
+            "What extra must public business entities show?",
+            "Why might taxes paid differ from tax expense?",
+            "Which older tax disclosures were removed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-notes-to-financial-statements.income-tax-note-all-entities.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. paid $200,000 of income taxes this year, net of refunds. The threshold for naming a jurisdiction is 5% × $200,000 = $10,000.\n\n| Paid to | Amount |\n|---|--:|\n| Federal | $140,000 |\n| State: California | 25,000 |\n| State: other | 5,000 |\n| Foreign: Canada | 30,000 |\n\nCalifornia and Canada are each over $10,000, so Polar names them. The $5,000 went to Ohio, below the threshold, so it stays in the state total without a name. Polar gives its pretax income and its tax expense in separate breakdowns.",
+          "followups": [
+            "What if a $20,000 refund came from Canada?",
+            "How would Polar split its pretax income?",
+            "Does Polar need a rate reconciliation table?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-notes-to-financial-statements.income-tax-note-all-entities.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company can enjoy a low tax rate because most of its profit is booked in one low-tax country. If that country changes its law, the advantage disappears overnight. A single total for taxes would never warn investors that so much rests on one place.\n\nCash matters here too. Tax *expense* includes amounts that won't be paid for years, so a company might report $900,000 of expense and pay $300,000. An analyst estimating next year's cash needs the second figure, and before these rules had to dig for it.",
+          "followups": [
+            "When did these disclosures take effect?",
+            "How is the effective tax rate computed?",
+            "What is the 5% test for the rate reconciliation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-notes-to-financial-statements.income-tax-note-all-entities.card-plain": 1,
+        "far-notes-to-financial-statements.income-tax-note-all-entities.card-example": 1,
+        "far-notes-to-financial-statements.income-tax-note-all-entities.card-matters": 1
+      }
+    },
+    {
+      "question": "far-notes-to-financial-statements.related-party-disclosures",
+      "hash": "a7c320db2a18",
+      "answers": [
+        {
+          "id": "far-notes-to-financial-statements.related-party-disclosures.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When you sell your car to a stranger, the price tells people what it is worth. When you sell it to your sister, it might not.\n\nCompanies deal with insiders as well: owners, managers, their families, and affiliated companies. Those deals may be fair, or they may be favors. The numbers alone can't show which. So the note says who the other side is, what was done, for how much, and what is still owed. The reader decides how much to trust the price. The company can't simply declare that it was fair unless it can back that up.",
+          "followups": [
+            "Who counts as a related party?",
+            "Are officers' salaries disclosed this way?",
+            "What if there were no transactions at all?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-notes-to-financial-statements.related-party-disclosures.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. rents its warehouse from its principal owner for $48,000 a year and still owed $4,000 of it at year-end. Its note might read:\n\n> The Company leases a warehouse from its principal stockholder. Rent expense was $48,000 for the year, and $4,000 was payable to the stockholder at December 31.\n\nThat covers the relationship, the transaction, the amount, and the balance due. Grizzly would like to add \"on terms equivalent to an arm's-length lease\". It may do so only with support, such as rents charged for similar warehouses nearby.",
+          "followups": [
+            "What if the owner charged no rent?",
+            "What if the landlord were the owner's spouse?",
+            "Would a lease from a large supplier be disclosed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-notes-to-financial-statements.related-party-disclosures.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An owner can use a second company to dress up the first. Have it buy $2,000,000 of goods at a generous price, and sales and profit rise with no real customer in sight. Without the note, a bank would lend against sales that the owner can switch off at will.\n\nMoney can also leak the other way, through high rent or cheap loans to insiders, at the expense of the smaller shareholders. The amounts due to or from related parties matter most: a receivable from the owner may never be collected, because nobody will press for it.",
+          "followups": [
+            "What support would justify an arm's-length claim?",
+            "Which related party transactions are excluded?",
+            "What does common control require?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-notes-to-financial-statements.related-party-disclosures.card-plain": 1,
+        "far-notes-to-financial-statements.related-party-disclosures.card-example": 1,
+        "far-notes-to-financial-statements.related-party-disclosures.card-matters": 1
+      }
+    },
+    {
+      "question": "far-notes-to-financial-statements.related-party-exclusions",
+      "hash": "d1c289d9a5b1",
+      "answers": [
+        {
+          "id": "far-notes-to-financial-statements.related-party-exclusions.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The note exists to flag deals whose price may have been bent by a relationship. None of these three fits.\n\nPaying officers a salary is an ordinary part of having officers. Sales between a parent and its subsidiary vanish when the two are combined, so there is nothing left in those statements to explain. And a big supplier is only a big supplier: it has no say over the company and drives a normal bargain. Depending on it so heavily is a risk, but that belongs in a different note.",
+          "followups": [
+            "When would the parent's sales have to be disclosed?",
+            "What does the concentration note say?",
+            "What kinds of officer dealings are disclosed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-notes-to-financial-statements.related-party-exclusions.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries, a private company, had three dealings this year:\n\n- It paid its chief financial officer a $180,000 salary. **Not disclosed:** this is ordinary compensation.\n- It lent the same officer $50,000 to buy a house. **Disclosed:** a loan isn't ordinary compensation, and an officer is a related party.\n- It sold $400,000 of goods to its subsidiary, Cub Co. **Not disclosed** in Panda's consolidated statements, because the sale is eliminated. If Cub issues its own separate statements, they disclose its purchases from Panda.\n\nThe same person can appear in one item that is left out and another that isn't.",
+          "followups": [
+            "What would the note about the loan say?",
+            "What if Cub were only 30% owned?",
+            "Where does the loan go on the balance sheet?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-notes-to-financial-statements.related-party-exclusions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Notes that list everything hide what counts. If every paycheck and expense claim were reported as a related party deal, a $500,000 loan to the president would be one line among hundreds, and shareholders might never notice it.\n\nThe exclusion for consolidated statements has a limit that protects lenders. A bank that lends to a subsidiary alone sees only the subsidiary's statements. If most of its sales go to its parent, those statements have to say so, because the parent could stop buying, or change the price, whenever it suits.",
+          "followups": [
+            "What are the four related party disclosures?",
+            "When must control be disclosed without any transactions?",
+            "Is a 40% vendor always disclosed as a concentration?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-notes-to-financial-statements.related-party-exclusions.card-plain": 1,
+        "far-notes-to-financial-statements.related-party-exclusions.card-example": 1,
+        "far-notes-to-financial-statements.related-party-exclusions.card-matters": 1
+      }
+    },
+    {
+      "question": "far-notes-to-financial-statements.contract-balance-disclosures",
+      "hash": "d13e6861ebb0",
+      "answers": [
+        {
+          "id": "far-notes-to-financial-statements.contract-balance-disclosures.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Some customers pay before they are served. The company holds that money as a debt, a contract liability, until it does the work. When it does, the debt becomes revenue, although no new cash comes in.\n\nSo part of this year's revenue may have been paid for last year. The note says how much. It is like a restaurant telling you how much of tonight's takings came from gift cards sold last December: the meals were real, but the cash arrived long ago.",
+          "followups": [
+            "What are the opening and closing balances of?",
+            "What is a contract asset?",
+            "Who may leave this amount out?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-notes-to-financial-statements.contract-balance-disclosures.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. sells one-year maintenance plans, paid up front. Its contract liability was $40,000 on January 1 and $55,000 on December 31. Revenue for the year was $300,000.\n\nEvery plan open on January 1 ran out during the year, so the whole opening $40,000 became revenue. Koala's note gives the two balances and adds:\n\n> Revenue of **$40,000** recognized during the year was included in the contract liability at the beginning of the year.\n\nThe other $260,000 came from plans sold this year. The $55,000 at year-end is work Koala still owes.",
+          "followups": [
+            "What if some plans lasted three years?",
+            "How much cash did Koala collect this year?",
+            "What is Koala's remaining performance obligation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-notes-to-financial-statements.contract-balance-disclosures.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Revenue can hold steady for a while after customers stop coming. A company that sold many prepaid contracts last year keeps earning them this year, even if new sales have collapsed. Total revenue looks healthy. If the note shows that most of it came from the opening balance, and the closing balance is far smaller, next year's revenue is going to fall.\n\nIt works for cash as well. Revenue that was paid for last year won't pay this year's wages, so a lender who counts all of it as cash coming in will expect too much.",
+          "followups": [
+            "What does the remaining performance obligation add?",
+            "Where does unearned revenue appear on the balance sheet?",
+            "What else does the revenue note disclose?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-notes-to-financial-statements.contract-balance-disclosures.card-plain": 1,
+        "far-notes-to-financial-statements.contract-balance-disclosures.card-example": 1,
+        "far-notes-to-financial-statements.contract-balance-disclosures.card-matters": 1
+      }
+    },
+    {
+      "question": "far-notes-to-financial-statements.remaining-performance-obligation",
+      "hash": "f8c3a2b25797",
+      "answers": [
+        {
+          "id": "far-notes-to-financial-statements.remaining-performance-obligation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask how much work the company still has to do under this contract, measured in revenue. It has finished one of three years, so two years are left: $200,000.\n\nWhether the customer has paid is a separate question. The customer paid for a little more than one year, $120,000, so the company is holding $20,000 for work it hasn't done. That $20,000 is a debt, shown on the balance sheet. The $200,000 is a promise of revenue to come, and only the notes show it.",
+          "followups": [
+            "How much of it will be earned next year?",
+            "Which contracts may be left out?",
+            "What if nothing had been collected yet?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-notes-to-financial-statements.remaining-performance-obligation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find a year's revenue.** $300,000 ÷ 3 = $100,000.\n2. **Find what has been recognized.** One year has passed: $100,000.\n3. **Subtract it from the contract price.** $300,000 - $100,000 = **$200,000**.\n\nThe cash is a distraction. Using it gives $300,000 - $120,000 = $180,000, which is what the customer still has to *pay*, not what the company still has to *earn*. The cash belongs in another figure, the contract liability: $120,000 - $100,000 = $20,000. That amount is part of the $200,000, not in addition to it.",
+          "followups": [
+            "What is it at the end of Year 2?",
+            "What if the service were not earned evenly?",
+            "How is the $200,000 split by time?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-notes-to-financial-statements.remaining-performance-obligation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "This figure is as close as the notes come to showing future sales. An investor looking at a software or service company wants to know how much revenue is already under contract. The $200,000 says so. The $20,000 contract liability alone would make the company look as if it had almost nothing in hand.\n\nIt would also expose a company living off its past. If revenue is steady while the remaining obligation shrinks each year, old contracts are running out faster than new ones are signed, and a drop in revenue is on its way.",
+          "followups": [
+            "Do private companies have to disclose this?",
+            "When must the company say it will be earned?",
+            "How is this different from a contract liability?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-notes-to-financial-statements.remaining-performance-obligation.card-plain": 1,
+        "far-notes-to-financial-statements.remaining-performance-obligation.card-steps": 1,
+        "far-notes-to-financial-statements.remaining-performance-obligation.card-matters": 1
+      }
+    },
+    {
+      "question": "far-notes-to-financial-statements.asc-275-four-disclosures",
+      "hash": "c3bb053393d4",
+      "answers": [
+        {
+          "id": "far-notes-to-financial-statements.asc-275-four-disclosures.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Statements look exact, but they rest on a business that could be hit by surprises and on numbers that are partly guesses. These notes own up to both.\n\nFirst, what does the company do? Next, a reminder that some of the figures are estimates. Then, which of those estimates might soon turn out badly wrong? Finally, what does the company lean on too heavily: one customer, one supplier, one region? The reminder about estimates is required everywhere, because no company can prepare statements without making some.",
+          "followups": [
+            "Which estimates are most often mentioned?",
+            "When must a concentration be disclosed?",
+            "Is going concern one of these four?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-notes-to-financial-statements.asc-275-four-disclosures.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. makes toys. Its note covers all four:\n\n- **Operations:** it designs toys and sells them to retailers in the United States.\n- **Use of estimates:** preparing the statements requires estimates, and actual results could differ.\n- **A significant estimate:** it carries $300,000 of robots at cost, and by spring it may have to write off much of that if the new line doesn't sell.\n- **A concentration:** one factory makes all of its robots.\n\nThe second sentence would look the same in almost any company's notes. The other three are about Cub alone, and the last two tell a reader what could go wrong this year.",
+          "followups": [
+            "Why is the inventory estimate singled out?",
+            "What if Cub had two factories in different countries?",
+            "Must Cub say how large the loss could be?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-notes-to-financial-statements.asc-275-four-disclosures.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A balance sheet gives a company with 500 customers and a company with one the same tidy appearance. If the single customer leaves, the second company may be finished by summer. A supplier who shipped goods on credit without knowing that had no chance to protect itself.\n\nEstimates mislead just as quietly. A warranty liability of $400,000 sits on the page looking as solid as cash in the bank. Unless the note says that it could double within months, readers have no idea how much of the reported profit rests on a guess.",
+          "followups": [
+            "How likely must a change in an estimate be?",
+            "Where are credit risk concentrations disclosed?",
+            "What must be said about union contracts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-notes-to-financial-statements.asc-275-four-disclosures.card-plain": 1,
+        "far-notes-to-financial-statements.asc-275-four-disclosures.card-example": 1,
+        "far-notes-to-financial-statements.asc-275-four-disclosures.card-matters": 1
+      }
+    },
+    {
+      "question": "far-notes-to-financial-statements.significant-estimate-test",
+      "hash": "13d875409c98",
+      "answers": [
+        {
+          "id": "far-notes-to-financial-statements.significant-estimate-test.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Every set of statements is full of estimates, and warning about all of them would be like a weather report that says \"it might rain somewhere\". So the company points only to the ones that deserve attention.\n\nTwo questions pick them out. Could this number really change within the next year? That needs more than a remote chance, but it doesn't have to be likely. And if it did change, would anyone care? If the answer to either is no, the general statement about using estimates is enough.",
+          "followups": [
+            "What does \"reasonably possible\" mean here?",
+            "Which estimates commonly meet both conditions?",
+            "What does the disclosure have to say?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-notes-to-financial-statements.significant-estimate-test.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. sells phones and reports net income of $900,000. It looks at two estimates.\n\n- **Obsolete stock.** It holds $700,000 of last year's model. A rival's new phone, due in six months, could force it to write off half. That is reasonably possible within a year, and $350,000 is material: **disclose**.\n- **Doubtful accounts.** The allowance might have to go from $5,000 to $7,000. That could easily happen, but $2,000 isn't material: **no disclosure** beyond the general statement.\n\nThe second change is the likelier one. It still fails, because both conditions have to be met.",
+          "followups": [
+            "What if the rival's phone were three years away?",
+            "Does the disclosure change the inventory balance?",
+            "What would Kodiak's note say?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-notes-to-financial-statements.significant-estimate-test.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If a large write-down arrives six months after the statements come out, investors ask one question: did management see it coming? This disclosure is where it had to say so. Leave it out, and people who bought shares at a price built on the old number were denied a warning that the company had.\n\nThe two conditions protect readers from the opposite trouble. A company that warned about everything would be warning about nothing, and the one estimate that could wipe out a third of its profit would be lost in the list.",
+          "followups": [
+            "Is this the same as accruing a loss?",
+            "Is the use-of-estimates statement still required?",
+            "What time frame counts as near term?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-notes-to-financial-statements.significant-estimate-test.card-plain": 1,
+        "far-notes-to-financial-statements.significant-estimate-test.card-example": 1,
+        "far-notes-to-financial-statements.significant-estimate-test.card-matters": 1
+      }
+    },
+    {
+      "question": "far-notes-to-financial-statements.loss-of-major-customer",
+      "hash": "d09f712deb3b",
+      "answers": [
+        {
+          "id": "far-notes-to-financial-statements.loss-of-major-customer.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Management says, \"They've been with us for 20 years. They aren't going anywhere.\" The rule replies that nobody can promise that.\n\nCustomers get bought, go bankrupt, or change their minds, and the company often hears last. So the rule takes the question of likelihood off the table: losing any customer soon is always treated as possible enough. What remains is a simple test. If this one left, would it badly hurt? With 40% of revenue at stake, it almost certainly would, so readers need to be told.",
+          "followups": [
+            "What does a concentration note look like?",
+            "Does this rule cover suppliers too?",
+            "What must be said about foreign operations?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-notes-to-financial-statements.loss-of-major-customer.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Learning Center, a not-for-profit, gets 55% of its contributions from one foundation. The foundation has renewed its grant every year for a decade, and Cub's director is sure that it will again.\n\nThe rule covers grantors and contributors as well as customers, so the director's confidence doesn't matter. Losing 55% of contributions could close the center, which is a severe impact, so Cub **discloses the concentration**.\n\nAnother donor gives 2%. Losing it is assumed to be possible too, but the impact wouldn't be severe, so nothing is said about it.",
+          "followups": [
+            "What would Cub's note say?",
+            "What if the foundation had signed a five-year pledge?",
+            "Is there a set percentage that triggers disclosure?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-notes-to-financial-statements.loss-of-major-customer.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The people most tempted to skip this note are the ones who most need to give it. A manager who depends on one big customer doesn't want to alarm the bank, and \"we don't expect to lose them\" is an easy excuse. By removing the excuse, the rule makes sure that the bank hears about the risk before the customer leaves, not after.\n\nFor a lender, it changes the terms. A company with 40% of its sales in one pair of hands may be asked for more collateral, or a smaller loan, than one with the same profit from 500 customers.",
+          "followups": [
+            "How are union labor concentrations disclosed?",
+            "What are the other ASC 275 disclosures?",
+            "Is the receivable from that customer disclosed too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-notes-to-financial-statements.loss-of-major-customer.card-plain": 1,
+        "far-notes-to-financial-statements.loss-of-major-customer.card-example": 1,
+        "far-notes-to-financial-statements.loss-of-major-customer.card-matters": 1
+      }
+    },
+    {
+      "question": "far-notes-to-financial-statements.doubt-not-alleviated",
+      "hash": "decbeac73f46",
+      "answers": [
+        {
+          "id": "far-notes-to-financial-statements.doubt-not-alleviated.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Management has looked at the next year and can't honestly say that the company will be able to pay its bills. It has a plan, but the plan isn't solid enough to remove the doubt.\n\nThen the notes have to say so in plain words: there is substantial doubt. Hints won't do. The numbers themselves don't change yet, though. The company is still in business and trying to survive, so its assets aren't marked down to what they would bring in a closing sale. That comes only when closing is imminent.",
+          "followups": [
+            "What makes management's plan count?",
+            "When does the one-year window start?",
+            "What if the plans do remove the doubt?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-notes-to-financial-statements.doubt-not-alleviated.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. issues its statements on March 15, Year 2. A $2,000,000 loan comes due in November, and Polar can't repay it. It hopes to sell a division, but it has no buyer and its board hasn't approved a sale. That plan isn't probable, so it doesn't count.\n\nPolar's notes describe the loan, how serious the problem is, and its plans, and they state that there is **substantial doubt** about its ability to continue as a going concern.\n\nHad Polar signed a new three-year loan before March 15, the doubt would be removed. The notes would still explain the problem and the fix, but without that sentence.",
+          "followups": [
+            "What if the loan came due 14 months after issuance?",
+            "Does Polar adjust its asset values?",
+            "How likely must failure be for substantial doubt?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-notes-to-financial-statements.doubt-not-alleviated.card-matters.v1",
+          "preset": "card-matters",
+          "text": "These few words can be the most important in the whole report. A supplier who reads them may ask for cash up front, an employee may look for another job, and an investor may sell. Managers know this, and some worry that saying it will bring on the failure it describes.\n\nThat is why the wording isn't optional. If the notes only list \"certain liquidity challenges\", a small supplier could ship $80,000 of goods on credit to a company whose own managers doubt that it will last the year.",
+          "followups": [
+            "When is the liquidation basis used?",
+            "How often must management make this evaluation?",
+            "Do events after year-end count in the evaluation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-notes-to-financial-statements.doubt-not-alleviated.card-plain": 1,
+        "far-notes-to-financial-statements.doubt-not-alleviated.card-example": 1,
+        "far-notes-to-financial-statements.doubt-not-alleviated.card-matters": 1
+      }
+    },
+    {
+      "question": "far-notes-to-financial-statements.depreciation-expense-tie",
+      "hash": "e1e4c572b31c",
+      "answers": [
+        {
+          "id": "far-notes-to-financial-statements.depreciation-expense-tie.card-plain.v1",
+          "preset": "card-plain",
+          "text": "One fact, told in three places. The note says how much the company's buildings and machines wore out this year. The income statement charges that amount against profit. The cash flow statement adds it back, because wearing out doesn't use any cash.\n\nIf all three are describing the same wear, they should give the same figure. When they don't, at least one of them is wrong, and comparing them is the quickest way to find out.",
+          "followups": [
+            "Why is depreciation added back to net income?",
+            "What else in the PP&E note should tie out?",
+            "What if the amounts don't agree?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-notes-to-financial-statements.depreciation-expense-tie.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co.'s PP&E note reports depreciation expense of $62,000. Its income statement also shows $62,000. Its statement of cash flows, prepared by the indirect method, adds back $26,000.\n\nTwo agree and one doesn't, and 26 is 62 with its digits switched, so the likely culprit is a typing error in the cash flow statement. Cash from operating activities is understated by $62,000 - $26,000 = **$36,000**. The statement can't agree with the change in the cash balance until this is fixed, unless a second error is hiding the first.",
+          "followups": [
+            "Which statement would I correct?",
+            "What if the note were the one that disagreed?",
+            "What other notes tie to the cash flow statement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-notes-to-financial-statements.depreciation-expense-tie.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A mismatch is never harmless. If the income statement shows $90,000 and the note shows $120,000, then either profit is overstated by $30,000 or the note is misinforming anyone who uses it to judge how fast the equipment is wearing out.\n\nPeople do use it. Lenders add depreciation back to income to estimate the cash available for loan payments, and which figure they pick up depends on where they look. An obvious mismatch also costs trust: a reader who spots it starts to wonder what else wasn't checked.",
+          "followups": [
+            "What does the PP&E note contain?",
+            "Which note totals should match the balance sheet?",
+            "How do I review notes for missing items?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-notes-to-financial-statements.depreciation-expense-tie.card-plain": 1,
+        "far-notes-to-financial-statements.depreciation-expense-tie.card-example": 1,
+        "far-notes-to-financial-statements.depreciation-expense-tie.card-matters": 1
+      }
+    },
+    {
+      "question": "far-notes-to-financial-statements.disclosure-vs-recognition",
+      "hash": "b7d82abffc62",
+      "answers": [
+        {
+          "id": "far-notes-to-financial-statements.disclosure-vs-recognition.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Telling someone about a debt isn't the same as counting it. If you know that you will probably have to pay a $5,000 bill, adding a footnote to your list of savings doesn't make the total right.\n\nOnce a loss is likely and the company can put a number on it, that number belongs in the statements: profit goes down and a liability goes up. The note then explains what happened. It can add to the numbers, but it can't stand in for them.",
+          "followups": [
+            "What if the loss is only reasonably possible?",
+            "What if the loss can't be estimated?",
+            "What if only a range can be estimated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-notes-to-financial-statements.disclosure-vs-recognition.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. is being sued. Its lawyers say that it will probably lose about $75,000. The draft statements describe the lawsuit in a note, estimate and all, but record nothing. The correction:\n\n```journal\nDr. Loss from litigation[lo] 75,000\nCr. Estimated liability from litigation[l] 75,000\n```\n\nThe note stays, now explaining an amount that readers can find in the statements. If the lawyers had said that a loss was reasonably possible but not probable, the draft would have been right as it was: a note and no entry.",
+          "followups": [
+            "What if the range were $50,000 to $100,000?",
+            "What if Grizzly expected to win money instead?",
+            "Is the liability current or noncurrent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-notes-to-financial-statements.disclosure-vs-recognition.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Most of the measures people rely on come from the face of the statements. Earnings per share, the current ratio, and a loan's debt limit all ignore what is only described in a note. A company that puts a $300,000 loss there reports $300,000 more pretax income and that much less debt, and can say, \"but we told you\".\n\nManagers would find that very convenient. Bad news would always move to the back pages, where a small investor or a computer pulling numbers might never see it. So a loss that qualifies has to be counted, not just confessed.",
+          "followups": [
+            "Which other items must be recognized, not just disclosed?",
+            "When is a remote loss disclosed?",
+            "What other omissions should I look for in notes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-notes-to-financial-statements.disclosure-vs-recognition.card-plain": 1,
+        "far-notes-to-financial-statements.disclosure-vs-recognition.card-example": 1,
+        "far-notes-to-financial-statements.disclosure-vs-recognition.card-matters": 1
+      }
+    }
+  ]
+}

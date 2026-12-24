@@ -1,0 +1,1415 @@
+{
+  "chapter": "far-accounting-changes-and-error-corrections",
+  "cards": [
+    {
+      "question": "far-accounting-changes-and-error-corrections.treatment-by-type",
+      "hash": "c88a327bd786",
+      "answers": [
+        {
+          "id": "far-accounting-changes-and-error-corrections.treatment-by-type.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The question behind all four is: were last year's statements fine for their time?\n\nIf you only learned something new, such as a truck wearing out faster than you guessed, last year was fine. You just carry on with the better guess.\n\nIf you chose a new method, or now report on a different group of companies, last year was right but no longer comparable. So you redo it the new way, and readers can compare like with like.\n\nIf you made a mistake, last year was wrong, so you must fix it.",
+          "followups": [
+            "What makes something a change in principle?",
+            "Where does a depreciation method change fit?",
+            "Do any of these go through current income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.treatment-by-type.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. presents Years 2 and 3. During Year 3:\n\n- It cuts a truck's useful life from 8 years to 6. This is a new **estimate**, so only Year 3 and later depreciation changes.\n- It moves from FIFO to weighted-average inventory. This is a new **principle**, so Year 2 is redone on weighted average.\n- It finds $7,000 of Year 2 rent that was never recorded. This is an **error**, so Year 2 is restated.\n\nAfter all three, the Year 2 column is reprinted with weighted-average inventory and the missing rent. Its truck depreciation is exactly what it was.",
+          "followups": [
+            "What if Year 2 were not presented?",
+            "What would a change in reporting entity look like?",
+            "What must Kodiak disclose about each one?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.treatment-by-type.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Treat an error as a new estimate, and the mistake is quietly charged to this year. This year's income is wrong, last year's stays wrong, and no one is told that the statements a lender relied on were flawed.\n\nTreat a new estimate as an error, and the company rewrites results that were honest when issued, which makes investors doubt every number it publishes. The four labels keep a change of mind, a change of method, and a mistake from being passed off as one another.",
+          "followups": [
+            "Which of the four needs a preferable reason?",
+            "How do I tell an estimate change from an error?",
+            "Why are comparable periods so useful?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-changes-and-error-corrections.treatment-by-type.card-plain": 1,
+        "far-accounting-changes-and-error-corrections.treatment-by-type.card-example": 1,
+        "far-accounting-changes-and-error-corrections.treatment-by-type.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-changes-and-error-corrections.classify-the-change",
+      "hash": "8cb8043c9fe5",
+      "answers": [
+        {
+          "id": "far-accounting-changes-and-error-corrections.classify-the-change.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A salvage value is a guess about the future. A better guess today does not make the old one wrong, so you look only forward.\n\nFIFO and averaging are two sets of rules for the same boxes in the same warehouse. When you change the rules, past years have to be recounted under the new ones, or the trend means nothing.\n\nA depreciation method looks like a set of rules too, but choosing it is really a guess about how quickly a machine gets used up. So it is treated like the guess: only forward.",
+          "followups": [
+            "Must the new depreciation method be preferable?",
+            "What about a change to LIFO?",
+            "Which of these needs a retained earnings adjustment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.classify-the-change.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. makes three changes on January 1, Year 5:\n\n- **Expected bad debts rise from 2% to 3% of receivables.** This is a new estimate: prospective.\n- **LIFO to FIFO inventory.** This is a new principle: retrospective. Earlier years presented are redone on FIFO.\n- **Units-of-production to straight-line depreciation.** This is a change in estimate that happens through a change in principle: prospective. The remaining book value is spread over the remaining life.\n\nTwo of the three leave Year 4 as it was printed. Only the inventory change reaches back.",
+          "followups": [
+            "Why is LIFO to FIFO retrospective but FIFO to LIFO not?",
+            "What does Cub disclose about the depreciation change?",
+            "What if the 2% had been a calculation mistake?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.classify-the-change.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The depreciation change is the one that gets misplaced. If a company treats it as a normal change in principle, it reopens years of statements and adjusts retained earnings for something that belongs only in future depreciation. Beginning equity comes out wrong.\n\nThe inventory mistake runs the other way. A company that applies weighted average only from today leaves last year on FIFO, so its two columns use different rules. A buyer comparing gross margins would see a rise or fall that came from the switch, not from the business.",
+          "followups": [
+            "How are these changes disclosed differently?",
+            "What is a change effected by a change in principle?",
+            "Is a warranty estimate treated like salvage value?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-changes-and-error-corrections.classify-the-change.card-plain": 1,
+        "far-accounting-changes-and-error-corrections.classify-the-change.card-example": 1,
+        "far-accounting-changes-and-error-corrections.classify-the-change.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-changes-and-error-corrections.useful-life-change",
+      "hash": "1d5c54a551c9",
+      "answers": [
+        {
+          "id": "far-accounting-changes-and-error-corrections.useful-life-change.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company thought the equipment would last nine years and charged a ninth of its cost each year. Three years in, it can see that the end will come sooner: after seven years in all.\n\nIt cannot go back and charge more for the first three years, and there is no reason to, since that was a fair guess at the time. What it can do is take the $60,000 of cost still left and fit it into the four years that remain. Each one now carries $15,000 instead of $10,000.",
+          "followups": [
+            "What if the life were lengthened instead?",
+            "What does the company disclose?",
+            "What if a salvage value were added too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.useful-life-change.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Old yearly depreciation.** $90,000 ÷ 9 = $10,000.\n2. **Accumulated so far.** $10,000 × 3 = $30,000.\n3. **Book value now.** $90,000 - $30,000 = $60,000. This is the cost still to be spread.\n4. **Remaining life.** The new total is 7 years, and 3 are gone: 7 - 3 = 4 years.\n5. **New yearly depreciation.** $60,000 ÷ 4 = **$15,000**.\n\nWatch the wording. \"Total life cut to 7\" and \"7 years remain\" are different facts. Dividing by 7 here gives $8,571 and leaves cost on the books when the equipment is worn out.",
+          "followups": [
+            "What if the question said 7 years remain?",
+            "What is the Year 4 journal entry?",
+            "What is book value at the end of Year 4?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.useful-life-change.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Keep charging $10,000 a year, and the equipment reaches the end of its seven years with $20,000 still on the balance sheet. Assets and income would be overstated in each of the last four years, and a $20,000 loss would arrive all at once when it is scrapped.\n\nRestating the first three years would be wrong too. It would tell investors that those earnings had been mistaken, when they were based on the best guess anyone had. Spreading the rest forward puts the higher cost where the new information arrived.",
+          "followups": [
+            "How do I know it is not an error?",
+            "Is retained earnings adjusted at all?",
+            "Are earlier years' statements reprinted?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-changes-and-error-corrections.useful-life-change.card-plain": 1,
+        "far-accounting-changes-and-error-corrections.useful-life-change.card-steps": 1,
+        "far-accounting-changes-and-error-corrections.useful-life-change.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-changes-and-error-corrections.life-and-salvage-change",
+      "hash": "a5ad27ad6da0",
+      "answers": [
+        {
+          "id": "far-accounting-changes-and-error-corrections.life-and-salvage-change.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Four years ago the company expected ten years of use and nothing back at the end. Now it expects nine years in all, and it thinks someone will pay $20,000 for the machine when it is done.\n\nThe past stays as it is: $40,000 has been used up, and $60,000 is left on the books. Of that $60,000, the company expects to get $20,000 back. So only $40,000 has to be charged to the five years ahead, $8,000 each.",
+          "followups": [
+            "What if the new salvage value were zero?",
+            "Why did depreciation fall although the life got shorter?",
+            "Is Year 4 depreciation changed too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.life-and-salvage-change.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Old yearly depreciation.** $100,000 ÷ 10 = $10,000.\n2. **Book value after 4 years.** $100,000 - (4 × $10,000) = $60,000.\n3. **Amount still to depreciate.** Subtract the new salvage value: $60,000 - $20,000 = $40,000.\n4. **Spread it over the remaining life.** $40,000 ÷ 5 = **$8,000**.\n\nTwo slips are common. Leaving out the salvage value gives $12,000. Subtracting it from the original cost, ($100,000 - $20,000) ÷ 5 = $16,000, charges again for the four years already recorded.",
+          "followups": [
+            "What is book value at the end of Year 9?",
+            "What if 5 were the new total life?",
+            "What is the entry for Year 5?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.life-and-salvage-change.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Forget the new salvage value, and Year 5 depreciation is $12,000 rather than $8,000. Income is $4,000 too low every year, and the machine is written down to zero although someone is expected to pay $20,000 for it. The difference comes back as a gain on the day it is sold.\n\nThere is a lesson for readers as well. Raising a salvage value lowers expense, and it is only a judgment. When profits rise because a company became more hopeful about its old machines, its note on the change is where an investor finds out.",
+          "followups": [
+            "What triggers a change in estimate?",
+            "What exactly goes in that note?",
+            "Could a new salvage value ever be an error correction?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-changes-and-error-corrections.life-and-salvage-change.card-plain": 1,
+        "far-accounting-changes-and-error-corrections.life-and-salvage-change.card-steps": 1,
+        "far-accounting-changes-and-error-corrections.life-and-salvage-change.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-changes-and-error-corrections.depreciation-method-change",
+      "hash": "fc9efd7a34b0",
+      "answers": [
+        {
+          "id": "far-accounting-changes-and-error-corrections.depreciation-method-change.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Depreciation spreads a machine's cost over the years it helps you. Which pattern you choose depends on how you think it wears out: a lot at first, or evenly.\n\nSo when a company switches patterns, it is really saying \"we now see this machine being used up differently.\" That is a new opinion about the future. Nothing is wrong with the earlier years, so they stay put, and whatever cost is left gets the new pattern from now on.",
+          "followups": [
+            "Why isn't this handled like an inventory method change?",
+            "What makes the new method preferable?",
+            "Does the change need a retained earnings adjustment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.depreciation-method-change.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. bought a boat for $64,000 with an 8-year life and no salvage value. Double-declining balance uses 2 ÷ 8 = 25% a year:\n\n- Year 1: $64,000 × 25% = $16,000\n- Year 2: $48,000 × 25% = $12,000\n\nBook value is $36,000. In Year 3, Grizzly sees that the boat is wearing evenly and switches to straight-line. Six years remain, so depreciation is $36,000 ÷ 6 = **$6,000** a year.\n\nStraight-line from the start would have charged only $16,000 over the first two years, not $28,000. Grizzly does not adjust for that $12,000 difference.",
+          "followups": [
+            "What if Grizzly also shortened the life?",
+            "What does Grizzly say in its notes?",
+            "What would Year 3 have been without the switch?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.depreciation-method-change.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company moving from an accelerated method to straight-line usually sees depreciation fall and profit rise. If it could also go back and restate, it would add to retained earnings for cost it has already charged, all because it changed its mind.\n\nGoing forward only prevents that, but this year's profit may still be helped. That is why the new method has to be preferable, and why the note has to say why. An investor who sees income jump can check whether the business improved or only the depreciation schedule did.",
+          "followups": [
+            "How is this different from a pure change in estimate?",
+            "Which amounts must the note show?",
+            "How does this differ from correcting wrong depreciation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-changes-and-error-corrections.depreciation-method-change.card-plain": 1,
+        "far-accounting-changes-and-error-corrections.depreciation-method-change.card-example": 1,
+        "far-accounting-changes-and-error-corrections.depreciation-method-change.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-changes-and-error-corrections.method-change-computation",
+      "hash": "a080372ae6f4",
+      "answers": [
+        {
+          "id": "far-accounting-changes-and-error-corrections.method-change-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The first method charges most of a machine's cost early. After two years, $32,000 of the $50,000 is already used up, leaving $18,000.\n\nThen the company decides that an even pattern fits better. It does not ask what the even pattern would have charged in the past. It takes what is left and divides it evenly over the time that is left: three years, $6,000 each.\n\nAn old choice stops here, and a new one starts from where the machine stands today.",
+          "followups": [
+            "What if the machine had a salvage value?",
+            "How is this change classified?",
+            "Why is the rate 40%?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.method-change-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Year 1.** $50,000 × 40% = $20,000. Book value: $30,000.\n2. **Year 2.** The rate applies to the book value, not to the cost: $30,000 × 40% = $12,000. Book value: $30,000 - $12,000 = $18,000.\n3. **Remaining life.** 5 - 2 = 3 years.\n4. **Year 3, straight-line.** $18,000 ÷ 3 = **$6,000**.\n\nThe wrong answers come from looking back. $50,000 ÷ 5 = $10,000 restarts straight-line on the original cost, as if two years of depreciation had not happened. By the end, it would charge more than the machine cost.",
+          "followups": [
+            "What if the salvage value were $3,000?",
+            "What would Year 3 be without the change?",
+            "What is book value at the end of Year 4?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.method-change-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Restarting at $10,000 a year would charge $30,000 more against a machine with only $18,000 left. Income would be understated by $4,000 in Year 3, and soon the books would show less than nothing for a machine that still works.\n\nAdjusting the past would be just as misleading. Straight-line would have charged $20,000 over the first two years, not $32,000, so a restatement would add $12,000 to earlier profits, before tax. Owners would seem to have earned more, with no new customer and no new cash.",
+          "followups": [
+            "Is retained earnings affected at all?",
+            "What goes into the disclosure for Year 3?",
+            "When would past depreciation be restated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-changes-and-error-corrections.method-change-computation.card-plain": 1,
+        "far-accounting-changes-and-error-corrections.method-change-computation.card-steps": 1,
+        "far-accounting-changes-and-error-corrections.method-change-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-changes-and-error-corrections.estimate-disclosure",
+      "hash": "743960d3dfb5",
+      "answers": [
+        {
+          "id": "far-accounting-changes-and-error-corrections.estimate-disclosure.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When a company changes a guess that will move its profits for years, it has to tell you how much of this year's profit came from the new guess. Otherwise you might think the business itself had changed.\n\nBut companies revise small guesses all the time, such as how many customers will not pay. Reporting every one would bury you in detail. So the routine ones stay out of the notes unless the change is big enough to matter.",
+          "followups": [
+            "Must the company explain why it changed the estimate?",
+            "Does the disclosure cover future years too?",
+            "What is added for a depreciation method change?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.estimate-disclosure.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. has 100,000 shares and a 25% tax rate. In Year 6 it shortens the life of its plant, which adds $40,000 to depreciation. After tax, that is $40,000 × 75% = $30,000.\n\nIts note says that the change lowered both income from continuing operations and net income for Year 6 by **$30,000**, or **$0.30 a share**.\n\nIn the same year, Koala raises its expected bad debts slightly, adding $500 of expense. That is a routine estimate and too small to matter, so the note does not mention it.",
+          "followups": [
+            "What if the bad debt change had been $400,000?",
+            "Does Koala adjust Year 5 for comparison?",
+            "What if the plant change had raised income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.estimate-disclosure.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A longer useful life can lift profit without a single extra sale. If the notes are silent, an investor sees earnings per share go up and pays more for the stock, not knowing that part of the rise came from a new guess about how long the machines will last.\n\nNo prior year is restated, so the statements themselves give no clue: the older columns look normal, and so does this one. The note is the only place where a reader can separate the change in the estimate from the change in the business.",
+          "followups": [
+            "Which estimates commonly change?",
+            "What is disclosed for a change in principle instead?",
+            "Why are per-share amounts included?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-changes-and-error-corrections.estimate-disclosure.card-plain": 1,
+        "far-accounting-changes-and-error-corrections.estimate-disclosure.card-example": 1,
+        "far-accounting-changes-and-error-corrections.estimate-disclosure.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-changes-and-error-corrections.estimate-vs-error",
+      "hash": "4cd4b7e911e6",
+      "answers": [
+        {
+          "id": "far-accounting-changes-and-error-corrections.estimate-vs-error.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A weather forecaster who says 20% chance of rain is not wrong just because it rains. The forecast was fair, given what could be known that morning. But a forecaster who misread the radar did make a mistake, even if it stays dry.\n\nAccounting asks the same thing. Do not look at how things turned out. Look at what the company knew, or should have known, when it wrote the number down. Used it properly? New estimate. Ignored it or got the math wrong? Error.",
+          "followups": [
+            "How is each one recorded?",
+            "What if the facts existed but nobody could know them?",
+            "Is a large difference always an error?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.estimate-vs-error.card-example.v1",
+          "preset": "card-example",
+          "text": "At the end of Year 1, Bear Co. accrues $50,000 for warranty repairs, based on its claims history. In Year 2, a cold winter breaks more units than usual, and repairs cost $65,000. Bear used the facts it had, so the extra **$15,000 is Year 2 expense**.\n\nNow change one fact. The Year 1 accrual came out at $50,000 because a spreadsheet left out a whole product line. The sales records were there all along. That is an **error**: Bear restates Year 1, and Year 2 income does not carry the cost.",
+          "followups": [
+            "What entry corrects the error version?",
+            "What if repairs had cost only $42,000?",
+            "What if the product line's sales were recorded in Year 2?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.estimate-vs-error.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Calling an error a \"revised estimate\" is tempting, because it avoids the embarrassment of a restatement. The missed cost slides into this year's expense, last year's overstated profit is never corrected, and a lender who approved a loan on it is never told.\n\nThe label works in the other direction too. An honest estimate that turns out low should not be branded an error. If every miss led to a restatement, last year's statements would never be final, and nobody could rely on them.",
+          "followups": [
+            "What must be disclosed about an error?",
+            "Which facts count as existing at the time?",
+            "How is a lawsuit that settles for more treated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-changes-and-error-corrections.estimate-vs-error.card-plain": 1,
+        "far-accounting-changes-and-error-corrections.estimate-vs-error.card-example": 1,
+        "far-accounting-changes-and-error-corrections.estimate-vs-error.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-changes-and-error-corrections.voluntary-principle-change",
+      "hash": "61971ace983e",
+      "answers": [
+        {
+          "id": "far-accounting-changes-and-error-corrections.voluntary-principle-change.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Sometimes accounting rules allow more than one method. A company that has picked one cannot hop to another just because it likes the result. It has to show that the new one gives readers better information, and say why in its notes.\n\nIt is different when the rule makers change the rules. Then the company has no choice, so it does not need to argue that the new way is better. It follows the instructions that came with the new rule, including how to deal with past years.",
+          "followups": [
+            "What reasons make a principle preferable?",
+            "Is a transition method always retrospective?",
+            "What if the old method was not GAAP at all?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.voluntary-principle-change.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. switches from FIFO to weighted average because nearly all of its competitors use averages, so its statements will be easier to compare with theirs. That is a reason a reader benefits from. Polar explains it in the notes and applies the change retrospectively.\n\nIf Polar's only reason were that weighted average would lift this year's bonuses, the change would not be allowed.\n\nSuppose a new FASB standard also takes effect, and its transition rules say to apply it only to contracts signed from now on. Polar does exactly that and does not restate.",
+          "followups": [
+            "What does Polar adjust in retained earnings?",
+            "Which years does Polar restate for the inventory change?",
+            "What must Polar's note say?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.voluntary-principle-change.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If companies could change methods freely, they would use FIFO in years when it raised profit and averages in years when those did. Net income would follow the choice, not the business, and no trend could be trusted.\n\nRequiring a stated reason puts management on the record, where auditors and investors can challenge it. And letting each new standard set its own transition matters for a different reason: with everyone moving under the same instructions, companies in one industry stay easier to compare through the change.",
+          "followups": [
+            "Must the notes show the effect on income?",
+            "Does a depreciation method change need justification too?",
+            "How are changes to LIFO applied?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-changes-and-error-corrections.voluntary-principle-change.card-plain": 1,
+        "far-accounting-changes-and-error-corrections.voluntary-principle-change.card-example": 1,
+        "far-accounting-changes-and-error-corrections.voluntary-principle-change.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-changes-and-error-corrections.retrospective-application",
+      "hash": "effce306e6a9",
+      "answers": [
+        {
+          "id": "far-accounting-changes-and-error-corrections.retrospective-application.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine moving your weight chart from pounds to kilograms. Changing only today's number would make it look as if you had lost half your weight overnight. You convert the old numbers as well.\n\nA company does the same with a new accounting method. The years it shows are redone in the new method. Years too old to be shown still had some effect, so their total is folded into the starting balance of the profits it has kept. None of it belongs to this year, so this year's income is left alone.",
+          "followups": [
+            "What if the old numbers can't be recomputed?",
+            "Which changes are not applied this way?",
+            "What are indirect effects of a change?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.retrospective-application.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries adopts a new principle in Year 4 and presents Years 3 and 4. After tax, the new principle would have raised net income by $6,000 in total for Years 1 and 2, and by $2,000 in Year 3.\n\n- **Year 3**, which is presented, is redone: net income is $2,000 higher.\n- **Years 1 and 2** are not shown, so their $6,000 is added to retained earnings at **January 1, Year 3**.\n- **Year 4** simply uses the new principle.\n\nYear 4 net income includes none of the $8,000.",
+          "followups": [
+            "What if only Year 4 were presented?",
+            "What does Panda disclose about the change?",
+            "What if Panda also presented Year 2?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.retrospective-application.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Put the cumulative effect in current income, and one year gets the credit or blame for many. An investor would see profit jump or collapse in the year of the switch and could mistake a bookkeeping choice for real performance.\n\nLeaving the old columns alone does damage as well: last year is measured one way and this year another, so the growth between them means nothing. Retrospective application costs more work, but afterward every column, and the opening balance, speaks the same language.",
+          "followups": [
+            "How does this differ from an error restatement?",
+            "Why is the effect shown net of tax?",
+            "Is cost a good excuse not to restate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-changes-and-error-corrections.retrospective-application.card-plain": 1,
+        "far-accounting-changes-and-error-corrections.retrospective-application.card-example": 1,
+        "far-accounting-changes-and-error-corrections.retrospective-application.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-changes-and-error-corrections.principle-change-entry",
+      "hash": "34c31ddca498",
+      "answers": [
+        {
+          "id": "far-accounting-changes-and-error-corrections.principle-change-entry.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The new method says that the goods still in the warehouse cost $18,000 more than the books show. If more of the cost is still sitting in the warehouse, less of it went out the door with past sales. So past profits were really $18,000 higher under this way of counting.\n\nThose years are over, and their profits already sit in retained earnings. That is where the $18,000 goes. It would be wrong to call it this year's income, since nothing was sold this year to earn it.",
+          "followups": [
+            "What does the entry look like after tax?",
+            "What if inventory were lower under the new method?",
+            "Are Years 1 and 2 restated too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.principle-change-entry.card-example.v1",
+          "preset": "card-example",
+          "text": "Here is the opposite direction. On January 1, Year 5, Bear Co. moves from FIFO to weighted average. Its inventory is $70,000 under FIFO and $61,000 under weighted average, $9,000 lower. Taxes are ignored.\n\n```journal\nDr. Retained earnings[e] 9,000\nCr. Inventory[a] 9,000\n```\n\nLess cost remains in inventory, so more should have gone to cost of goods sold in the past, and past profits shrink. Year 5 then starts from $61,000, and its cost of goods sold is measured with weighted average from the first sale.",
+          "followups": [
+            "What would the retained earnings effect be with 25% tax?",
+            "What happens to the Year 4 statements?",
+            "Why must weighted average be preferable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.principle-change-entry.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Skip the entry, and Year 3 opens with inventory $18,000 too low for the new method. That flows into Year 3 cost of goods sold and overstates Year 3 profit by $18,000. Profit that belongs to earlier years would show up as a burst of success this year.\n\nA banker watching gross margin would see it leap in the year of the change and settle back the next. Putting the $18,000 straight into opening retained earnings keeps the margin honest.",
+          "followups": [
+            "Why does higher inventory mean lower cost of goods sold?",
+            "What is disclosed about this change?",
+            "Would a change to LIFO need this entry?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-changes-and-error-corrections.principle-change-entry.card-plain": 1,
+        "far-accounting-changes-and-error-corrections.principle-change-entry.card-example": 1,
+        "far-accounting-changes-and-error-corrections.principle-change-entry.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-changes-and-error-corrections.principle-change-with-tax",
+      "hash": "dabe55474a17",
+      "answers": [
+        {
+          "id": "far-accounting-changes-and-error-corrections.principle-change-with-tax.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Counting inventory the new way, the company finds that $20,000 more of its cost should have been charged to past sales. Past profits shrink by $20,000.\n\nBut profits are taxed. With $20,000 less profit, there would have been $5,000 less tax. So the owners are worse off by only $15,000, and that is what comes out of retained earnings.\n\nIt comes out of the opening balance, because all of it belongs to years before the one shown.",
+          "followups": [
+            "What if Years 2 and 3 were both presented?",
+            "What happens to the $5,000?",
+            "How would the notes describe this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.principle-change-with-tax.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Effect before tax.** Inventory is $20,000 lower, so past cost of goods sold was too low by $20,000.\n2. **Tax effect.** $20,000 × 25% = $5,000 less tax expense.\n3. **Effect after tax.** $20,000 - $5,000 = **$15,000**, a decrease.\n4. **Place it.** Only Year 3 is presented, so the earliest period shown starts on January 1, Year 3. The $15,000 reduces retained earnings at that date.\n\nTwo slips are common: using $20,000 without the tax, and charging the $15,000 to Year 3 income. A question that presents more years moves the adjustment back to the start of the first one shown.",
+          "followups": [
+            "What would change if the rate were 30%?",
+            "What if inventory were $20,000 higher instead?",
+            "What would adjust January 1, Year 2, instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.principle-change-with-tax.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without the tax, the adjustment is $20,000, so equity is understated by $5,000 and the statements forget a tax effect that is just as real as the inventory change. A lender testing equity against a loan covenant would be looking at a number that is too low.\n\nCharging income is worse. Year 3 would carry a $15,000 cost for goods sold before it began. The year's managers would look as though they had a poor year, and the next year would look like a recovery.",
+          "followups": [
+            "What if three years were presented?",
+            "Is Year 3 income affected in any way?",
+            "What if the total effect can't be computed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-changes-and-error-corrections.principle-change-with-tax.card-plain": 1,
+        "far-accounting-changes-and-error-corrections.principle-change-with-tax.card-steps": 1,
+        "far-accounting-changes-and-error-corrections.principle-change-with-tax.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-changes-and-error-corrections.change-to-lifo",
+      "hash": "c62025c396b2",
+      "answers": [
+        {
+          "id": "far-accounting-changes-and-error-corrections.change-to-lifo.card-plain.v1",
+          "preset": "card-plain",
+          "text": "LIFO keeps old purchases on the books in layers, one from each year that stock grew. To pretend you had always used it, you would have to rebuild every layer back to the first day of business, with what was bought, what was left, and at what price. Few companies could.\n\nSo the rule lets you start fresh. Whatever inventory you have on the day you switch becomes the bottom layer. You build new layers from there and leave the past alone.",
+          "followups": [
+            "What about a change from LIFO to FIFO?",
+            "Does the change to LIFO need disclosure?",
+            "What cost is used for the first layer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.change-to-lifo.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. switches from FIFO to LIFO on January 1, Year 4. It has 1,000 units on hand with a FIFO cost of $50,000. That becomes its **first LIFO layer**, with no entry to retained earnings, and Year 3 stays on FIFO.\n\nDuring Year 4 it buys 5,000 units at $60 and sells 4,500. Under LIFO, all 4,500 come from this year's purchases:\n\n- Cost of goods sold: 4,500 × $60 = $270,000\n- Ending inventory: $50,000 + (500 × $60) = **$80,000**\n\nThe $50,000 layer stays untouched for as long as Grizzly does not sell more than it buys.",
+          "followups": [
+            "What if Grizzly had sold 5,400 units?",
+            "Can Year 3 and Year 4 be compared?",
+            "Must LIFO be preferable for Grizzly to switch?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.change-to-lifo.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Readers should not compare the columns blindly. Last year is on FIFO and this year is on LIFO, so when prices are rising, gross margin tends to fall in the year of the switch even if the business has not changed. An investor who misses the note could take that for weaker pricing.\n\nThe rule accepts this gap in comparability because the alternative is worse. Rebuilding old layers from missing records would put invented numbers into inventory and retained earnings, and present them as if they were facts.",
+          "followups": [
+            "What must the company say in its notes?",
+            "Is this an example of impracticability?",
+            "Why are most other inventory changes retrospective?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-changes-and-error-corrections.change-to-lifo.card-plain": 1,
+        "far-accounting-changes-and-error-corrections.change-to-lifo.card-example": 1,
+        "far-accounting-changes-and-error-corrections.change-to-lifo.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-changes-and-error-corrections.impracticable-situations",
+      "hash": "73cfbc4dfb65",
+      "answers": [
+        {
+          "id": "far-accounting-changes-and-error-corrections.impracticable-situations.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Redoing old years in a new method is expected unless it truly cannot be done honestly. There are three ways that happens.\n\nThe records are gone, and you have tried everything. Or the answer depends on what managers were planning back then, and nobody can prove it. Or you would have to guess at old amounts, and you can no longer tell what people knew at the time from what you know now.\n\nBeing expensive or tedious is not on the list.",
+          "followups": [
+            "What happens once it is impracticable?",
+            "Must the company disclose the reason?",
+            "Is the change to LIFO an example?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.impracticable-situations.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. wants to move from FIFO to weighted average. A flood destroyed its purchase records for Years 1 to 3. It asks its suppliers, its bank, and its tax preparer, and still cannot rebuild the costs. After **every reasonable effort**, restating those years is impracticable.\n\nCub Co. makes the same change. Its records are complete, but redoing three years would take two months of overtime and cost $30,000. That is an inconvenience, not an impossibility, so Cub must restate.",
+          "followups": [
+            "What does Kodiak do instead of restating?",
+            "What if Kodiak could recover only Year 3's records?",
+            "What is an example of unprovable past intent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.impracticable-situations.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The list is short because the excuse is attractive. Management may prefer that nobody sees the old years under the new method, for example when they would look worse. If \"too much trouble\" were enough, last year's margins would stay on the old method, and investors would lose the comparison that restating is supposed to give them.\n\nThe limits protect in the other direction as well. Numbers rebuilt with hindsight, or from claims about old plans that no one can check, look as solid in a table as real ones. Better no restated figure than an invented one.",
+          "followups": [
+            "How does hindsight distort past estimates?",
+            "What if only some past years can be restated?",
+            "Is the change itself still allowed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-changes-and-error-corrections.impracticable-situations.card-plain": 1,
+        "far-accounting-changes-and-error-corrections.impracticable-situations.card-example": 1,
+        "far-accounting-changes-and-error-corrections.impracticable-situations.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-changes-and-error-corrections.impracticable-treatment",
+      "hash": "6a1f562d0daf",
+      "answers": [
+        {
+          "id": "far-accounting-changes-and-error-corrections.impracticable-treatment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If you cannot redo every old year, go back as far as you honestly can.\n\nSometimes you know the total effect of the new method on everything up to now, but not how it splits between the years. Then you put the total into the opening balances and carry on from there.\n\nSometimes you cannot even find the total. Then you leave the past alone and use the new method for whatever comes next.",
+          "followups": [
+            "Which case does a change to LIFO fall under?",
+            "What does the company disclose in either case?",
+            "Could the opening balance be the current year's?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.impracticable-treatment.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. changes from FIFO to weighted average on January 1, Year 5, and presents Years 3 to 5.\n\n**Total known.** Polar can tell that its inventory at January 1, Year 5, would be $12,000 lower, but not how much of that belongs to each year. Ignoring taxes, it adjusts the opening balances of Year 5 and leaves Years 3 and 4 on FIFO:\n\n```journal\nDr. Retained earnings[e] 12,000\nCr. Inventory[a] 12,000\n```\n\n**Total unknown.** Polar makes no entry. The FIFO cost on hand at January 1, Year 5, becomes its starting cost, and averages are used from then on.",
+          "followups": [
+            "What if the effect on Year 4 could be determined?",
+            "Why is the $12,000 kept out of income?",
+            "What does Polar say about Years 3 and 4?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.impracticable-treatment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company that knows the total and ignores it starts the year with the wrong inventory, and the difference runs through this year's cost of goods sold. Current profit would then carry an effect that belongs to the past.\n\nA company that does not know the total and guesses is no better: it adjusts retained earnings by a number it cannot support. The two branches let a reader know what they are looking at. Older columns may be on the old method, and the note says so, instead of leaving investors to assume the years are comparable.",
+          "followups": [
+            "What makes the total impossible to determine?",
+            "Is the prospective case the same as a new estimate?",
+            "How far back must the company go?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-changes-and-error-corrections.impracticable-treatment.card-plain": 1,
+        "far-accounting-changes-and-error-corrections.impracticable-treatment.card-example": 1,
+        "far-accounting-changes-and-error-corrections.impracticable-treatment.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-changes-and-error-corrections.reporting-entity-change",
+      "hash": "492a5026251d",
+      "answers": [
+        {
+          "id": "far-accounting-changes-and-error-corrections.reporting-entity-change.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Picture a family photo taken each year. If this year's photo suddenly includes the cousins, you cannot tell from the pictures whether the family grew or the photographer stepped back.\n\nThe same happens when a company changes which businesses its statements cover. Nothing may have happened to the businesses themselves: the frame got wider. So the old years are redone with the same frame, and a reader can see what truly changed.",
+          "followups": [
+            "Is buying a new company a change in reporting entity?",
+            "What must be disclosed about this change?",
+            "How far back are the statements restated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.reporting-entity-change.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. has owned all of Cub Co. for years, and it used to issue individual statements for each company. In Year 4 it presents consolidated statements instead.\n\nIn Year 3, Bear had revenue of $500,000 and Cub had $300,000, of which $50,000 came from sales to Bear. For the comparison column, Year 3 is **restated** as if the two had always been reported as one: $500,000 + $300,000 - $50,000 = **$750,000**.\n\nWithout that, a reader would set the group's Year 4 revenue beside Bear's $500,000 alone and see growth that never happened.",
+          "followups": [
+            "Why is the $50,000 taken out?",
+            "What if Bear had bought Cub in Year 4?",
+            "What if a subsidiary is later left out?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.reporting-entity-change.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose the older columns are left as they were. Revenue, debt, and profit all jump in the year the group is redrawn, and it looks like growth. A lender might raise a credit limit for a business that is exactly as big as it was.\n\nIt can hide things too. A group that quietly drops a weak subsidiary from its statements looks healthier than last year. Restating every year presented with the same members takes the effect of the redrawing out, and what remains is performance.",
+          "followups": [
+            "Which other changes are applied retrospectively?",
+            "How is this like a change in principle?",
+            "Is the effect on per-share amounts disclosed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-changes-and-error-corrections.reporting-entity-change.card-plain": 1,
+        "far-accounting-changes-and-error-corrections.reporting-entity-change.card-example": 1,
+        "far-accounting-changes-and-error-corrections.reporting-entity-change.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-changes-and-error-corrections.not-reporting-entity-changes",
+      "hash": "760e2ab6f6f0",
+      "answers": [
+        {
+          "id": "far-accounting-changes-and-error-corrections.not-reporting-entity-changes.card-plain.v1",
+          "preset": "card-plain",
+          "text": "In both cases something real happened on a certain day. The company bought another business, or bought enough shares to gain a voice in one. Before that day, it did not own that business or have that voice.\n\nRedoing earlier years would claim profits from a business it had not yet bought. So the new results start counting on the day of the deal. A change in reporting entity is different: there, the same businesses were already in the family, and only the grouping on paper changed.",
+          "followups": [
+            "What counts as a change in reporting entity?",
+            "Is an acquisition ever applied retrospectively?",
+            "When does an investment qualify for the equity method?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.not-reporting-entity-changes.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. buys all of Kodiak Co. on October 1, Year 2. Kodiak earns revenue of $100,000 a month.\n\nGrizzly's Year 2 consolidated statements include only October to December: 3 × $100,000 = **$300,000** of Kodiak's revenue. The nine months before the deal belong to Kodiak's old owners, and Year 1 is not touched.\n\nOn the same day, Grizzly raises its stake in a ferry company from 10% to 30% and gains significant influence. It records its share of the ferry company's income from October 1 on, not before.",
+          "followups": [
+            "What will Year 3 include?",
+            "What if Grizzly had owned Kodiak since Year 1?",
+            "Are Grizzly's Year 1 statements reprinted?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.not-reporting-entity-changes.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Restating earlier years for an acquisition would let a company buy a history. A struggling business could acquire a profitable one in December and present years of combined profits that its owners never earned. Income and retained earnings would both be overstated.\n\nThe correct treatment has its own trap for readers. Revenue leaps in the year of a purchase, and part of the leap was bought, not grown. An investor who does not check the acquisition date may take the new total for a trend.",
+          "followups": [
+            "What is restated in a true entity change?",
+            "Why is the equity method applied prospectively?",
+            "What if a subsidiary joins the consolidated group later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-changes-and-error-corrections.not-reporting-entity-changes.card-plain": 1,
+        "far-accounting-changes-and-error-corrections.not-reporting-entity-changes.card-example": 1,
+        "far-accounting-changes-and-error-corrections.not-reporting-entity-changes.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-changes-and-error-corrections.prior-period-adjustment",
+      "hash": "d8cdbf7dbb01",
+      "answers": [
+        {
+          "id": "far-accounting-changes-and-error-corrections.prior-period-adjustment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "You find a big mistake in last year's statements. You cannot fix it by slipping the amount into this year, because this year did nothing wrong.\n\nInstead, you reprint the old years that readers will see, with the mistake fixed. If the mistake reaches back further than the years you show, you fix the total of those older years in one place: the starting balance of the profits the company has kept. The amount is after tax, because the mistake affected tax too.",
+          "followups": [
+            "What if the error cancels out the next year?",
+            "How does this look on the retained earnings statement?",
+            "What if only one year is presented?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.prior-period-adjustment.card-example.v1",
+          "preset": "card-example",
+          "text": "In Year 3, Koala Co. finds that it left out $10,000 of depreciation in each of Years 1 and 2. The tax rate is 25%, so each year's net income was overstated by $7,500. Koala presents Years 2 and 3.\n\n- **Year 2** is restated: depreciation is $10,000 higher, and net income is $7,500 lower.\n- **Year 1** is not shown, so retained earnings at **January 1, Year 2**, is reduced by $7,500.\n- **Year 3** records only its own depreciation.\n\nIf Koala presented Year 3 alone, the whole $15,000 would adjust retained earnings at January 1, Year 3.",
+          "followups": [
+            "What is the correcting entry in Year 3?",
+            "What does Koala disclose?",
+            "What if the error had been found in Year 2?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.prior-period-adjustment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Running an old mistake through this year's income hides it twice. This year's profit is wrong by the amount of the error, and the year that was really misstated keeps its false number in the comparison column.\n\nThink of who used the original statements: a bank that lent on them, an investor who bought shares at a price based on them. A restatement tells them openly that the earlier numbers were wrong, and by how much. Without it, the company would be the only one to know.",
+          "followups": [
+            "What must the notes say about the error?",
+            "Is this year's net income affected at all?",
+            "What is the difference from a retrospective change?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-changes-and-error-corrections.prior-period-adjustment.card-plain": 1,
+        "far-accounting-changes-and-error-corrections.prior-period-adjustment.card-example": 1,
+        "far-accounting-changes-and-error-corrections.prior-period-adjustment.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-changes-and-error-corrections.cash-to-accrual-change",
+      "hash": "457e4c71631a",
+      "answers": [
+        {
+          "id": "far-accounting-changes-and-error-corrections.cash-to-accrual-change.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A business that records sales only when the money arrives is keeping a kind of checkbook. That can be handy, but it is not the way the accounting rules say to do it.\n\nSo moving to the proper way is not a choice between two good methods. It is fixing something that did not follow the rules. The earlier statements were not just different from the new ones: under GAAP, they were wrong. That is why it is called an error correction.",
+          "followups": [
+            "What other mistakes count as accounting errors?",
+            "Does the company need to show the accrual basis is preferable?",
+            "Are prior years restated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.cash-to-accrual-change.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co., a small design studio, has always used the cash basis. On January 1, Year 4, it moves to the accrual basis for a bank loan. Customers owe it $30,000 for Year 3 work, and it owes $8,000 of Year 3 bills. Taxes are ignored.\n\n```journal\nDr. Accounts receivable[a] 30,000\nCr. Accounts payable[l] 8,000\nCr. Retained earnings[e] 22,000\n```\n\nThe $22,000 of earlier profit was never recorded, so it goes to opening retained earnings as a **prior period adjustment**. It is not Year 4 income, although the cash will arrive in Year 4.",
+          "followups": [
+            "What if Cub also presents Year 3?",
+            "What happens when the $30,000 is collected?",
+            "How would prepaid expenses be handled?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.cash-to-accrual-change.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Calling this a change in principle tells readers that the old statements followed GAAP and that management has now found something better. A bank might go on trusting the old figures, though they left out every unpaid bill and every uncollected sale.\n\nThe label brings different disclosures as well. An error correction must say that earlier statements have been restated and describe what was wrong. That is what a lender needs to know before comparing this year's profit with the old numbers in its file.",
+          "followups": [
+            "What makes something a true change in principle?",
+            "What are the disclosures for an error correction?",
+            "Does any of the correction go through this year's income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-changes-and-error-corrections.cash-to-accrual-change.card-plain": 1,
+        "far-accounting-changes-and-error-corrections.cash-to-accrual-change.card-example": 1,
+        "far-accounting-changes-and-error-corrections.cash-to-accrual-change.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-changes-and-error-corrections.error-entry-with-tax",
+      "hash": "7cddcc07151d",
+      "answers": [
+        {
+          "id": "far-accounting-changes-and-error-corrections.error-entry-with-tax.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company forgot to charge $20,000 of wear and tear on its books, though it did claim it on its tax return. So its past profit is $20,000 too high, and the equipment looks newer than it is.\n\nOn paper, the extra profit made it look as if $5,000 more tax would come due someday. It will not, because the return was right all along. So the company removes that $5,000 it does not owe, and past profits drop by the other $15,000.",
+          "followups": [
+            "Why did the error affect the deferred tax liability?",
+            "What if the return had left the deduction out too?",
+            "Is Year 3 depreciation affected?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.error-entry-with-tax.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Fix the asset.** The missing $20,000 is credited to accumulated depreciation.\n2. **Find the tax effect.** $20,000 × 25% = $5,000.\n3. **Choose the tax account.** The return already took the deduction, so nothing is due to or from the government. Only the books were off: the asset was $20,000 too high, so the deferred tax liability was **$5,000** too high. Debit it.\n4. **Find the effect on past profit.** $20,000 - $5,000 = **$15,000**, debited to retained earnings.\n5. **Check.** $15,000 + $5,000 = $20,000.\n\nThe slips to avoid are debiting this year's depreciation expense, and charging retained earnings for the full $20,000.",
+          "followups": [
+            "What if the tax rate were 21%?",
+            "How does this look on the retained earnings statement?",
+            "What if Year 1 were presented for comparison?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.error-entry-with-tax.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Until this is fixed, equipment is overstated by $20,000, retained earnings by $15,000, and the deferred tax liability by $5,000. A lender sees more assets and more past profit than there are, and it will stay that way, because missed depreciation does not reverse until the asset is gone.\n\nDebiting Year 3 expense would clean up the balance sheet but punish the wrong year. Year 3 income would be $15,000 too low after tax, and Year 1 would keep its false profit in any comparison.",
+          "followups": [
+            "Which other errors never reverse by themselves?",
+            "Are the Year 1 statements restated?",
+            "Would a missed accrual need the same entry?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-changes-and-error-corrections.error-entry-with-tax.card-plain": 1,
+        "far-accounting-changes-and-error-corrections.error-entry-with-tax.card-steps": 1,
+        "far-accounting-changes-and-error-corrections.error-entry-with-tax.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-changes-and-error-corrections.retained-earnings-statement",
+      "hash": "bf0cd07e08af",
+      "answers": [
+        {
+          "id": "far-accounting-changes-and-error-corrections.retained-earnings-statement.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Retained earnings is the running total of all the profits a company has kept. If an old year left out a $40,000 cost, that total is too high.\n\nIt is not too high by the full $40,000, though. The lower profit would also have meant $10,000 less tax, so the total is off by $30,000. The statement shows the correction in the open: the old balance, the fix, and the right balance, so nobody has to wonder why the opening number changed.",
+          "followups": [
+            "How do net income and dividends follow from here?",
+            "What if the error understated earlier income?",
+            "Why isn't the $40,000 an expense this year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.retained-earnings-statement.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Tax effect of the missing expense.** $40,000 × 25% = $10,000.\n2. **Adjustment, net of tax.** $40,000 - $10,000 = $30,000. The expense was omitted, so past income was too high, and the adjustment is a decrease.\n3. **Restated balance.** $500,000 - $30,000 = **$470,000**.\n\n| Line | Amount |\n|---|---:|\n| Beginning balance, as previously reported | $500,000 |\n| Prior period adjustment, net of tax | (30,000) |\n| **Beginning balance, as restated** | **$470,000** |\n\nCheck the direction before you compute. Adding $30,000 gives $530,000, and forgetting the tax gives $460,000. Both are common wrong answers.",
+          "followups": [
+            "What if the omitted item were revenue?",
+            "What is ending retained earnings after $120,000 of income?",
+            "What if the tax rate were 21%?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.retained-earnings-statement.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Many loan agreements limit dividends to retained earnings, or to a share of it. With the error left in, owners could be paid out of $30,000 of profit that never existed, and the bank would find less left in the business than it was promised.\n\nThe layout matters as much as the number. If the company simply opened the year at $470,000, a careful reader would see that it does not agree with last year's closing $500,000 and would not know why. Showing the adjustment on its own line admits the mistake and explains the gap.",
+          "followups": [
+            "What if the error came from the current year?",
+            "Is the adjustment on the income statement anywhere?",
+            "Does a change in principle adjust retained earnings too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-changes-and-error-corrections.retained-earnings-statement.card-plain": 1,
+        "far-accounting-changes-and-error-corrections.retained-earnings-statement.card-steps": 1,
+        "far-accounting-changes-and-error-corrections.retained-earnings-statement.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-changes-and-error-corrections.three-kinds-of-error",
+      "hash": "cecb2ce9c13d",
+      "answers": [
+        {
+          "id": "far-accounting-changes-and-error-corrections.three-kinds-of-error.card-plain.v1",
+          "preset": "card-plain",
+          "text": "There are three ways to get a number wrong when you had everything you needed to get it right.\n\nYou can do the arithmetic badly. You can follow the wrong rule. Or you can have the right fact in your hands and miss it, or use it badly.\n\nWhat they share is that better care at the time would have caught them. A guess that turns out wrong because the future surprised everyone is not in the group.",
+          "followups": [
+            "Is a good-faith estimate ever an error?",
+            "What happens when an error is found?",
+            "Which errors require a restatement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.three-kinds-of-error.card-example.v1",
+          "preset": "card-example",
+          "text": "In its Year 1 statements, Panda Industries:\n\n- added up its inventory count sheets wrong, by $7,000. That is a **mathematical mistake**.\n- recorded $15,000 of routine advertising as an asset. That is a **mistake in applying GAAP**.\n- expected full payment from a customer, although a letter in its files said the customer had gone bankrupt in November. That is an **oversight of facts that existed**.\n\nA second customer was healthy at year-end and failed in June of Year 2 after a fire. Panda could not have known. The loss on that account is a change in estimate in Year 2, not an error in Year 1.",
+          "followups": [
+            "How would Panda correct the advertising mistake?",
+            "Which of these errors counterbalance?",
+            "What if Panda finds these before closing Year 1?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.three-kinds-of-error.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The list draws the line between \"we were wrong\" and \"things changed.\" A company that finds a missed letter and calls the loss a new estimate puts it in this year's expense. Last year's overstated receivables and profit are never corrected, and lenders who relied on them never hear about it.\n\nThe second source surprises people most. A company can apply a method carefully and consistently for years, such as the cash basis, and still have an error, because the method itself is not GAAP. Good intentions do not make old statements right.",
+          "followups": [
+            "Is moving from the cash basis an error correction?",
+            "Why do existing facts matter so much here?",
+            "What do companies disclose about each error?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-changes-and-error-corrections.three-kinds-of-error.card-plain": 1,
+        "far-accounting-changes-and-error-corrections.three-kinds-of-error.card-example": 1,
+        "far-accounting-changes-and-error-corrections.three-kinds-of-error.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-changes-and-error-corrections.ending-inventory-error",
+      "hash": "16e0a7df1f49",
+      "answers": [
+        {
+          "id": "far-accounting-changes-and-error-corrections.ending-inventory-error.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Say the company counts $12,000 of goods it does not have. Costs it should have charged to Year 1 stay on the shelf, so Year 1 looks more profitable than it was.\n\nThen Year 2 begins with those same imaginary goods. By the end of Year 2 they are not there, so it looks as if they were sold, and their cost lands on Year 2. That year looks worse than it was, by the same $12,000.\n\nAcross both years, the total is right. Only the split is wrong.",
+          "followups": [
+            "What happens to cost of goods sold each year?",
+            "Is a correcting entry needed in Year 3?",
+            "What if the error were in Year 2's count too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.ending-inventory-error.card-example.v1",
+          "preset": "card-example",
+          "text": "This one goes the other way. Kodiak Co. holds $30,000 of inventory at the end of Year 1 but records only $25,000, because a shelf was missed. Year 2's count is right.\n\n| Net income | Reported | Correct |\n|---|---:|---:|\n| Year 1 | $45,000 | $50,000 |\n| Year 2 | $65,000 | $60,000 |\n| Total | $110,000 | $110,000 |\n\nYear 1 is understated by $5,000, and Year 2 is overstated by $5,000. Ending retained earnings is $5,000 too low after Year 1 and correct after Year 2. Taxes are ignored.",
+          "followups": [
+            "What entry fixes this during Year 2?",
+            "What if the shelf was missed in both years?",
+            "How would taxes change these figures?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.ending-inventory-error.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Because the error cancels, it is easy to shrug off. But the two years tell a false story: a strong Year 1 followed by a slump. An owner might cut staff or prices in answer to a decline that never happened.\n\nA buyer valuing the business on Year 1 alone would overpay, since both profit and assets are $12,000 too high. And because Year 2 ends with the right balances, nothing on the later balance sheet hints that anything was wrong.",
+          "followups": [
+            "Are both years restated if they are presented?",
+            "How does this error affect total assets?",
+            "Which other errors cancel over two years?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-changes-and-error-corrections.ending-inventory-error.card-plain": 1,
+        "far-accounting-changes-and-error-corrections.ending-inventory-error.card-example": 1,
+        "far-accounting-changes-and-error-corrections.ending-inventory-error.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-changes-and-error-corrections.unrecorded-accrued-expense",
+      "hash": "f883d100c1e9",
+      "answers": [
+        {
+          "id": "far-accounting-changes-and-error-corrections.unrecorded-accrued-expense.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Employees earned $9,000 at the end of Year 1, but the company did not write it down until payday in Year 2. The work was done in Year 1, so that is where the cost belongs.\n\nYear 1 therefore looks $9,000 better than it was, and Year 2 looks $9,000 worse, because it is carrying a cost from the year before. Add the two years together and every dollar of wages is there. Only the calendar was wrong.",
+          "followups": [
+            "What was wrong on the Year 1 balance sheet?",
+            "What if it is found during Year 2?",
+            "Which other omissions behave this way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.unrecorded-accrued-expense.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. forgets its December electricity bill of $3,000. It pays the bill in January of Year 2 and expenses it then. True net income is $50,000 in each year.\n\n- **Year 1** reports $53,000, and liabilities are $3,000 too low at year-end.\n- **Year 2** reports $47,000.\n- Both years together report $100,000, which is right.\n\nForgetting accrued **revenue** flips the direction. If Bear had left out $3,000 of interest it had earned, Year 1 would report $47,000 and Year 2 $53,000. Taxes are ignored.",
+          "followups": [
+            "What about forgetting a prepaid expense?",
+            "What if Bear forgets the bill every December?",
+            "What entry corrects this during Year 2?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.unrecorded-accrued-expense.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The people hurt by this one are usually lenders. At the end of Year 1, the company owes $9,000 that its balance sheet does not show. Current liabilities are too low and income is too high, so its ability to pay looks better on the day the bank checks it.\n\nIt is also an easy way to push a cost into next year, to reach a profit target or a bonus. The cost always arrives, and the next year starts $9,000 behind.",
+          "followups": [
+            "Are the misstated years restated later?",
+            "Does the error need an entry after Year 2 closes?",
+            "Is retained earnings wrong at the end of Year 1?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-changes-and-error-corrections.unrecorded-accrued-expense.card-plain": 1,
+        "far-accounting-changes-and-error-corrections.unrecorded-accrued-expense.card-example": 1,
+        "far-accounting-changes-and-error-corrections.unrecorded-accrued-expense.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-changes-and-error-corrections.two-inventory-errors",
+      "hash": "cc8047db77b7",
+      "answers": [
+        {
+          "id": "far-accounting-changes-and-error-corrections.two-inventory-errors.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Year 2's cost of goods sold is what it started with, plus what it bought, less what is left. Make the start too small, and the cost comes out too small. Make the leftover too big, and the cost comes out too small again.\n\nHere both happen. Year 2 opened with $10,000 less than it really had and closed with $4,000 more than it really had. Both mistakes make the cost of what was sold look lower, so they add up, and profit looks $14,000 too high.",
+          "followups": [
+            "What is the error in Year 1's net income?",
+            "What happens in Year 3?",
+            "What if both counts were overstated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.two-inventory-errors.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Beginning inventory of Year 2.** It is Year 1's ending inventory, understated by $10,000. Less goes into cost of goods sold, so it is $10,000 too low.\n2. **Ending inventory of Year 2.** It is overstated by $4,000. More is subtracted from cost of goods sold, so it is another $4,000 too low.\n3. **Combine.** Cost of goods sold is understated by $10,000 + $4,000 = $14,000.\n4. **Net income** moves the opposite way: **overstated by $14,000**.\n\nNetting the two ($10,000 - $4,000 = $6,000) is the trap. One count is low and the other is high, but they enter the formula with opposite signs, so their effects add.",
+          "followups": [
+            "What is ending retained earnings off by after Year 2?",
+            "What if Year 2's ending inventory were understated instead?",
+            "What correcting entry is needed in Year 3?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.two-inventory-errors.card-matters.v1",
+          "preset": "card-matters",
+          "text": "One wrong count is misleading. Two in a row can create a trend. Year 1 income is $10,000 too low and Year 2 is $14,000 too high, so a business that stood still appears to have improved by $24,000.\n\nA buyer or a bank would pay for that growth. By the end of Year 2, the first error has washed out, but the second is still there: inventory and retained earnings are both overstated by $4,000, and Year 3's profit will be $4,000 lower when it reverses.",
+          "followups": [
+            "Which of the two errors still needs an entry?",
+            "How does each error affect total assets?",
+            "Are Years 1 and 2 restated once it is found?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-changes-and-error-corrections.two-inventory-errors.card-plain": 1,
+        "far-accounting-changes-and-error-corrections.two-inventory-errors.card-steps": 1,
+        "far-accounting-changes-and-error-corrections.two-inventory-errors.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-changes-and-error-corrections.counterbalancing-timing",
+      "hash": "c7f896de00dc",
+      "answers": [
+        {
+          "id": "far-accounting-changes-and-error-corrections.counterbalancing-timing.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Some mistakes heal themselves. A bad count at the end of one year pushes profit up or down, and the next year pushes it back by the same amount.\n\nSo it depends on when you notice. Halfway through the next year, the healing has not finished: the running total of past profits is still off, and you need to fix it. Once that next year is closed, the total is right again, and an entry would break it. The two old years still show the wrong split, though, so any reprint needs correcting.",
+          "followups": [
+            "What is the entry if inventory was understated?",
+            "Does unrecorded depreciation heal the same way?",
+            "What if the error is found in Year 4?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.counterbalancing-timing.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. overstated its Year 1 ending inventory by $15,000, because it counted goods it was holding for another company. Taxes are ignored.\n\n**Found in August of Year 2.** Retained earnings and inventory are both still too high:\n\n```journal\nDr. Retained earnings[e] 15,000\nCr. Inventory[a] 15,000\n```\n\nYear 2 then starts from the right inventory.\n\n**Found in March of Year 3, after Year 2 was closed.** No entry. Year 2 already absorbed the $15,000 through cost of goods sold. If Bear presents Years 1 and 2, it corrects both columns: Year 1 income goes down by $15,000, and Year 2 goes up by $15,000.",
+          "followups": [
+            "What if the inventory had been understated?",
+            "What if Year 2's count had the same mistake?",
+            "How would a 25% tax rate change the entry?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.counterbalancing-timing.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An entry made too late creates a new error. If retained earnings has already corrected itself, a second correction pushes it off by the full amount, and current inventory with it. The company ends up with a wrong balance sheet that was right the day before.\n\nFailing to make one in time lets last year's mistake flow into this year's cost of goods sold, so this year's income is wrong too. And \"no entry\" does not mean \"no problem\": investors comparing the two years still need the corrected columns.",
+          "followups": [
+            "Which errors always need an entry?",
+            "What gets disclosed when years are restated?",
+            "Why does cost of goods sold carry the reversal?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-changes-and-error-corrections.counterbalancing-timing.card-plain": 1,
+        "far-accounting-changes-and-error-corrections.counterbalancing-timing.card-example": 1,
+        "far-accounting-changes-and-error-corrections.counterbalancing-timing.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-changes-and-error-corrections.counterbalancing-or-not",
+      "hash": "893c3e42dbd0",
+      "answers": [
+        {
+          "id": "far-accounting-changes-and-error-corrections.counterbalancing-or-not.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Some mistakes put a cost or a sale in the wrong year. The year next door gets the opposite mistake, and the two cancel. It is like paying a friend a day late: the timing was off, but in the end the money is right.\n\nOther mistakes leave something out altogether. If you forget a year of depreciation, no later year comes along and records it for you. The machine keeps looking newer than it is until it is sold or scrapped, so someone has to go in and fix it.",
+          "followups": [
+            "Do counterbalancing errors ever need an entry?",
+            "What about an asset charged to expense?",
+            "How long does cancellation take?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.counterbalancing-or-not.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. makes two $4,000 errors in Year 1. It expenses insurance that covers Year 2, and it forgets $4,000 of depreciation. Year 2's own depreciation is recorded properly. Taxes are ignored.\n\nBy the end of Year 2:\n\n- **Insurance:** Year 1 was charged too much, and Year 2 too little. Retained earnings is right again.\n- **Depreciation:** nothing has made up for it. Retained earnings and equipment are still $4,000 too high.\n\nOnly the second needs an entry in Year 3:\n\n```journal\nDr. Retained earnings[e] 4,000\nCr. Accumulated depreciation[ca] 4,000\n```",
+          "followups": [
+            "What if Cub had found both during Year 2?",
+            "When would the depreciation error finally reverse?",
+            "Are Years 1 and 2 restated for both errors?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.counterbalancing-or-not.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Assuming that every old error has washed out is how bad balances survive for years. Missed depreciation leaves equipment and retained earnings overstated on every balance sheet, and a lender with a claim on that equipment believes it has better security than it does.\n\nThe bill arrives at the end. When the asset is finally sold, its book value is too high, so a loss appears, or a gain shrinks, in a year that had nothing to do with the mistake. The managers of that year answer for someone else's omission.",
+          "followups": [
+            "How is a non-counterbalancing error disclosed?",
+            "What is the entry with a 25% tax rate?",
+            "Is unrecorded accrued revenue counterbalancing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-changes-and-error-corrections.counterbalancing-or-not.card-plain": 1,
+        "far-accounting-changes-and-error-corrections.counterbalancing-or-not.card-example": 1,
+        "far-accounting-changes-and-error-corrections.counterbalancing-or-not.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-changes-and-error-corrections.error-found-same-year",
+      "hash": "a6b27f498e4d",
+      "answers": [
+        {
+          "id": "far-accounting-changes-and-error-corrections.error-found-same-year.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Someone put a repair bill in the wrong drawer. It went in with the equipment, as if the company had bought something lasting, when it only paid to keep a machine running.\n\nThe year is not over, and no statements have gone out. So there is nothing to announce and nothing to reprint. You take the $5,000 out of the wrong drawer and put it in the right one, and the statements will be correct when they are prepared.",
+          "followups": [
+            "What if it is found after the books close?",
+            "How does this differ from an adjusting entry?",
+            "What if depreciation was already recorded on it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.error-found-same-year.card-example.v1",
+          "preset": "card-example",
+          "text": "In May, Panda Industries debits Rent Expense for $6,000 of office furniture. It notices in November, before closing:\n\n```journal\nDr. Office furniture[a] 6,000\nCr. Rent expense[x] 6,000\n```\n\nAt year-end, Panda records the furniture's depreciation as usual.\n\nIf Panda had found it the following February, after closing, Rent Expense for that year would already be zero. The credit would have to go to retained earnings instead, after allowing for the missed depreciation and taxes.",
+          "followups": [
+            "Why is Rent Expense zero after closing?",
+            "What if Panda finds it two years later?",
+            "Does this correction need any disclosure?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.error-found-same-year.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If nobody catches it before closing, net income and equipment are both about $5,000 too high. The $5,000 then seeps into expense through depreciation over several years, so each of them is a little too low, for a repair that helped only this one.\n\nUsing retained earnings for a mistake found in time is also wrong. The repair is this year's cost, and sending it to retained earnings would keep it off the income statement for good. Managers judging what the equipment costs to run would never see it.",
+          "followups": [
+            "Is this a counterbalancing error if never caught?",
+            "Why can't a closed year's expense account be corrected?",
+            "Does this correction change net income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-changes-and-error-corrections.error-found-same-year.card-plain": 1,
+        "far-accounting-changes-and-error-corrections.error-found-same-year.card-example": 1,
+        "far-accounting-changes-and-error-corrections.error-found-same-year.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-changes-and-error-corrections.asset-charged-to-expense",
+      "hash": "7fc3a2d02546",
+      "answers": [
+        {
+          "id": "far-accounting-changes-and-error-corrections.asset-charged-to-expense.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company bought a machine that would serve it for five years and charged the whole price to the first one. Year 1 took a $50,000 hit instead of $10,000. Year 2 took nothing, though it used the machine too.\n\nTo repair the books at the start of Year 3, put the machine back at its cost, and show that two of its five years are used up. What is left, $30,000, is the amount by which past profits were shortchanged.",
+          "followups": [
+            "What is Year 3 depreciation?",
+            "What if the company found this in Year 6?",
+            "How would a 25% tax rate change the entry?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.asset-charged-to-expense.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **What was recorded.** Expense of $50,000 in Year 1, and nothing in Year 2.\n2. **What should have been.** $50,000 ÷ 5 = $10,000 in each year: 2 × $10,000 = $20,000 through the end of Year 2.\n3. **Restore the asset.** Debit the machine for $50,000, and credit accumulated depreciation for $20,000.\n4. **Find the difference.** Expense was overstated by $50,000 - $20,000 = **$30,000**, credited to retained earnings.\n5. **Carry on.** Year 3 records its own $10,000.\n\nA frequent slip is to include Year 3's depreciation in the correction, which gives $30,000 of accumulated depreciation and only $20,000 to retained earnings. The entry is dated January 1, so it covers two years only.",
+          "followups": [
+            "What is the machine's book value after the entry?",
+            "What if Year 2 were also presented?",
+            "What if the machine had a $5,000 salvage value?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.asset-charged-to-expense.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Expensing the machine makes Year 1 look terrible and every later year look better than it was. Year 1 income is $40,000 too low, and Years 2 to 5 are each $10,000 too high. A new manager who arrives in Year 2 gets praised for a recovery that is only missing depreciation.\n\nThe balance sheet is wrong all the while. At the end of Year 2, the company owns a machine with $30,000 of cost left in it, and a lender reading the statements would not know that it exists.",
+          "followups": [
+            "Does this error ever fully reverse?",
+            "Why does the correction skip current income?",
+            "What is the opposite error, capitalizing a repair?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-changes-and-error-corrections.asset-charged-to-expense.card-plain": 1,
+        "far-accounting-changes-and-error-corrections.asset-charged-to-expense.card-steps": 1,
+        "far-accounting-changes-and-error-corrections.asset-charged-to-expense.card-matters": 1
+      }
+    },
+    {
+      "question": "far-accounting-changes-and-error-corrections.principle-change-disclosures",
+      "hash": "4aff66dfd61e",
+      "answers": [
+        {
+          "id": "far-accounting-changes-and-error-corrections.principle-change-disclosures.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When a company switches methods, its numbers move for a reason that has nothing to do with how it did. The notes have to answer what a sensible reader would ask. What did you change? Why is the new way better? How did you handle the old years? How much did each number move, including earnings per share? And how much of the change belongs to years I cannot see here?\n\nWith those answers, a reader can undo the switch in their head and judge the business itself.",
+          "followups": [
+            "How do disclosures for an estimate change differ?",
+            "What if restating is impracticable?",
+            "Which periods must show the effect?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.principle-change-disclosures.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. has 100,000 shares and presents Years 2 and 3. Its note might read:\n\n\"On January 1, Year 3, the company changed its inventory method from FIFO to weighted average. It believes weighted average is preferable because most companies in its industry use it. The change was applied retrospectively. It lowered income from continuing operations and net income by $12,000 in Year 3 and $9,000 in Year 2, or $0.12 and $0.09 a share, and lowered retained earnings at January 1, Year 2, by $20,000.\"\n\nThat covers the nature and reason, how it was applied, the effect on each year, and the cumulative effect. A full note would also give the change in other lines, such as cost of goods sold.",
+          "followups": [
+            "Why is the date January 1, Year 2?",
+            "What if only Year 3 were presented?",
+            "What would the note say for a change to LIFO?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-accounting-changes-and-error-corrections.principle-change-disclosures.card-matters.v1",
+          "preset": "card-matters",
+          "text": "After a retrospective change, last year's column no longer matches the statements issued last year. Without a note, someone holding both would find two different profits for the same year and might suspect an error, or worse.\n\nThe reason is the part most worth reading. \"Preferable\" is a claim, and putting it in writing exposes it. If a company says its new method matches its industry, and its rivals use the old one, analysts can see that. A change that happens to lift earnings per share just before a stock sale invites the same look.",
+          "followups": [
+            "When is no preferability argument needed?",
+            "What is disclosed for an error instead?",
+            "How are indirect effects of the change treated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-accounting-changes-and-error-corrections.principle-change-disclosures.card-plain": 1,
+        "far-accounting-changes-and-error-corrections.principle-change-disclosures.card-example": 1,
+        "far-accounting-changes-and-error-corrections.principle-change-disclosures.card-matters": 1
+      }
+    }
+  ]
+}

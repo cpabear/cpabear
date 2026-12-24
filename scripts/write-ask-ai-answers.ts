@@ -1,6 +1,8 @@
 // Writes Ask AI's saved answers: an answer to each suggested question
 // (src/components/AskAI/presets.ts) about each multiple-choice question, kept
-// in ask-ai-answers/<section>/<question ID>.json (src/components/AskAI/saved.ts).
+// in ask-ai-answers/<section>/<question ID>.json, and about each flashcard,
+// kept in ask-ai-answers/flashcards/<chapter uid>.json
+// (src/components/AskAI/saved.ts). Below, "question" means either.
 // The panel plays a saved answer back like a live one, with no call to the
 // API. Each answer is written from the same book text a reader's question
 // would send (worker/turn.ts) and the same system prompt (worker/prompts.ts),
@@ -15,7 +17,9 @@
 // for an earlier version of its question):
 //   --section far           one exam section
 //   --chapter far-inventory one chapter, by its uid
-//   --question MCQ-FAR-00012  one question (repeat for more)
+//   --question MCQ-FAR-00012  one question (repeat for more), or one
+//                           flashcard: far-inventory.lifo-liquidation
+//   --only flashcards       flashcards alone, or "questions" alone
 //   --preset mcq-concept    one suggested question (repeat for more)
 //   --rewrite               write current answers again too, as new versions
 //   --limit 20              at most this many answers
@@ -49,28 +53,35 @@
 //   <!-- followups -->
 //   - A follow-up question?
 //
+// A flashcard is named by its key: <!-- question far-inventory.lifo-liquidation -->.
+//
 // --model names who wrote them (default: claude-code).
 
+import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import Anthropic from "@anthropic-ai/sdk";
 import type { AskAiPage, AskAiQuestion } from "../src/components/AskAI/protocol";
 import {
+  FLASHCARD_PRESETS,
+  flashcardPresets,
   isCalculationChoices,
   PRESETS,
   presetsFor as offeredPresets,
-  type Preset,
 } from "../src/components/AskAI/presets";
 import {
+  SAVED_CARDS_DIR,
   SAVED_SOURCE_DIR,
   savedId,
   savedKey,
   type SavedAnswersSource,
+  type SavedCardAnswersSource,
 } from "../src/components/AskAI/saved";
+import { cardChapter } from "../src/components/Flashcards/address";
 import { loadPage } from "../worker/context";
 import type { Env } from "../worker/env";
 import { SYSTEM_PROMPT } from "../worker/prompts";
-import { buildTurn, FollowupSplitter } from "../worker/turn";
+import { buildTurn, FollowupSplitter, turnedCard } from "../worker/turn";
 
 // npm runs scripts from the repository's root.
 const ROOT = process.cwd();
@@ -91,6 +102,13 @@ const SAVED_NOTE = `# This answer is saved
 
 This answer is written once, saved, and shown to every reader who asks this suggested question about this practice question. Readers who get it may not have answered yet, or may have picked any choice: do not mention or guess what they picked or whether they answered, and give the correct answer with its reasoning. Do not refer to what is on the reader's screen beyond the question and its section.`;
 
+const SAVED_CARD_NOTE = `# This answer is saved
+
+This answer is written once, saved, and shown to every reader who asks this suggested question about this flashcard. They have turned the card over, so they see its question and its answer: add to them rather than repeat them. Write 50 to 110 words, or up to 170 for a long computation. Do not refer to anything else on the reader's screen.`;
+
+/** Every suggested question that can have a saved answer. */
+const ALL_PRESETS: SavedPreset[] = [...PRESETS, ...FLASHCARD_PRESETS];
+
 /* Options */
 
 type Options = {
@@ -98,6 +116,7 @@ type Options = {
   chapters: Set<string>;
   questions: Set<string>;
   presets: Set<string>;
+  only: "flashcards" | "questions" | null;
   rewrite: boolean;
   limit: number;
   mode: "dry-run" | "now" | "batch" | "collect" | "import";
@@ -120,6 +139,7 @@ function parseOptions(args: string[]): Options {
     chapters: new Set(),
     questions: new Set(),
     presets: new Set(),
+    only: null,
     rewrite: false,
     limit: Infinity,
     mode: "batch",
@@ -142,12 +162,20 @@ function parseOptions(args: string[]): Options {
         options.chapters.add(value());
         break;
       case "--question":
-        options.questions.add(value().toUpperCase());
+        options.questions.add(questionId(value()));
         break;
+      case "--only": {
+        const only = value();
+        if (only !== "flashcards" && only !== "questions") {
+          throw new Error("--only is flashcards or questions.");
+        }
+        options.only = only;
+        break;
+      }
       case "--preset": {
         const id = value();
-        if (!PRESETS.some((preset) => preset.id === id)) {
-          throw new Error(`No preset "${id}". Presets: ${PRESETS.map((p) => p.id).join(", ")}.`);
+        if (!ALL_PRESETS.some((preset) => preset.id === id)) {
+          throw new Error(`No preset "${id}". Presets: ${ALL_PRESETS.map((p) => p.id).join(", ")}.`);
         }
         options.presets.add(id);
         break;
@@ -206,32 +234,92 @@ const env = {
   },
 } as unknown as Env;
 
-type MultipleChoice = AskAiQuestion & { kind: "multiple-choice" };
+/** What can have saved answers. */
+type Question = AskAiQuestion & { kind: "multiple-choice" | "flashcard" };
+type SavedPreset = { id: string; label: string; prompt: string };
 
-function readQuestions(): Map<string, MultipleChoice> {
-  const dir = path.join(BUILD, "ask-ai-context", "questions");
+/** An ID as the book writes it: a question's in capitals, and a flashcard's
+ *  key, which is lowercase, as it is. */
+const questionId = (id: string) => (cardChapter(id) ? id : id.toUpperCase());
+
+function readQuestions(): Map<string, Question> {
+  const dir = path.join(BUILD, "ask-ai-context");
   if (!existsSync(dir)) {
     throw new Error("No build/ask-ai-context/. Run `npm run build` first.");
   }
-  const questions = new Map<string, MultipleChoice>();
-  for (const name of readdirSync(dir).sort()) {
-    const shard = JSON.parse(readFileSync(path.join(dir, name), "utf8")) as Record<string, AskAiQuestion>;
-    for (const [id, question] of Object.entries(shard)) {
-      if (question.kind === "multiple-choice") questions.set(id, question);
+  const questions = new Map<string, Question>();
+  for (const folder of ["questions", "cards"]) {
+    for (const name of readdirSync(path.join(dir, folder)).sort()) {
+      const file = readFileSync(path.join(dir, folder, name), "utf8");
+      for (const [id, question] of Object.entries(JSON.parse(file) as Record<string, AskAiQuestion>)) {
+        if (question.kind === "multiple-choice" || question.kind === "flashcard") {
+          questions.set(id, question);
+        }
+      }
     }
   }
   return questions;
 }
 
-/* Answer files */
+/** The exam section of each chapter, by its uid, in lowercase. */
+const exams = new Map<string, string>();
 
-function sourcePath(questionId: string): string {
-  return path.join(SOURCE, questionId.split("-")[1].toLowerCase(), `${questionId}.json`);
+function examOf(id: string, question: Question): string {
+  if (question.kind !== "flashcard") return id.split("-")[1].toLowerCase();
+  let exam = exams.get(question.page);
+  if (exam === undefined) {
+    const file = path.join(BUILD, "ask-ai-context", "pages", `${question.page}.json`);
+    exam = (JSON.parse(readFileSync(file, "utf8")) as AskAiPage).exam.toLowerCase();
+    exams.set(question.page, exam);
+  }
+  return exam;
 }
 
-function readSource(questionId: string): SavedAnswersSource | null {
-  const file = sourcePath(questionId);
-  return existsSync(file) ? (JSON.parse(readFileSync(file, "utf8")) as SavedAnswersSource) : null;
+/* Answer files */
+
+/** A chapter's flashcards share a file, which is read and written once. */
+const cardFiles = new Map<string, SavedCardAnswersSource>();
+
+function sourcePath(id: string): string {
+  const chapter = cardChapter(id);
+  return chapter
+    ? path.join(SOURCE, SAVED_CARDS_DIR, `${chapter}.json`)
+    : path.join(SOURCE, id.split("-")[1].toLowerCase(), `${id}.json`);
+}
+
+function readSource(id: string): SavedAnswersSource | null {
+  const file = sourcePath(id);
+  const chapter = cardChapter(id);
+  if (!chapter) {
+    return existsSync(file) ? (JSON.parse(readFileSync(file, "utf8")) as SavedAnswersSource) : null;
+  }
+  let cards = cardFiles.get(chapter);
+  if (!cards) {
+    cards = existsSync(file)
+      ? (JSON.parse(readFileSync(file, "utf8")) as SavedCardAnswersSource)
+      : { chapter, cards: [] };
+    cardFiles.set(chapter, cards);
+  }
+  return cards.cards.find((card) => card.question === id) ?? null;
+}
+
+/** Files a question's answers, or a flashcard's in its chapter's file, whose
+ *  cards keep the deck's order. */
+function writeSource(source: SavedAnswersSource, questions: Map<string, Question>): void {
+  const file = sourcePath(source.question);
+  const chapter = cardChapter(source.question);
+  let data: SavedAnswersSource | SavedCardAnswersSource = source;
+  if (chapter) {
+    readSource(source.question);
+    const order = [...questions.keys()].filter((id) => cardChapter(id) === chapter);
+    const cards = cardFiles.get(chapter)!.cards.filter((card) => card.question !== source.question);
+    // A card that is gone from the deck goes to the end.
+    const at = ({ question }: SavedAnswersSource) => (order.indexOf(question) + 1 || Infinity);
+    data = { chapter, cards: [...cards, source].sort((a, b) => (at(a) === at(b) ? 0 : at(a) - at(b))) };
+    cardFiles.set(chapter, data);
+  }
+  mkdirSync(path.dirname(file), { recursive: true });
+  writeFileSync(file, `${JSON.stringify(data, null, 2)}\n`);
 }
 
 /* What to write */
@@ -245,15 +333,28 @@ type Job = {
 };
 
 /** The presets a question gets, as the panel offers them. */
-function presetsFor(id: string, question: MultipleChoice): Preset[] {
+function presetsFor(id: string, question: Question): SavedPreset[] {
+  if (question.kind === "flashcard") {
+    return flashcardPresets({ turned: true, calculation: question.calculation });
+  }
   const calculation = isCalculationChoices(question.choices.map((choice) => choice.text));
   return offeredPresets({ question: id, calculation });
 }
 
-function chooseJobs(options: Options, questions: Map<string, MultipleChoice>): Job[] {
+/** Names a job in a batch, which allows 64 letters, digits, hyphens, and
+ *  underscores: too few for some flashcards' keys. */
+function customIdOf(id: string, preset: string): string {
+  const name = cardChapter(id)
+    ? `card-${createHash("sha256").update(id).digest("hex").slice(0, 20)}`
+    : id;
+  return `${name}_${preset}`;
+}
+
+function chooseJobs(options: Options, questions: Map<string, Question>): Job[] {
   const jobs: Job[] = [];
   for (const [id, question] of questions) {
-    if (options.sections.size && !options.sections.has(id.split("-")[1].toLowerCase())) continue;
+    if (options.only && (options.only === "flashcards") !== (question.kind === "flashcard")) continue;
+    if (options.sections.size && !options.sections.has(examOf(id, question))) continue;
     if (options.chapters.size && !options.chapters.has(question.page)) continue;
     if (options.questions.size && !options.questions.has(id)) continue;
     const source = readSource(id);
@@ -263,7 +364,13 @@ function chooseJobs(options: Options, questions: Map<string, MultipleChoice>): J
       const key = savedKey(id, preset.id);
       const written = current?.answers.some((answer) => answer.id.startsWith(`${key}.v`));
       if (written && !options.rewrite) continue;
-      jobs.push({ customId: `${id}_${preset.id}`, key, question: id, preset: preset.id, hash: question.hash });
+      jobs.push({
+        customId: customIdOf(id, preset.id),
+        key,
+        question: id,
+        preset: preset.id,
+        hash: question.hash,
+      });
       if (jobs.length >= options.limit) return jobs;
     }
   }
@@ -273,10 +380,10 @@ function chooseJobs(options: Options, questions: Map<string, MultipleChoice>): J
 /** One answer's request: the book text a reader's question would send. */
 async function requestFor(
   job: Job,
-  question: MultipleChoice,
+  question: Question,
   options: Options,
 ): Promise<Anthropic.Messages.MessageCreateParamsNonStreaming> {
-  const preset = PRESETS.find((p) => p.id === job.preset)!;
+  const preset = ALL_PRESETS.find((p) => p.id === job.preset)!;
   const page = await loadPage(env, question.page);
   if (!page) throw new Error(`${job.question}: no chapter ${question.page} in the build.`);
   const turn = await buildTurn(
@@ -290,6 +397,7 @@ async function requestFor(
       quotes: [],
       view: null,
       withoutPick: true,
+      ...(question.kind === "flashcard" ? turnedCard(job.question) : {}),
     },
     new Set(),
     {},
@@ -314,7 +422,11 @@ async function requestFor(
     output_config: { effort: options.effort },
     system: [
       { type: "text", text: SYSTEM_PROMPT },
-      { type: "text", text: SAVED_NOTE, cache_control: { type: "ephemeral", ttl: "1h" } },
+      {
+        type: "text",
+        text: question.kind === "flashcard" ? SAVED_CARD_NOTE : SAVED_NOTE,
+        cache_control: { type: "ephemeral", ttl: "1h" },
+      },
     ],
     messages: [{ role: "user", content }],
   };
@@ -349,7 +461,7 @@ function draftsOf(results: Written[], skipped: string[]): Draft[] {
   const drafts: Draft[] = [];
   for (const { job, message } of results) {
     if (message.stop_reason !== "end_turn") {
-      skipped.push(`${job.customId}: stopped with ${message.stop_reason}`);
+      skipped.push(`${job.key}: stopped with ${message.stop_reason}`);
       continue;
     }
     const splitter = new FollowupSplitter();
@@ -371,7 +483,7 @@ function today(): string {
  *  to a suggested question the question no longer gets. */
 function writeAnswers(
   drafts: Draft[],
-  questions: Map<string, MultipleChoice>,
+  questions: Map<string, Question>,
   skipped: string[] = [],
 ): void {
   const byQuestion = new Map<string, Draft[]>();
@@ -394,13 +506,13 @@ function writeAnswers(
     };
     for (const { job, ...draft } of list) {
       if (!question || job.hash !== question.hash) {
-        skipped.push(`${job.customId}: the question changed since it was sent`);
+        skipped.push(`${job.key}: the question changed since it was sent`);
         continue;
       }
       let text = draft.text.trim();
       for (const [pattern, replacement] of TIDY) text = text.replace(pattern, replacement);
       if (!text) {
-        skipped.push(`${job.customId}: no text`);
+        skipped.push(`${job.key}: no text`);
         continue;
       }
       const version = (file.versions[job.key] ?? 0) + 1;
@@ -425,10 +537,9 @@ function writeAnswers(
     file.answers = file.answers.filter((answer) => offered.has(answer.preset));
     if (file.answers.length === 0) continue;
     // In the order the panel offers them.
-    const order = (preset: string) => PRESETS.findIndex((p) => p.id === preset);
+    const order = (preset: string) => ALL_PRESETS.findIndex((p) => p.id === preset);
     file.answers.sort((a, b) => order(a.preset) - order(b.preset));
-    mkdirSync(path.dirname(sourcePath(id)), { recursive: true });
-    writeFileSync(sourcePath(id), `${JSON.stringify(file, null, 2)}\n`);
+    writeSource(file, questions);
   }
   console.log(`Wrote ${written} answer(s) for ${byQuestion.size} question(s).`);
   if (skipped.length) console.log(`Skipped ${skipped.length}:\n  ${skipped.join("\n  ")}`);
@@ -441,7 +552,7 @@ function writeAnswers(
 
 /* The modes */
 
-async function dryRun(jobs: Job[], questions: Map<string, MultipleChoice>, options: Options): Promise<void> {
+async function dryRun(jobs: Job[], questions: Map<string, Question>, options: Options): Promise<void> {
   const byPreset = new Map<string, number>();
   let characters = 0;
   const seen = new Set<string>();
@@ -464,11 +575,11 @@ async function dryRun(jobs: Job[], questions: Map<string, MultipleChoice>, optio
   );
 }
 
-async function runNow(jobs: Job[], questions: Map<string, MultipleChoice>, options: Options): Promise<void> {
+async function runNow(jobs: Job[], questions: Map<string, Question>, options: Options): Promise<void> {
   const client = new Anthropic();
   const results: Written[] = [];
   for (const [index, job] of jobs.entries()) {
-    console.log(`${index + 1}/${jobs.length} ${job.customId}`);
+    console.log(`${index + 1}/${jobs.length} ${job.key}`);
     try {
       const params = await requestFor(job, questions.get(job.question)!, options);
       const message = await client.messages.stream(params).finalMessage();
@@ -479,7 +590,7 @@ async function runNow(jobs: Job[], questions: Map<string, MultipleChoice>, optio
         break;
       }
       if (error instanceof Anthropic.APIError) {
-        console.log(`  ${job.customId}: the API said ${error.status} ${error.message}`);
+        console.log(`  ${job.key}: the API said ${error.status} ${error.message}`);
         continue;
       }
       throw error;
@@ -489,7 +600,7 @@ async function runNow(jobs: Job[], questions: Map<string, MultipleChoice>, optio
   writeAnswers(draftsOf(results, skipped), questions, skipped);
 }
 
-async function sendBatches(jobs: Job[], questions: Map<string, MultipleChoice>, options: Options): Promise<void> {
+async function sendBatches(jobs: Job[], questions: Map<string, Question>, options: Options): Promise<void> {
   const client = new Anthropic();
   mkdirSync(BATCHES, { recursive: true });
   let requests: Anthropic.Messages.BatchCreateParams.Request[] = [];
@@ -519,7 +630,7 @@ async function sendBatches(jobs: Job[], questions: Map<string, MultipleChoice>, 
   console.log("When they finish (usually within an hour), run: npm run write-ask-ai-answers -- --collect");
 }
 
-async function collect(questions: Map<string, MultipleChoice>): Promise<void> {
+async function collect(questions: Map<string, Question>): Promise<void> {
   if (!existsSync(BATCHES) || !readdirSync(BATCHES).length) {
     console.log("No batches are waiting.");
     return;
@@ -555,14 +666,14 @@ async function collect(questions: Map<string, MultipleChoice>): Promise<void> {
 /** Answers written without the API, from --import files (the format is at
  *  the top of this file). Nothing is written unless every answer checks
  *  out. */
-function importAnswers(options: Options, questions: Map<string, MultipleChoice>): void {
+function importAnswers(options: Options, questions: Map<string, Question>): void {
   const drafts: Draft[] = [];
   const problems: string[] = [];
   const keys = new Set<string>();
   for (const file of options.files) {
     const source = readFileSync(path.resolve(file), "utf8");
     const marks = [...source.matchAll(/<!--\s*(question|answer|followups)\b\s*(.*?)\s*-->/g)];
-    let question: { id: string; parts: MultipleChoice } | null = null;
+    let question: { id: string; parts: Question } | null = null;
     let last: Draft | null = null;
     for (const [index, mark] of marks.entries()) {
       const [, kind, name] = mark;
@@ -570,11 +681,11 @@ function importAnswers(options: Options, questions: Map<string, MultipleChoice>)
       const body = source.slice(start, marks[index + 1]?.index ?? source.length).trim();
       const where = `${file}, ${kind} ${name}`.trim();
       if (kind === "question") {
-        const id = name.toUpperCase();
+        const id = questionId(name);
         const parts = questions.get(id);
         question = parts ? { id, parts } : null;
         last = null;
-        if (!parts) problems.push(`${where}: no multiple-choice question ${id} in the build`);
+        if (!parts) problems.push(`${where}: no multiple-choice question or flashcard ${id} in the build`);
         continue;
       }
       if (kind === "followups") {
@@ -607,7 +718,7 @@ function importAnswers(options: Options, questions: Map<string, MultipleChoice>)
       keys.add(key);
       last = {
         job: {
-          customId: `${question.id}_${preset.id}`,
+          customId: customIdOf(question.id, preset.id),
           key,
           question: question.id,
           preset: preset.id,
@@ -625,7 +736,7 @@ function importAnswers(options: Options, questions: Map<string, MultipleChoice>)
     process.exitCode = 1;
     return;
   }
-  const missing = drafts.filter((draft) => !draft.followups.length).map((draft) => draft.job.customId);
+  const missing = drafts.filter((draft) => !draft.followups.length).map((draft) => draft.job.key);
   if (missing.length) console.log(`These have no follow-up questions:\n  ${missing.join("\n  ")}`);
   writeAnswers(drafts, questions);
 }

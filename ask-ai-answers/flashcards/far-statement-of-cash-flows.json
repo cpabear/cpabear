@@ -1,0 +1,1603 @@
+{
+  "chapter": "far-statement-of-cash-flows",
+  "cards": [
+    {
+      "question": "far-statement-of-cash-flows.what-counts-as-cash",
+      "hash": "e8d68676b28b",
+      "answers": [
+        {
+          "id": "far-statement-of-cash-flows.what-counts-as-cash.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The statement treats all of a company's cash as one pot. In the pot are money in the bank, very short-term investments that are as good as money, and cash set aside for a particular purpose. Only money that enters or leaves the pot gets reported.\n\nMoving $5,000 from checking into an escrow account is like moving bills from your wallet to a labeled envelope at home. You can no longer spend them on anything you like, but you have exactly as much as before, so there is no flow to report.",
+          "followups": [
+            "Which investments count as cash equivalents?",
+            "How do the balance sheet lines tie to this total?",
+            "When does spending restricted cash show up on the statement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.what-counts-as-cash.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. has $80,000 in the bank. Its lender makes it move $15,000 into a restricted account. The balance sheet now shows cash of $65,000 and restricted cash of $15,000.\n\nOn the statement of cash flows, nothing happened: the total was $80,000 before and is $65,000 + $15,000 = $80,000 after.\n\nLater, Polar pays $5,000 out of the restricted account for a machine. That money left the total, so it is a **$5,000 investing outflow**, and the total falls to $75,000.",
+          "followups": [
+            "Where is the reconciliation of restricted cash shown?",
+            "What if the restricted cash paid interest on a loan?",
+            "How much can Polar spend freely after the move?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.what-counts-as-cash.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If a $1 million transfer to an escrow account were shown as an outflow, a reader would think the company had spent the money, when it still owns every dollar. When the account was released, the same money would look like new cash coming in.\n\nThe combined total has a catch of its own. It can be larger than the \"cash\" line on the balance sheet, and part of it cannot be used to pay ordinary bills. A lender who takes the ending total as spendable cash overestimates what the company can pay, which is why the company must reconcile the two and explain the restrictions.",
+          "followups": [
+            "What does the company disclose about the restrictions?",
+            "What happens when the escrow money is spent?",
+            "Are money market funds part of the total?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-statement-of-cash-flows.what-counts-as-cash.card-plain": 1,
+        "far-statement-of-cash-flows.what-counts-as-cash.card-example": 1,
+        "far-statement-of-cash-flows.what-counts-as-cash.card-matters": 1
+      }
+    },
+    {
+      "question": "far-statement-of-cash-flows.cash-equivalent-purchase",
+      "hash": "46207220add8",
+      "answers": [
+        {
+          "id": "far-statement-of-cash-flows.cash-equivalent-purchase.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A three-month Treasury bill is so safe and so close to being paid that accountants treat it as cash in another form. Buying one is like swapping a stack of twenties for a hundred-dollar bill: the pot of cash has not changed.\n\nA six-month CD ties the money up for longer, so it counts as an investment. Cash left the pot to buy something else, and that is an investing outflow. The dividing line is three months to maturity, counted from the day the company buys the item.",
+          "followups": [
+            "Why is the line drawn at three months?",
+            "What happens when the six-month CD matures?",
+            "Does the three-month test start when the bill was issued?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.cash-equivalent-purchase.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. has $500,000 in the bank. It buys $100,000 of 60-day commercial paper and a $150,000 nine-month CD.\n\nThe commercial paper matures within three months of the purchase, so it stays in the total. Only the CD is reported: a **$150,000 investing outflow**.\n\nKoala's total of cash and cash equivalents falls from $500,000 to $350,000, made up of $250,000 in the bank and $100,000 of commercial paper. When the CD matures, the $150,000 of principal comes back as an investing inflow, and the interest on it is operating.",
+          "followups": [
+            "What if Koala bought a one-year bill with two months left?",
+            "Is interest on commercial paper an operating inflow?",
+            "Must a company disclose what it treats as cash equivalents?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.cash-equivalent-purchase.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Many companies park idle cash in Treasury bills and roll them over every few weeks. If each purchase and maturity were reported, millions of dollars would pass through the investing section, and a reader could mistake routine cash management for big investment decisions.\n\nThe opposite mistake hurts too. Calling the six-month CD a cash equivalent overstates ending cash and hides an investing outflow. A supplier or lender would believe that money was available now, when the company could reach it only months later or by paying a penalty.",
+          "followups": [
+            "Can other short-term items be reported net?",
+            "Is commercial paper a cash equivalent?",
+            "Where does a longer Treasury note go?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-statement-of-cash-flows.cash-equivalent-purchase.card-plain": 1,
+        "far-statement-of-cash-flows.cash-equivalent-purchase.card-example": 1,
+        "far-statement-of-cash-flows.cash-equivalent-purchase.card-matters": 1
+      }
+    },
+    {
+      "question": "far-statement-of-cash-flows.operating-is-the-default",
+      "hash": "a9856eac0d79",
+      "answers": [
+        {
+          "id": "far-statement-of-cash-flows.operating-is-the-default.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Operating covers the everyday running of the business: collecting from customers, and paying suppliers, employees, and the tax authorities.\n\nThe other two sections have narrower jobs, so test them first. Did the company buy or sell a long-term asset or an investment, or make or collect a loan? That is investing. Did it raise money from owners or lenders, or give money back to them? That is financing. If neither fits, the cash flow is operating. There is no \"other\" section, so everything left over lands here.",
+          "followups": [
+            "Why is interest paid operating if debt is financing?",
+            "Where do income taxes go?",
+            "Do operating lease payments belong in operating?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.operating-is-the-default.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. pays $25,000 to settle a lawsuit brought by a customer.\n\nDid Grizzly buy or sell a long-term asset or an investment? No, so it is not investing. Did it deal with an owner or lender about the money they provided? No, so it is not financing. The $25,000 is an **operating outflow**, even though settling lawsuits is hardly Grizzly's line of business.\n\nHad Grizzly spent the same $25,000 on a delivery van, the first test would have caught it, and the payment would be investing.",
+          "followups": [
+            "Which section holds a cash refund to a customer?",
+            "What if the lawsuit is settled with shares instead?",
+            "Where does cash received from an insurer go?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.operating-is-the-default.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A default settles the awkward cases. If a company could choose where to put a legal settlement or a penalty, it would be tempted to call it investing or financing, and its operating cash would look better than it was.\n\nReaders lean hard on that operating figure. A bank uses it to judge whether the business itself can repay a loan without selling assets or borrowing again. An unpleasant $500,000 payment moved out of operating would overstate it by $500,000, while the change in total cash stayed the same and gave no hint of the error.",
+          "followups": [
+            "Can total cash rise while operating cash is negative?",
+            "How does net income relate to operating cash?",
+            "Which payments are most often put in the wrong section?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-statement-of-cash-flows.operating-is-the-default.card-plain": 1,
+        "far-statement-of-cash-flows.operating-is-the-default.card-example": 1,
+        "far-statement-of-cash-flows.operating-is-the-default.card-matters": 1
+      }
+    },
+    {
+      "question": "far-statement-of-cash-flows.investing-scope",
+      "hash": "875d520f6970",
+      "answers": [
+        {
+          "id": "far-statement-of-cash-flows.investing-scope.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Investing is cash spent now on things meant to pay off over the coming years, and cash that comes back when those things are sold. A factory, a stake in another company, and a whole business all fit.\n\nLending money fits too. When a company lends cash, it gives it up today to get it back later, which is what an investment is. Inventory does not fit, even though it is bought to earn a profit, because buying and selling goods is the day-to-day business.",
+          "followups": [
+            "Is interest collected on a loan investing too?",
+            "Why are cash equivalents left out?",
+            "Where do purchases of trading securities go?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.investing-scope.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. pays $400,000 for a warehouse, lends $30,000 to a supplier, and pays $50,000 for inventory.\n\nThe warehouse and the loan are investing: $400,000 + $30,000 = **$430,000 of outflows**. The inventory is operating, because it will be sold to customers.\n\nNext year the supplier repays $10,000 of principal with $1,500 of interest. The $10,000 is an investing inflow, since Bear is getting its investment back. The $1,500 is an operating inflow, a return that enters net income.",
+          "followups": [
+            "How would selling the warehouse at a gain be reported?",
+            "Should the warehouse purchase and a sale be netted?",
+            "What if Bear issued stock for the warehouse?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.investing-scope.card-matters.v1",
+          "preset": "card-matters",
+          "text": "This section shows what the company is building or selling off. A large outflow can be good news, such as new equipment for a growing business, and a large inflow can be a warning, such as a company selling its plants to cover its bills.\n\nThe boundary with operating is where the harm comes. If a retailer put $200,000 of inventory purchases here, its operating cash would be overstated by $200,000. Investors would believe that running the stores brings in far more cash than it does, and would take routine restocking for long-term growth.",
+          "followups": [
+            "Can a healthy company have negative investing cash flow?",
+            "Is buying a whole business reported here?",
+            "Are the gains on asset sales reported here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-statement-of-cash-flows.investing-scope.card-plain": 1,
+        "far-statement-of-cash-flows.investing-scope.card-example": 1,
+        "far-statement-of-cash-flows.investing-scope.card-matters": 1
+      }
+    },
+    {
+      "question": "far-statement-of-cash-flows.financing-scope",
+      "hash": "ee0e70c42ac5",
+      "answers": [
+        {
+          "id": "far-statement-of-cash-flows.financing-scope.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Every business is funded by two groups: owners, who put money in for a share of it, and lenders, who want their money back. Financing records the cash that passes between the company and those two groups because of that funding.\n\nThe section says who provided the money, whatever it was then spent on. One exception catches people. Interest goes to lenders, yet it is operating, because U.S. GAAP treats it as a cost of running the business.",
+          "followups": [
+            "How is a finance lease payment split?",
+            "Why are dividends paid financing but interest paid operating?",
+            "Is paying a supplier's invoice a financing activity?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.financing-scope.card-example.v1",
+          "preset": "card-example",
+          "text": "During the year, Kodiak Co. issues $500,000 of bonds, spends $300,000 of that money on equipment, pays $20,000 of bond interest, and pays its shareholders $40,000 of dividends.\n\nTwo of the four are financing: the $500,000 inflow from the bonds and the $40,000 outflow for the dividends, for net financing of **$460,000**. They appear as two lines, not one net figure.\n\nThe equipment is investing, although borrowed money paid for it. The interest is operating.",
+          "followups": [
+            "What if the bonds were exchanged directly for the equipment?",
+            "When can borrowings be reported net?",
+            "Where would buying back its own shares go?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.financing-scope.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company can end the year with more cash even though its business loses money, simply because it borrowed. This section makes that visible. It separates cash the company must repay, or owes a return on, from cash its customers handed over for good.\n\nIf a $1 million bank loan were shown as operating, a struggling company would look like it was earning its own way. The next lender might extend credit on the strength of cash that came from the last lender.",
+          "followups": [
+            "What does a large financing outflow tell a reader?",
+            "Is a whole mortgage payment financing?",
+            "How do donors' restricted gifts work for a not-for-profit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-statement-of-cash-flows.financing-scope.card-plain": 1,
+        "far-statement-of-cash-flows.financing-scope.card-example": 1,
+        "far-statement-of-cash-flows.financing-scope.card-matters": 1
+      }
+    },
+    {
+      "question": "far-statement-of-cash-flows.dividends-paid-computation",
+      "hash": "bc0e0219c0fa",
+      "answers": [
+        {
+          "id": "far-statement-of-cash-flows.dividends-paid-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Declaring a dividend is a promise. Paying it is when the money leaves. The statement of cash flows follows the money.\n\nThis company promised its shareholders $50,000 during the year, but at year-end it owed them $8,000 more than it had a year earlier. So $8,000 of what it promised had not gone out yet, and shareholders received only $42,000 in cash. The rest will show up when it is paid, probably early next year.",
+          "followups": [
+            "What if dividends payable had gone down instead?",
+            "How do I find dividends declared from retained earnings?",
+            "Why doesn't the declaration itself count?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.dividends-paid-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start with what was declared: $50,000.** This is the total the board promised during the year.\n2. **Look at what is still owed.** Dividends payable rose by $8,000, so $8,000 of new promises had not been paid by year-end.\n3. **Take off the unpaid part:** $50,000 - $8,000 = **$42,000**.\n4. **Place it.** Cash paid to owners is a financing outflow.\n\nTo check it, suppose the payable began at $5,000. Then $5,000 + $50,000 - $42,000 = $13,000, which is $8,000 higher, as stated.\n\nIt is easy to add the $8,000 because the payable went up. But an increase in a payable always means less cash went out.",
+          "followups": [
+            "What would the answer be if the payable fell $8,000?",
+            "Does this adjustment also appear in the operating section?",
+            "What entry records the declaration?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.dividends-paid-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Reporting $50,000 would overstate the financing outflow by $8,000. The three sections would then no longer add up to the actual change in cash, and someone hunting for the difference might push the $8,000 into operating activities, making a second number wrong.\n\nThe unpaid $8,000 is useful information in itself. It is a current liability that will take cash soon. A lender watching whether the company can afford its dividends needs to see both figures: what left this year and what is already promised for next year.",
+          "followups": [
+            "Where is dividends payable on the balance sheet?",
+            "Can a company pay dividends without earning cash from operations?",
+            "Are dividends received treated the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-statement-of-cash-flows.dividends-paid-computation.card-plain": 1,
+        "far-statement-of-cash-flows.dividends-paid-computation.card-steps": 1,
+        "far-statement-of-cash-flows.dividends-paid-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "far-statement-of-cash-flows.three-sections-drill",
+      "hash": "62f349732b64",
+      "answers": [
+        {
+          "id": "far-statement-of-cash-flows.three-sections-drill.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask what each payment accomplished. Bond interest is the yearly price of using someone's money, so it sits with the other costs of running the business. Bond principal gives lenders their own money back. Buying treasury stock gives owners their money back.\n\nThe last two can look alike, since both buy \"stock.\" The difference is whose stock it is. Buying your own shares shrinks your ownership base. Buying another company's shares gives you an asset that you hope will earn something.",
+          "followups": [
+            "Why isn't treasury stock treated as an investment?",
+            "What if the other company's stock was bought for trading?",
+            "Where does a premium paid to retire bonds go?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.three-sections-drill.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries makes four payments in Year 1: $12,000 of interest on a bank loan, $50,000 of principal on the same loan, $30,000 to buy back its own shares, and $25,000 for shares of Cub Co. that it plans to hold for years.\n\n- **Operating:** $12,000 of interest\n- **Financing:** $50,000 + $30,000 = $80,000\n- **Investing:** $25,000\n\nThe three add up to the $117,000 that left the bank. One check to the bank for $62,000 of principal and interest would still be split between two sections.",
+          "followups": [
+            "What if Panda later sells the Cub shares at a gain?",
+            "How would dividends from Cub be classified?",
+            "Would a finance lease payment be split the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.three-sections-drill.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Sorting a payment into the wrong section does not change ending cash, so the statement still balances and nothing flags the mistake. What changes is the story it tells.\n\nPut bond interest in financing, and operating cash is overstated by the full amount, so a heavily indebted company looks as strong as a debt-free one. Put treasury stock in investing, and a company that is handing cash back to its owners looks as if it were putting that cash into growth. An investor comparing two companies would draw the wrong conclusion from numbers that seem to add up.",
+          "followups": [
+            "Would the error show up on the balance sheet?",
+            "Is interest received classified like interest paid?",
+            "Where does the interest on a finance lease go?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-statement-of-cash-flows.three-sections-drill.card-plain": 1,
+        "far-statement-of-cash-flows.three-sections-drill.card-example": 1,
+        "far-statement-of-cash-flows.three-sections-drill.card-matters": 1
+      }
+    },
+    {
+      "question": "far-statement-of-cash-flows.interest-and-dividends",
+      "hash": "b1d426d3f1f2",
+      "answers": [
+        {
+          "id": "far-statement-of-cash-flows.interest-and-dividends.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Three of the four items pass through the income statement: interest you pay is an expense, and interest and dividends you receive are income. Items that make up net income generally belong in operating, so those three go there.\n\nDividends you pay never touch the income statement. They are the company sharing its profit with its owners after the profit has been measured, so they sit in financing beside other dealings with owners, such as issuing shares and buying them back.",
+          "followups": [
+            "Is repaying loan principal operating as well?",
+            "What about dividends from an equity method investee?",
+            "How is interest capitalized on a new building treated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.interest-and-dividends.card-example.v1",
+          "preset": "card-example",
+          "text": "In Year 1, Cub Co. pays $9,000 of interest on its loan, collects $2,000 of interest on a bond it owns, receives $3,000 of dividends on shares it owns, and pays its own shareholders $10,000.\n\nOperating: -$9,000 + $2,000 + $3,000 = a **$4,000 net outflow**\n\nFinancing: a **$10,000 outflow**\n\nBoth the $3,000 and the $10,000 are called dividends, but they run in opposite directions. Cub is the investor in the first and the company being invested in for the second.",
+          "followups": [
+            "Would buying the bond itself be operating?",
+            "What if the $10,000 was declared but not yet paid?",
+            "Where does the loan's principal go?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.interest-and-dividends.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Interest feels like financing because it comes from debt, so it is an easy one to misplace. For a company paying $100,000 of interest a year, putting it in financing would overstate operating cash by $100,000 and hide the cost of its borrowing from anyone who reads only the first section.\n\nDividends paid cause the opposite error. In operating, they would make a company that shares its profits look weaker than one that keeps them, though the two businesses may bring in the same cash. Fixed rules let an investor compare the two fairly.",
+          "followups": [
+            "Where can I find how much interest was paid?",
+            "Why does U.S. GAAP treat interest as an operating cost?",
+            "Are preferred dividends financing too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-statement-of-cash-flows.interest-and-dividends.card-plain": 1,
+        "far-statement-of-cash-flows.interest-and-dividends.card-example": 1,
+        "far-statement-of-cash-flows.interest-and-dividends.card-matters": 1
+      }
+    },
+    {
+      "question": "far-statement-of-cash-flows.taxes-on-asset-sale",
+      "hash": "9ade5f589a63",
+      "answers": [
+        {
+          "id": "far-statement-of-cash-flows.taxes-on-asset-sale.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A company pays income tax on its income for the year as a whole. No separate check says \"tax on the building.\" Working out how much of the bill came from the sale would take assumptions about rates, losses, and credits, so U.S. GAAP does not ask for it. All income taxes paid stay together in operating.\n\nThe price the buyer paid is different. It is a clear cash receipt from selling a long-term asset, so all of it goes in investing.",
+          "followups": [
+            "Are the sale proceeds shown before or after tax?",
+            "What happens to the gain under the indirect method?",
+            "How are taxes on a bond retirement classified?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.taxes-on-asset-sale.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. sells a building with a carrying amount of $300,000 for $400,000 in cash. The $100,000 gain costs it $25,000 in income tax, paid the same year.\n\n- **Investing:** a $400,000 inflow, the full price. It is not reduced to $375,000 for the tax.\n- **Operating:** the $25,000 is part of income taxes paid.\n\nUnder the indirect method, Grizzly also subtracts the $100,000 gain from net income. The tax expense that reduced net income is left alone, which is how the $25,000 stays in operating.",
+          "followups": [
+            "What if the tax were paid the following year?",
+            "How would the direct method show this?",
+            "Would a loss on the sale be handled the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.taxes-on-asset-sale.card-matters.v1",
+          "preset": "card-matters",
+          "text": "In a year with a big sale, operating cash flow takes a hit that has nothing to do with customers or suppliers. If the tax on a sale is $2 million, operating cash falls by $2 million, while the price that caused it sits in another section. A reader who does not know this may think the core business had a bad year.\n\nAn accountant who \"fixes\" it by netting the tax against the sale price understates investing and overstates operating by the same amount. The statement still balances, so nobody would notice.",
+          "followups": [
+            "Where does a company disclose income taxes paid?",
+            "Does this rule cover taxes on financing transactions too?",
+            "How do I compute income taxes paid?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-statement-of-cash-flows.taxes-on-asset-sale.card-plain": 1,
+        "far-statement-of-cash-flows.taxes-on-asset-sale.card-example": 1,
+        "far-statement-of-cash-flows.taxes-on-asset-sale.card-matters": 1
+      }
+    },
+    {
+      "question": "far-statement-of-cash-flows.trading-securities",
+      "hash": "eddad4e60e0c",
+      "answers": [
+        {
+          "id": "far-statement-of-cash-flows.trading-securities.card-plain.v1",
+          "preset": "card-plain",
+          "text": "What decides the section is why the company bought the securities. A company that buys shares to resell within days treats them much as a shop treats its stock of goods: buying and selling them is part of daily business, so the cash is operating.\n\nIf it buys the very same shares to hold as a long-term place for its money, that is an investment, and the cash is investing. The word \"generally\" is there because purpose decides, not the label on the security.",
+          "followups": [
+            "How are available-for-sale securities classified?",
+            "Are dividends on trading securities operating?",
+            "What if the securities are cash equivalents?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.trading-securities.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. buys $40,000 of corporate bonds that it plans to resell within weeks, and sells them soon after for $43,000. It also buys $60,000 of bonds that it classifies as available for sale.\n\n- **Operating:** a $40,000 outflow and a $43,000 inflow, because the first bonds were bought for trading\n- **Investing:** a $60,000 outflow\n\nBoth purchases are corporate bonds, perhaps from the same issuer. Polar's purpose alone puts them in different sections.",
+          "followups": [
+            "What if the second bonds were held to maturity?",
+            "Is the interest on both bonds operating?",
+            "What if the bonds matured within three months of purchase?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.trading-securities.card-matters.v1",
+          "preset": "card-matters",
+          "text": "For a securities firm, trading is the business. If its purchases and sales sat in investing, the operating section would leave out most of what the firm does.\n\nThe rule also blocks a trick in the other direction. A manufacturer having a poor year could sell a portfolio it had held for years, call it trading, and report the $5 million as operating cash. Investors would believe the factories had earned money that really came from selling investments, and that cannot be repeated once the portfolio is gone.",
+          "followups": [
+            "Where do unrealized gains go under the indirect method?",
+            "Can purchases and sales be shown net?",
+            "Is buying stock in another company ever operating?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-statement-of-cash-flows.trading-securities.card-plain": 1,
+        "far-statement-of-cash-flows.trading-securities.card-example": 1,
+        "far-statement-of-cash-flows.trading-securities.card-matters": 1
+      }
+    },
+    {
+      "question": "far-statement-of-cash-flows.insurance-proceeds",
+      "hash": "c60995a80f7f",
+      "answers": [
+        {
+          "id": "far-statement-of-cash-flows.insurance-proceeds.card-plain.v1",
+          "preset": "card-plain",
+          "text": "An insurance check stands in for whatever was lost. Had the inventory not been destroyed, the company would have sold it to customers, and that cash would be operating. Had it sold the warehouse, that cash would be investing. The insurance money takes the same place.\n\nSo look past the insurer and at the damaged item. One fire can produce one check that belongs in two sections.",
+          "followups": [
+            "What happens to a gain on the insured warehouse?",
+            "Why not put the whole check in one section?",
+            "Are insurance premiums paid operating?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.insurance-proceeds.card-example.v1",
+          "preset": "card-example",
+          "text": "A flood hits Koala Co., and the insurer pays $90,000: $25,000 for ruined merchandise and $65,000 for delivery trucks that were destroyed.\n\n- **Operating:** a $25,000 inflow\n- **Investing:** a $65,000 inflow\n\nThe trucks had a carrying amount of $50,000, so Koala has a gain of $65,000 - $50,000 = $15,000. Under the indirect method, it subtracts that gain from net income, because the full $65,000 is already in investing.",
+          "followups": [
+            "What if the insurer paid less than the carrying amount?",
+            "What if the check arrives next year?",
+            "Where do the payments for new trucks go?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.insurance-proceeds.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose a warehouse burns down and the insurer pays $3 million. If all of it went to operating, the year of the disaster would look like the best year the business ever had. A lender could mistake a one-time check, which the company needs in order to rebuild, for cash that customers bring in every year.\n\nPlaced in investing, the $3 million sits beside the outflows for the new warehouse. Readers can then see how much of the rebuilding the insurance covered.",
+          "followups": [
+            "Are the proceeds netted against the rebuilding costs?",
+            "How is the loss itself reported in net income?",
+            "What if the insurer hasn't paid by year-end?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-statement-of-cash-flows.insurance-proceeds.card-plain": 1,
+        "far-statement-of-cash-flows.insurance-proceeds.card-example": 1,
+        "far-statement-of-cash-flows.insurance-proceeds.card-matters": 1
+      }
+    },
+    {
+      "question": "far-statement-of-cash-flows.debt-extinguishment-costs",
+      "hash": "0eff5eb04a1d",
+      "answers": [
+        {
+          "id": "far-statement-of-cash-flows.debt-extinguishment-costs.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Interest is what you pay for using borrowed money over time. A penalty for paying early is different: it is what you pay to end the deal. You would not owe it if you simply kept the bonds until they matured.\n\nBecause the penalty exists only to get rid of the debt, it goes where paying off the debt goes, in financing. If you have ever seen a fee for paying off a mortgage early, this is the same idea.",
+          "followups": [
+            "Is the accrued interest paid at retirement financing too?",
+            "What happens to the loss on extinguishment under the indirect method?",
+            "Where does the principal itself go?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.debt-extinguishment-costs.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. retires $200,000 of bonds early. It pays the $200,000 of principal, a $6,000 call premium, and $5,000 of accrued interest, a total of $211,000.\n\n- **Financing:** $200,000 + $6,000 = a $206,000 outflow\n- **Operating:** $5,000 of interest paid\n\nIf the bonds were carried at face value, the $6,000 premium is also a loss on extinguishment in net income. Under the indirect method, Bear adds it back, since the cash is already counted in financing.",
+          "followups": [
+            "How would an unamortized discount change the loss?",
+            "What if Bear issued new bonds to pay for this?",
+            "Does a gain on extinguishment get subtracted?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.debt-extinguishment-costs.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The penalty reaches net income as part of the loss on extinguishment, so it slides into operating cash flow unless someone adds it back.\n\nConsider a company that pays a $400,000 penalty to replace expensive debt with cheaper debt. Left in operating, the penalty would understate operating cash by $400,000 in the very year the company made a sensible move, and the financing section would understate what it cost to get out. An investor would see a weaker business where there was only a refinancing.",
+          "followups": [
+            "How is the loss on extinguishment computed?",
+            "Are the interest savings shown anywhere?",
+            "Why is interest operating when the penalty is not?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-statement-of-cash-flows.debt-extinguishment-costs.card-plain": 1,
+        "far-statement-of-cash-flows.debt-extinguishment-costs.card-example": 1,
+        "far-statement-of-cash-flows.debt-extinguishment-costs.card-matters": 1
+      }
+    },
+    {
+      "question": "far-statement-of-cash-flows.customer-note-vs-loan",
+      "hash": "18063f997f44",
+      "answers": [
+        {
+          "id": "far-statement-of-cash-flows.customer-note-vs-loan.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Ask how the company came to be owed the money. If it sold something and the customer is paying over time, the cash is sales money arriving late. Selling to customers is the everyday business, so the collection is operating, even two or three years on.\n\nIf the company handed over its own cash and wants it back, it made a loan, and a loan is an investment. The two pieces of paper may look identical. Their origin is what separates them.",
+          "followups": [
+            "What if the customer's note is due in five years?",
+            "Is a loan to an officer investing as well?",
+            "Where does making the loan appear?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.customer-note-vs-loan.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. collects on two notes this year:\n\n- a customer's three-year note for goods Kodiak sold: $24,000 of principal and $1,800 of interest\n- a loan Kodiak made to one of its officers: $15,000 of principal and $900 of interest\n\nOperating gets the customer's principal and both amounts of interest: $24,000 + $1,800 + $900 = **$26,700**. Investing gets only the loan principal, **$15,000**.",
+          "followups": [
+            "What if Kodiak sold the customer's note to a bank?",
+            "How was the officer's loan reported when it was made?",
+            "Does it matter that the customer's note is noncurrent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.customer-note-vs-loan.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Dealers and equipment makers often let customers pay over several years. If those collections went to investing, operating cash would look thin even though customers were paying on time, and a lender might turn away a sound business.\n\nThe reverse flatters a weak one. A company that gets back a $300,000 loan it made and reports it as operating seems to have $300,000 more from customers than it does. Investors use operating cash to judge whether sales turn into money, and a repaid loan says nothing about sales.",
+          "followups": [
+            "How do receivables changes show up under the indirect method?",
+            "What if the borrower is also a customer?",
+            "Is a write-off of a note a cash flow?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-statement-of-cash-flows.customer-note-vs-loan.card-plain": 1,
+        "far-statement-of-cash-flows.customer-note-vs-loan.card-example": 1,
+        "far-statement-of-cash-flows.customer-note-vs-loan.card-matters": 1
+      }
+    },
+    {
+      "question": "far-statement-of-cash-flows.factoring-vs-pledging",
+      "hash": "46da05375c3d",
+      "answers": [
+        {
+          "id": "far-statement-of-cash-flows.factoring-vs-pledging.card-plain.v1",
+          "preset": "card-plain",
+          "text": "In both cases a company uses its unpaid invoices to get cash early, but the deals differ underneath.\n\nWhen it **sells** the invoices, they belong to someone else. The company has its customers' money, just sooner and a little less of it, so the cash is operating. When it **pledges** them, it still owns the invoices and has promised them as security, as you would promise a house for a mortgage. The cash is a loan it must repay, so it is financing.",
+          "followups": [
+            "Is repaying the loan a financing outflow?",
+            "What happens when customers pay pledged receivables?",
+            "What if the transfer doesn't qualify as a sale?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.factoring-vs-pledging.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. has $100,000 of trade receivables and needs cash.\n\nIt sells $40,000 of them to a factor for $38,000, in a transfer accounted for as a sale. That is a **$38,000 operating inflow**.\n\nIt pledges the other $60,000 to a bank and borrows $45,000. That is a **$45,000 financing inflow**, and the $60,000 stays on Cub's books. When those customers pay, the $60,000 is an operating inflow, and repaying the bank is a $45,000 financing outflow.",
+          "followups": [
+            "Where does the $2,000 cost of factoring show up?",
+            "Where does interest on the bank loan go?",
+            "What if Cub had simply waited to collect?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.factoring-vs-pledging.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The two deals can feel identical to the person signing them: invoices go in, cash comes out. If a $1 million pledge is recorded as a sale, operating cash is overstated by $1 million, the receivables disappear from the balance sheet, and so does the debt. The next lender sees a company with strong collections and no loan, when it has already promised its best asset to someone else.\n\nEven a true sale deserves a second look. It pulls next year's collections into this year, so the boost to operating cash does not repeat unless the company keeps selling.",
+          "followups": [
+            "How can a reader tell that a company sold receivables?",
+            "What happens to the receivables balance in each case?",
+            "How would the indirect method show the sale?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-statement-of-cash-flows.factoring-vs-pledging.card-plain": 1,
+        "far-statement-of-cash-flows.factoring-vs-pledging.card-example": 1,
+        "far-statement-of-cash-flows.factoring-vs-pledging.card-matters": 1
+      }
+    },
+    {
+      "question": "far-statement-of-cash-flows.equity-method-adjustment",
+      "hash": "5487abd925c7",
+      "answers": [
+        {
+          "id": "far-statement-of-cash-flows.equity-method-adjustment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Under the equity method, an investor records its share of the other company's profit as soon as that company earns it, whether or not any money is sent. So net income includes $50,000 that the investor earned on paper.\n\nThe cash it received was $20,000. To get from net income to cash, take the $50,000 out and put the $20,000 in. The other $30,000 is still in the investee's hands, waiting to be paid out or reinvested.",
+          "followups": [
+            "Why don't the dividends count as income?",
+            "What if the dividends were a return of investment?",
+            "What if the investee reports a loss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.equity-method-adjustment.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Take out the income that brought no cash.** Net income includes $50,000 of equity in earnings, so subtract $50,000.\n2. **Add the cash that did arrive.** The $20,000 of dividends is a return on investment, so it is operating: add $20,000.\n3. **Combine the two:** -$50,000 + $20,000 = **-$30,000**, a net subtraction.\n\nThe $30,000 is also how much the investment account grew: up $50,000 for the earnings, down $20,000 for the dividends.\n\nMany people subtract the $50,000 and stop, as if the dividends were already in net income. Under the equity method, dividends reduce the investment account and never reach income.",
+          "followups": [
+            "What if the dividends had been larger than the earnings?",
+            "What entry records the dividends received?",
+            "How would this look under the direct method?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.equity-method-adjustment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Skip the adjustment, and operating cash is overstated by $30,000. The investor's managers, or its bank, would count on money that sits in another company's account.\n\nThe investor cannot simply go and get it, either. It has influence over the investee, not control, so it cannot order a dividend. A company whose profit comes largely from equity method investments can report healthy net income and still struggle to pay its own bills. This adjustment is where a careful reader sees that gap.",
+          "followups": [
+            "What if the investee paid no dividends?",
+            "What happens to the investment account?",
+            "How do distributions become investing inflows?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-statement-of-cash-flows.equity-method-adjustment.card-plain": 1,
+        "far-statement-of-cash-flows.equity-method-adjustment.card-steps": 1,
+        "far-statement-of-cash-flows.equity-method-adjustment.card-matters": 1
+      }
+    },
+    {
+      "question": "far-statement-of-cash-flows.cumulative-earnings-approach",
+      "hash": "80543b4741d3",
+      "answers": [
+        {
+          "id": "far-statement-of-cash-flows.cumulative-earnings-approach.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Money from a company you partly own can be one of two things: your share of its profits, or some of your own original money coming back.\n\nThis approach decides by keeping a running score. As long as everything you have received is no more than your share of everything the company has earned, it all counts as profit. Once the total received passes the total earned, the extra cannot be profit, so it must be your own money. Here the running total went $20,000 over.",
+          "followups": [
+            "What is the other approach a company can choose?",
+            "Why does a return of investment go in investing?",
+            "Does the earlier $70,000 ever get reclassified?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.cumulative-earnings-approach.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Add up the distributions:** $70,000 + $50,000 = $120,000. All of the earlier $70,000 was operating, so there are no past returns of investment to take out.\n2. **Compare them with earnings to date:** $120,000 - $100,000 = $20,000 of excess.\n3. **Classify the excess.** That $20,000 is a return of investment: **investing**.\n4. **Classify the rest:** $50,000 - $20,000 = **$30,000 operating**.\n\nA quick check: before this payment, earnings exceeded distributions by $100,000 - $70,000 = $30,000, so only $30,000 more could count as profit.\n\nThe usual slip is to compare this year's distribution with this year's earnings alone. The test runs on totals to date.",
+          "followups": [
+            "What if part of the earlier $70,000 had been investing?",
+            "What if this distribution were only $25,000?",
+            "How does next year's test start?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.cumulative-earnings-approach.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Reporting all $50,000 as operating would overstate operating cash by $20,000, and it would suggest an income stream that is not there. A distribution of profit can come again next year. A return of investment is the investor's own money, and each one leaves less invested to earn anything.\n\nAn analyst who projected $50,000 a year from this investee would be building on a payment that was partly a withdrawal, like counting money taken out of savings as salary.",
+          "followups": [
+            "Is the approach an accounting policy choice?",
+            "What does the investment account look like after this?",
+            "When is the nature of the distribution approach more useful?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-statement-of-cash-flows.cumulative-earnings-approach.card-plain": 1,
+        "far-statement-of-cash-flows.cumulative-earnings-approach.card-steps": 1,
+        "far-statement-of-cash-flows.cumulative-earnings-approach.card-matters": 1
+      }
+    },
+    {
+      "question": "far-statement-of-cash-flows.clad",
+      "hash": "9d53fcb7fcb0",
+      "answers": [
+        {
+          "id": "far-statement-of-cash-flows.clad.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Net income and cash part ways for a few familiar reasons, and CLAD is a checklist of them.\n\nBills and collections come at different times than the sales and expenses they belong to (C). Gains and losses come from sales whose cash is reported in another section (L). Depreciation spreads the cost of something paid for long ago (A). And some items are recorded in one year but settled or earned in another (D). Correct net income for all four, and what is left is the cash that operations produced.",
+          "followups": [
+            "Why are losses added back?",
+            "What are examples of deferred items?",
+            "Is bond discount amortization part of the A?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.clad.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. reports net income of $90,000. One adjustment falls under each letter:\n\n- **C:** accounts receivable rose by $10,000, so subtract $10,000\n- **L:** it lost $4,000 selling equipment, so add $4,000\n- **A:** depreciation was $20,000, so add $20,000\n- **D:** its deferred tax liability rose by $3,000, so add $3,000\n\n$90,000 - $10,000 + $4,000 + $20,000 + $3,000 = **$107,000** of cash from operations. Polar brought in $17,000 more than it earned, mostly because depreciation used no cash.",
+          "followups": [
+            "What if Polar had a gain instead of a loss?",
+            "What if unearned revenue also rose?",
+            "Where does the cash from the equipment sale go?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.clad.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Miss one letter, and operating cash is off by that whole amount. Get a sign wrong, and it is off by twice as much: adding a $10,000 gain that should be subtracted overstates operating cash by $20,000.\n\nThe adjustments also tell a story that the total cannot. Two companies may both report $500,000 of operating cash, one because it earned it and the other because it stopped paying its suppliers. A lender reading down the list can tell them apart, since the second one shows a large increase in accounts payable.",
+          "followups": [
+            "Which parts of net income need no adjustment?",
+            "Why do most companies use the indirect method?",
+            "Can operating cash exceed net income every year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-statement-of-cash-flows.clad.card-plain": 1,
+        "far-statement-of-cash-flows.clad.card-example": 1,
+        "far-statement-of-cash-flows.clad.card-matters": 1
+      }
+    },
+    {
+      "question": "far-statement-of-cash-flows.working-capital-signs",
+      "hash": "d13495c7be0c",
+      "answers": [
+        {
+          "id": "far-statement-of-cash-flows.working-capital-signs.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Picture where the money is. When customers owe you more, or your shelves hold more goods, your cash is stuck in those things, so an increase in an asset is subtracted. When you owe suppliers or employees more, you have had the benefit and still hold the cash, so an increase in a liability is added.\n\nDecreases undo it. Customers paying down their balances release cash. Paying down your own bills uses it.",
+          "followups": [
+            "Why isn't cash itself adjusted?",
+            "Does the rule cover dividends payable?",
+            "Which way does an increase in prepaid expenses go?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.working-capital-signs.card-example.v1",
+          "preset": "card-example",
+          "text": "During Year 1, Grizzly Inc.'s balances changed like this:\n\n- Inventory up $12,000: subtract $12,000\n- Prepaid insurance down $2,000: add $2,000\n- Accounts payable up $7,000: add $7,000\n- Wages payable down $3,000: subtract $3,000\n\nNet adjustment: -$12,000 + $2,000 + $7,000 - $3,000 = **-$6,000**\n\nGrizzly's cash from these items is $6,000 less than its income suggests. Filling the shelves tied up more cash than suppliers were willing to wait for.",
+          "followups": [
+            "What if part of the payables were for equipment?",
+            "How would these changes look under the direct method?",
+            "Why does using prepaid insurance add to cash flow?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.working-capital-signs.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Growing companies often run out of cash while making a profit, and these signs show why. Each new sale on credit raises receivables, and each new store needs inventory, so cash drains away while net income climbs.\n\nReverse a sign and the picture flips. If receivables rose by $40,000 and someone adds it instead of subtracting it, operating cash is overstated by $80,000. An owner who trusts that number may commit to a new lease or a bigger payroll with money that customers have not paid yet.",
+          "followups": [
+            "Is an increase in accounts payable always a good sign?",
+            "Do bank loans count as operating liabilities here?",
+            "What do shrinking receivables tell a reader?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-statement-of-cash-flows.working-capital-signs.card-plain": 1,
+        "far-statement-of-cash-flows.working-capital-signs.card-example": 1,
+        "far-statement-of-cash-flows.working-capital-signs.card-matters": 1
+      }
+    },
+    {
+      "question": "far-statement-of-cash-flows.gain-on-equipment-sale",
+      "hash": "41ba8eecec38",
+      "answers": [
+        {
+          "id": "far-statement-of-cash-flows.gain-on-equipment-sale.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company sold a machine for $12,000 more than its books said it was worth. The buyer handed over $42,000, and the statement reports all of it in one place: investing.\n\nBut the operating section starts with net income, and net income already includes the $12,000 gain. That gain is part of the same $42,000, not extra money. Taking it out of operating keeps each dollar counted once.",
+          "followups": [
+            "What if the equipment had been sold at a loss?",
+            "Does accumulated depreciation affect the investing amount?",
+            "Is the gain ever left in operating?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.gain-on-equipment-sale.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the gain:** $42,000 - $30,000 = $12,000. It is already inside net income.\n2. **Remove it from operating.** Subtract $12,000 from net income.\n3. **Report the full cash received in investing:** a $42,000 inflow.\n4. **Check the total.** The gain in net income, its removal, and the proceeds come to $12,000 - $12,000 + $42,000 = $42,000, exactly what the buyer paid.\n\nDo not report $30,000 or $12,000 in investing. Neither is a cash amount: the first is a book value, and the second is a difference. Only the $42,000 changed hands.",
+          "followups": [
+            "What would change if the price were $25,000?",
+            "What entry records this sale?",
+            "How do I find proceeds from the balance sheet accounts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.gain-on-equipment-sale.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Leave the gain in, and operating cash is overstated by $12,000. The statement would also show $54,000 coming in from a sale that brought in $42,000, so it would not agree with the bank.\n\nThe harm goes beyond the arithmetic. Someone pricing the business on its operating cash would be paying for a profit made by selling a machine, which will not happen again next year. Selling equipment belongs with the decisions to buy and sell assets, not with the cash that customers provide.",
+          "followups": [
+            "Are gains on selling investments treated the same way?",
+            "Why does the income statement include the gain at all?",
+            "What about a gain on retiring debt?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-statement-of-cash-flows.gain-on-equipment-sale.card-plain": 1,
+        "far-statement-of-cash-flows.gain-on-equipment-sale.card-steps": 1,
+        "far-statement-of-cash-flows.gain-on-equipment-sale.card-matters": 1
+      }
+    },
+    {
+      "question": "far-statement-of-cash-flows.operating-cash-indirect",
+      "hash": "74c01dcdf483",
+      "answers": [
+        {
+          "id": "far-statement-of-cash-flows.operating-cash-indirect.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Start with the profit, then correct it for everything that did not move cash through operations.\n\nDepreciation is this year's share of equipment paid for earlier, so no cash left this year. The loss came from selling equipment, and that cash is reported in investing. Then come two timing differences: customers paid $15,000 less than the company billed them, and the company paid its suppliers $10,000 more than they billed it. Add the first pair back, subtract the second pair, and profit becomes cash.",
+          "followups": [
+            "Where would the proceeds of the equipment sale go?",
+            "What if receivables had fallen instead?",
+            "Is depreciation really a source of cash?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.operating-cash-indirect.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start with net income:** $200,000.\n2. **Add back depreciation,** which used no cash: $200,000 + $40,000 = $240,000.\n3. **Add back the loss on the equipment sale,** whose cash is in investing: $240,000 + $5,000 = $245,000.\n4. **Subtract the increase in receivables,** sales not yet collected: $245,000 - $15,000 = $230,000.\n5. **Subtract the decrease in payables,** extra cash paid to suppliers: $230,000 - $10,000 = **$220,000**.\n\nWatch the payables: \"down\" does not mean \"add\" there. A falling liability means more cash went out, so it is subtracted. Adding it would give $240,000.",
+          "followups": [
+            "What if the $5,000 were a gain?",
+            "How would the direct method reach the same total?",
+            "What if a deferred tax liability had increased?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.operating-cash-indirect.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Net income alone would tell a lender that this business produced $200,000. It produced $220,000, and the lines between the two explain why, including the $15,000 that customers still owe.\n\nThey also clear up a costly misunderstanding. Seeing depreciation added, some owners conclude that recording more of it brings in cash. It does not: another $10,000 of depreciation lowers net income by $10,000 and raises the add-back by $10,000, leaving operating cash where it was before any effect on taxes. The cash went out when the equipment was bought.",
+          "followups": [
+            "How can a company have a loss but positive cash flow?",
+            "Where did the original equipment purchase appear?",
+            "What does it mean if operating cash trails net income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-statement-of-cash-flows.operating-cash-indirect.card-plain": 1,
+        "far-statement-of-cash-flows.operating-cash-indirect.card-steps": 1,
+        "far-statement-of-cash-flows.operating-cash-indirect.card-matters": 1
+      }
+    },
+    {
+      "question": "far-statement-of-cash-flows.equipment-in-accounts-payable",
+      "hash": "b7b3e4bb2fb0",
+      "answers": [
+        {
+          "id": "far-statement-of-cash-flows.equipment-in-accounts-payable.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Accounts payable grew by $50,000, but two different kinds of bills are in there. Most are for running the business: goods, supplies, services. One, for $20,000, is for a machine the company will use for years.\n\nThe operating section cares only about the first kind. The machine is a long-term purchase that has not been paid for, so no cash has moved and there is nothing to put on the statement yet. The company tells readers about it in a note, and the cash shows up in investing once the bill is paid.",
+          "followups": [
+            "What if the machine was paid for before year-end?",
+            "Which section shows next year's $20,000 payment?",
+            "What if the vendor gave three years to pay?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.equipment-in-accounts-payable.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Split the increase in payables.** Of the $50,000, the machine accounts for $20,000: $50,000 - $20,000 = $30,000 of operating bills.\n2. **Adjust operating for the operating part only.** The company owes suppliers more, so it held on to cash: **add $30,000**.\n3. **Report the machine.** No cash was paid, so investing shows nothing this year. The $20,000 is disclosed as a noncash investing activity if it is significant.\n4. **Look ahead.** Paying the vendor early next year is a $20,000 investing outflow of that year.\n\nAdding the whole $50,000 because it all sits in one account is the common mistake.",
+          "followups": [
+            "How is next year's drop in payables handled?",
+            "What if the company had paid half the price at purchase?",
+            "How would I spot this from a balance sheet alone?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.equipment-in-accounts-payable.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Adding the full $50,000 overstates this year's operating cash by $20,000. To make the statement balance, the company would also have to show a $20,000 equipment outflow that never happened. When it pays the vendor next year, the error reverses and operating cash looks $20,000 too low.\n\nSo a business could seem to earn more cash from operations simply by buying machines on account in December. An investor comparing the two years would see a decline that is only a payment date.",
+          "followups": [
+            "Would the note disclosure be required for a small purchase?",
+            "What if the payable were for inventory instead?",
+            "How does the direct method handle this payable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-statement-of-cash-flows.equipment-in-accounts-payable.card-plain": 1,
+        "far-statement-of-cash-flows.equipment-in-accounts-payable.card-steps": 1,
+        "far-statement-of-cash-flows.equipment-in-accounts-payable.card-matters": 1
+      }
+    },
+    {
+      "question": "far-statement-of-cash-flows.seller-financed-equipment",
+      "hash": "cbcfc19eb7fd",
+      "answers": [
+        {
+          "id": "far-statement-of-cash-flows.seller-financed-equipment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When a seller lets you pay over several years, it plays two roles: the shop that sold you the machine and the bank that lent you the money. The buying happened on the day you got the machine. Every payment after that pays down a loan.\n\nThat is why the later principal goes in financing, just as if you had borrowed from a bank. Cash paid at the purchase, or within a short time after it, is still part of buying the machine, so it stays in investing.",
+          "followups": [
+            "Where does the interest on these payments go?",
+            "How is the purchase itself disclosed?",
+            "Is a finance lease payment treated the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.seller-financed-equipment.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries buys a press for $60,000. It pays $15,000 on delivery and signs a four-year, 6% note to the seller for the other $45,000.\n\n**Year 1:** a $15,000 investing outflow. The $45,000 is disclosed as a noncash activity.\n\n**Year 2:** Panda pays $11,250 of principal and $2,700 of interest (6% × $45,000). The principal is a **$11,250 financing outflow**, and the interest is a $2,700 operating outflow.\n\nNothing more goes in investing, even though the money still goes to the company that made the press.",
+          "followups": [
+            "What if Panda pays off the whole note early?",
+            "What if the note had been due in 30 days?",
+            "What happens to these payments in Years 3 to 5?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.seller-financed-equipment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If the yearly principal payments went in investing, the company would seem to be buying new equipment every year, when it is still paying off an old machine. Financing outflows would be understated, and with them the burden of its debt. A lender adding up existing loan repayments would come out too low.\n\nThere is a lesson for readers as well. A company that finances its equipment through sellers shows only small investing outflows, so the section can make it look as if it hardly spends on equipment. The noncash disclosure gives the full price.",
+          "followups": [
+            "Does the note appear as a liability right away?",
+            "How does this compare with borrowing from a bank?",
+            "What counts as paying soon after the purchase?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-statement-of-cash-flows.seller-financed-equipment.card-plain": 1,
+        "far-statement-of-cash-flows.seller-financed-equipment.card-example": 1,
+        "far-statement-of-cash-flows.seller-financed-equipment.card-matters": 1
+      }
+    },
+    {
+      "question": "far-statement-of-cash-flows.equipment-with-a-note",
+      "hash": "21c696b74ad4",
+      "answers": [
+        {
+          "id": "far-statement-of-cash-flows.equipment-with-a-note.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A cash flow statement can report only cash that moved. On the day of the purchase, $20,000 left the bank. The other $80,000 was a signature, a promise to pay the seller over time.\n\nSo the statement shows $20,000 for a $100,000 machine. That could leave readers thinking the machine was cheap, or missing the new debt altogether, so the company describes the $80,000 part in a separate disclosure. As the promise is kept, each principal payment shows up in financing.",
+          "followups": [
+            "Which section shows the interest on the note?",
+            "What if the note were due in 60 days?",
+            "What does the balance sheet show after the purchase?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.equipment-with-a-note.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. buys a $250,000 building. It pays $50,000 in cash and gives the seller a mortgage note for $200,000.\n\nYear 1 shows a **$50,000 investing outflow**, and the $200,000 goes in the schedule of noncash activities. In Year 2, Bear pays $8,000 of principal: a financing outflow.\n\nNow suppose Bear had borrowed the $200,000 from a bank, received the cash, and paid the seller in full. The statement would show a $200,000 financing inflow and a $250,000 investing outflow. The net effect on cash is the same $50,000, but this time all of the money passed through Bear's hands.",
+          "followups": [
+            "Why does it matter whether the cash passes through Bear?",
+            "What entry records the building purchase?",
+            "What if Bear issued stock instead of the note?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.equipment-with-a-note.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Showing a $100,000 outflow and an $80,000 inflow would put cash on the statement that never existed. Readers would think the company had raised $80,000 it could have spent on anything.\n\nLeaving the $80,000 out entirely, with no disclosure, is just as bad. Equipment rises by $100,000 on the balance sheet while the statement accounts for only $20,000, and a new lender may miss that the company has taken on a debt it must repay for years. The disclosure closes that gap without inventing cash.",
+          "followups": [
+            "Where is the noncash disclosure usually placed?",
+            "Are small noncash purchases disclosed too?",
+            "How would a finance lease for the machine be reported?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-statement-of-cash-flows.equipment-with-a-note.card-plain": 1,
+        "far-statement-of-cash-flows.equipment-with-a-note.card-example": 1,
+        "far-statement-of-cash-flows.equipment-with-a-note.card-matters": 1
+      }
+    },
+    {
+      "question": "far-statement-of-cash-flows.cash-from-customers",
+      "hash": "762e10469497",
+      "answers": [
+        {
+          "id": "far-statement-of-cash-flows.cash-from-customers.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Revenue counts sales when they are earned, whatever the customer has paid. To find the cash, correct for customers who are late and customers who are early.\n\nReceivables grew by $30,000, so that much of this year's sales is still unpaid: take it out. Unearned revenue grew by $10,000, so customers paid that much ahead for work not yet done: put it in. What remains is the money that arrived this year.",
+          "followups": [
+            "What if receivables had gone down?",
+            "What if customers owed nothing at year-end?",
+            "How do these changes appear under the indirect method?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.cash-from-customers.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start with revenue:** $500,000, the sales earned this year.\n2. **Take out sales not yet collected.** Receivables rose by $30,000: $500,000 - $30,000 = $470,000.\n3. **Add cash collected ahead of the sale.** Unearned revenue rose by $10,000: $470,000 + $10,000 = **$480,000**.\n\nThe trap is to give both increases the same sign because both went up. Accounts receivable is an asset, so its increase means cash is still out with customers. Unearned revenue is a liability, so its increase means cash came in early.",
+          "followups": [
+            "What would the answer be if unearned revenue fell $10,000?",
+            "Which line of the direct method does this fill?",
+            "How would I work backward from cash to revenue?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.cash-from-customers.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The income statement says $500,000, but only $480,000 reached the bank. A manager who plans payroll and purchases around revenue would budget $20,000 that is not there.\n\nThe gap is worth watching from year to year. When sales grow and collections lag further behind each time, customers may be struggling to pay, or the company may be recording sales too eagerly. An investor who sees only revenue misses the early warning. One who compares it with cash from customers can start asking questions.",
+          "followups": [
+            "Why do few companies report this line?",
+            "Does growing unearned revenue signal strong demand?",
+            "What does it mean if collections exceed revenue?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-statement-of-cash-flows.cash-from-customers.card-plain": 1,
+        "far-statement-of-cash-flows.cash-from-customers.card-steps": 1,
+        "far-statement-of-cash-flows.cash-from-customers.card-matters": 1
+      }
+    },
+    {
+      "question": "far-statement-of-cash-flows.cash-to-suppliers",
+      "hash": "dc44f7bd6760",
+      "answers": [
+        {
+          "id": "far-statement-of-cash-flows.cash-to-suppliers.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Cost of goods sold is the cost of what left the shelves, which can differ from what the company bought and from what it paid.\n\nInventory fell by $20,000, so some of the goods sold came from last year's stock, and the company bought less than it sold. Payables fell by $15,000, so it paid for this year's purchases and also caught up on $15,000 of older bills. The first lowers the cash paid, and the second raises it.",
+          "followups": [
+            "What if both inventory and payables had increased?",
+            "Is freight on purchases included?",
+            "What if payables include amounts for equipment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.cash-to-suppliers.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Turn cost of goods sold into purchases.** Inventory fell by $20,000, so that much of what was sold did not have to be bought this year: $300,000 - $20,000 = $280,000.\n2. **Turn purchases into payments.** Payables fell by $15,000, so the company paid for all of those purchases and $15,000 of earlier ones: $280,000 + $15,000 = **$295,000**.\n\nThe usual slip is to subtract both decreases, which gives $265,000. The two accounts pull in opposite directions: inventory is an asset, and accounts payable is a liability. Going through purchases first keeps the signs straight.",
+          "followups": [
+            "What would the answer be if inventory rose $20,000?",
+            "How do these two changes look under the indirect method?",
+            "Where do payments to employees go?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.cash-to-suppliers.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The $300,000 of cost and the $295,000 of cash look close, but only because two larger movements nearly cancel out. The company saved $20,000 by letting its shelves run down and spent $15,000 catching up on bills. Neither can go on forever: the shelves must be refilled.\n\nA sign error hides this. Subtracting the drop in payables gives $265,000, which understates cash paid by $30,000 and overstates operating cash by the same amount. A bank would think the company had more room to repay a loan than it does.",
+          "followups": [
+            "Can a company raise operating cash by paying suppliers late?",
+            "How does a LIFO or FIFO choice affect cash paid?",
+            "Which line of the direct method does this fill?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-statement-of-cash-flows.cash-to-suppliers.card-plain": 1,
+        "far-statement-of-cash-flows.cash-to-suppliers.card-steps": 1,
+        "far-statement-of-cash-flows.cash-to-suppliers.card-matters": 1
+      }
+    },
+    {
+      "question": "far-statement-of-cash-flows.direct-method-reconciliation",
+      "hash": "a3fd0dd7d584",
+      "answers": [
+        {
+          "id": "far-statement-of-cash-flows.direct-method-reconciliation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The direct method reads like a bank statement: so much came in from customers, so much went out to suppliers and employees. It is easy to follow, but it never mentions net income, so a reader cannot see why profit and cash differ.\n\nThe extra schedule fills that gap. It starts with net income and explains, item by item, how it turns into the same cash total. In effect, a company that picks the direct method prepares the indirect method too.",
+          "followups": [
+            "Why do most companies choose the indirect method?",
+            "Do the investing and financing sections change?",
+            "Must indirect method users show a direct schedule?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.direct-method-reconciliation.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. uses the direct method. It received $400,000 from customers and paid $310,000 to suppliers and employees, $15,000 of interest, and $20,000 of income taxes:\n\n$400,000 - $310,000 - $15,000 - $20,000 = **$55,000**\n\nIt must also show a schedule that reaches the same number from net income:\n\n| | Amount |\n|---|---:|\n| Net income | $50,000 |\n| Depreciation | 18,000 |\n| Increase in accounts receivable | (13,000) |\n| Net cash from operating activities | $55,000 |",
+          "followups": [
+            "What if the two totals did not agree?",
+            "What was Cub's revenue for the year?",
+            "Does Cub need to disclose interest paid separately?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.direct-method-reconciliation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A list of receipts and payments shows that cash came in but not whether profit is turning into cash. Suppose a company reports net income of $300,000 and operating cash of $120,000. Only the reconciliation reveals why: perhaps receivables grew by $180,000 because customers have stopped paying. An investor who had the direct figures alone would have to guess.\n\nThe schedule also acts as a proof. Both routes must reach the same total, so an error in one of the direct method's lines tends to show up as a difference.",
+          "followups": [
+            "Do the two methods ever give different totals?",
+            "Which lines does the direct method report?",
+            "Where in the statements does the reconciliation go?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-statement-of-cash-flows.direct-method-reconciliation.card-plain": 1,
+        "far-statement-of-cash-flows.direct-method-reconciliation.card-example": 1,
+        "far-statement-of-cash-flows.direct-method-reconciliation.card-matters": 1
+      }
+    },
+    {
+      "question": "far-statement-of-cash-flows.cash-for-operating-expenses",
+      "hash": "edab766d66e8",
+      "answers": [
+        {
+          "id": "far-statement-of-cash-flows.cash-for-operating-expenses.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The $120,000 of expense is not the same as money paid. First, $20,000 of it is depreciation, which is a slice of equipment bought earlier, so no one was paid this year.\n\nThen look at timing. Prepaids rose by $5,000, so the company paid ahead for something it has not used yet, such as next year's insurance. Accrued liabilities rose by $3,000, so it used something, such as employees' work, that it has not paid for yet. Paying ahead adds to the cash out, and paying later reduces it.",
+          "followups": [
+            "Would bad debt expense be removed as well?",
+            "What if accrued liabilities had decreased?",
+            "Is rent paid in advance part of prepaids?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.cash-for-operating-expenses.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Remove the expense that used no cash:** $120,000 - $20,000 of depreciation = $100,000.\n2. **Add what was paid ahead.** Prepaids rose by $5,000, cash spent on future expenses: $100,000 + $5,000 = $105,000.\n3. **Subtract what is still owed.** Accrued liabilities rose by $3,000, expenses not yet paid: $105,000 - $3,000 = **$102,000**.\n\nSkipping step 1 gives $122,000. Depreciation is often buried inside operating expenses, so look for it before touching the balance sheet changes.",
+          "followups": [
+            "What would change if prepaids had fallen $5,000?",
+            "Which other expenses use no cash?",
+            "How do these items appear under the indirect method?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.cash-for-operating-expenses.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Forget the depreciation, and cash paid is overstated by $20,000. Operating cash under the direct method then comes out $20,000 too low and no longer matches the reconciliation from net income, so the company looks less able to pay its debts than it is.\n\nThe distinction helps inside the company as well. An owner who budgets next year's cash from the $120,000 on the income statement sets aside $18,000 more than was paid this year. One who ignores the $3,000 of accruals forgets a bill that is due soon.",
+          "followups": [
+            "Where does interest paid appear under the direct method?",
+            "Are salaries shown on their own line?",
+            "Can cash paid exceed the expense?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-statement-of-cash-flows.cash-for-operating-expenses.card-plain": 1,
+        "far-statement-of-cash-flows.cash-for-operating-expenses.card-steps": 1,
+        "far-statement-of-cash-flows.cash-for-operating-expenses.card-matters": 1
+      }
+    },
+    {
+      "question": "far-statement-of-cash-flows.net-investing-cash-flow",
+      "hash": "fb438c22e39a",
+      "answers": [
+        {
+          "id": "far-statement-of-cash-flows.net-investing-cash-flow.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Three of these events moved cash. The company paid for equipment, lent money to a supplier, and received the price of a building it sold. Add them up, with the money out as negatives.\n\nTwo numbers are there to distract. The $40,000 gain is only a measure of how well the sale went; the buyer paid $190,000, and that is the cash. And the land was paid for with shares, so no money changed hands at all.",
+          "followups": [
+            "Where does the $40,000 gain get adjusted?",
+            "Why is a loan to a supplier investing?",
+            "How is the land purchase disclosed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.net-investing-cash-flow.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start with the inflow.** The building brought in its full price: $190,000.\n2. **Subtract the equipment:** $190,000 - $250,000 = -$60,000.\n3. **Subtract the loan.** Lending money is investing: -$60,000 - $30,000 = **-$90,000**, a net outflow.\n4. **Leave out the land.** Stock paid for it, so the $60,000 is only disclosed as a noncash activity.\n\nTwo slips are common. Using the $40,000 gain in place of the proceeds gives an outflow of $240,000. Counting the land as a purchase gives $150,000.",
+          "followups": [
+            "What was the building's carrying amount?",
+            "What if the supplier repaid part of the loan?",
+            "Are these three amounts shown separately on the statement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.net-investing-cash-flow.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Using the gain instead of the proceeds would overstate the net outflow by $150,000. Readers would think the company had poured far more of its own cash into new assets than it did, and the statement would miss the bank balance by the same $150,000.\n\nThe net figure also needs its parts. An outflow of $90,000 sounds modest, yet the company spent $250,000 on equipment and paid for most of it by selling a building. That is why each line is shown gross. An investor wants to know whether growth is being funded by selling things the company cannot sell twice.",
+          "followups": [
+            "When is net reporting allowed?",
+            "Is a net investing outflow a bad sign?",
+            "What would selling a bond investment do here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-statement-of-cash-flows.net-investing-cash-flow.card-plain": 1,
+        "far-statement-of-cash-flows.net-investing-cash-flow.card-steps": 1,
+        "far-statement-of-cash-flows.net-investing-cash-flow.card-matters": 1
+      }
+    },
+    {
+      "question": "far-statement-of-cash-flows.net-financing-cash-flow",
+      "hash": "f3da6e0e72b5",
+      "answers": [
+        {
+          "id": "far-statement-of-cash-flows.net-financing-cash-flow.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Collect everything that passed between the company and the people who fund it. Owners put in $100,000 for new shares. Going the other way, lenders got $150,000 of their money back, shareholders got $80,000 of dividends, and the company spent $20,000 buying back its own shares.\n\nInterest is the odd one out. It goes to the bondholders, but U.S. GAAP counts it as a cost of running the business, so it belongs in operating.",
+          "followups": [
+            "What if some dividends were declared but not paid?",
+            "What does a net financing outflow say about a company?",
+            "Would a penalty for early retirement be included?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.net-financing-cash-flow.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start with the inflow.** Issuing stock brought in $100,000.\n2. **Subtract the bond principal:** $100,000 - $150,000 = -$50,000.\n3. **Subtract the dividends:** -$50,000 - $80,000 = -$130,000.\n4. **Subtract the treasury stock:** -$130,000 - $20,000 = **-$150,000**, a net outflow.\n5. **Leave out the interest.** The $30,000 is an operating outflow.\n\nIncluding the interest, because it was paid on the same bonds, gives an outflow of $180,000. Principal and interest go to the same people, but in two different sections.",
+          "followups": [
+            "What if the bonds had been converted into stock instead?",
+            "Where is the $30,000 disclosed?",
+            "What if the company later resells the treasury stock?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.net-financing-cash-flow.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Counting the interest here would overstate the financing outflow by $30,000 and overstate operating cash by the same amount. The business would look better at producing cash than it is, precisely because its cost of debt had been moved out of sight.\n\nThe correct $150,000 says something useful too. This company returned far more to lenders and owners than it raised, so the cash had to come from its operations, from selling assets, or from savings. A shareholder counting on next year's dividend would want to know which.",
+          "followups": [
+            "How do I check whether operations covered the outflow?",
+            "Where would a finance lease payment go?",
+            "Can short-term borrowings be shown net?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-statement-of-cash-flows.net-financing-cash-flow.card-plain": 1,
+        "far-statement-of-cash-flows.net-financing-cash-flow.card-steps": 1,
+        "far-statement-of-cash-flows.net-financing-cash-flow.card-matters": 1
+      }
+    },
+    {
+      "question": "far-statement-of-cash-flows.ending-cash-with-restricted",
+      "hash": "9429d22222fb",
+      "answers": [
+        {
+          "id": "far-statement-of-cash-flows.ending-cash-with-restricted.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Imagine all of the company's cash in one pot, including the $10,000 it can use only for a set purpose. The pot held $100,000 at the start of the year. Running the business put $300,000 in, buying long-term assets took $60,000 out, and dealings with lenders and owners took out $130,000.\n\nWhat is left is $210,000. Restricted money is still money, so it counts at both ends, and nobody has to report shifts between the restricted and unrestricted parts.",
+          "followups": [
+            "How much of the $210,000 is restricted?",
+            "What if restricted cash rose during the year?",
+            "Where is the total reconciled to the balance sheet?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.ending-cash-with-restricted.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Build the beginning total.** Include the restricted part: $90,000 + $10,000 = $100,000.\n2. **Find the change for the year:** $300,000 - $60,000 - $130,000 = $110,000 increase.\n3. **Add the change to the beginning total:** $100,000 + $110,000 = **$210,000**.\n\nThe usual slip is to start from $90,000, which gives $200,000. The statement explains cash, cash equivalents, and restricted cash together, so the starting point has to include all of them. These facts do not say how the $210,000 is split at year-end; the balance sheet lines would show that.",
+          "followups": [
+            "Would cash equivalents be added in step 1 too?",
+            "What if $5,000 moved into the restricted account?",
+            "What if the net change were negative?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.ending-cash-with-restricted.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Leave restricted cash out of one end, and the statement will not tie to the balance sheet. A preparer forcing it to fit might invent a $10,000 flow in some section, and readers would see cash moving that never moved.\n\nReaders have their own trap. The ending total of $210,000 may be higher than the \"cash\" line on the balance sheet, because some of it can be used only for a purpose such as repaying a particular loan. A supplier deciding on credit should read the reconciliation, which separates what is free to spend from what is not.",
+          "followups": [
+            "What are typical reasons for restricting cash?",
+            "What must be disclosed about the restrictions?",
+            "Are money market funds in the total?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-statement-of-cash-flows.ending-cash-with-restricted.card-plain": 1,
+        "far-statement-of-cash-flows.ending-cash-with-restricted.card-steps": 1,
+        "far-statement-of-cash-flows.ending-cash-with-restricted.card-matters": 1
+      }
+    },
+    {
+      "question": "far-statement-of-cash-flows.supplemental-cash-paid",
+      "hash": "56beb2f33190",
+      "answers": [
+        {
+          "id": "far-statement-of-cash-flows.supplemental-cash-paid.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Under the indirect method, the operating section starts from net income, and interest and taxes have already been subtracted to get there. The actual payments are buried inside that first number, so no line shows them.\n\nBoth are payments that readers care about, so the company states them separately. Interest that became part of a new building's cost is left out of the interest figure, because that cash is already reported as money spent on the building.",
+          "followups": [
+            "How do I compute cash paid for interest?",
+            "Does the direct method need this disclosure too?",
+            "How are income taxes paid broken down in the notes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.supplemental-cash-paid.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. uses the indirect method. In Year 1 it pays $50,000 of interest, of which $12,000 is capitalized into a plant it is building. It also pays $30,000 of income taxes.\n\nIts supplemental disclosures are:\n\n- Cash paid for interest, net of amounts capitalized: $50,000 - $12,000 = **$38,000**\n- Cash paid for income taxes: **$30,000**\n\nThe $12,000 is not lost. It is part of the investing outflow for building the plant.",
+          "followups": [
+            "What was Kodiak's interest expense likely to be?",
+            "What if $4,000 of interest was still owed at year-end?",
+            "Why is interest capitalized during construction?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.supplemental-cash-paid.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A bank wants to know whether a borrower brings in enough cash to cover its interest. Interest expense does not answer that, since it can include amounts not yet paid or never paid as interest. The same goes for taxes: a company can report a large tax expense and send the government very little this year.\n\nIncluding the capitalized interest would count it twice, once here and once in the cost of the asset. Leaving the disclosure out would force readers to guess at two payments that a business cannot put off for long.",
+          "followups": [
+            "How can tax expense and taxes paid differ so much?",
+            "Where are these disclosures placed?",
+            "What else must be disclosed about cash flows?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-statement-of-cash-flows.supplemental-cash-paid.card-plain": 1,
+        "far-statement-of-cash-flows.supplemental-cash-paid.card-example": 1,
+        "far-statement-of-cash-flows.supplemental-cash-paid.card-matters": 1
+      }
+    },
+    {
+      "question": "far-statement-of-cash-flows.interest-paid-computation",
+      "hash": "69980675661d",
+      "answers": [
+        {
+          "id": "far-statement-of-cash-flows.interest-paid-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Interest expense is the full cost of borrowing for the year. Two pieces of it were not paid in cash this year.\n\nThe bonds were sold for less than face value, and part of that discount is charged to expense each year; the lenders collect it when the bonds mature, not now. That is $4,000. And the company owed $3,000 more interest at year-end than it had a year before, so that part is still waiting to be paid. Take both out, and $53,000 is what lenders received.",
+          "followups": [
+            "What if the bonds had been issued at a premium?",
+            "When does the company pay the discount?",
+            "What if interest payable had gone down?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.interest-paid-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start with interest expense:** $60,000.\n2. **Take out the part that used no cash.** Discount amortization raises expense but is not paid: $60,000 - $4,000 = $56,000. That is the interest the bonds' stated rate called for.\n3. **Take out the part not yet paid.** Interest payable rose by $3,000: $56,000 - $3,000 = **$53,000**.\n\nCandidates often add the discount amortization, as the indirect method does. There, you are correcting net income, which the amortization lowered. Here, you are correcting an expense, which it raised.",
+          "followups": [
+            "How would $4,000 of premium amortization change this?",
+            "What entry records the interest expense?",
+            "Would capitalized interest change the answer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.interest-paid-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Disclosing the $60,000 of expense as interest paid would overstate the cash going to lenders by $7,000. A bank checking whether operations cover the interest would judge the company more harshly than it should this year.\n\nYet the $4,000 has not gone away. It is building up in the carrying amount of the bonds and will be paid at maturity as part of the face value. A company with deeply discounted bonds pays little interest along the way and then a much larger sum at the end, and a reader who watches only interest paid will not see it coming.",
+          "followups": [
+            "How does the carrying amount of a discount bond change?",
+            "Where is interest payable reported?",
+            "Which section holds the repayment at maturity?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-statement-of-cash-flows.interest-paid-computation.card-plain": 1,
+        "far-statement-of-cash-flows.interest-paid-computation.card-steps": 1,
+        "far-statement-of-cash-flows.interest-paid-computation.card-matters": 1
+      }
+    },
+    {
+      "question": "far-statement-of-cash-flows.noncash-activities",
+      "hash": "529465f1d7eb",
+      "answers": [
+        {
+          "id": "far-statement-of-cash-flows.noncash-activities.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Some big deals are done without money. A company might trade its shares for land, or let bondholders swap their bonds for stock. The statement of cash flows reports cash, and no cash moved, so these deals stay off it.\n\nThey still change what the company owns and owes, sometimes a great deal. Readers would be missing something important, so significant ones are described beside the statement or in the notes. They are left out of the totals but not left out of the story.",
+          "followups": [
+            "What if a deal is partly cash and partly stock?",
+            "How is a finance lease reported when it starts?",
+            "Is depreciation a noncash activity too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.noncash-activities.card-example.v1",
+          "preset": "card-example",
+          "text": "Holders of $300,000 of Polar Inc.'s bonds convert them into Polar common stock. Polar's debt falls and its equity rises, but no cash moves. The financing section shows nothing, and Polar discloses the $300,000 conversion.\n\nCompare a deal with the same result. Polar sells $300,000 of new stock for cash and uses the money to pay off the bonds. Now the financing section shows a **$300,000 inflow** and a **$300,000 outflow**. Polar ends up in much the same place, but this time cash moved both ways.",
+          "followups": [
+            "What if some bondholders received cash instead?",
+            "Where does the conversion appear on the balance sheet?",
+            "How would Polar report land bought with stock?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.noncash-activities.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without the disclosure, the statements seem not to fit together. Debt drops by $300,000 on the balance sheet, yet the cash flow statement shows no repayment. A reader might suspect an error, or assume the company paid the debt off with its own cash and overrate its strength.\n\nAsset purchases can mislead more. A company that acquires $2 million of equipment through finance leases shows almost no investing outflow, so an investor may conclude that it is not spending on growth and overlook years of payments ahead. The schedule brings both facts back into view.",
+          "followups": [
+            "How are the later finance lease payments classified?",
+            "Must small noncash deals be disclosed?",
+            "Can the disclosure go on the face of the statement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-statement-of-cash-flows.noncash-activities.card-plain": 1,
+        "far-statement-of-cash-flows.noncash-activities.card-example": 1,
+        "far-statement-of-cash-flows.noncash-activities.card-matters": 1
+      }
+    },
+    {
+      "question": "far-statement-of-cash-flows.income-taxes-paid-computation",
+      "hash": "1e97f747ea9b",
+      "answers": [
+        {
+          "id": "far-statement-of-cash-flows.income-taxes-paid-computation.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Tax expense and tax paid differ for two reasons here. First, the company owed the government $6,000 less at year-end than a year earlier, so it paid all of this year's bill and $6,000 of an older one.\n\nSecond, $10,000 of the expense is deferred. The company recorded it this year because of this year's income, but the tax return pushes it into the future, so no check has been written. The first raises the cash paid, and the second lowers it.",
+          "followups": [
+            "What creates a deferred tax liability?",
+            "What if a deferred tax asset had increased?",
+            "How do prepaid income taxes fit in?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.income-taxes-paid-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start with income tax expense:** $80,000.\n2. **Take out the deferred part.** The deferred tax liability rose by $10,000, expense that used no cash: $80,000 - $10,000 = $70,000. This is the current expense, the tax owed on this year's return.\n3. **Adjust for what is still owed.** Taxes payable fell by $6,000, so the company paid this year's $70,000 and $6,000 more: $70,000 + $6,000 = **$76,000**.\n\nSubtracting the $6,000 in step 3 gives $64,000, a common wrong answer. A payable that falls means more cash went out, not less.",
+          "followups": [
+            "What would change if taxes payable had risen $6,000?",
+            "Where is this amount disclosed?",
+            "How do these changes appear in the operating section?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-statement-of-cash-flows.income-taxes-paid-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Here expense and cash are only $4,000 apart, but for companies with heavy tax depreciation the gap can run to many millions. Tax expense shows what the year's income will cost in the end. Taxes paid shows what the government collected so far. An investor who takes one for the other misjudges either profit or cash.\n\nThe $10,000 is also postponed, not forgiven. A reader who sees only the lower payment may think the company has found a permanent saving, when the deferred tax liability says the bill is still coming.",
+          "followups": [
+            "When does a deferred tax liability get paid?",
+            "Why must taxes paid be disclosed separately?",
+            "Which section includes income taxes paid?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-statement-of-cash-flows.income-taxes-paid-computation.card-plain": 1,
+        "far-statement-of-cash-flows.income-taxes-paid-computation.card-steps": 1,
+        "far-statement-of-cash-flows.income-taxes-paid-computation.card-matters": 1
+      }
+    }
+  ]
+}

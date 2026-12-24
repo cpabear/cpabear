@@ -33,6 +33,7 @@ The income statement and the statement of comprehensive income may be combined i
 ## advance-receipt-across-statements
 title: Advance receipt across statements
 section: the-financial-statements-work-together
+calculation: no
 
 Panda collects \$30,000 in advance for 10 months of service.
 

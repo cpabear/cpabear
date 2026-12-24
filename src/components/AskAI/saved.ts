@@ -1,9 +1,12 @@
+import { cardChapter } from "../Flashcards/address";
+
 // Saved answers: answers to the suggested questions (presets.ts), written
 // ahead of time by scripts/write-ask-ai-answers.ts and kept in the
-// repository, one file per practice question, under ask-ai-answers/. The
-// build serves the ones that still match their question; the panel plays a
-// saved answer back as if it were streaming, with no call to the API, and
-// the API adds it to the chat only when the reader asks something after it.
+// repository under ask-ai-answers/, one file per practice question, and one
+// per chapter for its flashcards. The build serves the ones that still match
+// their question; the panel plays a saved answer back as if it were
+// streaming, with no call to the API, and the API adds it to the chat only
+// when the reader asks something after it.
 // The panel (store.ts), the chat API (worker/), the build
 // (plugins/ask-ai-context.ts), and the script all import this file, so keep
 // it free of browser and Worker APIs.
@@ -11,6 +14,10 @@
 /** The repository folder, with a folder per exam section:
  *  ask-ai-answers/far/MCQ-FAR-00012.json. */
 export const SAVED_SOURCE_DIR = "ask-ai-answers";
+
+/** The folder in it for the flashcards' answers, with a file per chapter:
+ *  ask-ai-answers/flashcards/far-inventory.json. */
+export const SAVED_CARDS_DIR = "flashcards";
 
 export type SavedAnswer = {
   /** The answer's ID (savedId), which its ratings are recorded under. */
@@ -30,8 +37,11 @@ export type SavedAnswer = {
   marks?: ChoiceMarks;
 };
 
-/** A question's file in the repository. */
+/** A question's file in the repository, or a flashcard's part of its
+ *  chapter's file. */
 export type SavedAnswersSource = {
+  /** The question's ID, or the flashcard's key
+   *  (src/components/Flashcards/address.ts). */
   question: string;
   /** The question's hash in refs.json when its answers were written. Once
    *  the question changes, the build stops serving them until they are
@@ -46,8 +56,16 @@ export type SavedAnswersSource = {
   versions: Record<string, number>;
 };
 
+/** A chapter's file of flashcard answers in the repository. */
+export type SavedCardAnswersSource = { chapter: string; cards: SavedAnswersSource[] };
+
 /** What the build serves for a question: its current answers. */
 export type SavedAnswers = { question: string; answers: SavedAnswer[] };
+
+/** What the build serves for a chapter's flashcards: each card's answers, by
+ *  its key. Every chapter with cards has a file, which leaves out the cards
+ *  without answers. */
+export type SavedCardAnswers = Record<string, SavedAnswers>;
 
 /** A saved answer the panel showed, which the next request to the chat API
  *  names so the API can add it to the chat. */
@@ -57,13 +75,27 @@ export type SavedTurn = {
   picked: number | null;
 };
 
-/** Where the build serves a question's saved answers. */
-export function savedAnswersPath(questionId: string): string {
-  return `/ask-ai-context/answers/${questionId.toLowerCase()}.json`;
+/** Where the build serves a question's saved answers, under ask-ai-context/:
+ *  a file of its own (SavedAnswers), or for a flashcard its chapter's
+ *  (SavedCardAnswers), since a reader goes through a chapter's cards. */
+export function savedAnswersFile(questionId: string): string {
+  const chapter = cardChapter(questionId);
+  return chapter ? `card-answers/${chapter}.json` : `answers/${questionId.toLowerCase()}.json`;
+}
+
+/** A question's answers in its file. */
+export function savedAnswersIn(
+  file: SavedAnswers | SavedCardAnswers | null,
+  questionId: string,
+): SavedAnswers | null {
+  if (!file) return null;
+  if (!cardChapter(questionId)) return file as SavedAnswers;
+  return Object.hasOwn(file, questionId) ? (file as SavedCardAnswers)[questionId] : null;
 }
 
 /** The question and preset an answer is for:
- *  MCQ-FAR-00012.mcq-explain-choices. */
+ *  MCQ-FAR-00012.mcq-explain-choices, or for a flashcard
+ *  far-inventory.lifo-liquidation.card-plain. */
 export function savedKey(questionId: string, presetId: string): string {
   return `${questionId}.${presetId}`;
 }
@@ -77,7 +109,7 @@ export function savedId(key: string, version: number): string {
 }
 
 const SAVED_ID =
-  /^((?:MCQ|PRB)-(?:FAR|AUD|REG|BAR|ISC|TCP)-\d{5})\.([a-z][a-z0-9-]{0,60})\.v(\d{1,4})$/;
+  /^((?:MCQ|PRB)-(?:FAR|AUD|REG|BAR|ISC|TCP)-\d{5}|[a-z0-9-]+\.[a-z0-9-]+)\.([a-z][a-z0-9-]{0,60})\.v(\d{1,4})$/;
 
 export function parseSavedId(id: string): {
   question: string;
@@ -85,7 +117,7 @@ export function parseSavedId(id: string): {
   version: number;
 } | null {
   const match = SAVED_ID.exec(id);
-  if (!match) return null;
+  if (!match || (match[1].includes(".") && !cardChapter(match[1]))) return null;
   return { question: match[1], preset: match[2], version: Number(match[3]) };
 }
 

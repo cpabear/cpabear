@@ -1,0 +1,992 @@
+{
+  "chapter": "far-commitments-and-warranties",
+  "cards": [
+    {
+      "question": "far-commitments-and-warranties.commitment-vs-liability",
+      "hash": "2095255fdf86",
+      "answers": [
+        {
+          "id": "far-commitments-and-warranties.commitment-vs-liability.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A signed contract is two promises: they will deliver, and you will pay. Until one side does its part, neither owes the other anything yet. Booking a hotel room for next month works much the same way. You have a plan you intend to keep, not a bill you have run up.\n\nSo the books stay as they are, and readers learn about a large promise from a note. If the company has already paid a deposit, that money is recorded. So is a loss, once the company is locked into paying more than the goods are worth.",
+          "followups": [
+            "When does the commitment turn into a liability?",
+            "Which commitments must be disclosed?",
+            "What amount goes in the note after a deposit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-commitments-and-warranties.commitment-vs-liability.card-example.v1",
+          "preset": "card-example",
+          "text": "In December, Bear Co. signs a noncancelable contract to buy $80,000 of materials, for delivery in February. It has paid nothing, and the market price has not moved.\n\nAt December 31, Bear records nothing. If the amount is material, the note describes the $80,000 commitment. When the materials arrive in February, Bear records the inventory and the payable.\n\nNow suppose the market value of the materials had dropped to $72,000 by December 31, with no sales contract to protect Bear. It would record an **$8,000 loss** and a liability right away.",
+          "followups": [
+            "What if Bear had paid a $10,000 deposit?",
+            "What if the market value had risen to $90,000?",
+            "What would the entry be in February after the loss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-commitments-and-warranties.commitment-vs-liability.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If every signed contract were recorded, balance sheets would fill up with goods nobody has received and debts nobody owes yet. A company that ordered $5 million of equipment would show $5 million of extra debt, and a lender might refuse it credit for that reason alone.\n\nSaying nothing would be just as misleading. The $5 million will have to be paid, and an investor who sees only the balance sheet would think that cash was free for something else. The note tells readers what is coming without pretending it has already happened.",
+          "followups": [
+            "How do I spot a commitment in board minutes?",
+            "Is a signed lease a commitment too?",
+            "Are commitments the same as contingencies?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-commitments-and-warranties.commitment-vs-liability.card-plain": 1,
+        "far-commitments-and-warranties.commitment-vs-liability.card-example": 1,
+        "far-commitments-and-warranties.commitment-vs-liability.card-matters": 1
+      }
+    },
+    {
+      "question": "far-commitments-and-warranties.capital-commitment",
+      "hash": "27a57699dbeb",
+      "answers": [
+        {
+          "id": "far-commitments-and-warranties.capital-commitment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company has agreed to buy a $1,500,000 machine that it will not have until next year. So far, only one thing has happened: it handed over $300,000. That goes on the books as an asset, because it counts toward a machine the company has yet to receive.\n\nThe other $1,200,000 is a promise that depends on the seller delivering. It is not a debt yet, but it is a large amount of cash that will leave next year, so readers are told about it in a note.",
+          "followups": [
+            "What happens when the equipment is delivered?",
+            "What if the contract was signed after year-end?",
+            "Would a small equipment order need a note?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-commitments-and-warranties.capital-commitment.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Record what has happened.** The deposit is $300,000 of cash paid for something still to come, so it is an asset.\n2. **Find what remains:** $1,500,000 - $300,000 = **$1,200,000**.\n3. **Decide where it goes.** Nothing has been delivered, so the $1,200,000 is not a liability. It is disclosed as a commitment to acquire equipment.\n\nOne slip is to disclose the full $1,500,000. The balance sheet already shows that $300,000 was paid, so readers would count it twice. Another is to record a $1,200,000 payable, which would put a machine and a debt on the books before either exists.",
+          "followups": [
+            "What entry records the deposit?",
+            "What entry is made on delivery next year?",
+            "What if another $200,000 were paid before year-end?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-commitments-and-warranties.capital-commitment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A bank deciding whether to lend for next year needs to know that $1,200,000 is already spoken for. Without the note, it would see $300,000 of deposits and no hint of the much larger payment behind them.\n\nRecording the balance as a liability causes the opposite trouble. Debt would be $1,200,000 too high at year-end, which could make the company appear to break a loan agreement over money it does not owe yet. And a note that gave the original $1,500,000 would overstate the cash still needed by $300,000.",
+          "followups": [
+            "Which other contracts call for this kind of note?",
+            "Can a commitment ever require a loss?",
+            "Where would an auditor find such contracts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-commitments-and-warranties.capital-commitment.card-plain": 1,
+        "far-commitments-and-warranties.capital-commitment.card-steps": 1,
+        "far-commitments-and-warranties.capital-commitment.card-matters": 1
+      }
+    },
+    {
+      "question": "far-commitments-and-warranties.unconditional-purchase-obligation-features",
+      "hash": "5007f93bad74",
+      "answers": [
+        {
+          "id": "far-commitments-and-warranties.unconditional-purchase-obligation-features.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Suppose a supplier will build a new plant only if a customer promises to pay for a set amount each year, needed or not. The supplier's bank lends against that promise. The customer has not borrowed anything, yet it is nearly as tied down as if it had.\n\nThe three features pick out promises like that: ones the customer cannot easily escape, that helped pay for the facility, and that will run for more than another year. An ordinary order for next month's supplies has none of the same weight.",
+          "followups": [
+            "What does the note have to say?",
+            "What is a take-or-pay contract?",
+            "Does a penalty for canceling count as noncancelable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-commitments-and-warranties.unconditional-purchase-obligation-features.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries signs two contracts.\n\n**Resin, five years, take-or-pay.** Panda cannot cancel, and the supplier used the contract to get a loan for the plant that will make the resin. More than one year remains. All three features are present, so Panda **discloses** the obligation.\n\n**Cleaning, two years.** Panda can cancel with 30 days' notice, and the contract financed nothing. It fails the first two tests, so this rule does not call for disclosure.\n\nIf the resin contract had only ten months left, it would fail the third test.",
+          "followups": [
+            "What amounts would Panda disclose for the resin?",
+            "What if Panda could cancel by paying a huge penalty?",
+            "When would Panda record a loss on the resin?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-commitments-and-warranties.unconditional-purchase-obligation-features.card-matters.v1",
+          "preset": "card-matters",
+          "text": "These contracts behave much like debt that never reaches the balance sheet. If sales collapse, the customer must keep paying for goods it does not want, year after year, just as it would keep paying a loan.\n\nA lender who looked only at recorded liabilities would believe the company had far more room to borrow than it does. Suppose $2 million a year is locked in for the next five years. Leaving that out of the notes would hide $10 million of payments that come due whatever happens to the business.",
+          "followups": [
+            "Why isn't the obligation recorded as a liability?",
+            "How many future years does the note break out?",
+            "How would someone find these clauses in a contract?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-commitments-and-warranties.unconditional-purchase-obligation-features.card-plain": 1,
+        "far-commitments-and-warranties.unconditional-purchase-obligation-features.card-example": 1,
+        "far-commitments-and-warranties.unconditional-purchase-obligation-features.card-matters": 1
+      }
+    },
+    {
+      "question": "far-commitments-and-warranties.purchase-obligation-amounts",
+      "hash": "0576432de60d",
+      "answers": [
+        {
+          "id": "far-commitments-and-warranties.purchase-obligation-amounts.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company has promised to pay for at least 10,000 units every year, whether or not it takes them. At $30 each, that is $300,000 a year.\n\nThe note looks ahead from the end of Year 1. That year is over, so what remains is three more years of $300,000. Giving it year by year lets readers see when the cash is due as well as how much there is. What the company bought in Year 1 is reported too, but separately, as history.",
+          "followups": [
+            "What if the contract ran for eight more years?",
+            "What if the price per unit could change?",
+            "Is any of this recorded as a liability?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-commitments-and-warranties.purchase-obligation-amounts.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find one year's minimum:** 10,000 units × $30 = $300,000.\n2. **Count the years left.** Year 1 is complete, so Years 2, 3, and 4 remain: three years.\n3. **Find the total still to come:** 3 × $300,000 = **$900,000**.\n4. **Lay it out for the note:** $300,000 for each of Years 2, 3, and 4, and $900,000 in total.\n\nCounting all four years gives $1,200,000, which is too much. The amount bought in Year 1 is a separate figure in the note, not part of what is still owed under the contract.",
+          "followups": [
+            "What would the note say at the end of Year 2?",
+            "What if the company bought 12,000 units in Year 1?",
+            "What if the market price fell below $30?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-commitments-and-warranties.purchase-obligation-amounts.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A reader uses this note to plan. If it said $1,200,000, it would overstate the coming payments by a third, and a bank might turn down a loan the company could easily repay. If it gave only a total with no years, nobody could tell whether the $900,000 falls due next year or over a decade.\n\nThe yearly figures can be set beside the cash the business brings in. A company that earns $350,000 of cash a year and must pay $300,000 of it under one contract has little margin for a bad year.",
+          "followups": [
+            "Why report Year 1's purchases at all?",
+            "Which contracts need this kind of note?",
+            "What happens in the final year of the contract?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-commitments-and-warranties.purchase-obligation-amounts.card-plain": 1,
+        "far-commitments-and-warranties.purchase-obligation-amounts.card-steps": 1,
+        "far-commitments-and-warranties.purchase-obligation-amounts.card-matters": 1
+      }
+    },
+    {
+      "question": "far-commitments-and-warranties.partly-protected-purchase-commitment",
+      "hash": "620a1613c44e",
+      "answers": [
+        {
+          "id": "far-commitments-and-warranties.partly-protected-purchase-commitment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company must pay $20 for goods now worth $17. For 2,000 of the units, that does not hurt: customers have already signed firm contracts at prices that cover the $20. Whatever happens in the market, the company gets its money back on those.\n\nThe other 3,000 units have no such buyer lined up. The company is stuck paying $3 too much for each, so it admits a $9,000 loss now, with a liability for the overpayment, instead of waiting for the goods to arrive.",
+          "followups": [
+            "What makes a sales contract firm enough to protect units?",
+            "What cost do the protected units get on delivery?",
+            "What if the price recovers before delivery?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-commitments-and-warranties.partly-protected-purchase-commitment.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Set aside the protected units:** 5,000 - 2,000 = 3,000 units exposed to the price drop.\n2. **Find the loss on each:** $20 - $17 = $3.\n3. **Multiply:** 3,000 × $3 = **$9,000**.\n4. **Record it now,** debiting the loss and crediting the estimated liability, because the price fell in this period.\n\nTaking the loss on all 5,000 units gives $15,000, a common mistake. It ignores the customers who have already agreed to cover the cost of 2,000 of them.",
+          "followups": [
+            "What entry is made when all 5,000 units arrive?",
+            "What if the sales contracts covered 6,000 units?",
+            "What if the sales contracts could be canceled?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-commitments-and-warranties.partly-protected-purchase-commitment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each wrong answer misleads someone. Recording $15,000 overstates the loss by $6,000, so owners see a worse year than they had, and next year's sales under the contracts look better than they should.\n\nRecording nothing is the more tempting error, since no goods have come and no cash has gone. It would leave income $9,000 too high and hide a $9,000 liability the company cannot get out of. A lender would learn of it only months later, as a poor margin on goods bought at an old price.",
+          "followups": [
+            "Where does the loss appear on the income statement?",
+            "Must the rest of the commitment be disclosed?",
+            "How is this like writing down inventory on hand?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-commitments-and-warranties.partly-protected-purchase-commitment.card-plain": 1,
+        "far-commitments-and-warranties.partly-protected-purchase-commitment.card-steps": 1,
+        "far-commitments-and-warranties.partly-protected-purchase-commitment.card-matters": 1
+      }
+    },
+    {
+      "question": "far-commitments-and-warranties.favorable-purchase-commitment",
+      "hash": "b8866c009bc8",
+      "answers": [
+        {
+          "id": "far-commitments-and-warranties.favorable-purchase-commitment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Locking in a price that turns out to be a bargain is good news, but nothing has been earned yet. The goods have not arrived, nobody has bought them, and the market could fall back before either happens.\n\nAccounting is uneven here on purpose. A loss the company cannot escape is recorded as soon as it appears. A gain waits. The benefit shows up later on its own, when the cheaply bought goods are sold and cost of goods sold is lower than a competitor's.",
+          "followups": [
+            "When does the benefit reach the income statement?",
+            "Does the company still disclose the commitment?",
+            "What if the price later falls below the contract price?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-commitments-and-warranties.favorable-purchase-commitment.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. has a noncancelable contract to buy 1,000 units at $50. By year-end, the market price is $58.\n\nKodiak is $8,000 better off than a company buying today, but it records nothing. If the commitment is material, the note describes it.\n\nWhen the units arrive, they go into inventory at 1,000 × $50 = **$50,000**, the price Kodiak pays, not the $58,000 they are worth. If Kodiak sells them for $70 each, its gross profit is $20,000, and the $8,000 advantage is inside it.",
+          "followups": [
+            "What if the market price had dropped to $46?",
+            "What entry is made when the units arrive?",
+            "Would the answer change if Kodiak had a sales contract?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-commitments-and-warranties.favorable-purchase-commitment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose companies could book gains on good contracts. A business with a weak year could sign a long purchase agreement, watch prices tick up in December, and report a profit without buying or selling a single item. If prices fell in January, the profit would vanish.\n\nInvestors would be looking at income that depends on a price on one particular day. Waiting for the sale keeps an unearned $8,000 out of assets and income. The cost is that a real advantage goes unseen, though the note on commitments gives a careful reader a hint of it.",
+          "followups": [
+            "Why are losses treated differently from gains?",
+            "Is this the same idea as a gain contingency?",
+            "What does the note say about a favorable contract?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-commitments-and-warranties.favorable-purchase-commitment.card-plain": 1,
+        "far-commitments-and-warranties.favorable-purchase-commitment.card-example": 1,
+        "far-commitments-and-warranties.favorable-purchase-commitment.card-matters": 1
+      }
+    },
+    {
+      "question": "far-commitments-and-warranties.lease-not-yet-commenced",
+      "hash": "d21a0a7a8c58",
+      "answers": [
+        {
+          "id": "far-commitments-and-warranties.lease-not-yet-commenced.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Signing a lease and getting the keys are different days. In November the company agreed to a deal. Until the landlord or owner hands the asset over in March, it has nothing to use, so there is no asset to record and no lease liability.\n\nEverything is measured on the day it can start using the asset. That includes the interest rate, so the rate from the signing day no longer matters. In between, a note warns readers that a lease is on its way.",
+          "followups": [
+            "What does the lessee record in March?",
+            "Which rate is used if the lessor's implicit rate is known?",
+            "Is the lease classified in March too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-commitments-and-warranties.lease-not-yet-commenced.card-example.v1",
+          "preset": "card-example",
+          "text": "In October, Year 1, Cub Co. signs a three-year store lease with $40,000 due at the start of each year. The landlord finishes the store and hands it over on February 1, Year 2. Cub's borrowing rate is 7% at signing and 8% at handover, and it cannot determine the lease's implicit rate.\n\nAt December 31, Year 1, Cub records nothing and discloses the lease.\n\nOn February 1, Year 2, it uses 8%. The annuity due factor for three payments is 2.783265, so the lease liability, before the first payment, is $40,000 × 2.783265 = **$111,331**.",
+          "followups": [
+            "What would the liability be at 7%?",
+            "What if the store had been ready in December?",
+            "What does Cub's Year 1 note say?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-commitments-and-warranties.lease-not-yet-commenced.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Recording the lease in November would put an asset and a debt on the December balance sheet for something the company cannot use yet. Its debt would look higher just when a bank is reading the year-end statements.\n\nUsing the old 5% rate in March would overstate both the liability and the right-of-use asset, since a lower rate makes future payments look bigger today. Skipping the note has its own cost: a lender would not know that years of rent begin in a few months, even though the contract was signed before year-end.",
+          "followups": [
+            "What else is measured at the commencement date?",
+            "What if the handover slips to April?",
+            "Is a signed lease like other commitments?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-commitments-and-warranties.lease-not-yet-commenced.card-plain": 1,
+        "far-commitments-and-warranties.lease-not-yet-commenced.card-example": 1,
+        "far-commitments-and-warranties.lease-not-yet-commenced.card-matters": 1
+      }
+    },
+    {
+      "question": "far-commitments-and-warranties.delivery-under-a-loss-commitment",
+      "hash": "3a375c6d4fcb",
+      "answers": [
+        {
+          "id": "far-commitments-and-warranties.delivery-under-a-loss-commitment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The bad news was already told at year-end: the company would pay $12 for cameras worth $9, a loss of $30,000. Now the cameras arrive and the full $120,000 is paid.\n\nOnly $90,000 of that bought something of value, so that is what goes into inventory. The other $30,000 pays off the liability that was set up when the loss was recorded. No new loss appears, because nothing new has gone wrong.",
+          "followups": [
+            "What if the market price fell again before delivery?",
+            "What if the company buys on credit?",
+            "What was the entry at year-end?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-commitments-and-warranties.delivery-under-a-loss-commitment.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the cash paid.** The contract price holds: 10,000 × $12 = $120,000.\n2. **Find the cost of the inventory.** Use the price behind the loss: 10,000 × $9 = **$90,000**.\n3. **Clear the liability.** The year-end loss was 10,000 × ($12 - $9) = **$30,000**, so debit the estimated liability for that amount.\n4. **Check the entry:** $90,000 + $30,000 = $120,000, equal to the cash.\n\nThe usual slip is to debit inventory for the full $120,000. That ignores the loss already recorded and leaves a $30,000 liability on the books with nobody to pay.",
+          "followups": [
+            "What if some cameras were covered by sales contracts?",
+            "What gross profit results if the cameras sell for $13?",
+            "Could the company avoid the contract?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-commitments-and-warranties.delivery-under-a-loss-commitment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Putting $120,000 into inventory would undo last year's honesty. Inventory would be $30,000 too high, and the loss would hit income a second time when the cameras were sold. Meanwhile, a $30,000 liability would sit on the balance sheet that no one is owed.\n\nDone correctly, each year carries its own results. Last year shows the cost of agreeing to a price that turned out badly. This year's margin shows how well the company sells cameras that cost the market price, which is what an owner wants to know about this year's managers.",
+          "followups": [
+            "Does the year-end loss get reversed if prices rise?",
+            "Why use the $9 price instead of the price at delivery?",
+            "How does this compare with an inventory write-down?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-commitments-and-warranties.delivery-under-a-loss-commitment.card-plain": 1,
+        "far-commitments-and-warranties.delivery-under-a-loss-commitment.card-steps": 1,
+        "far-commitments-and-warranties.delivery-under-a-loss-commitment.card-matters": 1
+      }
+    },
+    {
+      "question": "far-commitments-and-warranties.accounting-by-warranty-type",
+      "hash": "2416e0e92fdb",
+      "answers": [
+        {
+          "id": "far-commitments-and-warranties.accounting-by-warranty-type.card-plain.v1",
+          "preset": "card-plain",
+          "text": "One kind of warranty says, \"If we sold you a bad one, we will fix it.\" That is part of selling a product that works, so the likely repair bill is a cost of the sale, recorded when the sale is.\n\nThe other kind is a service in its own right, such as three extra years of cover or regular maintenance. The customer is paying for something still to be delivered. The company has not earned that money yet, so it waits and counts it as revenue while it provides the cover.",
+          "followups": [
+            "What if one warranty includes both kinds?",
+            "Does a service-type warranty have to be sold separately?",
+            "When are service-type repair costs expensed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-commitments-and-warranties.accounting-by-warranty-type.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. sells a dishwasher for $600 with a one-year promise to fix defects, which it expects to cost $15. The customer also pays $80 for a plan that covers accidental damage for two years.\n\n- **Assurance-type:** Koala records $600 of revenue and accrues $15 of warranty expense at the sale.\n- **Service-type:** Koala records the $80 as unearned revenue and recognizes it over the two years of the plan, $40 a year if evenly.\n\nAt the sale, revenue is $600, not $680. Repairs under the $80 plan are expensed as they happen.",
+          "followups": [
+            "What if the damage cover came free with the dishwasher?",
+            "What entry does Koala make for the $80?",
+            "What if first-year repairs cost more than $15?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-commitments-and-warranties.accounting-by-warranty-type.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Stores can make more profit on extended warranties than on the products themselves. If a chain sold $10 million of three-year plans and counted it all as revenue at the register, this year's income would swell while the repairs, and the obligation to do them, stretched over three years. Investors would pay for profit the chain had not earned.\n\nDeferring an assurance warranty would be wrong too. The product has been delivered and earned, and what remains is a cost. Leaving that cost out makes each sale look more profitable than it is.",
+          "followups": [
+            "How do I tell which type a warranty is?",
+            "Where do the two liabilities appear on the balance sheet?",
+            "What do the notes say about warranties?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-commitments-and-warranties.accounting-by-warranty-type.card-plain": 1,
+        "far-commitments-and-warranties.accounting-by-warranty-type.card-example": 1,
+        "far-commitments-and-warranties.accounting-by-warranty-type.card-matters": 1
+      }
+    },
+    {
+      "question": "far-commitments-and-warranties.assurance-warranty-accrual",
+      "hash": "4bfd2f66187e",
+      "answers": [
+        {
+          "id": "far-commitments-and-warranties.assurance-warranty-accrual.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Nobody has brought a unit back yet, but the company knows from experience that some will come. About 200 of the 4,000 will need a $40 repair.\n\nThose repairs are a cost of the sales made this year. If the company waited for the claims, this year would look better than it was, and next year would pay for this year's mistakes. So it estimates the bill now, $8,000, records it as an expense, and keeps a liability to use when the claims arrive.",
+          "followups": [
+            "What if the estimate turns out to be wrong?",
+            "What entry is made when a unit is repaired?",
+            "What if the company cannot estimate the cost?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-commitments-and-warranties.assurance-warranty-accrual.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Estimate how many units will come back:** 4,000 × 5% = 200.\n2. **Estimate what they will cost:** 200 × $40 = **$8,000**.\n3. **Record it in the year of the sales.** Debit Warranty Expense and credit Warranty Liability for $8,000.\n\nCandidates often record nothing because there have been no claims. The sales have happened, the cost is probable, and experience gives the amount, so the liability already exists. If $3,000 of claims had been paid by year-end, the expense would still be $8,000, and the liability would be $5,000.",
+          "followups": [
+            "What if the repairs averaged $55 instead?",
+            "What happens to the liability in Year 2?",
+            "What if the warranty lasted three years?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-commitments-and-warranties.assurance-warranty-accrual.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without the accrual, Year 1 income is $8,000 too high, and the balance sheet leaves out a bill the company fully expects to pay. Year 2 then carries repair costs for goods it did not sell.\n\nThe people hurt first may be the managers. Seeing no warranty cost, they could think the product earns more than it does and set its price too low. A buyer of the business would make a similar mistake, paying for Year 1 profits and then finding $8,000 of repairs waiting.",
+          "followups": [
+            "How is a warranty accrual like a loss contingency?",
+            "Where does warranty expense appear?",
+            "What does the warranty note have to show?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-commitments-and-warranties.assurance-warranty-accrual.card-plain": 1,
+        "far-commitments-and-warranties.assurance-warranty-accrual.card-steps": 1,
+        "far-commitments-and-warranties.assurance-warranty-accrual.card-matters": 1
+      }
+    },
+    {
+      "question": "far-commitments-and-warranties.warranty-claim-entry",
+      "hash": "34ea61797c71",
+      "answers": [
+        {
+          "id": "far-commitments-and-warranties.warranty-claim-entry.card-plain.v1",
+          "preset": "card-plain",
+          "text": "In Year 1, the company expected these repairs and set up a liability to cover them. The cost has been in expense since then.\n\nNow the repairs happen. The company uses $1,600 of parts and owes its workers $800, and both come out of what was set aside. It is like paying a holiday bill from money you put in a jar last summer. The spending is happening today, but you had already counted it.",
+          "followups": [
+            "What if repairs cost more than the liability?",
+            "Why credit parts inventory and not cash?",
+            "Is there any expense in Year 2 at all?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-commitments-and-warranties.warranty-claim-entry.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. sold scooters in Year 1 and ended that year with a $9,000 warranty liability for them. In Year 2 it spends $3,500 on claims: $2,000 of parts from its stock and $1,500 of cash to an outside repair shop.\n\n```journal\nDr. Warranty liability[l] 3,500\nCr. Parts inventory[a] 2,000\nCr. Cash[a] 1,500\n```\n\nThe liability falls to **$5,500**, for claims still expected on Year 1 scooters. Grizzly's Year 2 warranty expense comes from its Year 2 sales.",
+          "followups": [
+            "What if only $4,000 more of claims were expected?",
+            "What entry covers the Year 2 sales?",
+            "What entry was made in Year 1?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-commitments-and-warranties.warranty-claim-entry.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Debiting expense here counts the same repair twice: once in Year 1, when it was estimated, and again in Year 2, when it was done. Year 2 income would be $2,400 too low, and the liability would stay $2,400 too high, as if the units had never been fixed.\n\nRepeat that for several years, and the liability grows without limit while profits look worse than they are. A shareholder might sell, or a buyer might offer too little, because of a cost that was already paid for.",
+          "followups": [
+            "How would the rollforward reveal this mistake?",
+            "Is a warranty repair ever charged to expense?",
+            "What happens to a leftover liability when coverage ends?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-commitments-and-warranties.warranty-claim-entry.card-plain": 1,
+        "far-commitments-and-warranties.warranty-claim-entry.card-example": 1,
+        "far-commitments-and-warranties.warranty-claim-entry.card-matters": 1
+      }
+    },
+    {
+      "question": "far-commitments-and-warranties.warranty-two-year-liability",
+      "hash": "02a3ea81f2f3",
+      "answers": [
+        {
+          "id": "far-commitments-and-warranties.warranty-two-year-liability.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The company expects to spend 6 cents on repairs for every dollar it sold: 2 cents this year and 4 cents next year. The whole 6 cents is a cost of this year's sales, because this year's sales caused it. When the repairs take place does not matter.\n\nSo the year's cost is $60,000. The company has paid $15,000 of that so far, and the other $45,000 is what it still expects to spend on goods already sold. That is the liability.",
+          "followups": [
+            "Why does the 4% count in the first year?",
+            "What if $25,000 had been spent so far?",
+            "What happens to the $45,000 next year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-commitments-and-warranties.warranty-two-year-liability.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the full rate:** 2% + 4% = 6% of sales.\n2. **Find the year's expense:** $1,000,000 × 6% = $60,000, all in the year of sale.\n3. **Take off what has been spent:** $60,000 - $15,000 = **$45,000**.\n\nThe trap is to expense only the 2% expected this year: $20,000 of expense, less $15,000 spent, for a liability of $5,000. That leaves out next year's $40,000 of repairs on goods that are already in customers' hands.",
+          "followups": [
+            "What if the opening liability had been $12,000?",
+            "What is the liability if next year's claims are $38,000?",
+            "How would second-year sales be added in?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-commitments-and-warranties.warranty-two-year-liability.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A young company is the one most easily fooled here. Its first claims are small, because most products fail later. Expensing only the 2% would overstate first-year income by $40,000 and show a liability of $5,000 instead of $45,000.\n\nThe founders might pay themselves a bonus out of that profit, or an investor might put in money on the strength of it. In the second year, repairs on old sales and new ones arrive together, and the company discovers that its first year was never as good as it looked.",
+          "followups": [
+            "How would next year's rollforward look?",
+            "How does this differ from an extended warranty?",
+            "What if actual claims run above 6%?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-commitments-and-warranties.warranty-two-year-liability.card-plain": 1,
+        "far-commitments-and-warranties.warranty-two-year-liability.card-steps": 1,
+        "far-commitments-and-warranties.warranty-two-year-liability.card-matters": 1
+      }
+    },
+    {
+      "question": "far-commitments-and-warranties.warranty-rollforward",
+      "hash": "917aedd2ee2e",
+      "answers": [
+        {
+          "id": "far-commitments-and-warranties.warranty-rollforward.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Treat the liability as a bucket. It starts the year with $30,000 in it, for repairs still owed on earlier sales. This year's sales add $50,000. Paying claims takes out $42,000. What remains, $38,000, is what the company still expects to spend.\n\nThe expense is only what this year's sales added, $50,000. The claims paid are not a new cost. They are the company doing what it had already set money aside for.",
+          "followups": [
+            "What if some claims related to last year's sales?",
+            "Where does this rollforward appear in the statements?",
+            "What if the estimate for old sales changed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-commitments-and-warranties.warranty-rollforward.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start with the opening liability:** $30,000.\n2. **Add the accrual for this year's sales:** $30,000 + $50,000 = $80,000. That $50,000 is also the year's **expense**.\n3. **Subtract the claims paid:** $80,000 - $42,000 = **$38,000**, the ending liability.\n\nDo not add the claims to the expense, which would give $92,000. The $42,000 was charged to expense when the goods were sold, either this year or earlier. Paying it only reduces what is owed.",
+          "followups": [
+            "How do I find claims paid if they are missing?",
+            "What if the company accrued only $40,000?",
+            "How would a change in estimate fit in?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-commitments-and-warranties.warranty-rollforward.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two mistakes are common, and they push in opposite directions. If the company simply expenses the $42,000 as it is paid, income is $8,000 too high and the liability stays at $30,000, which is $8,000 too low. If it expenses both amounts, income is $42,000 too low.\n\nThe rollforward is a good place to catch trouble. When claims paid keep running above the amounts accrued, the liability shrinks while sales do not, and an analyst will ask whether the company has been setting aside too little to make its profit look better.",
+          "followups": [
+            "What does a steadily falling warranty liability suggest?",
+            "Which lines must the note's rollforward show?",
+            "Does the rollforward cover extended warranties?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-commitments-and-warranties.warranty-rollforward.card-plain": 1,
+        "far-commitments-and-warranties.warranty-rollforward.card-steps": 1,
+        "far-commitments-and-warranties.warranty-rollforward.card-matters": 1
+      }
+    },
+    {
+      "question": "far-commitments-and-warranties.extended-warranty-revenue",
+      "hash": "02f15cca2b96",
+      "answers": [
+        {
+          "id": "far-commitments-and-warranties.extended-warranty-revenue.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The customer has paid for three years of protection and has received none of it yet. On the day of the sale, the company holds $900 of someone else's money in exchange for a promise.\n\nEach year it keeps the promise, it earns a third of the price. By the end of Year 1, it has earned $300 and still owes two years of cover, so $600 stays on the balance sheet as a liability. A gym that sells a three-year membership up front is in the same position.",
+          "followups": [
+            "What if most repairs happen in the last year?",
+            "How are repair costs under this plan recorded?",
+            "What if the coverage came included in the price?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-commitments-and-warranties.extended-warranty-revenue.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **At the sale, defer everything.** No coverage has been provided, so the full $900 is a liability.\n2. **Find one year's share:** $900 ÷ 3 = **$300**.\n3. **Recognize it at the end of Year 1:**\n\n```journal\nDr. Unearned warranty revenue[l] 300\nCr. Warranty revenue[r] 300\n```\n\n4. **Check what is left:** $900 - $300 = $600, for Years 2 and 3.\n\nOne slip is to record $900 of revenue because the cash is in hand. Another is to accrue the expected repairs at the sale, as with an assurance warranty. Here, repair costs are expensed as they are incurred.",
+          "followups": [
+            "What if the plan had been sold on July 1?",
+            "What if repairs cost $120 in Year 1?",
+            "What are the balances at the end of Year 2?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-commitments-and-warranties.extended-warranty-revenue.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Counting all $900 at the sale would overstate Year 1 income by $600 and leave out a liability for two years of service. Then Years 2 and 3 would show repair costs with no revenue beside them.\n\nA company that sells more plans each year could hide that for a long time, since new sales cover the old costs. When growth slows, the repairs keep coming, and there is no revenue left to match them. Owners and lenders would find out that past profits had been borrowed from years still to come.",
+          "followups": [
+            "What does growing unearned warranty revenue tell a reader?",
+            "Why isn't the expected repair cost accrued up front?",
+            "What makes this a separate performance obligation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-commitments-and-warranties.extended-warranty-revenue.card-plain": 1,
+        "far-commitments-and-warranties.extended-warranty-revenue.card-steps": 1,
+        "far-commitments-and-warranties.extended-warranty-revenue.card-matters": 1
+      }
+    },
+    {
+      "question": "far-commitments-and-warranties.warranty-change-in-estimate",
+      "hash": "8bc176e01b20",
+      "answers": [
+        {
+          "id": "far-commitments-and-warranties.warranty-change-in-estimate.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A year ago, the company made its best guess about repairs on Year 1 sales. Now it has more information and can see the guess was $5,000 too low.\n\nIt was not a mistake at the time, only an estimate that needs updating. So the company does not go back and change Year 1's report. It adds the $5,000 to this year's expense, along with the $60,000 for this year's own sales. The notes keep the two apart, so readers can see that $5,000 of the cost is catching up on the past.",
+          "followups": [
+            "What if the old liability had been too high?",
+            "How is a change in estimate different from an error?",
+            "What does the rollforward look like?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-commitments-and-warranties.warranty-change-in-estimate.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start with this year's own accrual:** $60,000 for Year 2 sales.\n2. **Measure the shortfall on old sales.** Year 1 units will need $5,000 more than the liability still holds, so the liability must rise by $5,000.\n3. **Add both to Year 2 expense:** $60,000 + $5,000 = **$65,000**.\n\nThe usual slip is to send the $5,000 back to Year 1, by restating it or by adjusting retained earnings. That treatment is for errors. Here, the original accrual used the best information available, so the update belongs to the year in which the company learned more.",
+          "followups": [
+            "What if Year 1 sales needed $5,000 less?",
+            "What entry records the $5,000?",
+            "What if the Year 1 accrual was a math error?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-commitments-and-warranties.warranty-change-in-estimate.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If companies restated old years whenever a guess proved wrong, last year's profit would never be settled, and investors could not rely on any report they had read.\n\nShowing the $5,000 on its own line matters just as much. Mixed into the $60,000, it would suggest that this year's products are breaking down more often, and managers might fix the wrong thing. Shown separately year after year, it can reveal a habit: a company that keeps adding to old estimates may be setting aside too little each time and flattering its current profit.",
+          "followups": [
+            "Where else do changes in estimate appear?",
+            "Is a change in expected rebates treated the same way?",
+            "What if the company learns this after year-end?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-commitments-and-warranties.warranty-change-in-estimate.card-plain": 1,
+        "far-commitments-and-warranties.warranty-change-in-estimate.card-steps": 1,
+        "far-commitments-and-warranties.warranty-change-in-estimate.card-matters": 1
+      }
+    },
+    {
+      "question": "far-commitments-and-warranties.service-coverage-in-price",
+      "hash": "7d163a79618f",
+      "answers": [
+        {
+          "id": "far-commitments-and-warranties.service-coverage-in-price.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The customer paid one price but bought two things: a machine and two years of someone looking after it. \"Free\" maintenance is not free. It is part of what the $5,400 pays for.\n\nBought separately, the two would cost $6,000, so the customer got a $600 discount on the bundle. The company spreads that discount over both parts in proportion to their prices. The machine's share, $4,500, is earned when the machine is delivered. The maintenance share, $900, is earned as the visits take place.",
+          "followups": [
+            "What if the package had cost $6,000?",
+            "How much revenue is recognized in each later year?",
+            "What if the machine also carries a repair warranty?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-commitments-and-warranties.service-coverage-in-price.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Add the separate prices:** $5,000 + $1,000 = $6,000.\n2. **Find the machine's share of the package price:** $5,400 × 5,000/6,000 = **$4,500**, recognized at delivery.\n3. **Find the maintenance share:** $5,400 × 1,000/6,000 = $900, deferred.\n4. **Spread it over the coverage:** $900 ÷ 2 = $450 a year, if earned evenly.\n\n```journal\nDr. Cash[a] 5,400\nCr. Sales revenue[r] 4,500\nCr. Unearned service revenue[l] 900\n```\n\nIt is tempting to give the machine its full $5,000 and leave $400 for the maintenance. The $600 discount belongs to both parts.",
+          "followups": [
+            "What if maintenance were worth $2,000 on its own?",
+            "What entry is made at the end of the first year?",
+            "How are the costs of the maintenance visits recorded?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-commitments-and-warranties.service-coverage-in-price.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Recording all $5,400 at delivery overstates that day's revenue by $900 and hides the two years of work the company still owes. The visits would then show up as costs with no revenue to cover them.\n\nA seller could also use bundles to pull revenue forward: raise the package price, call the service free, and book everything at once. Investors comparing it with a rival that sells maintenance separately would think it was growing faster. Splitting the price makes the two companies report the same thing for the same promises.",
+          "followups": [
+            "How do I know the coverage is more than assurance?",
+            "What if the two parts can't be separated reasonably?",
+            "Where is the $900 shown on the balance sheet?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-commitments-and-warranties.service-coverage-in-price.card-plain": 1,
+        "far-commitments-and-warranties.service-coverage-in-price.card-steps": 1,
+        "far-commitments-and-warranties.service-coverage-in-price.card-matters": 1
+      }
+    },
+    {
+      "question": "far-commitments-and-warranties.premium-offer-liability",
+      "hash": "da57e2400d71",
+      "answers": [
+        {
+          "id": "far-commitments-and-warranties.premium-offer-liability.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Every box sold carries a small promise: save ten tops, and we will send you a toy. The company knows that many people will throw the tops away, so it expects to send 2,000 toys, not 5,000.\n\nThe toys helped sell this year's boxes, so their full expected cost, $6,000, is this year's expense, even for toys that will go out next year. By now 1,200 have been sent. The other 800 are still owed to customers, and at $3 each they make a $2,400 liability.",
+          "followups": [
+            "What if fewer people redeem than expected?",
+            "How are toys bought but not yet sent recorded?",
+            "How would ASC 606 treat this offer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-commitments-and-warranties.premium-offer-liability.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Box tops expected back:** 50,000 × 40% = 20,000.\n2. **Toys that will be sent:** 20,000 ÷ 10 = 2,000.\n3. **Expense for the year:** 2,000 × $3 = **$6,000**.\n4. **Toys still owed:** 2,000 - 1,200 = 800.\n5. **Liability:** 800 × $3 = **$2,400**.\n\nAs a check, the 1,200 toys sent cost $3,600, and $3,600 + $2,400 = $6,000.\n\nTwo mistakes are common. One is to forget that a toy takes ten box tops and multiply 20,000 by $3, which gives $60,000. The other is to expense only the $3,600 of toys already sent.",
+          "followups": [
+            "What if the redemption rate were 50%?",
+            "What if customers had to send $1 for shipping?",
+            "What happens if 2,100 toys are claimed in the end?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-commitments-and-warranties.premium-offer-liability.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Expensing only the toys already mailed would understate this year's cost by $2,400 and leave out what is still owed to customers who are saving their tops. Next year would then pay for a promotion that boosted this year's sales.\n\nThe marketing team would be misled first. The campaign would look cheaper than it was, and they might repeat an offer that loses money. The more slowly customers redeem, the better a bad promotion looks, unless the whole expected cost is counted from the start.",
+          "followups": [
+            "Where does premium expense appear?",
+            "How does a company estimate the redemption rate?",
+            "Is a cash rebate treated the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-commitments-and-warranties.premium-offer-liability.card-plain": 1,
+        "far-commitments-and-warranties.premium-offer-liability.card-steps": 1,
+        "far-commitments-and-warranties.premium-offer-liability.card-matters": 1
+      }
+    },
+    {
+      "question": "far-commitments-and-warranties.premium-net-cost",
+      "hash": "697bfef4a8c5",
+      "answers": [
+        {
+          "id": "far-commitments-and-warranties.premium-net-cost.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The mug costs the company $4, but the customer sends in $1 to get it. The company is out of pocket by only $3, so that is the real cost of its promise.\n\nIt works like splitting a bill with a friend. If dinner is $4 and your friend hands you $1, your dinner cost you $3. The company expects that dollar with every coupon, so it builds it into the estimate from the start, both in the expense and in the liability for mugs not yet sent.",
+          "followups": [
+            "What if the customer's payment covers the full cost?",
+            "What entry is made when a coupon comes in?",
+            "What if the dollar is described as a shipping fee?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-commitments-and-warranties.premium-net-cost.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start with what each mug costs:** $4.\n2. **Subtract the cash that comes with each coupon:** $4 - $1 = **$3** net.\n3. **Use the net cost everywhere.** If 1,000 mugs were expected in total and 600 had been sent by year-end, the expense would be 1,000 × $3 = $3,000 and the liability 400 × $3 = $1,200.\n\nThe usual slip is to accrue the full $4 and treat the customers' dollars as revenue. The company is not in business to sell mugs for $1. The money only reduces the cost of a promotion.",
+          "followups": [
+            "What if the company also pays $2 to ship each mug?",
+            "What if three coupons are needed for one mug?",
+            "How does the expected redemption rate come in?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-commitments-and-warranties.premium-net-cost.card-matters.v1",
+          "preset": "card-matters",
+          "text": "At $4 a mug, a company expecting 10,000 more claims would show a $40,000 liability when it will really be out only $30,000. Expense would be overstated by $10,000 as well, and a promotion that paid its way might be canceled for looking too costly.\n\nCounting the dollars as sales would twist a second number. Revenue would include $10,000 that has nothing to do with the products the company sells, so growth would look a little stronger than it is. Netting keeps the income statement focused on what the offer cost.",
+          "followups": [
+            "When is the premium expense recognized?",
+            "Would a material right be measured this way?",
+            "How is this different from a cash rebate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-commitments-and-warranties.premium-net-cost.card-plain": 1,
+        "far-commitments-and-warranties.premium-net-cost.card-steps": 1,
+        "far-commitments-and-warranties.premium-net-cost.card-matters": 1
+      }
+    },
+    {
+      "question": "far-commitments-and-warranties.premium-as-material-right",
+      "hash": "93436934665e",
+      "answers": [
+        {
+          "id": "far-commitments-and-warranties.premium-as-material-right.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When customers earn a free gift by buying, part of what they pay is really for the gift. A coffee shop that gives every tenth cup free is, in effect, selling ten cups for the price of nine.\n\nSeen that way, the company has not earned all of its money at the first sale. It sets aside the part that belongs to the gift and counts it as revenue when it hands the gift over. The older view treats the gift as a cost of advertising instead: all the revenue now, with an expense beside it.",
+          "followups": [
+            "What makes an offer a material right?",
+            "What happens to the cost of the gifts?",
+            "What if some customers never redeem?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-commitments-and-warranties.premium-as-material-right.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries sells 10,000 boxes of snacks for $60,000. Buyers can save box tops for a free mug. Allowing for the ones who never will, the standalone value of the mugs is $4,000.\n\nPanda splits the $60,000 between the two:\n\n- **Snacks:** $60,000 × 60,000/64,000 = **$56,250**, revenue now\n- **Mugs:** $60,000 × 4,000/64,000 = **$3,750**, a contract liability until the mugs are redeemed\n\nUnder the traditional approach, Panda would report all $60,000 as revenue now and accrue the expected cost of the mugs as an expense.",
+          "followups": [
+            "What if half of the expected mugs are redeemed this year?",
+            "When does Panda expense the mugs themselves?",
+            "Which approach reports higher revenue at first?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-commitments-and-warranties.premium-as-material-right.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The two views can lead to different revenue from the same sales. In a business with a large rewards program, booking everything at the register would report revenue early, on goods the company still has to give away. Investors would see faster growth than the company had earned.\n\nThe liability is worth watching as well. It tells readers how much the company owes in future gifts at the prices customers in effect paid for them. If it keeps rising, customers are collecting rewards faster than they are using them, and the bill for those gifts is still to come.",
+          "followups": [
+            "When is the traditional approach used?",
+            "Why is the deferred amount a liability?",
+            "How is the standalone value of the gift estimated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-commitments-and-warranties.premium-as-material-right.card-plain": 1,
+        "far-commitments-and-warranties.premium-as-material-right.card-example": 1,
+        "far-commitments-and-warranties.premium-as-material-right.card-matters": 1
+      }
+    },
+    {
+      "question": "far-commitments-and-warranties.cash-rebate",
+      "hash": "45d494cbcb95",
+      "answers": [
+        {
+          "id": "far-commitments-and-warranties.cash-rebate.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A buyer who pays $50 and gets $10 back has really paid $40. So a cash rebate is a lower price that arrives late, not a cost of running the business.\n\nThe company cannot know exactly who will mail in the form, but it expects about 3,000 of the 10,000 buyers to do so. It therefore expects to keep $470,000 of the $500,000 it collected. The other $30,000 is money it is holding for customers, so it is a liability until the rebates are paid.",
+          "followups": [
+            "What if more people claim than expected?",
+            "Why is a free toy treated differently?",
+            "What entry is made when a rebate is paid?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-commitments-and-warranties.cash-rebate.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Cash collected:** 10,000 × $50 = $500,000.\n2. **Rebates expected:** 10,000 × 30% = 3,000 buyers, and 3,000 × $10 = **$30,000**. This is the refund liability.\n3. **Revenue:** $500,000 - $30,000 = **$470,000**.\n\nTwo slips are common. One is to record $500,000 of revenue and a $30,000 rebate expense: profit comes out the same, but revenue is overstated. The other is to assume that every buyer will claim, which gives a $100,000 liability and too little revenue.",
+          "followups": [
+            "What if 2,000 rebates are paid by year-end?",
+            "What if the estimate rises to 40% later?",
+            "What if the offer has expired and claims were low?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-commitments-and-warranties.cash-rebate.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Showing the rebate as an expense would leave profit alone and still mislead. Revenue would be $30,000 too high, so sales growth and the average selling price would both look better than they are. A company under pressure could keep its list price, offer bigger rebates, and appear to hold its prices while really cutting them.\n\nIgnoring the rebates altogether is worse. Income would be $30,000 too high, and the company would seem to own cash that it is about to mail back to its customers.",
+          "followups": [
+            "What is variable consideration?",
+            "How is the estimate updated each period?",
+            "Where is a refund liability reported?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-commitments-and-warranties.cash-rebate.card-plain": 1,
+        "far-commitments-and-warranties.cash-rebate.card-steps": 1,
+        "far-commitments-and-warranties.cash-rebate.card-matters": 1
+      }
+    },
+    {
+      "question": "far-commitments-and-warranties.lawyer-unable-to-evaluate",
+      "hash": "de04a738a0b9",
+      "answers": [
+        {
+          "id": "far-commitments-and-warranties.lawyer-unable-to-evaluate.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The lawyer has said, \"We can't tell yet.\" That is not the same as \"you will probably lose,\" so there is no basis for recording a loss. It is also not \"don't worry about it,\" so staying silent would be wrong.\n\nWhat is left is the middle ground: tell readers about the claim and say plainly that the loss cannot be estimated. They can then judge the risk for themselves, much as you would want a seller to mention a crack in the wall even if nobody knows yet what it will cost.",
+          "followups": [
+            "Can the note mention the amount claimed?",
+            "What if the lawyer had called the loss probable?",
+            "When would nothing need to be disclosed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-commitments-and-warranties.lawyer-unable-to-evaluate.card-example.v1",
+          "preset": "card-example",
+          "text": "A former distributor sues Polar Inc. for $600,000. Polar's lawyer writes: \"It is too early to evaluate the outcome or to estimate a loss.\"\n\nPolar accrues nothing and **discloses** the suit, stating that it cannot estimate the loss. It may add that the claim is for $600,000.\n\nCompare two other letters. If the lawyer had called a loss probable, at $200,000 to $500,000 with no better estimate, Polar would accrue the $200,000 minimum and disclose that up to $300,000 more is reasonably possible. If the lawyer had called the chance of loss remote, Polar would generally do neither.",
+          "followups": [
+            "What if the lawyer says a loss is \"reasonably possible\"?",
+            "What if the lawyer changes this view after year-end?",
+            "What if Polar believes the suit has no merit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-commitments-and-warranties.lawyer-unable-to-evaluate.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Managers may read \"unable to evaluate\" as permission to say nothing. An investor would then buy shares with no idea that a claim of, say, $2 million was hanging over the company, and would hear of it only when the case was lost.\n\nAccruing the full claim goes wrong in the other direction. It would cut income by $2 million for a loss nobody has called likely, and the other side might take it as a sign that the company expects to lose. The note gives readers the facts without guessing at the ending.",
+          "followups": [
+            "What else might a lawyer's letter reveal?",
+            "Is this a scope limitation for the auditor?",
+            "What if the claim is covered by insurance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-commitments-and-warranties.lawyer-unable-to-evaluate.card-plain": 1,
+        "far-commitments-and-warranties.lawyer-unable-to-evaluate.card-example": 1,
+        "far-commitments-and-warranties.lawyer-unable-to-evaluate.card-matters": 1
+      }
+    }
+  ]
+}

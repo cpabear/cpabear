@@ -1,0 +1,1180 @@
+{
+  "chapter": "far-governmental-accounting",
+  "cards": [
+    {
+      "question": "far-governmental-accounting.focus-vs-basis",
+      "hash": "a6c61088c875",
+      "answers": [
+        {
+          "id": "far-governmental-accounting.focus-vs-basis.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Two decisions come before any set of statements. First, what goes in the picture? You might photograph only the cash in your wallet, or your whole life: house, car, and mortgage included. That is the **focus**.\n\nSecond, when does something count? You might write down a paycheck when you earn it, or when you can spend it. That is the **basis**.\n\nThe two questions are separate, but the answers go together. If the picture shows only money you can spend soon, it makes sense to count income only when it arrives in time to be spent. So governments use two fixed pairs, not every possible mix.",
+          "followups": [
+            "What are the two pairs governments use?",
+            "Why do governments need more than one focus?",
+            "Which pair is closest to business accounting?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-governmental-accounting.focus-vs-basis.card-example.v1",
+          "preset": "card-example",
+          "text": "Two things happen at Bear City in December. It buys a $300,000 snowplow for cash, and it performs building inspections for $20,000 of fees that will not be paid until June. The city treats fees as available if they are collected within 60 days of year-end.\n\n**Focus** decides whether the plow is reported. The General Fund looks only at spendable resources, so the plow is not among its assets. The government-wide statements look at everything the city owns, so it is.\n\n**Basis** decides when the fees count. The General Fund waits, because June is too late to be available. The government-wide statements report the $20,000 this year, when it is earned.",
+          "followups": [
+            "How does the General Fund record the snowplow?",
+            "What does the fund credit for the unpaid fees?",
+            "What if the fees came in on January 20?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-governmental-accounting.focus-vs-basis.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A person who mixes the two up will ask the wrong question of a statement. Suppose a council member sees no roads or bridges in the General Fund and concludes that the city lost track of them. Nothing is missing. The fund's focus leaves them out on purpose.\n\nOr a bond investor may read the fund's revenue as everything the city earned this year, when its basis pushed late collections into the next. Knowing which question each word answers, \"what is shown\" or \"when does it count,\" tells a reader which statement to open and what its numbers cannot say.",
+          "followups": [
+            "Where do the roads and bridges appear?",
+            "What does \"available\" mean for revenue?",
+            "Why does the government reconcile the two views?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-governmental-accounting.focus-vs-basis.card-plain": 1,
+        "far-governmental-accounting.focus-vs-basis.card-example": 1,
+        "far-governmental-accounting.focus-vs-basis.card-matters": 1
+      }
+    },
+    {
+      "question": "far-governmental-accounting.governmental-funds-focus",
+      "hash": "b119cfe9ba8a",
+      "answers": [
+        {
+          "id": "far-governmental-accounting.governmental-funds-focus.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A governmental fund works like a household checkbook for the next few weeks. It shows the money on hand or arriving soon, and the bills that this money has to pay.\n\nYour house is not in your checkbook, because you cannot pay the electric bill with it. Neither is the full balance of your mortgage, because it is not due this month. The same goes for the fund: no buildings and no long-term bonds. It is not hiding them. It answers a narrower question, \"what can we spend soon, and what already has a claim on it?\"",
+          "followups": [
+            "Where are the buildings and bonds reported?",
+            "What is an expenditure?",
+            "Which funds are governmental funds?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-governmental-accounting.governmental-funds-focus.card-example.v1",
+          "preset": "card-example",
+          "text": "At year-end, Bear City has $400,000 of cash, $100,000 of taxes that will arrive in January, $150,000 of unpaid supplier bills, a city hall carried at $8,000,000, and $5,000,000 of bonds due over 20 years.\n\nThe General Fund's balance sheet reports only the first three:\n\n- Assets: $400,000 + $100,000 = $500,000\n- Liabilities: $150,000\n- Fund balance: **$350,000**\n\nCity hall and the bonds do not appear, because one cannot be spent and the other is not due. They are in the government-wide statements. The $350,000 says how much the fund has left for the near term, not how wealthy the city is.",
+          "followups": [
+            "What if the taxes would arrive in June?",
+            "What if $200,000 of bonds came due today?",
+            "What would the government-wide statements show?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-governmental-accounting.governmental-funds-focus.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Budgets are set one year at a time, and a council needs to know what it can spend. If a $50,000,000 courthouse were in the General Fund, the fund would look rich while it could not cover next month's payroll.\n\nThe danger is reading the fund alone. With no long-term debt in it, a city that has borrowed heavily can show a healthy fund balance. Taxpayers who stop there would not see the bills that their children will be paying. That is why the government-wide statements sit beside the funds and report everything the city owns and owes.",
+          "followups": [
+            "How are the two views reconciled?",
+            "Why are bond proceeds not revenue?",
+            "When is revenue recognized in these funds?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-governmental-accounting.governmental-funds-focus.card-plain": 1,
+        "far-governmental-accounting.governmental-funds-focus.card-example": 1,
+        "far-governmental-accounting.governmental-funds-focus.card-matters": 1
+      }
+    },
+    {
+      "question": "far-governmental-accounting.economic-resources-users",
+      "hash": "9ff40c34d6d9",
+      "answers": [
+        {
+          "id": "far-governmental-accounting.economic-resources-users.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Some parts of a government need the full picture, not just the spendable part. A city water system is run like a business, so it has to know what its pipes cost and what it owes on them. A pension fund has to know everything it holds for retirees. And the view of the city as a whole should leave nothing out.\n\nThese three count it all: buildings, equipment, and debt due decades from now. They answer the questions a company's owner would ask: what do we have, what do we owe, and what did this year really cost?",
+          "followups": [
+            "Which funds use the other focus?",
+            "Which basis of accounting goes with this focus?",
+            "What counts as a proprietary fund?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-governmental-accounting.economic-resources-users.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly County buys two $600,000 buses. Both run for 12 years.\n\nOne goes to the **county's bus system, an enterprise fund**. Enterprise funds use the economic resources focus, so the fund reports a $600,000 asset and $50,000 of depreciation a year.\n\nThe other goes to the **recreation department, paid for by the General Fund**. The fund reports a $600,000 expenditure and no asset.\n\nIn the **government-wide statements**, both buses are assets and both are depreciated: the first in business-type activities, the second in governmental activities. The county's view of itself as a whole always uses the full focus, even for things that a governmental fund bought.",
+          "followups": [
+            "How would a loan for each bus be reported?",
+            "Do fiduciary funds report depreciation too?",
+            "Why does the General Fund leave the bus out?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-governmental-accounting.economic-resources-users.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A water utility that left out its pipes and its loans could not tell what a gallon costs. It might set rates too low, run for years without covering the wear on its system, and then ask residents for a sudden large increase. Reporting all of its assets and debts shows the real cost while there is time to act.\n\nThe government-wide statements do the same for the city as a whole. Bond investors and taxpayers can see whether this year's taxes covered this year's services, or whether part of the cost was quietly passed to the future.",
+          "followups": [
+            "Why are fiduciary funds left out government-wide?",
+            "What does the current financial resources focus show?",
+            "When must an activity be an enterprise fund?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-governmental-accounting.economic-resources-users.card-plain": 1,
+        "far-governmental-accounting.economic-resources-users.card-example": 1,
+        "far-governmental-accounting.economic-resources-users.card-matters": 1
+      }
+    },
+    {
+      "question": "far-governmental-accounting.general-fund-capital-asset",
+      "hash": "85749191f3b0",
+      "answers": [
+        {
+          "id": "far-governmental-accounting.general-fund-capital-asset.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The city spent $500,000, and both views agree on that. They differ on what the spending means.\n\nThe General Fund tracks money it can spend. The $500,000 was there and now it is gone, so the whole amount counts as used up this year, and a truck in the garage cannot pay any bills. The city-wide view asks what the city has. It has a $500,000 truck that will serve for ten years, so each year takes only a tenth of the cost. Same truck, same check, two different questions.",
+          "followups": [
+            "What entry does the General Fund make?",
+            "What happens in Year 2 in each view?",
+            "What if the truck were financed with a loan?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-governmental-accounting.general-fund-capital-asset.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **General Fund.** The full price is an expenditure when the truck is bought: **$500,000**. No asset is recorded, so there is nothing to depreciate.\n2. **Government-wide asset.** The same $500,000 is capitalized.\n3. **Government-wide depreciation.** With no residual value and ten years of life, starting January 1: $500,000 ÷ 10 = **$50,000**.\n4. **Year-end carrying amount.** $500,000 - $50,000 = $450,000.\n\nThe two views therefore differ by $450,000 in what they charge to Year 1, and that difference is a reconciling item.\n\nThe slip is mixing them: $50,000 of depreciation in the General Fund, or a $500,000 expense in the government-wide statements.",
+          "followups": [
+            "What if the truck were bought on July 1?",
+            "How large is the reconciling item after Year 2?",
+            "What if the water utility had bought the truck?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-governmental-accounting.general-fund-capital-asset.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Put the truck and its depreciation in the General Fund, and the council sees $450,000 of resources that it cannot spend. It might approve programs that the city has no money for.\n\nExpense the whole truck in the government-wide statements, and this year's fire protection looks ten times as costly as next year's, though residents get the same service. A voter comparing the two years could blame waste. Each statement needs its own treatment because one is used to control spending and the other to measure what services cost.",
+          "followups": [
+            "What is the difference between an expenditure and an expense?",
+            "Which funds do report capital assets?",
+            "How is the sale of an old truck reported?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-governmental-accounting.general-fund-capital-asset.card-plain": 1,
+        "far-governmental-accounting.general-fund-capital-asset.card-steps": 1,
+        "far-governmental-accounting.general-fund-capital-asset.card-matters": 1
+      }
+    },
+    {
+      "question": "far-governmental-accounting.modified-accrual-or-accrual",
+      "hash": "ffcbff87db2b",
+      "answers": [
+        {
+          "id": "far-governmental-accounting.modified-accrual-or-accrual.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Three of these four count things the way a company does: record income when it is earned and costs when they are incurred, whenever the cash moves. The odd one out is the capital projects fund.\n\nLook at what each one is for. The capital projects fund, like the General Fund, tracks money set aside to be spent, so it wants to know what is available soon. A water system, a pension plan, and the city as a whole all need the full story over many years. Sort by job, and the answer follows: governmental funds use the spending view, and everything else uses the business view.",
+          "followups": [
+            "Which other funds are governmental funds?",
+            "How does modified accrual treat revenue?",
+            "Which measurement focus goes with each basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-governmental-accounting.modified-accrual-or-accrual.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear City is owed two $20,000 payments that were earned in December and will arrive in May, too late to pay this year's bills.\n\n- One is due to its **capital projects fund**, from a grant whose requirements have all been met. On the modified accrual basis, the money is not available, so the fund reports a deferred inflow of resources, not revenue.\n- The other is due to its **electric utility**, an enterprise fund, from a customer. On the accrual basis, the power was delivered in December, so the utility reports $20,000 of revenue this year.\n\nIn the government-wide statements, both amounts are revenue this year. The date of the cash is the same in every case.",
+          "followups": [
+            "What if both payments came in January?",
+            "When does the capital projects fund report the revenue?",
+            "What would the General Fund do?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-governmental-accounting.modified-accrual-or-accrual.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Choosing the wrong basis moves revenue and costs into the wrong year. An enterprise fund that waited for cash to be \"available\" would leave out December's unpaid water bills, and its income would look too low to a bondholder counting on that revenue.\n\nGoing the other way, a capital projects fund on full accrual would count money that will not arrive for months. A manager could sign a construction contract against it and find the fund empty when the first invoice comes. For a pension trust fund, leaving out what is owed to it would understate what retirees have behind their benefits.",
+          "followups": [
+            "What does \"available\" mean?",
+            "Why are fiduciary funds on the accrual basis?",
+            "How is interest on debt treated under each?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-governmental-accounting.modified-accrual-or-accrual.card-plain": 1,
+        "far-governmental-accounting.modified-accrual-or-accrual.card-example": 1,
+        "far-governmental-accounting.modified-accrual-or-accrual.card-matters": 1
+      }
+    },
+    {
+      "question": "far-governmental-accounting.measurable-and-available",
+      "hash": "309c3c997df5",
+      "answers": [
+        {
+          "id": "far-governmental-accounting.measurable-and-available.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A fund counts money as income only if it can answer two questions. Do we know how much? And will it be here in time to pay this year's bills?\n\nThe second is what makes this basis different. A tax payment that comes in January can still pay for work done in December. One that comes in May cannot, even though it is owed and will surely be paid. For property taxes, the line is drawn at 60 days after the year ends. For other income, each government picks a cutoff and tells readers what it is.",
+          "followups": [
+            "What happens to taxes that arrive after 60 days?",
+            "Do the government-wide statements use this test?",
+            "When are expenditures recognized?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-governmental-accounting.measurable-and-available.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly County levies $3,000,000 of property taxes for the year and expects to collect all of it:\n\n- $2,700,000 during the year\n- $200,000 by the end of February\n- $100,000 in May\n\nAll of it is measurable. Only the first two amounts are available, because February falls within 60 days of year-end. The General Fund reports revenue of $2,700,000 + $200,000 = **$2,900,000**.\n\nThe $100,000 due in May is a deferred inflow of resources and becomes revenue next year. The government-wide statements have no availability test, so they report the full $3,000,000 this year.",
+          "followups": [
+            "What journal entry records this levy?",
+            "What if some taxes were uncollectible?",
+            "Is the May amount still a receivable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-governmental-accounting.measurable-and-available.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without the availability test, a city could balance its budget with money that will not arrive until long after the bills are due. The General Fund would report revenue and a comfortable surplus while the treasurer borrowed to make payroll.\n\nThe 60-day limit also stops a city from picking a convenient window for property taxes. If one city counted 60 days and its neighbor counted a year, their revenues could not be compared. For other revenues, the choice is open, which is why the policy has to be disclosed: a lender needs to know how generous each city's definition is.",
+          "followups": [
+            "Where does the 60-day rule come from?",
+            "What is a deferred inflow of resources?",
+            "What does \"measurable\" mean?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-governmental-accounting.measurable-and-available.card-plain": 1,
+        "far-governmental-accounting.measurable-and-available.card-example": 1,
+        "far-governmental-accounting.measurable-and-available.card-matters": 1
+      }
+    },
+    {
+      "question": "far-governmental-accounting.property-tax-levy-entry",
+      "hash": "9243dc1aa616",
+      "answers": [
+        {
+          "id": "far-governmental-accounting.property-tax-levy-entry.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The city has sent out tax bills for $2,000,000, so that is what people owe it. But not every dollar will do the same job.\n\nSome people will never pay: $40,000. Some will pay, but too late to help with this year's bills: $60,000. The rest, $1,900,000, is money the city can use for this year. Only that part is income now. The late money is parked under its own name, a way of saying \"coming, but not for this year's bills,\" and it becomes income when it can be spent.",
+          "followups": [
+            "What entry is made when the late taxes arrive?",
+            "What does the government-wide view report?",
+            "How is a write-off recorded?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-governmental-accounting.property-tax-levy-entry.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Record the full levy.** Debit Property taxes receivable for all that was billed: $2,000,000.\n2. **Take out what will never come.** Credit the allowance: $40,000.\n3. **Take out what comes too late.** Collections more than 60 days after year-end are not available: $60,000 of deferred inflows.\n4. **The rest is revenue.** $2,000,000 - $40,000 - $60,000 = **$1,900,000**.\n\nThe credits add up to $40,000 + $1,900,000 + $60,000 = $2,000,000, matching the debit.\n\nTwo slips to avoid: recording a bad debt expense for the $40,000, as a company would, when here the allowance simply reduces revenue, and calling the $60,000 a liability. It is a deferred inflow, because the city does not owe it to anyone.",
+          "followups": [
+            "What if the $60,000 were expected on February 15?",
+            "What is the entry next year for the $60,000?",
+            "What is government-wide revenue here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-governmental-accounting.property-tax-levy-entry.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If the city reported all $2,000,000 as revenue, its General Fund would be overstated by $100,000. The council might spend that money, although $40,000 will never come and $60,000 will not come until well into next year.\n\nReporting the late taxes as next year's levy, or leaving them off the books, would be wrong too. Residents owe the money now, and the city should be seen to be collecting it. The entry keeps the full bill in receivables, so the public can hold the city to it, and keeps the part it cannot yet use out of revenue.",
+          "followups": [
+            "Why is there no bad debt expense?",
+            "When does the deferred inflow become revenue?",
+            "What if taxes are paid before the levy year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-governmental-accounting.property-tax-levy-entry.card-plain": 1,
+        "far-governmental-accounting.property-tax-levy-entry.card-steps": 1,
+        "far-governmental-accounting.property-tax-levy-entry.card-matters": 1
+      }
+    },
+    {
+      "question": "far-governmental-accounting.property-tax-two-views",
+      "hash": "631773e480da",
+      "answers": [
+        {
+          "id": "far-governmental-accounting.property-tax-two-views.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Both views start with the same $1,000,000 of tax bills and agree that $20,000 will never be paid. They part ways over the $30,000 that will show up three months after the year ends.\n\nThe General Fund asks, \"Can we use it for this year's bills?\" No, it comes too late, so it waits. The city-wide view asks, \"Does it belong to this year?\" Yes, it was billed for this year, and the city will get it. So it counts. The $30,000 between the two answers is just timing: the fund will report it next year.",
+          "followups": [
+            "What does the fund record for the $30,000 now?",
+            "How is the difference reconciled?",
+            "What if it arrived 45 days after year-end?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-governmental-accounting.property-tax-two-views.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Take off the uncollectible part.** $1,000,000 × 2% = $20,000. Neither view counts it.\n2. **Government-wide revenue.** $1,000,000 - $20,000 = **$980,000**.\n3. **Apply the 60-day test for the General Fund.** Ninety days is past the limit, so take off the late $30,000: $980,000 - $30,000 = **$950,000**.\n4. **Explain the gap.** $980,000 - $950,000 = $30,000, reported in the fund as a deferred inflow of resources.\n\nThe slip is to give both views the same number. The other is to subtract the 2% from the General Fund alone, when bad accounts reduce revenue in both.",
+          "followups": [
+            "What revenue does the fund report next year?",
+            "What entry does the General Fund make?",
+            "What if the late amount were a fee, not a tax?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-governmental-accounting.property-tax-two-views.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Give the General Fund the $980,000, and its managers think they have $30,000 more to spend on this year's bills than they do. Give the government-wide statements $950,000, and the year looks less able to pay for its own services than it was, while next year gets credit for taxes it did not levy.\n\nA bond analyst who compares the two statements will see different tax revenue for the same city and the same year. Knowing the reason keeps a $30,000 timing difference from looking like an error, or worse, like missing money.",
+          "followups": [
+            "What other revenues are deferred in the funds?",
+            "Why does the government-wide view skip this test?",
+            "What if taxes are collected before the levy year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-governmental-accounting.property-tax-two-views.card-plain": 1,
+        "far-governmental-accounting.property-tax-two-views.card-steps": 1,
+        "far-governmental-accounting.property-tax-two-views.card-matters": 1
+      }
+    },
+    {
+      "question": "far-governmental-accounting.debt-service-when-due",
+      "hash": "b808992ec14c",
+      "answers": [
+        {
+          "id": "far-governmental-accounting.debt-service-when-due.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Interest on a city's bonds builds up every day, but the check goes out only a couple of times a year. A governmental fund plans its budget around the checks, so it counts the cost on the day a payment falls due.\n\nThat makes sense for a budget. The council sets money aside for the payment in the year it has to be made, not a little for each day. The city-wide statements take the other view. They count interest as it builds up, just as a company would, because the city has had the use of the money whether or not a payment has come due.",
+          "followups": [
+            "What counts as debt service?",
+            "Is there an exception for payments due soon?",
+            "When are other expenditures recognized?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-governmental-accounting.debt-service-when-due.card-example.v1",
+          "preset": "card-example",
+          "text": "On September 1, Bear City issues $4,000,000 of 6% bonds to build a library. The first interest payment is due March 1. Its year ends December 31.\n\n- **Governmental funds:** nothing is due this year, so they report **no interest expenditure** and no liability for it.\n- **Government-wide statements:** four months of interest have built up, $4,000,000 × 6% × 4/12 = **$80,000**, reported as an expense and a liability.\n\nOn March 1, the debt service fund reports the full six-month payment, $120,000, as an expenditure of the new year. The government-wide statements charge that year with only the $40,000 for January and February out of the same check.",
+          "followups": [
+            "What if resources for March 1 were set aside in December?",
+            "How is principal treated when it comes due?",
+            "How does the $80,000 appear in the reconciliation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-governmental-accounting.debt-service-when-due.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A debt service fund that accrued interest every day would report a shortfall at year-end for a payment that next year's budget already covers. The council might raise taxes to fix a hole that is not there.\n\nThe rule leaves a blind spot, though. A city that has just borrowed can show no interest cost at all in its funds for months. Taxpayers looking only there would think that the new library is free to finance. The accrued interest in the government-wide statements fills the gap, and it is one of the standard items in the reconciliation between the two.",
+          "followups": [
+            "Does this rule cover vacation pay and claims?",
+            "Which fund pays general bond interest?",
+            "Where is the bond principal reported?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-governmental-accounting.debt-service-when-due.card-plain": 1,
+        "far-governmental-accounting.debt-service-when-due.card-example": 1,
+        "far-governmental-accounting.debt-service-when-due.card-matters": 1
+      }
+    },
+    {
+      "question": "far-governmental-accounting.taxes-paid-early",
+      "hash": "4ba4cbd226c1",
+      "answers": [
+        {
+          "id": "far-governmental-accounting.taxes-paid-early.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Some residents paid next year's tax bill before the year began. The city has the cash, but it has not earned the right to call it this year's income. The money was raised to pay for next year's police, parks, and roads.\n\nSo it is set aside under a name that says \"for a later year.\" Both views agree here, because the question is not whether the money arrived in time. It arrived early. The question is which year it was raised for, and that is the same whichever statement you read.",
+          "followups": [
+            "What entry is made when Year 2 begins?",
+            "How does this differ from taxes paid late?",
+            "Is the deferred inflow a liability?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-governmental-accounting.taxes-paid-early.card-example.v1",
+          "preset": "card-example",
+          "text": "At December 31, Year 1, Grizzly County has two amounts of property tax that are not Year 1 revenue in its General Fund:\n\n- **$120,000 of Year 2 taxes, paid early** in December. The General Fund and the government-wide statements both report a deferred inflow of $120,000. It is revenue in Year 2.\n- **$50,000 of Year 1 taxes, expected in April.** The General Fund reports a deferred inflow of $50,000, because the money is not available. The government-wide statements report **$50,000 of revenue** in Year 1, the year of the levy.\n\nSo the General Fund shows $170,000 of deferred inflows and the government-wide statements show $120,000. Only the late taxes separate them.",
+          "followups": [
+            "What entry records the $120,000?",
+            "What if the late taxes came in February?",
+            "What happens to both amounts in Year 2?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-governmental-accounting.taxes-paid-early.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Count the $80,000 as Year 1 revenue, and Year 1 looks better than it was in every statement, while Year 2 starts $80,000 short of the taxes it was promised. A council that saw the extra revenue might spend it, and then have to find the money again when the year it was meant for arrives.\n\nIt would also let the calendar of mailings shape the results. A city that sends its bills in November instead of January would report higher revenue for no better reason than the date on the envelope. Tying the taxes to the year they were levied for keeps cities comparable.",
+          "followups": [
+            "When are property taxes \"available\"?",
+            "What if residents overpaid their taxes?",
+            "Which deferred inflows appear only in the funds?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-governmental-accounting.taxes-paid-early.card-plain": 1,
+        "far-governmental-accounting.taxes-paid-early.card-example": 1,
+        "far-governmental-accounting.taxes-paid-early.card-matters": 1
+      }
+    },
+    {
+      "question": "far-governmental-accounting.claim-in-installments",
+      "hash": "3b9d86f4dcf3",
+      "answers": [
+        {
+          "id": "far-governmental-accounting.claim-in-installments.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The city lost a case and has to pay $600,000, a quarter each year. How bad was this year? It depends on who is asking.\n\nThe General Fund only counts bills that have come due. This year's bill was $150,000, it was paid, and the next one is not due until next year. The city-wide view counts the whole obligation, because the city became responsible for all $600,000 this year. It shows the full cost now and the $450,000 still to be paid.",
+          "followups": [
+            "What does the General Fund report next year?",
+            "What if the first installment were due but unpaid?",
+            "How is unused vacation treated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-governmental-accounting.claim-in-installments.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **General Fund.** Count only what came due this year: $600,000 ÷ 4 = **$150,000** expenditure. It was paid, so no liability is left.\n2. **Governmental activities, expense.** The whole claim was incurred this year: **$600,000**.\n3. **Governmental activities, liability.** Take off the payment: $600,000 - $150,000 = **$450,000** at year-end.\n\nIn each of the next three years, the General Fund reports another $150,000 expenditure, while governmental activities only reduce the liability, with no new expense.\n\nThe slip is to put the $450,000 in the General Fund as a liability. It has not come due, and it will be paid from later years' resources.",
+          "followups": [
+            "What if two installments were due this year?",
+            "Would interest on the installments change this?",
+            "What if the water utility had lost the case?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-governmental-accounting.claim-in-installments.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A resident who reads only the General Fund sees $150,000 and may think the matter was minor. The other $450,000 will come out of the next three budgets, and nothing in the fund says so. The government-wide statements are where a taxpayer or a bond investor learns the size of the bill.\n\nPutting all $600,000 in the General Fund would mislead the other way. The council would seem to have overspent this year's budget by $450,000 that no one has asked it to pay yet, and it might cut services for no reason.",
+          "followups": [
+            "What does \"matured\" mean for a liability?",
+            "Which other obligations follow this rule?",
+            "How does the reconciliation show the $450,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-governmental-accounting.claim-in-installments.card-plain": 1,
+        "far-governmental-accounting.claim-in-installments.card-steps": 1,
+        "far-governmental-accounting.claim-in-installments.card-matters": 1
+      }
+    },
+    {
+      "question": "far-governmental-accounting.enterprise-fund-capital-asset",
+      "hash": "b507405f16eb",
+      "answers": [
+        {
+          "id": "far-governmental-accounting.enterprise-fund-capital-asset.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The water utility sells water to customers, and what they pay is supposed to cover what the service costs. A treatment plant that will run for decades is a large part of that cost, but not all of it belongs to the year the plant was built.\n\nSo the utility does what any company would: it lists the plant as something it owns and charges a slice of it to each year. Then the water bill for each year can carry its fair share. A police department has no customers to bill, so its fund tracks the spending instead.",
+          "followups": [
+            "How is depreciation recorded in the fund?",
+            "Would the fund also report a loan for the plant?",
+            "What makes an activity an enterprise fund?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-governmental-accounting.enterprise-fund-capital-asset.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear City's electric utility, an enterprise fund, buys a $300,000 line truck with a ten-year life and no residual value.\n\n```journal\nDr. Capital assets (line truck)[a] 300,000\nCr. Cash[a] 300,000\n```\n\nThe fund depreciates it by $300,000 ÷ 10 = **$30,000** a year. After one year, the fund's own statements show the truck at $270,000.\n\nIf the street department bought the same truck through the General Fund, the fund would report a **$300,000 expenditure** and no truck. In the government-wide statements, both trucks would appear as assets, the utility's under business-type activities and the street department's under governmental activities.",
+          "followups": [
+            "What if the utility borrowed to buy the truck?",
+            "What if the motor pool had bought the truck?",
+            "Does the utility's income show the $300,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-governmental-accounting.enterprise-fund-capital-asset.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose the utility treated its $8,000,000 plant as spending. The year of construction would show a huge loss, and every year after would look better than it was, with no cost for wearing out the plant. Officials setting water rates could raise them sharply in one year and set them too low for the next thirty.\n\nLenders would be misled as well. Many utility bonds are repaid only from customers' payments, so investors need to see what the system owns and what it costs to run. Reporting the plant as an asset gives them that.",
+          "followups": [
+            "Which other funds capitalize assets?",
+            "How do water rates decide the type of fund?",
+            "How do fiduciary funds treat capital assets?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-governmental-accounting.enterprise-fund-capital-asset.card-plain": 1,
+        "far-governmental-accounting.enterprise-fund-capital-asset.card-example": 1,
+        "far-governmental-accounting.enterprise-fund-capital-asset.card-matters": 1
+      }
+    },
+    {
+      "question": "far-governmental-accounting.governmental-fund-types",
+      "hash": "10d4b4f405f6",
+      "answers": [
+        {
+          "id": "far-governmental-accounting.governmental-fund-types.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A city keeps its everyday money in separate envelopes, so no one can spend road money on a party. These are the five kinds.\n\nOne envelope holds everything without a special label. Every city has exactly one of those, and most daily services are paid from it. The others have labels: money that must go to a certain service, money for paying back loans, money for building things, and money that must never be spent, only the income it earns. The letters in GRaSPP are just a way to remember the labels.",
+          "followups": [
+            "What are the other two categories of funds?",
+            "Which basis do all five use?",
+            "How does a city decide which fund to use?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-governmental-accounting.governmental-fund-types.card-example.v1",
+          "preset": "card-example",
+          "text": "In one year, a growing city:\n\n- collects property taxes and pays its firefighters: **General Fund**\n- collects a hotel tax that state law says must promote tourism: **special revenue fund**\n- sets money aside to repay its bonds: **debt service fund**\n- builds a library with bond proceeds: **capital projects fund**\n- receives a gift whose earnings, but never the gift itself, may be spent on a city park: **permanent fund**\n\nIt also runs an airport that charges airlines for landing. That is not on the list. The airport sells a service to the public for a fee, so it belongs in an **enterprise fund**, one of the two proprietary types.",
+          "followups": [
+            "Can a city have more than one special revenue fund?",
+            "Where would the city's motor pool go?",
+            "Where do the library and the bonds appear?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-governmental-accounting.governmental-fund-types.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Residents vote for a road tax because they are told it will fix roads. If it is mixed into one big account, no one can show that it did. Separate funds let an auditor or a state agency follow restricted money from the taxpayer's pocket to the finished work.\n\nPutting something in the wrong category does more damage than using the wrong envelope. Report a water utility in one of these five, and its pipes and long-term debt vanish from the fund's balance sheet, because governmental funds do not show them. The city would no longer be able to see whether water rates cover costs.",
+          "followups": [
+            "Which measurement focus do governmental funds use?",
+            "What is a fund?",
+            "Why should a city keep few funds?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-governmental-accounting.governmental-fund-types.card-plain": 1,
+        "far-governmental-accounting.governmental-fund-types.card-example": 1,
+        "far-governmental-accounting.governmental-fund-types.card-matters": 1
+      }
+    },
+    {
+      "question": "far-governmental-accounting.special-revenue-fund",
+      "hash": "642a770ba542",
+      "answers": [
+        {
+          "id": "far-governmental-accounting.special-revenue-fund.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Some money comes with instructions: \"Spend this on roads and nothing else.\" This fund is where a city keeps such money, so that anyone can check the instructions were followed.\n\nTwo kinds of labeled money go elsewhere. If the label says \"pay back our bonds,\" or \"build a new school,\" other funds already do those jobs. What is left is labeled money for running a service, year in and year out, such as road repairs, school lunches, or programs for the elderly. A general wish by a manager is not a label. The limit has to come from outside, or from a formal decision by the city's governing body.",
+          "followups": [
+            "What is the difference between restricted and committed?",
+            "Which fund holds money for repaying bonds?",
+            "Is a gas tax always reported here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-governmental-accounting.special-revenue-fund.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear City receives three streams of state money:\n\n- $200,000 a year that must pay for meals for older residents. It is restricted to running a program, so it goes in a **special revenue fund**.\n- $1,000,000 that must be spent building a bridge. It is restricted too, but to a capital project, so it goes in a **capital projects fund**.\n- $500,000 of general aid with no conditions. Nothing sets it apart, so it goes in the **General Fund**.\n\nAll three come from the same source. What the money may be spent on, not who sent it, picks the fund.",
+          "followups": [
+            "What if the city chose to spend the aid on meals?",
+            "What if the money had to repay bonds?",
+            "How is the meal program's revenue recognized?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-governmental-accounting.special-revenue-fund.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If a city drops a restricted gas tax into the General Fund, it can end up paying for anything: salaries, parades, a new roof. By the time the state asks for proof, no one can say where the money went, and the city may have to give it back.\n\nIt also makes the General Fund look healthier than it is. A council that sees a large balance may promise raises, without knowing that much of it can legally be spent only on roads. A separate fund shows both the road users and the council exactly how much is tied up.",
+          "followups": [
+            "What does the General Fund hold?",
+            "How is a donated scholarship fund classified?",
+            "What purposes does fund accounting serve?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-governmental-accounting.special-revenue-fund.card-plain": 1,
+        "far-governmental-accounting.special-revenue-fund.card-example": 1,
+        "far-governmental-accounting.special-revenue-fund.card-matters": 1
+      }
+    },
+    {
+      "question": "far-governmental-accounting.enterprise-fund-criteria",
+      "hash": "268160063692",
+      "answers": [
+        {
+          "id": "far-governmental-accounting.enterprise-fund-criteria.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Some city services are supposed to pay their own way. If fees are the plan for covering the cost, the city has to keep books for that service the way a business would.\n\nEach of the three tests is a sign of that plan. Lenders agreed to be repaid from the fees and nothing else. Or the law says the fees must cover the costs. Or the city set its prices to cover them. Any one is enough. If a service charges a small fee but really lives on taxes, none of the tests is met, and it does not have to be treated as a business.",
+          "followups": [
+            "Do capital costs have to be covered too?",
+            "What if fees cover only half of the cost?",
+            "Which basis does an enterprise fund use?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-governmental-accounting.enterprise-fund-criteria.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly County runs two services that charge fees.\n\n**A toll bridge.** The county borrowed $20,000,000 to build it, and the bonds are secured only by the bridge's net toll revenues. That meets the first criterion, so the bridge **must** be an enterprise fund. The other two do not have to be checked.\n\n**A swimming pool.** Visitors pay $2, which covers about a tenth of the cost, and taxes pay the rest. It has no debt secured by its fees, no law requires fees to recover the costs, and the price was never set to recover them. None of the three criteria is met, so an enterprise fund is **not required**.",
+          "followups": [
+            "What if the bridge bonds were also backed by taxes?",
+            "What if a new law made the pool cover its costs?",
+            "How is the bridge itself reported?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-governmental-accounting.enterprise-fund-criteria.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If the city could choose freely, it could hide a losing business. Put a toll bridge in the General Fund, and its costs blend into everything else. The bridge itself and its bonds would not appear in the fund at all, and no one could see whether tolls were covering them.\n\nInvestors who lent money to be repaid only from tolls would be the first to suffer, since they need to follow that one stream of income. The criteria force a separate, business-style set of books whenever fees are meant to carry the cost.",
+          "followups": [
+            "Where do enterprise funds appear government-wide?",
+            "What does \"net revenues\" mean here?",
+            "How does an internal service fund differ?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-governmental-accounting.enterprise-fund-criteria.card-plain": 1,
+        "far-governmental-accounting.enterprise-fund-criteria.card-example": 1,
+        "far-governmental-accounting.enterprise-fund-criteria.card-matters": 1
+      }
+    },
+    {
+      "question": "far-governmental-accounting.internal-service-vs-enterprise",
+      "hash": "8a5c189e15f5",
+      "answers": [
+        {
+          "id": "far-governmental-accounting.internal-service-vs-enterprise.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The county garage fixes vehicles for the county and also for some nearby towns. Is it a helper for the county, or a business that serves the public? Count the customers.\n\nIf most of the work is for the county itself, it is a shared service, and letting a few towns use it does not change that. If most of the work is for outsiders, it has turned into a business that happens to be owned by the county. How much it charges is not the test. A garage that only breaks even is still a business if its customers are mostly outsiders.",
+          "followups": [
+            "What does \"predominant participant\" mean?",
+            "Do both fund types use accrual accounting?",
+            "Can the classification change over time?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-governmental-accounting.internal-service-vs-enterprise.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear City's technology office charges its users just enough to cover its costs.\n\n- **Year 1:** City departments buy 80% of its services, and the school district buys 20%. The city is the predominant participant, so the office is an **internal service fund**.\n- **Year 5:** The county and three towns have signed up, and outsiders now buy 65%. The city no longer predominates, so the office is reported in an **enterprise fund**, even though it still charges only its costs.\n\nIn the government-wide statements, the office moves as well: from governmental activities, where internal service funds generally go, to business-type activities.",
+          "followups": [
+            "What if outsiders bought exactly as much as the city?",
+            "Would charging a profit change the Year 1 answer?",
+            "How are its computers reported in each fund?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-governmental-accounting.internal-service-vs-enterprise.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The choice reaches past the fund itself. Left as an internal service fund, a garage that mostly serves outsiders would be folded into governmental activities. Its fees from other towns would make the county's own services look partly paid for, and a voter would misjudge how much of the county's work depends on taxes.\n\nIt also matters to the towns that use the garage and to anyone who lends to it. In business-type activities, they can see whether the operation supports itself, instead of finding its results blended with police and parks.",
+          "followups": [
+            "Why are internal service funds in governmental activities?",
+            "What are the three enterprise fund criteria?",
+            "Which funds serve only outsiders?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-governmental-accounting.internal-service-vs-enterprise.card-plain": 1,
+        "far-governmental-accounting.internal-service-vs-enterprise.card-example": 1,
+        "far-governmental-accounting.internal-service-vs-enterprise.card-matters": 1
+      }
+    },
+    {
+      "question": "far-governmental-accounting.fiduciary-fund-types",
+      "hash": "23f5f369bc5e",
+      "answers": [
+        {
+          "id": "far-governmental-accounting.fiduciary-fund-types.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Sometimes a city is only looking after other people's money. It cannot spend it on parks or police, because it does not own it. These funds keep that money apart from the city's own.\n\nThe types differ by whose money it is and how it is held. Workers' retirement savings and other benefits, other governments' money in a shared investment pool, assets held in trust for particular people: each has its own type. The custodial fund is for money the city is just passing along, without a formal trust. If the city could use the money for its own programs, it does not belong in any of them.",
+          "followups": [
+            "Why do these funds stay out of government-wide statements?",
+            "What makes a fund custodial and not a trust?",
+            "Which basis of accounting do they use?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-governmental-accounting.fiduciary-fund-types.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly County runs a $50,000,000 investment pool. It put in $20,000,000 of its own cash, and nearby towns put in $30,000,000 because the county gets better returns.\n\n- The towns' **$30,000,000** is the external portion. It belongs to others, so the county reports it in an **investment trust fund**.\n- The county's own **$20,000,000** is not fiduciary at all. It stays with the county's own funds and appears in its government-wide statements.\n\nOne pool, one manager, and one set of investments, but only the outsiders' share is held for others. Whose money it is decides the reporting.",
+          "followups": [
+            "Where would employee pension assets go?",
+            "What if the county only collected taxes for the towns?",
+            "Which fund holds unclaimed property in trust?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-governmental-accounting.fiduciary-fund-types.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Pension assets can be larger than everything else a city owns. If they were mixed in with city resources, a nearly broke city could look wealthy, and someone might suggest borrowing a little from the retirees to balance the budget.\n\nSeparate fiduciary funds show retirees, and the towns and people whose money the city holds, that it is still there and still theirs. Leaving the funds out of the government-wide statements matters just as much. A bond investor asking what the city could use to repay its debts must not count money that belongs to someone else.",
+          "followups": [
+            "Why does GASB count four types instead of five?",
+            "Are gifts to the city ever fiduciary?",
+            "How many fund types are there in all?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-governmental-accounting.fiduciary-fund-types.card-plain": 1,
+        "far-governmental-accounting.fiduciary-fund-types.card-example": 1,
+        "far-governmental-accounting.fiduciary-fund-types.card-matters": 1
+      }
+    },
+    {
+      "question": "far-governmental-accounting.four-activities-four-funds",
+      "hash": "d4b9f04ddea7",
+      "answers": [
+        {
+          "id": "far-governmental-accounting.four-activities-four-funds.card-plain.v1",
+          "preset": "card-plain",
+          "text": "To sort any activity, ask two things: who pays for it, and is the money tied to something?\n\nPolice protect everyone, and taxes pay for them with no strings, so they come out of the city's main account. The gas tax has a string: roads only. The water utility has customers who pay for what they use, like any shop. The motor pool has customers too, but they are the city's own departments, so it is an in-house service. Two of these are paid for by taxes and two by users, and that is most of the sorting.",
+          "followups": [
+            "Which of these four funds use accrual accounting?",
+            "What if the motor pool mostly served other cities?",
+            "Where would building a new police station go?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-governmental-accounting.four-activities-four-funds.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly County has four activities of its own to place:\n\n- **Library staff wages,** paid from property taxes: General Fund. No rule sets the money apart.\n- **A hotel tax** that by law must promote tourism: special revenue fund. The purpose is restricted and is neither debt service nor construction.\n- **An airport** that charges airlines and shops: enterprise fund. The public pays for the service.\n- **A print shop** that bills county departments for their forms: internal service fund. Its customers are inside the county.\n\nChange one fact and the answer moves. If the hotel tax had to repay the bonds on a convention center, it would go to a **debt service fund** instead.",
+          "followups": [
+            "What if the hotel tax had to build a museum?",
+            "What if the print shop sold mostly to the public?",
+            "Which of these appear in business-type activities?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-governmental-accounting.four-activities-four-funds.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The fund decides how the activity is measured, so a wrong choice changes the numbers and not just the label. Put the water utility in the General Fund, and its pipes disappear, its bonds disappear, and no depreciation is charged. Residents could not tell whether their water bills cover the cost of the system.\n\nPut the gas tax in the General Fund, and drivers lose their proof that the tax went to roads. Put the motor pool in an enterprise fund, and it would be reported beside the airport as a business serving the public, when its costs are really part of running the city's own departments.",
+          "followups": [
+            "When should a separate fund be created?",
+            "How does the measurement focus differ among them?",
+            "Which activities belong in fiduciary funds?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-governmental-accounting.four-activities-four-funds.card-plain": 1,
+        "far-governmental-accounting.four-activities-four-funds.card-example": 1,
+        "far-governmental-accounting.four-activities-four-funds.card-matters": 1
+      }
+    },
+    {
+      "question": "far-governmental-accounting.bond-financed-building-funds",
+      "hash": "5bc7e16223ca",
+      "answers": [
+        {
+          "id": "far-governmental-accounting.bond-financed-building-funds.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Building something and paying for it over 20 years are two different jobs, so the city uses two different accounts.\n\nThe first receives the borrowed money and pays the builders. When the doors open, its work is done. The second collects money year after year, usually from taxes, and sends it to the bondholders. Keeping them apart lets anyone check two promises: that the borrowed money went into the building, and that enough is being set aside to pay it back.",
+          "followups": [
+            "How is the bond money recorded in the first fund?",
+            "Where are the building and the bonds reported?",
+            "When does the second fund record interest?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-governmental-accounting.bond-financed-building-funds.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear City issues $10,000,000 of general obligation bonds at par to build a library.\n\n- **Capital projects fund:** reports $10,000,000 of proceeds as an other financing source and, as work is done, construction expenditures.\n- **Debt service fund:** receives money from the city each year and pays, say, $400,000 of interest and $500,000 of principal when they come due. Both are expenditures.\n\nNeither fund shows a library or a bond payable. Both appear only in the **government-wide statements**: a $10,000,000 building that is depreciated and a liability that falls as principal is repaid.",
+          "followups": [
+            "What if the water utility issued the bonds?",
+            "What if the bonds sold at a premium?",
+            "What if bond money were left after construction?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-governmental-accounting.bond-financed-building-funds.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Lenders and voters approve bonds for one building. If the proceeds went into the General Fund, part of the money could slip into daily costs, and the library could stop halfway with the debt still owed. A separate capital projects fund makes every dollar of construction traceable.\n\nThe repayment side protects the future. A city that pays bondholders out of whatever happens to be in the General Fund may find it empty when a large payment falls due, and a missed payment raises the cost of every later loan. A debt service fund shows investors that the money is being put aside.",
+          "followups": [
+            "When is bond principal an expenditure?",
+            "What about projects paid for by special assessments?",
+            "Which fund pays for library staff afterward?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-governmental-accounting.bond-financed-building-funds.card-plain": 1,
+        "far-governmental-accounting.bond-financed-building-funds.card-example": 1,
+        "far-governmental-accounting.bond-financed-building-funds.card-matters": 1
+      }
+    },
+    {
+      "question": "far-governmental-accounting.taxes-collected-for-others",
+      "hash": "4124530c3cdf",
+      "answers": [
+        {
+          "id": "far-governmental-accounting.taxes-collected-for-others.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Homeowners get one tax bill, and the county does the collecting. But part of each payment belongs to the school district. For that part, the county is a mail carrier: it takes the envelope and delivers it.\n\nA mail carrier does not count the letters as income. So the county keeps the school district's money in a separate fund for things held for others, and it never touches the county's own revenue. It is not called a trust, because there is no formal trust arrangement. The money is simply passing through.",
+          "followups": [
+            "Does the custodial fund appear government-wide?",
+            "When does the school district record revenue?",
+            "What would make it a trust fund instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-governmental-accounting.taxes-collected-for-others.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly County bills homeowners $9,000,000. Of that, $6,000,000 is the county's own tax and $3,000,000 is the school district's. It collects everything during the year.\n\n- **County's General Fund:** revenue of **$6,000,000**.\n- **County's custodial fund:** the **$3,000,000**, held for the district and paid over to it.\n\nThe county's government-wide statements show only the $6,000,000, because fiduciary funds are left out of them. The $3,000,000 shows up as tax revenue in the school district's own statements.\n\nIf the county charged the district a fee for collecting, the fee would be the county's own revenue.",
+          "followups": [
+            "What if some of the money is still held at year-end?",
+            "What if the district were a county department?",
+            "Which basis does the custodial fund use?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-governmental-accounting.taxes-collected-for-others.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Counting the school taxes as county revenue would make the county look richer than it is, by $3,000,000 on a $9,000,000 bill, for example. The council might think it could spend the money, and a bank might lend against it. The same dollars would also be counted twice, once by the county and once by the district that owns them.\n\nThe separate fund protects the district as well. At any moment, it shows how much the county has collected and not yet passed on, so the money cannot quietly fill a gap in the county's own budget.",
+          "followups": [
+            "What are the other fiduciary fund types?",
+            "What other money goes in a custodial fund?",
+            "When does special assessment debt use this fund?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-governmental-accounting.taxes-collected-for-others.card-plain": 1,
+        "far-governmental-accounting.taxes-collected-for-others.card-example": 1,
+        "far-governmental-accounting.taxes-collected-for-others.card-matters": 1
+      }
+    },
+    {
+      "question": "far-governmental-accounting.donated-scholarship-fund",
+      "hash": "f8d50e31490e",
+      "answers": [
+        {
+          "id": "far-governmental-accounting.donated-scholarship-fund.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Someone gives the city money for scholarships. It feels like money held for the students, but it is the city's money. The donor gave it to the city, and the city uses it to run its own scholarship program.\n\nSo the only question is what the donor allows. If the gift must be kept and only its earnings handed out, it goes in the fund built for that. If the gift itself can be handed out, it is simply labeled money for a program. Old textbooks called this a trust for the students, but the newer rules say that a gift to the government is never money held for someone else.",
+          "followups": [
+            "What does fit in a private-purpose trust fund?",
+            "Which measurement focus applies to both funds?",
+            "What is a voluntary nonexchange transaction?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-governmental-accounting.donated-scholarship-fund.card-example.v1",
+          "preset": "card-example",
+          "text": "Two residents give Bear City money for student scholarships.\n\n- The first gives $500,000 and says that it must stay invested, with only the earnings awarded. It goes in a **permanent fund**. If it earns $20,000 this year, the $20,000 can go to students and the $500,000 cannot.\n- The second gives $30,000 to be awarded over the next three years. The gift itself may be spent, so it goes in a **special revenue fund**, because it is restricted to a program that is neither debt service nor construction.\n\nBoth are governmental funds, so both gifts count in the city's own government-wide statements.",
+          "followups": [
+            "What if the donor set no conditions at all?",
+            "What if the city held the money for a private club?",
+            "Can the city spend the $500,000 later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-governmental-accounting.donated-scholarship-fund.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Putting the gift in a fiduciary fund takes it out of the government-wide statements altogether. The city's resources would be understated by the whole gift, $500,000 for a large endowment, and the donor would look in vain for it among the things the city owns.\n\nThe choice between the two governmental funds protects the donor's wishes. If an endowment sits in a special revenue fund, someone may reasonably think that all of it can be spent. A few generous years later, the gift that was meant to last forever is gone. The permanent fund tells every later council that only the earnings are theirs to use.",
+          "followups": [
+            "How do permanent and private-purpose trust funds differ?",
+            "Which funds are left out of government-wide statements?",
+            "What other gifts go in a permanent fund?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-governmental-accounting.donated-scholarship-fund.card-plain": 1,
+        "far-governmental-accounting.donated-scholarship-fund.card-example": 1,
+        "far-governmental-accounting.donated-scholarship-fund.card-matters": 1
+      }
+    },
+    {
+      "question": "far-governmental-accounting.money-held-in-trust",
+      "hash": "511e252c8c13",
+      "answers": [
+        {
+          "id": "far-governmental-accounting.money-held-in-trust.card-plain.v1",
+          "preset": "card-plain",
+          "text": "All three are piles of money the city must keep safe, so they look alike. The question that separates them is, \"Who is it for?\"\n\nThe cemetery is the city's own responsibility, so money that helps look after it helps the city. That makes it one of the city's own funds. The pension money is for the workers, and the unclaimed property is for the people who lost track of it. The city only guards those two and can never use them for its own work, so they go with the funds held for others.",
+          "followups": [
+            "What if the cemetery were privately owned?",
+            "Why is a permanent fund not fiduciary?",
+            "Where would retiree health benefits go?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-governmental-accounting.money-held-in-trust.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear City looks after three $400,000 pools of money:\n\n- A gift whose earnings must keep up the **public library**, with the gift itself untouched. It supports a city program, so it goes in a **permanent fund**.\n- Assets in a trust for **retired employees' health benefits**. They belong to the retirees' plan: **other employee benefit trust fund**.\n- Forgotten deposits held in a trust until their **owners** claim them: **private-purpose trust fund**.\n\nAll three have rules about spending. Only the first supports the city itself, so only the first is a governmental fund and counts in the government-wide statements. The other $800,000 is fiduciary and does not.",
+          "followups": [
+            "What if the library gift could be spent in full?",
+            "What if the deposits were not in a trust?",
+            "Which basis of accounting does each use?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-governmental-accounting.money-held-in-trust.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The word \"trust\" or \"endowment\" in a document can push everything into fiduciary funds. Do that with the cemetery gift, and the city's own resources are understated, and no one reading its government-wide statements knows that there is money to maintain the graves.\n\nThe opposite mistake is more dangerous. Report pension assets as the city's own, and it looks far better off than it is. A lender might count on money that is legally promised to retired workers, and the workers would lose the clear line between their savings and the city's budget.",
+          "followups": [
+            "How does a permanent fund limit spending?",
+            "Is a donated scholarship fund a trust fund?",
+            "What are the four official fiduciary types?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-governmental-accounting.money-held-in-trust.card-plain": 1,
+        "far-governmental-accounting.money-held-in-trust.card-example": 1,
+        "far-governmental-accounting.money-held-in-trust.card-matters": 1
+      }
+    },
+    {
+      "question": "far-governmental-accounting.funds-in-government-wide",
+      "hash": "7909b9455dd4",
+      "answers": [
+        {
+          "id": "far-governmental-accounting.funds-in-government-wide.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The city-wide statements sort everything the city does into two columns: things it does as a government, and things it does as a business. The question for each fund is where its work really belongs.\n\nThe water system sells to the public, so it is a business. The motor pool charges fees like a business, but its customers are the police and parks departments, so it is really part of the government at work. The pension fund goes in neither column. That money belongs to the workers, and the city should not count it as its own.",
+          "followups": [
+            "Which governmental funds go in governmental activities?",
+            "When might an internal service fund go elsewhere?",
+            "What are the two government-wide statements?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-governmental-accounting.funds-in-government-wide.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly County has three funds with cash at year-end:\n\n| Fund | Cash | Government-wide column |\n|---|---:|---|\n| Motor pool (internal service) | $1,000,000 | Governmental activities |\n| Water utility (enterprise) | $4,000,000 | Business-type activities |\n| Employees' pension trust | $90,000,000 | None |\n\nSuppose its governmental funds hold another $6,000,000. The county as a whole then reports $7,000,000 in governmental activities and $4,000,000 in business-type activities, **$11,000,000** in all.\n\nThe $90,000,000 is reported only in the fiduciary fund statements. Including it would make the county look about nine times as rich in cash.",
+          "followups": [
+            "Why is the motor pool not business-type?",
+            "What about a custodial fund's cash?",
+            "What if the motor pool mostly served other towns?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-governmental-accounting.funds-in-government-wide.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A voter looks at the business-type column to see whether services that charge fees pay their own way. If the motor pool were there, its charges to city departments would look like sales to the public, although the money only moved from one city pocket to another.\n\nFiduciary funds matter even more. Pension assets can dwarf a city's own, so adding them would make a city deep in debt appear comfortable. A bond investor could lend on the strength of money that no creditor of the city can touch. Leaving them out keeps the statement to what the city can really use.",
+          "followups": [
+            "Why must fund and government-wide statements be reconciled?",
+            "Where can readers find the fiduciary funds?",
+            "Which focus do the government-wide statements use?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-governmental-accounting.funds-in-government-wide.card-plain": 1,
+        "far-governmental-accounting.funds-in-government-wide.card-example": 1,
+        "far-governmental-accounting.funds-in-government-wide.card-matters": 1
+      }
+    },
+    {
+      "question": "far-governmental-accounting.fund-reconciling-items",
+      "hash": "2ace33b93862",
+      "answers": [
+        {
+          "id": "far-governmental-accounting.fund-reconciling-items.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The city describes the same year twice. One version is about money that can be spent soon. The other is about everything the city owns and owes. They will not agree, so the city has to explain the gap.\n\nThe gap has four usual causes. The short-term version leaves out buildings, long-term debt, and interest that has built up but is not due yet, and it holds back income that arrives too late to use this year. Put those four things back, and you get from one version to the other. No one made an error. The two just ask different questions.",
+          "followups": [
+            "Which direction does each item move the total?",
+            "Are enterprise funds part of this reconciliation?",
+            "Do internal service funds enter it too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-governmental-accounting.fund-reconciling-items.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear City's governmental funds have a combined fund balance of $2,000,000. To reach the net position of governmental activities:\n\n| Item | Amount |\n|---|---:|\n| Fund balance | $2,000,000 |\n| Add capital assets, net of depreciation | 9,000,000 |\n| Less bonds payable | (5,000,000) |\n| Less accrued interest | (100,000) |\n| Add property taxes deferred in the funds as not available | 300,000 |\n| **Net position** | **$6,200,000** |\n\nThings the city owns or has earned are added, and things it owes are subtracted. The late taxes are added because the government-wide statements already count them as revenue.",
+          "followups": [
+            "Why are taxes paid early not on this list?",
+            "What would a $200,000 unpaid claim do here?",
+            "How does depreciation enter the reconciliation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-governmental-accounting.fund-reconciling-items.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without a bridge, the same city appears to report two different results, and readers may trust neither. A council member sees $2,000,000 in one place and $6,200,000 in another and wonders which is true. The reconciliation shows that both are, and exactly why they differ.\n\nIt also catches errors. If the difference cannot be explained by assets, debt, interest, and late revenue, something has been left out, perhaps a loan that no one recorded in the government-wide statements. An investor can read it the other way and see at a glance how much debt the fund statements do not show.",
+          "followups": [
+            "What are other obligations that are not yet due?",
+            "Why do proprietary funds need little reconciling?",
+            "How are bond proceeds reported in the funds?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-governmental-accounting.fund-reconciling-items.card-plain": 1,
+        "far-governmental-accounting.fund-reconciling-items.card-example": 1,
+        "far-governmental-accounting.fund-reconciling-items.card-matters": 1
+      }
+    },
+    {
+      "question": "far-governmental-accounting.bonds-issued-two-views",
+      "hash": "9df3b00f3886",
+      "answers": [
+        {
+          "id": "far-governmental-accounting.bonds-issued-two-views.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The city borrowed $1,000,000. For the fund that will pay the builders, the news is simple: a million dollars has come in, and it can be spent. It is not income, because it was not earned and has to be paid back, so it gets a name of its own that says \"money from borrowing.\"\n\nPaying it back is years away, so this fund, which looks only at the near term, does not list the debt. The city-wide view sees the other half: the city now owes $1,000,000. Having more cash and more debt leaves it no richer.",
+          "followups": [
+            "What entry does the capital projects fund make?",
+            "How is the school itself reported in each view?",
+            "What if the bonds sold above par?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-governmental-accounting.bonds-issued-two-views.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly County issues $3,000,000 of general obligation bonds at par to build a jail, then repays $150,000 of principal the next year.\n\n**At issuance:** the capital projects fund reports a $3,000,000 other financing source and no debt. The government-wide statements report a $3,000,000 liability and no revenue.\n\n**At repayment:** the debt service fund reports a **$150,000 expenditure**. The government-wide statements only cut the liability to **$2,850,000**, with no expense, since paying back a loan is not a cost.\n\nOver time, the fund view shows money coming in and going out. The government-wide view shows a debt that rises once and then shrinks.",
+          "followups": [
+            "How is the interest reported in each view?",
+            "What if the enterprise fund had issued the bonds?",
+            "How do issuance costs affect each view?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-governmental-accounting.bonds-issued-two-views.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If the fund called the $1,000,000 revenue, a city could borrow its way to a record year. Residents would see income where there is only debt. Naming it an other financing source keeps borrowed money apart from taxes and fees.\n\nBecause the fund never shows the debt, someone has to. A taxpayer who reads only the fund statements would see money for a school and no hint that it must be repaid for the next 20 years. The liability in the government-wide statements tells taxpayers and the next lender how much of the city's future income is already spoken for.",
+          "followups": [
+            "Where does this appear in the reconciliation?",
+            "Which fund repays the bonds?",
+            "What are other financing uses?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-governmental-accounting.bonds-issued-two-views.card-plain": 1,
+        "far-governmental-accounting.bonds-issued-two-views.card-example": 1,
+        "far-governmental-accounting.bonds-issued-two-views.card-matters": 1
+      }
+    }
+  ]
+}

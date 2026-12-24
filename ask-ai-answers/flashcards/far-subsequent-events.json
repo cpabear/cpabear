@@ -1,0 +1,945 @@
+{
+  "chapter": "far-subsequent-events",
+  "cards": [
+    {
+      "question": "far-subsequent-events.subsequent-event-definition",
+      "hash": "fdbf533d78ef",
+      "answers": [
+        {
+          "id": "far-subsequent-events.subsequent-event-definition.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Year-end statements are like a photograph taken on December 31 and handed out in March. Between the picture and the handing out, things keep happening.\n\nSome of that news helps you understand what was in the picture. Some of it is entirely new. Either way, the company has to look at what happened in the gap before it lets the statements go. What happened before December 31 is simply part of the year. What happens after the statements go out belongs to the next set.",
+          "followups": [
+            "When does the window close for a private company?",
+            "What are the two types of subsequent events?",
+            "Do all subsequent events have to be disclosed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-subsequent-events.subsequent-event-definition.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. is privately held, with a December 31 year-end. Its statements are available to be issued on March 10.\n\n- **December 28:** it sells a delivery truck. This is an ordinary transaction of the year, not a subsequent event.\n- **February 3:** a flood damages one of its stores. This falls in the window, so Cub has to decide how to treat it. Here it would be disclosed, not booked.\n- **April 2:** a large customer goes bankrupt. The window has closed, so these statements do not deal with it. It belongs to the next period's reporting.",
+          "followups": [
+            "What if the flood had hit on December 30?",
+            "What date applies if Cub files with the SEC?",
+            "What if the statements are reissued in May?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-subsequent-events.subsequent-event-definition.card-matters.v1",
+          "preset": "card-matters",
+          "text": "By the time anyone reads the statements, they are already weeks or months old. If a company lost half of its plant to a fire on February 10 and said nothing in statements issued on March 1, a lender would approve a loan to a business that no longer exists as described.\n\nThe closing date is just as useful as the opening one. News never stops, so without an end point a company could never finish its statements. A fixed window tells the company how long to keep looking and tells readers how far the looking went.",
+          "followups": [
+            "How does a reader find out when the window closed?",
+            "Which events change the numbers in the statements?",
+            "What happens to events after the window closes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-subsequent-events.subsequent-event-definition.card-plain": 1,
+        "far-subsequent-events.subsequent-event-definition.card-example": 1,
+        "far-subsequent-events.subsequent-event-definition.card-matters": 1
+      }
+    },
+    {
+      "question": "far-subsequent-events.evaluation-end-date",
+      "hash": "74fe7658aeb5",
+      "answers": [
+        {
+          "id": "far-subsequent-events.evaluation-end-date.card-plain.v1",
+          "preset": "card-plain",
+          "text": "When may a company stop looking for new events? A company that files with the SEC sends its statements to the whole world at one clear moment, the filing, so that is when it stops.\n\nA private company has no such moment. It may give a copy to the bank this week and to an owner next month. So its window closes when the statements are finished and approved, ready to hand to anyone who asks. One rule looks at the sending, and the other at being ready to send.",
+          "followups": [
+            "What does \"available to be issued\" require?",
+            "Which private entities evaluate through the issuance date?",
+            "Who has to disclose the date?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-subsequent-events.evaluation-end-date.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. files with the SEC, and Kodiak Co. does not. Each has a December 31 year-end, and each has statements that are complete and approved on March 5. Polar files on March 12. Kodiak gives its bank a copy on March 20.\n\nOn March 9, each company loses a warehouse in a storm.\n\n- **Polar's** window runs through March 12, so the storm falls inside it, and Polar discloses the loss if it is significant.\n- **Kodiak's** window closed on March 5. The storm falls outside it, and Kodiak's note gives March 5 as the date through which it looked.",
+          "followups": [
+            "What if Kodiak's board approved only on March 11?",
+            "Must Polar state its evaluation date?",
+            "How would the storm affect next year's statements?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-subsequent-events.evaluation-end-date.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Investors trade on an SEC filing the day it appears. If a public company stopped looking when its board approved the statements, a $5 million bond issue in the week before filing could be missing, and buyers of its stock would act on a debt figure the company knew was out of date.\n\nFor a private company, the danger runs the other way. If it had to keep checking until the last copy was handed over, the statements would never be finished, and each reader would hold a version covering a different period.",
+          "followups": [
+            "Why does the disclosure rule differ too?",
+            "What is a conduit bond obligor?",
+            "What date do governments use?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-subsequent-events.evaluation-end-date.card-plain": 1,
+        "far-subsequent-events.evaluation-end-date.card-example": 1,
+        "far-subsequent-events.evaluation-end-date.card-matters": 1
+      }
+    },
+    {
+      "question": "far-subsequent-events.available-to-be-issued",
+      "hash": "48e9d120c2a0",
+      "answers": [
+        {
+          "id": "far-subsequent-events.available-to-be-issued.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Think of a restaurant kitchen. A dish is ready when it is fully cooked and the chef has signed off on it. It does not have to be on the customer's table.\n\nStatements are the same. They are complete, notes and all, and everyone whose approval is needed has given it. Whether anyone has been handed a copy does not matter. A finished draft that the board has not approved is not ready, and neither is an approved set with a note still missing.",
+          "followups": [
+            "Whose approvals are usually needed?",
+            "Which entities use this date?",
+            "How is this different from being issued?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-subsequent-events.available-to-be-issued.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. is private, with a December 31 year-end.\n\n- **February 20:** a draft is done, except for the debt note.\n- **February 27:** the statements are complete and follow GAAP.\n- **March 4:** the board, whose approval is required, approves them.\n- **March 15:** Koala mails them to its bank.\n\nThe statements are available to be issued on **March 4**, the first day both conditions are met. If a major customer fails on March 2, Koala must consider it, although the statements were already complete. If the customer fails on March 10, it falls outside the window, although the bank did not have its copy yet.",
+          "followups": [
+            "What if the bank's approval were needed too?",
+            "What date would Koala disclose?",
+            "What if an SEC filer had this timeline?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-subsequent-events.available-to-be-issued.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The date decides which events have to be considered, so choosing it carelessly changes the statements. Use the day the draft was complete, and a customer's failure a few days later, before the board has approved anything, goes unnoticed. Receivables that the company already knows are bad stay on the balance sheet.\n\nThe date is also printed in the notes. Readers take it as a promise that the company looked at everything up to then. Giving a later date than the one really used claims a search that no one made, and a lender could rely on it.",
+          "followups": [
+            "What happens to events after this date?",
+            "What must the note say about the date?",
+            "Does an SEC filer ever use this date?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-subsequent-events.available-to-be-issued.card-plain": 1,
+        "far-subsequent-events.available-to-be-issued.card-example": 1,
+        "far-subsequent-events.available-to-be-issued.card-matters": 1
+      }
+    },
+    {
+      "question": "far-subsequent-events.evaluation-date-disclosure",
+      "hash": "c66606b4d538",
+      "answers": [
+        {
+          "id": "far-subsequent-events.evaluation-date-disclosure.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Anyone can look up the day an SEC filer filed its statements, and everyone knows that it had to look for events through that day. There is nothing more to tell.\n\nWith other companies, the reader has no such record. A bank may receive the statements in June without knowing whether the company stopped looking in March or in May. So the note says it outright: \"We looked through March 4.\" It also says what kind of date that is. From then on, the reader knows which months are covered and which ones to ask about.",
+          "followups": [
+            "What are the two kinds of dates?",
+            "How do revised statements handle this disclosure?",
+            "Do governments disclose the date too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-subsequent-events.evaluation-date-disclosure.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. is private. Its notes say: \"The Company evaluated subsequent events through March 4, Year 2, the date the financial statements were available to be issued.\"\n\nA bank receives the statements on June 1. It can see at once that nothing after March 4 is covered, so it asks Bear what has happened in the last three months.\n\nPolar Inc., an SEC filer, filed on March 12. Its notes need no such sentence, because the filing date is public. Naming the kind of date matters because a few entities that are not SEC filers, such as some conduit bond obligors, look through the issuance date instead.",
+          "followups": [
+            "What if Bear's statements are later revised?",
+            "What does \"available to be issued\" mean?",
+            "May an SEC filer disclose the date anyway?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-subsequent-events.evaluation-date-disclosure.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Silence in the notes is easy to misread. A bank that gets statements in June and finds nothing about recent trouble may assume there was none through June. If the company stopped looking on March 4 and lost its largest customer in April, the bank would be lending on a false sense of security.\n\nOne date turns that silence into something the reader can use. \"Nothing to report through March 4\" is a real statement, and it shows where the reader's own questions have to begin.",
+          "followups": [
+            "Which events in the window must be disclosed?",
+            "Why are SEC filers excused from this?",
+            "What if the statements are reissued later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-subsequent-events.evaluation-date-disclosure.card-plain": 1,
+        "far-subsequent-events.evaluation-date-disclosure.card-example": 1,
+        "far-subsequent-events.evaluation-date-disclosure.card-matters": 1
+      }
+    },
+    {
+      "question": "far-subsequent-events.government-evaluation-period",
+      "hash": "cc106e1fb278",
+      "answers": [
+        {
+          "id": "far-subsequent-events.government-evaluation-period.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A city that closes its books on June 30 may take months to finish its statements, and plenty can happen in a city in that time. It keeps looking until the statements are complete and approved, and then it prints the date so that readers know how far the looking went.\n\nThat is the same approach a private company takes, and for the same reason. People who read a city's statements, such as taxpayers and bond buyers, have no easy way to know when it stopped looking unless it tells them.",
+          "followups": [
+            "How does this compare with an SEC filer?",
+            "When are statements \"available to be issued\"?",
+            "Which GASB statement sets this rule?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-subsequent-events.government-evaluation-period.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear City's fiscal year ends June 30. Its statements are complete, with every needed approval, on November 14, and they are posted online on November 30.\n\n- **October 3:** a storm washes out a bridge. This is inside the window, so the city considers it. The storm is a new event, so the June 30 numbers stay as they are, and the city describes the damage in the notes if it is significant.\n- **November 20:** the city sells bonds. This is after the window closed, although the statements were not online yet.\n\nThe notes state that the city evaluated subsequent events through November 14.",
+          "followups": [
+            "What if approval had come on November 25?",
+            "What if a May accident were settled in October?",
+            "Would a private company use the same date?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-subsequent-events.government-evaluation-period.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Investors hold a city's bonds for decades, and they often read its statements half a year after the fiscal year ended. If a storm destroyed the water plant in October and the statements said nothing, those investors would be pricing the bonds on facts that were no longer true.\n\nThe printed date matters even when there is nothing to report. A bond buyer reading in January cannot tell whether silence about the fall means \"nothing happened\" or \"we stopped looking in September.\" With the date, the buyer knows which months to ask about.",
+          "followups": [
+            "What are the two types of subsequent events?",
+            "What does the note on a new event include?",
+            "Which businesses also disclose this date?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-subsequent-events.government-evaluation-period.card-plain": 1,
+        "far-subsequent-events.government-evaluation-period.card-example": 1,
+        "far-subsequent-events.government-evaluation-period.card-matters": 1
+      }
+    },
+    {
+      "question": "far-subsequent-events.recognized-vs-nonrecognized",
+      "hash": "5d940a5e9294",
+      "answers": [
+        {
+          "id": "far-subsequent-events.recognized-vs-nonrecognized.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Suppose you learn in January that your roof had been leaking since November. Your house was worth less on December 31 than you thought, so your December figure was wrong, and you fix it. That is Type I.\n\nNow suppose a tree falls on the house in January. On December 31, the house was fine. Your December figure was right, and the tree is a new misfortune. You tell people about it, but you do not go back and change December. That is Type II. The news comes in January both times. What differs is when the trouble began.",
+          "followups": [
+            "Which subsequent events change the numbers?",
+            "How do gains break this pattern?",
+            "Why are income taxes an exception?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-subsequent-events.recognized-vs-nonrecognized.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. has a December 31 year-end and issues its statements in March.\n\n**January 20.** A customer that has been missing payments since October files for bankruptcy, owing $60,000 that Grizzly now expects to lose. The customer was already failing at year-end, so this is **Type I**. If Grizzly had allowed nothing for the account, it records $60,000 more of credit losses at December 31.\n\n**January 25.** Grizzly sells $1,000,000 of new stock. Nothing about that sale existed at year-end, so it is **Type II**. The December 31 balance sheet does not change, and the notes describe the sale if it is significant.",
+          "followups": [
+            "What if the customer had failed because of a fire?",
+            "Why is a stock sale not a condition at year-end?",
+            "What entry adjusts the $60,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-subsequent-events.recognized-vs-nonrecognized.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The test keeps each year's numbers in the right year. Merely disclose a Type I event, and the company publishes a balance sheet it already knows is wrong: a $60,000 receivable from a failed customer still counted as an asset.\n\nBook a Type II event, and the December 31 statements describe a company that did not exist on that date. Record January's $1,000,000 stock sale in December, and the balance sheet shows cash the company did not have. A lender testing whether it was solvent at year-end would get the wrong answer.",
+          "followups": [
+            "When can a Type II event go unmentioned?",
+            "Which Type II event changes earnings per share?",
+            "What does a Type II note have to include?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-subsequent-events.recognized-vs-nonrecognized.card-plain": 1,
+        "far-subsequent-events.recognized-vs-nonrecognized.card-example": 1,
+        "far-subsequent-events.recognized-vs-nonrecognized.card-matters": 1
+      }
+    },
+    {
+      "question": "far-subsequent-events.lawsuit-settlement-adjustment",
+      "hash": "8d34f9e1e24a",
+      "answers": [
+        {
+          "id": "far-subsequent-events.lawsuit-settlement-adjustment.card-plain.v1",
+          "preset": "card-plain",
+          "text": "At year-end the company knew it would probably have to pay for the accident, but it had to guess how much. It guessed $90,000. Before the statements went out, it learned the real number: $140,000.\n\nThe accident happened during the year, so the company owed that money on December 31. It simply did not know the amount yet. Since the statements are still open, the guess is replaced by the fact. Leaving in a number that everyone now knows is wrong would help no one.",
+          "followups": [
+            "What if the settlement came after issuance?",
+            "What if it had settled for only $70,000?",
+            "What if nothing had been accrued at year-end?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-subsequent-events.lawsuit-settlement-adjustment.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Classify the event.** The accident happened before year-end, so the settlement is evidence about a condition that already existed: Type I, adjust.\n2. **Find what the liability should be.** The settlement fixes it at $140,000.\n3. **Find what is already recorded.** $90,000.\n4. **Record the difference.** $140,000 - $90,000 = **$50,000**, debited to loss from litigation and credited to the liability.\n5. **Check.** $90,000 + $50,000 = $140,000.\n\nThe slip is to record the full $140,000 on top of the $90,000, which would leave a liability of $230,000.",
+          "followups": [
+            "What if the settlement had been $75,000?",
+            "What is the entry when the $140,000 is paid?",
+            "What if the accident had happened in January?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-subsequent-events.lawsuit-settlement-adjustment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Leave the accrual at $90,000, and liabilities are $50,000 too low and income is $50,000 too high in statements that the company knows are wrong as it issues them. A lender would count $50,000 of income and equity that is already spoken for.\n\nThe cost does not go away. It falls into next year, which then shows a $50,000 loss from an accident it had nothing to do with. Anyone comparing the two years would think things got worse when only the bookkeeping was late.",
+          "followups": [
+            "Does disclosing the settlement instead fix this?",
+            "How are gains from lawsuits treated?",
+            "When is a lawsuit loss accrued in the first place?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-subsequent-events.lawsuit-settlement-adjustment.card-plain": 1,
+        "far-subsequent-events.lawsuit-settlement-adjustment.card-steps": 1,
+        "far-subsequent-events.lawsuit-settlement-adjustment.card-matters": 1
+      }
+    },
+    {
+      "question": "far-subsequent-events.suit-filed-after-year-end",
+      "hash": "3ecad524fe14",
+      "answers": [
+        {
+          "id": "far-subsequent-events.suit-filed-after-year-end.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If you back into a parked car in December and the owner's letter comes in January, when did you become responsible? In December, when you hit the car. The letter only made it official.\n\nA lawsuit works the same way. The filing is paperwork. The accident is what may have created the obligation, and it happened before the year ended. So the company treats what it learns in January as information about December, and it adjusts its estimate if it now sees a probable loss that it can measure.",
+          "followups": [
+            "What if the loss is only reasonably possible?",
+            "What if the suit is never settled before issuance?",
+            "What about a claim that no one has filed yet?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-subsequent-events.suit-filed-after-year-end.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. has a December 31 year-end and issues its statements in March.\n\n**First suit.** On December 28, a shelf falls on a customer, who sues on January 22. By February, Koala judges a loss of $70,000 to be probable. The accident happened before year-end, so Koala accrues **$70,000 at December 31**.\n\n**Second suit.** On January 5, another customer slips on ice, and sues on January 30. That accident happened in the new year, so nothing is accrued at December 31. Koala discloses the suit if leaving it out would mislead readers.\n\nThe filing dates are eight days apart. The accident dates put the two suits in different years.",
+          "followups": [
+            "What if the first suit settles for $85,000 in February?",
+            "What if the $70,000 could not be estimated?",
+            "When does the second loss affect income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-subsequent-events.suit-filed-after-year-end.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Injured people often take weeks or months to sue. If the filing date decided the year, accidents from late in the year would nearly always slip into the next one, and year-end liabilities would be too low every time.\n\nFor a $70,000 loss like this, the old year's income would be $70,000 too high and its liabilities $70,000 too low. A lender would see a clean balance sheet although the company already knew about the injury. The next year would then take a loss for something that happened before it began.",
+          "followups": [
+            "What makes a January suit Type II?",
+            "How does a settlement before issuance change the accrual?",
+            "What if the company is the one suing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-subsequent-events.suit-filed-after-year-end.card-plain": 1,
+        "far-subsequent-events.suit-filed-after-year-end.card-example": 1,
+        "far-subsequent-events.suit-filed-after-year-end.card-matters": 1
+      }
+    },
+    {
+      "question": "far-subsequent-events.type-ii-examples",
+      "hash": "cfca91f9df68",
+      "answers": [
+        {
+          "id": "far-subsequent-events.type-ii-examples.card-plain.v1",
+          "preset": "card-plain",
+          "text": "What do these events have in common? On December 31, none of them had started. The warehouse was standing, the other company had not been bought, and the bonds had not been sold. The December picture was accurate, so nothing in it needs correcting.\n\nStill, a reader in March is making decisions about the future, and these events change it. So the company leaves the numbers alone and tells the story in a note. The past stays as it was, and the reader is not caught off guard.",
+          "followups": [
+            "What does the note have to include?",
+            "When would an event be too small to disclose?",
+            "What events look like these but are Type I?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-subsequent-events.type-ii-examples.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries has four events in January and February, before it issues its December 31 statements:\n\n- It buys a competitor for $4 million: **Type II**.\n- It issues $2 million of bonds to pay for part of the purchase: **Type II**.\n- Its investments lose $90,000 of market value: **Type II**.\n- It settles a suit over a product that failed last September, for $35,000 more than it had accrued: **Type I**.\n\nThe first three began after year-end, so they are disclosed if significant. Only the last changes the December 31 numbers, by $35,000. It is the smallest of the four, but its cause lies in the old year.",
+          "followups": [
+            "When would pro forma data be useful here?",
+            "What if the September product had failed in January?",
+            "Is the lost investment value ever recorded?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-subsequent-events.type-ii-examples.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Adjusting for these events would put things on the December 31 balance sheet that were not there. Panda would show a competitor's buildings and $2 million of bonds that did not yet exist, and a reader checking its year-end debt would be wrong by $2 million.\n\nSaying nothing is no better. An investor who reads in March that a company owes $3 million, when it has just borrowed $2 million more, is deciding on old news. The note closes that gap without rewriting the past, and the new year's statements then record the event where it belongs.",
+          "followups": [
+            "Which customer bankruptcies belong on this list?",
+            "Is a stock dividend declared in January on this list?",
+            "What date closes the window for these events?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-subsequent-events.type-ii-examples.card-plain": 1,
+        "far-subsequent-events.type-ii-examples.card-example": 1,
+        "far-subsequent-events.type-ii-examples.card-matters": 1
+      }
+    },
+    {
+      "question": "far-subsequent-events.inventory-sale-vs-investment-decline",
+      "hash": "d7ab0c3e414a",
+      "answers": [
+        {
+          "id": "far-subsequent-events.inventory-sale-vs-investment-decline.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Both are bad news in January, but they say different things about December.\n\nIf goods were already damaged or out of style at year-end, a low January sale proves what they were worth all along. December's figure was too high, and now the company knows.\n\nInvestments with a market price are different. The price on December 31 was the true price on December 31. Buyers and sellers agreed on it that day. If the price drops in February, something changed in February. It does not show that December's price was wrong.",
+          "followups": [
+            "What if the goods were ruined by a January flood?",
+            "What is net realizable value?",
+            "Which year reports the drop in investments?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-subsequent-events.inventory-sale-vs-investment-decline.card-example.v1",
+          "preset": "card-example",
+          "text": "At December 31, Cub Co. holds winter coats that cost $80,000 and shares with a market value of $50,000. It has not yet issued its statements.\n\n**Coats.** They went out of style in the fall. On January 15, Cub sells them all for $62,000, with no selling costs. The sale confirms what they were worth at year-end, so Cub writes them down by $80,000 - $62,000 = **$18,000** at December 31.\n\n**Shares.** By February 1, their market value is $38,000. Cub still reports them at **$50,000** at December 31. It discloses the $12,000 drop only if leaving it out would mislead readers.",
+          "followups": [
+            "What is the entry for the $18,000 write-down?",
+            "What if the coats had sold for $85,000?",
+            "What would a note on the share prices say?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-subsequent-events.inventory-sale-vs-investment-decline.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Ignoring the inventory sale means issuing a balance sheet that lists $80,000 of goods the company has already sold for $62,000. Assets and income are both $18,000 too high, and a lender counting that inventory as security is counting on money that never came.\n\nAdjusting the investments would cause its own trouble. If February's price could replace December's, why not March's? A company could pick whichever date suited it. Keeping the year-end price gives every company the same rule and every reader the same date.",
+          "followups": [
+            "How do I tell whether a condition existed at year-end?",
+            "Which other losses are only disclosed?",
+            "What happens if the investments recover by March?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-subsequent-events.inventory-sale-vs-investment-decline.card-plain": 1,
+        "far-subsequent-events.inventory-sale-vs-investment-decline.card-example": 1,
+        "far-subsequent-events.inventory-sale-vs-investment-decline.card-matters": 1
+      }
+    },
+    {
+      "question": "far-subsequent-events.type-ii-disclosure",
+      "hash": "38514329dfe5",
+      "answers": [
+        {
+          "id": "far-subsequent-events.type-ii-disclosure.card-plain.v1",
+          "preset": "card-plain",
+          "text": "On December 31 the warehouse was standing, so the balance sheet is right to show it. But a reader in March deserves to know that it is gone.\n\nThe note answers the two questions anyone would ask: what happened, and how much will it cost? If the company does not know the cost yet, it has to say that. Leaving the amount out without a word would make the reader guess whether the problem is small or huge. \"We cannot estimate it yet\" is useful to know in its own right.",
+          "followups": [
+            "When does the loss reach the income statement?",
+            "What if insurance covers the whole loss?",
+            "Would a small fire need a note?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-subsequent-events.type-ii-disclosure.card-example.v1",
+          "preset": "card-example",
+          "text": "On February 2, Year 2, a flood ruins equipment at Kodiak Co.'s plant. Its Year 1 statements have not been issued. The notes might say:\n\n\"On February 2, Year 2, a flood destroyed equipment at the Company's plant. The Company estimates an uninsured loss of approximately $150,000. The event occurred after the balance sheet date and is not reflected in these financial statements.\"\n\nThe equipment stays on the December 31, Year 1, balance sheet at its usual carrying amount, and the loss goes in Year 2's income. If the damage were still being inspected, the second sentence would say that an estimate cannot yet be made.",
+          "followups": [
+            "What if the flood had come on December 30?",
+            "When would pro forma data be used instead?",
+            "What if the statements had already been issued?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-subsequent-events.type-ii-disclosure.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose the warehouse secures a loan. Without a note, the bank reads a balance sheet that shows the building and has no idea that it burned down six weeks later. It might even lend more against it.\n\nA vague note does little better. \"A fire occurred in January\" could mean a scorched wall or a $2 million loss, and readers will imagine the worst or the best. Booking the loss in the old year would go wrong the other way: last year's income would carry a cost that this year's results should bear.",
+          "followups": [
+            "What makes omitting an event misleading?",
+            "Which year reports the fire loss?",
+            "How do other casualties compare with a fire?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-subsequent-events.type-ii-disclosure.card-plain": 1,
+        "far-subsequent-events.type-ii-disclosure.card-example": 1,
+        "far-subsequent-events.type-ii-disclosure.card-matters": 1
+      }
+    },
+    {
+      "question": "far-subsequent-events.customer-bankruptcy",
+      "hash": "970f61d961f3",
+      "answers": [
+        {
+          "id": "far-subsequent-events.customer-bankruptcy.card-plain.v1",
+          "preset": "card-plain",
+          "text": "The bankruptcy filing is the same in both cases. What matters is the story behind it.\n\nIf the customer had been sliding for months, its debt to you was already a bad bet on December 31. The filing only confirms it, so you fix the December number.\n\nIf the customer was healthy on December 31 and a January fire wiped it out, the receivable really was good at year-end. The loss is new. You tell readers about it, and it hits the books in the new year. So look past the headline and ask when the trouble started.",
+          "followups": [
+            "What entry records the adjustment?",
+            "What must a note about the January fire include?",
+            "What evidence shows a customer was already failing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-subsequent-events.customer-bankruptcy.card-example.v1",
+          "preset": "card-example",
+          "text": "Two of Polar Inc.'s customers go bankrupt in January, before its December 31 statements are issued.\n\n**The first owes $50,000.** It had been paying late since August and lost its biggest contract in November. It was already in trouble at year-end, so Polar, which had allowed nothing for it and expects to collect nothing, adjusts:\n\n```journal\nDr. Credit loss expense[x] 50,000\nCr. Allowance for credit losses[ca] 50,000\n```\n\n**The second owes $30,000.** It was healthy until a tornado destroyed its plant on January 18. Polar makes no entry at December 31 and discloses the loss if it is significant.",
+          "followups": [
+            "What if Polar had already allowed $20,000 for the first?",
+            "In which year is the $30,000 loss recorded?",
+            "What if the first customer pays part of its debt?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-subsequent-events.customer-bankruptcy.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Treat a slow failure as new news, and the company reports $50,000 of receivables and income that it already knows it does not have. A bank that lends against receivables would be advancing cash on a debt from a bankrupt customer.\n\nTreat the storm as old news, and the error reverses: December's income takes a loss that December did not cause, and the company looks careless about credit when it was only unlucky. Asking why the customer failed gives each year its own losses.",
+          "followups": [
+            "How does the allowance absorb this kind of loss?",
+            "Does the size of the receivable affect the type?",
+            "Which other January events confirm December conditions?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-subsequent-events.customer-bankruptcy.card-plain": 1,
+        "far-subsequent-events.customer-bankruptcy.card-example": 1,
+        "far-subsequent-events.customer-bankruptcy.card-matters": 1
+      }
+    },
+    {
+      "question": "far-subsequent-events.income-tax-exception",
+      "hash": "dd55d396765c",
+      "answers": [
+        {
+          "id": "far-subsequent-events.income-tax-exception.card-plain.v1",
+          "preset": "card-plain",
+          "text": "By the usual test, you would expect an adjustment. The dispute was about an old tax return, so it existed at year-end, and the settlement seems to reveal the true amount.\n\nIncome taxes have a rule of their own. The company measures its taxes with what it knew and what the law said on December 31, and it stops there. A settlement in February is new information for the new year. The same is true of a tax rate that Congress changes in January: on December 31, the old rate was still the law. This is an exception to learn as an exception.",
+          "followups": [
+            "How would an ordinary lawsuit be treated instead?",
+            "What is an uncertain tax position?",
+            "What does the note on the settlement say?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-subsequent-events.income-tax-exception.card-example.v1",
+          "preset": "card-example",
+          "text": "At December 31, Year 1, Bear Co. has an $80,000 liability for a tax position that the tax authority is questioning. On February 10, Year 2, before its statements are issued, Bear settles for $55,000.\n\n**Year 1:** the liability stays at $80,000. Bear discloses the settlement if it is significant.\n\n**Year 2:** Bear records the $25,000 difference ($80,000 - $55,000) as a reduction of income tax expense.\n\nNow suppose the $80,000 had been accrued for a customer's lawsuit over a Year 1 injury, also settled for $55,000. That would be a Type I event, and Bear would cut the Year 1 liability to $55,000.",
+          "followups": [
+            "What if Bear settled for more than $80,000?",
+            "What if new facts emerged before December 31?",
+            "What if a new tax rate passed in January?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-subsequent-events.income-tax-exception.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Apply the ordinary Type I habit here, and Year 1's tax expense changes for something that belongs to Year 2. With an $80,000 liability settled for $55,000, Year 1 income would be $25,000 too high and Year 2's too low.\n\nA new tax rate shows how large this can get. If a rate cut from 25% to 21% passed in January, a company with $1,000,000 of taxable temporary differences would shift $40,000 of income into the wrong year. Using the law in force at the balance sheet date keeps every company's December 31 statements on the same law.",
+          "followups": [
+            "Which topic of the codification sets this rule?",
+            "When are deferred taxes remeasured for a new rate?",
+            "Is the settlement always disclosed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-subsequent-events.income-tax-exception.card-plain": 1,
+        "far-subsequent-events.income-tax-exception.card-example": 1,
+        "far-subsequent-events.income-tax-exception.card-matters": 1
+      }
+    },
+    {
+      "question": "far-subsequent-events.pro-forma-data",
+      "hash": "68bb22e8c8ff",
+      "answers": [
+        {
+          "id": "far-subsequent-events.pro-forma-data.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Pro forma data are a \"what if\" picture. The real balance sheet says the company owed $3,000,000 on December 31, and that is true. But it borrowed so much in January that a sentence in the notes may not get the point across.\n\nSo the company shows a second set of figures beside the first: what December 31 would have looked like if the bonds had already been sold. The reader can compare the two and see how much changed. The real statements stay as they are, because the bonds really did not exist yet.",
+          "followups": [
+            "What kinds of events deserve pro forma data?",
+            "Would total assets change in the pro forma data?",
+            "Is pro forma data required for every bond issue?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-subsequent-events.pro-forma-data.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Balance sheet.** The bonds did not exist on December 31, so they are left out. Total liabilities are **$3,000,000**.\n2. **Pro forma.** Pretend the bonds were issued on December 31: $3,000,000 + $2,000,000 = **$5,000,000**.\n3. **Remember the other side.** If the bonds were sold for $2,000,000 of cash, pro forma cash is $2,000,000 higher too, and equity does not change.\n\nThe slip is to put the $5,000,000 on the balance sheet itself. The January issue is a Type II event, so it never changes the year-end numbers. Pro forma figures only stand beside them.",
+          "followups": [
+            "What if the bonds were used to buy a company?",
+            "Where are the pro forma figures presented?",
+            "How would a new stock issue look in pro forma data?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-subsequent-events.pro-forma-data.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Borrowing $2,000,000 on top of $3,000,000 raises the company's debt by two thirds. A supplier who skims the balance sheet and misses a sentence in the notes would think it far safer than it is. Two columns side by side are hard to miss.\n\nPutting the bonds on the year-end balance sheet would be wrong too, because it would overstate December 31 liabilities by $2,000,000 and cash along with them. And if companies did this for every January event, readers would have trouble telling what happened from what might have been.",
+          "followups": [
+            "What does an ordinary Type II note include?",
+            "How do full pro forma statements appear?",
+            "Which other events could be significant enough?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-subsequent-events.pro-forma-data.card-plain": 1,
+        "far-subsequent-events.pro-forma-data.card-steps": 1,
+        "far-subsequent-events.pro-forma-data.card-matters": 1
+      }
+    },
+    {
+      "question": "far-subsequent-events.net-effect-of-three-events",
+      "hash": "b1b6ac54c717",
+      "answers": [
+        {
+          "id": "far-subsequent-events.net-effect-of-three-events.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Put the same question to each event: was this already true on December 31?\n\nThe injury happened last year, so the company already owed something for it. The settlement just gives the exact amount, and $20,000 more goes into last year's loss. The fire is by far the largest event, but on December 31 the building was fine. The stocks were worth what the market said they were worth that day. Size and drama play no part in the test. Only the date of the cause does.",
+          "followups": [
+            "What would the notes say about the fire?",
+            "What if the fire had happened on December 31?",
+            "In which year is the $500,000 loss reported?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-subsequent-events.net-effect-of-three-events.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries has three events in February, before it issues its December 31 statements:\n\n- A customer that had been failing since last summer goes bankrupt. It owes $15,000 more than Panda had allowed for: **adjust, $15,000**.\n- Panda sells inventory for $8,000 less than cost. The goods were damaged last November: **adjust, $8,000**.\n- Panda issues $1,000,000 of new stock: **no adjustment**, disclosed if significant.\n\nThe year-end adjustment is $15,000 + $8,000 = **$23,000** of added loss. The stock sale is the biggest event of the three, and it changes no number at December 31.",
+          "followups": [
+            "What if the goods had been damaged in January?",
+            "What are the entries for the $23,000?",
+            "What if the customer's failure came from a February fire?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-subsequent-events.net-effect-of-three-events.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A $500,000 fire is hard to leave out of the statements, and that is the trap. Booking all three events would add $595,000 of loss to last year and could turn a profitable year into a loss that it did not have.\n\nBooking none of them leaves last year's income $20,000 too high, with a liability the company knows is short. A reader needs both halves: last year's numbers as they really were, and a note saying that this year has started with a large fire.",
+          "followups": [
+            "How are material Type II events described?",
+            "What if the suit had settled for less than accrued?",
+            "Could the share price drop be left out entirely?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-subsequent-events.net-effect-of-three-events.card-plain": 1,
+        "far-subsequent-events.net-effect-of-three-events.card-example": 1,
+        "far-subsequent-events.net-effect-of-three-events.card-matters": 1
+      }
+    },
+    {
+      "question": "far-subsequent-events.stock-dividend-after-year-end",
+      "hash": "72fdfae7a751",
+      "answers": [
+        {
+          "id": "far-subsequent-events.stock-dividend-after-year-end.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A stock dividend cuts the same pizza into more slices. Nobody has more pizza, but each slice is smaller.\n\nEarnings per share is the size of one slice. If last year's figure used the old, bigger slices and next year's used the new, smaller ones, the company would seem to shrink when only the knife had been busy. So every year shown is recut into the new slices. Nothing else in the statements moves, because no cash or other resource came in or went out.",
+          "followups": [
+            "Does a stock split work the same way?",
+            "Would a cash dividend change earnings per share?",
+            "What if shares were sold for cash after year-end?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-subsequent-events.stock-dividend-after-year-end.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. had 100,000 shares outstanding for all of Year 1 and Year 2, with net income of $440,000 in Year 1 and $550,000 in Year 2. On January 20, Year 3, before its Year 2 statements are issued, it declares a 10% stock dividend. The share count becomes 110,000.\n\n| | Before | As reported |\n|---|---:|---:|\n| Year 1 | $4.40 | $4.00 |\n| Year 2 | $5.50 | $5.00 |\n\n$440,000 ÷ 110,000 = $4.00, and $550,000 ÷ 110,000 = $5.00. Net income and the December 31 balance sheet stay the same. The notes disclose the stock dividend.",
+          "followups": [
+            "What if Kodiak had declared a 2-for-1 split instead?",
+            "What if it had sold 10,000 shares for cash?",
+            "What if the dividend came after issuance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-subsequent-events.stock-dividend-after-year-end.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suppose the company earns $550,000 both this year and next. With this year left at $5.50 a share and next year at $5.00, a shareholder sees a 9% drop and may sell, though profit did not fall by a dollar.\n\nRestating also keeps the figure in line with the shares people hold today. By the time the statements come out, an investor owns the new, smaller shares and is paying a price for one of them. Earnings per old share would make the stock look cheaper than it is.",
+          "followups": [
+            "Why do the other statement numbers stay the same?",
+            "How is this different from issuing new shares?",
+            "Is a stock dividend a liability once declared?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-subsequent-events.stock-dividend-after-year-end.card-plain": 1,
+        "far-subsequent-events.stock-dividend-after-year-end.card-example": 1,
+        "far-subsequent-events.stock-dividend-after-year-end.card-matters": 1
+      }
+    },
+    {
+      "question": "far-subsequent-events.fraud-found-after-year-end",
+      "hash": "b4e9bb0f0eec",
+      "answers": [
+        {
+          "id": "far-subsequent-events.fraud-found-after-year-end.card-plain.v1",
+          "preset": "card-plain",
+          "text": "If a cashier took the money in October, it was gone on December 31, whether or not anyone knew. Finding out in January does not move the theft to January.\n\nSo the December statements, as drafted, list something the company did not have. The discovery is late news about the old year, and the numbers are corrected before the statements go out. Ask when the fraud happened, not when someone opened the drawer and saw that it was empty.",
+          "followups": [
+            "What if the fraud continued into January?",
+            "What if it is discovered after the statements are issued?",
+            "What if the amount can only be estimated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-subsequent-events.fraud-found-after-year-end.card-example.v1",
+          "preset": "card-example",
+          "text": "In February, before its Year 1 statements are issued, Cub Co. finds that a warehouse manager stole goods and covered it up with false counts. Goods that cost $45,000 were taken during Year 1, and another $5,000 in January of Year 2.\n\nCub corrects December 31, Year 1, for the goods already missing then:\n\n```journal\nDr. Loss from inventory theft[lo] 45,000\nCr. Inventory[a] 45,000\n```\n\nThe $5,000 is a loss of Year 2, because those goods were still in the warehouse at year-end. One discovery falls into two years, split by when the goods left.",
+          "followups": [
+            "Would the January theft be disclosed?",
+            "What if insurance may repay part of the loss?",
+            "What if the manager had faked sales instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-subsequent-events.fraud-found-after-year-end.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A note alone would not be enough. The balance sheet would still list $45,000 of goods that left the building months ago, and income would be $45,000 too high, in statements issued by people who knew better. A bank lending against that inventory would have security that does not exist.\n\nThe owner is hurt as well. If the loss is pushed into the new year, last year looks normal, and it becomes harder to see when the theft began, how long it went on, and which controls failed.",
+          "followups": [
+            "What makes this Type I and not Type II?",
+            "What other events confirm year-end conditions?",
+            "When would a theft only be disclosed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-subsequent-events.fraud-found-after-year-end.card-plain": 1,
+        "far-subsequent-events.fraud-found-after-year-end.card-example": 1,
+        "far-subsequent-events.fraud-found-after-year-end.card-matters": 1
+      }
+    },
+    {
+      "question": "far-subsequent-events.gain-settled-after-year-end",
+      "hash": "2cbc29733012",
+      "answers": [
+        {
+          "id": "far-subsequent-events.gain-settled-after-year-end.card-plain.v1",
+          "preset": "card-plain",
+          "text": "Losses and gains are not mirror images. Bad news is counted once it is likely. Good news waits until it is real.\n\nOn December 31, Grizzly had a lawsuit and high hopes. It had no agreement and no right to any money. The deal came on February 5, so the gain became real on February 5, in Year 2. Year 1 can mention it in a note, but it cannot count it. The other side has no such comfort: it caused the harm in Year 1, so it books its loss in Year 1.",
+          "followups": [
+            "Why are gains and losses treated differently?",
+            "What if the settlement had come on December 30?",
+            "What entry does Grizzly make in Year 2?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-subsequent-events.gain-settled-after-year-end.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. sued a supplier over bad steel delivered in Year 1. On January 25, Year 2, before either company issues its Year 1 statements, the supplier agrees to pay Koala $120,000.\n\n- **Koala, the plaintiff:** no receivable and no gain in Year 1, only a note. It recognizes the $120,000 gain in **Year 2**.\n- **The supplier, the defendant:** the bad steel was delivered in Year 1, so the settlement is a Type I event. Its liability at the end of **Year 1** becomes $120,000.\n\nOne agreement, signed on one day, falls in two different years, depending on which side of it you are on.",
+          "followups": [
+            "What if the supplier had accrued $90,000?",
+            "What if the settlement is still unpaid in March?",
+            "What would Koala's Year 1 note say?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-subsequent-events.gain-settled-after-year-end.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Recording the $450,000 in Year 1 would show income and a receivable that Grizzly had no right to on December 31. If the talks had broken down in February, there would have been nothing to collect, and the gain would have to be taken back.\n\nIt would also flatter the year. An investor might pay more for the stock, or a board might pay a bonus, because of a one-time gain that had not happened yet. The note gives readers the good news without letting it into the numbers too early.",
+          "followups": [
+            "What does \"realized\" mean for a gain?",
+            "How would a loss of the same size be treated?",
+            "Which other gains wait like this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-subsequent-events.gain-settled-after-year-end.card-plain": 1,
+        "far-subsequent-events.gain-settled-after-year-end.card-example": 1,
+        "far-subsequent-events.gain-settled-after-year-end.card-matters": 1
+      }
+    },
+    {
+      "question": "far-subsequent-events.cash-dividend-after-year-end",
+      "hash": "0dfd9dfd5eaa",
+      "answers": [
+        {
+          "id": "far-subsequent-events.cash-dividend-after-year-end.card-plain.v1",
+          "preset": "card-plain",
+          "text": "A dividend becomes a debt when the board votes for it. Before the vote, shareholders may expect the money, but the company does not owe it.\n\nThe December vote came before year-end, so that $50,000 was owed on December 31, even though the checks went out in January. The January vote came too late. It may be paid from last year's profits, and last year's statements may still be unfinished, but on December 31 no one had promised anything. The company tells readers about it and records it in the new year.",
+          "followups": [
+            "What is the entry on December 18?",
+            "Do the record or payment dates matter?",
+            "How are preferred dividends in arrears treated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-subsequent-events.cash-dividend-after-year-end.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the size of each dividend.** 100,000 × $0.50 = $50,000.\n2. **Test the December dividend.** It was declared on December 18, before year-end, so it is a liability of $50,000. The January 12 payment date does not matter.\n3. **Test the January dividend.** It was declared on January 28, after year-end, so it adds $0 at December 31. It is disclosed if material.\n4. **Total.** $50,000 + $0 = **$50,000**.\n\nThe slips go in two directions: $100,000 for counting both, because both were declared before the statements came out, or $0 because nothing had been paid by year-end.",
+          "followups": [
+            "What if the January dividend were a stock dividend?",
+            "What if the first dividend were declared January 2?",
+            "Does the liability change if shares are issued in January?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-subsequent-events.cash-dividend-after-year-end.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Counting the January dividend makes December 31 liabilities $50,000 too high and retained earnings $50,000 too low. A lender checking the company's debt limits would see an obligation that did not exist on that date.\n\nLeaving out the December dividend, because the cash had not moved, is the more dangerous error. The company really did owe shareholders $50,000, and the cash on the balance sheet was already promised. A supplier would think that money was free to pay bills. The declaration date settles both questions.",
+          "followups": [
+            "Why doesn't a cash dividend restate earnings per share?",
+            "When does a January declaration need a note?",
+            "Are dividends payable current or noncurrent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-subsequent-events.cash-dividend-after-year-end.card-plain": 1,
+        "far-subsequent-events.cash-dividend-after-year-end.card-steps": 1,
+        "far-subsequent-events.cash-dividend-after-year-end.card-matters": 1
+      }
+    },
+    {
+      "question": "far-subsequent-events.sale-plan-after-year-end",
+      "hash": "fab4ebcf1f7a",
+      "answers": [
+        {
+          "id": "far-subsequent-events.sale-plan-after-year-end.card-plain.v1",
+          "preset": "card-plain",
+          "text": "On December 31, the company was using the building and had made no commitment to sell it. A decision in February cannot change how the building was being used in December. So the balance sheet shows it as what it was: an ordinary working asset, at its normal depreciated amount.\n\nThe decision still matters to a reader in March, so a note explains that a sale is planned, why, and roughly when. The new label, the end of depreciation, and any write-down come in the year when the company really made the commitment.",
+          "followups": [
+            "What are the held-for-sale criteria?",
+            "How is the asset measured once it is reclassified?",
+            "What if the commitment had come on December 28?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-subsequent-events.sale-plan-after-year-end.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. owns a plant with a carrying amount of $600,000 at December 31, Year 1. Its fair value less costs to sell is $520,000. On February 12, Year 2, before the statements are issued, Bear commits to a plan to sell, and all of the held-for-sale criteria are met.\n\n- **Year 1:** the plant stays in property, plant, and equipment at **$600,000**. The notes describe the planned sale.\n- **Year 2:** Bear reclassifies the plant, stops depreciating it, and measures it at the lower of the two amounts. That is when any write-down is recorded.\n\nHad the criteria been met on December 20, Year 1, the write-down to $520,000 would belong to Year 1.",
+          "followups": [
+            "Why is this a Type II event?",
+            "What must the notes say about the sale?",
+            "What if the plant were sold by February 28?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        },
+        {
+          "id": "far-subsequent-events.sale-plan-after-year-end.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Reclassifying the plant at December 31 would put an $80,000 write-down in a year when the company was still running it and had no plan to stop. Year 1 income would be $80,000 too low, and the balance sheet would tell investors that the plant was already on its way out.\n\nSaying nothing would mislead them in the other direction. If the plant makes a fifth of the company's products, anyone forecasting next year's sales needs to know that it is for sale. The note gives them that without moving the loss.",
+          "followups": [
+            "When does depreciation stop?",
+            "Which other January decisions are only disclosed?",
+            "How does this compare with a fire after year-end?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-24"
+        }
+      ],
+      "versions": {
+        "far-subsequent-events.sale-plan-after-year-end.card-plain": 1,
+        "far-subsequent-events.sale-plan-after-year-end.card-example": 1,
+        "far-subsequent-events.sale-plan-after-year-end.card-matters": 1
+      }
+    }
+  ]
+}
