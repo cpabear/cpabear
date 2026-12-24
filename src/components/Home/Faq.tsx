@@ -34,9 +34,9 @@ function useItems(): Item[] {
       a: (
         <>
           We use the history and Ask AI chats of readers with an account to run CPA Bear, to
-          improve it, and for research on how people study for the exam. We never sell it, and
-          nothing we publish identifies you. Without an account, we save nothing about what you
-          read or answer. The <Link to="/privacy">Privacy Policy</Link> has the details.
+          improve it, and for research on how people study for the exam. Nothing we publish
+          identifies you. Without an account, we save nothing about what you read or answer.
+          The <Link to="/privacy">Privacy Policy</Link> has the details.
         </>
       ),
     },

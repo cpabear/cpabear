@@ -56,11 +56,11 @@ These rules hold for research:
 - We do not give researchers outside CPA Bear data that identifies you.
 - You can keep your data out of research at any time and go on using your account as before. Write to us at the address below.
 
-We do not use your data for advertising, and we do not make decisions about you with it, such as whether you are ready for the exam or qualified for a job. If we ever want to use data we already have for a purpose this policy does not cover, we will ask you first.
+We do not use your data to make decisions about you, such as whether you are ready for the exam or qualified for a job. If we ever want to use data we already have for a purpose this policy does not cover, we will ask you first.
 
 ## Who else handles it
 
-We do not sell your personal information, and we do not share it for advertising. These companies handle some of it so that the site can work:
+These companies handle some of your data so that the site can work:
 
 - **Cloudflare** hosts the site and its database and sends its emails.
 - **Anthropic** runs Claude, the AI model behind Ask AI. When you ask a question, we send Anthropic your question, the chat so far, and the study context described above. We do not send your name or email address, so leave them out of your questions too. Under its [commercial terms](https://www.anthropic.com/legal/commercial-terms), Anthropic may not train its models on what we send. It [says](https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data) that it deletes this data within 30 days, with exceptions such as content flagged for misuse.
@@ -73,7 +73,7 @@ We may also disclose data when the law requires it, or to protect people or the 
 
 ## Cookies
 
-We set cookies only to sign you in and keep you signed in. There are no advertising or analytics cookies. Because we do not track you across sites, the site works the same way whether or not your browser sends a "Do Not Track" signal.
+We set cookies only to sign you in and keep you signed in. The site works the same way whether or not your browser sends a "Do Not Track" signal.
 
 ## How long we keep it
 
