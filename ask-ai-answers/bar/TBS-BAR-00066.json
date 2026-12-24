@@ -1,0 +1,47 @@
+{
+  "question": "TBS-BAR-00066",
+  "hash": "a927a354f21c",
+  "answers": [
+    {
+      "id": "TBS-BAR-00066.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "The rules depend on whether software is for sale or for the company's own use.\n\n- **For sale.** Costs before technological feasibility are research and development. Costs after it, until release, are capitalized. Amortize by the greater of the revenue ratio or straight-line, then write down to net realizable value.\n- **Own use.** Preliminary-stage, training, data conversion, overhead, and maintenance costs are expensed. Application development costs are capitalized.\n- **Dependent modules.** Amortization waits until the module it needs is ready.\n\nFairholt is for sale, and the warehouse system is for Oxlade's own use. See [Scope and Technological Feasibility](/bar/technical-accounting-assets-and-revenue/internally-developed-software#scope-and-technological-feasibility).",
+      "followups": [
+        "What establishes technological feasibility?",
+        "What is net realizable value for software?",
+        "Which internal-use software stage allows capitalization?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00066.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Research and development (first table, B2).** Feasibility came with the May 31 working model. Planning and coding up to then total $130,000 + $240,000 = $370,000.\n2. **Capitalized cost (B3).** Costs after feasibility until release, including product documentation, total $410,000 + $95,000 + $45,000 = $550,000. Advertising is a selling cost.\n3. **Year 2 amortization (B4).** The revenue ratio gives $550,000 × $480,000 ÷ $2,400,000 = $110,000. Straight-line gives $550,000 ÷ 4 = $137,500. Take the greater, $137,500.\n4. **Year 3 amortization (B5).** Unamortized cost is $550,000 - $137,500 = $412,500. The revenue ratio, using Year 3 revenue over that plus the $360,000 still expected, is $412,500 × $540,000 ÷ $900,000 = $247,500. That beats straight-line of $137,500.\n5. **Carrying amount (B6, entry 1).** After amortization, $412,500 - $247,500 = $165,000 remains. Net realizable value is $360,000 - $150,000 - $60,000 = $150,000. Debit Loss on write-down of software and credit Capitalized software development costs for $15,000, leaving $150,000.\n6. **Warehouse amortization (second table, B2).** Capitalized costs are $732,000. Slotting cannot work without Receiving, so both start July 1: $732,000 ÷ 5 × 6/12 = $73,200.\n7. **Warehouse costs (entry 2).** Capitalize consultants' fees, direct payroll, and conversion software as Internal-use software, $732,000. Expense vendor selection, data cleansing, overhead, training, and maintenance, $180,000. Credit Cash for $912,000.\n\n```journal\nDr. Internal-use software[a] 732,000\nDr. Software project expense[x] 180,000\nCr. Cash[a] 912,000\n```",
+      "followups": [
+        "Why is straight-line used for Year 2?",
+        "Can a software write-down be reversed?",
+        "Why does Slotting start amortizing in July?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00066.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Product Development Log.** Compare each activity's timing with the date the working model was finished, and the date of release. That tells you which costs are research and development and which are capitalized. Decide what kind of cost the advertising is.\n\n**Fairholt Revenue and Estimates.** Use the economic life and revenue figures for amortization each year. The revised estimate and the support and selling costs matter for the net realizable value test at the end of Year 3.\n\n**Warehouse System Project Costs.** Sort each cost by stage and type to decide whether it is capitalized or expensed. The notes below give the approval date, when each module was ready, their dependency, and the useful life. Those control when amortization starts.",
+      "followups": [
+        "How is software for sale amortized?",
+        "What costs are expensed for internal-use software?",
+        "When does software amortization begin?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-BAR-00066.tbs-concept": 1,
+    "TBS-BAR-00066.tbs-steps": 1,
+    "TBS-BAR-00066.tbs-exhibits": 1
+  }
+}

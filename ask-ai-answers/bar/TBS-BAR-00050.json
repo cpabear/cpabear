@@ -1,0 +1,47 @@
+{
+  "question": "TBS-BAR-00050",
+  "hash": "2b428e7ffa28",
+  "answers": [
+    {
+      "id": "TBS-BAR-00050.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "The statement of activities shows each function's expenses less its program revenues, then general revenues and other items.\n\n- **Expenses.** Include direct costs and depreciation. Shared assets are split by use, and general infrastructure goes to the function that maintains it.\n- **Program revenues.** Charges, fines, and grants or contributions tied to a function. A multipurpose grant counts only if the amount for each program is identified.\n- **General revenues.** All taxes, even restricted ones, and grants not tied to a specific program.\n- **Unusual or infrequent items.** They come after transfers, with inflows and outflows shown separately.\n\nAshford Falls requires you to classify each account before adding. See [Net (Expense) Revenue Format](/bar/governmental-financial-statements/government-wide-financial-statements#net-expense-revenue-format).",
+      "followups": [
+        "What makes a revenue program revenue?",
+        "How does an operating grant differ from a capital grant?",
+        "Why are restricted taxes still general revenues?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00050.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Public safety (first table, B4 to D4).** From the Notes from the Finance Office, expenses are $7,480,000 + $420,000 + 80% × $250,000 = $8,100,000. Charges are the traffic fines and ambulance fees, $380,000 + $640,000 = $1,020,000. The identified police training grant is $300,000.\n2. **Public works (B5, D5, E5).** Expenses are department costs plus infrastructure depreciation, $2,940,000 + $1,200,000 = $4,140,000. The road repairs grant gives $200,000 operating, and the bridge grant $1,500,000 capital.\n3. **Culture and recreation (B6, D6, E6).** Expenses are $1,260,000 + $300,000 + 20% × $250,000 = $1,610,000. The outreach and youth grant names no split, so D6 is 0. The donated land's acquisition value is $650,000.\n4. **Taxes (second table, B2).** All taxes are general revenues, so add the property, sales and motor fuel taxes: $11,900,000 + $3,400,000 + $860,000 = $16,160,000.\n5. **Unrestricted grants (B3).** General revenues also take grants not tied to one program. Add the revenue-sharing aid and the unsplit grant: $900,000 + $240,000 = $1,140,000.\n6. **Change in net position (B6).** Net expense is total expenses of $17,820,000 less program revenues of $4,660,000, or $13,160,000. Add general revenues of $17,610,000 and the $450,000 transfer. Then deduct the net tornado amount, $1,100,000 - $600,000 = $500,000, giving $4,400,000.\n7. **Tornado (third table, B2).** The first tornado in the city's history is infrequent. Choose Unusual or infrequent item, costs and grant shown gross, after transfers.",
+      "followups": [
+        "Why is the tornado not an extraordinary item?",
+        "Why is motor fuel tax not a public works revenue?",
+        "Why are Water and Sewer amounts kept separate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00050.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Government-Wide Trial Balance.** Use the revenue and expense accounts for the statement. The function expenses exclude depreciation and interest. The assets, liabilities and opening net position are not needed for the response cells.\n\n**Notes from the Finance Office.** Use the depreciation list to assign each asset to a function. For each fee, fine, grant and contribution, note which function it belongs to and whether an amount is identified. Check who levies the motor fuel tax. For the donated land, choose the right value. Read the tornado note for how often such events occur. The Water and Sewer note supports rows already completed, though its transfer also appears in governmental activities.",
+      "followups": [
+        "How is depreciation on a shared building assigned?",
+        "When is a multipurpose grant program revenue?",
+        "Where do transfers appear in the statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-BAR-00050.tbs-concept": 1,
+    "TBS-BAR-00050.tbs-steps": 1,
+    "TBS-BAR-00050.tbs-exhibits": 1
+  }
+}

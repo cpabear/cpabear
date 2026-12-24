@@ -1,0 +1,47 @@
+{
+  "question": "TBS-BAR-00005",
+  "hash": "6d274bef6531",
+  "answers": [
+    {
+      "id": "TBS-BAR-00005.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Absorption and variable costing differ in when fixed manufacturing overhead becomes an expense.\n\n- **Absorption costing.** U.S. GAAP requires it. Fixed overhead is part of each unit's cost, so some stays in inventory until the units are sold.\n- **Variable costing.** All fixed overhead is expensed in the period incurred.\n- **Inventory changes.** When inventory rises, absorption income is higher. When it falls, absorption income is lower.\n- **Abnormally low production.** The fixed rate per unit is not raised. The unallocated overhead is expensed in that period.\n\nHere inventory rises in Year 1 and falls in Year 2, when a strike cuts production. See [Absorption Costing and Variable Costing](/bar/business-analysis-historical/activity-based-and-variable-costing#absorption-costing-and-variable-costing).",
+      "followups": [
+        "Why can producing extra units raise absorption income?",
+        "What counts as normal capacity?",
+        "Which costs are product costs under variable costing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00005.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Variable income (first table, B2, C2).** Each grill contributes $400 - $160 - $20 = $220. Multiply by 17,000 and 16,500 grills sold, then subtract $2,100,000 of total fixed costs: $1,640,000 and $1,530,000.\n2. **Year 1 absorption income (B3).** Fixed overhead is $1,200,000 ÷ 20,000 = $60 a grill. Inventory grew by 3,000, keeping $180,000 of it out of expense. Add that to variable income: $1,820,000.\n3. **Year 2 absorption income (C3).** Inventory fell by 1,500, expensing $90,000 of earlier overhead. Subtract that from variable income: $1,440,000.\n4. **Ending inventory (B4, C4).** Each grill costs $160 + $60 = $220. So 3,000 grills are $660,000 and 1,500 are $330,000.\n5. **Unallocated overhead (second table, B2).** The 15,000 grills absorb $900,000. The other $300,000 is expensed, because the strike made production abnormally low.\n6. **Two-year comparison (third table, B2).** Choose \"Higher by $90,000\". That is $60 on the 1,500 grills still on hand.\n7. **Bonus (third table, B3).** Choose the reason that variable costing income moves with sales. Building unsold inventory therefore cannot raise the manager's bonus.",
+      "followups": [
+        "Why is unallocated overhead expensed under both methods?",
+        "When do the two methods report the same income?",
+        "Why can't variable costing be used for external reporting?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00005.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Cost and Production Data.** Separate the variable costs per grill from the fixed totals. Use grills sold for sales and selling costs, and inventory counts for ending inventory. Normal capacity and grills produced matter for the fixed overhead rate and the second table. No work in process needs tracking.\n\n**Inventory Costing Policy.** It says external reporting uses absorption costing with FIFO, and fixed overhead is allocated on normal capacity. Internal statements use variable costing.\n\n**Email from Controller.** The strike facts decide how to treat Year 2's low production. The bonus proposal is for the last question in the third table. The 2% rate does not enter any calculation.",
+      "followups": [
+        "How is a fixed overhead rate set under GAAP?",
+        "What goes in a contribution margin format statement?",
+        "How does FIFO affect which overhead leaves inventory?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-BAR-00005.tbs-concept": 1,
+    "TBS-BAR-00005.tbs-steps": 1,
+    "TBS-BAR-00005.tbs-exhibits": 1
+  }
+}

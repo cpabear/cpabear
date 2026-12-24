@@ -1,0 +1,47 @@
+{
+  "question": "TBS-BAR-00008",
+  "hash": "eb98d5369e05",
+  "answers": [
+    {
+      "id": "TBS-BAR-00008.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Job order costing gathers costs job by job. Under normal costing, materials and labor are actual, but overhead is applied using a rate set before the year begins.\n\n- **Rate.** Estimated overhead divided by the estimated driver, here direct labor hours.\n- **Applied overhead.** The rate times the actual driver quantity.\n- **Overhead costs.** Factory costs that no single job can be charged with. Selling and office costs are excluded.\n- **Balance.** Actual overhead less applied. An immaterial amount can be closed to cost of goods sold.\n\nA job's status at year-end decides whether its cost sits in work in process, finished goods, or cost of goods sold. See [The Predetermined Overhead Rate](/bar/business-analysis-historical/costing-methods#the-predetermined-overhead-rate).",
+      "followups": [
+        "Why is overhead applied with a predetermined rate?",
+        "When is overtime premium charged to a specific job?",
+        "What if underapplied overhead were material?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00008.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Rate (B2).** The rate comes from the worksheet's estimates for the year: $1,080,000 of overhead ÷ 36,000 labor hours = $30 per hour.\n2. **Actual overhead (B3).** Add indirect wages, overtime premium, shop supplies, shop depreciation, utilities, and rent and insurance: $1,146,000. Sales, office, and delivery costs stay out.\n3. **Applied (B4).** Normal costing applies the preset rate to the actual hours worked on jobs: 37,500 × $30 = $1,125,000.\n4. **Underapplied (B5).** Actual overhead is $21,000 more than the amount applied, so it is underapplied. Enter 21,000 as a positive number.\n5. **Work in process (B6).** Each hour carries $28 of labor and $30 of overhead, or $58. Add materials to that for jobs 802 and 806: $191,600 + $89,000 = $280,600.\n6. **Finished goods (B7).** Job 805 is done but not delivered. Its materials plus $58 an hour are $52,000 + 1,600 × $58 = $144,800.\n7. **Cost of goods sold (B8).** Delivered jobs are Job 711 at $116,200, including its Year 1 cost, and the others at $3,059,400. Add the $21,000: $3,196,600.\n8. **Jobs completed (entry 1).** Move the cost of every job finished this year, delivered or not: $3,175,600 delivered plus $144,800 for Job 805.\n\n```journal\nDr. Finished Goods[a] 3,320,400\nCr. Work in Process[a] 3,320,400\n```\n\n9. **Closing overhead (entry 2).** The immaterial debit balance goes to cost of goods sold.\n\n```journal\nDr. Cost of Goods Sold[x] 21,000\nCr. Manufacturing Overhead[clr] 21,000\n```",
+      "followups": [
+        "How does cost of goods manufactured tie to these jobs?",
+        "Why is the overtime premium treated as overhead?",
+        "Which costs are period costs here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00008.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Overhead Rate Worksheet.** Use the estimated overhead and labor hours for the rate. The estimated labor cost is not needed, since overhead is applied on hours. The note on closing over- or underapplied overhead is for the second entry and cost of goods sold.\n\n**Year 2 Cost Records.** Decide for each line whether it is direct labor, manufacturing overhead, or a selling or office cost. Think carefully about the overtime premium and the note that no job was a rush order.\n\n**Job Cost Summary.** Each job's materials, hours, and status tell you its cost and where it sits at year-end. Job 711 also has a cost carried from Year 1. The paragraph below gives the labor rate charged to jobs and confirms the opening balances.",
+      "followups": [
+        "How do you decide whether a cost is overhead?",
+        "What goes on a job cost sheet?",
+        "Which account holds finished but undelivered jobs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-BAR-00008.tbs-concept": 1,
+    "TBS-BAR-00008.tbs-steps": 1,
+    "TBS-BAR-00008.tbs-exhibits": 1
+  }
+}

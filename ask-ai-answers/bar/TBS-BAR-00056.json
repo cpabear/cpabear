@@ -1,0 +1,47 @@
+{
+  "question": "TBS-BAR-00056",
+  "hash": "3082e008b1ef",
+  "answers": [
+    {
+      "id": "TBS-BAR-00056.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A flux analysis explains why amounts differ from a prior year or a budget, so fix the amounts before explaining them.\n\n- **Cutoff and accruals.** Revenue and costs, including rebates earned but unpaid, belong in the year they arise.\n- **Classification.** A cost coded to the wrong line distorts margins, even if operating income does not change.\n- **Exceptions.** A data test only flags possible errors. Each flag needs a follow-up before adjusting.\n- **Price and volume.** A cost per unit shipped separates a rate change from a volume change.\n\nHere, the preliminary statement is adjusted for the open items, then compared with Year 1 and the budget. See [Horizontal Analysis (Trend Analysis)](/bar/business-analysis-historical/financial-statement-analysis#horizontal-analysis-trend-analysis).",
+      "followups": [
+        "What should be checked before trusting data used in analysis?",
+        "How does a price increase affect trend analysis?",
+        "How does misclassifying a cost distort gross margin?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00056.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Net sales (B2).** The Email from Controller shows a rebate earned in Year 2: 2% × $15,000,000 = $300,000. Net sales are $52,400,000 - $300,000 = $52,100,000. The Saxby order shipped in January, FOB shipping point, so it stays in Year 3.\n2. **Cost of goods sold (B3).** Add the $420,000 of inbound freight and the $260,000 of shrinkage to $35,736,000, giving $36,416,000.\n3. **Freight-out (B4).** Remove the $420,000 and the second $180,000 posting of the same Orrick invoice: $2,420,000. The Bellcourt postings are two months of rent.\n4. **Operating income (B5).** Gross profit is $15,684,000. Subtracting freight, commissions of $1,572,000, warehouse costs of $6,900,000, and depreciation of $1,200,000 leaves $3,592,000.\n5. **Margin and carton cost (second table, B2, B3).** Gross margin divides adjusted gross profit by adjusted net sales: $15,684,000 ÷ $52,100,000 = 30.1%. Freight per carton divides adjusted freight-out by cartons shipped: $2,420,000 ÷ 1,210,000 = $2.00.\n6. **Variance (B4).** Compare adjusted operating income with the budget of $3,530,000: $3,592,000 - $3,530,000 = $62,000, which is favorable.\n7. **Freight explanation (third table, B2).** Choose that cost per carton stayed at $2.00 once the coding error and the duplicate are removed, with cartons up under 1%. Carrier rates did not cause the apparent jump.\n8. **Margin explanation (B3).** Choose the rebate and shrinkage. Without them, margin would be ($52,400,000 - $36,156,000) ÷ $52,400,000 = 31.0%, matching Year 1.\n9. **Budget explanation (B4).** Choose lower freight-out and warehouse costs, $230,000 together, outweighing a $126,000 gross profit shortfall and $42,000 of extra commissions, $168,000 together.",
+      "followups": [
+        "Why doesn't the freight reclassification change operating income?",
+        "Why isn't the Bellcourt pair a duplicate?",
+        "How would the Saxby order be treated FOB destination?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00056.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Preliminary Income Statement Comparison.** Start your adjustments from the Year 2 preliminary column. Use the budget and Year 1 columns for the comparisons. The notes give the basis for budgeted freight and for commissions.\n\n**Freight Analytics Dashboard.** Use the carton counts for cost per carton, and compare quarters for when the pattern changes. The dollar figures are before adjustments.\n\n**Duplicate Payment Exceptions Report.** For each flagged pair, compare invoice numbers and dates, and read the note on the warehouse lease, to decide whether it is a true duplicate.\n\n**Email from Controller.** Decide the effect of each item on the adjusted lines: who earned the rebate and when, where inbound freight belongs, how shrinkage is treated, and whether the Saxby order is a Year 2 sale. The last item helps with the explanations.",
+      "followups": [
+        "What makes two postings a duplicate?",
+        "When does a sale shipped FOB shipping point get recorded?",
+        "How does a budget comparison differ from trend analysis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-BAR-00056.tbs-concept": 1,
+    "TBS-BAR-00056.tbs-steps": 1,
+    "TBS-BAR-00056.tbs-exhibits": 1
+  }
+}

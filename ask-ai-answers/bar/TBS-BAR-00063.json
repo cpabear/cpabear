@@ -1,0 +1,47 @@
+{
+  "question": "TBS-BAR-00063",
+  "hash": "12adb0c54b9b",
+  "answers": [
+    {
+      "id": "TBS-BAR-00063.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "The weighted average cost of capital (WACC) blends the cost of debt and equity by market value, and more debt changes both the costs and the covenant risk.\n\n- **Cost of equity.** The capital asset pricing model adds beta times the market risk premium to the risk-free rate. Beta usually rises with leverage.\n- **Cost of debt.** Use the current market yield, after tax, even when the coupon is fixed. Interest expense still follows the coupon.\n- **Weights.** Use market values, not book values.\n- **Covenants.** A plan with a lower WACC is no use if it breaches a limit.\n\nHere the board picks the lower WACC only among plans that pass both the leverage and coverage tests. See [Weighted Average Cost of Capital (WACC)](/bar/business-analysis-prospective/capital-structure#weighted-average-cost-of-capital-wacc).",
+      "followups": [
+        "Why does leverage raise a company's beta?",
+        "Why is debt cheaper than equity?",
+        "What happens when a company breaches a loan covenant?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00063.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Current WACC (first table, B2).** By CAPM, equity costs 4.0% + 1.10 × 6.0% = 10.6%, where 6.0% is the market return less the risk-free rate. Debt costs 6.0% × 75% = 4.5% after tax. Equity's market value is 4,000,000 × $40 = $160,000,000, so WACC is ($30,000,000 × 4.5% + $160,000,000 × 10.6%) ÷ $190,000,000 = 9.64%.\n2. **Debt to EBITDA (second table, B2, C2).** Pro forma EBITDA is $20,000,000 + $8,000,000 = $28,000,000. Plan D debt of $78,000,000 gives 2.79. Plan E debt of $30,000,000 gives 1.07.\n3. **Interest coverage (B3, C3).** Plan D interest, using the coupon on the old notes, is $1,800,000 + $3,600,000 = $5,400,000, so coverage is 5.19. Plan E interest is $1,800,000, giving 15.56.\n4. **Earnings per share (B4, C4).** EBIT is $28,000,000 - $6,500,000 = $21,500,000. Plan D: ($21,500,000 - $5,400,000) × 75% = $12,075,000, over 4,000,000 shares = $3.02. Plan E: ($21,500,000 - $1,800,000) × 75% = $14,775,000, over 5,200,000 shares = $2.84.\n5. **Plan D WACC (B5).** Equity costs 4.0% + 1.20 × 6.0% = 11.2%, and debt 7.5% × 75% = 5.625%. Weighting $78,000,000 of debt and $160,000,000 of equity over $238,000,000 gives 9.37%.\n6. **Plan E WACC (C5).** Equity costs 4.0% + 1.06 × 6.0% = 10.36% and now totals $208,000,000. Weighted with $30,000,000 of debt at 4.5%, WACC is 9.62%.\n7. **Covenants (third table, B2, B3).** Plan D breaches the leverage covenant only, since 2.79 exceeds 2.75 but 5.19 clears 4.00. Plan E meets both.\n8. **Choice (B4).** Plan E, because Plan D would breach the leverage covenant. Plan D's lower WACC and higher earnings per share do not help it qualify.",
+      "followups": [
+        "How much debt could Kingsferry add without breaching leverage?",
+        "Why use market values for the weights?",
+        "Why is Plan D's earnings per share higher?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00063.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Capital Structure and Market Data.** The notes, shares, price, beta, rates, and tax rate drive the current WACC. EBITDA and depreciation and amortization feed the pro forma measures. Book equity and the dividend change no answer in this task.\n\n**Financing Proposal.** Take each plan's new debt or shares, the debt yield, and the equity beta. Add Ebbsfleet's EBITDA and its depreciation and amortization to Kingsferry's figures. The yield is for the cost of capital, while the fixed coupon drives interest on the existing notes.\n\n**Credit Agreement Covenants.** The leverage and coverage limits decide the third table, and the definition tells you how to build EBITDA. The restricted payments limit is not part of the board's criterion.",
+      "followups": [
+        "How does the capital asset pricing model work?",
+        "What is the difference between a coupon and a yield?",
+        "How is EBITDA different from EBIT?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-BAR-00063.tbs-concept": 1,
+    "TBS-BAR-00063.tbs-steps": 1,
+    "TBS-BAR-00063.tbs-exhibits": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "TBS-BAR-00053",
+  "hash": "f4fb034961c8",
+  "answers": [
+    {
+      "id": "TBS-BAR-00053.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "COSO's ERM framework links risk to strategy and performance, and gives names to the parts of that job and to the ways of answering a risk.\n\n- **Components.** Governance and Culture; Strategy and Objective-Setting; Performance; Review and Revision; and Information, Communication, and Reporting.\n- **Responses.** Accept, avoid, pursue, reduce, or share the risk.\n- **Appetite and limits.** Appetite is the broad amount of risk accepted. Tolerance is the allowed variation around an objective. Capacity is the most the entity can absorb.\n- **Inherent and residual.** Risk before and after management's response.\n\nHere, you match the company's activities, risks, and statements to these terms. See [Five Components and Twenty Principles](/bar/business-analysis-prospective/risk-management#five-components-and-twenty-principles).",
+      "followups": [
+        "How does the ERM framework differ from internal control?",
+        "How do risk appetite and tolerance relate?",
+        "When is accepting a risk appropriate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00053.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Board oversight and staffing (B2, B7).** Both the charter amendment and the food safety hiring belong to Governance and Culture. That component covers board risk oversight and developing capable people.\n2. **Strategy comparison (B3).** The meal-kit launch was weighed against other strategies and the board's appetite, so it is Strategy and Objective-Setting.\n3. **Heat map (B4).** Identifying risks, rating their severity, and ranking them are all part of the Performance component.\n4. **Acquisition (B5).** Checking whether a major change altered the risk profile and limits belongs to Review and Revision.\n5. **Dashboard (B6).** The system uses technology to deliver risk data, which is Information, Communication, and Reporting.\n6. **Diesel (second table, B2).** The Risk Register shows futures contracts. They pass the price risk to another party, so choose Share.\n7. **Canadian dollar (B3).** Ashby takes no action on a 3% exposure, within management's 10% limit, so choose Accept.\n8. **Tobacco (B4).** Ashby stopped distributing tobacco, so it left the activity behind the risk. Choose Avoid.\n9. **Meal kits (B5).** Ashby takes on more risk to gain revenue growth, within its appetite, so choose Pursue.\n10. **Terms (third table, B2 to B5).** The board's broad growth statement is risk appetite. The 8% fuel limit around one objective is tolerance. The $45,000,000 Ashby could absorb is risk capacity. The ransomware rating after action is residual risk.",
+      "followups": [
+        "Why is hedging sharing rather than reducing?",
+        "How does pursuing differ from accepting?",
+        "What rating describes the inherent ransomware risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00053.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Risk Appetite Statement and Limits.** Use it for the last table, comparing how broad or specific each statement is and whom it comes from. The limits and the loss figure also matter, and the 10% limit helps judge the Canadian dollar response.\n\n**Risk Register.** For each risk in the second table, look at what Ashby actually did, and whether it keeps, leaves, or takes on more of the activity. R-2 also gives ratings before and after action for the last table.\n\n**Notes on ERM Activities.** Match each numbered activity to the principle it describes: who oversees, how strategy is chosen, how risks are assessed, what changed, how data moves, or how people are developed.",
+      "followups": [
+        "What are the five ERM components?",
+        "What are the types of risk response?",
+        "What is risk capacity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-BAR-00053.tbs-concept": 1,
+    "TBS-BAR-00053.tbs-steps": 1,
+    "TBS-BAR-00053.tbs-exhibits": 1
+  }
+}

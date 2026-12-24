@@ -1,0 +1,47 @@
+{
+  "question": "TBS-BAR-00025",
+  "hash": "9309b563f4cf",
+  "answers": [
+    {
+      "id": "TBS-BAR-00025.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Revenue is recorded when the customer obtains control of the good or license, not merely when the seller invoices or ships.\n\n- **Bill-and-hold.** The customer controls goods the seller still holds only if all four criteria are met, including that the seller cannot redirect them.\n- **Consignment.** The seller keeps control until the distributor resells.\n- **Acceptance.** A substantive acceptance clause delays control until the customer accepts.\n- **Licenses.** Symbolic intellectual property, such as a brand, gives a right to access, recognized over time. Functional intellectual property usually gives a right to use, recognized at a point in time.\n\nEach flagged Northgate sale is tested against whichever of these its contract file raises. See [Common Contract Scenarios](/bar/technical-accounting-assets-and-revenue/revenue-recognition#common-contract-scenarios).",
+      "followups": [
+        "What are the four bill-and-hold criteria?",
+        "What signals that goods are on consignment?",
+        "How does symbolic intellectual property differ from functional?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00025.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **R-1, Ardent (B2, C2).** The contract file shows a customer request with a reason, and pumps tagged, ready and barred from other use. All four bill-and-hold criteria are met, so it was recorded correctly: 400 × $600 = $240,000.\n2. **R-2, Belmont (B3, C3).** Northgate fills other orders with these valves, so the bill-and-hold criteria are not met. Revenue waits for delivery in Year 3, and Year 2 revenue is 0.\n3. **R-3, Coastal (B4, C4).** Coastal pays only on resale, may return units, and can be told to move them. This is a consignment, so revenue follows resales: 120 × $500 = $60,000.\n4. **R-4, Delancey (B5, C5).** The test runs in Delancey's plant and Northgate cannot perform it beforehand, so acceptance is not a formality. Delancey accepted on January 14, Year 3, so Year 2 revenue is 0.\n5. **R-5, Everton (B6, C6).** A trade name and logo are symbolic intellectual property, so Everton has a right to access over the license period. October through December is 3 of 36 months: $360,000 × 3/36 = $30,000. The nonrefundable fee does not speed up revenue.",
+      "followups": [
+        "What happens to Everton's unearned fee at year-end?",
+        "When can revenue be recorded before customer acceptance?",
+        "Why did days sales outstanding rise in Q4?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00025.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Quarterly Revenue Dashboard.** This is background on why the fourth-quarter sales were flagged. No conclusion or amount in your table is taken from it.\n\n**Revenue Exceptions Report.** Use it to match each reference to its customer, date and recorded revenue. The test named shows the issue to look into, but it does not settle the answer.\n\n**Contract File Notes.** Your answers come from here. For R-1 and R-2, check who asked for the delay, how the goods are kept and whether Northgate can use them. For R-3, check when Coastal must pay, what can be returned or moved, and units resold. For R-4, check who can run the acceptance test, and when acceptance happened. For R-5, check what is licensed, Northgate's ongoing activities and the license dates. The credit checks bear on whether a contract exists.",
+      "followups": [
+        "What does the customer obtaining control mean?",
+        "How can data analytics flag revenue errors?",
+        "What should be checked for a contract to exist?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-BAR-00025.tbs-concept": 1,
+    "TBS-BAR-00025.tbs-steps": 1,
+    "TBS-BAR-00025.tbs-exhibits": 1
+  }
+}

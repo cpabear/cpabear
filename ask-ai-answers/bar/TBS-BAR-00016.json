@@ -1,0 +1,47 @@
+{
+  "question": "TBS-BAR-00016",
+  "hash": "e6c8f633cc67",
+  "answers": [
+    {
+      "id": "TBS-BAR-00016.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "An option's price is its intrinsic value plus its time value. Intrinsic value is what exercising now would give, never below zero.\n\nThe Black-Scholes model values European-style options from six inputs. For a call, such as a warrant:\n\n- **Value rises** with a higher stock price, a longer term, more volatility, or a higher risk-free rate.\n- **Value falls** with a higher exercise price or a higher dividend yield.\n- **Volatility** raises puts too, because the gain can be large and the loss is capped at the premium.\n\nCarrow's memo changes one input at a time, so judge each direction alone. See [Black-Scholes Option Pricing Model](/bar/business-analysis-prospective/investment-alternatives#black-scholes-option-pricing-model).",
+      "followups": [
+        "What makes an option out of the money?",
+        "Why does time value shrink near expiration?",
+        "What does European-style exercise mean?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00016.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Call (B2, C2).** The stock is $52 and the right is to buy at $55, so intrinsic value is $0.00. All of the $3.46 price is time value, $3.46.\n2. **Put (B3, C3).** Selling at $55 a stock worth $52 gives an intrinsic value of $3.00. Time value is $5.63 - $3.00 = $2.63.\n3. **\"Raising the exercise price\".** Replace it: a higher price would decrease the value of each warrant, because holders would have to pay more to exercise.\n4. **\"Extending the term\".** Keep it, because more time gives the stock more chance to rise above the exercise price.\n5. **\"Using 25% volatility\".** Replace it: lower volatility would decrease the value, because it reduces the chance of a large gain while loss stays limited.\n6. **\"A risk-free rate of 5%\".** Replace it: the higher rate would increase the value, because it lowers the present value of the exercise price paid later.\n7. **\"A dividend yield of 2%\".** Keep it, because dividends lower the stock price and warrant holders do not receive them.\n8. **\"The model also requires\".** Delete it. The model needs no estimate of earnings growth, and no cost of equity or beta either.",
+      "followups": [
+        "Why does a higher risk-free rate help a call?",
+        "How would a higher dividend yield affect a put?",
+        "Why doesn't the model need expected growth?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00016.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Warrant Valuation Inputs.** Check each memo passage against this table. Compare the base case with the change for the exercise price, term, volatility, risk-free rate, and dividend yield, one at a time. For the passage that begins \"The model also requires\", compare it with the list of inputs the model uses.\n\n**Option Quotes.** This is for the two options in the first table. Use the stock's closing price, each option's exercise price and price, and whether it is a call or a put. You can skip the two options with a $45 exercise price.",
+      "followups": [
+        "What are the inputs to the Black-Scholes model?",
+        "How do I split a price into two values?",
+        "How does a warrant differ from a traded call?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-BAR-00016.tbs-concept": 1,
+    "TBS-BAR-00016.tbs-steps": 1,
+    "TBS-BAR-00016.tbs-exhibits": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "TBS-BAR-00001",
+  "hash": "e6ecd5d254fe",
+  "answers": [
+    {
+      "id": "TBS-BAR-00001.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A ratio means little on its own. A credit analyst compares it with the company's own history and with its industry, then uses the business facts to explain the change.\n\n- **Same basis.** Compute each ratio the way the comparison figure was computed, or the two cannot be compared.\n- **Balances.** A ratio that mixes an income statement flow with a balance often uses the average of the beginning and ending balances.\n- **Two comparisons.** A measure can get worse than last year and still be better than the industry median.\n- **Causes.** A conclusion needs a cause that could actually move that ratio.\n\nHere the bank sets the basis, and the CFO's email supplies possible causes. See [Key Financial Ratios](/bar/business-analysis-historical/financial-statement-analysis#key-financial-ratios).",
+      "followups": [
+        "Why use average balances in some ratios but not others?",
+        "What is the difference between the current and quick ratios?",
+        "How does borrowing on a credit line affect the current ratio?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00001.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Current ratio (B2).** The bank uses year-end balances, so divide current assets by current liabilities from the balance sheet: $1,960,000 ÷ $1,100,000 = 1.78.\n2. **Quick ratio (B3).** Only cash and net receivables count here, because there are no short-term investments: ($150,000 + $720,000) ÷ $1,100,000 = 0.79.\n3. **Days sales outstanding (B4).** Average receivables are $600,000. Sales of $6,000,000 turn them over 10 times, and 365 ÷ 10 = 36.5 days.\n4. **Inventory turnover (B5).** Divide cost of goods sold by average inventory: $4,500,000 ÷ $900,000 = 5.00.\n5. **Interest coverage (B6).** The bank uses operating income over interest expense: $480,000 ÷ $80,000 = 6.00.\n6. **Return on equity (B7).** The bank divides net income by the average of the two years' equity, which is $2,185,000. That gives $300,000 ÷ $2,185,000 = 13.7%.\n7. **Liquidity (second table, B2).** Choose \"Weaker than in Year 1 and below the industry median\". The current ratio fell from 2.41 to 1.78 and the quick ratio from 1.17 to 0.79. The medians are 1.90 and 0.95. Short-term borrowing helped pay for the inventory.\n8. **Receivables and inventory (second table, B3).** Choose \"Both slowed from Year 1 but remain faster\". Collection days rose from 33.0 to 36.5, against a median of 38.0. That fits Delmont's net 60 terms. Turnover slipped from 5.20 to 5.00, against 4.60, which fits the December stock-up.\n9. **Profitability (second table, B4).** Choose \"Return on equity fell but is still above\". It fell from 16.7% to 13.7%, above the 12.5% median. The main cause is the gross margin, which fell from 28.0% to 25.0% with Delmont's discounted prices.",
+      "followups": [
+        "Why can't a price discount slow collections by itself?",
+        "Why do prepaid expenses stay out of the quick ratio?",
+        "How would DuPont analysis explain the lower return on equity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00001.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Comparative Balance Sheets.** Use year-end figures for the current and quick ratios. For receivables, inventory, and equity in the other ratios, you need both years. Compare the line of credit with last year when you judge liquidity.\n\n**Comparative Income Statements.** These give sales, cost of goods sold, operating income, interest expense, and net income. Compare gross profit with sales in each year. The note says all sales are on credit.\n\n**Prior-Year Ratios and Industry Medians.** Read the basis paragraph first: it tells you how to compute each ratio. Then compare each of your results with both columns.\n\n**Email from Chief Financial Officer.** The Delmont terms and pricing, the December stock purchase, and the line draw bear on the three conclusions. You can skip the headcount and warehouse plans. The forklifts were paid from cash, which is already in the balance sheet.",
+      "followups": [
+        "Which ratios need average balances under the bank's basis?",
+        "How do longer credit terms affect days sales outstanding?",
+        "What can cause a company's gross margin to change?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-BAR-00001.tbs-concept": 1,
+    "TBS-BAR-00001.tbs-steps": 1,
+    "TBS-BAR-00001.tbs-exhibits": 1
+  }
+}

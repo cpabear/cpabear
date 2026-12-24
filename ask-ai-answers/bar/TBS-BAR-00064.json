@@ -1,0 +1,47 @@
+{
+  "question": "TBS-BAR-00064",
+  "hash": "540928fb38ef",
+  "answers": [
+    {
+      "id": "TBS-BAR-00064.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A make-or-buy decision compares the after-tax cash flows that change, discounted at the cost of capital.\n\n- **Relevant costs.** Count savings on the purchase price less the added variable and fixed cash costs. Allocated overhead that does not change is left out.\n- **Tax effects.** Depreciation saves tax, and salvage proceeds are taxed.\n- **Working capital.** It is paid at the start and recovered at the end.\n- **Mutually exclusive choices.** Pick the higher net present value (NPV), even if the other has a higher internal rate of return (IRR) or shorter payback.\n\nHere each in-house alternative is compared with buying from Calvert. See [Relevant Costs: Make, Buy, or Replace](/bar/business-analysis-prospective/investment-alternatives#relevant-costs-make-buy-or-replace).",
+      "followups": [
+        "Why can NPV and IRR rank projects differently?",
+        "What is a depreciation tax shield?",
+        "Why ignore allocated overhead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00064.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Year 1 cash flow (first table, B2, C2).** Savings are the Calvert price less variable cost, times volume, minus fixed costs, then taxed at 25%. For B: ($3.20 × 100,000 - $70,000) × 75% = $187,500, plus a $40,000 depreciation tax shield = $227,500. For C, savings of $5.60 a set less $140,000 give $315,000 after tax, and its $85,000 shield makes $400,000. Leave out the overhead charge.\n2. **Year 5 cash flow (B3, C3).** B's after-tax savings of $283,500, plus its $40,000 shield and $50,000 of recovered working capital, give $373,500. C's $843,000 is savings of $483,000, its $85,000 shield, $50,000 of working capital, and after-tax salvage of $225,000.\n3. **NPV (B4, C4).** Discount all five cash flows at 10% and subtract the outlay of equipment plus working capital. B's present value of $1,130,203 less $850,000 is $280,203. C's $2,101,399 less $1,750,000 is $351,399.\n4. **Payback (B5, C5).** After three years, B has recovered $826,500, leaving $23,500 of Year 4's $323,500: 3.07 years. C has recovered $1,452,000, leaving $298,000 of $568,000: 3.52 years.\n5. **Indifference price (second table, B2).** Each $1 cut in Calvert's price lowers C's NPV by $358,290, which is 75% of the five years' volumes discounted at 10%. So $8.60 - $351,399 ÷ $358,290 = $7.62.\n6. **IRRs (third table, B2, B3).** B's NPV is $24,085 at 20% and -$15,972 at 22%, so its IRR is between 20% and 22%. C's is $33,304 at 16% and -$56,297 at 18%, so it is between 16% and 18%.\n7. **Choice (B4).** Choose Alternative C, because its NPV at the 10% cost of capital is higher, despite a lower IRR. The two alternatives are mutually exclusive.",
+      "followups": [
+        "How do you find an IRR range from factors?",
+        "Why is salvage value taxed here?",
+        "How would an accelerated depreciation method change NPV?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00064.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Supplier Quote and Volume Forecast.** The fixed price per set is the cost avoided by making the sets. The yearly volumes drive every cash flow, the indifference price, and the NPVs.\n\n**Engineering Estimates.** Use the equipment cost, variable and fixed costs, salvage value, and working capital for each alternative. Note the empty floor space and decide whether the overhead charge changes any cash flow.\n\n**Capital Budgeting Policy.** It sets the discount and tax rates, the depreciation method, how salvage is taxed, when cash moves, and how payback is measured. The factor table gives the 10% present values and the higher rates for locating each IRR.",
+      "followups": [
+        "What counts as a relevant cash flow?",
+        "How does working capital affect a project?",
+        "What does the payback method leave out?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-BAR-00064.tbs-concept": 1,
+    "TBS-BAR-00064.tbs-steps": 1,
+    "TBS-BAR-00064.tbs-exhibits": 1
+  }
+}

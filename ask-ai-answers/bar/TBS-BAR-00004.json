@@ -1,0 +1,47 @@
+{
+  "question": "TBS-BAR-00004",
+  "hash": "9f38766ca846",
+  "answers": [
+    {
+      "id": "TBS-BAR-00004.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Sales variances explain why contribution margin, not just revenue, differed from budget. Each one holds other factors steady to isolate a single cause.\n\n- **Price.** The change in selling price, times actual units.\n- **Volume.** The change in units, times budgeted contribution margin.\n- **Mix and quantity.** Volume splits into a shift between products and a change in total units.\n- **Market size and share.** Quantity splits into industry demand and the company's slice of it.\n\nHere revenue rose, but the market, the company's share, and the product mix all moved, so revenue alone can mislead. See [Sales Variances: Price, Volume, Mix, and Quantity](/bar/business-analysis-historical/mix-yield-and-sales-variances#sales-variances-price-volume-mix-and-quantity).",
+      "followups": [
+        "Why use contribution margin instead of revenue?",
+        "When is a sales mix variance unfavorable?",
+        "Who controls the market size variance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00004.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Price variances (first table, B2, B3).** Multiply the price change by actual units. Aria is -$5 × 30,800 = -$154,000. Aria Pro is $5 × 13,200 = $66,000.\n2. **Volume variances (first table, C2, C3).** Multiply the unit change by budgeted margin. Aria is 6,800 × $60 = $408,000. Aria Pro is -2,800 × $120 = -$336,000.\n3. **Mix (second table, B2).** Aria's share of units rose from 60% to 70%, and Aria Pro's fell from 40% to 30%. A 10% shift of 44,000 units is 4,400. That gives $264,000 for Aria, less $528,000 for Aria Pro, or -$264,000.\n4. **Quantity (second table, B3).** The budgeted average margin is $84. The 4,000 extra units give $336,000.\n5. **Market size (second table, B4).** The market grew by 100,000. At the planned 10% share and $84, that is $840,000.\n6. **Market share (second table, B5).** Actual share was 8.8%, or 6,000 units short of 10% of 500,000. At $84, the variance is -$504,000.\n7. **Conclusion (third table, B2).** Choose \"Contribution margin fell $16,000 short\". Budgeted margin was $3,360,000 and actual was $3,344,000. The market grew, but Larkhaven lost share and sold more of the cheaper-margin Aria.\n8. **Competitor measure (third table, B3).** Choose Market share variance, because it isolates share won or lost in the market that actually existed.",
+      "followups": [
+        "How do mix and quantity tie to the volume variance?",
+        "How is the budgeted average contribution margin computed?",
+        "Why can higher revenue still mean lower profit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00004.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Sales Budget.** Take each model's budgeted units, price, and contribution margin. The units also give the planned mix. The note below holds the planned market share and market size. Fixed costs do not enter any sales variance.\n\n**Sales Results.** Units sold and average prices drive the price, volume, mix, and quantity variances. The industry total is for market size and share. Actual variable costs matched the budget, so use budgeted unit costs when judging actual margin. Actual fixed costs matched too.\n\n**Email from Vice President of Sales.** Treat the claims about units, revenue, and pricing as things to test against your variances in the third table. The email adds no figure that you need for the calculations.",
+      "followups": [
+        "How is a planned sales mix percentage calculated?",
+        "What separates market size from market share variance?",
+        "Should a bonus pool depend on revenue alone?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-BAR-00004.tbs-concept": 1,
+    "TBS-BAR-00004.tbs-steps": 1,
+    "TBS-BAR-00004.tbs-exhibits": 1
+  }
+}

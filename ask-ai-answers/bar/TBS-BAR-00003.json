@@ -1,0 +1,47 @@
+{
+  "question": "TBS-BAR-00003",
+  "hash": "ac39ab07cc86",
+  "answers": [
+    {
+      "id": "TBS-BAR-00003.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Standard costing explains underapplied or overapplied overhead by splitting it into variances, each with its own cause.\n\n- **Variable spending.** Actual variable overhead against the standard rate times actual machine hours.\n- **Variable efficiency.** Actual hours against standard hours allowed for actual output, at the variable rate.\n- **Fixed spending.** Actual fixed overhead against the budget.\n- **Production volume.** Budgeted fixed overhead against the amount applied. It reflects capacity used, not money spent.\n\nA two-way analysis groups the first three as the budget variance. Here output fell short of the planned level, while some costs also ran off budget. Keep those causes apart. See [Fixed Overhead Variances](/bar/business-analysis-historical/variance-analysis#fixed-overhead-variances).",
+      "followups": [
+        "What does an unfavorable production volume variance really mean?",
+        "How do two-way and three-way overhead analyses differ?",
+        "When is underapplied overhead prorated instead of expensed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00003.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Variable spending (B2).** Actual variable overhead is $173,240. The budget for 14,200 actual hours at $12 is $170,400, so enter 2,840 unfavorable.\n2. **Variable efficiency (B3).** The 27,000 cases allow 13,500 hours. The 700 extra hours at $12 give 8,400.\n3. **Fixed spending (B4).** Actual fixed overhead is $177,600 against a $180,000 budget. The vacancy saved money, so enter -2,400.\n4. **Volume (B5).** Applied fixed overhead is 13,500 × $12 = $162,000. Subtracting it from $180,000 gives 18,000.\n5. **\"The efficiency variance is unfavorable\".** Keep the original text, because extra machine hours are what drive this variance.\n6. **\"power, whose cost per machine hour\".** Choose the maintenance labor revision. At 14,200 hours, maintenance labor was $2,440 over, against $280 for power and $120 for supplies.\n7. **\"Fixed overhead spending was under budget\".** Keep the original text. The supervisor vacancy explains the whole $2,400 saving.\n8. **\"The unfavorable production volume variance shows\".** Choose the unused capacity revision. Output was below the 30,000 cases used to set the rate, which is not overspending.\n9. **\"$440 unfavorable\".** Choose the $8,840 revision, because a two-way budget variance also includes efficiency. The three variances net to $2,840 + $8,400 - $2,400 = $8,840.\n10. **\"Because the volume variance is outside\".** Delete the text. Who controls a variance does not change how it is closed. The whole underapplied balance goes to cost of goods sold, or is prorated if material.",
+      "followups": [
+        "Why is the $440 figure a three-way spending variance?",
+        "Why are extra machine hours not a spending variance?",
+        "How do the four variances tie to underapplied overhead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00003.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Overhead Budget and Standards.** Use the hours per case, the variable rates by item, the fixed budget by item, and the 15,000-hour denominator. These drive all four variances. The item detail also lets you test the memo's claims about which cost moved.\n\n**March Operating Report.** Cases produced set the standard hours. Actual machine hours and costs by item give the spending and efficiency figures. Check the memo's \"power\" and \"Fixed overhead spending\" passages against these item costs and the notes. You can skip the direct labor hours, because overhead is applied on machine hours.\n\n**Email from Sales Director.** This explains why volume fell and whether it should recover. Weigh it against the memo's passages about the volume variance. It changes no variance amount.",
+      "followups": [
+        "How are standard hours allowed calculated?",
+        "What makes a variance controllable by a plant manager?",
+        "How is overhead applied under standard costing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-BAR-00003.tbs-concept": 1,
+    "TBS-BAR-00003.tbs-steps": 1,
+    "TBS-BAR-00003.tbs-exhibits": 1
+  }
+}

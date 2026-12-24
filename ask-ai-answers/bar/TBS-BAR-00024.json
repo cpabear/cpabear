@@ -1,0 +1,47 @@
+{
+  "question": "TBS-BAR-00024",
+  "hash": "0efef6a6745a",
+  "answers": [
+    {
+      "id": "TBS-BAR-00024.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Which rules capitalize software costs depends on why the software was built.\n\n- **Internal use (ASC 350-40).** Capitalize qualifying costs of the application development stage, such as outside fees, direct payroll, coding and testing. Expense preliminary-stage work, training, maintenance, overhead and data cleansing. Amortize from when the software is ready for its intended use.\n- **To be sold (ASC 985-20).** Expense costs as research and development until technological feasibility. Capitalize product master costs from then until general release. Amortize by the greater of the revenue-based or straight-line amount, and test against net realizable value.\n\nKestrel's route planner follows the first set, and FleetLink follows the second. See [Scope](/bar/technical-accounting-assets-and-revenue/internally-developed-software#scope).",
+      "followups": [
+        "What establishes technological feasibility?",
+        "When does the application development stage begin?",
+        "What is net realizable value for software?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00024.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Route planner capitalized (B2).** From the project costs, take the qualifying development-stage items: fees, payroll, testing, interest and conversion software. $420,000 + $260,000 + $55,000 + $18,000 + $25,000 = $778,000.\n2. **Route planner expense (B3).** The study, overhead, data cleansing, training and maintenance never qualify: $60,000 + $45,000 + $35,000 + $40,000 + $12,000 = $192,000.\n3. **Route planner amortization (B4).** It starts when the system was ready on September 30, not when placed in service. So Year 1 gets three months: $778,000 ÷ 5 × 3/12 = $38,900.\n4. **Route planner carrying amount (B5).** Year 2 takes a full year of amortization, which is $778,000 ÷ 5 = $155,600. Subtracting both years from the cost leaves $778,000 - $38,900 - $155,600 = $583,500.\n5. **FleetLink research and development (B6).** Costs before the June 30 working model are expensed: $150,000 + $210,000 = $360,000.\n6. **FleetLink capitalized (B7).** Final coding and the product masters' documentation fall between feasibility and release: $300,000 + $40,000 = $340,000.\n7. **FleetLink amortization (B8).** The revenue method gives $340,000 × $600,000 ÷ $1,500,000 = $136,000. Straight-line gives $340,000 ÷ 4 = $85,000. Take the greater, $136,000.\n8. **FleetLink carrying amount (B9).** Cost less amortization is $340,000 - $136,000 = $204,000. Net realizable value is $900,000 - $240,000 = $660,000, which is higher, so there is no write-down.",
+      "followups": [
+        "Why is data conversion software capitalized but data cleansing expensed?",
+        "When would FleetLink need a write-down?",
+        "Why does amortization start before the system is placed in service?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00024.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Route Planner Project Costs.** This feeds the four route planner rows. For each cost, decide its stage and whether its kind can be capitalized. The March 1 approval, the September 30 readiness date and the November 1 service date are the milestones to weigh. The closing note says the software is not for sale and gives its useful life.\n\n**FleetLink Product Costs.** This feeds the four FleetLink rows. Sort each cost against the June 30 working model and the January 1, Year 2, release. Year 2 revenue, expected future revenue and the 4-year life are for amortization. Expected future revenue and support costs are also for testing the carrying amount.",
+      "followups": [
+        "What are the stages of an internal-use software project?",
+        "How is software to be sold amortized?",
+        "Which software costs are always expensed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-BAR-00024.tbs-concept": 1,
+    "TBS-BAR-00024.tbs-steps": 1,
+    "TBS-BAR-00024.tbs-exhibits": 1
+  }
+}

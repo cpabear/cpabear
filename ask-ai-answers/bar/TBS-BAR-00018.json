@@ -1,0 +1,47 @@
+{
+  "question": "TBS-BAR-00018",
+  "hash": "5caee9ce3841",
+  "answers": [
+    {
+      "id": "TBS-BAR-00018.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "The cash conversion cycle is the days cash is tied up: days inventory outstanding plus days sales outstanding minus days payables outstanding. Shortening it frees cash.\n\n- **Value of a day.** A day of receivables is worth a day of sales. A day of inventory or payables is worth a day of cost of goods sold.\n- **Net benefit.** Interest saved on the freed cash must be weighed against the cost of getting it, such as discounts, fees, or higher prices.\n- **Ratios.** Paying a current liability with cash raises a ratio above 1.0 and lowers one below 1.0.\n\nFairhaven's proposals each shorten one part of the cycle at a cost. See [The Cash Conversion Cycle](/bar/business-analysis-prospective/working-capital-management#the-cash-conversion-cycle).",
+      "followups": [
+        "Why does paying suppliers later shorten the cycle?",
+        "What does the quick ratio leave out?",
+        "When is an early-payment discount worth offering?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00018.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Year 2 cycle (B2).** Using Financial Data, sales are $120,000 a day and cost of goods sold $80,000. Days are 80 inventory, 50 receivables, and 35 payables: 80 + 50 - 35 = 95.\n2. **All proposals (B3).** Put the three proposed days from the Memo from Treasurer into the same formula: 65 + 38 - 45 = 58.\n3. **Discount cash (second table, B2).** Receivable days fall from 50 to 38, and each is worth a day of sales: (50 - 38) × $120,000 = $1,440,000.\n4. **Discount effect (C2).** Interest saved is $100,800 and discounts cost 1% × 40% × $43,800,000 = $175,200, a net of -$74,400.\n5. **Vendor-managed inventory (B3, C3).** Inventory days fall from 80 to 65, which frees (80 - 65) × $80,000 = $1,200,000. Interest of $84,000 less the $60,000 fee is $24,000.\n6. **Supplier terms (B4, C4).** Payable days rise from 35 to 45, which frees (45 - 35) × $80,000 = $800,000. Interest of $56,000 less the $29,200 price increase is $26,800.\n7. **Current ratio (third table, B2).** It is now above 1.0, at 1.75, so paying a current liability with cash makes it increase.\n8. **Quick ratio (C2).** It is now 0.90, below 1.0, so the same payment makes it decrease.",
+      "followups": [
+        "Why value receivable days at sales, not cost?",
+        "Which proposal lowers pretax income, and why?",
+        "Why does working capital stay the same after the bonuses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00018.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Financial Data.** Use sales, cost of goods sold, and the receivable, inventory, and payable balances for the cycle. The note below gives the day-count basis. For the bonus question, sort the current assets into those that are quick and those that are not, and use total current liabilities.\n\n**Memo from Treasurer.** Each proposal gives the new days and its cost, and the opening line says Year 3 volume equals Year 2's. Use the 7% line rate to value freed cash and ignore taxes. The last paragraph gives the bonus payment for the third table.",
+      "followups": [
+        "How do I turn a balance into days?",
+        "Which assets count as quick assets?",
+        "What is the cost of freeing working capital?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-BAR-00018.tbs-concept": 1,
+    "TBS-BAR-00018.tbs-steps": 1,
+    "TBS-BAR-00018.tbs-exhibits": 1
+  }
+}

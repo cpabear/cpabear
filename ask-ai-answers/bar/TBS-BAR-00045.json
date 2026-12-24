@@ -1,0 +1,47 @@
+{
+  "question": "TBS-BAR-00045",
+  "hash": "d0d519664330",
+  "answers": [
+    {
+      "id": "TBS-BAR-00045.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A proprietary fund's operating statement uses full accrual accounting, and GASB 103 fixes where each flow goes.\n\n- **Nonoperating categories.** Subsidies, financing, disposals of capital assets and inventory, investment income and expense, and contributions to endowments. Everything else is operating.\n- **Noncapital subsidies.** They follow operating income. They include noncapital grants that keep fees lower, from parties that get nothing back, and transfers not restricted for capital.\n- **Other nonoperating items.** Capital contributions, financing costs and investment income come after that subtotal.\n- **Unusual or infrequent items.** These are shown separately, last before the change in fund net position.\n\nEach utility item here must be classified before any subtotal is computed. See [Operating and Nonoperating Items Under GASB 103](/bar/governmental-financial-statements/proprietary-funds-financial-statements#operating-and-nonoperating-items-under-gasb-103).",
+      "followups": [
+        "How does a subsidy differ from operating revenue?",
+        "What happened to extraordinary items under GASB 103?",
+        "Where do capital contributions appear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00045.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Connection fees and interest (first table, B2, B3).** The Notes from the Utility Controller say the fees only recover connection costs, so choose Operating revenue. Interest is a financing cost, so choose Other nonoperating revenue or expense.\n2. **State grant and transfer (B4, B5).** The state gets nothing back, and the grant keeps rates low. The transfer is not restricted for capital. Choose Noncapital subsidy for both.\n3. **Federal grant (B6).** It is restricted to a capital upgrade, so choose Other nonoperating revenue or expense.\n4. **Tornado and principal (B7, B8).** The first tornado in over 40 years is infrequent, so choose Unusual or infrequent item. Repaying principal only reduces a liability, so choose Not reported in this statement.\n5. **Operating income (second table, B2).** From the Trial Balance Excerpt, revenues are $18,400,000 + $260,000 = $18,660,000. Power, personnel, depreciation and repairs total $16,450,000. The difference is $2,210,000.\n6. **After subsidies (B3).** Add the state grant and subtract the transfer: $2,210,000 + $500,000 - $750,000 = $1,960,000.\n7. **Change in net position (B4).** Net the investment income, interest, truck gain and capital grant: $240,000 - $1,150,000 + $70,000 + $1,200,000 = $360,000. Add that to the last subtotal and deduct the tornado loss: $1,960,000 + $360,000 - $600,000 = $1,720,000.",
+      "followups": [
+        "When would connection fees be capital contributions?",
+        "Why is the transfer not an operating expense?",
+        "Where does principal repayment appear in the cash flows?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00045.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Trial Balance Excerpt.** Take each amount for the subtotals from here, after deciding which section each account belongs in. The January 1 net position is not needed, because the last row asks only for the change.\n\n**Notes from the Utility Controller.** Each bullet supplies the fact that classifies an item. Check what the connection fees cover, what each grant is for and what the grantor gets back, why the transfer is paid and how rare the tornado was. For the principal repayment and transformer purchase, decide whether either belongs on this statement.",
+      "followups": [
+        "What are the nonoperating categories under GASB 103?",
+        "When is a grant a noncapital subsidy?",
+        "What makes an event unusual or infrequent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-BAR-00045.tbs-concept": 1,
+    "TBS-BAR-00045.tbs-steps": 1,
+    "TBS-BAR-00045.tbs-exhibits": 1
+  }
+}

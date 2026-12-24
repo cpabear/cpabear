@@ -1,0 +1,47 @@
+{
+  "question": "TBS-BAR-00031",
+  "hash": "0573f64076ce",
+  "answers": [
+    {
+      "id": "TBS-BAR-00031.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A lessor classifies each lease as sales-type, direct financing, or operating, and that choice drives its income and balance sheet.\n\n- **Sales-type.** Any one of five criteria is enough: ownership transfers, a purchase option is reasonably certain to be exercised, a major part of the economic life, substantially all of fair value, or a specialized asset.\n- **Direct financing.** Otherwise, adding a third party's residual guarantee reaches substantially all of fair value, and collection is probable.\n- **Operating.** Every other lease. The asset stays on the lessor's books, and lease income is straight-line.\n\nArdent's three leases have different residual guarantees, and who guarantees matters. See [How a Lessor Classifies a Lease](/bar/technical-accounting-combinations-and-reporting/leases#how-a-lessor-classifies-a-lease).",
+      "followups": [
+        "Which residual guarantees count in the present value test?",
+        "How does a manufacturer measure selling profit on a sales-type lease?",
+        "When does a lessor expense initial direct costs immediately?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00031.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Lease 1 (first table, B2).** The Lease Summary shows that the term is only 62.5% of the economic life. But the payments plus Ostrander's guaranteed residual are worth $369,018 + $28,519 = $397,537. That is 96.5% of fair value, so the lease is sales-type.\n2. **Lease 2 (B3).** The term is 25% of the crane's life, and the payments are worth $217,841, only 36% of fair value. No residual is guaranteed, so it is an operating lease.\n3. **Lease 3 (B4).** The payments are worth $172,231, only 83.9% of fair value. Adding the insurer's guarantee gives $172,231 + $33,076 = $205,307, all of fair value. Collection is probable, so it is direct financing.\n4. **Lease 1 revenue and cost (second table, B2, B3).** Revenue is the $397,537 lease receivable, which is below fair value. The unguaranteed $20,000 of residual is worth $14,260 today. Cost of goods sold is $310,000 - $14,260 = $295,740.\n5. **Interest and net investment (B4, B5).** The net investment includes the unguaranteed residual, so it starts at $397,537 + $14,260 = $411,797. Interest is $411,797 × 7% = $28,826. The year-end balance is $411,797 + $28,826 - $90,000 = $350,623.\n6. **Lease 2 income (third table, B2).** An operating lessor spreads the rising payments evenly over the three years: ($70,000 + $80,000 + $96,000) ÷ 3 = $82,000.\n7. **Commission and accrual (B3, B4).** The broker's commission is expensed over the term: $9,000 ÷ 3 = $3,000. Income of $82,000 exceeds the $70,000 received, so accrued rent is $12,000.",
+      "followups": [
+        "Why doesn't the insurer's guarantee count in the sales-type test?",
+        "What happens to Ostrander's $6,000 commission?",
+        "How does the accrued rent reverse in later years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00031.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Lease Summary.** Test each lease's term against the economic life, and its payments against fair value. Read each residual row closely: decide whether a guarantee exists and who gives it. Check the facts about ownership, purchase options, specialized assets, and collection. Lease 1's fair value and carrying amount feed the second table. Lease 2's uneven payments feed the third.\n\n**Present Value Factors.** Match the rate and periods to each lease. Use annuity factors for level payments and single-sum factors for a residual or uneven payments.\n\n**Email from Controller.** The 75% and 90% policy drives the classifications. Decide how each commission is treated based on that lease's classification. The crane's depreciation affects none of the amounts asked for. Ostrander's credit upgrade and Ardent's 5.5% borrowing rate can be skipped.",
+      "followups": [
+        "What are the five sales-type lease criteria?",
+        "Which discount rate does a lessor use?",
+        "What makes a cost an initial direct cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-BAR-00031.tbs-concept": 1,
+    "TBS-BAR-00031.tbs-steps": 1,
+    "TBS-BAR-00031.tbs-exhibits": 1
+  }
+}

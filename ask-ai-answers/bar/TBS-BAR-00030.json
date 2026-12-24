@@ -1,0 +1,47 @@
+{
+  "question": "TBS-BAR-00030",
+  "hash": "70b3cd12c80d",
+  "answers": [
+    {
+      "id": "TBS-BAR-00030.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A fair value hedge protects a fixed-rate item from changes in value. Both the swap's change and the item's change for the hedged risk go to earnings, where they offset.\n\n- **Swap.** Carry it at fair value. It starts at zero when its terms are at market.\n- **Hedged note.** Adjust its carrying amount only for the hedged risk, here the SOFR benchmark rate, not credit spread.\n- **Shortcut method.** The hedge is assumed perfectly effective, so the note's adjustment equals the swap's change.\n- **Settlements.** Under Crestmoor's policy, net cash adjusts interest income.\n\nWhen SOFR rises, a swap that receives floating gains value and the fixed-rate note loses it. See [Fair Value Hedges](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#fair-value-hedges).",
+      "followups": [
+        "How does a fair value hedge differ from a cash flow hedge?",
+        "When can the shortcut method be used?",
+        "Why does a rise in rates hurt a fixed-rate note?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00030.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Entry 1, January 1.** No entry is required, because the swap's fair value is zero and nothing is exchanged.\n2. **Entry 2, swap.** SOFR rose to 6%, so the swap is an asset. Debit Interest rate swap and credit Gain on interest rate swap for $73,336.\n3. **Entry 3, note.** Under the shortcut method, the note's hedged change equals the swap's. Debit Loss on hedged note receivable and credit Note receivable for $73,336.\n4. **Entry 4, settlement.** For Year 2, Crestmoor receives 6% and pays 5%: 1% × $4,000,000 = $40,000. Debit Cash and credit Interest income.\n5. **Entry 5, swap.** The swap falls from a $73,336 asset to a $19,139 liability, a $92,475 change. Debit Loss on interest rate swap and credit Interest rate swap for $92,475.\n6. **Entry 6, note.** The note rises by the same amount. Debit Note receivable and credit Gain on hedged note receivable for $92,475.\n7. **Note carrying amount (B2).** Only the hedge adjustment counts, not the credit spread: $4,000,000 - $73,336 = $3,926,664.\n8. **Interest income (B3).** Add the note's $200,000, the $40,000 settlement and the $92,475 gain, then subtract the $92,475 loss. The result is $240,000.",
+      "followups": [
+        "Why is the credit spread change ignored?",
+        "What would change if this were a cash flow hedge?",
+        "What happens to the hedge adjustment after hedging stops?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00030.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Note and Swap Terms.** Use the principal, the fixed rate, what Crestmoor pays and receives, and the settlement date. The SOFR set for Year 1 and the opening fair values bear on entry 1. The note is held at amortized cost.\n\n**Hedge Designation Memo.** Note the hedge type, the hedged risk and the shortcut method, which tell you how to measure the note's adjustment. The policy tells you where settlements, gains and losses go.\n\n**Valuation Report.** The SOFR and swap values give your swap entries and settlement. Watch whether each value is an asset or a liability. Decide how much of the note's Year 1 fall belongs to the hedged risk.",
+      "followups": [
+        "What risks can a fair value hedge cover?",
+        "How is an interest rate swap valued at inception?",
+        "Where do hedge gains and losses appear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-BAR-00030.tbs-concept": 1,
+    "TBS-BAR-00030.tbs-steps": 1,
+    "TBS-BAR-00030.tbs-exhibits": 1
+  }
+}

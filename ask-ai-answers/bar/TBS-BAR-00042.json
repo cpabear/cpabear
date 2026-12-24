@@ -1,0 +1,47 @@
+{
+  "question": "TBS-BAR-00042",
+  "hash": "b36397673ec1",
+  "answers": [
+    {
+      "id": "TBS-BAR-00042.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "An indefinite-lived intangible is not amortized. Instead, it is tested for impairment at least once a year.\n\n- **Qualitative screen.** This is optional. If impairment is not more likely than not, no further test is needed. A company may skip it and measure fair value directly.\n- **Quantitative test.** It has one step: compare carrying amount with fair value. The excess is the loss. Undiscounted cash flows play no part.\n- **No write-ups.** An impairment loss is never reversed.\n- **End of indefinite life.** Test the asset as indefinite-lived first. Then amortize the new carrying amount over its remaining life.\n\nBrightwater has four assets in different situations, so apply these to each one separately. See [Impairment of Other Indefinite-Lived Intangibles](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#impairment-of-other-indefinite-lived-intangibles).",
+      "followups": [
+        "How does this test differ from the goodwill test?",
+        "What events suggest an intangible may be impaired?",
+        "When is an intangible's life considered indefinite?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00042.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Saltmarsh conclusion (first table, B2).** The Impairment Assessment Notes show a lost major licensee, falling sales, a new competitor and a thin cushion. Impairment is more likely than not, so measure fair value and compare it with the carrying amount.\n2. **Broadcast license (B3, second table, B3).** Revenue rose, renewal was routine, the cushion was 45% and rates are stable. Impairment is not more likely than not, so no further testing is needed. The license stays at $2,750,000, unamortized.\n3. **Saltmarsh amount (second table, B2, and entry 1).** Compare carrying amount with fair value: $3,600,000 - $2,880,000 = $720,000. The asset is carried at $2,880,000. Debit Impairment loss and credit Trade name for $720,000.\n4. **Kestrel (entry 2).** Fair value of $715,000 exceeds the $640,000 carrying amount. An earlier write-down is never reversed, so No Entry Required.\n5. **Harborline (second table, B4, and entry 3).** Its indefinite life ended, so test it first: $1,400,000 - $1,160,000 = $240,000 of loss. Amortize the new amount over four years: $1,160,000 ÷ 4 = $290,000, leaving $870,000. Debit Amortization expense and credit Accumulated amortization for $290,000.\n6. **Total loss (B5).** The loss for the year adds the Saltmarsh and Harborline write-downs, the only two impairments: $720,000 + $240,000 = $960,000.",
+      "followups": [
+        "Why are Saltmarsh's undiscounted cash flows ignored?",
+        "Why is Harborline tested before it is amortized?",
+        "Can an indefinite-lived impairment loss ever be reversed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-BAR-00042.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Intangible Asset Register.** Use the carrying amounts at January 1, Year 3, as your starting figures. Note how each life is described, then check the notes for anything that changed it in Year 3. You can skip the goodwill figure, because this analysis excludes it.\n\n**Impairment Assessment Notes.** For Saltmarsh and the broadcast license, weigh each event and the earlier cushion against the more likely than not threshold. For each asset needing a fair value, find Pellham's figure. Decide what each forecast and spending amount is relevant to. For Kestrel, compare its new value with the register and consider its earlier write-down. For Harborline, note the announcement date, the years left and the January 1 valuation.",
+      "followups": [
+        "What does more likely than not mean here?",
+        "Can a company skip the qualitative assessment?",
+        "How is advertising spent on a brand accounted for?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-BAR-00042.tbs-concept": 1,
+    "TBS-BAR-00042.tbs-steps": 1,
+    "TBS-BAR-00042.tbs-exhibits": 1
+  }
+}
