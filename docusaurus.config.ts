@@ -416,6 +416,8 @@ const config: Config = {
             { label: "About", to: "/about" },
             { label: "Changelog", to: "/changelog" },
             { label: "License", to: "/license" },
+            { label: "Terms of Service", to: "/terms" },
+            { label: "Privacy Policy", to: "/privacy" },
             { label: "Brand guidelines", to: "/brand" },
             { label: "GitHub", href: repository },
             { label: "Bear illustrations", to: "/dev/bears" },

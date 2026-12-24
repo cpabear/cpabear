@@ -134,9 +134,10 @@ export default function AuthPage({ mode }: { mode: AuthMode }): React.JSX.Elemen
           </div>
           {mode === "sign-in" || mode === "sign-up" ? (
             <p className={styles.note}>
-              Your questions and {ASK_AI_NAME}&apos;s answers are saved to improve it, and
-              the chapters you read go in a history you can pause or clear. The book itself
-              needs no account.
+              By continuing, you agree to the <Link to="/terms">Terms of Service</Link> and
+              the <Link to="/privacy">Privacy Policy</Link>. We save your {ASK_AI_NAME} chats
+              and your study history to run and improve CPA Bear and for research. You can
+              pause or clear your history. The book itself needs no account.
             </p>
           ) : null}
         </div>

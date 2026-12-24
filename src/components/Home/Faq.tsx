@@ -30,6 +30,17 @@ function useItems(): Item[] {
       a: `No. You can read the whole textbook, answer every practice question, and read Ask AI's answers to a question's suggested questions (up to ${LIMITS.guestAnswers} a day) without one. A free account, with Google, GitHub, or an email address, lets you ask Ask AI your own questions and keeps a history of the chapters you read and how your practice went for ${HISTORY.retentionDays} days. You can pause or clear the history, or delete the account, from your account page.`,
     },
     {
+      q: "What do you do with my study data?",
+      a: (
+        <>
+          We use the history and Ask AI chats of readers with an account to run CPA Bear, to
+          improve it, and for research on how people study for the exam. We never sell it, and
+          nothing we publish identifies you. Without an account, we save nothing about what you
+          read or answer. The <Link to="/privacy">Privacy Policy</Link> has the details.
+        </>
+      ),
+    },
+    {
       q: "Which exam does CPA Bear follow?",
       a: "The 2027 CPA Exam Blueprints, which take effect on January 1, 2027. The blueprint guide sets out what each section covers and what changed for 2027.",
     },

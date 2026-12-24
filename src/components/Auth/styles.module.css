@@ -18,10 +18,11 @@
   min-height: 100vh;
   min-height: 100svh;
   overflow: hidden;
-  padding: 2rem 1.25rem;
-  background: var(--auth-card);
+  padding: 2rem 1rem;
+  background: var(--auth-page);
   color: var(--ifm-font-color-base);
   font-family: var(--ifm-font-family-base);
+  --auth-page: var(--cpab-page-background);
   --auth-card: var(--cpab-page-background);
   --auth-border: var(--ifm-color-emphasis-300);
   --auth-muted: var(--ifm-color-emphasis-700);
@@ -29,12 +30,13 @@
 
 @media (min-width: 768px) {
   .page {
+    --auth-page: var(--ifm-color-emphasis-100);
     padding: 2.5rem;
     background: var(--ifm-color-emphasis-100);
   }
 
   [data-theme="dark"] .page {
-    background: var(--auth-card);
+    --auth-page: var(--cpab-page-background);
   }
 }
 
@@ -418,6 +420,26 @@
   width: 0.875rem;
   height: 0.875rem;
   border: 2px solid currentColor;
+.note a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.note a:hover {
+  color: var(--ifm-color-primary);
+}
+
+/* On desktop the globe's dots pass behind it, so it stands on a soft patch of
+   the page's color. */
+@media (min-width: 768px) {
+  .note {
+    border-radius: 0.75rem;
+    background: var(--auth-page);
+    box-shadow: 0 0 1rem 0.75rem var(--auth-page);
+  }
+}
+
   border-top-color: transparent;
   border-radius: 50%;
   animation: spin 0.7s linear infinite;

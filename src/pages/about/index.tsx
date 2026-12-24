@@ -97,7 +97,9 @@ export default function About(): React.JSX.Element {
         <Section title="Free and open source">
           <p>
             You can read every chapter and answer every question without an account. A free account
-            lets you ask Ask AI your own questions and keeps a history of what you read and how your practice went.
+            lets you ask Ask AI your own questions and keeps a history of what you read and how your
+            practice went. We use that data to run and improve CPA Bear and for research, and never
+            sell it; the <Link to="/privacy">Privacy Policy</Link> says how.
           </p>
           <p>
             The <Link href={REPOSITORY}>source is on GitHub</Link>. The code is under the MIT
