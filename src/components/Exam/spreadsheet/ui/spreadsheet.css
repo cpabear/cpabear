@@ -3483,3 +3483,144 @@
 .ss .ss-dialog--movesheet .ss-listbox select {
   height: 96px;
 }
+
+/* ---- Touch screens and phones ------------------------------------------ */
+
+.ss {
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+}
+
+@media (pointer: coarse) {
+  /* Room for a finger on the handles, without drawing them any larger. */
+  .ss-pane__sheet > .ss-handle {
+    width: 11px;
+    height: 11px;
+    margin: -2px 0 0 -2px;
+    border-radius: 50%;
+  }
+
+  .ss-pane__sheet > .ss-handle::after {
+    position: absolute;
+    inset: -9px;
+    content: "";
+  }
+
+  .ss-head--col .ss-head__grip {
+    right: -9px;
+    width: 18px;
+  }
+
+  .ss-head--row .ss-head__grip {
+    bottom: -5px;
+    height: 10px;
+  }
+
+  .ss .ss-ribbon__fold {
+    width: 30px;
+    height: 26px;
+  }
+
+  .ss-ribbon__tabs .ss-ribbon__fold {
+    bottom: 2px;
+  }
+
+  /* A swipe slides the commands and the sheets along. */
+  .ss-ribbon__strip {
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .ss-formula {
+    height: 50px;
+    padding: 9px 8px 0;
+  }
+
+  /* 16px, or a phone zooms in on what is being typed. */
+  .ss .ss-namebox,
+  .ss-input--bar {
+    height: 32px;
+    font: 16px/30px Roboto, Arial, sans-serif;
+  }
+
+  .ss-formula__grip {
+    height: 32px;
+  }
+
+  .ss-formula__buttons {
+    width: auto;
+    height: 32px;
+  }
+
+  .ss .ss-formula__buttons button {
+    width: 32px;
+    height: 30px;
+  }
+
+  .ss-menu .ss-menu__item {
+    min-height: 38px;
+  }
+
+  .ss-dialog :is(input:not([type="checkbox"], [type="radio"]), select, textarea) {
+    font-size: 16px;
+  }
+}
+
+/* A phone, either way up (screen.ts): the window fills the screen below the
+   clock, and its title bar drags its top edge down. */
+@media (max-width: 760px), (max-height: 500px) {
+  .exam-window--sheet {
+    top: 98px;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    width: auto;
+    height: auto;
+    min-width: 0;
+    min-height: 0;
+    max-width: none;
+  }
+
+  .exam-window__sizer {
+    display: none;
+  }
+
+  .ss .ss-namebox {
+    width: 62px !important;
+  }
+
+  .ss-formula__grip {
+    width: 6px;
+    background: none;
+  }
+
+  .ss-ribbon__tabs {
+    padding-right: 34px;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .ss .ss-ribbon__tab {
+    flex: none;
+    margin-right: 0;
+  }
+
+  .ss-status {
+    padding-right: 10px;
+  }
+
+  .ss-status__totals {
+    gap: 10px;
+    margin: 0 8px;
+  }
+
+  .ss .ss-status__zoom input[type="range"] {
+    display: none;
+  }
+}
+
+@media (max-height: 500px) {
+  .exam-window--sheet {
+    top: 0;
+  }
+}

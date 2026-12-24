@@ -97,6 +97,7 @@ import type { MenuItem, MenuPlace } from "./Menu";
 import { Ribbon } from "./Ribbon";
 import { SheetTabs } from "./SheetTabs";
 import { StatusBar } from "./StatusBar";
+import { useHoldForMenu } from "./touch";
 import { FUNCTIONS, lacksArguments } from "../engine/functions";
 
 import "@fontsource/carlito/latin-400.css";
@@ -366,7 +367,16 @@ export function Spreadsheet({ session, update: apply, active }: SpreadsheetProps
 
   // Give the keyboard back to the sheet when an entry ends, in the formula bar too.
   const wasEditing = useRef(false);
+  // On a touch screen, Enter goes on to the next cell with the keyboard still
+  // up, so that a column of numbers can be typed without a tap for each.
+  const byTouch = useRef(false);
+  const goOn = useRef(false);
   useLayoutEffect(() => {
+    if (wasEditing.current && !edit && goOn.current) {
+      goOn.current = false;
+      startEdit({ mode: "edit", where: "bar" });
+      return;
+    }
     if (wasEditing.current && !edit) {
       const holder = document.activeElement;
       if (!holder || holder === document.body || holder.closest(".ss-input")) grid.current?.focus();
@@ -549,7 +559,10 @@ export function Spreadsheet({ session, update: apply, active }: SpreadsheetProps
           });
           return;
         }
-        return done((s) => advance(s, shiftKey ? -1 : 1, 0));
+        goOn.current = byTouch.current && edit.where === "bar";
+        event.preventDefault();
+        if (!leaveEdit((s) => reveal(advance(s, shiftKey ? -1 : 1, 0)))) goOn.current = false;
+        return;
       case "Tab":
         return done((s) => advance(s, 0, shiftKey ? -1 : 1));
       case "Escape":
@@ -876,6 +889,7 @@ export function Spreadsheet({ session, update: apply, active }: SpreadsheetProps
     setMenu({ items, place: { x, y }, label: "Cell commands" });
   };
 
+  const holdForMenu = useHoldForMenu();
   const [renaming, setRenaming] = useState<number | null>(null);
   const openTabMenu = (index: number, x: number, y: number) => {
     const { sheets } = session.workbook;
@@ -992,7 +1006,15 @@ export function Spreadsheet({ session, update: apply, active }: SpreadsheetProps
   );
 
   return (
-    <div className="ss" onContextMenu={(event) => event.preventDefault()}>
+    <div
+      className="ss"
+      onContextMenu={(event) => event.preventDefault()}
+      {...holdForMenu}
+      onPointerDownCapture={(event) => {
+        byTouch.current = event.pointerType === "touch";
+        holdForMenu.onPointerDownCapture(event);
+      }}
+    >
       <Ribbon api={api} />
       <FormulaBar
         name={
@@ -1063,8 +1085,8 @@ export function Spreadsheet({ session, update: apply, active }: SpreadsheetProps
           pointAt(stretch ? last.anchor : anchor, focus, lines);
         }}
         onLeaveEdit={() => leaveEdit()}
-        onStartEdit={() => {
-          if (!picker) startEdit({ mode: "edit" });
+        onStartEdit={(where) => {
+          if (!picker) startEdit({ mode: "edit", where });
         }}
         onMenu={openMenu}
         onAutofit={(axis, index) => update(autofit(axis, calc, index))}

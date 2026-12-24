@@ -177,7 +177,7 @@ const config: Config = {
     // in sync with src/components/ReaderSettings. On a practice set (its
     // docs plugin is a class on <html>), hide the page when it is about to
     // open in the exam view; keep that in sync with
-    // src/components/Practice/view.ts.
+    // src/components/Practice/settings.ts.
     {
       tagName: "script",
       attributes: {},
@@ -192,8 +192,7 @@ const config: Config = {
         "if(localStorage.getItem('cpabear-ask-ai')==='off'){" +
         "document.documentElement.setAttribute('data-ask-ai','off');}" +
         "if(document.documentElement.classList.contains('plugin-id-practice')&&" +
-        "localStorage.getItem('cpabear-practice-view')!=='book'&&" +
-        "matchMedia('(min-width: 997px)').matches){" +
+        "localStorage.getItem('cpabear-practice-view')!=='book'){" +
         "document.documentElement.setAttribute('data-practice-view','exam');}" +
         "}catch(e){}})();",
     },

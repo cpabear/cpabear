@@ -1,47 +1,51 @@
 import React from "react";
 import Layout from "@theme/Layout";
 import Link from "@docusaurus/Link";
-import { examSection } from "@site/src/components/sections";
+import useBaseUrl from "@docusaurus/useBaseUrl";
 import type { PracticeIndexProps } from "@site/plugins/practice-pages";
-import { SectionIcon, plural, styles, totalsLine } from ".";
+import { EXAM_SECTIONS, type ExamSection } from "@site/src/components/sections";
+import { plural, useCount } from "./counts";
+import styles from "./pages.module.css";
 
-/** /practice: the six exam sections, each linking to its practice page. */
+/** /practice: the six exam sections, each leading to its practice page. */
 export default function PracticeIndex({ sections }: PracticeIndexProps): React.JSX.Element {
-  const total = sections.reduce(
-    (sum, s) =>
-      sum + s.totals.multipleChoice + s.totals.review + s.totals.problems + s.totals.exercises + s.totals.sets,
-    0,
-  );
+  const count = useCount();
   return (
-    <Layout title="Practice questions" description="Practice questions for all six sections of the CPA exam, chapter by chapter.">
+    <Layout
+      title="Practice questions"
+      description="Practice questions for all six sections of the CPA exam, chapter by chapter."
+    >
       <main className={styles.page}>
-        <header className={styles.header}>
-          <h1 className={styles.title}>Practice</h1>
-          <p className={styles.lead}>
-            {plural(total, "practice question")} across the six exam sections: in the
-            chapters, at the end of the sections they test, and in practice sets kept
-            apart from the book. Pick a section to see its questions chapter by chapter.
-          </p>
-        </header>
-        <ul className={styles.chapters}>
-          {sections.map((section) => {
-            const { code, name, practice } = examSection(section.id);
+        <h1 className={styles.title}>Practice</h1>
+        <ul className={styles.sections}>
+          {EXAM_SECTIONS.map((exam) => {
+            const section = sections.find(({ id }) => id === exam.id);
             return (
-              <li key={section.id} className={styles.chapter}>
-                <SectionIcon id={section.id} />
-                <div className={styles.chapterText}>
-                  <Link to={practice} className={styles.chapterTitle}>
-                    {name} ({code})
-                  </Link>
-                  <span className={styles.chapterMeta}>
-                    {plural(section.totals.chapters, "chapter")} with {totalsLine(section.totals, true)}
-                  </span>
-                </div>
+              <li key={exam.id}>
+                <SectionLink exam={exam} questions={section ? count(section.counts) : 0} />
               </li>
             );
           })}
         </ul>
       </main>
     </Layout>
+  );
+}
+
+function SectionLink({ exam, questions }: { exam: ExamSection; questions: number }) {
+  return (
+    <Link to={exam.practice} className={styles.section}>
+      <img
+        className={styles.bear}
+        src={useBaseUrl(`/img/home/sections/bear-${exam.id}.webp`)}
+        alt=""
+        width={96}
+        height={96}
+      />
+      <span>
+        <span className={styles.sectionName}>{exam.name}</span>
+        <span className={styles.sectionCount}>{plural(questions, "question")}</span>
+      </span>
+    </Link>
   );
 }

@@ -48,6 +48,19 @@ export function FloatingWindow(props: FloatingWindowProps) {
     } else if (!open && props.reopenInPlace) setPosition(null);
   }, [open, props.reopenInPlace]);
 
+  // Keep the window within reach when the browser window shrinks, or a phone is turned.
+  useEffect(() => {
+    const onResize = () =>
+      setPosition((now) =>
+        now && {
+          left: Math.min(now.left, window.innerWidth - 80),
+          top: Math.min(now.top, window.innerHeight - 40),
+        },
+      );
+    window.addEventListener("resize", onResize);
+    return () => window.removeEventListener("resize", onResize);
+  }, []);
+
   if (!open) return null;
 
   const startDrag = (event: PointerEvent<HTMLDivElement>) => {

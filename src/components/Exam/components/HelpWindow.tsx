@@ -17,7 +17,7 @@ const TOPICS: Topic[] = [
         </p>
         <p>Move between questions in any order:</p>
         <ul>
-          <li>Select a question number in the row above the question.</li>
+          <li>Select a question number above the question. On a phone, swipe the row of numbers.</li>
           <li>Use the arrows above or below the question to go back or forward one.</li>
           <li>Open the Overview and select any question from the list.</li>
         </ul>
@@ -181,6 +181,12 @@ const TOPICS: Topic[] = [
           practice test. On the exam, each testlet starts with a blank workbook.
         </p>
         <p>
+          On a phone, the spreadsheet fills the screen below the clock; drag its title bar down to
+          see the question. On any touch screen, tap a cell to select it and tap it again to type in
+          it, and swipe to scroll. Hold a finger on a cell, then drag to select more cells, or let go
+          for the menu a right-click opens. The commands wait behind the tabs along the top.
+        </p>
+        <p>
           As in the exam, some hotkeys have been disabled, F2 and F4 among them. Use the ways
           described here instead.
         </p>
@@ -327,7 +333,8 @@ export function HelpWindow() {
   const [selected, setSelected] = useState<number | null>(null);
   const topic = selected === null ? null : TOPICS[selected];
   return (
-    <div className="exam-help">
+    // A phone has room for the topics or for one of them (exam.css).
+    <div className={`exam-help${topic ? " exam-help--open" : ""}`}>
       <nav className="exam-help__topics" aria-label="Help topics">
         <ul>
           {TOPICS.map((t, i) => (
@@ -343,7 +350,11 @@ export function HelpWindow() {
           ))}
         </ul>
       </nav>
-      <article className="exam-help__topic">
+      {/* Keyed, so that each topic opens at its top. */}
+      <article key={selected} className="exam-help__topic">
+        <button type="button" className="exam-help__back" onClick={() => setSelected(null)}>
+          All topics
+        </button>
         <h2>{topic ? topic.title : "Practice Test Help"}</h2>
         {topic ? topic.body : <p>Select a topic from the list.</p>}
       </article>

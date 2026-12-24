@@ -13,26 +13,48 @@ import { ArrowRight } from "lucide-react";
 import useIsBrowser from "@docusaurus/useIsBrowser";
 import { useHistory, useLocation } from "@docusaurus/router";
 import { useDoc } from "@docusaurus/plugin-content-docs/client";
+import type { TOCItem } from "@docusaurus/mdx-loader";
 import useIsomorphicLayoutEffect from "@docusaurus/useIsomorphicLayoutEffect";
 import { examSection } from "@site/src/components/sections";
 import { questionAt, readExam } from "./questions";
-import { fitsExam, setPracticeView, showExam, usePracticeView } from "./view";
+import { setPracticeView, showExam, usePracticeView, useTextbookQuestions } from "./settings";
+import {
+  ChapterReader,
+  headingOf,
+  mergeTextbook,
+  type ChapterSection,
+  type PageContent,
+} from "./textbook";
+import { showContents } from "./contents";
 import styles from "./styles.module.css";
 
 /** The exam's screen loads with the first set the reader opens in it. */
 const ExamShell = lazy(() => import("@site/src/components/Exam/ExamShell"));
 
+interface ChapterPage {
+  default: PageContent;
+  toc?: readonly TOCItem[];
+}
+
+interface PracticeSetProps {
+  children?: ReactNode;
+  /** Loads the page of the chapter the set practices. */
+  loadChapter: () => Promise<ChapterPage>;
+}
+
 /**
  * A practice set's content, which plugins/remark-practice-set.ts wraps in this
- * component. In the CPA Bear view it is the page as written. In the exam view,
- * the default on desktop, the same questions fill the window as a test on a
- * screen like the exam's (src/components/Exam), and the site is hidden under
- * it. Both stay in place once opened, so a reader who changes views and comes
- * back finds the answers, and the clock, as they were.
+ * component. Unless the reader has turned it off, the chapter's own questions
+ * join the set's (textbook.tsx). In the CPA Bear view it is the page as
+ * written. In the exam view, the default, the same questions fill the window as
+ * a test on a screen like the exam's (src/components/Exam), and the site is
+ * hidden under it. Both stay in place once opened, so a reader who changes
+ * views and comes back finds the answers, and the clock, as they were.
  */
-export default function PracticeSet({ children }: { children?: ReactNode }): React.JSX.Element {
+export default function PracticeSet({ children, loadChapter }: PracticeSetProps): React.JSX.Element {
   const isBrowser = useIsBrowser();
   const view = usePracticeView();
+  const withTextbook = useTextbookQuestions();
   const { metadata } = useDoc();
   const history = useHistory();
   const { hash } = useLocation();
@@ -40,32 +62,58 @@ export default function PracticeSet({ children }: { children?: ReactNode }): Rea
   // /practice/far/assets/inventory practices /far/assets/inventory.
   const { permalink, title } = metadata;
   const section = examSection(permalink.split("/")[2]);
-  const name = metadata.frontMatter.sidebar_label ?? title;
+  const name = String(metadata.frontMatter.sidebar_label ?? title);
+  const chapterUrl = permalink.replace(/^\/practice/, "");
+
+  // The chapter's page, and then what was read from it. When it cannot be
+  // loaded, the set goes on with its own questions.
+  const [page, setPage] = useState<ChapterPage | null>(null);
+  const [chapter, setChapter] = useState<ChapterSection[] | null>(null);
+  useEffect(() => {
+    if (!isBrowser || !withTextbook) return undefined;
+    let current = true;
+    loadChapter().then(
+      (module) => current && setPage(module),
+      () => current && setChapter([]),
+    );
+    return () => {
+      current = false;
+    };
+    // The set's page makes a new loadChapter each time it renders; it always
+    // loads the same chapter.
+  }, [isBrowser, withTextbook]);
+  const ready = isBrowser && (!withTextbook || chapter !== null);
+
+  const content = useMemo(
+    () => mergeTextbook(children, withTextbook ? chapter : null, { name, url: chapterUrl }),
+    [children, withTextbook, chapter, name, chapterUrl],
+  );
+  // The page's table of contents lists the headings the chapter brought too.
+  useEffect(() => {
+    if (!withTextbook || !chapter?.length || !page?.toc) return undefined;
+    const headings = new Set(content.map((node) => headingOf(node)?.id));
+    showContents(page.toc.filter(({ id }) => headings.has(id)).map((item) => ({ ...item, level: 2 })));
+    return () => showContents(null);
+  }, [content, withTextbook, chapter, page]);
+  // The test starts once every question is in, so its length never changes.
   const exam = useMemo(
-    () =>
-      isBrowser
-        ? readExam(children, {
-            title: `${section.code}: ${name}`,
-            chapterUrl: permalink.replace(/^\/practice/, ""),
-          })
-        : null,
-    [isBrowser, children, permalink, section.code, name],
+    () => (ready ? readExam(content, { title: `${section.code}: ${name}`, chapterUrl }) : null),
+    [ready, content, section.code, name, chapterUrl],
   );
 
   // The static page has the CPA Bear view, and so does the first render over
-  // it. The window's width counts when the set opens and when the reader
-  // changes views, so narrowing the window does not end a test.
-  const fits = useMemo(() => isBrowser && fitsExam(), [isBrowser, view]);
-  const examShown = exam !== null && fits && view === "exam";
+  // it. The exam's screen covers the site while the questions load.
+  const examView = view === "exam" && (!ready || exam !== null);
+  const examShown = examView && exam !== null;
   const [opened, setOpened] = useState(false);
   if (examShown && !opened) setOpened(true);
 
   useIsomorphicLayoutEffect(() => {
     // Until the page is running, what the script in the head set stands.
     if (!isBrowser) return undefined;
-    showExam(examShown);
+    showExam(examView);
     return () => showExam(false);
-  }, [isBrowser, examShown]);
+  }, [isBrowser, examView]);
 
   // Coming back to the page, the reader lands on the question they were on.
   const question = useRef<string | null>(null);
@@ -90,14 +138,15 @@ export default function PracticeSet({ children }: { children?: ReactNode }): Rea
           <ArrowRight size={14} aria-hidden />
         </button>
       </p>
-      {children}
+      {content}
+      {page && !chapter ? <ChapterReader content={page.default} onRead={setChapter} /> : null}
       {opened && exam
         ? createPortal(
             <Suspense fallback={null}>
               <ExamShell
                 exam={exam}
                 visible={examShown}
-                startAt={questionAt(exam, hash)}
+                startAt={questionAt(content, hash)}
                 onQuestionChange={onQuestionChange}
                 onSwitchView={() => setPracticeView("book")}
                 onClose={leave}

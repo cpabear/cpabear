@@ -19,6 +19,7 @@ import {
   worksOnError,
 } from "../calculator/engine";
 import { BackspaceIcon } from "../icons";
+import { isNarrow } from "../screen";
 import { FloatingWindow } from "./FloatingWindow";
 
 interface CalculatorProps {
@@ -221,7 +222,8 @@ interface CalculatorWindowProps {
  */
 export function CalculatorWindow(props: CalculatorWindowProps) {
   const [state, press] = useReducer(pressKey, initialCalcState);
-  const [tapeOpen, setTapeOpen] = useState(true);
+  // On a phone the tape takes room from the question, so it waits to be asked for.
+  const [tapeOpen, setTapeOpen] = useState(() => !isNarrow());
   return (
     // Like the exam's, it opens in its usual place each time and can be dragged
     // anywhere, off the screen included.

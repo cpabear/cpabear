@@ -101,6 +101,7 @@ export default function ExamShell(props: ExamShellProps) {
     [],
   );
   const [overviewOpen, setOverviewOpen] = useState(false);
+  const shell = useRef<HTMLDivElement>(null);
   const card = useRef<HTMLElement>(null);
 
   const question = exam.questions[session.itemIndex];
@@ -114,6 +115,17 @@ export default function ExamShell(props: ExamShellProps) {
   // the reader can go on.
   const remaining = useCountdown(exam.durationSeconds, visible && !answered);
   useEffect(() => onQuestionChange(question.id), [question.id, onQuestionChange]);
+
+  // On a phone on its side the whole screen scrolls, so a new question starts
+  // at the top of its card.
+  const firstQuestion = useRef(question.id);
+  useEffect(() => {
+    if (question.id === firstQuestion.current) return;
+    firstQuestion.current = "";
+    if (shell.current && shell.current.scrollHeight > shell.current.clientHeight) {
+      card.current?.scrollIntoView();
+    }
+  }, [question.id]);
 
   const goTo = (itemIndex: number) => {
     // As in the exam, the calculator closes when the candidate moves to another
@@ -170,7 +182,7 @@ export default function ExamShell(props: ExamShellProps) {
   );
 
   return (
-    <div className="exam" hidden={!visible}>
+    <div ref={shell} className="exam" hidden={!visible}>
       <HeaderRibbon
         title={exam.title}
         // As in the exam, this leaves at once, without asking.

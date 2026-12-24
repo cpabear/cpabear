@@ -1,7 +1,7 @@
 import React, { useCallback, useEffect, useRef, useState } from "react";
 import { useHistory } from "@docusaurus/router";
 import { Search } from "lucide-react";
-import { isExamShown } from "@site/src/components/Practice/view";
+import { isExamShown } from "@site/src/components/Practice/settings";
 import styles from "./styles.module.css";
 
 interface PagefindResult {

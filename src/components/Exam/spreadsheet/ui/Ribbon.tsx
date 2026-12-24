@@ -19,6 +19,7 @@ import {
 import type { ViewOptions } from "../engine/session";
 import { DEFAULT_FONT, DEFAULT_FONT_SIZE, updateStyles } from "../engine/workbook";
 import type { Border, BorderKind, CellStyle } from "../engine/workbook";
+import { useSmallScreen } from "../../screen";
 import type { SheetApi } from "./api";
 import {
   NUMBER_FORMATS,
@@ -303,7 +304,9 @@ export function Ribbon({ api }: { api: SheetApi }) {
     { label: "Clear Filter", icon: icon.filterClear, disabled: !filterSet, onPick: () => run(clearFilterCommand) },
     { label: "Reapply", icon: icon.filterAgain, disabled: !filterOn, onPick: () => run(reapplyCommand) },
   ];
-  const [collapsed, setCollapsed] = useState(false);
+  // On a phone the cells need the room, so the commands wait behind their tabs.
+  const small = useSmallScreen();
+  const [collapsed, setCollapsed] = useState(small);
   const strip = useRef<HTMLDivElement>(null);
   // Which ends of the strip have commands scrolled out of sight.
   const [more, setMore] = useState({ left: false, right: false });

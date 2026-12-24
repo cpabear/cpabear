@@ -1,8 +1,8 @@
 /*
  * The exam interface. Dimensions are in px on purpose: the screen this follows
  * is a fixed desktop layout, and every number here was measured against it at
- * 1920x1080. It keeps that layout down to 980px, which the narrowest window it
- * opens in has (src/components/Practice/view.ts), and scrolls below it.
+ * 1920x1080. It keeps that layout on tablets, and the end of the file
+ * rearranges it for phones, which the exam itself does not run on.
  *
  * It has a look of its own, the exam's, and stays light: none of the book's
  * colors, typefaces, dark mode, or text size reach it (reset.css). Its capitals
@@ -26,8 +26,6 @@
   display: flex;
   flex-direction: column;
   height: 100dvh;
-  min-width: 980px;
-  min-height: 600px;
   background: var(--exam-page);
   color: #000;
   font-family: Roboto, Arial, sans-serif;
@@ -332,9 +330,14 @@
   min-height: 0;
 }
 
-.exam-pager {
-  display: flex;
+.exam-pages {
   flex: none;
+  max-width: 100%;
+}
+
+.exam-pager {
+  position: relative;
+  display: flex;
   align-items: flex-end;
   height: 35px;
   margin: 0;
@@ -372,6 +375,29 @@
   font-size: 30px;
   font-weight: 700;
   line-height: 22px;
+}
+
+/* More questions than the exam puts in a testlet: even rows as wide as the
+   card, with the current number no taller than the rest, so nothing moves. */
+.exam-pager--rows {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, 36px);
+  justify-content: center;
+  width: 1056px;
+  max-width: calc(100vw - 24px);
+  height: auto;
+  padding: 8px 0 7px;
+}
+
+.exam-pager--rows .exam-pager__item {
+  height: 24px;
+  margin: 0;
+}
+
+.exam .exam-pager--rows .exam-pager__link--current {
+  min-width: 13.1px;
+  font-size: 22px;
+  letter-spacing: -0.5px;
 }
 
 .exam-pager__flag {
@@ -461,7 +487,10 @@
 }
 
 .exam-card__body {
+  /* Holds the hidden labels in it, which would otherwise lengthen the screen. */
+  position: relative;
   flex: 1;
+  min-width: 0;
   min-height: 0;
   padding: 0 22px 0 9px;
   overflow: auto;
@@ -1116,6 +1145,15 @@
   text-decoration: underline;
 }
 
+/* The way back to the topics on a phone, where they are not in view. */
+.exam .exam-help__back {
+  display: none;
+  margin: 0 0 10px;
+  padding: 6px 0;
+  color: var(--exam-teal);
+  text-decoration: underline;
+}
+
 .exam-help__topic {
   flex: 1;
   min-width: 0;
@@ -1270,4 +1308,473 @@
 
 .exam-overview__row--current .exam-overview__flag {
   margin-top: 7px;
+}
+
+/* ---- Touch screens ---------------------------------------------------- */
+
+@media (pointer: coarse) {
+  .exam {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .exam .exam-arrow {
+    width: 44px;
+    height: 44px;
+  }
+
+  /* Still centered on the space between the two arrows. */
+  .exam .exam-arrow--bottom + .exam-arrow--bottom {
+    margin: 0;
+  }
+
+  .exam .exam-reminder {
+    margin: 0;
+    padding: 5px 10px 9px 4px;
+  }
+
+  .exam-mcq__option label {
+    flex: 1;
+  }
+
+  /* One row to swipe, whatever the number of questions. */
+  .exam-pages {
+    width: 100%;
+  }
+
+  .exam .exam-pager {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    width: auto;
+    max-width: none;
+    height: 44px;
+    padding: 0 8px;
+    overflow: auto hidden;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
+  }
+
+  /* In the middle when they all fit. */
+  .exam .exam-pager__item {
+    height: auto;
+    margin: 0;
+  }
+
+  .exam-pager__item:first-child {
+    margin-left: auto;
+  }
+
+  .exam-pager__item:last-child {
+    margin-right: auto;
+  }
+
+  .exam .exam-pager__link,
+  .exam .exam-pager__link--current {
+    min-width: 32px;
+    padding: 11px 0;
+    text-align: center;
+  }
+
+  .exam-pager__flag {
+    margin-left: -6px;
+  }
+
+  .exam .exam-calc__tip {
+    display: none;
+  }
+}
+
+/* ---- Phones ------------------------------------------------------------ */
+
+/* Repeated in screen.ts. */
+@media (max-width: 760px) {
+  .exam-ribbon {
+    align-items: center;
+    height: 40px;
+    padding-right: 0;
+  }
+
+  .exam-ribbon__title {
+    flex: 1;
+    min-width: 0;
+    max-width: none;
+    padding: 0 8px 0 12px;
+    font-size: 17px;
+  }
+
+  .exam-ribbon__testlets,
+  .exam-ribbon__more {
+    display: none;
+  }
+
+  .exam-ribbon__actions {
+    position: static;
+    flex: none;
+    gap: 8px;
+    margin-right: 8px;
+  }
+
+  .exam .exam-ribbon__view,
+  .exam .exam-ribbon__close {
+    height: 28px;
+    padding: 0 9px;
+    font-size: 14px;
+    line-height: 1;
+    letter-spacing: 0.5px;
+    box-shadow: none;
+  }
+
+  /* The clock over its label, and the tools beside it. */
+  .exam-toolbar {
+    display: flex;
+    justify-content: space-between;
+    height: 58px;
+  }
+
+  .exam-timer {
+    flex: 1;
+    flex-direction: column;
+    min-width: 0;
+    padding: 1px 0 0 12px;
+  }
+
+  .exam-timer__face {
+    display: none;
+  }
+
+  .exam-timer__digits {
+    margin: 0;
+    font-size: 40px;
+    font-weight: 300;
+    line-height: 40px;
+  }
+
+  .exam-timer__label {
+    align-self: flex-start;
+    width: auto;
+    margin: 0;
+    font-size: 8.5px;
+    line-height: 11px;
+    white-space: nowrap;
+  }
+
+  .exam-tools {
+    flex: none;
+    gap: 0;
+    padding: 0;
+  }
+
+  .exam .exam-tool,
+  .exam .exam-tool--spreadsheet,
+  .exam .exam-tool--overview,
+  .exam .exam-tool--help {
+    justify-content: center;
+    width: auto;
+    min-width: 46px;
+    height: 57px;
+    padding: 0 6px;
+    border-right: 0;
+  }
+
+  .exam .exam-tool:first-child {
+    margin: 0;
+    border-left-color: #fff;
+  }
+
+  .exam-tool svg {
+    width: auto;
+    height: 34px;
+    margin: 0;
+  }
+
+  .exam-tool__label,
+  .exam-tool--help .exam-tool__label {
+    margin: 0;
+    font-size: 9.5px;
+    line-height: 13px;
+  }
+
+  .exam-items {
+    align-items: stretch;
+  }
+
+  .exam-card {
+    width: auto;
+    max-width: none;
+    margin: 0;
+    border-left-width: 4px;
+    box-shadow: 0 -1px 2px rgb(0 0 0 / 0.15);
+  }
+
+  .exam-card__nav {
+    height: 48px;
+    padding: 0;
+  }
+
+  .exam-card__body {
+    padding: 0 16px 0 14px;
+    overscroll-behavior: contain;
+  }
+
+  /* The arrows at the two ends, with Try Again between them. */
+  .exam-card__footer {
+    justify-content: space-between;
+    height: 54px;
+    padding: 0 2px;
+    border-top: 1px solid #e2e2e2;
+  }
+
+  .exam-card__footer .exam-arrow + .exam-arrow {
+    order: 2;
+  }
+
+  .exam-card__retry {
+    position: static;
+    order: 1;
+  }
+
+  .exam-mcq {
+    line-height: 21px;
+    letter-spacing: normal;
+    word-spacing: normal;
+  }
+
+  .exam-mcq__stem,
+  .exam-explanation {
+    max-width: none;
+    margin-left: 0;
+    padding-right: 0;
+  }
+
+  .exam-mcq__stem {
+    margin-top: 6px;
+  }
+
+  /* A choice's room is its own, not the tallest one's. The mark beside it
+     once answered takes the space at its left. */
+  .exam-mcq__options {
+    grid-auto-rows: auto;
+    margin: 0;
+    padding: 20px 0 12px 20px;
+  }
+
+  .exam-mcq__option {
+    margin: 0 0 4px;
+  }
+
+  .exam-mcq__option input {
+    width: 18px;
+    height: 18px;
+    margin: 11px 10px 0 4px;
+  }
+
+  .exam-mcq__option label {
+    max-width: none;
+    padding: 10px 8px 10px 0;
+  }
+
+  .exam-mcq__verdict,
+  .exam-mcq__option--incorrect .exam-mcq__verdict {
+    top: 11px;
+    left: -21px;
+  }
+
+  /* What is wider than the screen scrolls by itself. */
+  .exam-prose table {
+    display: block;
+    max-width: 100%;
+    margin-left: 0;
+    overflow-x: auto;
+  }
+
+  .exam-prose :is(th, td) + :is(th, td) {
+    padding-left: 18px;
+  }
+
+  .exam-prose ul,
+  .exam-prose ol {
+    padding-left: 26px;
+  }
+
+  .exam-prose pre {
+    padding-left: 0;
+  }
+
+  .exam-prose .katex-display {
+    overflow: auto hidden;
+  }
+
+  .exam-explanation__source {
+    overflow-wrap: anywhere;
+  }
+
+  /* The tools' windows. The calculator fills the foot of the screen. */
+  .exam-window--calculator {
+    top: auto;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+  }
+
+  .exam-window--calculator[style*="top"] {
+    bottom: auto;
+  }
+
+  .exam-calc {
+    flex-direction: column;
+    padding: 8px;
+  }
+
+  .exam-calc__pad {
+    width: 100%;
+  }
+
+  .exam-calc__tapetoggle {
+    flex: 1;
+    width: auto;
+  }
+
+  .exam-calc__keys {
+    grid-template-columns: repeat(5, 1fr);
+    grid-auto-rows: 40px;
+  }
+
+  .exam .exam-calc__key {
+    font-size: 15px;
+  }
+
+  .exam .exam-calc__key--operator {
+    font-size: 20px;
+  }
+
+  .exam .exam-calc__key--wide {
+    margin-right: 0;
+  }
+
+  .exam-calc__memory {
+    width: 100%;
+  }
+
+  /* Over the keys, a few lines at a time. */
+  .exam-calc__tape {
+    order: -1;
+    width: 100%;
+    height: 78px;
+  }
+
+  .exam-window--help {
+    top: 8px;
+    right: 8px;
+    width: calc(100vw - 16px);
+    height: calc(100dvh - 16px);
+    min-width: 0;
+    resize: none;
+  }
+
+  /* The topics, or one of them. */
+  .exam-help__topics {
+    flex: 1;
+    width: auto;
+    margin-right: 8px;
+  }
+
+  .exam .exam-help__topics button {
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: 16px;
+  }
+
+  .exam-help__topic,
+  .exam-help--open .exam-help__topics {
+    display: none;
+  }
+
+  .exam-help--open .exam-help__topic,
+  .exam .exam-help__back {
+    display: block;
+  }
+
+  .exam-help__topic {
+    font-size: 16px;
+    line-height: 22px;
+    overflow-wrap: anywhere;
+  }
+
+  .exam-help__topic h2 {
+    font-size: 24px;
+    line-height: 30px;
+  }
+
+  .exam-help__topic ul {
+    padding-left: 22px;
+  }
+
+  .exam-overview {
+    top: 8px;
+    max-height: calc(100dvh - 16px);
+  }
+
+  .exam-overview__head em {
+    display: none;
+  }
+
+  .exam-overview__number {
+    width: 62px;
+  }
+
+  .exam-overview__number,
+  .exam-overview__text {
+    line-height: 38px;
+  }
+
+  .exam-overview__flag,
+  .exam-overview__row--current .exam-overview__flag {
+    margin-top: 12px;
+  }
+}
+
+/* The smallest phones. */
+@media (max-width: 359px) {
+  .exam-timer__digits {
+    font-size: 32px;
+  }
+
+  .exam-timer__label {
+    font-size: 7px;
+  }
+
+  .exam .exam-tool,
+  .exam .exam-tool--spreadsheet,
+  .exam .exam-tool--overview,
+  .exam .exam-tool--help {
+    min-width: 40px;
+    padding: 0 4px;
+  }
+}
+
+/* A phone on its side is too short to hold the toolbar still: the whole screen
+   scrolls. Repeated, with the width above, in screen.ts. */
+@media (max-height: 500px) {
+  .exam {
+    display: block;
+    overflow-y: auto;
+  }
+
+  .exam[hidden] {
+    display: none;
+  }
+
+  .exam-card {
+    flex: none;
+    margin-right: auto;
+    margin-left: auto;
+  }
+
+  .exam-card__body {
+    overflow: visible;
+  }
+
+  .exam-window--calculator {
+    top: max(4px, 100dvh - 380px);
+  }
 }

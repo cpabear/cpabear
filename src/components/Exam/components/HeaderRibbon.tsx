@@ -27,7 +27,7 @@ export function HeaderRibbon(props: HeaderRibbonProps) {
           CPA Bear View
         </button>
         <button type="button" className="exam-ribbon__close" onClick={props.onClose}>
-          Close Practice Test
+          Close<span className="exam-ribbon__more"> Practice Test</span>
         </button>
       </div>
     </header>

@@ -8,7 +8,8 @@ import {
   useRef,
   useState,
 } from "react";
-import type { CSSProperties, HTMLAttributes, PointerEvent, ReactNode } from "react";
+import type { CSSProperties, HTMLAttributes, PointerEvent, ReactNode, TouchEvent } from "react";
+import { flushSync } from "react-dom";
 
 import { columnName, parseKey, rangeContains, rangeOf } from "../engine/address";
 import type { CellRef, Range } from "../engine/address";
@@ -50,7 +51,7 @@ import { foldGroup, showLevel } from "../engine/outline";
 import { invalidCells, validationAt } from "../engine/validation";
 import type { Validation } from "../engine/workbook";
 import { OutlineGutter, OutlineLevels, gutterSize } from "./OutlineGutter";
-import { dragFill, lastFill, usualFill } from "./commands";
+import { dragFill, isOneCell, lastFill, usualFill } from "./commands";
 import { CELL_PADDING, shownAt } from "./display";
 import { looksOf } from "./looks";
 import { lastScroll, lastVisible, pageFrom } from "./paging";
@@ -58,6 +59,7 @@ import { RuleIcon } from "./ruleicons";
 import { dressingOf } from "./rulelooks";
 import { fillCss, hasFill } from "./paint";
 import { fontCss, fontOf, lineOf, runCss, textWidth } from "./measure";
+import { HOLD_MS, WANDER } from "./touch";
 
 export const ROW_HEADER_WIDTH = 40;
 /** How soon a second press must follow the first to make a double-click. */
@@ -103,7 +105,8 @@ interface GridProps {
   onPoint: (anchor: CellRef, focus: CellRef, extend: boolean, lines?: "row" | "col") => void;
   /** Ends any edit in progress; false when it could not be ended. */
   onLeaveEdit: () => boolean;
-  onStartEdit: () => void;
+  /** Opens the active cell for typing: in the cell, or else in the formula bar. */
+  onStartEdit: (where: "cell" | "bar") => void;
   /** A right-click menu is wanted; for a cell's, `cell` is the one it will act on. */
   onMenu: (kind: "cell" | "row" | "col" | "corner", x: number, y: number, cell?: CellRef) => void;
   onAutofit: (axis: "row" | "col", index: number) => void;
@@ -781,6 +784,34 @@ type Drag =
   | { kind: "pointlines"; axis: "row" | "col"; anchor: number; extend: boolean }
   | { kind: "resize"; axis: "row" | "col"; index: number; start: number; size: number };
 
+/** Where a pointer is, and the keys held with it. */
+interface Press {
+  clientX: number;
+  clientY: number;
+  shiftKey: boolean;
+  ctrlKey: boolean;
+  metaKey: boolean;
+}
+
+/**
+ * A finger on the cells. It taps, until it wanders and scrolls the sheet (from
+ * `top` and `left`, in pixels), or drags the fill handle; held in place it
+ * selects cells as a mouse would, or opens the menu if it never moves.
+ */
+interface Finger {
+  id: number;
+  target: HTMLElement;
+  x: number;
+  y: number;
+  top: number;
+  left: number;
+  mode: "tap" | "scroll" | "drag" | "hold";
+  /** Runs out when the finger has been held long enough. */
+  timer: number;
+}
+
+const pressAt = (clientX: number, clientY: number): Press => ({ clientX, clientY, shiftKey: false, ctrlKey: false, metaKey: false });
+
 export const Grid = forwardRef<GridHandle, GridProps>(function Grid(props, ref) {
   const { session, calc, update } = props;
   const sheet = activeSheet(session);
@@ -794,6 +825,7 @@ export const Grid = forwardRef<GridHandle, GridProps>(function Grid(props, ref) 
   const vertical = useRef<HTMLDivElement>(null);
   const horizontal = useRef<HTMLDivElement>(null);
   const drag = useRef<Drag | null>(null);
+  const finger = useRef<Finger | null>(null);
   /** The heading edge pressed last, and when: a second press soon after on the same edge is a double-click. */
   const lastGrip = useRef<{ axis: "row" | "col"; index: number; time: number } | null>(null);
   /** Whether a heading is being pressed with the left button. */
@@ -971,9 +1003,7 @@ export const Grid = forwardRef<GridHandle, GridProps>(function Grid(props, ref) 
     return true;
   };
 
-  const onPointerDown = (event: PointerEvent<HTMLDivElement>) => {
-    if (event.button !== 0) return;
-    const target = event.target as HTMLElement;
+  const press = (target: HTMLElement, event: Press) => {
     onHandle.current = target.dataset.role === "fill" && !props.pointing;
     onEdge.current = target.dataset.role === "move" && !props.pointing;
     if (target.closest(".ss-editor, .ss-note--edit")) return;
@@ -1017,10 +1047,107 @@ export const Grid = forwardRef<GridHandle, GridProps>(function Grid(props, ref) 
       props.onDragging(true);
       viewport.current!.focus({ preventScroll: true });
     }
+  };
+
+  const onPointerDown = (event: PointerEvent<HTMLDivElement>) => {
+    if (event.pointerType === "touch") return onFingerDown(event);
+    if (event.button !== 0) return;
+    press(event.target as HTMLElement, event);
+    if (drag.current) event.currentTarget.setPointerCapture(event.pointerId);
+  };
+
+  const openCellMenu = (clientX: number, clientY: number) => {
+    if (!props.onLeaveEdit()) return;
+    const cell = cellAt(clientX, clientY);
+    const range = selectedRange(live.current.session);
+    const inside = rangeContains(range, cell.row, cell.col);
+    if (!inside) update((s) => select(s, cell));
+    const merged = mergeAt(sheet, cell.row, cell.col);
+    props.onMenu("cell", clientX, clientY, inside ? activeCell(live.current.session) : merged ? { row: merged.top, col: merged.left } : cell);
+  };
+
+  // A finger's hold runs out some renders after it went down, so it calls the latest of these.
+  const onHeld = () => {
+    const held = finger.current;
+    if (!held || held.mode !== "tap") return;
+    held.mode = "hold";
+    // Held inside a range already selected, it is about the range.
+    const cell = cellAt(held.x, held.y);
+    if (props.pointing || isOneCell(sheet, selected) || !rangeContains(selected, cell.row, cell.col)) {
+      press(viewport.current!, pressAt(held.x, held.y));
+    }
+  };
+  const latestHeld = useRef(onHeld);
+  latestHeld.current = onHeld;
+  useEffect(() => () => window.clearTimeout(finger.current?.timer), []);
+
+  const onFingerDown = (event: PointerEvent<HTMLDivElement>) => {
+    const target = event.target as HTMLElement;
+    if (finger.current || target.closest(".ss-editor, .ss-note--edit")) return;
+    finger.current = {
+      id: event.pointerId,
+      target,
+      x: event.clientX,
+      y: event.clientY,
+      top: rowOff[scroll.row],
+      left: colOff[scroll.col],
+      mode: "tap",
+      timer: window.setTimeout(() => latestHeld.current(), HOLD_MS),
+    };
     event.currentTarget.setPointerCapture(event.pointerId);
   };
 
+  /** True while the finger has nothing to do with a drag of cells. */
+  const onFingerMove = (held: Finger, event: PointerEvent<HTMLDivElement>): boolean => {
+    const moved = Math.hypot(event.clientX - held.x, event.clientY - held.y) > WANDER;
+    if (!moved && (held.mode === "tap" || held.mode === "hold")) return true;
+    if (held.mode === "tap") {
+      window.clearTimeout(held.timer);
+      const handle = held.target.closest<HTMLElement>('[data-role="fill"], [data-role="tablegrip"]');
+      held.mode = handle ? "drag" : "scroll";
+      if (handle) press(handle, pressAt(held.x, held.y));
+    } else if (held.mode === "hold" && !drag.current) {
+      press(viewport.current!, pressAt(held.x, held.y));
+    }
+    if (held.mode === "hold") held.mode = "drag";
+    if (held.mode === "drag") return false;
+    const row = Math.min(lineAt(rowOff, Math.max(rowOff[sheet.frozenRows], held.top + held.y - event.clientY)), Math.max(maxRow, scroll.row));
+    const col = Math.min(lineAt(colOff, Math.max(colOff[sheet.frozenCols], held.left + held.x - event.clientX)), Math.max(maxCol, scroll.col));
+    if (row !== scroll.row || col !== scroll.col) update((s) => scrollTo(s, row, col));
+    return true;
+  };
+
+  /** A tap selects a cell, or presses its button. On the cell already selected, it opens it for typing. */
+  const tap = (held: Finger) => {
+    const button = held.target.closest<HTMLElement>('[data-role="picklist"], [data-role="filter"], [data-role="total"], [data-role="fillagain"]');
+    const cell = cellAt(held.x, held.y);
+    if (!button && !props.pointing && !props.editing && isOneCell(sheet, selected) && rangeContains(selected, cell.row, cell.col)) {
+      return props.onStartEdit("bar");
+    }
+    press(button ?? viewport.current!, pressAt(held.x, held.y));
+    release(pressAt(held.x, held.y));
+  };
+
+  const onTouchEnd = (event: TouchEvent<HTMLDivElement>) => {
+    const held = finger.current;
+    if (!held || event.touches.length > 0) return;
+    finger.current = null;
+    window.clearTimeout(held.timer);
+    // No mouse events after it: their press would take the keyboard away again.
+    if (event.cancelable) event.preventDefault();
+    if (held.mode === "hold") {
+      release(pressAt(held.x, held.y));
+      if (!props.pointing) openCellMenu(held.x, held.y);
+    }
+    // At once, inside the tap: a phone shows its keyboard for nothing later.
+    if (held.mode === "tap") flushSync(() => tap(held));
+  };
+
   const onPointerMove = (event: PointerEvent<HTMLDivElement>) => {
+    if (event.pointerType === "touch") {
+      const held = finger.current;
+      if (!held || held.id !== event.pointerId || onFingerMove(held, event)) return;
+    }
     const held = drag.current;
     if (watched) {
       const at = cellAt(event.clientX, event.clientY);
@@ -1059,6 +1186,18 @@ export const Grid = forwardRef<GridHandle, GridProps>(function Grid(props, ref) 
   };
 
   const onPointerUp = (event: PointerEvent<HTMLDivElement>) => {
+    // What a tap or a hold does waits for the end of the touch.
+    if (event.pointerType !== "touch" || finger.current?.mode === "drag") release(event);
+  };
+
+  const onPointerCancel = (event: PointerEvent<HTMLDivElement>) => {
+    window.clearTimeout(finger.current?.timer);
+    finger.current = null;
+    release(event);
+  };
+
+  /** Ends a drag, and does what it was for. */
+  const release = (event: Press) => {
     const held = drag.current;
     drag.current = null;
     if (held?.kind === "select") props.onDragging(false);
@@ -1336,7 +1475,8 @@ export const Grid = forwardRef<GridHandle, GridProps>(function Grid(props, ref) 
         onPointerDown={onPointerDown}
         onPointerMove={onPointerMove}
         onPointerUp={onPointerUp}
-        onPointerCancel={onPointerUp}
+        onPointerCancel={onPointerCancel}
+        onTouchEnd={onTouchEnd}
         onPointerLeave={() => {
           setHover(null);
           setOver(null);
@@ -1346,17 +1486,12 @@ export const Grid = forwardRef<GridHandle, GridProps>(function Grid(props, ref) 
           // The grid holds the pointer, so it is told of a double-click on the handle.
           if (onHandle.current) fillDown();
           else if (onEdge.current) return;
-          else if (!(event.target as HTMLElement).closest(".ss-editor, .ss-handle, .ss-filterbtn, .ss-tablegrip, .ss-note")) props.onStartEdit();
+          else if (!(event.target as HTMLElement).closest(".ss-editor, .ss-handle, .ss-filterbtn, .ss-tablegrip, .ss-note")) props.onStartEdit("cell");
         }}
         onContextMenu={(event) => {
           event.preventDefault();
           if ((event.target as HTMLElement).closest(".ss-editor, .ss-note--edit")) return;
-          if (!props.onLeaveEdit()) return;
-          const cell = cellAt(event.clientX, event.clientY);
-          const inside = cell.row >= selected.top && cell.row <= selected.bottom && cell.col >= selected.left && cell.col <= selected.right;
-          if (!inside) update((s) => select(s, cell));
-          const merged = mergeAt(sheet, cell.row, cell.col);
-          props.onMenu("cell", event.clientX, event.clientY, inside ? activeCell(session) : merged ? { row: merged.top, col: merged.left } : cell);
+          openCellMenu(event.clientX, event.clientY);
         }}
         {...props.viewportProps}
       >

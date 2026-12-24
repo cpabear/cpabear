@@ -1,21 +1,14 @@
-import { Children, isValidElement, type ReactNode } from "react";
-import MultipleChoice, { type MultipleChoiceProps } from "@site/src/components/MultipleChoice";
+import { Children, type ReactNode } from "react";
+import type { MultipleChoiceProps } from "@site/src/components/MultipleChoice";
 import { readParts } from "@site/src/components/MultipleChoice/parts";
 import type { Exam, Question } from "@site/src/components/Exam/types";
+import { headingOf, isQuestion, textOf } from "./textbook";
 
 // Reads a practice set's page as a test for the exam view: the same questions,
 // from the same rendered Markdown, so the two views never drift apart.
 
 /** Time allowed for each question, about what the exam's own timing leaves for one. */
 const SECONDS_PER_QUESTION = 90;
-
-/** A node's text, without its markup. */
-function textOf(node: ReactNode): string {
-  if (typeof node === "string" || typeof node === "number") return String(node);
-  if (Array.isArray(node)) return node.map(textOf).join("");
-  if (isValidElement<{ children?: ReactNode }>(node)) return textOf(node.props.children);
-  return "";
-}
 
 /** The first paragraph with any text, on one line. */
 function summaryOf(stem: ReactNode): string {
@@ -35,8 +28,10 @@ function readQuestion(props: MultipleChoiceProps, chapterUrl: string): Question 
     choices: options.map(({ label, note }, index) => ({ id: String(index), text: label, note })),
     answer: String(answer),
     explanation,
-    reference:
-      testsId && testsTitle ? { title: testsTitle, url: `${chapterUrl}#${testsId}` } : undefined,
+    // A question from the chapter's review set tests the chapter as a whole.
+    reference: testsTitle
+      ? { title: testsTitle, url: testsId ? `${chapterUrl}#${testsId}` : chapterUrl }
+      : undefined,
   };
 }
 
@@ -46,11 +41,10 @@ interface SetInfo {
   chapterUrl: string;
 }
 
-/** The set's questions as a test, or null when it has none. */
-export function readExam(children: ReactNode, { title, chapterUrl }: SetInfo): Exam | null {
-  const questions = Children.toArray(children).flatMap((child) => {
-    if (!isValidElement<MultipleChoiceProps>(child) || child.type !== MultipleChoice) return [];
-    const question = readQuestion(child.props, chapterUrl);
+/** A set's questions as a test, or null when it has none. */
+export function readExam(content: ReactNode[], { title, chapterUrl }: SetInfo): Exam | null {
+  const questions = content.flatMap((node) => {
+    const question = isQuestion(node) ? readQuestion(node.props, chapterUrl) : null;
     return question ? [question] : [];
   });
   if (questions.length === 0) return null;
@@ -63,11 +57,14 @@ export function readExam(children: ReactNode, { title, chapterUrl }: SetInfo): E
 
 /** The question an address points to: its own anchor, or the first question
  *  under a heading's. */
-export function questionAt(exam: Exam, hash: string): string | undefined {
+export function questionAt(content: ReactNode[], hash: string): string | undefined {
   // Question and heading IDs are plain ASCII, so there is nothing to decode.
   const anchor = hash.replace(/^#/, "");
   if (!anchor) return undefined;
-  return exam.questions.find(
-    (question) => question.id === anchor || question.reference?.url.endsWith(`#${anchor}`),
-  )?.id;
+  let reached = false;
+  for (const node of content) {
+    if (isQuestion(node) && (reached || node.props.id === anchor)) return node.props.id;
+    if (headingOf(node)?.id === anchor) reached = true;
+  }
+  return undefined;
 }
