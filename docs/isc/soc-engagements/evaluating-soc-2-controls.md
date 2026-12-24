@@ -1,5 +1,6 @@
 ---
 uid: isc-evaluating-soc-2-controls
+description: "Testing SOC 2 controls: design, operation, deviations, sample sizes, and what to report. Free ISC chapter with practice questions."
 ---
 
 # Evaluating SOC 2® Controls

@@ -1,5 +1,6 @@
 ---
 uid: bar-financial-reporting-entity
+description: "The primary government and its component units: blended, discretely presented, or left out. Free BAR chapter with practice questions."
 ---
 
 # Financial Reporting Entity

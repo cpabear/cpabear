@@ -1,5 +1,6 @@
 ---
 uid: reg-c-corporation
+description: "C corporation tax: taxable income, the dividends-received deduction, NOLs, credits, and formation. Free REG chapter with practice questions."
 ---
 
 # C Corporation

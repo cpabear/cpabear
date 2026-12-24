@@ -1,5 +1,6 @@
 ---
 uid: isc-availability
+description: "Disaster recovery, business continuity, RTO and RPO, backup types, and availability controls. Free ISC chapter with practice questions."
 ---
 
 # Availability

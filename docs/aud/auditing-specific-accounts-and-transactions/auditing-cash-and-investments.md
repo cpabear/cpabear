@@ -1,5 +1,6 @@
 ---
 uid: aud-auditing-cash-and-investments
+description: "Auditing cash and investments: bank confirmations, reconciliations, kiting, lapping, and securities. Free AUD chapter with practice questions."
 ---
 
 # Auditing Cash and Investments

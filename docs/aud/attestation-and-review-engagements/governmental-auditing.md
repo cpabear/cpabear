@@ -1,5 +1,6 @@
 ---
 uid: aud-governmental-auditing
+description: "Government Auditing Standards (GAGAS): engagement types, independence, CPE, reporting, and single audits. Free AUD chapter with practice questions."
 ---
 
 # Governmental Auditing

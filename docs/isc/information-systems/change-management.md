@@ -1,5 +1,6 @@
 ---
 uid: isc-change-management
+description: "Change management: environments, testing, conversion approaches, patches, and emergency changes. Free ISC chapter with practice questions."
 ---
 
 # Change Management

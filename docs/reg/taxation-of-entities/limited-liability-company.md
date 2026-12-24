@@ -1,5 +1,6 @@
 ---
 uid: reg-limited-liability-company
+description: "How an LLC is taxed: default classification, elections, and what follows from each choice. Free REG chapter with practice questions."
 ---
 
 # Limited Liability Company

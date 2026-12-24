@@ -1,5 +1,6 @@
 ---
 uid: reg-licensing-and-disciplinary-systems
+description: "State boards of accountancy: licensing, discipline, and practicing in other states. Free REG chapter with practice questions."
 ---
 
 # Licensing and Disciplinary Systems

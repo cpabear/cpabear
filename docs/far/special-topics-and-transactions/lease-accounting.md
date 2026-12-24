@@ -1,5 +1,6 @@
 ---
 uid: far-lease-accounting
+description: "Lessee accounting under ASC 842: finance and operating leases, the lease liability, and the ROU asset. Free FAR chapter with practice questions."
 ---
 
 # Lease Accounting

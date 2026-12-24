@@ -1,5 +1,6 @@
 ---
 uid: far-comprehensive-income
+description: "Comprehensive income: what goes in OCI and AOCI, one or two statements, and reclassification adjustments. Free FAR chapter with practice questions."
 ---
 
 # Statement of Comprehensive Income

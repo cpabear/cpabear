@@ -4,7 +4,7 @@ import { cardKey, STUDY_PATH } from "./address";
 
 // What the reader studies, as the pages' addresses hold it:
 //
-//   /flashcards?section=far&deck=far-inventory,far-cash-and-receivables
+//   /flashcards/far?deck=far-inventory,far-cash-and-receivables
 //   /flashcards/study?deck=far-inventory,far-cash-and-receivables&shuffle=1234&card=far-cash-and-receivables.kiting
 //
 // `deck` is a list of chapters (src/components/ChapterPicker/picks.ts).
@@ -60,5 +60,5 @@ export function studyUrl(deck: string, seed: number | null, card?: StudyCard | n
 }
 
 export function pickerUrl(section: string, deck: string): string {
-  return `/flashcards?section=${section}${deck ? `&deck=${deck}` : ""}`;
+  return `/flashcards/${section}${deck ? `?deck=${deck}` : ""}`;
 }

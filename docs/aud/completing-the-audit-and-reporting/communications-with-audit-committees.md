@@ -1,5 +1,6 @@
 ---
 uid: aud-communications-with-audit-committees
+description: "What auditors must tell the audit committee, with AICPA and PCAOB rules on form and timing. Free AUD chapter with practice questions."
 ---
 
 # Communications with Audit Committees

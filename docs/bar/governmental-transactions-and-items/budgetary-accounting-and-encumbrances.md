@@ -1,5 +1,6 @@
 ---
 uid: bar-budgetary-accounting-and-encumbrances
+description: "Recording a government's budget, amendments, encumbrances, and the year-end close. Free BAR chapter with practice questions."
 ---
 
 # Budgetary Accounting and Encumbrances

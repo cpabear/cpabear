@@ -1,5 +1,6 @@
 ---
 uid: aud-sec-pcaob-and-other-independence-rules
+description: "SEC, PCAOB, GAO, and DOL independence rules: prohibited services and partner rotation. Free AUD chapter with practice questions."
 ---
 
 # SEC, PCAOB, and Other Independence Rules

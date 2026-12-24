@@ -1,5 +1,6 @@
 ---
 uid: reg-how-to-review-form-1040
+description: "How to review Form 1040: work a diagnostic message and find where each item belongs. Free REG chapter with practice questions."
 ---
 
 # How to Review Form 1040

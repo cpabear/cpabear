@@ -1,5 +1,6 @@
 ---
 uid: isc-evaluating-the-system-description
+description: "Comparing a SOC 2 or SOC 1 system description to its criteria, with a marked-up case. Free ISC chapter with practice questions."
 ---
 
 # Evaluating the System Description

@@ -1,5 +1,6 @@
 ---
 uid: bar-consolidated-financial-statements
+description: "Voting interests and VIEs, noncontrolling interest, ownership changes, and foreign subsidiaries. Free BAR chapter with practice questions."
 ---
 
 # Consolidated Financial Statements

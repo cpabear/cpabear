@@ -3,6 +3,7 @@ uid: far
 id: index
 slug: /far
 title: Financial Accounting and Reporting (FAR)
+description: "Study for the FAR CPA exam: a free textbook on every topic of the 2027 blueprint, with practice questions, simulations, and flashcards. No paywall."
 ---
 
 # Introduction to FAR

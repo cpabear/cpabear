@@ -1,5 +1,6 @@
 ---
 uid: tcp-s-corporations
+description: "S corporation stock and debt basis, the order of distributions, and mid-year stock sales. Free TCP chapter with practice questions."
 ---
 
 # S Corporations

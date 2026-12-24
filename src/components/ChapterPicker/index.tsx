@@ -47,13 +47,11 @@ export function SectionTabs({
   current,
   picks,
   to,
-  replace = false,
 }: {
   current: string;
   picks: Pick<Chapter>[];
   to: (section: string) => string;
   /** Changes the page's address in place, for a page that holds them all. */
-  replace?: boolean;
 }): React.JSX.Element {
   return (
     <nav className={styles.tabs} aria-label="Exam sections">
@@ -61,7 +59,6 @@ export function SectionTabs({
         <Link
           key={tab.id}
           to={to(tab.id)}
-          replace={replace}
           className={clsx(styles.tab, tab.id === current && styles.tabCurrent)}
           aria-current={tab.id === current ? "page" : undefined}
           title={tab.name}

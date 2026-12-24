@@ -1,5 +1,6 @@
 ---
 uid: far-consolidated-financial-statements
+description: "Consolidation: when it is required, the worksheet, intercompany eliminations, and noncontrolling interest. Free FAR chapter with practice questions."
 ---
 
 # Consolidated Financial Statements

@@ -1,5 +1,6 @@
 ---
 uid: reg-tax-exempt-organizations
+description: "Section 501(c)(3) and other exempt organizations, and Section 527 political organizations. Free REG chapter with practice questions."
 ---
 
 # Tax-Exempt Organizations

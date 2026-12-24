@@ -1,5 +1,6 @@
 ---
 uid: isc-threats-and-attacks
+description: "Threat agents, types of cyber-attack and their stages, cloud and IoT risks, and threat modeling. Free ISC chapter with practice questions."
 ---
 
 # Threats and Attacks

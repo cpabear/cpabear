@@ -1,5 +1,6 @@
 ---
 uid: tcp-gift-taxation
+description: "Gift tax: the annual exclusion, gift splitting, the marital deduction, and the lifetime exclusion. Free TCP chapter with practice questions."
 ---
 
 # Gift Taxation Compliance and Planning

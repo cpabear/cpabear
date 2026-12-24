@@ -1,5 +1,6 @@
 ---
 uid: tcp-year-end-tax-planning
+description: "Project a client's tax, find the marginal rate, and time income and deductions at year end. Free TCP chapter with practice questions."
 ---
 
 # Year-End Tax Planning

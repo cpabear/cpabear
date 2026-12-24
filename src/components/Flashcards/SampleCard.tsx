@@ -4,7 +4,7 @@ import { RotateCw } from "lucide-react";
 import type { SampleCard as Sample } from "@site/plugins/flashcards";
 import styles from "./sample.module.css";
 
-/** A card from the exam section on show (SAMPLES in plugins/flashcards.ts), on
+/** A card from an exam section (SAMPLES in plugins/flashcards.ts), on
  *  top of a small stack with the section's bear behind it. A click turns it
  *  over, as in the study view, and another turns it back. */
 export default function SampleCard({

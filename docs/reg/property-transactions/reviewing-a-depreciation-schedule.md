@@ -1,5 +1,6 @@
 ---
 uid: reg-reviewing-a-depreciation-schedule
+description: "A review exercise: find and correct the errors in a company's tax depreciation schedule. Free REG chapter with practice questions."
 ---
 
 # Review Exercise: Depreciation Schedule

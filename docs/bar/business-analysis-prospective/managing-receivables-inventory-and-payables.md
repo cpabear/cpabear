@@ -1,5 +1,6 @@
 ---
 uid: bar-managing-receivables-inventory-and-payables
+description: "Credit policy, factoring, EOQ, reorder points, and the cost of missing a trade discount. Free BAR chapter with practice questions."
 ---
 
 # Managing Receivables, Inventory, and Payables

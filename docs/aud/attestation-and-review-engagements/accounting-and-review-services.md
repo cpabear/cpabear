@@ -1,5 +1,6 @@
 ---
 uid: aud-accounting-and-review-services
+description: "SSARS engagements: preparation, compilation, and review, and what the accountant does and reports in each. Free AUD chapter with practice questions."
 ---
 
 # Accounting and Review Services

@@ -1,5 +1,6 @@
 ---
 uid: aud-audit-evidence
+description: "Audit evidence: sufficient and appropriate, the audit procedures, and vouching compared with tracing. Free AUD chapter with practice questions."
 ---
 
 # Audit Evidence

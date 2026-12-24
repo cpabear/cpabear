@@ -1,5 +1,6 @@
 ---
 uid: bar-employee-benefit-plans
+description: "Pension and 401(k) plan financial statements: net assets, changes, and accumulated benefits. Free BAR chapter with practice questions."
 ---
 
 # Financial Statements of Employee Benefit Plans

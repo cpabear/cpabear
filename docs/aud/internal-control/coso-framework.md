@@ -1,5 +1,6 @@
 ---
 uid: aud-coso-framework
+description: "The COSO internal control framework: its five components, their principles, and why auditors use it. Free AUD chapter with practice questions."
 ---
 
 # COSO Framework

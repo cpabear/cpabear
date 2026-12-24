@@ -1,5 +1,6 @@
 ---
 uid: far-property-plant-and-equipment
+description: "PP&E: capitalized cost and interest, depreciation methods, depletion, impairment, assets held for sale, and disposals. Free FAR chapter with practice questions."
 ---
 
 # Property, Plant, and Equipment (PP&E)

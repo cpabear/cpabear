@@ -1,5 +1,6 @@
 ---
 uid: bar-revenue-recognition
+description: "ASC 606 in depth: performance obligations, variable consideration, and common contract scenarios. Free BAR chapter with practice questions."
 ---
 
 # Revenue Recognition

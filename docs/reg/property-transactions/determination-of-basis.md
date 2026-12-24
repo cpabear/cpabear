@@ -1,5 +1,6 @@
 ---
 uid: reg-determination-of-basis
+description: "Tax basis of purchased, gifted, inherited, and converted property, and of wash sale stock. Free REG chapter with practice questions."
 ---
 
 # Determination of Basis

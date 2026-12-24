@@ -76,8 +76,8 @@
   /* The books' cloth covers (/textbook and the phone drawer), a neutral gray:
      the cloth, its shaded back, the lettering (5.5:1 or more on the cloth),
      and the paper inside. */
-  --cpab-cover: #dcdee1;
-  --cpab-cover-shade: #c3c6cb;
+  --cpab-cover: #e8eaec;
+  --cpab-cover-shade: #d0d3d7;
   --cpab-cover-ink: #1c1e21;
   --cpab-paper: #fbfaf7;
 

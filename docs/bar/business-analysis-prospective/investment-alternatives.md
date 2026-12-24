@@ -1,5 +1,6 @@
 ---
 uid: bar-investment-alternatives
+description: "Capital budgeting: NPV, IRR, payback, accounting rate of return, and the profitability index. Free BAR chapter with practice questions."
 ---
 
 # Investment Alternatives and Financial Valuation Decision Models

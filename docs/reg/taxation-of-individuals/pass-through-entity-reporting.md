@@ -1,5 +1,6 @@
 ---
 uid: reg-pass-through-entity-reporting
+description: "Where Schedule K-1 items go on Form 1040, guaranteed payments, and self-employment tax. Free REG chapter with practice questions."
 ---
 
 # Pass-Through Entity Reporting for Individuals

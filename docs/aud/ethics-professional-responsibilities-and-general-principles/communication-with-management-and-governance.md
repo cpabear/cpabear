@@ -1,5 +1,6 @@
 ---
 uid: aud-communication-with-management-and-governance
+description: "Communicating the audit's scope, timing, and control deficiencies to those in charge. Free AUD chapter with practice questions."
 ---
 
 # Communication With Management and Those Charged With Governance

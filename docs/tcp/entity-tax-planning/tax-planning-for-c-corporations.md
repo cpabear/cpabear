@@ -1,5 +1,6 @@
 ---
 uid: tcp-tax-planning-for-c-corporations
+description: "C corporation planning: loss carryovers, state tax, timing, estimated tax, and ownership changes. Free TCP chapter with practice questions."
 ---
 
 # Tax Planning for C Corporations

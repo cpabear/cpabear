@@ -1,5 +1,6 @@
 ---
 uid: aud-auditing-inventory-and-cost-of-sales
+description: "Auditing inventory: observing the count, goods held by others, valuation, cutoff, and cost of sales. Free AUD chapter with practice questions."
 ---
 
 # Auditing Inventory and Cost of Sales

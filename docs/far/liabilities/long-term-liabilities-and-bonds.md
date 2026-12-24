@@ -1,5 +1,6 @@
 ---
 uid: far-long-term-liabilities-and-bonds
+description: "Notes and bonds payable: present value, discounts and premiums, effective interest, covenants, and restructuring. Free FAR chapter with practice questions."
 ---
 
 # Long-Term Liabilities and Bonds Payable

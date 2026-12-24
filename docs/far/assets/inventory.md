@@ -1,5 +1,6 @@
 ---
 uid: far-inventory
+description: "Inventory: FIFO, LIFO, and average cost, lower of cost and NRV, goods in transit, and estimating ending inventory. Free FAR chapter with practice questions."
 ---
 
 # Inventory

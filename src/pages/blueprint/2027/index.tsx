@@ -420,8 +420,8 @@ const percent = (range?: Range) => (range ? `${range[0]}-${range[1]}%` : "Not te
 export default function Blueprint2027(): React.JSX.Element {
   return (
     <Layout
-      title="CPA Exam Blueprints 2027"
-      description="A plain-English guide to the 2027 Uniform CPA Examination Blueprints: exam format, what each section covers, what changed for 2027, and what it means if you test in 2026."
+      title="2027 CPA Exam Blueprints: What Changed, by Section"
+      description="A free, plain-English guide to the 2027 CPA Exam Blueprints: the exam's format, what each section covers and weighs, and what changed from 2026."
     >
       <main className={styles.page}>
         <header className={styles.header}>

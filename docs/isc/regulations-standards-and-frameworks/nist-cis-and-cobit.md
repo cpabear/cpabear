@@ -1,5 +1,6 @@
 ---
 uid: isc-nist-cis-and-cobit
+description: "The NIST CSF, NIST Privacy Framework, NIST SP 800-53, CIS Controls v8.1, and COBIT 2019. Free ISC chapter with practice questions."
 ---
 
 # NIST, CIS, and COBIT Frameworks

@@ -1,5 +1,6 @@
 ---
 uid: far-financial-ratio-analysis
+description: "Liquidity, activity, solvency, and profitability ratios, with formulas, DuPont analysis, and a worked example. Free FAR chapter with practice questions."
 ---
 
 # Financial Ratio Analysis

@@ -1,5 +1,6 @@
 ---
 uid: far-nfp-statement-of-financial-position
+description: "A worked not-for-profit statement of financial position, from the facts and adjusting entries to the finished page. Free FAR chapter with practice questions."
 ---
 
 # Worked Example: NFP Statement of Financial Position

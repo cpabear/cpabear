@@ -1,5 +1,6 @@
 ---
 uid: aud-reporting-on-compliance
+description: "Compliance reporting in a financial statement audit, an attestation engagement, and a government program audit. Free AUD chapter with practice questions."
 ---
 
 # Reporting on Compliance

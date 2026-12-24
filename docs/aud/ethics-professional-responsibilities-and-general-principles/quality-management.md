@@ -1,5 +1,6 @@
 ---
 uid: aud-quality-management
+description: "Quality management under SQMS and the PCAOB's QC 1000, engagement quality reviews, and monitoring. Free AUD chapter with practice questions."
 ---
 
 # Quality Management

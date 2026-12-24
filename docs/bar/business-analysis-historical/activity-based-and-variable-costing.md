@@ -1,5 +1,6 @@
 ---
 uid: bar-activity-based-and-variable-costing
+description: "Activity-based costing, and absorption and variable costing compared, with income reconciled between the two. Free BAR chapter with practice questions."
 ---
 
 # Activity-Based, Absorption, and Variable Costing

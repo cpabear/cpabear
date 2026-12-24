@@ -1,5 +1,6 @@
 ---
 uid: tcp-individual-compliance-and-tax-planning
+description: "Stock options and restricted stock, the AMT, the kiddie tax, imputed interest, and foreign income. Free TCP chapter with practice questions."
 ---
 
 # Equity Compensation, AMT, and Special Income Rules

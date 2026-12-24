@@ -1,5 +1,6 @@
 ---
 uid: tcp-trusts
+description: "Simple, complex, and grantor trusts, distributable net income, and filing Form 1041. Free TCP chapter with practice questions."
 ---
 
 # Trusts

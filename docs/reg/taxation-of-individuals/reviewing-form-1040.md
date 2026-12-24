@@ -1,5 +1,6 @@
 ---
 uid: reg-reviewing-form-1040
+description: "Review exercises for Form 1040: find the errors in income, deductions, and losses. Free REG chapter with practice questions."
 ---
 
 # Review Exercise: Form 1040

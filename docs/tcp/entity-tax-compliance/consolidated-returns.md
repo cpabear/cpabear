@@ -1,5 +1,6 @@
 ---
 uid: tcp-consolidated-returns
+description: "Consolidated tax returns: affiliated groups, consolidated taxable income, and NOL limits. Free TCP chapter with practice questions."
 ---
 
 # Consolidated Returns

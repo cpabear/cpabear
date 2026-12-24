@@ -1,5 +1,6 @@
 ---
 uid: far-fair-value-measurement
+description: "Fair value under ASC 820: principal market, valuation approaches, and the Level 1, 2, and 3 hierarchy. Free FAR chapter with practice questions."
 ---
 
 # Fair Value Measurement

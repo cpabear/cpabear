@@ -423,17 +423,17 @@ export default function flashcards(context: LoadContext): Plugin {
       }
 
       await Promise.all(files.map(([name, data]) => actions.createData(name, JSON.stringify(data))));
-      for (const [route, component] of [
-        ["/flashcards", "PickerPage"],
-        [STUDY_PATH, "StudyPage"],
-      ]) {
+      const page = (route: string, component: string, props?: Record<string, unknown>) =>
         actions.addRoute({
           path: route,
           component: `@site/src/components/Flashcards/${component}.tsx`,
           exact: true,
           modules: { catalog: `${DATA}/catalog.json` },
+          ...(props ? { props } : {}),
         });
-      }
+      page("/flashcards", "IndexPage");
+      page(STUDY_PATH, "StudyPage");
+      for (const id of SECTIONS) page(`/flashcards/${id}`, "PickerPage", { sectionId: id });
     },
 
     async postBuild({ outDir }) {

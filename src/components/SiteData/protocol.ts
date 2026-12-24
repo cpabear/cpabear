@@ -118,7 +118,7 @@ const STUDY_PAGES = new Set([
   "/flashcards",
   "/flashcards/study",
 ]);
-const SECTION_PRACTICE = /^\/practice\/(?:far|aud|reg|bar|isc|tcp)$/;
+const SECTION_PAGE = /^\/(?:practice|flashcards)\/(?:far|aud|reg|bar|isc|tcp)$/;
 const CHAPTER_OR_SET = /^(?:\/practice)?\/(?:far|aud|reg|bar|isc|tcp)(?:\/[a-z0-9-]+)*$/;
 
 /** A path without a slash at its end. */
@@ -127,7 +127,7 @@ export function pagePath(pathname: string): string {
 }
 
 export function isStudyPage(path: string): boolean {
-  return STUDY_PAGES.has(path) || SECTION_PRACTICE.test(path);
+  return STUDY_PAGES.has(path) || SECTION_PAGE.test(path);
 }
 
 /** Whether a page's time counts, as far as its path tells. The Worker also

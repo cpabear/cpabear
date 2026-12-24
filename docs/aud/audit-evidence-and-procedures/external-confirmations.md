@@ -1,5 +1,6 @@
 ---
 uid: aud-external-confirmations
+description: "External confirmations: positive, negative, and blank forms, keeping control, exceptions, and nonresponses. Free AUD chapter with practice questions."
 ---
 
 # External Confirmations

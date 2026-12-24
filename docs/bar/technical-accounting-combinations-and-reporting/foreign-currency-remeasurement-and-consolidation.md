@@ -1,5 +1,6 @@
 ---
 uid: bar-foreign-currency-remeasurement-and-consolidation
+description: "Remeasurement by the temporal method, highly inflationary economies, and consolidation. Free BAR chapter with practice questions."
 ---
 
 # Foreign Currency Remeasurement and Consolidation

@@ -1,5 +1,6 @@
 ---
 uid: aud-business-processes-and-walkthroughs
+description: "Finding significant business processes, documenting them, and walking a transaction through. Free AUD chapter with practice questions."
 ---
 
 # Business Processes and Walkthroughs

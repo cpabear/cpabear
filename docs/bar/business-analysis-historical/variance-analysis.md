@@ -1,5 +1,6 @@
 ---
 uid: bar-variance-analysis
+description: "Static and flexible budgets, and the standard cost variances for materials, labor, and overhead. Free BAR chapter with practice questions."
 ---
 
 # Variance Analysis

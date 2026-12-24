@@ -1,5 +1,6 @@
 ---
 uid: tcp-c-corporations
+description: "C corporation NOLs, capital losses, shareholder transactions, consolidated returns, and foreign income. Free TCP chapter with practice questions."
 ---
 
 # C Corporations

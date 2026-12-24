@@ -1,5 +1,6 @@
 ---
 uid: far-business-combinations
+description: "The acquisition method for FAR: goodwill, bargain purchases, noncontrolling interest, and acquisition costs. Free FAR chapter with practice questions."
 ---
 
 # Business Combinations

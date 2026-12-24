@@ -1,5 +1,6 @@
 ---
 uid: bar-non-financial-and-non-gaap-measures
+description: "Non-GAAP measures such as EBITDA and free cash flow, the balanced scorecard, and benchmarking. Free BAR chapter with practice questions."
 ---
 
 # Non-Financial and Non-GAAP Measures of Performance

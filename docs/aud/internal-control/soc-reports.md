@@ -1,5 +1,6 @@
 ---
 uid: aud-soc-reports
+description: "SOC 1, SOC 2, and SOC 3 reports, Type 1 and Type 2, and how a user auditor relies on them. Free AUD chapter with practice questions."
 ---
 
 # SOC Reports

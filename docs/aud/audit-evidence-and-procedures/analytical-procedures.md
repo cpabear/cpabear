@@ -1,5 +1,6 @@
 ---
 uid: aud-analytical-procedures
+description: "Analytical procedures in planning, as substantive tests, and in the overall review: when each is required. Free AUD chapter with practice questions."
 ---
 
 # Analytical Procedures

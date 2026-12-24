@@ -1,5 +1,6 @@
 ---
 uid: reg-filing-status
+description: "The five filing statuses, the rules for dependents, and how each choice changes the return. Free REG chapter with practice questions."
 ---
 
 # Filing Status and Dependency

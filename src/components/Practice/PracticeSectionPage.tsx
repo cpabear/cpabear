@@ -101,8 +101,8 @@ export default function PracticeSectionPage({
   const stuck = length === "custom" && all > 0 && checkCount(typed, all).state !== "ok";
   return (
     <Layout
-      title={`${code} practice questions`}
-      description={`Practice questions and task-based simulations for ${name} (${code}) on the CPA exam, by chapter.`}
+      title={`Free ${code} CPA Practice Questions and TBS`}
+      description={`Free ${code} CPA practice questions and task-based simulations, by chapter, with an explanation for every answer. All of ${name}, with no paywall.`}
       noFooter
     >
       <main className={picker.page}>

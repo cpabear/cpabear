@@ -1,5 +1,6 @@
 ---
 uid: reg-book-tax-differences
+description: "Permanent and temporary book-tax differences, and how Schedules M-1 and M-3 reconcile them. Free REG chapter with practice questions."
 ---
 
 # Book-Tax Differences

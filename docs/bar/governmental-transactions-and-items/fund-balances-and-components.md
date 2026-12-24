@@ -1,5 +1,6 @@
 ---
 uid: bar-fund-balances-and-components
+description: "Nonspendable, restricted, committed, assigned, and unassigned fund balance, with entries. Free BAR chapter with practice questions."
 ---
 
 # Fund Balances and Components

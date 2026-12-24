@@ -251,6 +251,15 @@ function examOf(doc: Doc): string {
   return name.toUpperCase();
 }
 
+/** What is wrong with a page's description, which search results show under
+ *  its title. Without one, Docusaurus takes the first line of the text. */
+function descriptionProblem(description: unknown): string | null {
+  if (typeof description !== "string") return 'add a "description" to the front matter';
+  const { length } = description;
+  if (length < 80 || length > 165) return `its description has ${length} characters; write 80 to 165`;
+  return null;
+}
+
 function readRetired(siteDir: string, errors: string[]): Record<string, string> {
   const file = path.join(siteDir, RETIRED_FILE);
   if (!existsSync(file)) return {};
@@ -305,6 +314,8 @@ export function collectRefs(
       continue;
     }
     uidFiles.set(uid, relative);
+    const described = descriptionProblem(doc.frontMatter.description);
+    if (described) errors.push(`${relative}: ${described}, saying what the chapter teaches.`);
 
     const lines = bodyLines(readFileSync(file, "utf8"));
     const partials = readPartials(lines, file);
@@ -441,6 +452,8 @@ export function collectRefs(
       continue;
     }
     uidFiles.set(uid, relative);
+    const described = descriptionProblem(doc.frontMatter.description);
+    if (described) errors.push(`${relative}: ${described}, saying what the set practices.`);
     const home = typeof chapter === "string" ? pages[chapter] : undefined;
     if (typeof chapter !== "string" || !home || home.chapter) {
       errors.push(

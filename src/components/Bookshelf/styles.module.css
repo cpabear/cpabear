@@ -199,7 +199,9 @@
   line-height: 1;
 }
 
+/* Short of the cover's right edge, so a name takes two lines. */
 .name {
+  max-width: 67cqw;
   margin-top: 0.55em;
   font-size: max(0.78em, 0.75rem);
   line-height: 1.3;

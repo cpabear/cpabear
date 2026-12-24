@@ -1,5 +1,6 @@
 ---
 uid: tcp-gains-and-losses-on-asset-disposition
+description: "Section 1231 gains and Section 1245 and 1250 depreciation recapture, with worked examples. Free TCP chapter with practice questions."
 ---
 
 # Gains and Losses on Asset Disposition

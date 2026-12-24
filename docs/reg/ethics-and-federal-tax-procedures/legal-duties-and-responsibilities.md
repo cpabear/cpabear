@@ -1,5 +1,6 @@
 ---
 uid: reg-legal-duties-and-responsibilities
+description: "A CPA's liability to clients and third parties, negligence and fraud, and confidentiality. Free REG chapter with practice questions."
 ---
 
 # Legal Duties and Responsibilities

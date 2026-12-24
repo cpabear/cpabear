@@ -1,5 +1,6 @@
 ---
 uid: reg-cost-recovery-depreciation-and-amortization
+description: "MACRS, conventions, bonus depreciation, Section 179, listed property, and amortization. Free REG chapter with practice questions."
 ---
 
 # Cost Recovery, Depreciation, and Amortization

@@ -1,5 +1,6 @@
 ---
 uid: far-reconciliations-and-rollforwards
+description: "Reconciliations and rollforwards step by step, with a bank reconciliation and a receivables exercise. Free FAR chapter with practice questions."
 ---
 
 # Reconciliations and Rollforwards

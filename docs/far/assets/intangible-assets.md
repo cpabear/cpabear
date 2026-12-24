@@ -1,5 +1,6 @@
 ---
 uid: far-intangible-assets
+description: "Intangible assets: recognition, amortization, impairment, goodwill, purchased software, and cloud computing costs. Free FAR chapter with practice questions."
 ---
 
 # Intangible Assets

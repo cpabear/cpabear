@@ -1,5 +1,6 @@
 ---
 uid: far-accounting-for-income-taxes
+description: "Deferred taxes: temporary and permanent differences, DTAs and DTLs, valuation allowances, rate changes, and NOLs. Free FAR chapter with practice questions."
 ---
 
 # Accounting for Income Taxes

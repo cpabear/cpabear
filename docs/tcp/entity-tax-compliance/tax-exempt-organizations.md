@@ -1,5 +1,6 @@
 ---
 uid: tcp-tax-exempt-organizations
+description: "Keeping exempt status under Section 501(c)(3), excise taxes, and unrelated business income. Free TCP chapter with practice questions."
 ---
 
 # Tax-Exempt Organizations

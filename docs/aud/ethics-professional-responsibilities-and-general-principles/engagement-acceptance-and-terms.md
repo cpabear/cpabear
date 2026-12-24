@@ -1,5 +1,6 @@
 ---
 uid: aud-engagement-acceptance-and-terms
+description: "Accepting an audit: preconditions, the engagement letter, and changes in the terms. Free AUD chapter with practice questions."
 ---
 
 # Engagement Acceptance and Terms

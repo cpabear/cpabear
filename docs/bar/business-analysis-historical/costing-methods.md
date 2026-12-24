@@ -1,5 +1,6 @@
 ---
 uid: bar-costing-methods
+description: "Job order and process costing: product costs, cost flows, equivalent units, and spoilage. Free BAR chapter with practice questions."
 ---
 
 # Job Order and Process Costing

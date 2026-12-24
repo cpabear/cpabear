@@ -1,5 +1,6 @@
 ---
 uid: isc-data-management
+description: "Data extraction, warehouses and lakes, star and snowflake schemas, and the data life cycle. Free ISC chapter with practice questions."
 ---
 
 # Data Management

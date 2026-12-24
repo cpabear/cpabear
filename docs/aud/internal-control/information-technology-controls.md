@@ -1,5 +1,6 @@
 ---
 uid: aud-information-technology-controls
+description: "General IT controls and application controls, spreadsheets, and what they mean for the audit. Free AUD chapter with practice questions."
 ---
 
 # Information Technology Controls

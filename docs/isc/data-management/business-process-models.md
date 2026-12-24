@@ -1,5 +1,6 @@
 ---
 uid: isc-business-process-models
+description: "Flowcharts, data flow diagrams, and BPMN: reading a business process model and improving it. Free ISC chapter with practice questions."
 ---
 
 # Business Process Models

@@ -3,6 +3,7 @@ uid: tcp
 id: index
 slug: /tcp
 title: Tax Compliance and Planning (TCP)
+description: "Study for the TCP CPA exam: a free textbook on every topic of the 2027 blueprint, with practice questions, simulations, and flashcards. No paywall."
 ---
 
 # Tax Compliance and Planning (TCP)

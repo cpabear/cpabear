@@ -1,5 +1,6 @@
 ---
 uid: aud-review-of-interim-financial-information
+description: "Interim reviews: inquiry and analytical procedures, the review report, and rules for issuers. Free AUD chapter with practice questions."
 ---
 
 # Review of Interim Financial Information

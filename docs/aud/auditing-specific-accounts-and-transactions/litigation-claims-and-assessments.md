@@ -1,5 +1,6 @@
 ---
 uid: aud-litigation-claims-and-assessments
+description: "Auditing litigation and claims: the letter of audit inquiry, the lawyer's reply, and the report. Free AUD chapter with practice questions."
 ---
 
 # Litigation, Claims, and Assessments

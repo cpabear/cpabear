@@ -1,5 +1,6 @@
 ---
 uid: far-modified-cash-basis
+description: "Cash basis, modified cash basis, and income tax basis statements, and converting cash basis to accrual. Free FAR chapter with practice questions."
 ---
 
 # Modified Cash Basis and Other Special Purpose Frameworks

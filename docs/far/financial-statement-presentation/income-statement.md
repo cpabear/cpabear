@@ -1,5 +1,6 @@
 ---
 uid: far-income-statement
+description: "Single-step and multiple-step income statements, discontinued operations, and expense disaggregation. Free FAR chapter with practice questions."
 ---
 
 # Income Statement

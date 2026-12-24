@@ -1,5 +1,6 @@
 ---
 uid: bar-sensitivity-scenarios-and-predictive-analytics
+description: "Sensitivity analysis, what-if scenarios, and predictive analytics such as regression. Free BAR chapter with practice questions."
 ---
 
 # Sensitivity, Scenarios, and Predictive Analytics

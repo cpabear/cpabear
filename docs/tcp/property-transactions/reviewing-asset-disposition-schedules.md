@@ -1,5 +1,6 @@
 ---
 uid: tcp-reviewing-asset-disposition-schedules
+description: "Two review exercises: find and correct the errors in schedules of asset sales. Free TCP chapter with practice questions."
 ---
 
 # Review Exercise: Asset Disposition Schedules

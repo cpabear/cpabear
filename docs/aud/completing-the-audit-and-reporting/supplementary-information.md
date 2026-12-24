@@ -1,5 +1,6 @@
 ---
 uid: aud-supplementary-information
+description: "Required supplementary, supplementary, and other information: what the auditor does for each. Free AUD chapter with practice questions."
 ---
 
 # Supplementary Information

@@ -1,5 +1,6 @@
 ---
 uid: tcp-nontaxable-disposition-of-assets
+description: "Like-kind exchanges, involuntary conversions, and opportunity fund deferral, with basis. Free TCP chapter with practice questions."
 ---
 
 # Nontaxable Disposition of Assets

@@ -1,5 +1,6 @@
 ---
 uid: reg-adjustments-and-deductions
+description: "Adjustments to gross income, HSAs and IRAs, the standard deduction, and itemized deductions. Free REG chapter with practice questions."
 ---
 
 # Adjustments and Deductions

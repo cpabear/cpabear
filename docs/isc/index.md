@@ -3,6 +3,7 @@ uid: isc
 id: index
 slug: /isc
 title: Information Systems and Controls (ISC)
+description: "Study for the ISC CPA exam: a free textbook on every topic of the 2027 blueprint, with practice questions, simulations, and flashcards. No paywall."
 ---
 
 # Information Systems and Controls (ISC)

@@ -1,5 +1,6 @@
 ---
 uid: aud-written-representations
+description: "Management's representation letter: who signs, what it must say, its date, and refusal to sign. Free AUD chapter with practice questions."
 ---
 
 # Written Representations

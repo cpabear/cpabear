@@ -1,5 +1,6 @@
 ---
 uid: bar-derivatives-and-hedge-accounting
+description: "Derivatives, embedded derivatives, and fair value, cash flow, and net investment hedges. Free BAR chapter with practice questions."
 ---
 
 # Derivatives and Hedge Accounting

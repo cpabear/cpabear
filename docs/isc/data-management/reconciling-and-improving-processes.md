@@ -1,5 +1,6 @@
 ---
 uid: isc-reconciling-and-improving-processes
+description: "Comparing the process people follow to the one on paper, and choosing improvements. Free ISC chapter with practice questions."
 ---
 
 # Reconciling and Improving Processes

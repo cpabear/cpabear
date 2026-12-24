@@ -1,5 +1,6 @@
 ---
 uid: reg-ethics-and-responsibilities-in-tax-practice
+description: "Circular 230, tax return preparer rules, and the penalties preparers face. Free REG chapter with practice questions."
 ---
 
 # Ethics and Responsibilities in Tax Practice

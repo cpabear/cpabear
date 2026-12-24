@@ -1,5 +1,6 @@
 ---
 uid: aud-reporting-on-internal-control
+description: "Integrated audits: the top-down approach, material weaknesses, and the opinion on ICFR. Free AUD chapter with practice questions."
 ---
 
 # Reporting on Internal Control

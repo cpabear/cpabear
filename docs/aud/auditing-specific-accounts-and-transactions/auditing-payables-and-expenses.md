@@ -1,5 +1,6 @@
 ---
 uid: aud-auditing-payables-and-expenses
+description: "Auditing payables: expenditure cycle controls and the search for unrecorded liabilities. Free AUD chapter with practice questions."
 ---
 
 # Auditing Payables and Expenses

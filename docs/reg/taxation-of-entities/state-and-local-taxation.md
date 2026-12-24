@@ -1,5 +1,6 @@
 ---
 uid: reg-state-and-local-taxation
+description: "State and local tax: nexus, allocation and apportionment, combined reporting, and pass-through taxes. Free REG chapter with practice questions."
 ---
 
 # State and Local Taxation

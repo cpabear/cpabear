@@ -1,5 +1,6 @@
 ---
 uid: aud-reliability-of-data-and-information
+description: "How an auditor judges whether data is reliable: its source, completeness, accuracy, IT controls, and AI. Free AUD chapter with practice questions."
 ---
 
 # Reliability of Data and Information

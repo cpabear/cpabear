@@ -1,5 +1,6 @@
 ---
 uid: bar-general-and-proprietary-long-term-liabilities
+description: "A government's bonds and other long-term liabilities, in the funds and government-wide. Free BAR chapter with practice questions."
 ---
 
 # General and Proprietary Long-Term Liabilities

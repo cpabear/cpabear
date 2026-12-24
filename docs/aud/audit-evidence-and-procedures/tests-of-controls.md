@@ -1,5 +1,6 @@
 ---
 uid: aud-tests-of-controls
+description: "Tests of controls: when they are required, how to do them, deviations, timing, and the effect on risk. Free AUD chapter with practice questions."
 ---
 
 # Tests of Controls

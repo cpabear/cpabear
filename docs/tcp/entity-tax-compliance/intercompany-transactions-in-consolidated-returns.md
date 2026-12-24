@@ -1,5 +1,6 @@
 ---
 uid: tcp-intercompany-transactions-in-consolidated-returns
+description: "Deferred intercompany gains, the matching and acceleration rules, and subsidiary stock basis. Free TCP chapter with practice questions."
 ---
 
 # Intercompany Transactions in Consolidated Returns

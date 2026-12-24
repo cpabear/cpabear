@@ -1,5 +1,6 @@
 ---
 uid: far-contingencies-and-commitments
+description: "Loss and gain contingencies: probable, reasonably possible, or remote, and when to accrue or disclose. Free FAR chapter with practice questions."
 ---
 
 # Contingencies

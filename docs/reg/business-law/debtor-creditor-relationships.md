@@ -1,5 +1,6 @@
 ---
 uid: reg-debtor-creditor-relationships
+description: "Suretyship, secured transactions under UCC Article 9, perfection and priority, and bankruptcy. Free REG chapter with practice questions."
 ---
 
 # Debtor-Creditor Relationships

@@ -5,6 +5,7 @@ import {
   Check,
   ClipboardList,
   HardDrive,
+  Layers,
   ListChecks,
   MessageCircleQuestion,
   PencilLine,
@@ -46,7 +47,7 @@ type Plan = {
   recommended?: boolean;
 };
 
-const ASSURANCES = ["No credit card", "No trial period"];
+const ASSURANCES = ["No paywall", "No credit card", "No trial period"];
 
 function usePlans(): Plan[] {
   const { counts } = useHomeContent();
@@ -57,6 +58,7 @@ function usePlans(): Plan[] {
     { icon: ListChecks, text: `${questions} practice questions`, note: "An explanation for every choice" },
     { icon: PencilLine, text: "Open-ended problems and review exercises" },
     { icon: ClipboardList, text: `${simulations} task-based simulations`, note: "For every exam section" },
+    { icon: Layers, text: "Flashcards for every chapter" },
     { icon: HardDrive, text: "Reader settings", note: "Saved in this browser" },
   ];
   return [
@@ -200,8 +202,9 @@ export default function Pricing() {
   return (
     <div className={styles.pricing}>
       <SectionHeading id="pricing" title="Pricing">
-        Everything is free today. Read and practice without an account, or
-        create one to ask AI about what is on your screen.
+        Every chapter, question, simulation, and flashcard is 100% free. Study
+        without an account, or create one to ask AI about what is on your
+        screen.
       </SectionHeading>
 
       <ul className={styles.assurances}>

@@ -1,5 +1,6 @@
 ---
 uid: aud-sampling-for-tests-of-controls
+description: "Attribute sampling: tolerable and expected deviation rates, sample size, and the upper deviation limit. Free AUD chapter with practice questions."
 ---
 
 # Sampling for Tests of Controls

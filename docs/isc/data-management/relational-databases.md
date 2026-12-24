@@ -1,5 +1,6 @@
 ---
 uid: isc-relational-databases
+description: "Tables, primary and foreign keys, cardinality, integrity rules, and the data dictionary. Free ISC chapter with practice questions."
 ---
 
 # Relational Databases

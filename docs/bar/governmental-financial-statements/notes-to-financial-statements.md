@@ -1,5 +1,6 @@
 ---
 uid: bar-notes-to-financial-statements
+description: "Governmental note disclosures: capital assets, long-term liabilities, and other required notes. Free BAR chapter with practice questions."
 ---
 
 # Notes to Financial Statements

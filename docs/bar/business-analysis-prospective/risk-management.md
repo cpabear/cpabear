@@ -1,5 +1,6 @@
 ---
 uid: bar-risk-management
+description: "Risk concepts, the COSO ERM framework, ESG risk, hedging financial risks, and SWOT analysis. Free BAR chapter with practice questions."
 ---
 
 # Risk Management

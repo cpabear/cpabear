@@ -1,5 +1,6 @@
 ---
 uid: far-introduction
+description: "The goal of financial reporting, a complete set of financial statements, and how the statements fit together. Free FAR chapter with practice questions."
 ---
 
 # Financial Reporting Foundations

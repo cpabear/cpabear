@@ -1,5 +1,6 @@
 ---
 uid: aud-code-of-professional-conduct
+description: "The AICPA Code of Professional Conduct: principles, threats and safeguards, and independence. Free AUD chapter with practice questions."
 ---
 
 # Code of Professional Conduct

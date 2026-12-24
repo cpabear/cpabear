@@ -1,5 +1,6 @@
 ---
 uid: reg-federal-tax-procedures
+description: "IRS audits, appeals, tax courts, the statute of limitations, taxpayer penalties, and FBAR. Free REG chapter with practice questions."
 ---
 
 # Federal Tax Procedures

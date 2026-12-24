@@ -1,5 +1,6 @@
 ---
 uid: reg-tax-computation-and-credits
+description: "Regular tax, the AMT, and individual tax credits, both refundable and nonrefundable. Free REG chapter with practice questions."
 ---
 
 # Tax Computation and Credits

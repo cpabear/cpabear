@@ -1,5 +1,6 @@
 ---
 uid: aud-auditing-related-parties
+description: "Auditing related parties: finding them and their transactions, responding to the risk, and reporting. Free AUD chapter with practice questions."
 ---
 
 # Auditing Related Parties

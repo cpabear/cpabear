@@ -1,5 +1,6 @@
 ---
 uid: aud-substantive-procedures
+description: "Substantive procedures: tests of details and analytics, their nature, timing, and extent, with examples. Free AUD chapter with practice questions."
 ---
 
 # Substantive Procedures

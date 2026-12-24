@@ -1,5 +1,6 @@
 ---
 uid: aud-going-concern
+description: "Going concern: substantial doubt, the look-ahead period, management's plans, and the audit report. Free AUD chapter with practice questions."
 ---
 
 # Going Concern

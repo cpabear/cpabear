@@ -13,7 +13,8 @@ export default function PracticeIndex({ catalog }: { catalog: PracticeCatalog })
   return (
     <SectionIndex
       title="Practice"
-      description="Practice questions and task-based simulations for all six sections of the CPA exam, by chapter."
+      tabTitle="Free CPA Practice Questions and Simulations (TBS)"
+      description="Free CPA exam practice questions (MCQ) and task-based simulations (TBS) for FAR, AUD, REG, BAR, ISC, and TCP, each with an explanation. No paywall, no account."
       to={(exam) => exam.practice}
       detail={(exam) => count(exam.id)}
     />

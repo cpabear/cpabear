@@ -1,5 +1,6 @@
 ---
 uid: bar-required-supplementary-information
+description: "Required supplementary information: budgets, pensions, OPEB, and infrastructure schedules. Free BAR chapter with practice questions."
 ---
 
 # Required Supplementary Information

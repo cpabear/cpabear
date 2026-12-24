@@ -1,5 +1,6 @@
 ---
 uid: aud-emphasis-of-matter-and-other-matter-paragraphs
+description: "Emphasis-of-matter, other-matter, and explanatory paragraphs: when each is used and where it goes. Free AUD chapter with practice questions."
 ---
 
 # Emphasis of Matter and Other Matter Paragraphs

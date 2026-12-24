@@ -1,5 +1,6 @@
 ---
 uid: aud-audit-sampling-concepts
+description: "Audit sampling basics: populations, statistical and nonstatistical sampling, and sampling risk. Free AUD chapter with practice questions."
 ---
 
 # Audit Sampling Concepts

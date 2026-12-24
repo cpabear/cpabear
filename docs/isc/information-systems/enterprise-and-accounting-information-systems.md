@@ -1,5 +1,6 @@
 ---
 uid: isc-enterprise-and-accounting-information-systems
+description: "ERP and accounting information systems, transaction cycles, and processing integrity controls. Free ISC chapter with practice questions."
 ---
 
 # Enterprise and Accounting Information Systems

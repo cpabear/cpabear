@@ -1,5 +1,6 @@
 ---
 uid: aud-other-information-in-audited-documents
+description: "The auditor's duties for other information in an annual report, and how to respond to a problem. Free AUD chapter with practice questions."
 ---
 
 # Other Information in Audited Documents

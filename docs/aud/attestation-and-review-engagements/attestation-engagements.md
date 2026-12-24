@@ -1,5 +1,6 @@
 ---
 uid: aud-attestation-engagements
+description: "Attestation under the SSAEs: examinations, reviews, agreed-upon procedures, and prospective information. Free AUD chapter with practice questions."
 ---
 
 # Attestation Engagements

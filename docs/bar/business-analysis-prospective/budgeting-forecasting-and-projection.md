@@ -1,5 +1,6 @@
 ---
 uid: bar-budgeting-forecasting-and-projection
+description: "The master budget, budgeting approaches, forecasting techniques, and pro forma statements. Free BAR chapter with practice questions."
 ---
 
 # Budgeting, Forecasting, and Projection

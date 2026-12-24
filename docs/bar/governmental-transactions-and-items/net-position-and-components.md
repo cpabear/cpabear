@@ -1,5 +1,6 @@
 ---
 uid: bar-net-position-and-components
+description: "Net investment in capital assets, restricted, and unrestricted net position, with examples. Free BAR chapter with practice questions."
 ---
 
 # Net Position and Components

@@ -1,5 +1,6 @@
 ---
 uid: aud-nature-and-scope-of-engagements
+description: "Audits, attestation, and SSARS engagements: who sets the standards and what each provides. Free AUD chapter with practice questions."
 ---
 
 # Nature and Scope of Engagements

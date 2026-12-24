@@ -1,5 +1,6 @@
 ---
 uid: far-balance-sheet
+description: "The classified balance sheet: current and noncurrent items, equity, working capital, and required disclosures. Free FAR chapter with practice questions."
 ---
 
 # Balance Sheet / Statement of Financial Position

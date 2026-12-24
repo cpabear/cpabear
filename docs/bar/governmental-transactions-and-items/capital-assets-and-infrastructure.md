@@ -1,5 +1,6 @@
 ---
 uid: bar-capital-assets-and-infrastructure
+description: "A government's capital assets: where to report them, depreciation, leases, and infrastructure. Free BAR chapter with practice questions."
 ---
 
 # Capital Assets and Infrastructure Assets

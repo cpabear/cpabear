@@ -1,0 +1,91 @@
+/* /flashcards: six small stacks, each with a card to turn over
+   (sample.module.css), three to a row, two, then one. */
+
+.page {
+  --pick-quiet: var(--ifm-color-emphasis-700);
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: 3rem 2rem 0;
+  font-family: var(--ifm-font-family-base);
+  font-size: 0.9375rem;
+  line-height: 1.45;
+}
+
+:global([data-theme="dark"]) .page {
+  --pick-quiet: var(--ifm-color-gray-600);
+}
+
+.title {
+  margin: 0 0 0.5rem;
+  font-size: 2rem;
+  letter-spacing: -0.02em;
+}
+
+.lead {
+  max-width: 36rem;
+  margin: 0;
+  color: var(--pick-quiet);
+  line-height: 1.6;
+}
+
+.decks {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 3rem 2.5rem;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.decks li {
+  margin: 0;
+}
+
+.decks li > div {
+  width: 100%;
+  margin: 0;
+}
+
+.section {
+  display: block;
+  margin-top: 1.25rem;
+  color: var(--ifm-font-color-base);
+  transition: color 120ms;
+}
+
+.section:hover {
+  color: color-mix(in srgb, var(--ifm-link-color) 65%, var(--ifm-font-color-base));
+  text-decoration: none;
+}
+
+.section strong {
+  margin-right: 0.35rem;
+  font-weight: 600;
+}
+
+.detail {
+  display: block;
+  margin-top: 0.15rem;
+  color: var(--pick-quiet);
+}
+
+@media (max-width: 996px) {
+  .page {
+    padding: 2rem 1rem 0;
+  }
+
+  .decks {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2.5rem 2rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .decks {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 22rem;
+    margin: 1.5rem auto 0;
+  }
+}

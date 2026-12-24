@@ -1,5 +1,6 @@
 ---
 uid: far-governmental-accounting
+description: "Governmental accounting for FAR: funds, modified accrual, measurement focus, and government-wide statements. Free FAR chapter with practice questions."
 ---
 
 # Governmental Accounting

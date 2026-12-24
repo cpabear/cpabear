@@ -1,5 +1,6 @@
 ---
 uid: bar-indefinite-lived-intangible-assets
+description: "Goodwill and other indefinite-lived intangibles: impairment tests and the private company option. Free BAR chapter with practice questions."
 ---
 
 # Indefinite-Lived Intangible Assets and Goodwill
