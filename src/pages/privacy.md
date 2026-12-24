@@ -40,7 +40,7 @@ To show what people agreed to, we keep a record of each choice: what you allowed
 
 Your browser keeps a few things on your device: your reader settings, your practice and flashcard options, your privacy choices, where you like the Ask AI panel and how wide, how many of its saved answers you have read today, and, until you close the tab, your chat and a practice test you stepped away from. Clearing your browser's data for cpabear.com removes them from your device.
 
-Like any website, ours receives your IP address and browser type with each request. Our host, Cloudflare, uses them to deliver pages and block attacks. We use the country that Cloudflare works out from your IP address to tell whether we have to ask you first, and the address itself to limit how much data one address can send, and we keep neither for this.
+Like any website, ours receives your IP address and browser type with each request. Our host, Cloudflare, uses them to deliver pages and block attacks. Outside the European Economic Area, the United Kingdom, and Switzerland, Cloudflare also counts page views and measures how fast pages load, without cookies and without keeping IP addresses. We use the country that Cloudflare works out from your IP address to tell whether we have to ask you first, and the address itself to limit how much data one address can send, and we keep neither for this.
 
 ### If you create an account
 
