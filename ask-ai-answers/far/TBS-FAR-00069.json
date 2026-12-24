@@ -3,9 +3,9 @@
   "hash": "b985d20a9629",
   "answers": [
     {
-      "id": "TBS-FAR-00069.tbs-concept.v1",
+      "id": "TBS-FAR-00069.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Fair value is an exit price: what market participants would pay to buy the asset in an orderly sale.\n\n- **Market.** Use the principal market if one exists. Otherwise use the most advantageous market, chosen after transaction and transport costs.\n- **Measurement.** Deduct transport costs from the price, but not transaction costs.\n- **Highest and best use.** For nonfinancial assets, use what is physically possible, legal and financially feasible, and worth the most.\n- **Hierarchy.** Level 1 is identical quoted prices, Level 2 other observable inputs, and Level 3 significant unobservable inputs.\n\nTarragon's assets and liabilities each test one of these ideas. See [Principal Market vs. Most Advantageous Market](/far/special-topics-and-transactions/fair-value-measurement#principal-market-vs-most-advantageous-market).",
+      "text": "Fair value is an exit price: what market participants would pay to buy the asset in an orderly sale.\n\n- **Market.** Use the principal market if one exists. Otherwise use the most advantageous market, chosen after transaction and transport costs.\n- **Measurement.** Deduct transport costs from the price, but not transaction costs.\n- **Highest and best use.** For nonfinancial assets, use what is physically possible, legal and financially feasible, and worth the most.\n- **Hierarchy.** Level 1 is quoted prices in active markets for identical items, Level 2 other observable inputs, and Level 3 significant unobservable inputs.\n\nTarragon's assets and liabilities each test one of these ideas. See [Principal Market vs. Most Advantageous Market](/far/special-topics-and-transactions/fair-value-measurement#principal-market-vs-most-advantageous-market).",
       "followups": [
         "What is a principal market?",
         "How does held-for-sale measurement differ from fair value?",
@@ -15,9 +15,9 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-FAR-00069.tbs-steps.v1",
+      "id": "TBS-FAR-00069.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Excavator market (B2).** Most regional trading is at Kendal, so choose Kendal Auction House, the principal market for used model 330s.\n2. **Rig market (B3).** No principal market exists. Steelyard nets $1,350,000 and Gravesend $1,340,000, so choose Steelyard, the most advantageous market after all costs.\n3. **Yard use (B4).** Housing is not permitted, and the warehouse site nets more than the yard. Choose A cleared site for a logistics warehouse, after demolition and grading.\n4. **Excavator value (second table, B2).** Start with the Kendal price and subtract only the cost of getting the excavator there: $210,000 - $6,000 = $204,000.\n5. **Held for sale (second table, B3, B4).** Also deduct the $16,000 commission, giving $188,000, below the $195,000 carrying amount. All 12 are carried at 12 × $188,000 = $2,256,000. The loss is $7,000 × 12 = $84,000.\n6. **Rig value (second table, B5).** Fair value is the Steelyard price less transport, not transaction costs: $1,450,000 - $40,000 = $1,410,000.\n7. **Yard value (second table, B6).** The warehouse price less demolition and grading is $3,150,000 - $260,000 = $2,890,000.\n8. **Shares and fund (third table, B2, B3).** Both have quoted prices for identical units, so each is Level 1.\n9. **Bonds and swap (third table, B4, B5).** The inputs, similar bonds and the SOFR curve, are observable, so each is Level 2.\n10. **Contingent consideration (third table, B6).** It rests on Tarragon's own forecast, so it is Level 3.",
+      "text": "1. **Excavator market (B2).** Most regional trading is at Kendal, so choose Kendal Auction House, the principal market for used model 330s.\n2. **Rig market (B3).** No principal market exists, so compare what is left after transaction and transport costs. Steelyard nets $1,450,000 - $60,000 - $40,000 = $1,350,000, and Gravesend $1,520,000 - $95,000 - $85,000 = $1,340,000, so choose Steelyard, the most advantageous market after all costs.\n3. **Yard use (B4).** Housing is not permitted. The warehouse site nets $2,890,000 (step 7), more than the $2,600,000 as a yard. Choose A cleared site for a logistics warehouse, after demolition and grading.\n4. **Excavator value (second table, B2).** Start with the Kendal price and subtract only the cost of getting the excavator there: $210,000 - $6,000 = $204,000.\n5. **Held for sale (second table, B3, B4).** These assets are carried at the lower of carrying amount and fair value less costs to sell. Fair value less the commission is $204,000 - $16,000 = $188,000, below the $195,000 carrying amount. All 12 are carried at 12 × $188,000 = $2,256,000. The loss is ($195,000 - $188,000) × 12 = $84,000.\n6. **Rig value (second table, B5).** Fair value is the Steelyard price less transport, not transaction costs: $1,450,000 - $40,000 = $1,410,000.\n7. **Yard value (second table, B6).** The warehouse price less demolition and grading is $3,150,000 - $260,000 = $2,890,000.\n8. **Shares and fund (third table, B2, B3).** Both have quoted prices for identical units, so each is Level 1.\n9. **Bonds and swap (third table, B4, B5).** The inputs, similar bonds and the SOFR curve, are observable, so each is Level 2.\n10. **Contingent consideration (third table, B6).** It rests on Tarragon's own forecast, so it is Level 3.",
       "followups": [
         "Why are transaction costs left out of fair value?",
         "Can a model-based value be Level 2?",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-FAR-00069.tbs-concept": 1,
-    "TBS-FAR-00069.tbs-steps": 1,
+    "TBS-FAR-00069.tbs-concept": 2,
+    "TBS-FAR-00069.tbs-steps": 2,
     "TBS-FAR-00069.tbs-exhibits": 1
   }
 }

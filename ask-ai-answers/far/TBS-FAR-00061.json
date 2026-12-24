@@ -15,11 +15,11 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-FAR-00061.tbs-steps.v1",
+      "id": "TBS-FAR-00061.tbs-steps.v2",
       "preset": "tbs-steps",
       "text": "1. **Gain (C2).** The income statement's $22,000 gain is in net income, but all the sale cash is investing. Subtract it: -22,000.\n2. **Discount amortization (C3).** The $4,000 raised interest expense without using cash, so add back 4,000.\n3. **Inventory (C4).** Inventory fell from $745,000 to $702,000, so add the 43,000 decrease.\n4. **Customer deposits (C5).** The liability rose from $15,000 to $27,000, which is cash collected before revenue. Add 12,000.\n5. **Dividends payable (C6).** Dividends go to owners, so this change belongs in financing. Enter 0 in the operating section.\n6. **Operating total (C7).** Each correction is the right amount less the draft's: gain -$44,000, discount $8,000, inventory $86,000, deposits $12,000 and dividends -$10,000. The total is $561,500 + $52,000 = $613,500.\n7. **Sale proceeds (second table, B2).** Selling equipment is an investing event, so the $64,000 of cash is Investing activities.\n8. **Note-financed machine (second table, B3).** No cash changed hands, so it is Disclosed as a noncash investing and financing activity.\n9. **Note principal (second table, B4).** Repaying money borrowed from the seller is Financing activities.\n10. **Land for stock (second table, B5).** No cash moved, so disclose it as a noncash investing and financing activity.\n11. **Interest paid (second table, B6).** U.S. GAAP puts interest paid in Operating activities, although the debt itself is financing.\n12. **Investing total (third table, B2).** Proceeds less the cash paid for forklifts and racking: $64,000 - $310,000 = -246,000.\n13. **Financing total (third table, B3).** Dividends paid are the $120,000 declared less the $10,000 rise in dividends payable, or $110,000. With the bank repayment, Kentmore principal and treasury stock, the outflows are $100,000 + $18,000 + $110,000 + $45,000 = $273,000, so enter -273,000.",
       "followups": [
-        "Why is a gain subtracted from net income?",
+        "What if the equipment had been sold at a loss?",
         "How would a premium on bonds affect operating cash flow?",
         "How can I check that the statement reconciles?"
       ],
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-FAR-00061.tbs-concept": 1,
-    "TBS-FAR-00061.tbs-steps": 1,
+    "TBS-FAR-00061.tbs-steps": 2,
     "TBS-FAR-00061.tbs-exhibits": 1
   }
 }

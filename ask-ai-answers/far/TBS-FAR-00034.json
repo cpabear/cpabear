@@ -3,9 +3,9 @@
   "hash": "acebef427756",
   "answers": [
     {
-      "id": "TBS-FAR-00034.tbs-concept.v1",
+      "id": "TBS-FAR-00034.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "An intangible asset or system cost is capitalized only if the rules allow it, and then amortized from when it benefits the company.\n\n- **Patents.** Amortize over the shorter of useful life and legal life. Fees for a successful defense are capitalized.\n- **Impairment.** A finite-lived asset is impaired only if undiscounted cash flows fall below its carrying amount. The loss is carrying amount minus fair value, and it is never reversed.\n- **Purchased software.** Capitalize the license and the costs of getting it ready. Expense training and data conversion.\n- **Hosting contracts.** Qualifying implementation costs are presented like prepaid fees. They are spread over the term plus reasonably certain renewals.\n\nFennimore's memo applies each rule. See [Finite-Lived Intangibles: Amortization](/far/assets/intangible-assets#finite-lived-intangibles-amortization).",
+      "text": "Only some of the costs of patents and software are capitalized. Those are amortized over the time they are expected to benefit the company, and most of the others are expensed as incurred.\n\n- **Patents.** Amortize over the shorter of useful life and legal life. Fees for a successful defense are capitalized.\n- **Impairment.** A finite-lived asset is impaired only if undiscounted cash flows fall below its carrying amount. The loss is carrying amount minus fair value, and it is never reversed.\n- **Purchased software.** Capitalize the license and the costs of getting it ready. Expense training and data conversion.\n- **Hosting contracts.** The costs of setting up and testing the hosted software are capitalized but presented like prepaid fees. They are spread over the term plus reasonably certain renewals.\n\nHere, test each passage of Fennimore's memo against its rule. See [Finite-Lived Intangibles: Amortization](/far/assets/intangible-assets#finite-lived-intangibles-amortization).",
       "followups": [
         "What if a patent defense fails?",
         "How does a service contract differ from a software license?",
@@ -15,13 +15,13 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-FAR-00034.tbs-steps.v1",
+      "id": "TBS-FAR-00034.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **\"We amortize it over its remaining legal life.\"** Replace this, because the Intangible Asset Register shows a shorter useful life. Amortize over those 10 years, not 15.\n2. **\"The $45,000 of legal fees\".** The defense succeeded, so add the fees to the patent and amortize them over the 9 useful years left.\n3. **\"Amortization of Patent A\".** Keep it. Cost less Year 1 amortization plus the fees is $360,000 - $36,000 + $45,000 = $369,000. Spread over 9 years, $369,000 ÷ 9 = $41,000.\n4. **\"Because its undiscounted future cash flows\".** Cash flows of $150,000 are below the $180,000 carrying amount, so the patent is impaired. Recognize $180,000 - $120,000 = $60,000 in income.\n5. **\"If the patent's fair value recovers\".** Delete it, because an impairment loss is never reversed.\n6. **\"We capitalized $294,000\".** Replace this. Capitalize as software only the license fee, installation and configuration, and testing: $210,000 + $48,000 + $12,000 = $270,000. Training and data conversion are expensed, and maintenance is prepaid.\n7. **\"Amortization began in October\".** Keep it, because the system was ready on October 1. Three months of a five-year life gives $270,000 ÷ 5 × 3/12 = $13,500.\n8. **\"We reported the $120,000\".** Present these service-contract costs with prepaid hosting fees, and amortize them in the hosting expense line. They are not intangible assets.\n9. **\"They are amortized over the three-year\".** Include the reasonably certain two-year renewal, giving five years from July 1. That is $120,000 ÷ 60 × 6 = $12,000.",
+      "text": "1. **\"We amortize it over its remaining legal life.\"** Replace this. The Intangible Asset Register shows a useful life of 10 years, which is shorter than the 15 years of legal life, so amortize over 10 years.\n2. **\"The $45,000 of legal fees\".** The defense succeeded, so add the fees to the patent and amortize them over the 9 useful years left.\n3. **\"Amortization of Patent A\".** Keep it. Cost less Year 1 amortization plus the fees is $360,000 - $36,000 + $45,000 = $369,000. Spread over 9 years, $369,000 ÷ 9 = $41,000.\n4. **\"Because its undiscounted future cash flows\".** Cash flows of $150,000 are below the $180,000 carrying amount, so the patent is impaired. The loss is the carrying amount less fair value, $180,000 - $120,000 = $60,000, and it reduces net income.\n5. **\"If the patent's fair value recovers\".** Delete it, because an impairment loss is never reversed.\n6. **\"We capitalized $294,000\".** Replace this. Capitalize as software only the license fee, installation and configuration, and testing: $210,000 + $48,000 + $12,000 = $270,000. Training and data conversion are expensed, and maintenance is prepaid.\n7. **\"Amortization began in October\".** Keep it, because the system was ready on October 1. Three months of a five-year life gives $270,000 ÷ 5 × 3/12 = $13,500.\n8. **\"We reported the $120,000\".** Present these service-contract costs with prepaid hosting fees, and amortize them in the hosting expense line. They are not intangible assets.\n9. **\"They are amortized over the three-year\".** Include the reasonably certain two-year renewal, giving five years from July 1. Year 2 has 6 of those 60 months, so amortization is $120,000 ÷ 60 × 6 = $12,000.",
       "followups": [
         "Why are training costs expensed?",
-        "How is the impairment loss measured?",
-        "Why does the CRM renewal count?"
+        "How is Patent B amortized after the impairment?",
+        "What if Fennimore were unlikely to renew the CRM agreement?"
       ],
       "model": "claude-code",
       "written": "2026-12-24"
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-FAR-00034.tbs-concept": 1,
-    "TBS-FAR-00034.tbs-steps": 1,
+    "TBS-FAR-00034.tbs-concept": 2,
+    "TBS-FAR-00034.tbs-steps": 2,
     "TBS-FAR-00034.tbs-exhibits": 1
   }
 }

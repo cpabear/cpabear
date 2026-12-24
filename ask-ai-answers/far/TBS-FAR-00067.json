@@ -3,12 +3,12 @@
   "hash": "2a8d89e32270",
   "answers": [
     {
-      "id": "TBS-FAR-00067.tbs-concept.v1",
+      "id": "TBS-FAR-00067.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A loss contingency is accrued only when a loss is probable and can be reasonably estimated. Gains wait until they are realized.\n\n- **Range.** When no amount in a range is better, accrue the minimum and disclose the possible excess.\n- **Lower likelihood.** A reasonably possible loss is disclosed, not accrued.\n- **No estimate.** A probable but inestimable loss is disclosed with that fact.\n- **Unasserted claims.** If assertion is not probable, nothing is recorded or disclosed.\n- **Guarantees.** A liability is normally recorded at inception, but common-control guarantees are excepted. Disclosure still applies.\n\nLoxley's draft note tests each of these rules. See [Loss Contingencies](/far/liabilities/contingencies-and-commitments#loss-contingencies).",
+      "text": "A loss contingency is accrued only when a loss is probable and can be reasonably estimated. Gains wait until they are realized.\n\n- **Range.** When no amount in a range is better, accrue the minimum and disclose the possible excess.\n- **Lower likelihood.** A reasonably possible loss is disclosed, not accrued.\n- **No estimate.** A probable loss that cannot be estimated is disclosed, with a statement that no estimate can be made.\n- **Unasserted claims.** If assertion is not probable, nothing is recorded or disclosed.\n- **Guarantees.** A liability is normally recorded at inception, but not for a guarantee between entities under common control. Disclosure still applies.\n\nLoxley's draft note tests each of these rules. See [Loss Contingencies](/far/liabilities/contingencies-and-commitments#loss-contingencies).",
       "followups": [
         "What do probable and reasonably possible mean?",
-        "When is a gain contingency recognized?",
+        "Can a probable gain be disclosed?",
         "What must a guarantor disclose?"
       ],
       "model": "claude-code",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "TBS-FAR-00067.tbs-concept": 1,
+    "TBS-FAR-00067.tbs-concept": 2,
     "TBS-FAR-00067.tbs-steps": 1,
     "TBS-FAR-00067.tbs-exhibits": 1
   }

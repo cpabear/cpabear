@@ -15,11 +15,11 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-FAR-00003.tbs-steps.v1",
+      "id": "TBS-FAR-00003.tbs-steps.v2",
       "preset": "tbs-steps",
       "text": "1. **Earthquake (B2, C2).** The Memo from Chief Financial Officer calls the loss unusual and infrequent. GAAP has no extraordinary items category, so report it in Income from continuing operations. Items there are shown before tax: -150,000.\n2. **Division results (B3, C3).** Leaving the marine market is a strategic shift, so these results are Discontinued operations. From Marine Products Division Results, keep the term loan interest, because the loan had to be repaid at the sale. Leave out head office costs, because they continue after the sale. The pretax result is $1,100,000 - $820,000 - $246,000 - $40,000 - $18,000 = -$24,000. Net of the 25% tax, it is -$24,000 × (1 - 25%) = -18,000.\n3. **Sale loss (B4, C4).** The loss on disposing of the division is also part of Discontinued operations. Report it net of tax: -$90,000 × (1 - 25%) = -67,500.\n4. **Rheinwerk payable (B5, C5).** The amount is owed in euros, a foreign currency, so remeasure it at year end. The loss belongs in Income from continuing operations. The euro rose, so Brennick owes €200,000 × ($1.12 - $1.08) = $8,000 more: -8,000.\n5. **Lakeshore receivable (B6, C6).** This receivable is in U.S. dollars, which is Brennick's functional currency. Canadian dollar rates cannot change what Brennick collects, so No gain or loss is recognized: 0.\n6. **Translation (B7, C7).** Translating the Mexican subsidiary's statements produces an adjustment in Other comprehensive income. No tax is recorded on it, so report the full loss: -22,000.",
       "followups": [
-        "Why is head office cost kept in continuing operations?",
+        "Why does the division's depreciation stop after August?",
         "What happens to the Rheinwerk payable when it is paid?",
         "Why is no tax recorded on the translation adjustment?"
       ],
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-FAR-00003.tbs-concept": 1,
-    "TBS-FAR-00003.tbs-steps": 1,
+    "TBS-FAR-00003.tbs-steps": 2,
     "TBS-FAR-00003.tbs-exhibits": 1
   }
 }

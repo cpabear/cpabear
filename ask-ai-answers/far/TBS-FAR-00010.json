@@ -15,9 +15,9 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-FAR-00010.tbs-steps.v1",
+      "id": "TBS-FAR-00010.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Weighted shares (B2).** The Capital Structure Summary shows a July 1 stock dividend. Restate the earlier shares by 1.10 and weight each change for its months outstanding: (1,200,000 × 1.10) + (100,000 × 1.10 × 9/12) - (40,000 × 3/12) = 1,392,500.\n2. **Basic EPS (B3).** The preferred is cumulative, so subtract its $160,000 dividend even though none was declared: ($2,945,000 - $160,000) ÷ 1,392,500 = 2.00.\n3. **Options (second table, B2, C2).** The $24 exercise price is below the $40 average price, so they are Included in diluted EPS. The exercise proceeds would buy back $2,880,000 ÷ $40 = 72,000 shares. The options therefore add 120,000 - 72,000 = 48,000.\n4. **Bonds (second table, B3, C3).** Converting saves after-tax interest of $252,000 × (1 - 25%) = $189,000 and adds 100,000 shares, which is $1.89 each. That is below EPS with the options, $2,785,000 ÷ 1,440,500 = $1.93. So the bonds are Included in diluted EPS, adding 100,000.\n5. **Preferred (second table, B4, C4).** Converting saves the $160,000 dividend and adds 40,000 shares, which is $4.00 each. That exceeds $1.93 and would raise EPS, so it is Excluded: antidilutive, adding 0.\n6. **Warrants (second table, B5, C5).** Their $45 exercise price is above the $40 average price, so exercise would not dilute. Choose Excluded: antidilutive, adding 0.\n7. **Diluted EPS (third table, B2).** Divide the income, with bond interest added back, by all the included shares: ($2,785,000 + $189,000) ÷ (1,392,500 + 48,000 + 100,000) = 1.93.",
+      "text": "1. **Weighted shares (B2).** The Capital Structure Summary shows a July 1 stock dividend. Restate the earlier shares by 1.10 and weight each change for its months outstanding: (1,200,000 × 1.10) + (100,000 × 1.10 × 9/12) - (40,000 × 3/12) = 1,392,500.\n2. **Basic EPS (B3).** The preferred is cumulative, so subtract its dividend for the year, 20,000 × $100 × 8% = $160,000, even though none was declared. That leaves $2,945,000 - $160,000 = $2,785,000 for common shareholders, and $2,785,000 ÷ 1,392,500 = 2.00.\n3. **Options (second table, B2, C2).** The $24 exercise price is below the $40 average price, so they are Included in diluted EPS. The exercise proceeds are 120,000 × $24 = $2,880,000, which would buy back $2,880,000 ÷ $40 = 72,000 shares. The options therefore add 120,000 - 72,000 = 48,000.\n4. **Bonds (second table, B3, C3).** Converting saves after-tax interest of $252,000 × (1 - 25%) = $189,000. It adds 25 shares for each $1,000 bond: $4,000,000 ÷ $1,000 × 25 = 100,000 shares. That is $1.89 each, below EPS with the options, $2,785,000 ÷ (1,392,500 + 48,000) = $1.93. So the bonds are Included in diluted EPS, adding 100,000.\n5. **Preferred (second table, B4, C4).** Converting saves the $160,000 dividend and adds 20,000 × 2 = 40,000 shares, which is $4.00 each. That exceeds $1.93 and would raise EPS, so it is Excluded: antidilutive, adding 0.\n6. **Warrants (second table, B5, C5).** Their $45 exercise price is above the $40 average price, so exercise would not dilute. Choose Excluded: antidilutive, adding 0.\n7. **Diluted EPS (third table, B2).** Divide the income, with bond interest added back, by all the included shares: ($2,785,000 + $189,000) ÷ (1,392,500 + 48,000 + 100,000) = 1.93.",
       "followups": [
         "What would diluted EPS be with the preferred included?",
         "Why use the average price rather than the year-end price?",
@@ -27,9 +27,9 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-FAR-00010.tbs-exhibits.v1",
+      "id": "TBS-FAR-00010.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Capital Structure Summary.** Use the dated share changes for the weighted average, noting the stock dividend. Then check each other security's terms. The notes on preferred dividends and bond interest matter for the numerators. The last sentence says the conversion rates are already adjusted.\n\n**Financial and Market Data.** Use net income and the tax rate for both EPS figures. Decide which market price applies to the options and warrants. You can skip the common stock cash dividends.",
+      "text": "**Capital Structure Summary.** Use the dated share changes for the weighted average, noting the stock dividend. Then check each other security's terms. The notes on preferred dividends and bond interest matter for the numerators. The last sentence says the conversion rates are already adjusted.\n\n**Financial and Market Data.** Net income is the starting point for both EPS figures. The tax rate is for the bond interest when you test the bonds for diluted EPS. Decide which market price applies to the options and warrants. You can skip the common stock cash dividends.",
       "followups": [
         "How does a stock dividend affect weighted average shares?",
         "How does the if-converted method work?",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-FAR-00010.tbs-concept": 1,
-    "TBS-FAR-00010.tbs-steps": 1,
-    "TBS-FAR-00010.tbs-exhibits": 1
+    "TBS-FAR-00010.tbs-steps": 2,
+    "TBS-FAR-00010.tbs-exhibits": 2
   }
 }

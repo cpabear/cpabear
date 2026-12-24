@@ -3,11 +3,11 @@
   "hash": "4223b754a9f9",
   "answers": [
     {
-      "id": "TBS-FAR-00001.tbs-concept.v1",
+      "id": "TBS-FAR-00001.tbs-concept.v2",
       "preset": "tbs-concept",
       "text": "The indirect method starts with net income and removes whatever keeps it from equaling operating cash flow.\n\n- **Noncash items.** Add back expenses that used no cash, such as depreciation. Subtract income that brought in none.\n- **Gains and losses.** Remove them, because the whole sale proceeds are an investing cash flow.\n- **Operating accounts.** Subtract increases in operating assets and add decreases. Do the reverse for operating liabilities.\n- **Not operating.** Changes in balances tied to investing or financing are left out.\n\nCobalt Ridge's email tells you which parts of net income and of the balance changes are not operating cash. Interest and income taxes paid are also disclosed separately.\n\nSee [The Indirect Method](/far/financial-statement-presentation/statement-of-cash-flows#the-indirect-method).",
       "followups": [
-        "Why is a gain on a sale subtracted?",
+        "How are dividends from an equity method investee classified?",
         "How does the direct method differ from the indirect method?",
         "Which noncash activities must be disclosed?"
       ],
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "TBS-FAR-00001.tbs-concept": 1,
+    "TBS-FAR-00001.tbs-concept": 2,
     "TBS-FAR-00001.tbs-steps": 1,
     "TBS-FAR-00001.tbs-exhibits": 1
   }

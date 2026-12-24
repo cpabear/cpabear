@@ -15,9 +15,9 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-FAR-00056.tbs-steps.v1",
+      "id": "TBS-FAR-00056.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Remainder.** Salaries of $144,000 and 8% interest of $40,000 total $184,000. That exceeds income by $34,000, which the partners share 50%, 30%, and 20% as a loss.\n2. **Income shares (B2, C2, D2).** Halloway gets $60,000 + $19,200 - $17,000 = $62,200. Ibarra gets $48,000 + $12,800 - $10,200 = $50,600. Quist gets $36,000 + $8,000 - $6,800 = $37,200. The loan earns no interest allowance.\n3. **Year-end capital (B3, C3, D3).** Each partner's ending capital is the January 1 balance plus that partner's income share, less drawings: $240,000 + $62,200 - $50,000 = $252,200, $160,000 + $50,600 - $40,000 = $170,600, and $100,000 + $37,200 - $30,000 = $107,200.\n4. **Retirement (entry 1).** Quist receives $16,000 more than the capital balance. Halloway and Ibarra bear it 5/8 and 3/8.\n\n```journal\nDr. Quist, capital[e] 107,200\nDr. Halloway, capital[e] 10,000\nDr. Ibarra, capital[e] 6,000\nCr. Cash[a] 123,200\n```\n\n5. **Admission (entry 2).** Capital after the retirement is $406,800, or $556,800 with Serrano's cash. A 25% share is $139,200. The $10,800 excess goes to the old partners in their 50:30 ratio.\n\n```journal\nDr. Cash[a] 150,000\nCr. Serrano, capital[e] 139,200\nCr. Halloway, capital[e] 6,750\nCr. Ibarra, capital[e] 4,050\n```\n\n6. **Halloway's balance (second table, B2).** Take out the retirement bonus and add the admission bonus: $252,200 - $10,000 + $6,750 = $248,950.",
+      "text": "1. **Remainder.** Salaries of $144,000 and 8% interest of $40,000 total $184,000. That exceeds income by $34,000, which the partners share 50%, 30%, and 20% as a loss.\n2. **Income shares (B2, C2, D2).** Halloway gets $60,000 + $19,200 - $17,000 = $62,200. Ibarra gets $48,000 + $12,800 - $10,200 = $50,600. Quist gets $36,000 + $8,000 - $6,800 = $37,200. The loan earns no interest allowance.\n3. **Year-end capital (B3, C3, D3).** Each partner's ending capital is the January 1 balance plus that partner's income share, less drawings: $240,000 + $62,200 - $50,000 = $252,200, $160,000 + $50,600 - $40,000 = $170,600, and $100,000 + $37,200 - $30,000 = $107,200.\n4. **Retirement (entry 1).** Quist receives $16,000 more than the capital balance. Halloway and Ibarra bear it in their 50:30 remainder ratio, which is 5/8 and 3/8.\n\n```journal\nDr. Quist, capital[e] 107,200\nDr. Halloway, capital[e] 10,000\nDr. Ibarra, capital[e] 6,000\nCr. Cash[a] 123,200\n```\n\n5. **Admission (entry 2).** Capital after the retirement is ($252,200 - $10,000) + ($170,600 - $6,000) = $406,800, or $556,800 with Serrano's cash. A 25% share is $139,200. The $10,800 excess goes to the old partners in their 50:30 ratio.\n\n```journal\nDr. Cash[a] 150,000\nCr. Serrano, capital[e] 139,200\nCr. Halloway, capital[e] 6,750\nCr. Ibarra, capital[e] 4,050\n```\n\n6. **Halloway's balance (second table, B2).** Take out the retirement bonus and add the admission bonus: $252,200 - $10,000 + $6,750 = $248,950.",
       "followups": [
         "Why does the new ratio not apply to Serrano's bonus?",
         "What if Quist were paid less than capital?",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-FAR-00056.tbs-concept": 1,
-    "TBS-FAR-00056.tbs-steps": 1,
+    "TBS-FAR-00056.tbs-steps": 2,
     "TBS-FAR-00056.tbs-exhibits": 1
   }
 }

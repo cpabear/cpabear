@@ -3,23 +3,23 @@
   "hash": "484c44721616",
   "answers": [
     {
-      "id": "TBS-FAR-00065.tbs-concept.v1",
+      "id": "TBS-FAR-00065.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A liability is accrued for what the employer already owes because of past services or events, not for future ones.\n\n- **Vacation and sick pay.** Days that vest and carry over must be accrued. Sick days that accumulate but do not vest may be left unaccrued.\n- **One-time termination benefits.** Recognize them at once if no service beyond the minimum retention period is required. Otherwise spread them over the service.\n- **Contract exit costs.** A termination penalty is recorded on termination. Costs of a contract still in use wait until use stops.\n- **Self-insurance.** Accrue claims for injuries already suffered, filed or not.\n\nMabry's plant closure raises several of these timing questions. See [Exit or Disposal Activities (ASC 420)](/far/liabilities/current-liabilities-and-contingencies#exit-or-disposal-activities-asc-420).",
+      "text": "A liability is accrued for what the employer already owes because of past services or events, not for future ones.\n\n- **Vacation and sick pay.** Accrue earned days that vest, meaning they are paid even if the employee leaves, or that carry over. The exception is sick days that carry over but do not vest, which may be left unaccrued.\n- **One-time termination benefits.** Recognize them at once if no service beyond the minimum retention period is required. Otherwise spread them over the service.\n- **Contract exit costs.** A termination penalty is recorded on termination. Costs of a contract still in use wait until use stops.\n- **Self-insurance.** Accrue claims for injuries already suffered, filed or not.\n\nMabry's plant closure raises several of these timing questions. See [Exit or Disposal Activities (ASC 420)](/far/liabilities/current-liabilities-and-contingencies#exit-or-disposal-activities-asc-420).",
       "followups": [
-        "What does it mean for sick pay to vest?",
-        "When is a one-time termination benefit recognized?",
+        "When is paid sabbatical leave accrued?",
+        "How is severance under an ongoing plan treated?",
         "Why can't a self-insurer accrue future injuries?"
       ],
       "model": "claude-code",
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-FAR-00065.tbs-steps.v1",
+      "id": "TBS-FAR-00065.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Vacation (B2).** The days vest, and year-end rates apply, so accrue 1,460 × $200 = $292,000.\n2. **Sick pay (B3).** Only production days vest, so accrue 620 × $180 = $111,600. Mabry's policy skips the nonvesting office days.\n3. **Bonus (B4).** The bonus B is 6% of net income after bonus and 25% tax: B = 4.5% × ($2,090,000 - B). Solving gives $90,000.\n4. **Termination benefits (B5 and entry 1).** Office staff owe no more service, so record all $96,000. Production staff earn $420,000 over seven months, and two have passed: $420,000 × 2 ÷ 7 = $120,000. The total is $216,000. Reverse the excess $300,000:\n\n```journal\nDr. Accrued termination benefits[l] 300,000\nCr. Restructuring expense[x] 300,000\n```\n\n5. **Workers' compensation (B6).** Accrue filed and unfiled claims from Year 2 injuries: $64,000 + $28,000 = $92,000.\n6. **Kiln contract (entry 2).** Written notice ended it on December 20, so the penalty is owed. Debit Restructuring expense and credit Accrued contract termination costs for $30,000.\n7. **Security contract (entry 3).** Mabry keeps using the service until May 31, Year 3, so the answer is No entry required.",
+      "text": "1. **Vacation (B2).** The days vest, and year-end rates apply, so accrue 1,460 × $200 = $292,000.\n2. **Sick pay (B3).** Only production employees are paid for unused days when they leave, so only their days vest: 620 × $180 = $111,600. Mabry's policy skips the nonvesting office days.\n3. **Bonus (B4).** Tax takes 25% of income after the bonus B, so net income is 75% × ($2,090,000 - B). The bonus is 6% of that: B = 0.045 × ($2,090,000 - B). So 1.045B = $94,050, and B = $90,000.\n4. **Termination benefits (B5 and entry 1).** Office staff owe no more service, so record all $96,000. Production staff earn $420,000 over seven months, and two have passed: $420,000 × 2 ÷ 7 = $120,000. The total is $216,000. The books show $516,000, so reverse the excess, $516,000 - $216,000 = $300,000:\n\n```journal\nDr. Accrued termination benefits[l] 300,000\nCr. Restructuring expense[x] 300,000\n```\n\n5. **Workers' compensation (B6).** Accrue filed and unfiled claims from Year 2 injuries: $64,000 + $28,000 = $92,000.\n6. **Kiln contract (entry 2).** Written notice ended it on December 20, so the penalty is owed. Debit Restructuring expense and credit Accrued contract termination costs for $30,000.\n7. **Security contract (entry 3).** Mabry keeps using the service until May 31, Year 3, so the answer is No entry required.",
       "followups": [
-        "How do you solve a bonus based on net income?",
+        "What if the bonus were based on income before taxes?",
         "When would the security contract create a liability?",
         "Are relocation costs accrued before the move?"
       ],
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-FAR-00065.tbs-concept": 1,
-    "TBS-FAR-00065.tbs-steps": 1,
+    "TBS-FAR-00065.tbs-concept": 2,
+    "TBS-FAR-00065.tbs-steps": 2,
     "TBS-FAR-00065.tbs-exhibits": 1
   }
 }

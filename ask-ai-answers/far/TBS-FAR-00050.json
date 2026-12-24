@@ -15,9 +15,9 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-FAR-00050.tbs-steps.v1",
+      "id": "TBS-FAR-00050.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Evaluation date (B2).** Quarry Hill is not an SEC filer. The Reporting Calendar shows full approval and compliance on March 12, Year 3.\n2. **Patent suit (second table, B2).** The Events After Year-End log shows Quarry Hill is the plaintiff. A gain is not recorded before it is realized, so only disclose it.\n3. **Benton and the injury suit (B3, B5).** Benton was already weakening in Year 2, and the injury happened in Year 2. Both are recognized: adjust the Year 2 statements.\n4. **Fire and dividend (B4, B6).** Both are new Year 3 conditions, so disclose them without adjusting.\n5. **Lorimer (B7).** It was signed after March 12, so it is neither adjusted nor disclosed.\n6. **Injury liability (third table, B2).** The claim existed at year-end, so the February settlement is the best evidence of the amount owed then: $250,000.\n7. **Dividends payable (third table, B3).** Only the dividend declared on December 8 was still unpaid at year-end, according to the Dividend Record. It is 120,000 shares × $0.50 = $60,000.\n8. **Income effect (third table, B4).** Benton's allowance should be 70% of $180,000, or $126,000. With $30,000 provided, add $96,000 of expense. The injury accrual rises $250,000 - $175,000 = $75,000. Together, $96,000 + $75,000 = $171,000 lowers income, so enter -171,000.",
+      "text": "1. **Evaluation date (B2).** Quarry Hill is not an SEC filer, so it looks through the date its statements are available to be issued. That is when they are complete under GAAP and have every approval. The Reporting Calendar shows both on March 12, Year 3.\n2. **Patent suit (second table, B2).** The Events After Year-End log shows Quarry Hill is the plaintiff. A gain is not recorded before it is realized, so only disclose it.\n3. **Benton and the injury suit (B3, B5).** Benton was already weakening in Year 2, and the injury happened in Year 2. Both are recognized: adjust the Year 2 statements.\n4. **Fire and dividend (B4, B6).** Both are new Year 3 conditions, so disclose them without adjusting.\n5. **Lorimer (B7).** It was signed after March 12, so it is neither adjusted nor disclosed.\n6. **Injury liability (third table, B2).** The claim existed at year-end, so the February settlement is the best evidence of the amount owed then: $250,000.\n7. **Dividends payable (third table, B3).** Only the dividend declared on December 8 was still unpaid at year-end, according to the Dividend Record. It is 120,000 shares × $0.50 = $60,000.\n8. **Income effect (third table, B4).** Benton's allowance should be 70% of $180,000, or $126,000. With $30,000 provided, add $96,000 of expense. The injury accrual rises $250,000 - $175,000 = $75,000. Together, $96,000 + $75,000 = $171,000 lowers income, so enter -171,000.",
       "followups": [
         "Why doesn't the settlement gain count in Year 2?",
         "When does a declared dividend become a liability?",
@@ -27,13 +27,13 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-FAR-00050.tbs-exhibits.v1",
+      "id": "TBS-FAR-00050.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
       "text": "**Reporting Calendar.** It is for the evaluation date. Compare what had happened at each date: the draft, the approval, and delivery. Note whether any other approval was needed. Remember Quarry Hill is not an SEC filer.\n\n**Events After Year-End.** Each event is a row in the second table. For each, ask when the underlying condition arose, whether it is a gain or a loss, and whether it falls inside the evaluation period. The amounts feed the third table, along with the existing allowance and accrual noted in the log.\n\n**Dividend Record.** It is for dividends payable. Check which declarations were unpaid at December 31, Year 2, using each payment date. Use the per-share amount and shares.",
       "followups": [
         "What is an SEC filer's evaluation period?",
         "How is a settled lawsuit after year-end handled?",
-        "When do dividends become a liability?"
+        "How is a dividend declared after year-end reported?"
       ],
       "model": "claude-code",
       "written": "2026-12-24"
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-FAR-00050.tbs-concept": 1,
-    "TBS-FAR-00050.tbs-steps": 1,
-    "TBS-FAR-00050.tbs-exhibits": 1
+    "TBS-FAR-00050.tbs-steps": 2,
+    "TBS-FAR-00050.tbs-exhibits": 2
   }
 }

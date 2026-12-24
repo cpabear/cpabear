@@ -3,21 +3,21 @@
   "hash": "ef5bffcc5b20",
   "answers": [
     {
-      "id": "TBS-FAR-00058.tbs-concept.v1",
+      "id": "TBS-FAR-00058.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "The transaction price reflects the time value of money and the fair value of what is exchanged, not just the stated amounts.\n\n- **Financing component.** If timing gives the customer or the seller significant financing, adjust the price and record interest. A year or less may be ignored if the seller elects the practical expedient.\n- **Noncash consideration.** Measure it at fair value when the contract begins.\n- **Payments to customers.** They reduce revenue, unless they buy a distinct good or service. Then only the excess over its fair value reduces revenue.\n\nFor Ravensworth, decide first who is financing whom in each contract. See [Significant Financing Component](/far/special-topics-and-transactions/revenue-recognition#significant-financing-component).",
+      "text": "The transaction price reflects the time value of money and the fair value of what is exchanged, not just the stated amounts.\n\n- **Financing component.** If timing gives the customer or the seller significant financing, adjust the price and record interest. If a year or less separates the transfer from the payment, the seller may elect a practical expedient and make no adjustment.\n- **Noncash consideration.** Measure it at fair value when the contract begins.\n- **Payments to customers.** They reduce revenue, unless they buy a distinct good or service. Then only the excess over its fair value reduces revenue.\n\nFor Ravensworth, decide first who is financing whom in each contract. See [Significant Financing Component](/far/special-topics-and-transactions/revenue-recognition#significant-financing-component).",
       "followups": [
         "Which interest rate discounts a financing component?",
-        "What is the one-year practical expedient?",
+        "What happens when a customer pays years before delivery?",
         "How are slotting fees reported?"
       ],
       "model": "claude-code",
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-FAR-00058.tbs-steps.v1",
+      "id": "TBS-FAR-00058.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Quinlan terms (B2, B3).** Quinlan pays two years after delivery, so choose Adjust the price: Ravensworth is financing the customer and recognizes interest income. Discount at Quinlan's 8% rate: $583,200 × 0.857339 = $500,000.\n2. **Quinlan interest (B4).** Interest income for Year 1 is the $500,000 receivable times the 8% rate: $500,000 × 8% = $40,000.\n3. **Bellweather terms (B5, B6).** The advance funds construction, so the customer is financing Ravensworth, which records interest expense. At Ravensworth's 6% rate, the liability is $250,000 × 1.06 = $265,000.\n4. **Bellweather delivery (B7).** At delivery, all of the contract liability becomes revenue. It has grown for two years: $250,000 × 1.1236 = $280,900.\n5. **Tamsin (B8, B9).** Payment comes ten months after delivery and the expedient is elected. Choose No adjustment: the transfer and the payment are one year or less apart. Revenue is $180,000.\n6. **Kesterson (second table, B2).** Value the shares at April 1: 8,000 × $24.00 = $192,000. Nine months of service fell in Year 1: $192,000 × 9/12 = $144,000.\n7. **Harlan revenue (B3).** The $45,000 slotting fee buys nothing distinct. Advertising is distinct, but the $30,000 paid exceeds its $18,000 fair value by $12,000. Revenue is $900,000 - $45,000 - $12,000 = $843,000.\n8. **Harlan expense (B4).** Ravensworth records as expense only what the advertising is worth, which is its fair value of $18,000.",
+      "text": "1. **Quinlan terms (B2, B3).** Quinlan pays two years after delivery, so choose Adjust the price: Ravensworth is financing the customer and recognizes interest income. Discount at Quinlan's 8% rate: $583,200 × 0.857339 = $500,000.\n2. **Quinlan interest (B4).** Interest income for Year 1 is the $500,000 receivable times the 8% rate: $500,000 × 8% = $40,000.\n3. **Bellweather terms (B5, B6).** The advance funds construction, so the customer is financing Ravensworth, which records interest expense. At Ravensworth's 6% rate, the liability is $250,000 × 1.06 = $265,000.\n4. **Bellweather delivery (B7).** At delivery, all of the contract liability becomes revenue. It has grown for two years: $250,000 × 1.1236 = $280,900.\n5. **Tamsin (B8, B9).** Payment comes ten months after delivery and the expedient is elected. Choose No adjustment: the transfer and the payment are one year or less apart. Revenue is $180,000.\n6. **Kesterson (second table, B2).** Value the shares at April 1: 8,000 × $24.00 = $192,000. Nine months of service fell in Year 1: $192,000 × 9/12 = $144,000.\n7. **Harlan revenue (second table, B3).** The $45,000 slotting fee buys nothing distinct. Advertising is distinct, but the $30,000 paid exceeds its $18,000 fair value by $12,000. Revenue is $900,000 - $45,000 - $12,000 = $843,000.\n8. **Harlan expense (second table, B4).** Ravensworth records as expense only what the advertising is worth, which is its fair value of $18,000.",
       "followups": [
         "Why is the later share price ignored?",
         "Why do Quinlan and Bellweather use different rates?",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-FAR-00058.tbs-concept": 1,
-    "TBS-FAR-00058.tbs-steps": 1,
+    "TBS-FAR-00058.tbs-concept": 2,
+    "TBS-FAR-00058.tbs-steps": 2,
     "TBS-FAR-00058.tbs-exhibits": 1
   }
 }

@@ -15,9 +15,9 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-FAR-00038.tbs-steps.v1",
+      "id": "TBS-FAR-00038.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Bond repurchase (B2 in both tables).** Buying bonds back extinguishes them. The issue carries $1,000,000 + $25,000 - $10,000 = $1,015,000, and 40% is $406,000. Paying $388,000 gives an $18,000 gain.\n2. **Calder loan (B3 in both tables).** Ashcombe is not in difficulty. New cash flows with the fee are worth $1,960,145 at the old 8% rate, only 2.0% below $2,000,000, so this is a modification. The $40,000 fee reduces the carrying amount to $1,960,000.\n3. **Ellery loan (B4 in both tables).** At 9%, the new flows are worth $1,335,617, 11.0% below $1,500,000, so it is an extinguishment. The new note, at the market rate, is worth $1,500,000. The $30,000 fee makes a $30,000 loss, entered as -30,000.\n4. **Trust (B5 in the first table).** Ashcombe is still the primary obligor, so the debt stays unchanged.\n5. **Thistledown (B6 in the first table).** Default and concessions make this a troubled debt restructuring.\n6. **Gain (B5 in the second table).** Principal plus interest is $1,296,000, less the equipment's $250,000 fair value, or $1,046,000. New payments total $800,000 + 3 × $24,000 = $872,000, so the gain is $174,000.\n7. **New carrying amount (B6 in the second table).** Carry the note at the $872,000 of future payments, and record no further interest expense.",
+      "text": "1. **Bond repurchase (B2 in both tables).** Buying bonds back extinguishes them. The issue carries $1,000,000 + $25,000 - $10,000 = $1,015,000, and 40% is $406,000. Paying $388,000 gives an $18,000 gain.\n2. **Calder loan (B3 in both tables).** Ashcombe is not in difficulty, so use the 10% test. At the old 8% rate, the new payments and the fee are worth $140,000 × 3.992710 + $2,000,000 × 0.680583 + $40,000 = $1,960,145. That is only 2.0% below $2,000,000, so this is a modification. The $40,000 fee reduces the carrying amount to $1,960,000.\n3. **Ellery loan (B4 in both tables).** At the old 9% rate, the new payments and the fee are worth $75,000 × 3.239720 + $1,500,000 × 0.708425 + $30,000 = $1,335,617. That is 11.0% below $1,500,000, so it is an extinguishment. The new note, at the market rate, is worth $1,500,000. The $30,000 fee makes a $30,000 loss, entered as -30,000.\n4. **Trust (B5 in the first table).** Ashcombe is still the primary obligor, so the debt stays unchanged.\n5. **Thistledown (B6 in the first table).** Default and concessions make this a troubled debt restructuring.\n6. **Gain (B5 in the second table).** Principal plus interest is $1,296,000, less the equipment's $250,000 fair value, or $1,046,000. The new payments, not discounted, total $800,000 + 3 × $24,000 = $872,000. That is less than the debt still carried, so the $174,000 difference is a gain.\n7. **New carrying amount (B6 in the second table).** Carry the note at the $872,000 of future payments, and record no further interest expense.",
       "followups": [
         "Why is the equipment loss recorded separately?",
         "Why isn't Thistledown's note discounted at 10%?",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-FAR-00038.tbs-concept": 1,
-    "TBS-FAR-00038.tbs-steps": 1,
+    "TBS-FAR-00038.tbs-steps": 2,
     "TBS-FAR-00038.tbs-exhibits": 1
   }
 }

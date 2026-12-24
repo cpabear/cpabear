@@ -3,25 +3,25 @@
   "hash": "a5985a4ca23c",
   "answers": [
     {
-      "id": "TBS-FAR-00057.tbs-concept.v1",
+      "id": "TBS-FAR-00057.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Revenue follows what the customer gets and when, so licenses, warranties, and contract changes each have their own test.\n\n- **Licenses.** Functional intellectual property, like standalone software, is recognized at a point in time. Symbolic property, like a brand, is recognized over time.\n- **Royalties.** A sales-based royalty on a license waits for the licensee's sales and satisfaction of the obligation.\n- **Warranties.** An assurance warranty accrues a cost. A service warranty is a separate performance obligation.\n- **Modifications.** Added distinct services at standalone price form a separate contract. Otherwise, whether the remaining goods are distinct decides prospective or catch-up treatment.\n\nCorbett's contracts each need one of these tests. See [Licenses of Intellectual Property](/far/special-topics-and-transactions/revenue-recognition#licenses-of-intellectual-property).",
+      "text": "Revenue follows what the customer gets and when, so licenses, warranties, and contract changes each have their own test.\n\n- **Licenses.** Functional intellectual property, like standalone software, is recognized at a point in time. Symbolic property, like a brand, is recognized over time.\n- **Royalties.** A sales-based royalty on a license waits for the licensee's sales and satisfaction of the obligation.\n- **Warranties.** An assurance warranty promises only that the product works as agreed, so its expected cost is accrued at the sale. A service warranty gives something more, so it is a separate performance obligation.\n- **Modifications.** Added distinct services at standalone price form a separate contract. Otherwise, the change is applied prospectively if the remaining services are distinct from those already provided, and with a cumulative catch-up if they are not.\n\nCorbett's contracts each need one of these tests. See [Licenses of Intellectual Property](/far/special-topics-and-transactions/revenue-recognition#licenses-of-intellectual-property).",
       "followups": [
         "What makes intellectual property functional?",
-        "How is a service warranty told from an assurance warranty?",
-        "When is a modification a separate contract?"
+        "Which signs point to a service-type warranty?",
+        "How is a cumulative catch-up adjustment computed?"
       ],
       "model": "claude-code",
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-FAR-00057.tbs-steps.v1",
+      "id": "TBS-FAR-00057.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **FieldSense (B2, B3).** From the License Agreements, the software works alone and gets no updates. Recognize At a point in time, when the customer can first use and benefit from the license: $360,000 in Year 2.\n2. **GreenRow timing (B4, B5).** The brand depends on Corbett's ongoing support, so the fixed fee is Over time, evenly over the license period. The royalty follows As the licensee's sales occur.\n3. **GreenRow revenue (B6).** Take a fifth of the fee, $50,000, plus 3% × $1,400,000 = $42,000. The total is $92,000, including fourth-quarter sales reported later.\n4. **Warranties (second table, B2, B3).** The standard warranty only assures quality, so choose Assurance-type: accrue the expected cost of repairs when the controllers are sold. ProCare is sold separately and covers any damage, so it is Service-type, recognized over the coverage period.\n5. **Warranty amounts (B4, B5).** The liability is 600 × $40 = $24,000 less $3,100 paid, or $20,900. ProCare's 200 × $450 = $90,000 is earned over 36 months, three in Year 2: $7,500.\n6. **Weller (third table, B2, C2).** The added orchard is distinct and priced at standalone selling price, so it is As a separate contract. Revenue is $180,000 + $54,000 = $234,000.\n7. **Ashby (B3, C3).** The added months are distinct but discounted, so end the old contract and start a new one, prospectively. The remaining $264,000 over 30 months is $8,800, giving $60,000 + $52,800 = $112,800.\n8. **Delacroix (B4, C4).** The pump station is not distinct, so use a cumulative catch-up on the existing contract. Progress is $544,000 ÷ $680,000 = 80%, so cumulative revenue is $720,000. Year 1 took $320,000, leaving $400,000.",
+      "text": "1. **FieldSense (B2, B3).** From the License Agreements, the software works alone and gets no updates. Recognize At a point in time, when the customer can first use and benefit from the license: $360,000 in Year 2.\n2. **GreenRow timing (B4, B5).** The brand depends on Corbett's ongoing support, so the fixed fee is Over time, evenly over the license period. The royalty follows As the licensee's sales occur.\n3. **GreenRow revenue (B6).** Take a fifth of the fee, $50,000, plus 3% × $1,400,000 = $42,000. The total is $92,000, including fourth-quarter sales reported later.\n4. **Warranties (second table, B2, B3).** The standard warranty only assures quality, so choose Assurance-type: accrue the expected cost of repairs when the controllers are sold. ProCare is sold separately and covers any damage, so it is Service-type, recognized over the coverage period.\n5. **Warranty amounts (second table, B4, B5).** The liability is 600 × $40 = $24,000 less $3,100 paid, or $20,900. ProCare's 200 × $450 = $90,000 is earned over 36 months, three in Year 2: $7,500.\n6. **Weller (third table, B2, C2).** The added orchard is distinct and priced at standalone selling price, so it is As a separate contract. Revenue is 12 × $15,000 + 6 × $9,000 = $234,000.\n7. **Ashby (third table, B3, C3).** The added months are distinct but discounted, so end the old contract and start a new one, prospectively. The price left is 18 × $10,000 + 12 × $7,000 = $264,000, or $8,800 a month for 30 months. Year 2 revenue is 6 × $10,000 + 6 × $8,800 = $112,800.\n8. **Delacroix (third table, B4, C4).** The pump station is not distinct, so use a cumulative catch-up on the existing contract. Progress is $544,000 ÷ $680,000 = 80%, so cumulative revenue is 80% × $900,000 = $720,000. Year 1 recognized 40% × $800,000 = $320,000, leaving $400,000.",
       "followups": [
         "Why is Ashby's extension not a separate contract?",
-        "When would the royalty be recognized after Year 2?",
-        "How is Delacroix's Year 1 revenue computed?"
+        "Why is the fourth-quarter royalty counted in Year 2?",
+        "Why does Delacroix's change need a catch-up?"
       ],
       "model": "claude-code",
       "written": "2026-12-24"
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-FAR-00057.tbs-concept": 1,
-    "TBS-FAR-00057.tbs-steps": 1,
+    "TBS-FAR-00057.tbs-concept": 2,
+    "TBS-FAR-00057.tbs-steps": 2,
     "TBS-FAR-00057.tbs-exhibits": 1
   }
 }
