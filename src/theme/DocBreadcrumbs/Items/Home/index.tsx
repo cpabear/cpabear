@@ -7,6 +7,7 @@ import {
   useSidebarBreadcrumbs,
 } from "@docusaurus/plugin-content-docs/client";
 import { LibraryBig } from "lucide-react";
+import { withCodes } from "@site/src/components/SectionCode";
 import styles from "./styles.module.css";
 
 // Swizzled (ejected) home breadcrumb. It shows lucide's library-big icon (a
@@ -61,7 +62,7 @@ export default function HomeBreadcrumbItem(): React.JSX.Element {
       {section && (
         <li className="breadcrumbs__item">
           <Link className="breadcrumbs__link" href={section.href}>
-            {section.label}
+            {withCodes(section.label)}
           </Link>
         </li>
       )}

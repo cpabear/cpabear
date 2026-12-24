@@ -39,24 +39,29 @@
   line-height: 1.6;
 }
 
-/* All six in one row where there is room, the core sections and then the
-   disciplines. */
+/* The core sections, and the disciplines on a shelf under them, each beside
+   its label. */
 .shelves {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 2.5rem 3.5rem;
+  gap: 3.5rem;
   margin-top: 3rem;
 }
 
+.shelf {
+  display: grid;
+  grid-template-columns: 15rem minmax(0, 44rem);
+  column-gap: 3rem;
+}
+
 .label {
-  margin: 0 0 1.25rem;
+  margin: 0;
   font-size: inherit;
   letter-spacing: inherit;
   line-height: inherit;
 }
 
 .label span {
-  margin-left: 0.35rem;
+  display: block;
   color: var(--shelf-quiet);
   font-weight: 400;
 }
@@ -64,7 +69,7 @@
 .books {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1.5rem 1.25rem;
+  gap: 2.5rem;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -205,7 +210,7 @@
 .outlined {
   left: 0.8em;
   width: calc(100% - 0.8em);
-  opacity: 0.13;
+  opacity: 0.07;
 }
 
 .outlined * {
@@ -219,14 +224,10 @@
   position: relative;
 }
 
-/* Archivo Expanded, loaded by index.tsx. */
 .code {
   margin-left: -0.03em;
-  font-family: Archivo, var(--ifm-font-family-base);
   font-size: 1.74em;
-  font-stretch: 125%;
   font-weight: 600;
-  line-height: 1;
 }
 
 /* Short of the cover's right edge, so a name takes two lines. */
@@ -288,24 +289,28 @@
   outline-offset: 6px;
 }
 
-@media (max-width: 1160px) {
-  .shelves {
-    grid-template-columns: minmax(0, 1fr);
-    max-width: 44rem;
-  }
-
-  .books {
-    gap: 2rem;
-  }
-}
-
 @media (max-width: 996px) {
   .page {
     padding: 2rem 1rem 0;
   }
 
   .shelves {
+    gap: 2.5rem;
     margin-top: 2rem;
+  }
+
+  .shelf {
+    grid-template-columns: minmax(0, 44rem);
+    row-gap: 1.25rem;
+  }
+
+  .label span {
+    display: inline;
+    margin-left: 0.35rem;
+  }
+
+  .books {
+    gap: 2rem;
   }
 }
 

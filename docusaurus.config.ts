@@ -14,6 +14,7 @@ import remarkMultipleChoice from "./plugins/remark-multiple-choice";
 import remarkQuestionIds from "./plugins/remark-question-ids";
 import remarkPracticeAnswers from "./plugins/remark-practice-answers";
 import remarkPracticeSet from "./plugins/remark-practice-set";
+import rehypeSectionCodes from "./plugins/rehype-section-codes";
 import { getBookVersion, hasFullGitHistory } from "./plugins/book-version";
 
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
@@ -48,7 +49,7 @@ const practiceSets: PluginConfig = [
       remarkQuestionIds,
       remarkPracticeSet,
     ],
-    rehypePlugins: [rehypeKatex],
+    rehypePlugins: [rehypeKatex, rehypeSectionCodes],
   },
 ];
 
@@ -118,14 +119,18 @@ const config: Config = {
           // their component reads, and checks them; remarkQuestionIds turns
           // the ID comments on open-ended questions and exercises into anchors;
           // remarkPracticeAnswers moves each open-ended question's answer
-          // under it, as a <PracticeQuestion>
+          // under it, as a <PracticeQuestion>. rehypeSectionCodes sets the
+          // sections' codes (FAR, AUD, ...) in their own typeface.
           remarkPlugins: [
             remarkMath,
             remarkMultipleChoice,
             remarkQuestionIds,
             remarkPracticeAnswers,
           ],
-          rehypePlugins: [rehypeKatex],
+          rehypePlugins: [rehypeKatex, rehypeSectionCodes],
+        },
+        pages: {
+          rehypePlugins: [rehypeSectionCodes],
         },
         blog: false,
         // Each page's date in sitemap.xml, from git history, so search engines
@@ -147,6 +152,9 @@ const config: Config = {
     "https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap",
     // Body text (see --cpab-font-body in src/css/custom.css)
     "https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&display=swap",
+    // The exam sections' codes (.cpab-code in src/css/custom.css): the font's
+    // widest cut, with the letters of the six codes alone, about 3 KB
+    "https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,400..600&display=swap&text=ABCDEFGIPRSTU",
     {
       href: "https://cdn.jsdelivr.net/npm/katex@0.16.47/dist/katex.min.css",
       type: "text/css",

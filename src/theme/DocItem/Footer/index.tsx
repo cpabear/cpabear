@@ -4,6 +4,7 @@ import Link from "@docusaurus/Link";
 import { useDoc } from "@docusaurus/plugin-content-docs/client";
 import { Layers, PencilLine } from "lucide-react";
 import { STUDY_PATH } from "@site/src/components/Flashcards/address";
+import SectionCode from "@site/src/components/SectionCode";
 import { placeOf } from "@site/src/components/seo";
 import styles from "./styles.module.css";
 
@@ -23,11 +24,23 @@ export default function DocItemFooter(): React.JSX.Element {
         <nav className={styles.next} aria-label={`Study ${index ? exam.code : "this chapter"}`}>
           <Link to={index ? exam.practice : `/practice${permalink}`}>
             <PencilLine size={16} aria-hidden />
-            {index ? `${exam.code} practice questions` : "Practice questions for this chapter"}
+            {index ? (
+              <span>
+                <SectionCode>{exam.code}</SectionCode> practice questions
+              </span>
+            ) : (
+              "Practice questions for this chapter"
+            )}
           </Link>
           <Link to={index ? exam.flashcards : `${STUDY_PATH}?deck=${uid}`}>
             <Layers size={16} aria-hidden />
-            {index ? `${exam.code} flashcards` : "Flashcards for this chapter"}
+            {index ? (
+              <span>
+                <SectionCode>{exam.code}</SectionCode> flashcards
+              </span>
+            ) : (
+              "Flashcards for this chapter"
+            )}
           </Link>
         </nav>
       )}

@@ -2,6 +2,8 @@ import React, { useCallback, useEffect, useRef, useState } from "react";
 import clsx from "clsx";
 import { useHistory } from "@docusaurus/router";
 import { Search } from "lucide-react";
+import { withCodes } from "@site/src/components/SectionCode";
+import { markCodes } from "@site/src/components/SectionCode/codes";
 import { isExamShown } from "@site/src/components/Practice/settings";
 import styles from "./styles.module.css";
 
@@ -241,11 +243,11 @@ export default function SearchBar(): React.ReactElement {
                   data-result=""
                   onClick={() => goTo(result)}
                 >
-                  <div className={styles.resultTitle}>{result.meta.title}</div>
+                  <div className={styles.resultTitle}>{withCodes(result.meta.title ?? "")}</div>
                   <div
                     className={styles.resultExcerpt}
                     // pagefind wraps matches in <mark> tags
-                    dangerouslySetInnerHTML={{ __html: result.excerpt }}
+                    dangerouslySetInnerHTML={{ __html: markCodes(result.excerpt) }}
                   />
                 </button>
               ))}

@@ -106,6 +106,18 @@
   --ifm-menu-link-padding-vertical: 0.4rem;
 }
 
+/* An exam section's code (FAR, AUD, ...), wherever it stands on its own: in
+   Archivo Expanded, at the size, weight, and color of the text around it. The
+   chapters get it from plugins/rehype-section-codes.ts, and everything else
+   from src/components/SectionCode. The line height keeps it from pushing the
+   lines of a paragraph apart. */
+.cpab-code {
+  font-family: Archivo, var(--ifm-font-family-base);
+  font-stretch: 125%;
+  letter-spacing: 0;
+  line-height: 1;
+}
+
 @media (max-width: 1440px) {
   :root {
     --doc-sidebar-width: 240px;

@@ -1,6 +1,5 @@
 import React from "react";
 import clsx from "clsx";
-import Head from "@docusaurus/Head";
 import Layout from "@theme/Layout";
 import Link from "@docusaurus/Link";
 import { useBaseUrlUtils } from "@docusaurus/useBaseUrl";
@@ -15,11 +14,6 @@ import styles from "./styles.module.css";
 // pattern that is filled for a core section and outlined for a discipline. A
 // book opens a little under the mouse, or while it has the keyboard's focus or
 // a finger on it.
-
-// The typeface of the codes on the covers, which only this page uses: its
-// widest cut at one weight, with the codes' letters alone.
-const LETTERS = [...new Set(EXAM_SECTIONS.flatMap(({ code }) => [...code]))].sort().join("");
-const COVER_FONT = `https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,600&display=swap&text=${LETTERS}`;
 
 const SHELVES = [
   {
@@ -47,9 +41,6 @@ export default function Bookshelf({
   const { withBaseUrl } = useBaseUrlUtils();
   return (
     <Layout title={tabTitle} description={description}>
-      <Head>
-        <link rel="stylesheet" href={COVER_FONT} />
-      </Head>
       <main className={styles.page}>
         <h1 className={styles.title}>{title}</h1>
         <p className={styles.lead}>{lead}</p>
@@ -76,7 +67,7 @@ export default function Bookshelf({
                               outlined={outlined}
                               className={clsx(styles.pattern, outlined && styles.outlined)}
                             />
-                            <span className={styles.code}>{code}</span>
+                            <span className={clsx("cpab-code", styles.code)}>{code}</span>
                             <span className={styles.name}>{name}</span>
                             <img
                               className={styles.bear}

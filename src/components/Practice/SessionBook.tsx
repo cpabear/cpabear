@@ -3,6 +3,7 @@ import Link from "@docusaurus/Link";
 import { layoutTables } from "@site/src/clientModules/tableLayout";
 import { plural } from "@site/src/components/ChapterPicker/picks";
 import type { QuestionResult } from "@site/src/components/Exam/ExamShell";
+import { withCodes } from "@site/src/components/SectionCode";
 import { examSection } from "@site/src/components/sections";
 import type { SessionQuestion } from "./questionStore";
 import { sessionExam, type PracticeChapter, type Session, type SessionItem } from "./session";
@@ -114,7 +115,7 @@ export default function SessionBook({
   return (
     <article>
       <div className="theme-doc-markdown markdown">
-        <h1>{session.title}</h1>
+        <h1>{withCodes(session.title)}</h1>
         <ViewSwitch testOpened={testOpened} />
         <p>
           {kinds.join(" and ")}

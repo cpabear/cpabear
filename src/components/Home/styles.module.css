@@ -383,7 +383,7 @@
    the widest code, so the names line up in the popup. */
 .pickerCode {
   flex-shrink: 0;
-  min-width: 2.25rem;
+  min-width: 2.75rem;
   font-weight: 600;
 }
 

@@ -3,6 +3,7 @@ import clsx from "clsx";
 import Link from "@docusaurus/Link";
 import useBaseUrl from "@docusaurus/useBaseUrl";
 import { ArrowRight, Check, Minus } from "lucide-react";
+import SectionCode, { withCodes } from "@site/src/components/SectionCode";
 import { EXAM_SECTIONS, examSection } from "@site/src/components/sections";
 import { chaptersOf, number, type Chapter, type Pick, type Section } from "./picks";
 import styles from "./styles.module.css";
@@ -31,7 +32,7 @@ export function PageHead({
   return (
     <header className={styles.header} data-stacked={children ? "" : undefined}>
       <div>
-        <h1 className={styles.title}>{title}</h1>
+        <h1 className={styles.title}>{withCodes(title)}</h1>
         {lead ? <p className={styles.lead}>{lead}</p> : null}
       </div>
       {children ?? (
@@ -63,7 +64,7 @@ export function SectionTabs({
           aria-current={tab.id === current ? "page" : undefined}
           title={tab.name}
         >
-          {tab.code}
+          <SectionCode>{tab.code}</SectionCode>
           {picks.some((pick) => pick.exam === tab.id) ? (
             <span className={styles.tabDot} role="img" aria-label="has chapters picked" />
           ) : null}
@@ -129,7 +130,7 @@ export default function ChapterPicker<C extends Chapter>({
   return (
     <>
       <div className={clsx(styles.row, styles.whole)}>
-        {tick(all, `All of ${name} (${code})`)}
+        {tick(all, withCodes(`All of ${name} (${code})`))}
         {end(all, section.id, name)}
       </div>
       {section.parts.map((part) => (
@@ -211,7 +212,7 @@ export function Dock({
       <p className={styles.dockText} role="status">
         {open ? (
           <>
-            <span className={styles.dockName}>{name}</span>{" "}
+            <span className={styles.dockName}>{withCodes(name)}</span>{" "}
             <span className={styles.dockCount}>{detail}</span>
           </>
         ) : null}

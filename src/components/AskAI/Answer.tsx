@@ -13,6 +13,7 @@ import Link from "@docusaurus/Link";
 import { Check, X } from "lucide-react";
 import JournalEntry from "@site/src/components/JournalEntry";
 import FinancialStatement from "@site/src/components/FinancialStatement";
+import rehypeSectionCodes from "@site/plugins/rehype-section-codes";
 import type { ChoiceMarks } from "./saved";
 import styles from "./panel.module.css";
 
@@ -159,7 +160,7 @@ export default function Answer({
     <div className={styles.answer}>
       <Markdown
         remarkPlugins={[remarkGfm, [remarkMath, { singleDollarTextMath: false }]]}
-        rehypePlugins={[rehypeKatex]}
+        rehypePlugins={[rehypeKatex, rehypeSectionCodes]}
         components={components}
       >
         {text}
