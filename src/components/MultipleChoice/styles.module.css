@@ -179,6 +179,19 @@
   line-height: 1.65;
   color: var(--mc-text);
 }
+/* No space around a table or an entry that opens or ends its part. */
+.bodyMd > :first-child,
+.choiceExplanationText > :first-child,
+.overallBody > :first-child {
+  margin-top: 0;
+}
+
+.bodyMd > :last-child,
+.choiceExplanationText > :last-child,
+.overallBody > :last-child {
+  margin-bottom: 0;
+}
+
 
 .bodyMd p {
   margin: 0 0 10px;

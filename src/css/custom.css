@@ -360,15 +360,15 @@ th {
   --ifm-table-head-background: transparent;
 }
 
-/* Tables take their natural width (wrapping and scrolling when they do not
-   fit) and are centered. Tables no wider than half the text
+/* Tables stand a line and a half of text clear of what is above and below
+   them, in chapters and in practice questions alike, and take their natural
+   width (wrapping and scrolling when they do not fit), centered. Tables no wider than half the text
    column get data-narrow from src/clientModules/tableLayout.ts and sit at the
    list indent instead. */
 .markdown table {
   width: fit-content;
   max-width: 100%;
-  margin-left: auto;
-  margin-right: auto;
+  margin: 1.5em auto;
 }
 
 .markdown table[data-narrow] {
