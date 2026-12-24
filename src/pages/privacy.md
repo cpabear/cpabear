@@ -95,7 +95,7 @@ Depending on where you live, such as the European Economic Area, the United King
 
 ## Where it is stored
 
-The database is in the United States. If you use CPA Bear from another country, your data is sent to and stored in the United States, where privacy laws may differ from yours.
+We keep the database in eastern North America, on Cloudflare's servers, and the companies above may handle data in the United States and other countries. If you live elsewhere, your data is sent to and stored in places where privacy laws may differ from yours.
 
 ## Security
 
