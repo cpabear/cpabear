@@ -1,0 +1,47 @@
+{
+  "question": "TBS-AUD-00044",
+  "hash": "bf0e24d301a6",
+  "answers": [
+    {
+      "id": "TBS-AUD-00044.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A review gives limited assurance, so its report states a conclusion, not an audit opinion. The accountant mainly inquires of management and applies analytical procedures.\n\n- **Wording.** The conclusion says the accountant is not aware of any material modifications needed to follow the reporting framework.\n- **Scope.** The report says a review is substantially less in scope than an audit. It gives no assurance on internal control.\n- **Independence.** A review requires it.\n- **Date.** No earlier than when sufficient review evidence is obtained.\n\nBecause this draft came from an audit template, watch for audit words such as \"opinion\" and \"reasonable assurance\". See [The Review Report](/aud/attestation-and-review-engagements/accounting-and-review-services#the-review-report).",
+      "followups": [
+        "How does a review differ from a compilation?",
+        "Which procedures does a review usually include?",
+        "Can a nonindependent accountant perform a review?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00044.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Title (\"Independent Auditor's Report\").** The firm did a review, so use \"Independent Accountant's Review Report\".\n2. **\"evaluating the Company's internal control.\"** Say the review mainly applies analytical procedures and inquires of management. Controls and confirmations are audit work.\n3. **\"substantially less in scope.\"** Keep it. A review expresses no opinion, so the report says so.\n4. **\"reasonable assurance.\"** Say the procedures obtain limited assurance about whether material modifications are needed under U.S. GAAP. Reasonable assurance is the audit level.\n5. **\"required to be independent.\"** Keep it, because a review requires independence and the firm is independent.\n6. **\"In our opinion.\"** Replace it with the conclusion that the firm is not aware of any material modifications needed.\n7. **\"material weaknesses.\"** Delete this sentence, because a review gives no assurance on internal control.\n8. **Supplementary information.** The firm applied review procedures to the schedule. Say so, give the same limited assurance, and say it was not audited.\n9. **Report date.** Use March 18, Year 3, when the evidence was obtained and the representation letter was signed. March 25 is only when the bank receives it.",
+      "followups": [
+        "Why is a review conclusion called negative assurance?",
+        "What if supplementary information was not reviewed?",
+        "When is the representation letter dated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00044.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Engagement Summary.** Item 1 gives the framework and the statements covered. Item 2 is for the independence sentence. Item 3 shows what the firm did and did not do, for the procedures and assurance wording. Item 4 is for the conclusion, and item 5 for the supplementary information paragraph. Item 6 is for the report date, so separate when the evidence was obtained from when the statements go out. The bank requirement in item 1 and the revenue and showroom in item 7 change no answer.",
+      "followups": [
+        "What assurance does a review provide?",
+        "What belongs in a review report?",
+        "How is supplementary information reported in a review?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-AUD-00044.tbs-concept": 1,
+    "TBS-AUD-00044.tbs-steps": 1,
+    "TBS-AUD-00044.tbs-exhibits": 1
+  }
+}

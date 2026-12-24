@@ -1,0 +1,47 @@
+{
+  "question": "TBS-AUD-00070",
+  "hash": "2e25cd2253ad",
+  "answers": [
+    {
+      "id": "TBS-AUD-00070.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "The auditor's report treats three kinds of extra information differently.\n\n- **Required supplementary information.** Limited procedures, no opinion or assurance. Omission does not change the opinion.\n- **Supplementary information.** When engaged, the auditor opines on it in relation to the statements as a whole, using the same materiality.\n- **Other information.** The auditor only reads it. No assurance, but an uncorrected material misstatement is described.\n\nFor Kinnaird, sort each schedule and section first, then check the wording. See [Comparing the Three Categories](/aud/completing-the-audit-and-reporting/supplementary-information#comparing-the-three-categories).",
+      "followups": [
+        "What limited procedures apply to required supplementary information?",
+        "What is other information in an annual report?",
+        "When would the auditor withdraw over other information?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00070.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **\"The management's discussion and analysis, the schedule\".** Name only the management's discussion and analysis and the pension liability schedule. The contributions schedule is omitted, and the expense schedule is not required.\n2. **\"We also tested\".** Delete the text. Limited procedures include no control testing.\n3. **\"In our opinion, the required\".** Say we express no opinion or assurance, because limited procedures give no sufficient evidence.\n4. **\"Because of this omission\".** Say the opinion on the basic statements is not affected, because the missing schedule is not part of them.\n5. **\"Is required supplementary information\".** Change to: is not a required part of the basic financial statements.\n6. **\"In performing those procedures\".** Delete the text, because the auditor uses the same $600,000 materiality as for the basic financial statements.\n7. **\"In our opinion, the schedule\".** Keep the original text, the \"in relation to\" opinion, since the statements opinion is unmodified and procedures are complete.\n8. **\"Our opinion on the basic\".** Say the opinion does not cover the other information and gives no opinion or any assurance on it.\n9. **\"Because the other information\".** Say that, as described below, an uncorrected material misstatement of the other information exists. AU-C 720 requires describing it.\n10. **\"The letter of transmittal states\".** Keep the original text. It states the inconsistency: 14% claimed against about 4% in the audited figures.",
+      "followups": [
+        "Why doesn't the omission qualify the opinion?",
+        "Could the schedule get its own separate opinion?",
+        "What if the board had corrected the letter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00070.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Engagement Memo.** Check the required information sentence against item 4, which also covers omissions and limited procedures. Check the schedule passages against items 4 and 5, and the materiality sentence against item 2. Check the other information passages against items 3 and 6. Item 1 gives the framework: GAAS, not Government Auditing Standards. Item 2 gives the opinion on the basic financial statements, which affects the other wording.",
+      "followups": [
+        "What makes information required rather than supplementary?",
+        "How do I sort a government's annual report?",
+        "What does \"in relation to\" mean?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-AUD-00070.tbs-concept": 1,
+    "TBS-AUD-00070.tbs-steps": 1,
+    "TBS-AUD-00070.tbs-exhibits": 1
+  }
+}

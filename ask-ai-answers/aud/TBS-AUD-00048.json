@@ -1,0 +1,47 @@
+{
+  "question": "TBS-AUD-00048",
+  "hash": "372b8ff8201f",
+  "answers": [
+    {
+      "id": "TBS-AUD-00048.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A special-purpose framework is a basis other than GAAP, such as cash, tax, regulatory, or contractual. The report must warn readers about it, and the statements are judged against that framework.\n\n- **Basis of Accounting paragraph.** Required for special-purpose statements other than general-use regulatory ones, with a purpose description and restricted-use alert for regulatory and contractual bases.\n- **General-use regulatory basis.** Two opinions, one on GAAP and one on the regulatory basis.\n- **Misstatements and limits.** They modify the opinion as in a GAAP audit, measured against the chosen framework.\n\nSo first identify each client's framework and users. See [What the Report Includes](/aud/completing-the-audit-and-reporting/special-purpose-frameworks#what-the-report-includes).",
+      "followups": [
+        "Which frameworks count as special-purpose?",
+        "Why restrict use of contractual-basis reports?",
+        "What must a special-purpose framework note disclose?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00048.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Ashcombe and Foxley (B2, B7).** The cash basis and FRF for SMEs get a Basis of Accounting paragraph only, with no alert and no purpose description.\n2. **Brindle and Corwin (B3, B4).** Brindle's loan agreement is contractual and Corwin's filing is regulatory. Each gets the paragraph, a purpose description, and an alert.\n3. **Delmont (B5).** Its regulatory statements go to the public, so give an adverse opinion on GAAP and a separate opinion on the regulatory basis. No paragraph or alert.\n4. **Eastgate (B6).** IFRS as issued by the IASB is general-purpose, so report under AU-C 700 with no paragraph or alert.\n5. **Depreciation and deferred taxes (second table, B2, B6).** Both follow the tax basis, which uses MACRS and has no deferred taxes. Opinion: unmodified.\n6. **Credit loss allowance (second table, B3).** The tax basis deducts bad debts when written off, so the $180,000 allowance is a misstatement. It is material but not pervasive: qualified.\n7. **GAAP differences (second table, B4).** They must be described, not quantified, so the opinion is unmodified.\n8. **Term loan (second table, B5).** The statements need disclosures similar to GAAP's for similar items. This material, not pervasive omission calls for a qualified opinion.\n9. **Destroyed records (second table, B7).** Evidence is missing and the possible effects are pervasive, so disclaim an opinion.",
+      "followups": [
+        "Why is MACRS depreciation acceptable here?",
+        "When would Kittredge get an adverse opinion?",
+        "Why does Delmont's report carry two opinions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00048.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Client Frameworks.** This drives the first table. For each client, identify the framework and who uses the statements. For the regulatory and contractual bases, note whether the statements are for a restricted group or also the public. Check too whether a framework is special-purpose at all.\n\n**Kittredge Hardware Findings.** Each numbered finding is a row in the second table, judged alone. Test it against the income tax basis, not GAAP, then decide whether there is a misstatement or a lack of evidence. Use the materiality figure and the statements about pervasiveness to size it. Total assets do not change any answer.",
+      "followups": [
+        "How are tax-basis statements different from GAAP?",
+        "What disclosures do special-purpose statements need?",
+        "When does an auditor disclaim an opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-AUD-00048.tbs-concept": 1,
+    "TBS-AUD-00048.tbs-steps": 1,
+    "TBS-AUD-00048.tbs-exhibits": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "TBS-AUD-00068",
+  "hash": "ae9277683f5f",
+  "answers": [
+    {
+      "id": "TBS-AUD-00068.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "The auditor needs evidence, partly from outside lawyers, that legal matters are complete and properly accounted for. A lawyer's letter must come directly, cover a date near the report, and address the matters.\n\n- **Accrual.** A probable loss with a range and no better estimate is accrued at the low end. The possible excess is disclosed.\n- **Limits.** Agreed materiality and substantive-attention limits are acceptable.\n- **Refusal.** With no other evidence, it limits the scope.\n- **Opinion.** A scope limit leads to a qualified opinion or disclaimer. A material misstatement leads to a qualified or adverse opinion. Pervasiveness decides.\n\nDurward's letters and accounts raise each of these. See [The Letter of Audit Inquiry](/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#the-letter-of-audit-inquiry).",
+      "followups": [
+        "What is an unasserted claim?",
+        "What goes in a letter of audit inquiry?",
+        "How do post year-end settlements affect litigation accruals?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00068.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "In the first table:\n\n1. **Galbraith (B2).** It came directly, is effective March 2, and evaluates likelihood and amount. Acceptable as it stands.\n2. **Linacre (B3).** January 23 is too long before the March 12 report date, so request an updated response.\n3. **Tremaine (B4).** A refusal with no other evidence is a scope limitation; the opinion cannot be unmodified.\n4. **Quigg (B5).** Limits to substantive attention and agreed materiality are allowed. Acceptable as it stands.\n5. **CFO offer (B6).** The auditor sends the letter and the lawyer replies directly, so it is not acceptable.\n6. **Mottram (B7).** The payments reveal an unlisted firm. Ask management and send it a letter.\n\nFor Ellenbrook:\n\n7. **Liability (B2).** Accrue the low end of counsel's range, which is $420,000, since no amount in the range is better. The rejected offer is not an estimate of the loss.\n8. **Excess (B3).** Durward must disclose the further possible loss, from the accrual up to the top of the range: $960,000 - $420,000 = $540,000.\n9. **Entry.** The liability is short by $420,000 - $250,000 = $170,000. Debit Loss on litigation and credit Accrued litigation liability for $170,000. There is no insurance receivable, because coverage was denied.\n\nIn the third table:\n\n10. **Material only (B2).** A material, not pervasive, scope limit gives a qualified opinion because of inability to obtain evidence.\n11. **Pervasive (B3).** If the possible effects are both material and pervasive, the auditor issues a disclaimer of opinion.\n12. **Unrecorded adjustments (B4).** The two uncorrected errors total $170,000 + $110,000 = $280,000, which exceeds materiality of $250,000. Qualify because of a material misstatement.",
+      "followups": [
+        "Why not accrue the middle of the range?",
+        "What if the insurer had agreed to pay?",
+        "Why can't a representation replace the lawyer's letter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00068.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Management's Schedule of Legal Matters.** Note each firm and matter, management's evaluation, and what was recorded for Ellenbrook. Compare the firms listed with the other evidence.\n\n**Status of Letters of Audit Inquiry.** Each item is one row of the first table. Check who replied or sends, the effective date, the limits stated, and the March 12 expected report date. Item 1 gives the range and insurance facts for the second table and the entry. Materiality at the end drives the third table, along with what each situation says.",
+      "followups": [
+        "How current must a lawyer's response be?",
+        "What limits may a lawyer place on a reply?",
+        "How does an auditor find unlisted litigation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-AUD-00068.tbs-concept": 1,
+    "TBS-AUD-00068.tbs-steps": 1,
+    "TBS-AUD-00068.tbs-exhibits": 1
+  }
+}

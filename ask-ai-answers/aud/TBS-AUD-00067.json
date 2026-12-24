@@ -1,0 +1,47 @@
+{
+  "question": "TBS-AUD-00067",
+  "hash": "7684898b0a1c",
+  "answers": [
+    {
+      "id": "TBS-AUD-00067.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A confirmation is evidence only if the request suits the customer and the auditor follows up on what comes back.\n\n- **Form.** A positive request asks for a reply. A negative one asks only for disagreement, and may stand alone only under strict low-risk conditions.\n- **Ineffective requests.** The presumption to confirm receivables gives way when confirmation would not work.\n- **Nonresponses.** Do alternative procedures, but they cannot replace a reply judged necessary.\n- **Exceptions.** Sort misstatements from timing differences.\n- **Refusals.** Ask why, check the reason, and weigh the risk.\n\nFor Brayford, match each population and reply to its own facts. See [Nonissuers: AICPA Standards](/aud/audit-evidence-and-procedures/external-confirmations#nonissuers-aicpa-standards).",
+      "followups": [
+        "What are the four conditions for negative confirmations?",
+        "When is a positive confirmation reply necessary?",
+        "How do issuer confirmation rules differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00067.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "In the first table:\n\n1. **Residential (B2).** Low risk with effective controls, many small balances, few exceptions, and no sign of ignoring requests. Use negative requests.\n2. **Commercial (B3).** Large, moderate-risk balances need replies, and these customers keep a running balance. Positive requests showing the recorded balance, with second requests.\n3. **School district (B4).** Its policy is not to reply. Send none, do other procedures, and document why.\n4. **Hospital (B5).** It tracks each invoice, so list the open invoices in a positive request.\n\nIn the second table:\n\n5. **Ludgate (B2).** No reply was judged necessary, so perform alternative procedures such as matching later cash.\n6. **Fallowmere (B3).** A reply was necessary, because only Fallowmere can confirm the terms. Alternative procedures will not suffice, so determine the implications for the audit and opinion.\n7. **Sedgely (B4).** The cylinders arrived December 12 with no credit: a misstatement to accumulate and investigate.\n8. **Toller Ridge (B5).** The check arrived January 3, so this is timing; trace it to January receipts.\n9. **Ancroft (B6).** A lawsuit makes the refusal reasonable; consider the risk and do alternative procedures.\n\nFor the amounts:\n\n10. **Cash supported (B2).** Only receipts for invoices open at year end count: $72,300 + $41,600 = $113,900.\n11. **Delivery only (B3).** Invoice 5633 is still unpaid, but its signed ticket shows delivery on December 21, so it supports $38,100 of the balance.\n12. **Overstatement (B4).** Invoice 5671's propane was delivered January 2, so control passed in Year 3 and the balance is overstated by $34,400.\n13. **Total (B5).** The two misstatements found so far are Sedgely's $15,000 credit and Ludgate's $34,400 cutoff error, a total of $49,400.",
+      "followups": [
+        "Why isn't Sedgely's error projected to other balances?",
+        "Why does the February 3 payment not count?",
+        "When would a refusal lead to a qualified opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00067.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Receivables Planning.** For each population, weigh account count and size, assessed risk, controls, how customers record what they owe, and any reply history. These drive the first table. Materiality is given for context.\n\n**Confirmation Results.** Use each customer's row for the second table. Note whether a reply was judged necessary, what was asked, any explanation offered, and any records that back it. For Sedgely and Toller Ridge, compare the dates with December 31.\n\n**Ludgate Alternative Procedures.** For the third table, match each open invoice to the later receipts by the invoice number on the remittance advice, and check each delivery date. Remember that control passes on delivery. Decide whether every receipt relates to the year-end balance.",
+      "followups": [
+        "What alternative procedures test unconfirmed receivables?",
+        "How does the delivery date affect cutoff?",
+        "What makes a customer's refusal reasonable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-AUD-00067.tbs-concept": 1,
+    "TBS-AUD-00067.tbs-steps": 1,
+    "TBS-AUD-00067.tbs-exhibits": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "TBS-AUD-00004",
+  "hash": "67e897d14fd4",
+  "answers": [
+    {
+      "id": "TBS-AUD-00004.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "The terms of an audit rest on preconditions, and they must be agreed in writing and kept current.\n\n- **Before acceptance.** The successor gets the client's authorization and asks the predecessor about matters such as fraud and disagreements.\n- **Preconditions.** An acceptable reporting framework, and management's acknowledgment of its responsibilities, including internal control.\n- **Recurring audits.** Revise the terms when circumstances call for it. Otherwise remind management and document the reminder.\n- **Change to a review.** It needs reasonable justification, such as changed bank requirements. Avoiding a modified opinion is not one.\n\nSablewood's case tests each stage, from the CFO's requests through a later change. See [Preconditions for an Audit](/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#preconditions-for-an-audit).",
+      "followups": [
+        "Why does the predecessor need the client's authorization?",
+        "What happens if management refuses to acknowledge its responsibilities?",
+        "What counts as reasonable justification for a change?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00004.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Fraud inquiries (first table, B2).** A successor must ask the predecessor about fraud and noncompliance, so this is required before the firm accepts the engagement.\n2. **Year 2 documentation (B3).** Reviewing it helps with opening balances but is not required. It is permitted after acceptance, with Sablewood's authorization.\n3. **Relying on the predecessor (B4).** The successor is responsible for its own conclusions, so it is not permitted to cite the predecessor as partial support for its opinion.\n4. **U.S. GAAP (second table, B2).** The letter must identify the reporting framework. Keep the item, because GAAS require the letter to include it.\n5. **Internal control (B3).** Management must acknowledge its responsibility for internal control before an audit can be accepted, and no law requires this audit. Decline unless management relents.\n6. **Paragraph 4 (B4).** The letter must describe the inherent limitations of an audit. Keep the paragraph, whatever the bank may think of it.\n7. **Paragraph 6 (B5).** GAAS do not require the letter to cover arrangements with the predecessor auditor. The firm can therefore make the change.\n8. **Income tax basis (third table, B2).** The reporting framework changes, so revise the terms and document them in a new written agreement.\n9. **5% growth (B3).** Nothing significant has changed. Keep the terms, remind management of them, and document the reminder.\n10. **Covenant report (B4).** The auditor will now issue a new report, so revise the terms and document them in a new written agreement.\n11. **Reviewed statements accepted (fourth table, B2).** The bank's decision is a reasonable justification for the change. Agree and document the new terms in writing. The review report does not mention the audit.\n12. **Missing confirmations (B3).** Refuse the change, because the CEO wants it only to avoid a modified opinion. If Sablewood will not let the audit continue, withdraw and inform the board.",
+      "followups": [
+        "What may a successor learn from the predecessor's documentation?",
+        "Why doesn't the review report mention the audit?",
+        "How often must the terms be revisited?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00004.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Reply from Predecessor Auditor.** For the first table, note that Corbin Tate answered about integrity, fraud, disagreements and internal control, and why it left. Note its conditions for letting you review documentation.\n\n**Draft Engagement Letter.** Each request targets one numbered paragraph, so read paragraphs 1, 3, 4 and 6. Ask of each whether GAAS require that content and whether it is a precondition. Paragraph 7's timing and fee are not in dispute.\n\n**Email from CFO.** These four items are the rows of the second table. Note the reason behind each, and especially how firm management is on internal control. Also weigh whether any law requires this audit, which the task states. The third and fourth tables rest on the task's own facts, not on the exhibits.",
+      "followups": [
+        "What must the written terms of an audit include?",
+        "When must a successor contact the predecessor?",
+        "How does a recurring audit differ from a first audit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-AUD-00004.tbs-concept": 1,
+    "TBS-AUD-00004.tbs-steps": 1,
+    "TBS-AUD-00004.tbs-exhibits": 1
+  }
+}

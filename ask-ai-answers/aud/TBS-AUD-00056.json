@@ -1,0 +1,47 @@
+{
+  "question": "TBS-AUD-00056",
+  "hash": "ab0673d04a75",
+  "answers": [
+    {
+      "id": "TBS-AUD-00056.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Before relying on a company's report, the auditor tests whether its data are reliable.\n\n- **Completeness.** Every item that belongs is there. Reconcile to control totals and check the parameters used to run the report.\n- **Accuracy.** Fields agree with source documents. A standard report and effective IT controls do not prove the logic is right.\n- **Authenticity and bias.** The data are what they claim to be, and management has not shaped them.\n- **Report error or transaction error.** A report can faithfully show a sale recorded in the wrong period.\n\nThe analytic matches every Year 2 invoice, so a gap or wrong quantity would undermine it. See [Attributes of Reliable Data](/aud/audit-evidence-and-procedures/reliability-of-data-and-information#attributes-of-reliable-data).",
+      "followups": [
+        "Why can a standard report still be wrong?",
+        "How are query criteria validated?",
+        "What is susceptibility to management bias?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00056.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Differences (first table, B2, B3).** Account 4000 less SR-210 is $48,620,000 - $47,955,000 = $665,000. Removing $512,000 of manual invoices leaves $153,000. Returns sit in account 4100, so ignore them.\n2. **Missing numbers (B4).** The log issued 318,489 - 300,001 + 1 = 18,489 numbers. SR-210 has 18,412 rows, so 18,489 - 18,412 = 77 are missing.\n3. **Cause (second table, B2).** The filter \"before December 31\" dropped that day. The rerun found exactly $153,000.\n4. **Attributes (third table, B2 to B5).** The numbering comparison tests completeness, and matching fields tests accuracy. Watching the run and receiving the output directly tests authenticity. Asking about the controller's choices or edits addresses susceptibility to management bias.\n5. **Row 11 (fourth table, B2).** The report shows 200 units, but the invoice shows 160. This is a report exception from a flaw affecting partial shipments, so find its extent.\n6. **Row 23 (B3).** The report matches the invoice, but goods shipped January 3, Year 3. Evaluate a possible cutoff misstatement.\n7. **Using SR-210 (fifth table, B2).** First get a population that includes December 31 and manual invoices, with correct partial-shipment quantities.",
+      "followups": [
+        "How does a cutoff misstatement differ from a data error?",
+        "Why not give the controller the exception list?",
+        "What do IT general controls not cover?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00056.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**IT Ticket: Report SR-210.** Check each parameter for what it could leave out, against the company codes, document types, and date range. Note the row count and total for the first table, and what is said about the system's controls for the last choice.\n\n**Reconciliation Workpaper.** This feeds the first two tables. Use the ledger balance, report total, manual invoices, and invoice number range. The returns line tells you which account returns sit in, so decide whether it belongs.\n\n**Follow-up and Sample Testing.** Use the rerun to test your cause. For each exception, compare the report, invoice, and shipping document field by field, and read IT's explanation and the share of partial shipments. The controller's request and bonus bear on bias.",
+      "followups": [
+        "What does reconciling to control totals show?",
+        "How are sample rows tested for accuracy?",
+        "Why check the report's date parameters?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-AUD-00056.tbs-concept": 1,
+    "TBS-AUD-00056.tbs-steps": 1,
+    "TBS-AUD-00056.tbs-exhibits": 1
+  }
+}

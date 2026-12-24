@@ -1,0 +1,47 @@
+{
+  "question": "TBS-AUD-00002",
+  "hash": "b90f333014da",
+  "answers": [
+    {
+      "id": "TBS-AUD-00002.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "For an issuer audit client, the SEC and PCAOB ban some services outright, and the audit committee must preapprove the rest.\n\n- **Banned services.** They include financial information systems design, actuarial services, internal audit outsourcing, and management functions. No safeguard or preapproval cures them.\n- **Tax services.** They are generally allowed, with a written description and discussion of independence before preapproval. They are banned for persons in a financial reporting oversight role, and for aggressive transactions such as listed ones.\n- **Rotation.** Lead and engagement quality review partners serve five consecutive years, then take five off. Other audit partners with significant responsibility serve seven, then take two off.\n\nEach request and each partner is tested against one of these limits. See [Services an Issuer's Auditor May Not Provide](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#services-an-issuers-auditor-may-not-provide).",
+      "followups": [
+        "What must the audit committee preapprove?",
+        "Who holds a financial reporting oversight role?",
+        "Why does the SEC ban auditing your own work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00002.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Corporate returns (first table, B2).** Preparing Halbrook's tax returns is not a prohibited service. It is permitted with audit committee preapproval, after the firm describes the service in writing and discusses its effect on independence.\n2. **CFO's return (B3).** The CFO holds a financial reporting oversight role. The service is therefore prohibited as tax services for a person in that role, even though the CFO would pay.\n3. **Ledger system (B4).** Selecting and installing the software that will produce the statements is financial information systems design and implementation, which is prohibited.\n4. **Pension obligation (B5).** Computing the obligation is an actuarial service, which is prohibited because the firm would audit its own estimate.\n5. **Control testing (B6).** Testing controls for the internal audit department is internal audit outsourcing. It is prohibited, even though the arrangement is temporary.\n6. **Comfort letter (B7).** A comfort letter is an auditing service, not a tax service. It is permitted with audit committee preapproval.\n7. **Royalty structure (B8).** A listed transaction is an aggressive tax position, so planning it or giving an opinion on it is prohibited as an aggressive tax position transaction.\n8. **Marisa Okafor (second table, B2).** A lead partner may serve five consecutive years. The rotation schedule shows that Marisa started with Year 2, so the last year is Year 6.\n9. **Thomas Breck (B3).** The engagement quality reviewer has the same five-year limit. Thomas started with Year 1, so the last year is Year 5.\n10. **Leah Jun (B4).** Leading the audit of a subsidiary with 30% of revenue gives Leah significant responsibility, with a seven-year limit. Leah started with Year 1, so the last year is Year 7.",
+      "followups": [
+        "Why must tax services be discussed before preapproval?",
+        "How long is each partner's time-out?",
+        "Could a nonissuer's auditor value its pension obligation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00002.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Email from Chief Financial Officer.** Each numbered request is one row of the first table. For each, note exactly what work the firm would do and for whom. For the returns, check whose return it is. For the software, note that it will produce the financial statements. For the tax strategy, note what the IRS has designated it. Where the CFO says who would manage a project or pay a fee, decide whether that matters under the rules.\n\n**Engagement Team Rotation Schedule.** This feeds the second table. Note each partner's role and the first year served in it, and Leah Jun's share of consolidated revenue. Owen Strand is not in the table, so you can skip that row.",
+      "followups": [
+        "Which services can an issuer's auditor never provide?",
+        "What must happen before the firm provides a tax service?",
+        "How do rotation limits differ by partner role?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-AUD-00002.tbs-concept": 1,
+    "TBS-AUD-00002.tbs-steps": 1,
+    "TBS-AUD-00002.tbs-exhibits": 1
+  }
+}

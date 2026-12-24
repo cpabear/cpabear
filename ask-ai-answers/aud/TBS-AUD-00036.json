@@ -1,0 +1,47 @@
+{
+  "question": "TBS-AUD-00036",
+  "hash": "0508731b3100",
+  "answers": [
+    {
+      "id": "TBS-AUD-00036.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A single audit picks major programs by risk, then makes sure they cover enough of the federal money spent.\n\n- **Type A or B.** The threshold depends on total federal awards expended. A cluster counts as one program.\n- **Low-risk Type A.** It needs a major program audit in one of the two prior periods, with no disqualifying findings.\n- **Type B.** Only those above 25% of the threshold are risk-assessed, and high-risk ones can become major.\n- **Coverage.** Major programs must cover 20% of expenditures for a low-risk auditee, and 40% otherwise.\n\nAshcombe's prior results decide both the program ratings and its auditee status. See [Identifying Major Programs](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#identifying-major-programs).",
+      "followups": [
+        "What makes an auditee low risk?",
+        "Which findings stop a Type A program being low risk?",
+        "When is a single audit required?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00036.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Threshold (B2).** Total expenditures of $48,000,000 are over $34 million, so use 3%: $48,000,000 × 3% = $1,440,000.\n2. **WIC (B2 of the second table).** It is Type A, not low risk, so it is major: it was last audited as major in Year 1.\n3. **Substance Use (B3).** Type A, not low risk, and major: the Year 3 opinion was qualified, with questioned costs above 5%.\n4. **Ryan White (B4).** Type A, low risk, not required: audited in Year 3, and a significant deficiency does not disqualify it.\n5. **Research cluster (B5).** Combined, $900,000 + $700,000 = $1,600,000 makes it Type A. Never audited, it is not low risk and is major.\n6. **Rural Outreach (B6).** It is below the threshold, so Type B, assessed as not high risk, and not required.\n7. **Telehealth (B7).** It is Type B, high risk, and above $360,000 (25% of the threshold), so it is major.\n8. **Maternal and Child (B8).** At $300,000, it is below the risk assessment threshold and not required.\n9. **Coverage (B2 of the third table).** The Substance Use history means Ashcombe is not a low-risk auditee, so require 40% coverage: 40% × $48,000,000 = $19,200,000.\n10. **Shortfall (B3).** The major programs total $9,800,000 + $5,900,000 + $1,600,000 + $520,000 = $17,820,000. The extra needed is $19,200,000 - $17,820,000 = $1,380,000.",
+      "followups": [
+        "Which program could fill the coverage shortfall?",
+        "Why are clusters treated as one program?",
+        "How does the Type A threshold change with spending?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00036.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Schedule of Expenditures of Federal Awards.** Use the total to set the threshold, and each program's expenditures to classify it. Add the two research awards together as a cluster. Whether money came directly or through the state does not matter here. The eight small programs count in the total, but you do not classify them.\n\n**Prior Audits and Planning Notes.** Use the table to see when each program was last audited as major and what was found, since that decides low-risk status for Type A programs. The notes also bear on whether Ashcombe is a low-risk auditee for coverage. The Type B risk assessments are for Rural Health Outreach and Telehealth.",
+      "followups": [
+        "How are clusters classified in a single audit?",
+        "What is the difference between Type A and Type B?",
+        "How does auditee risk affect percentage of coverage?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-AUD-00036.tbs-concept": 1,
+    "TBS-AUD-00036.tbs-steps": 1,
+    "TBS-AUD-00036.tbs-exhibits": 1
+  }
+}

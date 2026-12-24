@@ -1,0 +1,47 @@
+{
+  "question": "TBS-AUD-00059",
+  "hash": "624f74db40d0",
+  "answers": [
+    {
+      "id": "TBS-AUD-00059.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "In a single audit, each major program gets its own compliance opinion, and findings follow set reporting tests.\n\n- **Likely questioned costs.** Known questioned costs are projected to the population. If known or likely costs exceed $25,000 for a type of requirement, a finding reports the known costs.\n- **Other findings.** Material noncompliance, significant deficiencies or material weaknesses, and known or likely fraud are also reported.\n- **Opinion.** Material but not pervasive noncompliance leads to a qualified opinion on that program.\n\nA finding and the opinion are separate questions, so a program can have a finding and an unmodified opinion. See [Schedule of Findings and Questioned Costs](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#schedule-of-findings-and-questioned-costs).",
+      "followups": [
+        "How do known and likely questioned costs differ?",
+        "What makes a program a major program?",
+        "When is a compliance opinion adverse?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00059.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Procedures (first table, B2 to B5).** Drawdown timing tests cash management, and participant files test eligibility. The debarred-party check tests procurement and suspension and debarment. The required non-federal share is a matching item, under matching, level of effort, earmarking.\n2. **Likely costs (second table, B2, B3).** Divide found costs by dollars tested, then multiply by the population. A is $9,000 ÷ $300,000 × $1,800,000 = $54,000. B is $2,600 ÷ $104,000 × $720,000 = $18,000.\n3. **Items A and B (third table, B2, B3).** A's $54,000 exceeds $25,000, so it is a finding for likely questioned costs. B's known and likely costs are not over $25,000, and it meets no other test, so reporting it as a finding is not required.\n4. **Items C and D (B4, B5).** C is judged material noncompliance, so it is a finding without any questioned cost. D is known fraud, reported whatever the amount.\n5. **Cost in A's finding (fourth table, B2).** Report the $9,000 of known questioned costs that were specifically identified. The $54,000 projection only decides whether a finding is needed.\n6. **Opinions (B3, B4).** Each program gets its own opinion. WIOA Adult noncompliance is not material to it, so that opinion is unmodified. Head Start's is material but not pervasive, so that opinion is qualified.",
+      "followups": [
+        "Why report known rather than likely costs?",
+        "Why is small fraud still a finding?",
+        "What is a significant deficiency over compliance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00059.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Single Audit Guide (Excerpt).** Use it for the projection, the finding tests, and the amount a finding reports. Note which tests depend on a dollar level and which do not. Its definition of questioned costs is background.\n\n**Single Audit Planning Summary.** Use the program names, their sizes, and the matching rule for the first table and the opinions. The deadline, Type A threshold, total awards, and low-risk status change no answer.\n\n**Compliance Testing Results.** Use each sample's found costs, dollars tested, and population for the projections. For each item, weigh the amounts, the nature of what happened, and the team's materiality and control judgments under the table.",
+      "followups": [
+        "How are questioned costs projected?",
+        "Which findings must an auditor report?",
+        "What is the matching requirement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-AUD-00059.tbs-concept": 1,
+    "TBS-AUD-00059.tbs-steps": 1,
+    "TBS-AUD-00059.tbs-exhibits": 1
+  }
+}

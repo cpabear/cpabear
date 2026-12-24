@@ -1,0 +1,47 @@
+{
+  "question": "TBS-AUD-00055",
+  "hash": "8c1e32ef050f",
+  "answers": [
+    {
+      "id": "TBS-AUD-00055.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "An auditor's duty depends on how a law affects the financial statements.\n\n- **Direct effect.** Laws that determine material amounts or disclosures, such as tax and pension laws, call for sufficient appropriate evidence about compliance.\n- **Other laws.** Laws that govern operations call for inquiry, inspection of regulator correspondence, and staying alert. Their fines can still be material.\n- **Noncompliance.** It means acts by or for the entity. Matters that are not clearly inconsequential go to those charged with governance.\n- **Fines.** A probable loss that can be estimated is accrued. With no best amount in a range, accrue the minimum.\n\nPenmarric faces both kinds of law and a likely environmental fine. See [Two Categories of Laws and Regulations](/aud/audit-planning-and-risk-assessment/compliance-with-laws-and-regulations#two-categories-of-laws-and-regulations).",
+      "followups": [
+        "What are indicators of possible noncompliance?",
+        "What makes a matter clearly inconsequential?",
+        "When can an auditor report noncompliance outside the entity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00055.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Direct-effect laws (first table, B2 to B4).** Income tax, ERISA funding, and school lunch pricing rules determine amounts. Because of that direct effect, obtain sufficient appropriate evidence about compliance.\n2. **Other laws (B5 to B7).** The water permit, food inspection, and the Foreign Corrupt Practices Act govern conduct and set no amounts in the statements. So inquire, inspect regulator correspondence, and remain alert.\n3. **Export agent (second table, B2).** The 12% fee, no described services, and CEO approval point to intentional, material noncompliance. Tell the audit committee directly, as soon as practicable.\n4. **Wastewater and the small items (B3 to B5).** The likely fine is not inconsequential, so tell those charged with governance. The supervisor's weekend arrest is personal misconduct, not the entity's. The $180 penalty is clearly inconsequential.\n5. **Adjusting entry (entry 1).** Counsel's letter makes the fine probable, with a range of $600,000 to $1,500,000 and no best amount. So accrue the minimum of the range:\n\n```journal\nDr. Environmental fine expense[x] 600,000\nCr. Accrued environmental fine[l] 600,000\n```\n\n6. **Additional loss (third table, B2).** Disclose the reasonably possible amount above the accrual: $1,500,000 - $600,000 = $900,000.\n7. **Opinion (B3).** If management refuses, a material but not pervasive misstatement stays in the statements. The evidence is sufficient, so the opinion is qualified.",
+      "followups": [
+        "Why accrue the minimum rather than the midpoint?",
+        "Why does the CEO's involvement change the communication?",
+        "When would the opinion be adverse instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00055.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Legal and Regulatory Framework.** This is for the first table. For each law, ask whether it determines amounts or disclosures, or only governs how Penmarric operates. The descriptions in the second column hold the clues.\n\n**Audit Senior's Notes on Compliance Matters.** Use these for the second table. For each, consider who acted and for whom, any sign of intent, the dollar size, and whether management is involved. Note materiality. The workplace safety note is not in the task's table.\n\n**Letter from Outside Counsel.** This drives the entry and third table. Note the likelihood wording, both ends of the fine range, whether any amount is a better estimate, and when the discharges happened.",
+      "followups": [
+        "What makes a law have a direct effect?",
+        "When is a loss contingency accrued?",
+        "What procedures does an auditor perform for other laws?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-AUD-00055.tbs-concept": 1,
+    "TBS-AUD-00055.tbs-steps": 1,
+    "TBS-AUD-00055.tbs-exhibits": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "TBS-AUD-00042",
+  "hash": "351e7118144c",
+  "answers": [
+    {
+      "id": "TBS-AUD-00042.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "An issuer's auditor's report follows the PCAOB's required wording. It goes to the shareholders and the board, and it describes the audit and any critical audit matters.\n\n- **Critical audit matter (CAM).** It was communicated or required to be communicated to the audit committee, relates to a material account or disclosure, and involved especially challenging, subjective, or complex judgment.\n- **Describing a CAM.** Say why it is one, how the audit addressed it, and which accounts or notes it relates to. Never imply a separate opinion.\n- **Tenure.** State the year the firm began its current unbroken run as auditor.\n\nCindervale's firm also audited internal control, which affects what this report says about it. See [The Issuer Report](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#the-issuer-report).",
+      "followups": [
+        "What makes a matter a critical audit matter?",
+        "What must the auditor document about CAMs?",
+        "How does a nonissuer's report differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00042.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **\"To the Audit Committee.\"** Address the report to the Shareholders and the Board of Directors, as AS 3101 requires. Other addressees may be added.\n2. **\"not required to have.\"** The firm did an integrated audit. Choose the wording that refers to the February 24, Year 9, unqualified report on internal control.\n3. **\"registered with the PCAOB.\"** Keep it. An issuer's auditor must be independent under the securities laws and the SEC and PCAOB rules.\n4. **\"auditing standards generally accepted.\"** Say the audits followed the standards of the PCAOB, which govern issuers.\n5. **\"separate opinions.\"** Choose the statement that CAMs do not alter the opinion and give no separate opinions on the matters or accounts.\n6. **\"largest asset.\"** Size alone does not make a matter critical. Cite management's significant judgment on growth and discount rates, and the auditor effort, including valuation specialists.\n7. **\"fairly stated.\"** Delete this sentence, because it implies a separate opinion on goodwill.\n8. **\"described in Note 9.\"** Keep it, because a CAM must point readers to the related note.\n9. **Tamsin Robotics.** Delete this CAM. The $1.2 million investment is far below $14 million materiality and has no material disclosure.\n10. **\"auditor since Year 1.\"** Change it to Year 5, because another firm audited Year 4 and broke the run.",
+      "followups": [
+        "Why can't a CAM state a conclusion on goodwill?",
+        "How is auditor tenure determined after a gap?",
+        "Does a CAM change the auditor's opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00042.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Engagement Facts.** Cindervale's public listing shows which standards and report wording apply. The integrated audit and the internal control report bear on the sentence about internal control. The auditor history is for the tenure sentence, and the materiality figure helps judge the critical audit matters. The preapproved tax services bear on the independence sentence.\n\n**Matters Communicated to the Audit Committee.** Use this to test each critical audit matter in the draft. For each, compare the amount with materiality and check for a material disclosure and difficult judgment. The assessments also give the reasons for the goodwill matter. The cash row is not in the draft, so you can skip it.",
+      "followups": [
+        "Who receives an issuer's auditor's report?",
+        "When does a matter qualify as critical?",
+        "What does an integrated audit cover?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-AUD-00042.tbs-concept": 1,
+    "TBS-AUD-00042.tbs-steps": 1,
+    "TBS-AUD-00042.tbs-exhibits": 1
+  }
+}

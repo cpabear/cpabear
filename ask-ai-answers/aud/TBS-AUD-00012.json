@@ -1,0 +1,47 @@
+{
+  "question": "TBS-AUD-00012",
+  "hash": "a49a60a981bb",
+  "answers": [
+    {
+      "id": "TBS-AUD-00012.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Evaluating design and implementation asks two questions: could the control work, and has it actually been put into use?\n\n- **Design.** A control must be able to prevent, or detect and correct, a material misstatement. It can fail by missing transactions, lacking precision, leaving exceptions unresolved, or giving the work to someone with incompatible duties.\n- **Implementation.** A sound design must also be in use. Performing a poorly designed control does not fix its design.\n- **Not the same as effectiveness.** Whether a control worked all year is a question for tests of operating effectiveness.\n\nFor each Larchmere control, judge the documented design first, then what the walkthrough found. See [Design and Implementation Versus Operating Effectiveness](/aud/internal-control/controls-in-business-processes#design-and-implementation-versus-operating-effectiveness).",
+      "followups": [
+        "What procedures test design and implementation?",
+        "What makes a review control precise enough?",
+        "Which duties are incompatible in cash disbursements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00012.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **P-1 (B2, C2).** It is Effectively designed and placed in operation: it Addresses its risk for every transaction and is in use. The Walkthrough Notes show it in use, with restricted editing, a callback to the original number, and a second approval.\n2. **P-2 (B3, C3).** It is a Design deficiency, because it Does not reach all the transactions exposed to the risk. Non-PO invoices skip the match and total $5,940,000, far above materiality of $250,000.\n3. **P-3 (B4, C4).** It is a Design deficiency: it is Not precise enough to detect a material misstatement. The review only investigates variances over $400,000, which exceeds materiality of $250,000.\n4. **P-4 (B5, C5).** It is a Design deficiency, because Exceptions it finds are not investigated or resolved. Nobody is assigned to follow up the differences, including $184,300 in October.\n5. **P-5 (B6, C6).** It is a Design deficiency: it is Performed by someone with incompatible duties. The analyst who prepares and transmits payments also reconciles the account, with no review.\n6. **P-6 (B7, C7).** It is Effectively designed, but not placed in operation, because it is Designed adequately, but not being performed. The treasurer left in June, and 18 weekly runs have gone out without approval.",
+      "followups": [
+        "Why does a high review threshold weaken a control?",
+        "How could Larchmere fix the non-PO invoice gap?",
+        "Who should reconcile the bank account?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00012.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Disbursements Narrative.** This gives the design of each control. Check who performs it, which transactions it covers, what threshold it uses, and whether anything requires exceptions to be resolved.\n\n**Walkthrough Notes.** This shows whether each control is in use and what it misses. Compare each note with the narrative. Look for transactions that bypass a control, what happens to differences found, who else does the performer's work, and dates when a step stopped.\n\n**Planning Data.** Use the $250,000 materiality to judge precision and the size of any gap. The risk of misappropriation matters for the cash controls. The business description, purchases forecast, and warehouse move change no conclusion.",
+      "followups": [
+        "How do walkthroughs differ from tests of controls?",
+        "Why does materiality matter when judging control precision?",
+        "What is a preventive control in disbursements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-AUD-00012.tbs-concept": 1,
+    "TBS-AUD-00012.tbs-steps": 1,
+    "TBS-AUD-00012.tbs-exhibits": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "TBS-AUD-00043",
+  "hash": "e18a114879ab",
+  "answers": [
+    {
+      "id": "TBS-AUD-00043.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A material misstatement that management will not correct modifies the opinion. How far its effects spread decides which opinion.\n\n- **Qualified.** The misstatement is material but not pervasive. The opinion says \"except for the effects of\" the matter.\n- **Adverse.** The misstatement is material and pervasive.\n- **Basis section.** It describes the departure and quantifies its effects on specific amounts unless that is impracticable.\n\nThe accounting issue is that research and development costs, such as design and prototype testing, are expensed as incurred under U.S. GAAP. Thornbury capitalized them, so the effects run through the asset, taxes, income, and equity. See [When the Statements Are Misstated](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#when-the-statements-are-misstated).",
+      "followups": [
+        "What makes a misstatement pervasive?",
+        "When is quantifying a misstatement impracticable?",
+        "How does a scope limitation change the wording?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00043.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Capitalized costs, net (B2).** These are research and development, so the whole balance in the Memo on Uncorrected Misstatement is overstated: $800,000 + $1,200,000 - $200,000 of amortization = $1,800,000.\n2. **Deferred tax liability (B3).** It exists only because of the asset, so take 25% of the net balance: $1,800,000 × 25% = $450,000.\n3. **Pretax income (B4).** Expensing adds the Year 2 costs to expense but removes the amortization already recorded: $1,200,000 - $200,000 = $1,000,000.\n4. **Tax expense and net income (B5, B6).** The deferred tax expense on that pretax amount is $1,000,000 × 25% = $250,000. Net income is overstated by the rest, $1,000,000 - $250,000 = $750,000.\n5. **Equity (B7).** Equity is overstated by the asset less the related liability: $1,800,000 - $450,000 = $1,350,000.\n6. **Opinion (draft heading \"Adverse Opinion\").** The partner found the effects material but not pervasive, so the heading is \"Qualified Opinion\".\n7. **\"except for the possible effects.\"** Say \"except for the effects of the matter\". \"Possible\" belongs to a scope limitation.\n8. **\"require that research and development.\"** Keep it, because it shows why capitalizing departs from GAAP.\n9. **\"Management has not determined.\"** Replace it with the sentence that quantifies the decreases, since the schedule shows the effects can be computed.\n10. **\"We believe.\"** End with \"a basis for our qualified audit opinion\", which names the modification.\n11. **\"Emphasis of Matter.\"** Delete it, because it cannot replace a modification for a departure already described.",
+      "followups": [
+        "Why does amortization reduce the pretax overstatement?",
+        "When would this require an adverse opinion?",
+        "Why is the lab equipment treated differently?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00043.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Memo on Uncorrected Misstatement.** Use the cost and amortization table and the 25% tax rate for the schedule. The description of the costs tells you how GAAP treats them. The test equipment has alternative future uses, so decide whether it belongs in the misstatement. Management's refusal and the partner's conclusion bear on the type of opinion and the report wording. The materiality, net income, and total assets figures help you judge significance, but they do not change any schedule amount.",
+      "followups": [
+        "Which development costs are research and development?",
+        "When are equipment costs expensed as research and development?",
+        "How does deferred tax affect a misstatement's size?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-AUD-00043.tbs-concept": 1,
+    "TBS-AUD-00043.tbs-steps": 1,
+    "TBS-AUD-00043.tbs-exhibits": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "TBS-AUD-00054",
+  "hash": "12393c76d31b",
+  "answers": [
+    {
+      "id": "TBS-AUD-00054.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Understanding the entity and its environment lets the auditor turn business risks into risks of material misstatement, stated by account and assertion.\n\n- **Economy and industry.** Income elasticity shows how demand moves with income. Price elasticity above 1 means a price rise lowers revenue.\n- **Internal factors.** Bonus targets, unusual sales terms, loan covenants, related parties, and weak governance can all raise risk.\n- **Response.** Each procedure should address the particular assertion at risk.\n\nHere, a weak boat market and management's targets affect the Year 2 statements, even through a Year 3 budget used to value inventory. See [Business Risks and Risks of Material Misstatement](/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#business-risks-and-risks-of-material-misstatement).",
+      "followups": [
+        "What is price elasticity of demand?",
+        "How does a business risk become a misstatement risk?",
+        "Why does weak governance affect audit risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00054.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Income effect (first table, B2).** Multiply income elasticity by the forecast income change: 2.5 × -4% = -10.0%. Enter -10.0.\n2. **Price effect (B3).** A 5% price rise times price elasticity 1.6 cuts units by 8%. New sales are 1.05 × 0.92 = 0.966 of the old, so enter -3.4.\n3. **Budget (second table, B2).** Demand is elastic, so the assumption is not reasonable. Challenge the budgeted prices, because management uses them to value year-end inventory.\n4. **Industry data (third table, B2, C2).** Sales are falling while stock rises, so inventory valuation is at risk. Compare carrying amounts with selling prices after year end, less costs to sell.\n5. **Dealer program (B3, C3).** Dealers pay only after retail sale and may return boats, so the occurrence of net sales is at risk. Read and confirm the terms, including side agreements.\n6. **Dealer credit (B4, C4).** Tighter credit and past-due dealers threaten receivable valuation. Evaluate the allowance using later cash receipts and current credit information.\n7. **Term loan (B5, C5).** The current ratio is near the 1.5 minimum, so debt classification is at risk. Recompute it at December 31, and read the agreement and any waiver.\n8. **Land purchase (B6, C6).** The CEO owns the seller and governance is weak, so related party disclosure is at risk. Identify the CEO's interests and evaluate the accounting and disclosure.",
+      "followups": [
+        "How do occurrence and cutoff differ?",
+        "When must debt be classified as current?",
+        "Why don't test counts address inventory valuation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00054.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Industry and Economic Data.** Use the income forecast and both elasticities for the first table. Industry sales, dealer months of supply, interest rates, and lender credit limits feed the third table. The unemployment rate changes little and answers nothing.\n\n**Board Minutes (Excerpts).** Note the bonus target, the terms of the dealer program, who owns the land seller, who sits on the audit committee, and the loan covenant. For each, decide which account and assertion is affected. The boat show sponsorship and logo can be skipped.\n\n**Preliminary Financial Information.** Compare the two years for inventory, the current ratio, and sales. Note the past-due dealers. The budget's flat units, price increase, and use in valuing inventory feed the second table.",
+      "followups": [
+        "What assertions apply to inventory?",
+        "How do sales returns rights affect revenue recognition?",
+        "What procedures help identify related parties?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-AUD-00054.tbs-concept": 1,
+    "TBS-AUD-00054.tbs-steps": 1,
+    "TBS-AUD-00054.tbs-exhibits": 1
+  }
+}

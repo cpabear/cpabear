@@ -1,0 +1,47 @@
+{
+  "question": "TBS-AUD-00039",
+  "hash": "6fe276b7b04e",
+  "answers": [
+    {
+      "id": "TBS-AUD-00039.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "The right opinion depends on two questions: what is the problem, and how far does it spread?\n\n- **Misstatement.** Material but not pervasive means a qualified opinion. Pervasive means adverse.\n- **Missing evidence.** Material but not pervasive possible effects mean a qualified opinion. Pervasive ones mean a disclaimer.\n- **No modification.** Adequately disclosed going concern doubt and immaterial misstatements leave the opinion unmodified.\n- **Piecemeal opinions.** An adverse opinion may not come with an unmodified opinion on one account in the same report.\n\nClassify each client's matter first, then judge its spread. See [Modified Opinions](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#modified-opinions).",
+      "followups": [
+        "What makes an effect pervasive?",
+        "How does a disclaimer differ from an adverse opinion?",
+        "Can different statements get different opinions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00039.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Alder Ridge (B2).** Refusing the write-down leaves a material misstatement confined to inventory. Give a qualified opinion for misstatement.\n2. **Brookvale (B3).** No alternative procedure exists, and the possible effects are material but not pervasive. Give a qualified opinion for inability to obtain evidence.\n3. **Cinder Lane (B4).** Failing to consolidate the controlled subsidiary is a material and pervasive GAAP departure, so the opinion is adverse.\n4. **Dunmore (B5; B2 of the second table).** Missing records have pervasive possible effects: disclaim. Use the \"Disclaimer of Opinion\" heading with \"We were engaged to audit.\"\n5. **Elmswood and Hollis (B6, B9).** Both get unmodified opinions. Elmswood adequately discloses its going concern doubt, and Hollis's $38,000 is below the $150,000 materiality.\n6. **Fairhaven (B7).** Management refuses the representations about its own responsibilities, which calls for a disclaimer of opinion.\n7. **Glenrock (B8).** Opening inventory affects Year 2 results and cash flows, not the closing balance sheet. Give an unmodified opinion on the balance sheet and a qualified one on the other statements.\n8. **Cash request (B3).** The Email from the Cinder Lane Engagement Partner asks for a cash sentence. Decline, because it would be a piecemeal opinion beside an adverse one.",
+      "followups": [
+        "Why does a disclaimer change the opening wording?",
+        "Why is Glenrock's balance sheet unmodified?",
+        "Why would a cash sentence mislead the bank?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00039.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Engagement Summaries.** Read each client alone. Decide whether the problem is a known misstatement or missing evidence, then use the team's view or the facts to judge how widely it spreads. For Elmswood, check the disclosure; for Fairhaven, which representations are refused; for Hollis, the amounts and qualitative factors. For Glenrock, ask which statements the missing count touches.\n\n**Email from the Cinder Lane Engagement Partner.** This is for the question about the bank's request. Compare what the bank wants added with the opinion you chose for Cinder Lane. The confirmation of accounts and the covenant are background.",
+      "followups": [
+        "What decides between a qualified and adverse opinion?",
+        "What is a piecemeal opinion?",
+        "How does a scope limitation differ from a misstatement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-AUD-00039.tbs-concept": 1,
+    "TBS-AUD-00039.tbs-steps": 1,
+    "TBS-AUD-00039.tbs-exhibits": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "TBS-AUD-00026",
+  "hash": "e97fbd1ff3c7",
+  "answers": [
+    {
+      "id": "TBS-AUD-00026.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A test of controls asks whether a control actually worked, for the whole period the auditor wants to rely on it.\n\n- **Match the test to the control.** Inspect documented approvals, reperform reconciliations and automated edits, and observe segregation of duties. Inquiry alone is never enough.\n- **Automated controls.** One test can cover the year if IT general controls over program changes and access are effective.\n- **Deviations.** A selected item with missing documentation counts as a deviation.\n- **Other periods.** Interim or prior-year results need more evidence before they cover this year.\n\nA working control lowers substantive testing of a material account but never removes it. See [Procedures Used to Test Controls](/aud/audit-evidence-and-procedures/tests-of-controls#procedures-used-to-test-controls).",
+      "followups": [
+        "When can prior-year control evidence be used?",
+        "How do you test a management review control?",
+        "What is needed to cover the period after interim testing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00026.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **PC-1 (B2).** Each hire leaves a record, so inspect a sample of new hires for approval dated before the first payroll.\n2. **PC-2 (B3).** An automated edit is tested by entering time records over 80 hours and testing the IT general controls.\n3. **PC-4 (B4).** Segregation of duties leaves little paper, so observe the treasurer and inspect the bank's list of authorized users.\n4. **PC-5 (B5).** Reperform selected reconciliations and inspect for the controller's review, because a signature alone proves little.\n5. **\"The HR manager's approval for one hire\".** Count it as a deviation, since nothing shows the hire was approved and replacement is not allowed.\n6. **\"The sample deviation rate does not exceed\".** Keep the original: 1 ÷ 60 = 1.7%, within the 2% expected rate, and nothing suggests a fictitious hire.\n7. **\"No further work on PC-1\".** Replace it with obtaining evidence about changes since September 30 and deciding what more is needed, such as a fourth-quarter sample.\n8. **\"Because PC-2 operated effectively\".** Delete it. A working control does not show that payroll expense is fairly stated.\n9. **\"The controller initialed all 26\".** Initials show a review happened, not how. Choose the revision that inspects how variances over $5,000 were investigated and resolved.\n10. **\"We will therefore use the Year 1 evidence\".** Keep it. This nonissuer's control is unchanged, checked by inquiry and inspection, and addresses no significant risk.",
+      "followups": [
+        "Why can't one hire be replaced with another?",
+        "Why isn't a controller's initials enough evidence?",
+        "How would the PCAOB treat prior-year evidence?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00026.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Payroll Controls and Test Plan.** Use each control's wording and type to pick a test and judge the memo. Note PC-1's expected and tolerable rates, the line about significant risk, and that reliance is planned for the year. You can skip the payroll expense total.\n\n**Results of Testing.** Check each memo passage against its control's row. For PC-1, note the sample period, the missing record, the replacement, and the untested months. For PC-3, note what was and was not examined. For PC-5, note how this year's work was done.",
+      "followups": [
+        "What is a deviation in a test of controls?",
+        "Why does inquiry alone not test a control?",
+        "How are IT general controls relevant to automated controls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-AUD-00026.tbs-concept": 1,
+    "TBS-AUD-00026.tbs-steps": 1,
+    "TBS-AUD-00026.tbs-exhibits": 1
+  }
+}

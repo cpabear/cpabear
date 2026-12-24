@@ -1,0 +1,47 @@
+{
+  "question": "TBS-AUD-00016",
+  "hash": "f198f0e312da",
+  "answers": [
+    {
+      "id": "TBS-AUD-00016.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Overall materiality drives several smaller amounts, each with its own job. The percentages here come from the firm's policy.\n\n- **Performance materiality.** It is set below materiality to leave room for undetected errors. Here it is 75%, 60%, or 50% of materiality, depending on how many risk factors apply.\n- **Particular items.** A lower materiality may apply to sensitive items, with the same percentage.\n- **Clearly trivial.** 5% of materiality. Misstatements at or below it are not accumulated.\n- **Tolerable misstatement.** It drives sample sizes.\n- **Revision.** If new information would have changed the original amount, recompute everything.\n\nBrightwick's new system and related party dealings shape these amounts. See [Performance Materiality](/aud/audit-planning-and-risk-assessment/materiality#performance-materiality).",
+      "followups": [
+        "How is tolerable misstatement related to performance materiality?",
+        "Why set lower materiality for related party transactions?",
+        "When must materiality be revised?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00016.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Planning performance materiality (first table, B2).** Only the new accounting system factor applies, because this is the fourth audit and Year 1 misstatements were $62,000, under 25% of $380,000. One factor gives 60%: $400,000 × 60% = $240,000.\n2. **Clearly trivial (first table, B3).** The policy sets this at 5% of overall materiality, so it is $400,000 × 5% = $20,000.\n3. **Related party performance materiality (first table, B4).** The policy applies the same 60% to the partner's lower $50,000 amount, giving $50,000 × 60% = $30,000.\n4. **Revised materiality (second table, B2 and B3).** The email says the actual figure would have been used, so materiality is $5,600,000 × 5% = $280,000. Performance materiality keeps 60%: $280,000 × 60% = $168,000.\n5. **Sample size (third table, B2).** Choose Tolerable misstatement, which drives the sample size for a test.\n6. **Prepaid insurance (B3).** Choose Clearly trivial amount, because it decides what is accumulated.\n7. **Uncorrected total (B4).** Choose Overall materiality, since this is a judgment about the opinion on the statements as a whole.\n8. **Omitted purchase (B5).** Choose Materiality for related party transactions, the lower amount set for that disclosure.\n9. **Remaining procedures (B6).** Choose Increase, because lower materiality calls for more substantive testing.",
+      "followups": [
+        "Would the $12,500 overstatement be accumulated after revision?",
+        "How does lower materiality change the extent of testing?",
+        "Which factors reduce the performance materiality percentage?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00016.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Firm Materiality Policy.** This gives the percentages and factors for the first table, the revision rule for the second, and each amount's purpose for the third.\n\n**Planning Memo.** Use the $400,000 and test each factor: the audit's age, last year's misstatements, and the new system and staff. The related party paragraph gives the separate amount for that item. The distributor description and the bank's focus on the benchmark change no amount.\n\n**Email from Engagement Partner.** It supplies the actual pretax income, says it would have been used at planning, and rules out unusual items. Use it for the second table and for the last decision in the third.",
+      "followups": [
+        "Which amount is used to decide the opinion?",
+        "What happens to performance materiality after a revision?",
+        "How does materiality affect sample sizes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-AUD-00016.tbs-concept": 1,
+    "TBS-AUD-00016.tbs-steps": 1,
+    "TBS-AUD-00016.tbs-exhibits": 1
+  }
+}

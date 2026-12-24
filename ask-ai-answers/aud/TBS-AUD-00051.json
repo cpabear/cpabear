@@ -1,0 +1,47 @@
+{
+  "question": "TBS-AUD-00051",
+  "hash": "be1c5b80cec6",
+  "answers": [
+    {
+      "id": "TBS-AUD-00051.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A firm's system of quality management works by risk: each quality risk gets a response aimed at it, and monitoring checks that the responses work.\n\n- **Deficiency.** A finding can show one when a needed response is missing, badly designed, or not operating. An isolated lapse may not. Fixing the engagements or the problem later does not erase it.\n- **Root cause and severity.** The firm asks why it happened, how severe it is, and how pervasive it is.\n- **Annual evaluation.** An unremediated deficiency that is severe but not pervasive leads to an \"except for\" conclusion. One that is severe and pervasive leads to an adverse conclusion.\n\nHere, judge each finding by its cause and by its status on September 30, Year 2. See [Monitoring and Remediation](/aud/ethics-professional-responsibilities-and-general-principles/quality-management#monitoring-and-remediation).",
+      "followups": [
+        "What makes a deficiency pervasive?",
+        "Who has ultimate responsibility for the system of quality management?",
+        "How does a peer review differ from the firm's own monitoring?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00051.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **R1 to R4 (first table, B2 to B5).** Match each response to its risk. For R1, the acceptance committee confirms that competent staff will be assigned before accepting. For R2, each new hire confirms independence before assignment, and all personnel do so annually. For R3, test the tool on data with known results and limit teams to the approved version. For R4, firm policy lists the matters that require consultation and requires documentation.\n2. **F1 (second table, B2, C2).** The firm's updated audit program dropped the cost-to-complete step on every construction audit. This is a deficiency, caused by a methodology tool that omitted a required step. Training was completed, so it is not the cause.\n3. **F2 (B3, C3).** Seven acquired staff skipped the confirmation because HR's process never reached them. It is a deficiency even though no prohibited interest turned up.\n4. **F3 (B4, C4).** The second partner approved by email, so the response operated. One missing sign-off is an isolated finding, caused by one person's oversight.\n5. **F4 (B5, C5).** Planned procedures were skipped in four of five Lakeport audits because two seniors were not replaced. This is a deficiency: too few people to meet deadlines.\n6. **Conclusion (third table, B2).** F4 is severe, not pervasive, and not remediated. F1 was severe and pervasive but has been remediated, and F2 is not severe. So the system gives reasonable assurance, except for matters related to the Lakeport deficiency.\n7. **Evaluator and next step (B3, B4).** The managing partner, who has ultimate responsibility, makes the evaluation. The firm then takes prompt action and communicates the conclusion to engagement teams and others affected.",
+      "followups": [
+        "When would the firm's conclusion be adverse?",
+        "Why doesn't Form QC apply to this firm?",
+        "Is an engagement quality review required for every audit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00051.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Quality Risk Register (Extract).** Use it for the first table. For each risk, find what could go wrong and at what point, then pick the response that acts there. The firm's lack of PCAOB registration matters for what follows the annual evaluation.\n\n**Year 2 Monitoring Results.** These are the four rows of the second table. Note how many engagements or people each finding touches, and whether it recurs across offices or partners.\n\n**Follow-up and Root Cause Notes.** Use this for each cause and for the third table. See what was actually done, such as an approval or a training course, and why a step was missed. For the annual conclusion, weigh each finding's severity, pervasiveness, and status on September 30.",
+      "followups": [
+        "What is a root cause analysis?",
+        "How do severity and pervasiveness differ?",
+        "What must the firm's annual evaluation consider?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-AUD-00051.tbs-concept": 1,
+    "TBS-AUD-00051.tbs-steps": 1,
+    "TBS-AUD-00051.tbs-exhibits": 1
+  }
+}

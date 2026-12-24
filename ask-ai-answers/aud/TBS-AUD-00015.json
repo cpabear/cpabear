@@ -1,0 +1,47 @@
+{
+  "question": "TBS-AUD-00015",
+  "hash": "ad41c1935d19",
+  "answers": [
+    {
+      "id": "TBS-AUD-00015.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Materiality for the financial statements as a whole is a percentage of a benchmark that fits what users focus on. AU-C 320 sets no percentage, so this firm's policy supplies them.\n\n- **Stable for-profit entity.** Use 5% of income before income taxes, excluding unusual or infrequent items that are not expected to recur.\n- **Thin or loss-making business.** Use 0.5% of total revenue if pretax income is under 2% of revenue, or there was a pretax loss in either of the two preceding years.\n- **Asset-focused entity, such as an investment fund.** Use 0.5% of total assets.\n- **Not-for-profit.** Use 1% of total expenses.\n\nFor planning before year end, use a reasonable forecast, or annualize if there is none. See [Materiality for the Financial Statements as a Whole](/aud/audit-planning-and-risk-assessment/materiality#materiality-for-the-financial-statements-as-a-whole).",
+      "followups": [
+        "Why exclude unusual gains from the benchmark?",
+        "Why is pretax income poor when earnings are near zero?",
+        "When should materiality be revised?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00015.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "The data for each client come from Client Planning Data, and the percentages from the Firm Materiality Policy.\n\n1. **Oakhollow (B2, C2).** It is stably profitable, so choose Income before income taxes. Remove the warehouse gain, which is infrequent and not expected to recur: $4,860,000 - $1,260,000 = $3,600,000. Then $3,600,000 × 5% = $180,000 of materiality.\n2. **Lumenhall (B3, C3).** Pretax income of $85,000 is under 2% of revenue, and it lost money in Year 1, so choose Total revenue, because a percentage of near-zero earnings would mislead. Then $24,600,000 × 0.5% = $123,000.\n3. **Harrowgate (B4, C4).** It is an investment fund whose users focus on its assets, so choose Total assets, the benchmark the policy sets for such entities. Then $86,400,000 × 0.5% = $432,000.\n4. **Wrenbrook (B5, C5).** It is a not-for-profit, so choose Total expenses, not revenue and support. Then $7,840,000 × 1% = $78,400.\n5. **Corvina (B6, C6).** It is stable and profitable, so choose Income before income taxes. There is no forecast and sales are steady, so annualize nine months: $2,430,000 ÷ 9 × 12 = $3,240,000. Then $3,240,000 × 5% = $162,000.",
+      "followups": [
+        "Why not use net assets for the fund?",
+        "What if Corvina's sales were seasonal?",
+        "How does performance materiality relate to these amounts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00015.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Firm Materiality Policy.** The table gives the benchmark and percentage for column B. The bullets below it say what to remove from income, when to use a forecast or annualize, and not to round.\n\n**Client Planning Data.** For each client, note the type of entity first. For profitable businesses, check the pretax income against revenue, any losses in the past two years, any one-time gains or losses, and whether a forecast exists. Corvina's months and steady sales matter. Then use the figure that matches the benchmark you chose. Not every balance listed is needed.",
+      "followups": [
+        "How do I annualize year-to-date results?",
+        "What counts as an unusual or infrequent item?",
+        "Which benchmark suits a not-for-profit entity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-AUD-00015.tbs-concept": 1,
+    "TBS-AUD-00015.tbs-steps": 1,
+    "TBS-AUD-00015.tbs-exhibits": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "TBS-AUD-00020",
+  "hash": "e059259bc0a3",
+  "answers": [
+    {
+      "id": "TBS-AUD-00020.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Auditors must find related party relationships, including ones management leaves out, and assess which estimates carry higher inherent risk.\n\n- **Related parties.** These include management, principal owners holding more than 10% of voting interests, their immediate families, and entities they control. Heavy dependence on a customer is not enough.\n- **Warning signs.** Significant unusual transactions call for inquiry, reading the agreement, and evaluating business purpose, authorization and accounting.\n- **Estimate risk factors.** Estimation uncertainty is imprecision in measurement. Complexity is in the method or data. Subjectivity is judgment in choosing assumptions. Bias risk is pressure to tilt the result.\n\nRavelston's list and estimates should be tested against the other evidence. See [Identifying Related Parties and Their Transactions](/aud/auditing-specific-accounts-and-transactions/auditing-related-parties#identifying-related-parties-and-their-transactions).",
+      "followups": [
+        "What makes a transaction significant and unusual?",
+        "Why does estimation uncertainty differ from subjectivity?",
+        "What should auditors do with an undisclosed related party?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00020.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **RLM lease (first table, B2).** The CEO owns RLM and the list includes it: Related party that management identified.\n2. **Ashvale and Thistlecombe (B3, B5).** Each is a Related party, or an indicator of one, that management did not identify. The CFO's wife owns Ashvale. Thistlecombe shares the CEO's home address.\n3. **Dunmore and Sallowfield (B4, B6).** Each is Not a related party. Buying much output, or holding 7%, gives no influence here.\n4. **Land sale (second table, B2).** Ask management who owns Thistlecombe and why the sale was made, read the sale agreement, and evaluate the business purpose, authorization and accounting.\n5. **Depreciation (third table, B2).** Choose None stands out: lower inherent risk, since it is simple and stable.\n6. **Remediation (B3).** Choose Estimation uncertainty: a regulator will choose the method, with costs from $800,000 to $6,000,000.\n7. **Credit losses (B4).** Choose Complexity, given more than 30 linked inputs from outside providers and invoice data.\n8. **Goodwill (B5).** Choose Subjectivity, because the discount rate chosen decides whether a $1,200,000 impairment is recorded.\n9. **Obsolescence (B6).** Choose Susceptibility to management bias: the cut to 2% despite more slow-moving items lifts income past the bonus trigger.",
+      "followups": [
+        "Why isn't a heavily dependent customer a related party?",
+        "How does a CFO's omission affect other evidence?",
+        "What procedures respond to possible management bias?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00020.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Management's Related Party List.** Use it to see which parties and dealings management reported. Compare every note against it for the first table.\n\n**Notes from Audit Procedures.** For each matter, look for who owns or controls the other party, family ties, ownership percentages, influence, and unusual terms. Matter N-4 also feeds the next step, so note the buyer's formation date, address, price and payment terms.\n\n**Significant Estimates.** For each estimate, ask what makes it hard: an unsettled future event, a complicated model, a judgment about an assumption, or a motive to shift the number. Amounts and materiality matter less than how each figure is measured. The CEO's bonus detail matters for the last one.",
+      "followups": [
+        "Who counts as immediate family?",
+        "What is a significant unusual transaction?",
+        "How are inherent risk factors identified?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-AUD-00020.tbs-concept": 1,
+    "TBS-AUD-00020.tbs-steps": 1,
+    "TBS-AUD-00020.tbs-exhibits": 1
+  }
+}

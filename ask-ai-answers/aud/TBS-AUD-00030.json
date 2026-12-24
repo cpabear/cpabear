@@ -1,0 +1,47 @@
+{
+  "question": "TBS-AUD-00030",
+  "hash": "df76ff22f1d0",
+  "answers": [
+    {
+      "id": "TBS-AUD-00030.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "For debt and equity, the auditor looks beyond agreeing balances to completeness, covenants, classification, and authorization.\n\n- **Lenders.** Confirm even zero-balance lenders, to find unrecorded borrowing.\n- **Covenants.** After a violation, debt is current unless the lender waives its demand right for more than one year from the balance sheet date.\n- **Refinancing.** Short-term debt is noncurrent only up to what a qualifying agreement, signed before issuance, makes available.\n- **Dividends.** A liability arises at declaration, on outstanding shares only.\n- **Analytics.** Compare differences with the procedure's threshold.\n\nThe Stonebridge memo's passages turn on these ideas. See [Covenants and Classification](/aud/auditing-specific-accounts-and-transactions/auditing-debt-and-equity#covenants-and-classification).",
+      "followups": [
+        "What does a debt covenant violation do to classification?",
+        "Why exclude treasury shares from dividends?",
+        "When can short-term debt be classified as noncurrent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00030.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **\"We did not send a request\".** Choose the revision that also sends Halvard a request, because a zero-balance lender can reveal unrecorded borrowing.\n2. **\"Because the replies agreed\".** Delete it. Agreeing balances say nothing about covenants, classification, or other debt.\n3. **\"Management computed the ratio\".** The audited ratio of 1.10 is below 1.25, so choose the revision saying the bank could demand repayment.\n4. **\"Because the waiver was obtained\".** The waiver ends March 31, Year 3, not more than one year after year end, so the whole $4,000,000 is current.\n5. **\"Because Stonebridge intends to refinance\".** The agreement provides $1,200,000, so that much is noncurrent and $300,000 is current.\n6. **\"Because the $48,000 difference\".** It exceeds the $20,000 threshold, so ask management for an explanation and corroborate it.\n7. **\"Dividends payable of $450,000\".** Treasury shares get no dividends, so only outstanding shares count: (900,000 - 60,000) × $0.50 = $420,000. Propose a $30,000 adjustment.\n8. **\"The dividend the board declared\".** Keep the original text. The dividend declared on February 2, Year 3, is not a liability at December 31, Year 2, but the team evaluates disclosure as a subsequent event.\n9. **\"We confirmed the shares authorized\".** Keep it. An independent transfer agent gives strong external evidence.\n10. **\"Because Keystone's reply agreed\".** Delete it. Share counts do not show authorization, which comes from board minutes.",
+      "followups": [
+        "Why is the threshold used instead of performance materiality?",
+        "Where does evidence of dividend authorization come from?",
+        "What if the waiver had run past one year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00030.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Debt Summary.** Use lenders, balances, rates, due dates, and the covenant to check the confirmation, covenant, refinancing, and interest passages. Note the line of credit's balance, the principal payment date, the recorded interest, and both coverage ratios, asking which ratio an auditor should rely on.\n\n**Minutes and Agreements.** Check the dividend passages against the declaration dates and share counts. Check the Ashcombe passage against the waiver's end date, and the Larchfield passage against the agreement's amount, date, and terms. The transfer agent note supports the capital stock passages.\n\n**Planning Notes.** Use the interest threshold and performance materiality for the interest passage, deciding which applies. The expected issuance date helps with the refinancing and waiver passages.",
+      "followups": [
+        "What does a confirmation of debt prove?",
+        "Why look at minutes after year end?",
+        "How is an interest expense expectation built?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-AUD-00030.tbs-concept": 1,
+    "TBS-AUD-00030.tbs-steps": 1,
+    "TBS-AUD-00030.tbs-exhibits": 1
+  }
+}

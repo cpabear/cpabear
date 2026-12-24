@@ -1,0 +1,47 @@
+{
+  "question": "TBS-AUD-00024",
+  "hash": "8e26dc9305cc",
+  "answers": [
+    {
+      "id": "TBS-AUD-00024.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Attribute sampling estimates how often a control fails, and the team relies on it only if the worst plausible rate is tolerable.\n\n- **Deviation.** Any failure of the control as described counts, including a missing document. An item the control never applied to is not one.\n- **Sample size.** One sample for several attributes must be as large as the biggest size any of them needs.\n- **Upper deviation rate.** This is the sample rate plus an allowance for sampling risk. Compare it, not the sample rate, with the tolerable rate.\n- **Nature of deviations.** Also consider why each happened, such as whether it could be intentional.\n\nLarkhaven's three controls are each judged separately against their own tolerable rate. See [Evaluating the Results](/aud/audit-sampling/sampling-for-tests-of-controls#evaluating-the-results).",
+      "followups": [
+        "Why compare the upper deviation rate, not the sample rate?",
+        "What happens when a control fails the test?",
+        "How should a voided invoice be handled?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00024.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Sample size (first table, B2).** The Sample Size Table gives 93 for A, 103 for B, and 66 for C. Take the largest, 103.\n2. **Credit approval (B2, C2, D2).** Invoice 41187 shipped on credit without approval. Invoice 45670 was paid in advance, and voided 43920 was properly replaced, so there is 1 deviation. The Evaluation Table gives 4.6%, within 5%: Rely on the control as planned.\n3. **Price (B3, C3, D3).** Invoices 44502, 49033, and 50214 differ from the list without approval, so there are 3 deviations. The upper rate is 7.4%, above 6%: Do not rely on the control as planned; assess control risk higher and expand substantive procedures.\n4. **Shipping documents (B4, C4, D4).** Invoice 47815 has no shipping document, and 52260 has the wrong one, so there are 2 deviations. The upper rate is 6.0%, within 7%. Both customers paid in full, which suggests real sales and lost paperwork: Rely on the control as planned.",
+      "followups": [
+        "Why isn't a wire-paid sale a deviation?",
+        "Why is a price below list a deviation?",
+        "Could the team treat pricing errors as anomalies?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00024.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Sampling Plan.** Note each attribute's tolerable and expected deviation rates, and that one sample serves all three. The wording of each control tells you what counts as a failure. The population details change no response.\n\n**Sample Size Table.** Look up each attribute's expected and tolerable rates, then decide which size one combined sample needs.\n\n**Evaluation Table.** Use the row for your sample size and the column for each attribute's deviation count.\n\n**Test Results.** For each invoice, decide whether the control applied and whether it failed. Check for voided invoices, sales not made on credit, price differences, and missing or wrong shipping documents. Note any customer payments too.",
+      "followups": [
+        "What makes something a deviation?",
+        "How does the tolerable rate affect sample size?",
+        "What is the risk of assessing control risk too low?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-AUD-00024.tbs-concept": 1,
+    "TBS-AUD-00024.tbs-steps": 1,
+    "TBS-AUD-00024.tbs-exhibits": 1
+  }
+}

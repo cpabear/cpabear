@@ -1,0 +1,47 @@
+{
+  "question": "TBS-AUD-00005",
+  "hash": "e70edc0fd4fd",
+  "answers": [
+    {
+      "id": "TBS-AUD-00005.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "What the auditor tells whom depends on the matter and on who needs it to oversee the company.\n\n- **Those charged with governance.** They hear the auditor's responsibilities, the planned scope and significant risks, and significant findings such as disagreements with management.\n- **Writing.** Significant deficiencies and material weaknesses go to them in writing, even if already fixed.\n- **Management.** Lesser deficiencies that merit attention go to management, as does identified fraud. Fraud goes to the committee too if it involves management or key control employees, or causes a material misstatement.\n- **Limits.** Procedure detail that would make tests predictable is left out. A written statement that there are no significant deficiencies is prohibited.\n\nSort each Tamsin Hollow matter into these. See [Communicating Deficiencies](/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#communicating-deficiencies).",
+      "followups": [
+        "What makes a deficiency a material weakness?",
+        "When must fraud reach those charged with governance?",
+        "Which communications may be oral?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00005.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Revenue risk response (B2).** The auditor must tell the committee the planned scope and significant risks. Communicate this to those charged with governance, orally or in writing.\n2. **Store counts (B3).** Naming the stores would end the surprise. Leave it out, so that the audit procedures do not become predictable.\n3. **Auditor's responsibilities (B4).** The committee has not seen the engagement letter, so communicate these responsibilities to those charged with governance, orally or in writing.\n4. **Journal entries and sales cutoff (B5, B6).** These are a significant deficiency and a material weakness. Both go to those charged with governance in writing, even though the cutoff problem was fixed.\n5. **Shrink reserve (B7).** A disagreement with management is a significant finding, even after it is resolved. Communicate it to those charged with governance, orally or in writing.\n6. **Purchasing letter (B8).** Do not provide the letter, because the standards prohibit a written statement that no significant deficiencies were found.\n7. **Theft (B9).** The clerk's theft is small and involved no member of management. Tell management; telling those charged with governance is not required.\n8. **Bank reconciliations (B10).** This lesser deficiency still merits attention. Communicate it to management; telling those charged with governance is not required.",
+      "followups": [
+        "Why is a remediated weakness still reported?",
+        "Why can't the auditor say there are no significant deficiencies?",
+        "When is oral communication not adequate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00005.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Audit Status Notes.** The planning bullets feed the rows on the revenue risk, the store counts and the auditor's responsibilities. Note who has seen the engagement letter. For the findings table, use both the facts and the partner's classification for each row. Ask who was involved and how large the amount is, and whether correcting a problem changes what must be communicated.\n\n**Email from Audit Committee Chair.** The first request relates to the store counts row, so weigh what advance notice would do to the counts. The second relates to the purchasing letter row, so decide whether the standards allow such a letter.",
+      "followups": [
+        "What must the auditor communicate about planned scope?",
+        "Who are those charged with governance?",
+        "How do significant deficiencies differ from other deficiencies?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-AUD-00005.tbs-concept": 1,
+    "TBS-AUD-00005.tbs-steps": 1,
+    "TBS-AUD-00005.tbs-exhibits": 1
+  }
+}

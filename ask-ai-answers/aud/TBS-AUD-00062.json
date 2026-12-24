@@ -1,0 +1,47 @@
+{
+  "question": "TBS-AUD-00062",
+  "hash": "55152d75ac61",
+  "answers": [
+    {
+      "id": "TBS-AUD-00062.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "The auditor tells those charged with governance what the audit does and does not do, and both sides share information.\n\n- **Responsibilities.** The audit gives reasonable, not absolute, assurance. It does not relieve management or the committee of their responsibilities.\n- **Scope and timing.** Give an overview, including how significant risks will be addressed. Avoid detail that would make procedures predictable.\n- **Findings.** Communicate significant findings, in writing when oral communication would not be adequate.\n- **Two-way exchange.** Ask what the committee knows about fraud and risks.\n\nBrindlewood is a nonissuer, so requirements that apply only to issuer audits do not belong in this overview. See [Planned Scope and Timing](/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#planned-scope-and-timing).",
+      "followups": [
+        "Who are those charged with governance?",
+        "Which findings count as significant?",
+        "How do AICPA and PCAOB requirements differ here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00062.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **\"Once we have audited\".** Replace it: the audit does not relieve management or the audit committee of their responsibilities.\n2. **\"Absolute assurance\".** Replace it with reasonable, rather than absolute, assurance about material misstatement, whether due to fraud or error. An audit may not detect every fraud.\n3. **\"We have identified three\".** Keep the original text. It matches the Planning Memo Excerpt and gives only a general response to each risk.\n4. **\"So that your community directors\".** Delete the text. Naming places and a date would make an unannounced count predictable.\n5. **\"Overall materiality\".** Replace it with the sentence saying we apply materiality using judgment about users' needs. Disclosing thresholds would show management which errors escape notice.\n6. **\"Any disagreements\".** Choose any disagreements with management, whether or not they are satisfactorily resolved. Resolved ones also inform the committee.\n7. **\"Uncorrected misstatements\".** Choose the uncorrected misstatements we accumulate, other than clearly trivial ones, and their effect on our opinion. Materiality is not the cutoff.\n8. **\"We will communicate significant findings\".** Keep the original text. Writing is required when oral communication would not be adequate, and oral matters are documented.\n9. **\"As generally accepted auditing standards require\".** Delete the text. GAAS does not require a yearly written independence confirmation for a nonissuer.\n10. **\"Please tell us\".** Keep the original text. The committee's knowledge of fraud and risks helps the audit, and sharing views runs both ways.",
+      "followups": [
+        "Why is naming the count locations a problem?",
+        "What goes in writing about internal control deficiencies?",
+        "Can the auditor still discuss independence with the committee?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00062.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Planning Memo Excerpt.** Check the sentence about significant risks against the listed risks and planned responses. Check the count sentence against the plan for unannounced counts. Check the materiality sentence against the materiality bullet, including firm practice on disclosure. The timing bullet supports the dates. The first bullet tells you Brindlewood is a nonissuer, which matters for the independence sentence.\n\n**Email from Audit Committee Chair.** The chair's three requests relate to the count sentence, the responsibility and assurance sentences, and the independence sentence. These show what the chair wants and believes. Check each request against the standards and the planning memo before acting on it.",
+      "followups": [
+        "What does reasonable assurance mean?",
+        "How much detail about procedures is too much?",
+        "What should the auditor ask the audit committee?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-AUD-00062.tbs-concept": 1,
+    "TBS-AUD-00062.tbs-steps": 1,
+    "TBS-AUD-00062.tbs-exhibits": 1
+  }
+}

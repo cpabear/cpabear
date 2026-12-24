@@ -1,0 +1,47 @@
+{
+  "question": "TBS-AUD-00053",
+  "hash": "cbfc92a888b4",
+  "answers": [
+    {
+      "id": "TBS-AUD-00053.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Professional skepticism means questioning the evidence without assuming that management is either honest or dishonest.\n\n- **Management bias.** A change in an estimate's method without improved circumstances is a warning sign. It is not by itself a misstatement.\n- **All evidence counts.** Weigh evidence that contradicts management, including relevant events after year end, and document how you resolved it.\n- **Traps.** Long relationships, trust in an approved tool, and looking only for support weaken judgment.\n- **Evaluation.** A judgment is assessed on the facts known up to the report date.\n\nHere, management halved a reserve percentage while signs of weak demand grew. See [Professional Skepticism](/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#professional-skepticism).",
+      "followups": [
+        "What are common signs of management bias?",
+        "What is automation bias?",
+        "How does familiarity threaten skepticism?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00053.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Six prior audits.** Replace it with the indicator-of-bias wording. Past honesty is not evidence, and presuming the CFO lied goes too far.\n2. **Sales manager interviews.** Keep the original text, because people outside accounting can reveal what management's explanation omits.\n3. **Ridgeline letter.** Say it gives little evidence: the Evidence exhibit shows it is unsigned, not binding, and lists no quantities or prices.\n4. **January and February sales.** Say they are evidence about value at December 31. Demand had already fallen in Year 2, so the low prices reflect a year-end condition.\n5. **Trade report and managers' comments.** Keep the original text, since contradictory information on a significant matter must be addressed in the documentation.\n6. **CFO's bonus.** Say the change creates a bias risk. The old method adds $620,000 of reserve, so EBITDA is $9,240,000 - $620,000 = $8,620,000, under the $9,000,000 threshold.\n7. **Tool output.** Agree the emailed file to the perpetual records and test last-sale dates, because an approved tool is only as good as its data.\n8. **Uncorrected misstatements.** Indicators of bias are not misstatements, so develop your own estimate or range using the selling prices after year end.\n9. **CFO's twelve years.** Delete the text, because a friendly history is a familiarity threat and no evidence about the reserve.\n10. **Year 3 results.** Say the judgment is evaluated on facts known up to the report date, so document the evidence and its weighing.",
+      "followups": [
+        "How does an auditor develop a point estimate or range?",
+        "Which events after year end affect an estimate?",
+        "Are written representations enough to support an estimate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00053.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Email from the Chief Financial Officer.** Check the passages about the change in method, the CFO's explanation, and past trust against it. Note the old and new reserve percentages, the reserve under each method, and the reason given for the change.\n\n**Evidence Obtained by the Engagement Team.** Check the Ridgeline passage against the letter's terms. Check the sales and contradiction passages against the sales register, interviews, and trade report. Use the bonus minutes, with preliminary EBITDA, for the CFO's bonus, and the analytics tool row for the data passage, including where its file came from. The count observation and overall materiality change none of the choices.",
+      "followups": [
+        "What makes audit evidence reliable?",
+        "Why does an incentive matter when evaluating estimates?",
+        "What must the auditor document about contradictory information?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-AUD-00053.tbs-concept": 1,
+    "TBS-AUD-00053.tbs-steps": 1,
+    "TBS-AUD-00053.tbs-exhibits": 1
+  }
+}

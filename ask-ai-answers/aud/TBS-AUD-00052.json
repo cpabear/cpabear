@@ -1,0 +1,47 @@
+{
+  "question": "TBS-AUD-00052",
+  "hash": "3707fed967a2",
+  "answers": [
+    {
+      "id": "TBS-AUD-00052.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Independence rules depend on which standards govern the engagement, so test each audit under its own rules.\n\n- **GAGAS nonaudit services.** Management must name someone with suitable skill, knowledge, or experience to oversee the service. Assuming a management responsibility impairs independence, whatever safeguards apply.\n- **GAGAS threats.** They include self-interest, self-review, bias, familiarity, undue influence, management participation, and structural threats.\n- **DOL rules for ERISA plans.** They define who is a member of the firm and bar financial interests in the plan and its sponsor, with limited exceptions. They can be stricter than the AICPA Code.\n\nThe county requests and threats fall under GAGAS, and the Quenby items fall under the DOL rules. See [Government Auditing Standards (GAO)](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#government-auditing-standards-gao).",
+      "followups": [
+        "What counts as a management responsibility?",
+        "How do bias and undue influence threats differ?",
+        "Who is a member of the firm under DOL rules?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00052.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Financial statements (first table, B2).** Preparing them entirely from the trial balance is a significant threat. The deputy finance director can oversee it, so provide it only with safeguards, and document both.\n2. **Invoices and federal awards schedule (B3, B4).** Approving invoices is a management responsibility, so it impairs independence. For the schedule, no one at the county can oversee the work, so do not provide it.\n3. **Threats (second table, B2 to B4).** Loyalty to the county executive's political rival is bias. A threat to drop the firm unless a finding is removed is undue influence. An internal audit division that reports to the finance director raises a structural threat.\n4. **Toledo tax partner (third table, B2).** A partner is a member anywhere. However, the firm is new, the stock is publicly traded, and the sale on February 20 came before the March 3 engagement letter. No impairment.\n5. **Audit manager and senior associate (B3, B4).** The Dayton office performs the audit, so the manager is a member. The April 2 purchase impairs independence. The Toledo associate has no role and is not in a participating office, so is not a member.\n6. **Bookkeeping and tax returns (B5, B6).** Keeping the plan's records impairs independence, even with Quenby's review. Preparing the sponsor's tax returns is a permitted other service.\n7. **Former payroll employee (B7).** She worked at Quenby during part of Year 2 and is on the audit team, so independence is impaired.",
+      "followups": [
+        "Would the Toledo partner's later purchase matter?",
+        "What safeguards could apply to preparing financial statements?",
+        "Why is the DOL bookkeeping rule stricter than AICPA's?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-AUD-00052.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Email from the County Finance Director.** This drives the first table. For each request, ask whether the firm would be making management's decisions, and who at the county could oversee the work. Note each person's qualifications and leave dates. You can skip the population figure and the expected rise in awards.\n\n**Quenby 401(k) Plan: Independence Inquiry Results.** This is for the third table. Note each person's office and role, the dates of any stock trades or employment, and the engagement letter and planning dates above the table. The plan's net assets change no answer.\n\n**Independence Manual (Excerpt).** Use it to decide who is a member of the firm, which periods count, and whether the new-auditor exception on sponsor stock fits an item.",
+      "followups": [
+        "What periods do the DOL independence rules cover?",
+        "What makes someone suitable to oversee a nonaudit service?",
+        "What is a self-review threat?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-AUD-00052.tbs-concept": 1,
+    "TBS-AUD-00052.tbs-steps": 1,
+    "TBS-AUD-00052.tbs-exhibits": 1
+  }
+}
