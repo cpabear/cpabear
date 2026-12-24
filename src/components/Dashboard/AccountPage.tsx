@@ -397,7 +397,7 @@ function DeleteAccount({ account }: { account: AccountInfo }): React.JSX.Element
       <p className={styles.sectionLead}>
         Permanently delete your account and everything tied to it: your sign-in methods,
         your Ask AI chats and ratings, your question counts, and your reading and practice history. This
-        cannot be undone. The book stays free to read without an account.
+        cannot be undone. You can still read the book without an account.
       </p>
 
       {account.impersonatedBy ? (

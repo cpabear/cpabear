@@ -12,7 +12,7 @@ These terms are an agreement between you and CPA Bear, the project that runs cpa
 
 ## What CPA Bear is
 
-CPA Bear is a free study aid for the CPA exam: a textbook, practice questions and simulations, flashcards, and an AI assistant.
+CPA Bear is a study aid for the CPA exam: a textbook, practice questions and simulations, flashcards, and an AI assistant.
 
 - **It is independent.** CPA Bear is not affiliated with, endorsed by, or approved by the AICPA, NASBA, Prometric, or any state board of accountancy. The exam view resembles the exam's screen so that you can practice, and nothing more.
 - **It is not professional advice.** Nothing here is accounting, tax, legal, or investment advice. Do not rely on it for a client, a tax return, or a business decision.
@@ -37,6 +37,14 @@ Ask AI's answers are written by an AI model, not by a person, and nobody checks 
 - Your questions stay yours. You let us store them and use them, as the [Privacy Policy](/privacy) describes, to run and improve CPA Bear and for research.
 - You may use the answers you get for your own studies.
 
+## Paid features
+
+Everything on CPA Bear is free today. We may add paid features later, and parts that are free now may change, get different limits, or become paid. If we do:
+
+- **You will see the terms before you buy:** the price, what you get, whether it renews, how to cancel, and when you can get a refund.
+- **We will charge you only for what you choose to buy.** Having a free account never signs you up for a paid one.
+- **An app store's own rules also apply** to anything you buy through it.
+
 ## Rules for using the site
 
 Do not:
@@ -55,7 +63,7 @@ If you send us a correction or an idea, you let us use it freely, without owing 
 
 ## Changes to CPA Bear
 
-CPA Bear is in development. We may add, change, or remove parts of it, or close it, at any time. If we close it or end accounts, we will give notice on the site when we can. If we ever offer something paid, we will tell you the price and terms before you buy, and nothing you use for free will start charging you by itself.
+CPA Bear is in development. We may add, change, or remove parts of it, or close it, at any time. If we close it or end accounts, we will give notice on the site when we can.
 
 ## If you break these terms
 
@@ -63,7 +71,7 @@ We may limit, suspend, or delete an account that breaks these terms or puts the 
 
 ## No warranty
 
-CPA Bear is free and provided "as is" and "as available". As far as the law allows, we make no warranties about it, express or implied, including that it is accurate, that it suits a particular purpose, that it does not infringe anyone's rights, or that it will always work.
+CPA Bear is provided "as is" and "as available". As far as the law allows, we make no warranties about it, express or implied, including that it is accurate, that it suits a particular purpose, that it does not infringe anyone's rights, or that it will always work.
 
 ## Limit on liability
 

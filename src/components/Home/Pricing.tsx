@@ -46,7 +46,7 @@ type Plan = {
   recommended?: boolean;
 };
 
-const ASSURANCES = ["No credit card", "No trial period", "No expiry"];
+const ASSURANCES = ["No credit card", "No trial period"];
 
 function usePlans(): Plan[] {
   const { counts } = useHomeContent();
@@ -80,7 +80,7 @@ function usePlans(): Plan[] {
       name: "Free Member",
       art: { src: "/img/home/bear-member.webp", width: 184, height: 288 },
       description: "Sign up for free to ask AI as you study.",
-      note: "Free forever",
+      note: "With Google, GitHub, or an email address",
       features: [
         ...shared,
         {
@@ -200,9 +200,8 @@ export default function Pricing() {
   return (
     <div className={styles.pricing}>
       <SectionHeading id="pricing" title="Pricing">
-        The textbook and every practice question are free, with no account.
-        Create a free account to ask AI about the section or question on your
-        screen.
+        Everything is free today. Read and practice without an account, or
+        create one to ask AI about the section or question on your screen.
       </SectionHeading>
 
       <ul className={styles.assurances}>

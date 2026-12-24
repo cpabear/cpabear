@@ -40,6 +40,10 @@ While you are signed in, we save:
 
 Flashcards save nothing about your progress.
 
+### Payments
+
+Nothing on CPA Bear costs money today, so we collect no payment details. If we add paid features, a payment company or an app store will handle your card, and before anyone can buy, this policy will say what we receive and keep.
+
 ## What we use it for
 
 - **To run CPA Bear:** to sign you in, show your history, answer your questions, keep to the daily limit, send the emails you ask for (to verify your address or reset your password), and keep the site secure.

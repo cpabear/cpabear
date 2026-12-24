@@ -619,6 +619,8 @@ A reader who signs in (see Sign-in under [Ask AI](#ask-ai)) has an account page,
 
 - **Change the policy with the code.** When the site starts to save something new, keeps it longer, sends it to another company, or uses it for something else, change `src/pages/privacy.md` (and its date) in the same pull request, and check the home page's frequently asked questions, the About page, and the text under the sign-in card. Data already saved keeps the promises made when it was saved: a new purpose needs readers' consent.
 - **Study data** is the reading and practice history, Ask AI's chats, and ratings. It may be used to run and improve CPA Bear and for research. Research publishes only totals and statistics, or examples that identify no one, and leaves out readers who asked to be left out.
+- **Paid features are likely later.** Say what is free as a fact about today ("Everything is free today"), and never promise it for good: no "free forever", "no expiry", "no paywall", or "stays free". Before the first paid plan ships, update Paid features in the terms, Payments in the privacy policy, and the home page's pricing table and frequently asked questions, the About page, and every "free" in the site's descriptions.
+- **Headings.** Both pages carry the `legal-page` class (`wrapperClassName` in their front matter), which gives them more space above each `##` and `###` (`custom.css`).
 - **The pages promise a contact address,** `privacy@cpabear.com`, and an answer within 30 days.
 
 ## Flashcards

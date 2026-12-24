@@ -18,8 +18,8 @@ function useItems(): Item[] {
   const simulations = Object.values(counts.simulations).reduce((sum, count) => sum + count, 0);
   return [
     {
-      q: "Is it really free?",
-      a: "Yes. The textbook and every practice question are free, with no paywall and no trial. An account is free too, and it lets you ask Ask AI your own questions.",
+      q: "Is it free?",
+      a: "Yes, everything is free today: the textbook, the practice questions and simulations, the flashcards, and an account, which lets you ask Ask AI your own questions. We may add paid features later. If we do, you will see the price before you buy, and we will charge you only for what you choose.",
     },
     {
       q: "Can I pass the exam with CPA Bear alone?",
