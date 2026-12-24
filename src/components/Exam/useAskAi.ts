@@ -24,7 +24,7 @@ export function takeTest(exam: Exam): KeptTest | null {
 }
 
 /** What Ask AI calls a question of the test. */
-function attachment(question: Question, number: number): QuestionAttachment {
+export function attachmentOf(question: Question, number: number): QuestionAttachment {
   const label = `Question ${number}`;
   return question.kind === "tbs"
     ? { id: question.id, kind: "simulation", label }
@@ -70,7 +70,7 @@ export function useAskAi(props: {
     if (!visible) return;
     setAskScreen({
       title: exam.title,
-      question: question && attachment(question, number),
+      question: question && attachmentOf(question, number),
       workOn: (id) => workOn(id, latest.current.questionOf(id), latest.current.session),
     });
   }, [visible, exam.title, question, number, answers, responses, revealed]);

@@ -24,7 +24,7 @@ import { SimulationItem } from "./simulation/SimulationItem";
 import { scoreSimulation, simulationAttempted } from "./simulation/responses";
 import type { ResponseChanges } from "./simulation/types";
 import type { Exam, Question } from "./types";
-import { takeTest, useAskAi } from "./useAskAi";
+import { attachmentOf, takeTest, useAskAi } from "./useAskAi";
 
 import "./fonts.css";
 import "./reset.css";
@@ -347,6 +347,7 @@ export default function ExamShell(props: ExamShellProps) {
                   {question ? (
                     <McqItem
                       question={question}
+                      attachment={attachmentOf(question, session.itemIndex + 1)}
                       selected={selected}
                       onSelect={(choiceId) => pick(item.id, choiceId)}
                     />

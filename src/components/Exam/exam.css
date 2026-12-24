@@ -5,9 +5,11 @@
  * rearranges it for phones, which the exam itself does not run on.
  *
  * It has a look of its own, the exam's, and stays light: none of the book's
- * colors, typefaces, dark mode, or text size reach it (reset.css). Its capitals
- * are the exam's too. The class names are global, not a CSS module's, so that
- * the file stays close to the test bank's (github.com/cpabear/testbank).
+ * colors, typefaces, dark mode, or text size reach it (reset.css), except in
+ * what follows an answer, which the exam does not have and which looks as it
+ * does in the book. Its capitals are the exam's too. The class names are
+ * global, not a CSS module's, so that the file stays close to the test bank's
+ * (github.com/cpabear/testbank).
  */
 
 /*
@@ -21,6 +23,11 @@
   overflow: clip;
   contain: layout;
   container: exam / size;
+
+  /* The book's link color and interface typeface, for the explanations.
+     reset.css gives the exam others under the same names. */
+  --exam-book-link: var(--ifm-color-primary);
+  --exam-book-font: var(--ifm-font-family-base);
 }
 
 .exam-frame[hidden] {
@@ -690,102 +697,286 @@
   margin: 0 2px 16px 8px;
 }
 
-.exam-mcq__option input {
+.exam-mcq__radio {
+  position: relative;
   flex: none;
   width: 13px;
   height: 13px;
   margin: 3px 25.5px 0 0;
+}
+
+.exam-mcq__radio input {
+  display: block;
+  width: 100%;
+  height: 100%;
   cursor: pointer;
+}
+
+.exam-mcq__choice {
+  flex: 1;
+  min-width: 0;
 }
 
 .exam-mcq__option label {
+  display: block;
+  width: fit-content;
   max-width: 777px;
   padding-bottom: 2px;
   cursor: pointer;
-}
-
-.exam-mcq__options--answered :is(input, label) {
-  cursor: default;
-}
-
-.exam-mcq__option--correct {
-  background: var(--exam-green);
-  color: #fff;
-}
-
-.exam-mcq__option--incorrect {
-  background: var(--exam-red);
-  color: #fff;
 }
 
 .exam-mcq__option label p {
   margin: 0;
 }
 
-.exam-mcq__verdict {
+/* ---- After an answer -------------------------------------------------- */
+
+/*
+ * The exam shows no results, so this part is the book's: it follows the
+ * practice questions in the chapters (MultipleChoice/styles.module.css), whose
+ * sizes at the default text size are written here in px. Each row reaches 12px
+ * past the text on both sides with that much padding inside, so nothing in it
+ * moves when the reader answers. The palette's colors are the light ones in
+ * both color modes (custom.css sets them on .exam-frame).
+ */
+.exam-mcq--answered {
+  /* Read by the suggested questions for Ask AI (MultipleChoice/AskMore.tsx). */
+  --mc-text: #111827;
+  --mc-text-quiet: #6b7280;
+}
+
+.exam-mcq--answered .exam-mcq__options {
+  grid-auto-rows: auto;
+  gap: 6px;
+  padding: 21px 0 8px 13px;
+}
+
+.exam-mcq--answered .exam-mcq__option {
+  max-width: 884px;
+  margin: 0 0 0 -4px;
+  padding: 12px;
+  border-radius: 6px;
+}
+
+.exam-mcq--answered .exam-mcq__option--correct {
+  background: color-mix(in srgb, var(--cpab-right-fill) 55%, #fff);
+}
+
+.exam-mcq--answered .exam-mcq__option--incorrect {
+  background: color-mix(in srgb, var(--cpab-wrong-fill) 55%, #fff);
+}
+
+.exam-mcq--answered :is(input, label) {
+  cursor: default;
+}
+
+/* The radios become the book's rings, a little smaller than the marks. */
+.exam-mcq--answered .exam-mcq__radio input {
   position: absolute;
-  top: 2px;
-  left: -22px;
+  inset: calc(50% - 8px);
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 1.5px #9ca3af;
+  opacity: 0.6;
+  appearance: none;
 }
 
-.exam-mcq__option--correct .exam-mcq__verdict {
-  color: #397f39;
+.exam-mcq__mark {
+  position: absolute;
+  inset: calc(50% - 9px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #c8f6d0;
+  color: #006e30;
+  pointer-events: none;
+  animation: exam-mark-in 0.16s ease-out;
 }
 
-.exam-mcq__option--incorrect .exam-mcq__verdict {
-  top: 1px;
-  color: var(--exam-red);
+.exam-mcq__mark svg {
+  width: 11px;
+  height: 11px;
 }
 
-/* ---- The explanation, under the choices once one is picked ------------ */
+.exam-mcq__option--correct[data-picked] .exam-mcq__mark {
+  background: var(--cpab-right-accent);
+  color: var(--cpab-on-green);
+}
 
+.exam-mcq__option--incorrect .exam-mcq__mark {
+  background: var(--cpab-wrong-accent);
+  color: var(--cpab-on-accent);
+}
+
+@keyframes exam-mark-in {
+  from {
+    transform: scale(0.8889);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .exam-mcq__mark {
+    animation: none;
+  }
+}
+
+/* A choice's explanation, under it: the text in the book's typeface, beside a
+   bar that runs down from the middle of the radio. */
+.exam-note {
+  --note-bar: #e5e7eb;
+  --note-code: #374151;
+  --note-code-fill: #f3f4f6;
+  --ifm-font-family-base: var(--exam-book-font);
+
+  max-width: 777px;
+  margin-top: 6px;
+  color: #374151;
+  font: 14.7px/1.6 var(--exam-book-font);
+  letter-spacing: normal;
+  word-spacing: normal;
+}
+
+.exam-mcq__option--correct .exam-note {
+  --note-bar: var(--cpab-right-accent);
+  --note-code: #006e30;
+  --note-code-fill: #c8f6d0;
+}
+
+.exam-mcq__option--incorrect .exam-note {
+  --note-bar: var(--cpab-wrong-accent);
+  --note-code: #ad0010;
+  --note-code-fill: #ffe0db;
+}
+
+.exam-note__text {
+  position: relative;
+  padding: 2px 0;
+  /* So that it clears the card's edge when it scrolls into view (McqItem.tsx). */
+  scroll-margin-bottom: 24px;
+}
+
+.exam-note__text::before {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  /* The radio's middle: half its width and the space after it. */
+  left: -33px;
+  width: 2px;
+  background: var(--note-bar);
+  content: "";
+}
+
+/* On the picked choice the bar fades out above the suggested questions. */
+html:not([data-ask-ai="off"]) .exam-mcq__option[data-picked] .exam-note__text::before {
+  bottom: -14px;
+  background: linear-gradient(to bottom, var(--note-bar) calc(100% - 28px), transparent);
+}
+
+.exam-note__verdict {
+  margin-bottom: 4px;
+  color: var(--cpab-wrong);
+  font-weight: 600;
+}
+
+.exam-mcq__option--correct .exam-note__verdict {
+  color: var(--cpab-right);
+}
+
+.exam-note .exam-prose > :not(:first-child) {
+  margin-top: 6px;
+}
+
+/* The suggested questions keep the room their stylesheet gives them, which
+   the exam's plain buttons would take away. */
+.exam .exam-note [data-ask-ai-control] button {
+  padding: 3px 8px;
+}
+
+.exam .exam-note [data-ask-ai-control] button:not([data-used]) {
+  color: var(--mc-text);
+}
+
+/* The explanation of the whole question, under a quiet label that names it. */
 .exam-explanation {
+  --note-code: #111827;
+  --note-code-fill: #f3f4f6;
+  --ifm-font-family-base: var(--exam-book-font);
+
   box-sizing: content-box;
   max-width: 880px;
   margin: 8px 0 24px 102px;
-  padding: 16px 24px 0 0;
-  border-top: 1px solid #ccc;
+  padding-right: 24px;
+  color: #374151;
+  font: 15.2px/1.7 var(--exam-book-font);
+  letter-spacing: normal;
+  word-spacing: normal;
 }
 
 .exam-explanation h2 {
   margin: 0 0 8px;
-  color: var(--exam-teal);
-  font: 700 18px/24px var(--exam-condensed);
-  letter-spacing: 0;
+  color: #6b7280;
+  font-weight: 500;
+  font-size: 14px;
 }
 
-.exam-explanation * + h2 {
-  margin-top: 24px;
-}
-
-.exam-explanation dl {
-  margin: 0;
-}
-
-.exam-explanation dl > div + div {
-  margin-top: 14px;
-}
-
-.exam-explanation dt {
-  font-weight: 700;
-}
-
-.exam-explanation dt p {
-  display: inline;
-}
-
-.exam-explanation dd {
-  margin: 2px 0 0;
+.exam-explanation .exam-prose > :not(:first-child) {
+  margin-top: 8px;
 }
 
 .exam-explanation__source {
-  margin: 24px 0 0;
-  color: #555;
+  margin: 20px 0 0;
+  color: #6b7280;
+  font-size: 13px;
 }
 
-.exam-explanation__source a {
-  color: var(--exam-teal);
-  text-decoration: underline;
+:is(.exam-note, .exam-explanation) :is(b, strong, th) {
+  font-weight: 600;
+}
+
+:is(.exam-note, .exam-explanation) a {
+  color: var(--exam-book-link);
+  text-decoration: underline 1px var(--cpab-link-underline);
+  text-underline-offset: 0.15em;
+}
+
+:is(.exam-note, .exam-explanation) a:hover {
+  text-decoration-color: currentColor;
+}
+
+:is(.exam-note, .exam-explanation) :not(pre) > code {
+  padding: 1px 5px;
+  border-radius: 4px;
+  background: var(--note-code-fill) !important;
+  color: var(--note-code) !important;
+  font: 0.93em/1.5 var(--ifm-font-family-monospace);
+}
+
+/* The chapters' tables: rules in the text color between rows and columns, and
+   more room around them, and around a journal entry, than between paragraphs. */
+:is(.exam-note, .exam-explanation) .exam-prose table {
+  margin-left: 24px;
+  color: #111827;
+}
+
+:is(.exam-note, .exam-explanation) .exam-prose > :is(table, div):not(:first-child),
+:is(.exam-note, .exam-explanation) .exam-prose > :is(table, div) + :not(:first-child) {
+  margin-top: 23px;
+}
+
+:is(.exam-note, .exam-explanation) .exam-prose :is(th, td) {
+  padding: 8px 12px;
+  border: 1px solid currentColor;
+  border-inline-width: 0;
+}
+
+:is(.exam-note, .exam-explanation) .exam-prose :is(th, td) + :is(th, td) {
+  padding-left: 12px;
+  border-left-width: 1px;
 }
 
 /* ---- Tool windows ----------------------------------------------------- */
@@ -1481,7 +1672,11 @@
   }
 
   .exam-mcq__option label {
-    flex: 1;
+    width: auto;
+  }
+
+  .exam .exam-note [data-ask-ai-control] button {
+    padding-block: 9px;
   }
 
   /* One row to swipe, whatever the number of questions. */
@@ -1748,22 +1943,21 @@
     margin-top: 6px;
   }
 
-  /* A choice's room is its own, not the tallest one's. The mark beside it
-     once answered takes the space at its left. */
+  /* A choice's room is its own, not the tallest one's. */
   .exam-mcq__options {
     grid-auto-rows: auto;
     margin: 0;
-    padding: 20px 0 12px 20px;
+    padding: 20px 0 12px;
   }
 
   .exam-mcq__option {
     margin: 0 0 4px;
   }
 
-  .exam-mcq__option input {
+  .exam-mcq__radio {
     width: 18px;
     height: 18px;
-    margin: 11px 10px 0 4px;
+    margin: 11px 10px 0 0;
   }
 
   .exam-mcq__option label {
@@ -1771,10 +1965,30 @@
     padding: 10px 8px 10px 0;
   }
 
-  .exam-mcq__verdict,
-  .exam-mcq__option--incorrect .exam-mcq__verdict {
-    top: 11px;
-    left: -21px;
+  /* Once answered, a row's fill reaches the edges of the card, through the
+     body's padding, as a chapter's question reaches those of the screen. */
+  .exam-mcq--answered .exam-mcq__options {
+    gap: 4px;
+    padding: 18px 0 8px;
+  }
+
+  .exam-mcq--answered .exam-mcq__option {
+    max-width: none;
+    margin: 0 -16px 0 -14px;
+    padding: 2px 16px 12px 14px;
+    border-radius: 0;
+  }
+
+  .exam-mcq--answered .exam-mcq__option label {
+    padding-block: 10px 0;
+  }
+
+  .exam-note {
+    max-width: none;
+  }
+
+  .exam-note__text::before {
+    left: -20px;
   }
 
   /* What is wider than the screen scrolls by itself. */
@@ -1787,6 +2001,18 @@
 
   .exam-prose :is(th, td) + :is(th, td) {
     padding-left: 18px;
+  }
+
+  :is(.exam-note, .exam-explanation) .exam-prose table {
+    margin-left: 0;
+  }
+
+  :is(.exam-note, .exam-explanation) .exam-prose :is(th, td):first-child {
+    padding-left: 0;
+  }
+
+  :is(.exam-note, .exam-explanation) .exam-prose :is(th, td):last-child {
+    padding-right: 0;
   }
 
   .exam-prose ul,

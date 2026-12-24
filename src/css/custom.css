@@ -9,8 +9,11 @@
    teal, Warning and Caution orange, Danger red. Practice questions use the
    right and wrong colors. Admonition fills are faint, so body text keeps at
    least 13:1 on them in light mode and 11:1 in dark mode; every title and
-   colored text passes 4.5:1 on its own fill. Keep DESIGN.md in step. */
-:root {
+   colored text passes 4.5:1 on its own fill. Keep DESIGN.md in step.
+   The exam view (.exam-frame) stays light in dark mode, so it takes these
+   values again under it, for the explanations it shows after an answer. */
+:root,
+.exam-frame {
   --ifm-color-primary: #008940;
   --ifm-color-primary-dark: #007b3a;
   --ifm-color-primary-darker: #007436;
@@ -71,7 +74,9 @@
   /* A question's ID under its label: pale on purpose, so it stays out of
      the way of the label and the question (2.0:1 on the page). */
   --cpab-question-id: #b4b9c1;
+}
 
+:root {
   --ifm-code-font-size: 95%;
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
 

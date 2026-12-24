@@ -171,9 +171,11 @@ The exam view of a practice set or session (`src/components/Exam`) copies the CP
 |---|---|---|
 | Teal | `#043a4e` | The ribbon, window title bars, icons, and links |
 | Orange | `#d5440b` | Try Again, the current testlet and question number, and the card's left edge |
-| Green | `#008040` | Close Practice Test and the correct answer |
-| Red | `#b94a48` | A wrong pick |
+| Green | `#008040` | Close Practice Test |
+| Red | `#b94a48` | A wrong response in a simulation's answers |
 | Page | `#ececec` | Behind the question card |
+
+What follows an answer to a multiple-choice question is the exception. The exam has nothing like it, so it looks as it does in the chapters, in the palette's right and wrong colors and Inter, and always with their light values: `custom.css` sets the light palette on `.exam-frame` as well as `:root`. `exam.css` writes out the grays and the tints for code that `src/components/MultipleChoice/styles.module.css` does.
 
 ### Contrast rules
 
