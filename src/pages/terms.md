@@ -1,6 +1,7 @@
 ---
 title: Terms of Service
 description: The terms for using CPA Bear, its accounts, and Ask AI.
+wrapperClassName: mdx-wrapper legal-page
 ---
 
 # Terms of Service

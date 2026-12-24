@@ -1,6 +1,7 @@
 ---
 title: Privacy Policy
 description: What CPA Bear saves about you, what it is used for, who else handles it, and how to see, pause, or delete it.
+wrapperClassName: mdx-wrapper legal-page
 ---
 
 # Privacy Policy

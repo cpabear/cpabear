@@ -513,6 +513,20 @@ svg[id^="mermaid-svg"] .edgeLabel foreignObject {
   font-size: calc(var(--ifm-h1-font-size) * var(--cpab-text-scale));
 }
 
+/* The terms and the privacy policy (wrapperClassName in their front matter)
+   are long and made to be scanned, so their sections stand well apart. */
+.legal-page article h2 {
+  margin-top: 3.5rem;
+}
+
+.legal-page article h3 {
+  margin-top: 2.5rem;
+}
+
+.legal-page article h2 + h3 {
+  margin-top: 1.5rem;
+}
+
 .markdown h2 {
   font-size: calc(var(--ifm-h2-font-size) * var(--cpab-text-scale));
 }
