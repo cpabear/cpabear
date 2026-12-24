@@ -396,12 +396,14 @@
 .exam-pager__item {
   display: flex;
   align-items: center;
-  margin-right: 12px;
+  /* Closer in a small window, where 24 of them would run off the edge. */
+  margin-right: clamp(5px, calc((100cqw - 580px) / 24), 12px);
 }
 
-/* A number sits at the left of its box, leaving a word space before the flag. */
+/* The padding after a number is the space before its flag, which is set 2px
+   into it, so the flag stays clear of a number of any length. */
 .exam .exam-pager__link {
-  min-width: 13.1px;
+  padding-right: 4px;
   color: var(--exam-teal);
   text-align: left;
   font-size: 16px;
@@ -418,7 +420,7 @@
 }
 
 .exam .exam-pager__link--current {
-  min-width: 24.7px;
+  padding-right: 7.5px;
   color: var(--exam-orange-dark);
   font-size: 30px;
   font-weight: 700;
@@ -429,7 +431,7 @@
    card, with the current number no taller than the rest, so nothing moves. */
 .exam-pager--rows {
   display: grid;
-  grid-template-columns: repeat(auto-fill, 36px);
+  grid-template-columns: repeat(auto-fill, 40px);
   justify-content: center;
   width: 1056px;
   max-width: calc(100cqw - 24px);
@@ -443,12 +445,13 @@
 }
 
 .exam .exam-pager--rows .exam-pager__link--current {
-  min-width: 13.1px;
+  padding-right: 5px;
   font-size: 22px;
   letter-spacing: -0.5px;
 }
 
-/* A session drawn from a whole section: too many for rows, so one that scrolls. */
+/* Past 99, as in a session drawn from a whole section: too many for rows, so
+   one that scrolls. */
 .exam-pager--long {
   width: 1056px;
   max-width: calc(100cqw - 24px);
@@ -463,6 +466,7 @@
 }
 
 .exam .exam-pager--long .exam-pager__link--current {
+  padding-right: 5px;
   font-size: 22px;
 }
 
@@ -1712,12 +1716,17 @@ html:not([data-ask-ai="off"]) .exam-mcq__option[data-picked] .exam-note__text::b
   }
 
   .exam .exam-pager__link,
-  .exam .exam-pager__link--current {
+  .exam .exam-pager .exam-pager__link--current {
     min-width: 32px;
-    padding: 11px 0;
+    padding: 11px 8px 11px 6px;
     text-align: center;
   }
 
+  .exam .exam-pager .exam-pager__link--current {
+    padding-right: 9px;
+  }
+
+  /* In the padding, 2px after the number, or 3px after the current one. */
   .exam-pager__flag {
     margin-left: -6px;
   }
