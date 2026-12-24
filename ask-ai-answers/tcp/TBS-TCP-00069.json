@@ -1,0 +1,47 @@
+{
+  "question": "TBS-TCP-00069",
+  "hash": "0d565ce210c8",
+  "answers": [
+    {
+      "id": "TBS-TCP-00069.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "An S corporation that was once a C corporation can still owe tax at the corporate level.\n\n- **Built-in gains tax.** Gain that existed at conversion is taxed if recognized within five years. Each year it is capped at taxable income figured as a C corporation and at the net unrealized gain not yet used. Gain above the income cap carries forward.\n- **Passive income tax.** It applies with C corporation earnings and profits when passive income exceeds 25% of gross receipts.\n- **Staying eligible.** Partnerships cannot be shareholders. Voting differences alone do not create a second class of stock.\n\nHere, the warehouse sale date matters because the period is ending. See [How the Tax Works](/tcp/entity-tax-planning/tax-planning-for-s-corporations#how-the-tax-works).",
+      "followups": [
+        "When does the built-in gains recognition period end?",
+        "What counts as passive investment income?",
+        "What can terminate an S election?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00069.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Net unrealized gain (B2).** From the Conversion Appraisal, add each asset's gain at conversion and subtract the trucks' loss: $30,000 + $120,000 + $80,000 + $210,000 - $35,000 = $405,000.\n2. **Patent (B3).** Built-in gain is limited to what existed at conversion, the patent's value less its basis: $250,000 - $40,000 = $210,000.\n3. **Net built-in gain and tax (B4, B5).** Subtract the trucks' $20,000 loss to get $190,000. Taxable income caps it at $145,000, so the tax is 21% × $145,000 = $30,450.\n4. **Carryover (B6).** The gain above the taxable income cap, $190,000 - $145,000 = $45,000, is treated as recognized in 2027.\n5. **Passive income (B7, B8).** Net-lease rent, interest, and dividends total $250,000, or $200,000 net. The excess over 25% of receipts is $250,000 - $217,500 = $32,500. So $200,000 × $32,500 ÷ $250,000 = $26,000, taxed at 21% as $5,460.\n6. **2027 sale (B9).** The warehouse gain of $200,000 plus $45,000 comes to $245,000. It is capped by the unused net unrealized gain, $230,000, so the tax is $48,300.\n7. **January 2028 sale (second table, B2).** Only the $45,000 carryover is taxed, $9,450, so the tax falls by $38,850.\n8. **No salary (B3).** Theron works full time, so the IRS may treat distributions as wages.\n9. **Termination (B4).** The sale to Sackville, a partnership, ends the election.",
+      "followups": [
+        "Why is the equipment rent not passive?",
+        "Why is patent gain above $210,000 not built-in?",
+        "Why don't nonvoting shares end the election?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00069.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Conversion Appraisal.** Compare value and basis for each asset at conversion, including any that lost value. This sets the net unrealized gain and caps each later sale. The note on 2023 tells you how much of that total was already used.\n\n**2026 Results.** Use taxable income as the cap. Test each revenue line for passive income, noting whether services come with it. The earnings and profits and gross receipts figures are for the passive income tax.\n\n**Email from CEO.** The warehouse dates, price, basis, and 2027 income drive the last table row and the 2028 question. The salary facts and each ownership proposal are for the other two questions.",
+      "followups": [
+        "How is net unrealized built-in gain measured?",
+        "Who can be an S corporation shareholder?",
+        "What is reasonable compensation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-TCP-00069.tbs-concept": 1,
+    "TBS-TCP-00069.tbs-steps": 1,
+    "TBS-TCP-00069.tbs-exhibits": 1
+  }
+}

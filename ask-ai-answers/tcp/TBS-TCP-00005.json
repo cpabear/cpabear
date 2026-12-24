@@ -1,0 +1,47 @@
+{
+  "question": "TBS-TCP-00005",
+  "hash": "4081fd59fcca",
+  "answers": [
+    {
+      "id": "TBS-TCP-00005.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "To avoid the underpayment penalty, a taxpayer must pay a required annual amount in four installments, on time.\n\n- **Required amount.** The lesser of 90% of this year's tax or 100% of last year's tax, raised to 110% if last year's AGI exceeded $150,000.\n- **Withholding.** It is treated as paid evenly across the four dates, whenever it was actually taken.\n- **Estimates.** They count only from the date paid.\n- **Taxes counted.** The tax includes income, self-employment, Additional Medicare, and net investment income taxes, not the employee's payroll taxes.\n\nBecause of the timing rule, how the Fairbairns pay late in the year matters. See [Estimated Tax Payments](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#estimated-tax-payments).",
+      "followups": [
+        "Why is withholding treated as paid evenly?",
+        "When does the 110% test apply?",
+        "Is a balance due in April penalized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00005.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Current-year tax (B2).** The projection's total of $100,600 includes all four taxes that count.\n2. **Required annual payment (B3).** Ninety percent of this year's tax is 90% × $100,600 = $90,540. Since 2025 AGI exceeded $150,000, the prior-year figure is 110% × $76,000 = $83,600. Use the smaller, $83,600.\n3. **Installment (B4).** Each of the four installments is one quarter of the required payment: $83,600 × 25% = $20,900.\n4. **December withholding (B5).** Projected withholding is $46,010 income tax plus $990 Additional Medicare Tax, or $47,000. With $15,000 of estimates, the shortfall is $83,600 - $47,000 - $15,000 = $21,600. Extra withholding spreads evenly, so no installment is short.\n5. **April balance (B6).** Subtract the withholding, estimates, and extra withholding from the total tax: $100,600 - $47,000 - $15,000 - $21,600 = $17,000.\n6. **2027 payment (B7).** The 2026 AGI of $476,875 exceeds $150,000, so the prior-year test uses 110% of this year's tax: 110% × $100,600 = $110,660.\n7. **Medicare withholding (second table, B2).** The $990 is withholding, treated as paid in equal parts.\n8. **June estimate (B3).** An estimate counts on the date it is paid.\n9. **Social Security (B4).** It is neither part of the tax nor a payment of it.\n10. **January payment instead (B5).** The first three installments stay short until January 15, so they are penalized until then. The January payment covers the fourth on time. Choose a penalty on the first three only.",
+      "followups": [
+        "Why doesn't a January payment cure earlier shortfalls?",
+        "How much would Simone pay in January?",
+        "What if 2026 tax ends higher than projected?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00005.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**2026 Tax Projection.** Use the total tax and its separate lines to decide which taxes count in the current-year test. Use AGI to pick the percentage for the 2027 test. You can skip the dividend and gain detail.\n\n**Payments Record.** Separate federal payments that count from those that do not, including each withholding line and Simone's three estimates with their dates. The 2025 AGI and total tax feed the prior-year test. You can skip the state estimates.\n\n**Email from Client.** This states the choice between extra December withholding and a January payment, which the last question of the task asks about. It also asks for no penalty at all, even with an April balance, and for a 2027 plan.",
+      "followups": [
+        "Which withholding counts toward estimated tax?",
+        "How is the prior-year test figured?",
+        "How are installment dates used for penalties?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-TCP-00005.tbs-concept": 1,
+    "TBS-TCP-00005.tbs-steps": 1,
+    "TBS-TCP-00005.tbs-exhibits": 1
+  }
+}

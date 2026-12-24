@@ -1,0 +1,47 @@
+{
+  "question": "TBS-TCP-00059",
+  "hash": "b1e632ad9a41",
+  "answers": [
+    {
+      "id": "TBS-TCP-00059.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A loss on closely held stock is usually a capital loss, but §1244 can make part of it ordinary.\n\n- **Section 1244.** The holder must be the one who got the stock from a qualifying small domestic corporation, for money or property. The ordinary loss is capped at $100,000 a year on a joint return.\n- **Worthless stock.** Shares must be completely worthless. They are treated as sold on the year's last day.\n- **Capital netting.** Net each holding period, then deduct up to $3,000 of net loss.\n\nEach Rautio stock is tested for how it was acquired and whether it is gone. See [Section 1244 Small Business Stock](/tcp/property-transactions/gains-and-losses-on-asset-disposition#section-1244-small-business-stock).",
+      "followups": [
+        "Why can't stock bought from a founder qualify?",
+        "When is stock treated as worthless?",
+        "What happens to an unused capital loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00059.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Tidepool (first table, B2, C2).** Oskar bought the shares from the corporation for cash, and the company qualifies. Of the $120,000 loss, $100,000 is ordinary and the other $20,000 is capital.\n2. **Brightfern (B3, C3).** Shares for services don't qualify. The capital loss is $15,000 - $2,000 = $13,000.\n3. **Cobble Hill (B4, C4).** Oskar bought from the founder, so no ordinary loss. The worthless stock gives a $30,000 capital loss.\n4. **Gullwing (B5, C5).** It still has value and is unsold, so both are 0.\n5. **Cobble Hill's period (second table).** Worthless stock is deemed sold December 31, over a year after purchase, so it is long-term.\n6. **Short-term net (third table, B2).** The listed stock was held about five months. Subtract the 2025 short-term carryover from its gain: $12,000 - $2,000 = $10,000.\n7. **Long-term net (B3).** The fund gain and capital gain distributions total $9,000 + $4,000 = $13,000. The Tidepool excess, Brightfern, and Cobble Hill losses total $20,000 + $13,000 + $30,000 = $63,000. The net is -$50,000.\n8. **Deduction (B4).** Netting the two groups leaves a -$40,000 loss. Only $3,000 of it can be deducted against ordinary income.\n9. **Carryover (B5).** The whole $40,000 net loss is long-term. After the $3,000 deduction, $37,000 carries to 2027.",
+      "followups": [
+        "Why are capital gain distributions long-term?",
+        "How is the ordinary §1244 loss treated on the return?",
+        "Why is the carryover all long-term?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00059.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Closely Held Stock.** For each company, decide how Oskar or Sunniva got the shares, what they paid or reported, and what happened to them. Note dates for holding periods, plus Tidepool's $750,000 received and gross receipts. Check whether Gullwing's shares still have value.\n\n**Other 2026 Capital Items.** These feed the netting in the third table. Sort each by holding period, using the purchase and sale dates, and apply the carryover to the right group. The note that there are no §1231 items or other transactions means nothing else enters.",
+      "followups": [
+        "How are capital gains and losses netted?",
+        "Which holding period applies to worthless stock?",
+        "What are the requirements for §1244 stock?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-TCP-00059.tbs-concept": 1,
+    "TBS-TCP-00059.tbs-steps": 1,
+    "TBS-TCP-00059.tbs-exhibits": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "TBS-TCP-00041",
+  "hash": "ba3b52bed068",
+  "answers": [
+    {
+      "id": "TBS-TCP-00041.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "When a partner contributes appreciated property, §704(c) keeps the built-in gain with that partner. Built-in gain is the excess of value over basis at contribution.\n\n- **Sale by the partnership.** The contributor is taxed on the built-in gain. Only later changes in value are shared.\n- **Ceiling rule.** Under the traditional method, partners can be allocated only the tax gain or loss that actually exists. The remedial method cures this with notional items.\n- **Distribution to another partner.** Within 7 years of the contribution, the contributor recognizes the gain a sale would have allocated to her.\n- **Distributee.** A property distribution gives the recipient the partnership's basis, limited to outside basis, and reduces outside basis.\n\nHere Parcel 9 came in with built-in gain, so each proposal starts from that figure. See [Appreciated Property and §704(c)](/tcp/entity-tax-planning/tax-planning-for-partnerships#appreciated-property-and-704c).",
+      "followups": [
+        "What is the difference between book gain and tax gain?",
+        "Why does the ceiling rule distort allocations?",
+        "What is a disguised sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00041.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Sale at $460,000 (first table, B2, B3).** The built-in gain is the agreed value minus Celia's basis: $400,000 - $150,000 = $250,000, all hers. The later appreciation, $460,000 - $400,000 = $60,000, is split equally. Celia gets $250,000 + $30,000 = $280,000 and Dev gets $30,000.\n2. **Celia's distribution gain (B4).** Parcel 9 would go to Dev within 7 years of March 15, 2022. So Celia recognizes the $250,000 a sale would have given her, excluding later appreciation, even though she receives nothing.\n3. **Dev's land basis (B5).** Celia's gain first raises the Company's basis: $150,000 + $250,000 = $400,000. Dev takes that basis, because it is below his $440,000 outside basis. Enter 400,000.\n4. **Dev's interest basis (B6).** Receiving the land uses up part of Dev's outside basis. So subtract the land's basis from it: $440,000 - $400,000 = $40,000.\n5. **Sale at $350,000 (B7, B8).** The tax gain is $350,000 - $150,000 = $200,000. This is less than the $250,000 built-in gain, so the ceiling rule gives all $200,000 to Celia. Dev gets 0.\n6. **Remedial method (B9).** The book loss is $400,000 - $350,000 = $50,000. The method gives Dev a notional loss for his half, so enter -25,000. Celia gets matching notional gain.\n7. **Celia's waiting period (second table, B2).** The distribution rule lasts 7 years from the contribution. Choose after March 15, 2029.",
+      "followups": [
+        "How is Celia's gain total under the remedial method found?",
+        "Does Celia's outside basis rise when she recognizes this gain?",
+        "Would a distribution back to Celia trigger this rule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00041.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Operating Agreement Excerpts.** Use the March 15, 2022 contribution date for Celia's waiting period and the distribution in Proposal 2. Parcel 9's $400,000 agreed value and $150,000 basis drive every gain figure. Section 4.1 gives the sharing ratio, and 4.4 says which §704(c) method applies to the sales.\n\n**Member Capital and Basis Schedule.** Dev's tax basis on December 1, 2026, is the limit for his basis in the land and the starting point for his remaining interest basis. The note below gives the Company's tax basis and book value in Parcel 9. You can skip the rent and the money market balance.\n\n**Email from Managing Member.** Each proposal sets its own price or transfer date. Check the $460,000 appraisal and offer for Proposals 1 and 2, and the $350,000 price for Proposal 3. Note that Celia would receive nothing in the distribution, and that the attorney wants the remedial method too.",
+      "followups": [
+        "How does §704(c) use the agreed value of property?",
+        "What is a partner's outside basis?",
+        "Which date starts the 7-year period?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-TCP-00041.tbs-concept": 1,
+    "TBS-TCP-00041.tbs-steps": 1,
+    "TBS-TCP-00041.tbs-exhibits": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "TBS-TCP-00018",
+  "hash": "9888b286b393",
+  "answers": [
+    {
+      "id": "TBS-TCP-00018.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A below-market loan is treated as if the lender transferred the forgone interest to the borrower, who then paid it back as interest.\n\n- **Direction.** From corporation to shareholder, the deemed transfer is a distribution, a dividend to the extent of E&P. From shareholder to corporation, it is a capital contribution.\n- **Rate.** A demand loan uses the short-term applicable federal rate (AFR).\n- **Small compensation loans.** At $10,000 or less, none is imputed, unless tax avoidance is a principal purpose.\n- **Market-rate loans.** No interest is imputed, and debt treatment turns on the loan's terms.\n\nHere, classify each loan by who lent, the rate charged, and the amount. See [Loans Between a Corporation and Its Shareholders](/tcp/entity-tax-compliance/c-corporations#loans-between-a-corporation-and-its-shareholders).",
+      "followups": [
+        "Why is a dividend not deductible?",
+        "How is the deemed interest's deductibility decided?",
+        "What makes shareholder debt look like equity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00018.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **\"at the long-term AFR\".** Choose the short-term AFR version, because L-1 is a demand loan. Forgone interest is $400,000 × 4% = $16,000.\n2. **\"Corbin is treated as paying\".** Keep it. The forgone interest is a dividend to Rosalind, who pays it back as interest.\n3. **\"Corbin deducts the deemed\".** Replace it. Dividends are not deductible, so Corbin's taxable income rises by the deemed interest.\n4. **\"Rosalind reports the deemed\".** Replace it. The sailboat makes the interest nondeductible personal interest, so her income rises by the dividend.\n5. **\"Corbin should also file\".** Delete it, because this is a dividend, not a gift.\n6. **\"Because L-2 does not\".** Keep it, with no interest imputed, because the $8,000 compensation loan is within the $10,000 exception and tax avoidance was not a purpose.\n7. **\"Martin is treated as receiving\".** Choose the $4,000 contribution to capital. The loan ran half a year: $200,000 × 4% × 6/12 = $4,000. Corbin deducts it as interest.\n8. **\"Because Martin owns\".** Replace it with the debt version. A written note, maturity, market rate, timely payments, and 1.2 to 1 ratio point to debt.\n9. **Corbin's net increase (B2).** L-1 adds $16,000, L-3 deducts $4,000, and L-2 has no effect: $16,000 - $4,000 = $12,000.\n10. **Martin's basis (B3).** Martin's $4,000 of forgone interest is a contribution to capital, so it raises stock basis by $4,000.",
+      "followups": [
+        "What if Tobias's loan exceeded $10,000?",
+        "What if Rosalind had bought investments instead?",
+        "Why isn't L-3's deemed contribution income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00018.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Schedule of Loans.** Check each loan passage against who lent to whom, the amount, start date, rate, and repayment terms. Note what the borrowed money bought, which matters for interest deductibility. For L-4, look at the note, maturity, rate, and payment history.\n\n**Company and Shareholder Facts.** Use ownership and employment to classify each deemed payment. E&P affects L-1, and the debt-to-equity ratio matters for L-4. Tobias's other loans and the tax avoidance statement matter for L-2.\n\n**Applicable Federal Rates.** Choose the rate that matches each loan's term, and allow for the months outstanding in 2026. The amounts at the end build on the same loan calculations.",
+      "followups": [
+        "What is a below-market loan?",
+        "Which federal rate applies to a demand loan?",
+        "How does the lender's role change the treatment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-TCP-00018.tbs-concept": 1,
+    "TBS-TCP-00018.tbs-steps": 1,
+    "TBS-TCP-00018.tbs-exhibits": 1
+  }
+}

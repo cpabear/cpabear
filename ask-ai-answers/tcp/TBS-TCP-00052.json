@@ -1,0 +1,47 @@
+{
+  "question": "TBS-TCP-00052",
+  "hash": "b019ce95dd30",
+  "answers": [
+    {
+      "id": "TBS-TCP-00052.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A loss is passive when the taxpayer does not materially participate in the activity. Passive losses offset only passive income, so each activity must be classified separately.\n\n- **Material participation.** Meeting any one of seven tests is enough. They include over 500 hours, over 100 hours with no one working more, and participation in 5 of the prior 10 years.\n- **Real estate professional.** One spouse alone needs more than 750 hours, and more than half of all work hours, in real property businesses. Rentals then are not automatically passive.\n- **Full disposition.** A taxable sale of the entire interest to an unrelated buyer releases suspended losses.\n\nEach Vandermeer activity is tested this way, and Driftpine's sale then matters. See [Material Participation Tests](/tcp/passive-activity-and-at-risk-loss-limitations/#material-participation-tests).",
+      "followups": [
+        "How can a limited partner materially participate?",
+        "Do a spouse's hours count?",
+        "What happens to suspended losses on a gift?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00052.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Rental houses (C2).** Brigitte owns the brokerage, so those 1,400 hours count. With 300 rental hours, that is 1,700 of 1,760 work hours, over 750 and over half. Brigitte is a real estate professional. The election combines the houses, and the couple's 700 hours exceed 500. Choose nonpassive, real estate professional.\n2. **Coppergate (C3).** Anselm worked 520 hours. A limited partner can use test 1, more than 500 hours, so it is nonpassive.\n3. **Saffron Wheel (C4).** Anselm's 140 hours exceed 100, and neither the cook (120) nor co-owner (90) worked more. Test 3 makes it nonpassive.\n4. **Harbor Lane (C5).** Brigitte worked there full time from 2016 through 2020, five of the prior 10 years. Test 5 makes it nonpassive.\n5. **Tamarisk Bend (C6).** Brigitte's 60 hours are under 100, and there is no earlier participation. It stays passive.\n6. **Driftpine (C7).** Anselm worked no hours and has no history of participating, so it is passive.\n7. **Real estate professional (second table).** Each spouse is tested alone. Anselm's 400 rental hours fail the 750-hour test, so choose Brigitte only.\n8. **Rental loss (third table, B2).** The rentals are nonpassive, so deduct the whole $62,000.\n9. **Driftpine net reduction (B3).** The sale releases the $5,000 current loss and $40,000 suspended. Subtract the $18,000 gain: $45,000 - $18,000 = $27,000.\n10. **Carried to 2027 (B4).** Tamarisk Bend's $22,000 loss has no passive income to absorb it, because Coppergate and Harbor Lane are nonpassive.\n11. **Sale to a brother (last table).** A brother is related, so the losses stay suspended. They offset only passive income until the brother sells to an unrelated person.",
+      "followups": [
+        "Why can't Harbor Lane's income absorb Tamarisk Bend's loss?",
+        "Why doesn't the $25,000 allowance matter here?",
+        "When is test 6 available?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00052.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Time Records Summary.** Use it to test each activity and each spouse. Compare each spouse's hours with others' hours. The notes on earlier work, the rental election, and Anselm's daily log matter for the history tests and the rental houses. For the second table, decide how Anselm's employer hours count, noting that he owns none of its stock.\n\n**2026 Activity Results.** The rental and Driftpine figures, the sale to Cardenal, and the carryover feed the third table. Check who bought Driftpine and whether Anselm sold the whole interest. You can skip the wages, salary, and ordinary income figures.\n\n**Draft Classification Worksheet.** These are the claims to test, not facts. Check each reason against the material participation tests. Compare the Driftpine row with the rules on a sale of an entire interest.",
+      "followups": [
+        "Which material participation tests look at earlier years?",
+        "What counts as a real property business?",
+        "What makes a sale release suspended losses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-TCP-00052.tbs-concept": 1,
+    "TBS-TCP-00052.tbs-steps": 1,
+    "TBS-TCP-00052.tbs-exhibits": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "TBS-TCP-00068",
+  "hash": "cce8df03c5cf",
+  "answers": [
+    {
+      "id": "TBS-TCP-00068.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Forming a corporation can be tax-free, but liquidating one usually is not, unless the owner is a corporation holding at least 80%.\n\n- **§351.** Transferors in control recognize gain up to the boot received. Debt above basis is also gain, and debt with no business purpose is all boot.\n- **Liquidation under §331 and §336.** Both the corporation and the shareholder recognize gain. Some losses are disallowed on distributions to related owners.\n- **§332 and §337.** An 80% parent and its subsidiary recognize no gain on property going to the parent, which takes the old basis.\n\nHere, the ownership percentage separates the two plans. See [Comparing Liquidations](/tcp/entity-tax-planning/formation-and-liquidation#comparing-liquidations).",
+      "followups": [
+        "When is a liability treated as boot?",
+        "What basis does a parent take under section 332?",
+        "Which liquidation losses are disallowed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00068.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Corentin (B2, B3).** The transferors own all the stock, so §351 applies. He recognizes his $30,000 of cash, which is less than his $150,000 realized gain. His stock basis is $50,000 - $30,000 + $30,000 = $50,000.\n2. **Agathe (B4, B5).** Her mortgage exceeds her basis, so she has gain of $190,000 - $140,000 = $50,000. Tavish adds that gain to her basis: $140,000 + $50,000 = $190,000.\n3. **Plan A, Merriwether (B6).** It is taxed as if it sold the property: $120,000 on inventory plus $140,000 on equipment is $260,000. The land loss goes to a related owner in a non-pro-rata distribution, so it is disallowed.\n4. **Plan A, Duquesne (B7).** It owns only 75%, so it is taxed on $750,000 of property less its $600,000 basis, or $150,000.\n5. **Plan B (B8, B9).** At 80%, Merriwether is taxed only on the equipment going to Wilhelmina, $140,000. Duquesne takes over the land's $430,000 basis.\n6. **Character (second table, B2).** Corentin's gain is ordinary §1245 recapture, because depreciation exceeds the $30,000 gain.\n7. **Borrowing for personal debts (B3).** With no business purpose, all $190,000 is boot. It is less than her $260,000 realized gain, so she recognizes $190,000.\n8. **Best plan (B4).** Choose Plan B, because Merriwether's gain is $120,000 less and Duquesne recognizes no gain.",
+      "followups": [
+        "Why is Corentin's gain ordinary income?",
+        "Why is the land loss disallowed under Plan A?",
+        "How does Plan B affect Wilhelmina?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00068.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Formation of Tavish Fabrication.** For each transferor, compare basis, value, and what came back. Check the cash to Corentin and the mortgage on Agathe's building, and why it was borrowed. Corentin's cost and depreciation are for the character question. The last line tells you whether the transferors together control Tavish.\n\n**Merriwether Balance Sheet.** Each asset's basis and value drive gain or loss under both plans. Duquesne's and Wilhelmina's ownership percentages and stock bases matter. Note that they are unrelated and there are no liabilities. The separate tax reserve can be ignored.\n\n**Memo from Duquesne CFO.** Note exactly what goes to each shareholder under each plan, and when Duquesne buys more stock. Compare that timing with the date the plan is adopted.",
+      "followups": [
+        "What ownership does section 332 require?",
+        "What makes transferors in control under section 351?",
+        "How is a shareholder taxed in a complete liquidation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-TCP-00068.tbs-concept": 1,
+    "TBS-TCP-00068.tbs-steps": 1,
+    "TBS-TCP-00068.tbs-exhibits": 1
+  }
+}

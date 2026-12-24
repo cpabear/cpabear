@@ -1,0 +1,47 @@
+{
+  "question": "TBS-TCP-00040",
+  "hash": "87c7b5b032b0",
+  "answers": [
+    {
+      "id": "TBS-TCP-00040.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Liquidating a subsidiary and forming a new entity each have their own nonrecognition rules.\n\n- **Subsidiary liquidation.** An 80% parent recognizes nothing and takes carryover basis. The subsidiary recognizes gain only on property given to minority owners.\n- **Corporate formation.** Property transferors need 80% control. Services are not property. Debt above basis is gain.\n- **Partnership formation.** No control test applies. A partner's basis includes a share of partnership debt, and a profits interest can be tax-free.\n\nThe mortgage on the warehouse is what makes Larkin's two options differ. See [Comparing Formations](/tcp/entity-tax-planning/formation-and-liquidation#comparing-formations).",
+      "followups": [
+        "When is stock received for services taxable?",
+        "Why does debt above basis create gain under section 351?",
+        "What makes a profits interest tax-free?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00040.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Tidewater's gain (B2).** From the Tidewater liquidation exhibit, only Strand's land counts, because Larkin is an 80% parent: $100,000 - $40,000 = $60,000.\n2. **Larkin's result (B3).** Larkin owns 90%, so choose no gain or loss with a carryover basis.\n3. **Warehouse basis (B4).** Larkin takes over Tidewater's adjusted basis in the warehouse, which is $480,000.\n4. **Corporation gain (second table, B2).** The Proposal for Harborline Logistics puts a $600,000 mortgage on the warehouse. Debt above basis is gain: $600,000 - $480,000 = $120,000.\n5. **LLC gain (C2).** Larkin's net debt relief is $600,000 - $408,000 = $192,000. That is below basis, so enter 0.\n6. **Stock basis (B3).** Take the property basis, subtract the debt taken over, and add the gain recognized: $480,000 - $600,000 + $120,000 = 0.\n7. **LLC basis (C3).** Take the property basis, subtract the debt relieved, and add Larkin's debt share: $480,000 - $600,000 + $408,000 = $288,000.\n8. **Pruitt, corporation (B4).** Stock for services is ordinary income. The corporation's net assets are $900,000, so Pruitt's 10% is worth $90,000.\n9. **Pruitt, LLC (C4).** A profits interest within the IRS safe harbor is not taxed on receipt, so enter 0.\n10. **Section 351 (third table, B2).** Choose yes, because Larkin and Odell, who transfer property, together own 90% of the stock. Control needs 80%, and Pruitt's services are not property.",
+      "followups": [
+        "Why would a loss on Strand's land be disallowed?",
+        "Why does the LLC avoid Larkin's gain?",
+        "What happens to Larkin's Tidewater stock basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00040.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Tidewater Supply Inc.: Liquidation.** Use each asset's basis and value, who received it, and the ownership percentages and stock basis. The liquidation plan, distribution date, and mortgage history also matter. The mortgage carries into the new entity.\n\n**Proposal for Harborline Logistics.** Use the contributions, each owner's interest, and how Pruitt's differs between options. For the LLC, use Larkin's given mortgage share. The stock percentages matter for the control test. Note that no owner guarantees the mortgage, and check what Pruitt contributes.",
+      "followups": [
+        "How is a subsidiary liquidation taxed?",
+        "What is the control test for a corporation?",
+        "How does partnership debt affect basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-TCP-00040.tbs-concept": 1,
+    "TBS-TCP-00040.tbs-steps": 1,
+    "TBS-TCP-00040.tbs-exhibits": 1
+  }
+}

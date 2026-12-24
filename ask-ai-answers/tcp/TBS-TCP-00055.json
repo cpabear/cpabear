@@ -1,0 +1,47 @@
+{
+  "question": "TBS-TCP-00055",
+  "hash": "82a1995f802d",
+  "answers": [
+    {
+      "id": "TBS-TCP-00055.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A grantor who keeps certain powers or benefits is taxed on the trust's income. Otherwise the trust is a separate taxpayer, either simple or complex.\n\n- **Grantor trust.** Examples are a power to revoke, income for the grantor or spouse, or control over who benefits.\n- **Simple trust.** It must distribute all income currently, pays nothing to charity, and distributes no corpus.\n- **Distribution deduction.** It is limited to distributable net income (DNI), excluding tax-exempt income.\n- **Filing.** A return is needed for any taxable income, $600 of gross income, or a nonresident alien beneficiary.\n\nEleanor's powers in each instrument decide who reports the income. See [Grantor Trusts](/tcp/entity-tax-compliance/trusts#grantor-trusts).",
+      "followups": [
+        "How does a simple trust differ from a complex trust?",
+        "What is distributable net income?",
+        "Why is tax-exempt income removed from the deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00055.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Living Trust (first table, B2).** Eleanor can revoke it, so it is a grantor trust under §676.\n2. **Support Trust (B3).** An independent trustee may pay or save income for Eleanor's spouse: grantor trust, §677.\n3. **Maren and Education Trusts (B4, B6).** Eleanor keeps no power. Maren's trust must pay all income and distributed no corpus, so it is simple. The Education trustee may accumulate, so it is complex.\n4. **Family Trust (B5).** Eleanor chooses who benefits, so it is a grantor trust under §674.\n5. **Accounting income (second table, B2).** Add interest, dividends, and exempt interest, then charge half the fee: $42,000 + $18,000 + $12,000 - $3,600 = $68,400.\n6. **DNI (B3).** Deduct the $6,000 taxable share of the fee, keep the exempt interest net of $1,200, and leave out the capital gain: $60,000 + $10,800 - $6,000 = $64,800.\n7. **Distribution deduction (B4).** Payments exceed DNI, so take DNI less net exempt interest: $64,800 - $10,800 = $54,000.\n8. **Taxable income (B5).** Gross income is $80,000. Subtract the fee, deduction, and $300 exemption: $80,000 - $6,000 - $54,000 - $300 = $19,700.\n9. **Education Trust facts (third table, B2).** Income of $560 less $420 distributed and the $100 exemption leaves $40 taxable, so it must file.\n10. **$640 case (B3).** Nothing is taxable, but gross income reaches $600, so it must file.",
+      "followups": [
+        "Why does the whole deductible fee reduce DNI?",
+        "Who pays tax on the capital gain?",
+        "Why is Eleanor taxed under the Family Trust?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00055.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Summary of Trust Instruments.** For each trust, check what power or benefit Eleanor or Everett keeps, who the trustee is, and whether income must be paid out. This feeds the first table. The closing paragraph on reversions, the trustee, aliens, and charity rules things in or out.\n\n**Maren Fairweather Trust: 2026 Activity.** Use these amounts for the second table. Note which items go to income or corpus, how the fee splits, and the $1,200 tied to tax-exempt interest. Then note what was paid to Maren.\n\n**Fairweather Education Trust: 2026 Activity.** Use the interest, the tuition payment, and the retained amount to test each filing trigger in the third table. The $640 variation in the task changes only those figures.",
+      "followups": [
+        "Which powers make a trust a grantor trust?",
+        "What is trust accounting income?",
+        "When must a trust file Form 1041?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-TCP-00055.tbs-concept": 1,
+    "TBS-TCP-00055.tbs-steps": 1,
+    "TBS-TCP-00055.tbs-exhibits": 1
+  }
+}

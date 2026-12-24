@@ -1,0 +1,47 @@
+{
+  "question": "TBS-TCP-00051",
+  "hash": "0420b3dac3b3",
+  "answers": [
+    {
+      "id": "TBS-TCP-00051.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A home that is both rented and used by its owners falls under §280A, which can cap rental deductions at the rent.\n\n- **Residence.** The home is a residence if personal days exceed the greater of 14 days or 10% of fair rental days. Family use counts as personal use, even if rent-free.\n- **Income cap.** A residence rented 15 days or more deducts rental expenses only up to the rent. Interest and taxes come first, then operating expenses, then depreciation. The excess carries forward.\n- **Passive rules.** They do not apply to a dwelling unit used as a residence that year.\n\nThe Marquardts' days of use therefore decide which limits apply to the cabin. See [Rental Real Estate: Two Exceptions](/tcp/passive-activity-and-at-risk-loss-limitations/#rental-real-estate-two-exceptions).",
+      "followups": [
+        "Which days count as personal use of a home?",
+        "What happens if a home is rented fewer than 15 days?",
+        "Why is depreciation deducted last?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00051.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Personal days (first table, B2).** From the Cabin Use Summary, add the owners' 28 days and Margit's 12, because family use counts even rent-free: 28 + 12 = 40. Repair days and vacant days are not personal use.\n2. **Rental share (first table, B3).** Divide the 160 rental days by rental plus personal days: 160 ÷ (160 + 40) = 80%.\n3. **Interest and taxes (second table, B2).** The rental share comes off the rent first: 80% × ($10,000 + $5,000) = $12,000. That leaves $22,000 - $12,000 = $10,000 of rent.\n4. **Operating expenses (B3).** Utilities, insurance, and repairs come second: 80% × ($4,500 + $2,100 + $3,400) = $8,000. The remaining rent covers them, leaving $2,000.\n5. **Depreciation (B4, B5).** The rental share is 80% × $12,500 = $10,000, but only $2,000 of rent is left. Deduct $2,000 and carry forward $10,000 - $2,000 = $8,000.\n6. **Itemized deductions (B6).** The personal 20% of interest, $2,000, qualifies as interest on a second residence, since home loans total $515,000, under $750,000. The personal $1,000 of taxes fits under the $40,400 limit. Enter $3,000.\n7. **Treatment in 2026 (third table, B2).** Personal use of 40 days exceeds 16 (10% of 160), and rental days are at least 15. So the cabin is a residence, deductions stop at the rent, and the excess carries forward.\n8. **With 16 personal days (B3).** Sixteen is not more than 16, so the cabin is not a residence. The rental share is deductible in full, and a loss goes to the passive activity rules.\n9. **Lena's allowance question (last table, B2).** Because the cabin is a residence, the passive rules, including the $25,000 allowance, do not apply. §280A alone limits the deductions.",
+      "followups": [
+        "How would a 16-day use change a rental loss?",
+        "Where does the carried-forward depreciation go in 2027?",
+        "Why don't Bastian's repair days count as personal use?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00051.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Cabin Use Summary.** Use it for both day counts. For each line, decide whether the days are rental use, personal use, or neither, paying attention to who stayed and why. The $22,000 of rent caps what the next parts can deduct. The 4.2-night average matters only if the passive activity rules could reach the cabin.\n\n**Cabin Expenses for 2026.** These amounts feed the second table. Sort them into interest and taxes, operating expenses, and depreciation, because they are deducted in that order. You can skip the purchase price and the realtor's $560,000 estimate, since depreciation is already computed.\n\n**Email from Lena Marquardt.** The history tells you there is no earlier carryover. Her question drives the last table. The loan balances, other state and property taxes, modified AGI, and $40,400 limit are for the personal itemized deductions.",
+      "followups": [
+        "What makes a vacation home a residence?",
+        "In what order are rental expenses deducted?",
+        "When is home mortgage interest deductible?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-TCP-00051.tbs-concept": 1,
+    "TBS-TCP-00051.tbs-steps": 1,
+    "TBS-TCP-00051.tbs-exhibits": 1
+  }
+}

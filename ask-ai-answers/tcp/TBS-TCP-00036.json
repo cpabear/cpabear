@@ -1,0 +1,47 @@
+{
+  "question": "TBS-TCP-00036",
+  "hash": "07dd8e69a86e",
+  "answers": [
+    {
+      "id": "TBS-TCP-00036.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Retirement distributions raise two separate questions: how much is income, and whether a penalty or excise tax applies.\n\n- **Required distributions.** After the first one, each year's amount is due by December 31. A shortfall bears a 25% excise tax, or 10% if corrected in time.\n- **Income.** Without after-tax money, traditional accounts are fully taxable. Nonqualified Roth withdrawals come out of contributions first.\n- **Early distributions.** Before 59½, the taxable part bears 10% unless an exception applies. The age-55 exception covers only the employer's plan, and the education exception covers IRAs.\n\nWalter's account raises the required distribution rules, and June's raise the early ones. See [Traditional IRA](/tcp/personal-financial-planning/#traditional-ira).",
+      "followups": [
+        "When may a first required distribution be delayed?",
+        "What makes a Roth distribution qualified?",
+        "Which exceptions apply to IRAs but not 401(k) plans?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00036.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Walter's RMD (B2).** Walter is 74 at the end of 2026, with a factor of 25.5 in the Uniform Lifetime Table (Excerpt). Divide the 2025 year-end balance by it: $612,000 ÷ 25.5 = $24,000. His children are the beneficiaries, so the joint table does not apply.\n2. **Deadline (B3).** Walter's first required distribution was for 2025, so the 2026 amount was due December 31, 2026.\n3. **Excise tax (B4).** The shortfall is $24,000 - $15,000 = $9,000. Walter made it up in time, before any IRS notice, so the tax is 10% × $9,000 = $900.\n4. **401(k) (second table, B2 and C2).** All $40,000 is income, and withholding does not reduce it. The June Brennan: 2026 Distributions exhibit shows June left Halden in the year she turned 56, so the additional tax is 0.\n5. **Rollover IRA (B3, C3).** All $25,000 is income. The age-55 exception does not cover IRAs, but the education exception covers $18,000. The tax is 10% × $7,000 = $700.\n6. **Roth IRA (B4, C4).** June is under 59½, so this is not qualified. Contributions of $9,000 come out tax-free first, leaving $3,000 of taxable earnings. The additional tax is 10% × $3,000 = $300.",
+      "followups": [
+        "Why does the February 2027 withdrawal not count for 2026?",
+        "Why doesn't the five-year rule make the Roth qualified?",
+        "How would a rollover have changed the 401(k) result?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00036.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Walter Brennan: IRA Statement Summary.** Use his birth date, beneficiaries, and the right year-end balance for the required distribution. The dated distributions, Form 5329 plan, and waiver and IRS facts bear on the excise tax.\n\n**Uniform Lifetime Table (Excerpt).** Pick the row for Walter's age at the end of 2026, which you get from the birth date on the statement.\n\n**June Brennan: 2026 Distributions.** Use June's birth and retirement dates, the basis statement, and each account's note. They decide what is income and whether an early distribution exception applies, including how the money was used. Also check the plan withholding and the Roth contributions and account value.",
+      "followups": [
+        "How is a required minimum distribution figured?",
+        "What are the Roth ordering rules?",
+        "When does the age-55 exception apply?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-TCP-00036.tbs-concept": 1,
+    "TBS-TCP-00036.tbs-steps": 1,
+    "TBS-TCP-00036.tbs-exhibits": 1
+  }
+}

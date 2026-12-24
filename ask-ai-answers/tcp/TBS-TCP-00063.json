@@ -1,0 +1,47 @@
+{
+  "question": "TBS-TCP-00063",
+  "hash": "3ce8d787e381",
+  "answers": [
+    {
+      "id": "TBS-TCP-00063.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Taxable gifts are the completed gifts left after exclusions and deductions, figured donee by donee for each donor.\n\n- **Annual exclusion.** Each donor gets $19,000 per donee for present interests.\n- **Noncitizen spouse.** There is no marital deduction, only a larger exclusion of $194,000.\n- **Direct payments.** Tuition paid to a school and medical bills paid to a provider are excluded without limit.\n- **Gift splitting.** Consenting spouses treat gifts to third parties as made half by each. Neither may be a nonresident noncitizen.\n- **529 election.** A contribution may be spread over five years.\n\nHere, sort each transfer first, then split, then apply the exclusion. See [Taxable Gifts](/tcp/gift-taxation/#taxable-gifts).",
+      "followups": [
+        "When is a transfer to a trust a completed gift?",
+        "What does the five-year 529 election do?",
+        "How does the unified credit offset gift tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00063.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Gift to Annelie (B2).** She is not a U.S. citizen, so use her $194,000 exclusion: $230,000 - $194,000 = $36,000. A gift to a spouse cannot be split.\n2. **Niamh (B3).** Each spouse's half of the 529 gift is $75,000, or $15,000 a year over five years. Add half the birthday check, $5,000. Then $20,000 - $19,000 = $1,000.\n3. **Emrys (B4).** Tuition paid to the college is excluded. Room, board, and the check are gifts of $42,000, or $21,000 each. Subtract $19,000 to get $2,000.\n4. **Totals (B5, B6).** Split, Caspian's gift is $32,000 from each spouse, leaving $13,000 after the exclusion. The surgery payment is excluded, and the revocable trust is not a completed gift. Stellan has $36,000 + $1,000 + $2,000 + $13,000 = $52,000. Annelie has the last three, or $16,000.\n5. **Exclusion left and tax (B7, B8).** From the Engagement Notes, subtract earlier gifts too: $15,000,000 - $3,200,000 - $52,000 = $11,748,000. The credit covers the tax, so B8 is 0.\n6. **Annelie's return (second table, B2).** Yes, she must file: her split gifts to these donees exceed the exclusion, and she makes her own 529 election.\n7. **Nonresident noncitizen (B3).** Choose the option that splitting is unavailable, so Stellan reports all third-party gifts.\n8. **Tuition reporting (B4).** It is excluded and not reported on Form 709.\n9. **2027 room (B5).** Each spouse already has $15,000 treated as given to Niamh, so each has $4,000 left.",
+      "followups": [
+        "Why is room and board a taxable gift?",
+        "When may a consenting spouse skip filing Form 709?",
+        "Why is there no marital deduction for Annelie?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00063.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**2026 Transfer Log.** Every row needs a decision: who received it, what it paid for, and whether it went straight to a school or provider. Check whether Stellan kept any power to take a transfer back. These drive the donee rows and the totals.\n\n**Engagement Notes.** Use Annelie's citizenship for the gift to her and the nonresident question. Use the splitting consent and the 529 election for Niamh and the third-party gifts. The earlier gifts matter for the exclusion still available and the tax.\n\n**2026 Amounts.** Match each exclusion to its donee. The basic exclusion amount is for the last two rows of the first table.",
+      "followups": [
+        "What makes a gift a present interest?",
+        "Which payments are excluded without any limit?",
+        "How does gift splitting work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-TCP-00063.tbs-concept": 1,
+    "TBS-TCP-00063.tbs-steps": 1,
+    "TBS-TCP-00063.tbs-exhibits": 1
+  }
+}

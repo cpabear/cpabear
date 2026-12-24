@@ -1,0 +1,47 @@
+{
+  "question": "TBS-TCP-00026",
+  "hash": "5c1670995c9d",
+  "answers": [
+    {
+      "id": "TBS-TCP-00026.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A trust acts as a conduit: income it distributes is generally taxed to the beneficiaries, and income it keeps is taxed to the trust.\n\n- **Accounting income.** The trust instrument decides what counts as income and what counts as principal.\n- **DNI.** Distributable net income caps the distribution deduction and what beneficiaries report. Gains kept in principal are left out.\n- **Tiers.** Required distributions of income carry out DNI first, then discretionary ones.\n- **Character.** Each beneficiary's share keeps the mix of items in DNI. Tax-exempt income stays exempt and is not deducted by the trust.\n\nCalloway has a required beneficiary, a discretionary one, and a capital gain. See [Distributable Net Income](/tcp/entity-tax-compliance/trusts#distributable-net-income).",
+      "followups": [
+        "How does accounting income differ from taxable income?",
+        "What makes a trust complex rather than simple?",
+        "When are capital gains included in DNI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00026.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Accounting income (first table, B2).** Add the income receipts and charge half the trustee's fees and all the preparation fee: $34,000 + $38,000 + $18,000 - $4,000 - $2,000 = $84,000.\n2. **DNI (B3).** Use taxable interest net of deductible fees, $26,000, plus $38,000 of dividends and $16,000 of net tax-exempt interest. The capital gain stays out, giving $80,000.\n3. **Theo's DNI (B4).** Lena's required $42,000 takes DNI first, so Theo's discretionary payment gets only what is left: $80,000 - $42,000 = $38,000.\n4. **Distribution deduction (B5).** Distributions of $92,000 exceed DNI, so start with $80,000 and remove the tax-exempt $16,000: $64,000.\n5. **Taxable income (B6).** The trust has $34,000 + $38,000 + $30,000 - $8,000 - $100 exemption = $93,900. After the $64,000 deduction, it is $29,900.\n6. **Lena's character (B7, B8).** Her share is $42,000 of $80,000, or 52.5%. Qualified dividends are 52.5% × $38,000 = $19,950, and tax-exempt interest is 52.5% × $16,000 = $8,400.\n7. **Theo's taxable interest (B9).** Theo holds the other 47.5% of DNI, so apply that share to the net interest: 47.5% × $26,000 = $12,350.\n8. **Capital gain (second table, B2).** The trust is taxed, because the gain is allocated to principal, not distributed, and left out of DNI.",
+      "followups": [
+        "Why is Theo's extra principal tax-free?",
+        "How are trustee's fees allocated against tax-exempt income?",
+        "What is the 65-day election for trust distributions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00026.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Trust Instrument Excerpts.** Articles 4.1 and 4.2 show which distribution is required and which is discretionary, for the order of DNI. Articles 6.1 and 6.2 decide what is income or principal, for accounting income and the capital gain.\n\n**Fiduciary Accounting Summary.** Use the receipts and fees for accounting income, DNI, and taxable income. Note which interest is tax-exempt. Theo's distribution amount matters for the deduction. Lena's line points back to Article 4.1, so you must work it out.\n\n**Preparer's Notes.** These give the trust type, which sets the exemption, the split of deductible and nondeductible fees, and which income the deductible fees are charged against. The notes on charity and the 2027 election mean neither changes anything.",
+      "followups": [
+        "Which distributions are first tier?",
+        "What goes into trust accounting income?",
+        "How does a beneficiary's share keep its character?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-TCP-00026.tbs-concept": 1,
+    "TBS-TCP-00026.tbs-steps": 1,
+    "TBS-TCP-00026.tbs-exhibits": 1
+  }
+}

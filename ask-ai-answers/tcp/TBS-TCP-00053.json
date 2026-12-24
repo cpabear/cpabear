@@ -1,0 +1,47 @@
+{
+  "question": "TBS-TCP-00053",
+  "hash": "79edcff8c3f1",
+  "answers": [
+    {
+      "id": "TBS-TCP-00053.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "An S corporation shareholder deducts losses only up to stock basis plus debt basis, so both must be tracked each year.\n\n- **Ordering.** Stock basis goes up for income, then down for distributions, then nondeductible expenses, then losses.\n- **Debt basis.** Only a loan made directly to the corporation counts. A guarantee gives none until the shareholder pays on it.\n- **Restoration.** A later net increase rebuilds reduced debt basis before stock basis.\n- **Repayment.** Repaying a loan with reduced basis creates gain.\n\nTalia's note and bank guarantee are treated differently, and the 2026 repayment comes after the 2025 loss. See [Restoring Debt Basis and Repayments](/tcp/entity-tax-compliance/s-corporations#restoring-debt-basis-and-repayments).",
+      "followups": [
+        "Why doesn't a guarantee create debt basis?",
+        "What is a net increase in basis?",
+        "How is a distribution taxed without earnings and profits?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00053.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Stock basis for the 2025 loss (C2).** Add tax-exempt interest, then subtract the distribution and the penalties: $14,000 + $2,000 - $6,000 - $1,000 = $9,000.\n2. **Distribution gain (C3).** The $6,000 comes before the loss, against $16,000 of basis, so it is tax-free. Enter 0.\n3. **Debt basis for the loss (C4).** Count only Talia's $24,000 note. The guarantee gives nothing because she has paid nothing.\n4. **Loss deducted (C5).** Stock basis of $9,000 and debt basis of $24,000 total $33,000, which covers the whole $30,000 loss.\n5. **Debt basis, end of 2025 (C6).** Stock basis absorbs $9,000 of the loss, so the note absorbs the other $21,000: $24,000 - $21,000 = $3,000.\n6. **Restoration and stock basis (C7, C8).** The 2026 increase is $12,600 income plus $900 exempt interest, or $13,500. All of it restores debt basis, leaving stock basis at 0.\n7. **Repayment gain (C9).** Basis before repayment is $3,000 + $13,500 = $16,500, against $24,000 owed. The repaid share is $12,000 × $16,500 ÷ $24,000 = $8,250. Gain is $12,000 - $8,250 = $3,750.\n8. **Debt basis, end of 2026 (C10).** Subtract the basis Talia recovered on the repayment from the restored basis: $16,500 - $8,250 = $8,250.\n9. **Character with a note (second table, B2).** The note is a capital asset held more than one year, so the gain is long-term capital gain.\n10. **Open account (B3).** Without a written instrument, the $24,000 is open account debt, being $25,000 or less at year-end. Its repayment is not an exchange, so the gain is ordinary income.",
+      "followups": [
+        "Why is the distribution applied before the loss?",
+        "What happens to future increases after 2026?",
+        "What is open account debt?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00053.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Shareholder Loan Documents.** The note gives the loan amount, date, and written form, which matter for the debt basis and the gain's character. Treat the guarantee separately from the note, and check whether Talia has paid anything under it. The repayment drives the gain line. You can skip the interest rate.\n\n**Schedule K-1 Summary.** Use both years' items for the basis adjustments, in the required order. The January 1, 2025, stock basis and the lack of earnings and profits matter. The interest Talia received is already her income, so it does not change basis.\n\n**Draft Basis Schedule.** This lists the lines you must recompute. Test each against the ordering rules and the loan facts before accepting it.",
+      "followups": [
+        "What adjustments change stock basis, and in what order?",
+        "When does a shareholder get debt basis?",
+        "How is debt basis restored?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-TCP-00053.tbs-concept": 1,
+    "TBS-TCP-00053.tbs-steps": 1,
+    "TBS-TCP-00053.tbs-exhibits": 1
+  }
+}

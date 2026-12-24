@@ -1,0 +1,47 @@
+{
+  "question": "TBS-TCP-00025",
+  "hash": "7ce5be875dbe",
+  "answers": [
+    {
+      "id": "TBS-TCP-00025.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "The sale of a partnership interest is mostly a capital transaction for the seller, but hot assets make part of the gain ordinary. The buyer can get an inside basis to match the price.\n\n- **Debt.** The seller's share of liabilities is part of the amount realized, and the buyer adds it to basis.\n- **Hot assets.** Gain tied to unrealized receivables, including depreciation recapture, is ordinary.\n- **§743(b).** With a §754 election, the partnership adjusts its property's basis for the buyer alone.\n- **Allocation.** Each asset's adjustment follows the gain the buyer would be allocated on a sale right after the purchase.\n\nHere Westbrook uses the cash method, so its receivables have no basis. See [Basis Adjustment for the Buyer (§743(b))](/tcp/entity-tax-compliance/partnerships#basis-adjustment-for-the-buyer-743b).",
+      "followups": [
+        "Why is depreciation recapture treated as a hot asset?",
+        "What is a substantial built-in loss?",
+        "Who benefits from a §743(b) adjustment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00025.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Amount realized (first table, B2).** Graham receives cash and is relieved of his note share, and both count: $150,000 + $25,000 = $175,000.\n2. **Ordinary income and capital gain (B3, B4).** His total gain is $175,000 - $100,000 = $75,000. His 25% of the receivables is $35,000, and 25% of the $40,000 recapture is $10,000. That makes $45,000 ordinary and $30,000 capital.\n3. **Priya's basis (B5).** Her cost is the cash plus the debt share she takes on: $150,000 + $25,000 = $175,000.\n4. **Total adjustment (B6).** Subtract her share of inside basis, 25% × $400,000 = $100,000, from her basis: $75,000.\n5. **Allocation (B7, B8, B9).** Take 25% of each asset's built-in gain. Receivables get $35,000, equipment 25% × $40,000 = $10,000, and land 25% × $120,000 = $30,000.\n6. **Land sale (B10).** The partnership's gain is $360,000 - $220,000 = $140,000, so her share is $35,000. Her $30,000 land adjustment leaves $5,000.\n7. **No §754 election (second table, B2).** Choose no adjustment, because there is no substantial built-in loss: the property's value exceeds its basis.",
+      "followups": [
+        "How does Priya recover the equipment adjustment?",
+        "Why is Graham's capital gain long-term?",
+        "What would Priya report without the election?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00025.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Balance Sheet.** Compare basis with value for each asset. These drive Graham's ordinary income, Priya's allocation, and her share of inside basis. The note below the table and the equipment's depreciation matter too, as does the cash method.\n\n**Purchase Agreement Excerpt.** Use the price and the taking over of the liability share for both the seller's amount realized and the buyer's basis. The consent clause changes no amount.\n\n**Email from Tax Manager.** Graham's basis, which already includes his share of the note, is for his gain. The recapture note affects ordinary income. The §754 election governs Priya's adjustment, and the planned land sale is for the last line.",
+      "followups": [
+        "How is a seller's ordinary income on a sale measured?",
+        "What makes up a buyer's outside basis?",
+        "How is a §743(b) adjustment allocated among assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-TCP-00025.tbs-concept": 1,
+    "TBS-TCP-00025.tbs-steps": 1,
+    "TBS-TCP-00025.tbs-exhibits": 1
+  }
+}

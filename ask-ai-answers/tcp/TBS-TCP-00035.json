@@ -1,0 +1,47 @@
+{
+  "question": "TBS-TCP-00035",
+  "hash": "7e2e25a8e593",
+  "answers": [
+    {
+      "id": "TBS-TCP-00035.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "A consolidated return taxes an affiliated group much as one corporation. Items between members are deferred or eliminated, and some items are figured on group totals.\n\n- **Membership.** Members together must own at least 80% of both the voting power and the value.\n- **Timing.** A corporation's income counts only while it is a member.\n- **Intercompany items.** Profit is deferred until it is taken into account, such as by a sale outside the group. Dividends between members are excluded.\n- **Group items.** Capital gains, the dividends-received deduction, and the NOL deduction are computed for the group as a whole.\n\nFor Tamsin, membership comes first, because it decides which items count. See [Computing Consolidated Taxable Income](/tcp/entity-tax-compliance/consolidated-returns#computing-consolidated-taxable-income).",
+      "followups": [
+        "When is deferred intercompany profit taken into account?",
+        "Which items are computed on a group basis?",
+        "What happens when a corporation joins mid-year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00035.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Quillon (B2).** Group Structure shows Tamsin's 60% and Kerrow's 25%, or 85% together. Include all of Quillon's income for the year.\n2. **Marrow Creek (B3).** Tamsin bought it at the end of June 30, so include only its income while a member.\n3. **Ashgrove (B4).** Its 75% value fails the 80% test. Only its dividend to Tamsin counts, with a DRD.\n4. **Marrow Creek's income (second table, B2).** The Separate Taxable Income Worksheet shows books closed on June 30. Subtract the first half from the full year: $352,000 - $138,000 = $214,000.\n5. **Components (B3).** From the controller's email, Kerrow's margin is ($640,000 - $480,000) ÷ $640,000 = 25%. Defer 25% × $160,000 = $40,000 and take in last year's $52,000, for a net $12,000.\n6. **Freight (B4).** After June, Tamsin's deduction and Marrow Creek's income offset. Before July, Marrow Creek was an outsider. Enter 0.\n7. **Dividends (B5).** Dividends between members are excluded. Remove Kerrow's $120,000 and Marrow Creek's November $50,000 by entering -170,000.\n8. **Capital gains (B6).** Net Tamsin's $60,000 gain with Quillon's $25,000 loss, giving $35,000. The land loss is deferred, and Marrow Creek's March gain is on its separate return.\n9. **DRD (B7).** Only Ashgrove's dividend comes from outside the group, and it qualifies for 65%: 65% × $60,000 = $39,000.\n10. **NOL (B8).** Income before the deduction is $1,046,000 + $310,000 + $95,000 + $214,000 + $12,000 - $170,000 + $35,000 - $39,000 = $1,503,000. The loss deduction is limited to 80% of that: 80% × $1,503,000 = $1,202,400.\n11. **Taxable income (B9).** Subtract the allowed loss from income before it: $1,503,000 - $1,202,400 = $300,600.",
+      "followups": [
+        "Why is Tamsin's land loss deferred?",
+        "Why doesn't the freight need any adjustment?",
+        "What happens to the unused part of the NOL?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00035.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Group Structure.** Use the ownership percentages, both vote and value, and the acquisition date to decide each corporation's treatment. Look at every holder of each corporation's stock. The note below the Group Structure table says which corporations the group includes.\n\n**Separate Taxable Income Worksheet.** These are the starting incomes. The notes say what each figure leaves out or includes, and give Marrow Creek's half-year split.\n\n**Email from Group Controller.** It supplies the adjustments. For each item, check whether both sides were members at the time, and whether goods or land have left the group. Use it for capital gains, dividends, and the loss carryforward, including the dates and holding periods.",
+      "followups": [
+        "How is affiliated group ownership tested?",
+        "How are intercompany sales of inventory handled?",
+        "How is the consolidated NOL deduction limited?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-TCP-00035.tbs-concept": 1,
+    "TBS-TCP-00035.tbs-steps": 1,
+    "TBS-TCP-00035.tbs-exhibits": 1
+  }
+}

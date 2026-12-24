@@ -1,0 +1,47 @@
+{
+  "question": "TBS-TCP-00009",
+  "hash": "a63554232638",
+  "answers": [
+    {
+      "id": "TBS-TCP-00009.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Self-employment tax applies to each person's own net earnings from self-employment, not to every kind of business or investment income.\n\n- **Included.** Sole proprietor profit and director's fees count.\n- **Excluded.** A limited partner's share, apart from guaranteed payments for services, and ordinary real estate rent are excluded.\n- **Social Security base.** Wages use up the base first, while the Medicare part has no limit.\n- **Separate spouses.** Each spouse figures the tax alone, even on a joint return.\n- **Additional Medicare Tax.** Wages reduce the threshold for self-employment income.\n\nHere the tax turns on each person's sources of income. See [Building the Projection](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#building-the-projection).",
+      "followups": [
+        "Why do director's fees count as self-employment income?",
+        "How do wages affect the Social Security base?",
+        "When is rental income subject to self-employment tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00009.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Leona's items (first table, B2, B3, B4).** From her 2026 documents, director's fees are self-employment earnings, because a director is not the bank's employee. The limited partner share is excluded, since she performs no services. The duplex rent is excluded because she gives only the usual services.\n2. **Leona's tax (second table, B2).** Earnings are ($56,000 + $8,000) × 92.35% = $59,104. Her $150,000 box 3 wages leave $34,500 of the base: $34,500 × 12.4% = $4,278. Add 2.9% × $59,104 = $1,714, for $5,992.\n3. **Pruetts' tax (C2).** Only Wendell has a profit: $210,000 × 92.35% = $193,935 of net earnings. The Social Security part stops at the base, $184,500 × 12.4% = $22,878. The Medicare part is $5,624, so the total is $28,502.\n4. **Half deductions (B3, C3).** Half of each self-employment tax is deducted for AGI: $2,996 for Leona and $14,251 for the Pruetts.\n5. **Additional Medicare (B4, C4).** Leona's threshold is $200,000 - $150,000 = $50,000, so 0.9% × ($59,104 - $50,000) = $82. The Pruetts' $193,935 is under $250,000, so enter 0.\n6. **Tamsin's loss (third table, B2).** Spouses file separate Schedule SEs, so her loss does not affect their self-employment tax.",
+      "followups": [
+        "Does Tamsin's loss still lower AGI?",
+        "Why use box 3 wages, not box 1?",
+        "Is Additional Medicare Tax deductible?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00009.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Leona Marsh: 2026 Documents.** Decide for each source whether it is self-employment income, which sets her net earnings and her three treatment choices. For the wages, note the box amounts, since the Social Security base and Medicare threshold use particular boxes. Check what the K-1 and Schedule E notes say about services.\n\n**Pruett Household: 2026.** Note which spouse owns each business and that neither has wages. You need this for the second column of amounts and the question about the loss. Interest affects no self-employment figure.\n\n**2026 Rates.** Use the 92.35% factor, the two tax rates, the wage base and the thresholds. Note how Social Security wages and Medicare wages each reduce a limit, which matters for Leona.",
+      "followups": [
+        "What makes someone a limited partner for this tax?",
+        "Which wages reduce the Social Security base?",
+        "How are two spouses' businesses treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-TCP-00009.tbs-concept": 1,
+    "TBS-TCP-00009.tbs-steps": 1,
+    "TBS-TCP-00009.tbs-exhibits": 1
+  }
+}

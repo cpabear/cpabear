@@ -1,0 +1,47 @@
+{
+  "question": "TBS-TCP-00064",
+  "hash": "0f1eb36ff1a3",
+  "answers": [
+    {
+      "id": "TBS-TCP-00064.tbs-concept.v1",
+      "preset": "tbs-concept",
+      "text": "Each retirement and health account has its own limit, set by age, income, and coverage. Test each spouse separately.\n\n- **401(k).** A catch-up starts at age 50, with a higher one at ages 60 through 63. High prior-year wages force the catch-up to be Roth.\n- **HSA.** Spouses with family coverage share one limit. Employer money counts toward it, and each spouse 55 or older adds $1,000.\n- **Traditional IRA.** An active participant's deduction phases out as income rises.\n- **Roth IRA.** The contribution itself phases out, but conversions have no income limit.\n\nHere, birth dates and last year's wages decide each spouse's catch-up. See [Retirement Plans](/tcp/personal-financial-planning/#retirement-plans).",
+      "followups": [
+        "When must catch-up contributions be designated Roth?",
+        "How does a backdoor Roth IRA work?",
+        "Who can contribute to a health savings account?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00064.tbs-steps.v1",
+      "preset": "tbs-steps",
+      "text": "1. **Thibault's 401(k) (B2, B3).** He is 61 at year-end, so add the higher catch-up: $24,500 + $11,250 = $35,750. His 2025 wages of $176,100 exceed $150,000, so the catch-up must be Roth. Only $24,500 may be pretax.\n2. **Linnet's 401(k) (B4).** She is 52, so add the age-50 catch-up to the deferral limit: $24,500 + $8,000 = $32,500.\n3. **HSA (B5, B6).** Add Thibault's $1,000 catch-up to the family limit: $8,750 + $1,000 = $9,750. Underhill's $1,200 counts, so the spouses may add $8,550.\n4. **Linnet's IRA deduction (B7).** She is an active participant, and $247,000 is above her $129,000 to $149,000 range. Enter 0.\n5. **Thibault's Roth IRA (B8).** His limit is $7,500 + $1,100 = $8,600. MAGI is halfway through the $242,000 to $252,000 range, so he gets $4,300.\n6. **MAGI reduction (B9).** The full amount requires MAGI no higher than $242,000: $247,000 - $242,000 = $5,000.\n7. **Election change (second table, B2).** Choose making Thibault's $5,000 of Roth regular deferrals pretax, which lowers MAGI to $242,000.\n8. **Age 64 (B3).** The higher catch-up ends after 63, so the answer is $32,500.\n9. **Roth access (B4).** Make a nondeductible traditional IRA contribution of $8,600 and convert it. With no other IRA balances, this is almost entirely tax-free.",
+      "followups": [
+        "Why can't Thibault's catch-up be pretax?",
+        "What is the pro rata rule for conversions?",
+        "Whose Roth IRA can receive a 529 rollover?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    },
+    {
+      "id": "TBS-TCP-00064.tbs-exhibits.v1",
+      "preset": "tbs-exhibits",
+      "text": "**Client Profile.** Birth dates set catch-ups. Each box 3 wage figure decides whether that spouse's catch-up may be pretax. Active participation and MAGI drive the IRA rows. The health coverage facts drive the HSA rows. The 529 savings matter for the last question.\n\n**Benefit Elections for 2026.** Check which of Thibault's deferrals are Roth, for the question on changing elections. The HSA contribution from Underhill affects what the spouses may still add. Orrell's match is separate from what Thibault elects to defer.\n\n**2026 Limits.** Pick the row by age, coverage, and whether that spouse participates in a plan. Two phase-outs look alike, so read their labels.",
+      "followups": [
+        "What counts as being an active participant?",
+        "How does a Roth IRA phase-out work?",
+        "What makes a health plan high deductible?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-24"
+    }
+  ],
+  "versions": {
+    "TBS-TCP-00064.tbs-concept": 1,
+    "TBS-TCP-00064.tbs-steps": 1,
+    "TBS-TCP-00064.tbs-exhibits": 1
+  }
+}
