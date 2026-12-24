@@ -218,8 +218,7 @@ cpabear/
 │       ├── blueprint/        # The blueprint guide's 3D bears, drafting a plan (WebP, transparent)
 │       ├── brand/            # The logo and its variations, as /brand shows and offers them for download (SVG, WebP, PNG; see DESIGN.md)
 │       ├── home/             # Home page bears, 3D renders (WebP, transparent)
-│       ├── illustration-styles/ # Sample illustration styles for /dev/illustration-styles (WebP, transparent)
-│       └── illustrations/    # The earlier blueprint page's illustrations, which no page uses now (WebP, transparent)
+│       └── illustration-styles/ # Sample illustration styles for /dev/illustration-styles (WebP, transparent)
 ├── DESIGN.md                 # Design reference: the Glacier palette, logo and wordmark, typefaces
 ├── docusaurus.config.ts      # Site configuration (title, navbar, footer, plugins)
 ├── sidebars.ts               # Sidebar structure for all six exam sections
